@@ -1,0 +1,113 @@
+488 events 2011-2023 with a ticker today; 86 without prices; 379 measured (a year of prices before, the date named before d-1)
+
+1. SIZE: the decision's move (log, against SPY) in units of the stock's usual two-session move (sd2)
+  2011-2017: 97 events. |move|/sd2 quantiles: 50% 0.75, 68% 1.16, 90% 2.35, 95% 8.41. The usual range (1 sd2) held 62%, (1.645 sd2) 79%
+  2018-2023: 282 events. |move|/sd2 quantiles: 50% 0.76, 68% 1.49, 90% 4.10, 95% 6.35. The usual range (1 sd2) held 59%, (1.645 sd2) 71%
+  2011-2023: 379 events. |move|/sd2 quantiles: 50% 0.76, 68% 1.36, 90% 3.88, 95% 6.94. The usual range (1 sd2) held 60%, (1.645 sd2) 73%
+
+  by median dollar volume over the 60 sessions before (2011-2023):
+    under $5M a day    106 events: |move| median 9.0%, mean 20.7%; in sd2 units 68% 2.73, 90% 9.74; median sd2 6.5%
+    $5M-$50M           116 events: |move| median 4.2%, mean 9.0%; in sd2 units 68% 1.43, 90% 4.12; median sd2 4.9%
+    $50M-$500M          92 events: |move| median 1.8%, mean 2.9%; in sd2 units 68% 0.81, 90% 1.83; median sd2 2.9%
+    $500M+              64 events: |move| median 1.0%, mean 1.4%; in sd2 units 68% 0.88, 90% 1.69; median sd2 1.8%
+    supplemental =True   71 events: in sd2 units 68% 0.78, 90% 1.98
+    supplemental =False 308 events: in sd2 units 68% 1.49, 90% 5.14
+    resubmission =True   37 events: in sd2 units 68% 1.33, 90% 7.92
+    resubmission =False 342 events: in sd2 units 68% 1.36, 90% 3.67
+    priority     =True   94 events: in sd2 units 68% 1.23, 90% 2.03
+    priority     =False 285 events: in sd2 units 68% 1.40, 90% 4.05
+    adcom        =True   29 events: in sd2 units 68% 1.56, 90% 5.81
+    adcom        =False 350 events: in sd2 units 68% 1.27, 90% 3.69
+    extended     =True   24 events: in sd2 units 68% 1.87, 90% 7.25
+    extended     =False 355 events: in sd2 units 68% 1.33, 90% 3.67
+    first decision      106 events: in sd2 units 68% 1.90, 90% 6.33
+    had decisions before 273 events: in sd2 units 68% 1.04, 90% 3.31
+
+  a range from TRAIN's first half, checked on its second half (k68, k90 multipliers of sd2):
+    one multiplier: k68 1.16, k90 2.35 from 2011-2017; on 2018-2023 held 62.4% and 81.2%
+    by dollar volume (2011-2017 -> 2018-2023): multipliers [<$5M] 1.64/10.26 (n 21), [$5-50M] 1.24/2.61 (n 37), [$50M+] 0.86/1.47 (n 38); held 62.8% and 84.0% of 282
+    by dollar volume (2018-2023 -> 2011-2017): multipliers [<$5M] 3.09/8.25 (n 85), [$5-50M] 1.65/5.02 (n 79), [$50M+] 0.81/1.87 (n 118); held 71.9% and 92.7% of 96
+
+  the move in sd2 units, signed (2011-2023): 5% -5.94, 16% -1.92, 50% -0.32, 84% +0.78, 95% +1.97
+
+2. DIRECTION: value = own usual less the decision's move (positive = fell more than usual)
+
+  2011-2017: 97 events, mean value +2.70%
+    low dollar volume (<$5M)           yes  21: +10.25% (median +1.53%, fell 57%) | no  76:  +0.61% | diff +9.64 (t +2.0)
+    dollar volume <$50M                yes  58:  +3.96% (median +0.25%, fell 52%) | no  39:  +0.82% | diff +3.14 (t +1.4)
+    price under $5                     yes 2, no 95: too few
+    first decision of the company      yes  47:  +3.13% (median +1.53%, fell 55%) | no  50:  +2.29% | diff +0.84 (t +0.3)
+    supplemental                       yes  18:  -1.84% (median -0.50%, fell 39%) | no  79:  +3.73% | diff -5.57 (t -2.8)
+    resubmission                       yes  10:  +8.33% (median -0.22%, fell 50%) | no  87:  +2.05% | diff +6.28 (t +1.1)
+    priority review                    yes  25:  +1.46% (median +2.18%, fell 76%) | no  72:  +3.13% | diff -1.67 (t -0.8)
+    advisory committee named           yes   9:  -0.23% (median +4.22%, fell 67%) | no  88:  +3.00% | diff -3.22 (t -0.8)
+    extended date                      yes 6, no 91: too few
+    ran up 20 sessions (top third)     yes  26:  +4.23% (median +2.38%, fell 62%) | no  71:  +2.14% | diff +2.09 (t +0.6)
+    high usual move (sd2 top third)    yes  33:  +7.08% (median +2.24%, fell 61%) | no  64:  +0.44% | diff +6.64 (t +1.9)
+    date not repeated in 120 days      yes  23:  +1.53% (median -0.41%, fell 48%) | no  74:  +3.06% | diff -1.53 (t -0.6)
+
+  2018-2023: 282 events, mean value +4.09%
+    low dollar volume (<$5M)           yes  85: +10.59% (median +6.95%, fell 73%) | no 197:  +1.29% | diff +9.30 (t +3.5)
+    dollar volume <$50M                yes 164:  +6.66% (median +3.17%, fell 65%) | no 118:  +0.53% | diff +6.13 (t +3.7)
+    price under $5                     yes  22:  +0.41% (median +3.22%, fell 55%) | no 260:  +4.41% | diff -4.00 (t -0.7)
+    first decision of the company      yes  59: +10.65% (median +5.97%, fell 76%) | no 223:  +2.36% | diff +8.29 (t +2.8)
+    supplemental                       yes  53:  +1.15% (median +0.07%, fell 51%) | no 229:  +4.78% | diff -3.63 (t -2.6)
+    resubmission                       yes  27:  -0.58% (median +2.30%, fell 52%) | no 255:  +4.59% | diff -5.17 (t -1.1)
+    priority review                    yes  69:  +3.07% (median +1.28%, fell 59%) | no 213:  +4.42% | diff -1.36 (t -0.8)
+    advisory committee named           yes  20:  +9.62% (median +1.52%, fell 65%) | no 262:  +3.67% | diff +5.95 (t +1.5)
+    extended date                      yes  18:  +1.80% (median +1.33%, fell 56%) | no 264:  +4.25% | diff -2.45 (t -0.5)
+    ran up 20 sessions (top third)     yes  74:  +4.81% (median +2.33%, fell 66%) | no 208:  +3.84% | diff +0.97 (t +0.4)
+    high usual move (sd2 top third)    yes  94:  +5.52% (median +3.89%, fell 65%) | no 188:  +3.38% | diff +2.14 (t +0.9)
+    date not repeated in 120 days      yes  78:  +3.05% (median +1.21%, fell 65%) | no 204:  +4.49% | diff -1.44 (t -0.8)
+
+  2011-2023: 379 events, mean value +3.74%
+    low dollar volume (<$5M)           yes 106: +10.52% (median +5.81%, fell 70%) | no 273:  +1.10% | diff +9.42 (t +4.0)
+    dollar volume <$50M                yes 222:  +5.95% (median +2.62%, fell 61%) | no 157:  +0.60% | diff +5.36 (t +4.0)
+    price under $5                     yes  24:  +0.71% (median +3.22%, fell 54%) | no 355:  +3.94% | diff -3.23 (t -0.6)
+    first decision of the company      yes 106:  +7.32% (median +3.23%, fell 67%) | no 273:  +2.35% | diff +4.97 (t +2.5)
+    supplemental                       yes  71:  +0.39% (median -0.20%, fell 48%) | no 308:  +4.51% | diff -4.12 (t -3.6)
+    resubmission                       yes  37:  +1.83% (median +0.28%, fell 51%) | no 342:  +3.94% | diff -2.12 (t -0.6)
+    priority review                    yes  94:  +2.64% (median +1.41%, fell 64%) | no 285:  +4.10% | diff -1.46 (t -1.1)
+    advisory committee named           yes  29:  +6.56% (median +2.30%, fell 66%) | no 350:  +3.50% | diff +3.06 (t +1.0)
+    extended date                      yes  24:  +3.88% (median +1.25%, fell 58%) | no 355:  +3.73% | diff +0.16 (t +0.0)
+    ran up 20 sessions (top third)     yes 100:  +4.78% (median +2.33%, fell 65%) | no 279:  +3.36% | diff +1.41 (t +0.8)
+    high usual move (sd2 top third)    yes 127:  +6.40% (median +3.66%, fell 65%) | no 252:  +2.39% | diff +4.01 (t +2.0)
+    date not repeated in 120 days      yes 101:  +2.71% (median +0.86%, fell 61%) | no 278:  +4.11% | diff -1.40 (t -1.0)
+
+  rank correlation with value, per year (2011-2023; years with 10+ events):
+    run20              mean -0.082 over 10 years, positive in 4; 2012:-0.49 2015:-0.43 2016:+0.03 2017:+0.20 2018:-0.01 2019:-0.23 2020:-0.04 2021:-0.00 2022:+0.11 2023:+0.04
+    log dollar volume  mean -0.169 over 11 years, positive in 2; 2012:+0.05 2014:-0.03 2015:+0.40 2016:-0.32 2017:-0.09 2018:-0.35 2019:-0.13 2020:-0.34 2021:-0.22 2022:-0.57 2023:-0.25
+    sd2                mean +0.127 over 11 years, positive in 9; 2012:+0.14 2014:-0.31 2015:-0.43 2016:+0.63 2017:+0.13 2018:+0.35 2019:+0.13 2020:+0.17 2021:+0.09 2022:+0.20 2023:+0.31
+    prior decisions    mean -0.140 over 11 years, positive in 3; 2012:-0.21 2014:-0.09 2015:-0.12 2016:-0.30 2017:+0.20 2018:-0.35 2019:+0.09 2020:-0.19 2021:+0.09 2022:-0.38 2023:-0.29
+
+3. SIZE MODELS, fitted on one TRAIN half and scored on the other by pinball loss of the signed log move (quantiles 5/16/50/84/95%), against the stock's plain usual two-session range (normal, sd2):
+  2011-2017 -> 2018-2023:
+    one multiplier                   loss 3.616 vs usual-range 4.015; by month better in 32 of 69 (p 0.0008); held 68%: 63.1%, 90%: 90.8%
+    dollar volume (3 groups)         loss 3.588 vs usual-range 4.015; by month better in 35 of 69 (p 0.0182); held 68%: 69.5%, 90%: 81.9%
+    dollar volume x supplemental     loss 3.579 vs usual-range 4.015; by month better in 32 of 69 (p 0.0173); held 68%: 68.8%, 90%: 83.3%
+    dollar volume x first decision   loss 3.630 vs usual-range 4.015; by month better in 38 of 69 (p 0.0004); held 68%: 50.0%, 90%: 75.5%
+  2018-2023 -> 2011-2017:
+    one multiplier                   loss 2.716 vs usual-range 2.815; by month better in 16 of 58 (p 0.2182); held 68%: 69.8%, 90%: 89.6%
+    dollar volume (3 groups)         loss 2.541 vs usual-range 2.815; by month better in 20 of 58 (p 0.2654); held 68%: 67.7%, 90%: 95.8%
+    dollar volume x supplemental     loss 2.548 vs usual-range 2.815; by month better in 23 of 58 (p 0.2784); held 68%: 65.6%, 90%: 93.8%
+    dollar volume x first decision   loss 2.571 vs usual-range 2.815; by month better in 19 of 58 (p 0.3006); held 68%: 72.9%, 90%: 92.7%
+
+4. DIRECTION by quarter: rank correlation of value with minus log dollar volume (smaller = expected to fall more)
+  2011-2017: 8 quarters with 5+ events, mean +0.176, positive in 6, sign-flip p 0.1555
+     quarters with both groups (<$5M vs the rest): 12, mean gap +6.74 points, positive in 6, sign-flip p 0.1494
+     quarters with both groups (<$50M vs the rest): 16, mean gap +1.44 points, positive in 8, sign-flip p 0.1845
+     <$5M       21 decisions: mean -9.88%, median -0.59%, rose 43%, fell 20%+ 24%, rose 20%+ 0%
+     $5M-$50M   37 decisions: mean -0.16%, median -0.15%, rose 49%, fell 20%+ 3%, rose 20%+ 3%
+     $50M+      38 decisions: mean -1.09%, median -0.43%, rose 42%, fell 20%+ 0%, rose 20%+ 0%
+  2018-2023: 24 quarters with 5+ events, mean +0.285, positive in 19, sign-flip p 0.0006
+     quarters with both groups (<$5M vs the rest): 24, mean gap +9.61 points, positive in 20, sign-flip p 0.0004
+     quarters with both groups (<$50M vs the rest): 24, mean gap +6.14 points, positive in 20, sign-flip p 0.0001
+     <$5M       85 decisions: mean -10.46%, median -6.49%, rose 25%, fell 20%+ 21%, rose 20%+ 6%
+     $5M-$50M   79 decisions: mean -2.40%, median -1.00%, rose 43%, fell 20%+ 11%, rose 20%+ 6%
+     $50M+     118 decisions: mean -0.61%, median -0.46%, rose 41%, fell 20%+ 1%, rose 20%+ 1%
+  2011-2023: 32 quarters with 5+ events, mean +0.258, positive in 25, sign-flip p 0.0006
+     quarters with both groups (<$5M vs the rest): 36, mean gap +8.65 points, positive in 26, sign-flip p 0.0003
+     quarters with both groups (<$50M vs the rest): 40, mean gap +4.26 points, positive in 28, sign-flip p 0.0001
+     <$5M      106 decisions: mean -10.34%, median -5.45%, rose 28%, fell 20%+ 22%, rose 20%+ 5%
+     $5M-$50M  116 decisions: mean -1.68%, median -0.52%, rose 45%, fell 20%+ 9%, rose 20%+ 5%
+     $50M+     156 decisions: mean -0.73%, median -0.44%, rose 41%, fell 20%+ 1%, rose 20%+ 1%

@@ -281,7 +281,7 @@ def is_fda(r: dict) -> bool:
 
 
 def is_gated_fda(r: dict) -> bool:
-    return is_fda(r) and r.get("gate_type") in ("decision", "after")
+    return is_fda(r) and r.get("gate_type") in ("decision", "after", "range", "lean")
 
 
 def is_gated_forecast(r: dict) -> bool:
@@ -1301,7 +1301,7 @@ def _promise_section(rows: list[dict]) -> list[str]:
 
 
 def _fda_section(rows: list[dict]) -> list[str]:
-    """The FDA decision-date tests (brain/research/fdatest.py, docs/FDADATES.md)."""
+    """The FDA decision-date tests (brain/research/fdatest.py, fdatest2.py, docs/FDADATES.md)."""
     if not rows:
         return []
     lines = ["## FDA decision dates", "",
@@ -1312,7 +1312,10 @@ def _fda_section(rows: list[dict]) -> list[str]:
               "dates of 2011-2023, TEST 2024-01..2026-09. Per calendar month of the decision date the statistic is the "
               "mean of the stock's own window less the event's (positive when stocks fell more than usual), averaged "
               "over months, with a one-sided sign-flip p. Gated tests pass on a positive statistic with p < 0.05, a "
-              "placebo of shifted dates, and Benjamini–Hochberg q < 0.10 across every gated test in the ledger."),
+              "placebo of shifted dates, and Benjamini–Hochberg q < 0.10 across every gated test in the ledger. U2a's "
+              "statistic is the plain usual range's pinball loss less the decision range's, per month (its ranges must "
+              "also hold 63-73% and 86-94%); U3a's is the rank correlation of the fall with thin trading, per quarter "
+              "(`brain/research/fdatest2.py`)."),
              "", "| Test | Question | Statistic | 90% interval | p | BH q | Controls | Verdict |",
              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for r in sorted(rows, key=lambda x: x["id"]):
