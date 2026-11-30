@@ -259,4 +259,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   every 8-K since 2011 naming a PDUFA date; on 2011-2023 stocks fell across their dates; declared U1a and ran it
   once on 2024-2026: PASS (-2.88% against SPY, median -0.42%, 45% rose). The first tested direction that names the
   stocks and the day ahead; a lean of the group, not a call on one company.
+- "and what about predicting the move and direction of these upcoming sec filings?": on 2011-2023 the down lean
+  sat in thinly traded stocks; declared U2a (a size range) and U3a (thin stocks fall more); ran once: U3a PASS
+  (thin: median -6.76%, 27% rose), U2a FAIL (its 9-in-10 range held 84.8%). The calendar now says which group each
+  upcoming decision is in; of the next 45 days only Vanda (Dec 12) trades thinly.
 

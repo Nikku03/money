@@ -10,10 +10,11 @@ in advance. This layer reads those dates and tests which way such stocks have go
 ```
 python -m brain fdadates read [--from 2026]   # search the SEC's full text for 8-Ks naming a PDUFA date (resumes)
 python -m brain fdadates build                # one event a company and a date
-python -m brain fdadates calendar [--days 90] # decisions due, the soonest first
+python -m brain fdadates calendar [--days 90] # decisions due, the soonest first, with each stock's trading and group
 python -m brain fdadates show TICKER          # a company's dates, with the words it used
 python -m brain fdadates score                # the forward record: every decision from 2026-12-01 on
 python -m brain fdatest declare|test          # U1a (declared and run 2026-11-30)
+python -m brain fdatest2 fit|declare|test     # U2a, U3a (declared and run 2026-11-30)
 ```
 
 ## How the dates are read
@@ -59,10 +60,39 @@ No run-up into the date. A fall across it, in both halves (2011-2017 -2.80%, 201
 The placebo (each date moved to a random session of the same year, away from its real dates) reached p < 0.05 in
 9.5% of 200 draws, under the 10% limit.
 
+## Each decision: how big, and which way (U2a, U3a)
+
+Asked next: "and what about predicting the move and direction of these upcoming sec filings?" On 2011-2023 only
+(`research/fdadates/explore_size_dir_train.py` and its log; 379 decisions with a year of prices before), two things
+were known at the close before a decision:
+
+- **How much it trades.** The median close x volume over the 60 sessions before. Stocks trading under $5M a day
+  ("thin") fell most: mean -10.3%, median -5.5%, 28% rose, 22% fell 20%+. $5M-$50M ("middling"): mean -1.7%, median
+  -0.5%, 45% rose. $50M+ ("deep"): mean -0.7%, median -0.4%, 41% rose.
+- **Its usual move.** Its daily move against SPY over the year before, times the square root of 2 (its usual
+  two-session move). A decision moved stocks several times that, leaning down: in those units the quantiles were
+  5% -5.94, 16% -1.92, 50% -0.32, 84% +0.78, 95% +1.97 (`knowledge/fda_range.json`).
+
+Not declared: supplemental applications fell less (mostly large companies), first decisions fell more (only in
+2018-2023), a run-up into the date said nothing.
+
+**Run once on 2026-11-30** (`brain/research/fdatest2.py`, `research/RESULTS.md`), decisions of 2024-01..2026-09:
+
+| Test | 2024-01..2026-09 | p | BH q | Verdict |
+|---|---|---|---|---|
+| U2a the decision range (the usual move x those quantiles) beats the plain usual range and holds 68% and 90% | 210 decisions; better by pinball loss (17 of 31 months, p 0.006), but held 65.2% and **84.8%** (needed 86-94%); the plain usual range held 58.1% and 75.2% | 0.006 | 0.021 | **FAIL** |
+| U3a thinly traded stocks fall more than the rest across their decision | 11 quarters, rank correlation +0.253 a quarter, positive in 8 of 11; thin (41): mean -13.91%, median -6.76%, 27% rose, 27% fell 20%+; middling (77): mean -0.48%, median +0.20%, 51% rose; deep (92): mean +0.02%, median -0.08%, 48% rose; placebo 9.0% | 0.014 | 0.051 | **PASS** |
+
+So the way can be said for a group within the group: U1a's lean is in the thin stocks; the middling and deep ones
+showed none. The size cannot be given as a tested range: decisions brought more large moves than 2011-2023 had, and
+the declared range's 9-in-10 band held only 84.8%. The calendar gives each decision its stock's dollar volume, its
+group and that group's 2024-2026 record, and its usual two-session move as a floor for the size, not a range.
+
 ## What it means, and what it does not
 
 - **It is a lean in the average, not a call on a company.** The median decision moved only -0.42% and 45% of stocks
-  rose. The mean is carried by the falls: 8% of decisions fell 20% or more against SPY, 5% rose 20% or more.
+  rose. The mean is carried by the falls: 8% of decisions fell 20% or more against SPY, 5% rose 20% or more. Even
+  among the thin stocks (U3a) 27% rose: about three in four fell, never all.
 - **Which way the FDA rules is not in it.** The calendar names the stock and the day; the test says how the group has
   moved across such days. Approvals are often "sold on the news"; rejections fall hard.
 - **Acting on it is costly.** Selling short a small drug company costs a borrow fee and some cannot be borrowed;

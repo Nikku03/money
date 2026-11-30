@@ -41,6 +41,8 @@ from html import unescape
 from pathlib import Path
 from urllib.parse import quote
 
+import numpy as np
+
 from brain import config, net
 from brain.timeutil import today
 
@@ -233,20 +235,75 @@ def load(p: Path | None = None) -> list[dict]:
 
 
 # ---------- the command ----------
-def calendar_lines(evs: list[dict], asof: str, days: int = 90) -> list[str]:
+def tested() -> dict:
+    """U1a, U2a and U3a as the ledger records them: each verdict, and U3a's groups on 2024-2026."""
+    try:
+        from brain.research import run
+        rows = [r for r in run.verdicts() if r.get("kind") == "fda"]
+    except Exception:  # noqa: BLE001 - a card without verdicts says so
+        return {}
+    out = {r["id"]: r["verdict"].split(":")[0] for r in rows}
+    u3 = next((r for r in rows if r["id"] == "U3a"), None)
+    out["groups"] = ((u3 or {}).get("metrics") or {}).get("groups") or {}
+    return out
+
+
+def setups(evs: list[dict], series: dict) -> dict[str, dict]:
+    """What is known at the latest close of each event's stock: its usual two-session move against SPY (sd2) and its
+    median dollar volume over the last 60 sessions, with its group (brain/research/fdatest2.py)."""
+    from brain.research import fdatest2 as f2
+    out = {}
+    for t in sorted({e["t"] for e in evs if e.get("t")}):
+        if t not in series:
+            continue
+        cal, ex, dollar = series[t]
+        last = np.flatnonzero(np.isfinite(dollar))
+        if not len(last):
+            continue
+        n = int(last[-1]) + 1
+        dv = f2.dollar_volume(dollar, n)
+        out[t] = {"asof": str(cal[n - 1]), "sd2": f2.usual_move(ex, n), "dv": dv, "group": f2.group_of(dv)}
+    return out
+
+
+def _money(x: float) -> str:
+    return f"${x / 1e9:.1f}B" if x >= 1e9 else f"${x / 1e6:.1f}M" if x >= 1e6 else f"${x / 1e3:.0f}K"
+
+
+def setup_line(st: dict | None, tests: dict) -> str:
+    if not st:
+        return "      no prices in the bank (python -m brain ingest TICKER --skip sec filings news)"
+    sd = f"usual two-session move {st['sd2'] * 100:.1f}%" if st.get("sd2") else "under a year of prices"
+    if not st.get("group"):
+        return f"      {sd}; too few sessions with volume to place it"
+    g = (tests.get("groups") or {}).get(st["group"])
+    rec = (f"; {st['group'].split(' (')[0]} stocks across their decision, 2024-2026 ({g['n']}): median "
+           f"{g['median'] * 100:+.1f}%, {g['rose'] * 100:.0f}% rose, {g['fell20'] * 100:.0f}% fell 20%+ (U3a "
+           f"{tests.get('U3a', 'not run')})") if g else ""
+    return f"      trades {_money(st['dv'])} a day, {st['group']}; {sd}{rec}"
+
+
+def calendar_lines(evs: list[dict], asof: str, days: int = 90, sets: dict | None = None,
+                   tests: dict | None = None) -> list[str]:
     cur = current(evs, asof, days)
     if not cur:
         return [f"No decision date in the next {days} days is on file (python -m brain fdadates read, then build)."]
+    tests = tests or {}
     L = [f"FDA decisions due in the next {days} days, as each company announced them in an 8-K ({len(cur)}):"]
     for e in cur:
         left = (date.fromisoformat(e["date"]) - date.fromisoformat(asof)).days
         L.append(f"  {e['date']} (in {left} days)  {e['t'] or '?':<6} {e['company'] or ''}: first named {e['first']}, "
                  f"last {e['last']}, in {e['n']} filing{'s' if e['n'] != 1 else ''}")
-    L.append("Tested (U1a PASS, research/RESULTS.md): across such dates stocks fell more than usual on average, 2011-2023 "
-             "and 2024-2026 (mean -2.88% against SPY from the close before to the close after, median -0.42%, 45% "
-             "rose). A lean in the average, carried by a few large falls; not a call on any one company. A date may "
-             "have been moved by a release never filed on an 8-K: check the last time it was named "
-             "(docs/FDADATES.md).")
+        if sets is not None:
+            L.append(setup_line(sets.get(e["t"]), tests))
+    L.append("Tested (research/RESULTS.md), from the close before the date to the close after, against SPY: U1a "
+             f"{tests.get('U1a', 'PASS')}, across such dates stocks fell more than usual on average (2024-2026: mean "
+             "-2.88%, median -0.42%, 45% rose), a lean carried by a few large falls. U3a "
+             f"{tests.get('U3a', 'PASS')}: the lean is in the thinly traded stocks (under $5M a day); the others showed "
+             "none. Both are a group's record, not a call on one company. U2a "
+             f"{tests.get('U2a', 'FAIL')}: a decision moves a stock several of its usual moves, but the declared "
+             "range ran narrow (its 9-in-10 range held 84.8%), so no range is quoted. A date may have been moved by a "
+             "release never filed on an 8-K: check the last time it was named (docs/FDADATES.md).")
     return L
 
 
@@ -263,29 +320,41 @@ def show_lines(evs: list[dict], ticker: str) -> list[str]:
 
 def forward(evs: list[dict], series: dict, asof: str) -> list[dict]:
     """Every decision from FORWARD whose window has closed by ``asof``: its move from the close before the date to
-    the close after it and the stock's own usual two sessions, both against SPY (U1a's measure, kept live)."""
+    the close after it and the stock's own usual two sessions, both against SPY (U1a's measure, kept live), with
+    the stock's dollar-volume group at the close before (U3a's)."""
     from brain.research import fdatest
+    from brain.research import fdatest2 as f2
     out = []
     for e in evs:
         if not (FORWARD <= e["date"] < asof) or e.get("t") not in series:
             continue
-        cal, ex = series[e["t"]]
-        out += fdatest.stock_rows(cal, ex, [e], "U1a")
+        cal, ex, dollar = series[e["t"]]
+        for r in fdatest.stock_rows(cal, ex, [e], "U1a"):
+            d = int(np.searchsorted(cal, e["date"]))
+            r["group"] = f2.group_of(f2.dollar_volume(dollar, d))
+            out.append(r)
     return sorted(out, key=lambda r: r["date"])
 
 
 def score_lines(rows: list[dict]) -> list[str]:
     if not rows:
         return [f"No decision from {FORWARD} on has closed its window yet."]
-    import numpy as np
     mv = np.array([r["move"] for r in rows])
     val = np.array([r["value"] for r in rows])
     L = [f"Forward record from {FORWARD}: {len(rows)} decisions closed. From the close before each date to the close "
          f"after it: mean {mv.mean() * 100:+.2f}% against SPY, median {np.median(mv) * 100:+.2f}%, {np.mean(mv > 0) * 100:.0f}% "
          f"rose; {val.mean() * 100:+.2f} points worse than each stock's usual two sessions. (U1a on 2024-2026: -2.88%, "
          f"median -0.42%, 45% rose.)"]
+    groups = sorted({r.get("group") for r in rows if r.get("group")})
+    for g in groups:
+        m = np.array([r["move"] for r in rows if r.get("group") == g])
+        L.append(f"  {g}: {len(m)}, mean {m.mean() * 100:+.2f}%, median {np.median(m) * 100:+.2f}%, "
+                 f"{np.mean(m > 0) * 100:.0f}% rose")
+    if groups:
+        L.append("  (U3a on 2024-2026: thin median -6.76%, 27% rose; middling +0.20%, 51%; deep -0.08%, 48%.)")
     for r in rows[-10:]:
-        L.append(f"  {r['date']} {r['t']:<6} {r['move'] * 100:+.1f}% (its usual {r['own'] * 100:+.1f}%)")
+        L.append(f"  {r['date']} {r['t']:<6} {r['move'] * 100:+.1f}% (its usual {r['own'] * 100:+.1f}%)"
+                 + (f", {r['group'].split(' (')[0]}" if r.get("group") else ""))
     if len(rows) < MIN_FORWARD:
         L.append(f"Under {MIN_FORWARD} decisions this record says nothing yet, either way.")
     return L
@@ -303,12 +372,16 @@ def _cmd(a) -> int:
     evs = load()
     if a.action == "score":
         from brain.bank import Bank
-        from brain.research import fdatest
-        ser = fdatest.series_from_bank(Bank(), {e["t"] for e in evs if e.get("t") and e["date"] >= FORWARD})
+        from brain.research import fdatest2
+        ser = fdatest2.series_from_bank(Bank(), {e["t"] for e in evs if e.get("t") and e["date"] >= FORWARD})
         print("\n".join(score_lines(forward(evs, ser, today()))))
         return 0
     if a.action == "calendar":
-        print("\n".join(calendar_lines(evs, today(), a.days)))
+        from brain.bank import Bank
+        from brain.research import fdatest2
+        cur = current(evs, today(), a.days)
+        ser = fdatest2.series_from_bank(Bank(), {e["t"] for e in cur if e.get("t")})
+        print("\n".join(calendar_lines(evs, today(), a.days, setups(cur, ser), tested())))
     else:
         for t in a.tickers:
             print("\n".join(show_lines(evs, t)))

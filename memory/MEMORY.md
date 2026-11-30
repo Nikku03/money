@@ -319,7 +319,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   PASS. A lean of the group, carried by the 8% that fell 20%+; not a call on one company.
 - Known gaps: dates moved by press release only (Vertex's Nov 30 to Feb 28 was missed); companies gone (258 of 746
   events of 2011-2023; 3 of 235 in 2024-2026).
-- Forward record: `fdadates score` from 2026-12-01. Keep the library fresh: `fdadates read --from 2026` then `build`
+- Then "and what about predicting the move and direction of these upcoming sec filings?" (read as: each FDA
+  decision on the calendar). TRAIN: thin trading (median close x volume over 60 sessions < $5M) fell most (median
+  -5.5%, 28% rose); decisions move stocks several usual two-session moves. **U3a PASS** (2024-2026, 11 quarters,
+  rank corr +0.253, 8 of 11, p 0.014, q 0.051, placebo 9.0%): thin 41 decisions median -6.76%, 27% rose, 27% fell
+  20%+; middling 77 median +0.20%, 51% rose; deep 92 median -0.08%, 48% rose. **U2a FAIL**: the decision range beat
+  the plain usual range (p 0.006) but held 65.2% / 84.8% (90% band needed 86-94%). 76 verdicts, 14 PASS. The
+  calendar now prints each stock's dollar volume, group and the group's record; no range is quoted.
+- Forward record: `fdadates score` from 2026-12-01 (by group too). Keep the library fresh: `fdadates read --from 2026` then `build`
   (add to the after-close checks; not yet in the stored prompts).
 
 ## Moonshots (2026-11-28; `docs/MOONSHOTS.md`, `brain/moonshots.py`)

@@ -69,9 +69,38 @@ class Events(unittest.TestCase):
         self.assertEqual(fd.current(evs, "2026-11-30", horizon=60), [])
         text = "\n".join(fd.calendar_lines(evs, "2026-12-01", 120))
         self.assertIn("2026-12-15 (in 14 days)  BBB", text)
-        self.assertIn("not a call on any one company", text)
+        self.assertIn("not a call on one company", text)
         self.assertIn("no decision date", fd.show_lines(evs, "ZZZ")[0])
         self.assertIn("2027-02-28", "\n".join(fd.show_lines(evs, "aaa")))
+
+
+class Setups(unittest.TestCase):
+    def test_each_decision_gets_its_trading_size_and_its_group_record(self):
+        import numpy as np
+        from tests.test_fdatest import calendar
+        cal = calendar("2025-06-02", 300)
+        rng = np.random.default_rng(1)
+        ex = rng.normal(0, 0.02, len(cal))
+        ex[0] = np.nan
+        dollar = np.full(len(cal), 2e6)
+        dollar[-5:] = np.nan                                    # the latest sessions not yet in the bank
+        evs = [{"cik": "1", "t": "AAA", "date": "2026-12-15", "first": "2026-10-01", "last": "2026-11-02", "n": 2,
+                "company": "A Co"},
+               {"cik": "2", "t": "BBB", "date": "2026-12-16", "first": "2026-10-01", "last": "2026-10-01", "n": 1,
+                "company": "B Co"}]
+        st = fd.setups(evs, {"AAA": (cal, ex, dollar)})
+        self.assertEqual(st["AAA"]["group"], "thin (under $5M a day)")
+        self.assertEqual(st["AAA"]["asof"], str(cal[-6]))
+        self.assertAlmostEqual(st["AAA"]["sd2"], np.std(ex[len(cal) - 5 - 250:len(cal) - 5], ddof=1) * np.sqrt(2))
+        tests = {"U3a": "PASS", "groups": {"thin (under $5M a day)": {"n": 41, "median": -0.0676, "rose": 0.27,
+                                                                       "fell20": 0.27, "mean": -0.139}}}
+        line = fd.setup_line(st["AAA"], tests)
+        self.assertIn("trades $2.0M a day", line)
+        self.assertIn("median -6.8%, 27% rose, 27% fell 20%+ (U3a PASS)", line)
+        self.assertIn("no prices", fd.setup_line(st.get("BBB"), tests))
+        text = "\n".join(fd.calendar_lines(evs, "2026-12-01", 30, st, tests))
+        self.assertIn("2026-12-15 (in 14 days)  AAA", text)
+        self.assertIn("no range is quoted", text)
 
 
 class Forward(unittest.TestCase):
@@ -86,11 +115,13 @@ class Forward(unittest.TestCase):
         evs = [{"cik": "1", "t": "AAA", "date": "2026-12-07", "first": "2026-10-01"},
                {"cik": "1", "t": "AAA", "date": "2026-11-20", "first": "2026-09-01"},     # before the record
                {"cik": "2", "t": "BBB", "date": "2026-12-07", "first": "2026-10-01"}]     # no prices
-        rows = fd.forward(evs, {"AAA": (cal, ex)}, "2026-12-20")
+        rows = fd.forward(evs, {"AAA": (cal, ex, np.full(len(cal), 1e6))}, "2026-12-20")
         self.assertEqual([(r["t"], r["date"]) for r in rows], [("AAA", "2026-12-07")])
         self.assertAlmostEqual(rows[0]["move"], -0.2)
+        self.assertEqual(rows[0]["group"], "thin (under $5M a day)")
         text = "\n".join(fd.score_lines(rows))
         self.assertIn("1 decisions closed", text)
+        self.assertIn("thin (under $5M a day): 1", text)
         self.assertIn("says nothing yet", text)
         self.assertIn("No decision", fd.score_lines([])[0])
 
