@@ -274,6 +274,16 @@ def is_gated_customer(r: dict) -> bool:
     return is_customer(r) and r.get("gate_type") in ("day", "after")
 
 
+def is_fda(r: dict) -> bool:
+    """An FDA decision-date test: what stocks do around a decision date their company announced
+    (brain/research/fdatest.py)."""
+    return r.get("kind") == "fda"
+
+
+def is_gated_fda(r: dict) -> bool:
+    return is_fda(r) and r.get("gate_type") in ("decision", "after")
+
+
 def is_gated_forecast(r: dict) -> bool:
     """A forecast result with a declared gate (F1b, F1c); descriptive ones (F1a, F1d) are not."""
     return is_forecast(r) and (r.get("gate_type") == "ic" or (r.get("gate_type") is None and "p" in r))
@@ -281,7 +291,7 @@ def is_gated_forecast(r: dict) -> bool:
 
 def _bh_p(r: dict) -> float:
     if (is_forecast(r) or is_link(r) or is_event(r) or is_move(r) or is_shock(r) or is_range(r) or is_mosaic(r)
-            or is_tilt(r) or is_ripple(r) or is_earn(r) or is_promise(r) or is_customer(r)):
+            or is_tilt(r) or is_ripple(r) or is_earn(r) or is_promise(r) or is_customer(r) or is_fda(r)):
         p = r.get("p")
         return float(p) if isinstance(p, (int, float)) and math.isfinite(p) else 1.0  # no p counts as 1
     return r["test"]["perm_p"]
@@ -309,7 +319,8 @@ def _link_verdict(r: dict, q: float) -> str:
 
 def _move_verdict(r: dict, q: float) -> str:
     if not (is_gated_move(r) or is_gated_shock(r) or is_gated_range(r) or is_gated_mosaic(r) or is_gated_tilt(r)
-            or is_gated_ripple(r) or is_gated_earn(r) or is_gated_promise(r) or is_gated_customer(r)):
+            or is_gated_ripple(r) or is_gated_earn(r) or is_gated_promise(r) or is_gated_customer(r)
+            or is_gated_fda(r)):
         return "REPORT"
     if not (r.get("controls") or {}).get("pass"):
         return "FAIL (controls)"
@@ -329,7 +340,7 @@ def verdicts(path=None) -> list[dict]:
               if is_hypothesis(r) or is_gated_forecast(r) or is_gated_link(r) or is_gated_event(r)
               or is_gated_move(r) or is_gated_shock(r) or is_gated_range(r) or is_gated_mosaic(r)
               or is_gated_tilt(r) or is_gated_ripple(r) or is_gated_earn(r) or is_gated_promise(r)
-              or is_gated_customer(r)}
+              or is_gated_customer(r) or is_gated_fda(r)}
     q_of = dict(zip(tested, bh_adjust([_bh_p(r) for r in tested.values()])))
     rows = []
     for k, r in res.items():
@@ -343,7 +354,7 @@ def verdicts(path=None) -> list[dict]:
             rows.append({**r, "bh_q": q, "verdict": _link_verdict(r, q)})
             continue
         if (is_move(r) or is_shock(r) or is_range(r) or is_mosaic(r) or is_tilt(r) or is_ripple(r) or is_earn(r)
-                or is_promise(r) or is_customer(r)):
+                or is_promise(r) or is_customer(r) or is_fda(r)):
             rows.append({**r, "bh_q": q, "verdict": _move_verdict(r, q)})
             continue
         te = r["test"]
@@ -413,6 +424,7 @@ def report(ledger_path=None, results_path=None) -> str:
     ern = [r for r in every if is_earn(r)]
     prm = [r for r in every if is_promise(r)]
     cst = [r for r in every if is_customer(r)]
+    fda = [r for r in every if is_fda(r)]
     led = Path(ledger_path or config.LEDGER)
     try:
         led_name = led.resolve().relative_to(config.ROOT.resolve()).as_posix()
@@ -425,7 +437,7 @@ def report(ledger_path=None, results_path=None) -> str:
                           *_event_section(evts, ledger_path), *_move_section(mvs), *_shock_section(shk),
                           *_range_section(rng), *_mosaic_section(msc), *_tilt_section(tlt),
                           *_ripple_section(rip), *_earn_section(ern), *_promise_section(prm),
-                          *_customer_section(cst)]) + "\n"
+                          *_customer_section(cst), *_fda_section(fda)]) + "\n"
         Path(results_path or config.RESULTS).write_text(text)
         return text
     by_uni: dict[str, list[dict]] = {}
@@ -463,6 +475,8 @@ def report(ledger_path=None, results_path=None) -> str:
            if any(is_gated_promise(r) for r in prm) else "")
         + (" and every gated customer test (see Customers: who it sells to)"
            if any(is_gated_customer(r) for r in cst) else "")
+        + (" and every gated FDA decision-date test (see FDA decision dates)"
+           if any(is_gated_fda(r) for r in fda) else "")
         + ".",
         "",
         "| Hypothesis | Universe | Select | TEST net excess / mo | Annualised | Info ratio | Months won | Perm p | BH q | TRAIN net excess / mo | TRAIN p | TEST coverage | Verdict |",
@@ -553,6 +567,8 @@ def report(ledger_path=None, results_path=None) -> str:
         lines += ["", *_promise_section(prm)]
     if cst:
         lines += ["", *_customer_section(cst)]
+    if fda:
+        lines += ["", *_fda_section(fda)]
     text = "\n".join(lines) + "\n"
     Path(results_path or config.RESULTS).write_text(text)
     return text
@@ -1266,6 +1282,37 @@ def _promise_section(rows: list[dict]) -> list[str]:
               "over the seasons. Gated tests pass on a positive statistic with p < 0.05, their controls, and "
               "Benjamini–Hochberg q < 0.10 across every gated test in the ledger. G1a is about what a company "
               "delivers, not about its stock."),
+             "", "| Test | Question | Statistic | 90% interval | p | BH q | Controls | Verdict |",
+             "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for r in sorted(rows, key=lambda x: x["id"]):
+        m, c = r.get("metrics") or {}, r.get("controls") or {}
+        q = f"{r['bh_q']:.3f}" if isinstance(r.get("bh_q"), float) and math.isfinite(r["bh_q"]) else "–"
+        iv = m.get("interval90") or [float("nan"), float("nan")]
+        p = r.get("p")
+        ps = f"{p:.4f}" if isinstance(p, (int, float)) and math.isfinite(p) else "–"
+        lines.append(f"| {r['id']} | {m.get('question', '')} | {m.get('stat', float('nan')):+.4f} | "
+                     f"{iv[0]:+.4f}..{iv[1]:+.4f} | {ps} | {q} | "
+                     f"{'passed' if c.get('pass') else 'FAILED' if c else '–'} | **{r['verdict'].split(':')[0]}** |")
+    lines.append("")
+    for r in sorted(rows, key=lambda x: x["id"]):
+        if (w := (r.get("metrics") or {}).get("words")):
+            lines.append(f"- **{r['id']}**: {w} {r['verdict'].split(':')[0]}.")
+    return lines
+
+
+def _fda_section(rows: list[dict]) -> list[str]:
+    """The FDA decision-date tests (brain/research/fdatest.py, docs/FDADATES.md)."""
+    if not rows:
+        return []
+    lines = ["## FDA decision dates", "",
+             ("Declared before running (`brain/research/fdatest.py`, `docs/FDADATES.md`). An event is a decision date a "
+              "company announced in an 8-K before the window opened, for a company with a ticker today and prices in "
+              "the bank (companies bought or failed since are missing). Each event's move against SPY is set against the "
+              "same stock's own windows of the same length in the same year, away from its dates. TRAIN is decision "
+              "dates of 2011-2023, TEST 2024-01..2026-09. Per calendar month of the decision date the statistic is the "
+              "mean of the stock's own window less the event's (positive when stocks fell more than usual), averaged "
+              "over months, with a one-sided sign-flip p. Gated tests pass on a positive statistic with p < 0.05, a "
+              "placebo of shifted dates, and Benjamini–Hochberg q < 0.10 across every gated test in the ledger."),
              "", "| Test | Question | Statistic | 90% interval | p | BH q | Controls | Verdict |",
              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for r in sorted(rows, key=lambda x: x["id"]):

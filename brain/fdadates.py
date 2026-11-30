@@ -1,0 +1,278 @@
+"""FDA decision dates (docs/FDADATES.md): the day the FDA is due to rule on a drug, as the company itself announced
+it, read from its 8-Ks.
+
+    python -m brain fdadates read [--from 2011] [--to 2026]   # search the filings and read each one (resumes)
+    python -m brain fdadates build                            # the library of dated events, from what was read
+    python -m brain fdadates calendar [--days 90]             # decisions due, the soonest first
+    python -m brain fdadates show TICKER                      # a company's dates, as it announced them
+
+Asked for on 2026-11-30: "how can we pin point to a stock or series of stocks and in which way?" A decision date
+(the "PDUFA date") is the one kind of large move whose day is public weeks or months ahead. Companies name it in
+press releases furnished on Form 8-K. SEC's full-text search finds every 8-K document that says "PDUFA"; fixed
+rules then take a date only where the text ties an explicit calendar date to the words (``dates_in``):
+
+    "a PDUFA target action date of February 28, 2027"      "PDUFA goal date is March 16, 2027"
+    "has a November 27, 2026 PDUFA date"                   "by the March 16, 2027 PDUFA goal date"
+
+A quarter ("in the first half of 2027") is not a date and is left out. A date counts only when it lies after the
+filing and within MAX_AHEAD days of it: a release that looks back on a past decision is not a calendar entry.
+
+One event is a company and a date. It is known from the day after the first filing that names it (a filing's hour
+is not in the search, so the day it was filed is not counted). When a company later names a different date for the
+same review the old one simply stops being repeated; ``events`` keeps both, each with the last filing that named
+it, and ``current`` is the latest set a company has named.
+
+Nothing here is a forecast. A date says when to look; which way the FDA rules is not in it.
+"""
+from __future__ import annotations
+
+import json
+import re
+from collections import defaultdict
+from datetime import date, timedelta
+from html import unescape
+from pathlib import Path
+from urllib.parse import quote
+
+from brain import config, net
+from brain.timeutil import today
+
+SEARCH = ("https://efts.sec.gov/LATEST/search-index?q=%22PDUFA%22&forms=8-K&dateRange=custom"
+          "&startdt={start}&enddt={end}&from={frm}")
+DOC = "https://www.sec.gov/Archives/edgar/data/{cik}/{adsh}/{name}"
+PAGE = 100                 # hits a page of the search
+MAX_AHEAD = 550            # a decision date this far after its filing is a misread
+STALE = 200                # a date last named this many days ago is no longer repeated: dropped from ``current``
+READER = 1
+
+_MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+           "november", "december")
+_MON = (r"(January|February|March|April|May|June|July|August|September|October|November|December|"
+        r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\.?")
+_DATE = _MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})"
+_NAME = r"(?:Prescription Drug User Fee Act\s*\(?[“\"']?PDUFA[”\"']?\)?|\(?[“\"']?PDUFA[”\"']?\)?)"
+_KIND = r"(?:target\s+)?(?:action\s+|goal\s+)?(?:date|deadline)"
+# "PDUFA target action date of February 28, 2027", "PDUFA goal date is March 16, 2027", "PDUFA date: May 1, 2027"
+_AFTER = re.compile(_NAME + r"\s*" + _KIND + r"\s*(?:,|:|–|-)?\s*(?:of|is|for|on|to|set for|remains|was set as)?\s*"
+                    + _DATE, re.IGNORECASE)
+# "a February 28, 2027, Prescription Drug User Fee Act (“PDUFA”) goal date", "the March 16, 2027 PDUFA goal date"
+_BEFORE = re.compile(_DATE + r",?\s*" + _NAME + r"\s*" + _KIND, re.IGNORECASE)
+_TAG = re.compile(r"(?s)<[^>]+>")
+_JUNK = re.compile(r"(?is)<(script|style)\b.*?</\1>")
+_TICKER = re.compile(r"\(([A-Z][A-Z0-9.\-]{0,6})(?:,\s*[A-Z0-9.\-, ]+)?\)\s+\(CIK")
+
+
+def home() -> Path:
+    p = config.home() / "fdadates"
+    p.mkdir(parents=True, exist_ok=True)
+    return p
+
+
+# ---------- pure ----------
+def text_of(html: str) -> str:
+    return re.sub(r"\s+", " ", unescape(_TAG.sub(" ", _JUNK.sub(" ", html)))).replace("\xa0", " ")
+
+
+def _iso(mon: str, day: str, year: str) -> str | None:
+    m = next((i for i, name in enumerate(_MONTHS) if name.startswith(mon.lower()[:3])), None)
+    try:
+        return date(int(year), m + 1, int(day)).isoformat() if m is not None else None
+    except ValueError:
+        return None
+
+
+def dates_in(text: str, filed: str) -> list[dict]:
+    """Decision dates the text ties to "PDUFA": each explicit calendar date that lies after ``filed`` and within
+    MAX_AHEAD days, once, in order of first appearance, with the words around it."""
+    f0 = date.fromisoformat(filed)
+    out: dict[str, dict] = {}
+    for rx in (_AFTER, _BEFORE):
+        for m in rx.finditer(text):
+            g = m.groups()
+            d = _iso(*g[-3:]) if rx is _AFTER else _iso(*g[:3])
+            if not d or d in out:
+                continue
+            ahead = (date.fromisoformat(d) - f0).days
+            if 0 < ahead <= MAX_AHEAD:
+                out[d] = {"date": d, "at": m.start(),
+                          "words": text[max(0, m.start() - 220):m.end() + 60].strip()}
+    return sorted(out.values(), key=lambda x: x["at"])
+
+
+def ticker_of(display: str) -> str | None:
+    """The ticker in the search's company line: "Cogent Biosciences, Inc.  (COGT)  (CIK 0001622229)"."""
+    m = _TICKER.search(display or "")
+    return m.group(1) if m else None
+
+
+def events(mentions: list[dict]) -> list[dict]:
+    """One event a company and a date, from every mention read: when it was first named (known from the next
+    day), when it was last named, how often, and the words of the first mention."""
+    by: dict[tuple[str, str], dict] = {}
+    for m in sorted(mentions, key=lambda m: (m["filed"], m["id"])):
+        k = (m["cik"], m["date"])
+        e = by.get(k)
+        if e is None:
+            by[k] = {"cik": m["cik"], "t": m.get("t"), "company": m.get("company"), "date": m["date"],
+                     "first": m["filed"], "last": m["filed"], "n": 1, "words": m["words"], "url": m["url"]}
+        else:
+            e["last"], e["n"] = m["filed"], e["n"] + 1
+            e["t"] = m.get("t") or e["t"]
+    return sorted(by.values(), key=lambda e: (e["date"], e["cik"]))
+
+
+def current(evs: list[dict], asof: str, horizon: int | None = None) -> list[dict]:
+    """The decisions still ahead of ``asof`` that a company has named in a filing of the last STALE days, the
+    soonest first. A date the company stopped repeating (an extension gives a new one) is left out."""
+    a = date.fromisoformat(asof)
+    out = [e for e in evs if e["date"] >= asof and e["first"] < asof
+           and (a - date.fromisoformat(e["last"])).days <= STALE
+           and (horizon is None or (date.fromisoformat(e["date"]) - a).days <= horizon)]
+    return sorted(out, key=lambda e: (e["date"], e["t"] or ""))
+
+
+# ---------- reading ----------
+def _ua() -> str:
+    import os
+    ua = os.environ.get("SEC_USER_AGENT")
+    if not ua:
+        raise SystemExit("SEC EDGAR requires a User-Agent with contact details.\n"
+                         "  export SEC_USER_AGENT='Your Name your@email.com'")
+    return ua
+
+
+def search(start: str, end: str, fetch=net.fetch) -> list[dict]:
+    """Every 8-K document that says "PDUFA" filed in [start, end]: id, cik, company line, filing date, items."""
+    out, frm = [], 0
+    while True:
+        body = json.loads(fetch(SEARCH.format(start=start, end=end, frm=frm), user_agent=_ua(), ttl=6 * 3600).body)
+        hits = (body.get("hits") or {}).get("hits") or []
+        for h in hits:
+            s = h.get("_source") or {}
+            if ":" not in h.get("_id", "") or not s.get("ciks"):
+                continue
+            out.append({"id": h["_id"], "cik": str(int(s["ciks"][0])), "company": (s.get("display_names") or [""])[0],
+                        "filed": s.get("file_date"), "items": s.get("items") or [], "form": s.get("form")})
+        frm += PAGE
+        if len(hits) < PAGE or frm >= 10000:
+            return out
+
+
+def doc_url(hit: dict) -> str:
+    adsh, name = hit["id"].split(":", 1)
+    return DOC.format(cik=hit["cik"], adsh=adsh.replace("-", ""), name=quote(name))
+
+
+def mentions_path() -> Path:
+    return home() / "mentions.jsonl"
+
+
+def read_mentions(p: Path | None = None) -> list[dict]:
+    p = p or mentions_path()
+    if not p.exists():
+        return []
+    return [json.loads(x) for x in p.read_text().splitlines() if x.strip()]
+
+
+def collect(first_year: int, last_year: int, fetch=net.fetch, log=print, p: Path | None = None) -> dict:
+    """Search each year, read each document not read before, and append what it names. A document with no date is
+    remembered too (``date`` None), so a second run reads only what is new."""
+    p = p or mentions_path()
+    seen = {m["id"] for m in read_mentions(p)}
+    n_docs = n_dates = failed = 0
+    with p.open("a") as fh:
+        for y in range(first_year, last_year + 1):
+            for half in ((f"{y}-01-01", f"{y}-06-30"), (f"{y}-07-01", f"{y}-12-31")):
+                if half[0] > today():
+                    continue
+                for hit in search(*half, fetch=fetch):
+                    if hit["id"] in seen or not hit["filed"]:
+                        continue
+                    seen.add(hit["id"])
+                    url = doc_url(hit)
+                    try:
+                        text = text_of(fetch(url, user_agent=_ua(), ttl=365 * 86400).body.decode("utf-8", "replace"))
+                    except Exception:  # noqa: BLE001 - one unreadable document must not stop the year
+                        failed += 1
+                        continue
+                    got = dates_in(text, hit["filed"])
+                    base = {"id": hit["id"], "cik": hit["cik"], "t": ticker_of(hit["company"]),
+                            "company": hit["company"].split("  (")[0].strip(), "filed": hit["filed"],
+                            "items": hit["items"], "url": url, "reader": READER}
+                    for g in got or [{"date": None, "words": None}]:
+                        fh.write(json.dumps({**base, "date": g["date"], "words": g["words"]}, sort_keys=True) + "\n")
+                    n_docs += 1
+                    n_dates += len(got)
+            if log:
+                log(f"  {y}: {n_docs} documents read so far, {n_dates} dates named, {failed} not read")
+    return {"documents": n_docs, "dates": n_dates, "failed": failed}
+
+
+def library_path() -> Path:
+    return home() / "events.json"
+
+
+def build(p: Path | None = None) -> list[dict]:
+    evs = events([m for m in read_mentions() if m.get("date")])
+    (p or library_path()).write_text(json.dumps(evs, sort_keys=True))
+    return evs
+
+
+def load(p: Path | None = None) -> list[dict]:
+    p = p or library_path()
+    return json.loads(p.read_text()) if p.exists() else []
+
+
+# ---------- the command ----------
+def calendar_lines(evs: list[dict], asof: str, days: int = 90) -> list[str]:
+    cur = current(evs, asof, days)
+    if not cur:
+        return [f"No decision date in the next {days} days is on file (python -m brain fdadates read, then build)."]
+    L = [f"FDA decisions due in the next {days} days, as each company announced them in an 8-K ({len(cur)}):"]
+    for e in cur:
+        left = (date.fromisoformat(e["date"]) - date.fromisoformat(asof)).days
+        L.append(f"  {e['date']} (in {left} days)  {e['t'] or '?':<6} {e['company'] or ''}: first named {e['first']}, "
+                 f"last {e['last']}, in {e['n']} filing{'s' if e['n'] != 1 else ''}")
+    L.append("A date says when to look. The FDA can rule earlier or move the date, and which way it rules is not in "
+             "the calendar: untested, not a forecast (docs/FDADATES.md).")
+    return L
+
+
+def show_lines(evs: list[dict], ticker: str) -> list[str]:
+    mine = [e for e in evs if (e["t"] or "").upper() == ticker.upper()]
+    if not mine:
+        return [f"{ticker}: no decision date read from its 8-Ks"]
+    L = [f"{ticker}: FDA decision dates it named in its 8-Ks"]
+    for e in sorted(mine, key=lambda e: e["first"]):
+        L.append(f"  {e['date']}: first named {e['first']}, last {e['last']} ({e['n']} filings)  {e['url']}")
+        L.append(f"      \"...{(e['words'] or '')[-260:]}\"")
+    return L
+
+
+def _cmd(a) -> int:
+    if a.action == "read":
+        res = collect(a.first, a.last or int(today()[:4]))
+        print(f"read {res['documents']} documents: {res['dates']} dates named, {res['failed']} not read ({mentions_path()})")
+        return 0
+    if a.action == "build":
+        evs = build()
+        print(f"{len(evs)} dated events of {len({e['cik'] for e in evs})} companies written to {library_path()}")
+        return 0
+    evs = load()
+    if a.action == "calendar":
+        print("\n".join(calendar_lines(evs, today(), a.days)))
+    else:
+        for t in a.tickers:
+            print("\n".join(show_lines(evs, t)))
+    return 0
+
+
+def add_cli(sub) -> None:
+    p = sub.add_parser("fdadates", help="FDA decision dates as companies announced them in their 8-Ks: a calendar of "
+                                        "large moves whose day is known ahead")
+    p.add_argument("action", choices=["read", "build", "calendar", "show"])
+    p.add_argument("tickers", nargs="*")
+    p.add_argument("--from", dest="first", type=int, default=2011)
+    p.add_argument("--to", dest="last", type=int, default=None)
+    p.add_argument("--days", type=int, default=90)
+    p.set_defaults(fn=_cmd)
