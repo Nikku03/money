@@ -1,0 +1,300 @@
+{
+ "asof": "2026-11-27",
+ "at": "2026-11-30T13:31:46Z",
+ "calls": [],
+ "case_sha": "3d86011aca9aa586",
+ "check": "2026-11-30T1331Z",
+ "claims_noted": 4,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield -0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:gold": {
+   "text": "gold +0.9% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +1.5% since the close (its usual day: 3.7%)"
+  },
+  "f:LIND:1": {
+   "text": "LIND 8-K 1.01, 7.01 at 2026-11-30T12:23Z: November 30, 2026 -- Exhibit 99.1 November 30, 2026 Lindblad Expeditions Announces Agreement to be Acquired by Advance Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK \u2013 November 30, 2026 Lindblad Expeditions Holdings, Inc. (\u201cLindblad\u201d or the \u201cCompany\u201d) (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today anno",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_ex99-1.htm"
+  },
+  "f:SR:1": {
+   "text": "SR 8-K 8.01 at 2026-11-30T11:52Z: UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION -- Exhibit 99.1 UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION On July 27, 2025, Spire Inc. (\u201cSpire\u201d or the \u201cCompany\u201d), a Missouri corporation, entered into an Asset Purchase Agreement (the \u201cPurchase Agreement\u201d) with Piedmont Natural Gas Company, Inc. (\u201cPiedmont\u201d), a North Carolina corporation and wholly owned subsidiary of Duke Energy Corporation, pursuant to which Spire agreed to acquir",
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/sr-ex99_1.htm"
+  },
+  "f:ZBIO:1": {
+   "text": "ZBIO 8-K 7.01 at 2026-11-30T12:09Z: Zenas BioPharma Announces Topline Results from Phase 2 SunStone -- Exhibit 99.1 Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus November 30, 2026 WALTHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Zenas BioPharma, Inc. (\u201cZenas,\u201d \u201cZenas BioPharma\u201d or the \u201cCompany\u201d) (Nasdaq: ZBIO), a clinical-stage global biopharmaceutical company committed to being a leader in the development and commercializati",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.5%, Nasdaq 100 (QQQ) +0.8%, Russell 2000 (IWM) +0.4%, S&P 500 futures +0.5%, VIX -1.2% (before the open)"
+  },
+  "m:CADL": {
+   "text": "CADL (Candel Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) -43.5% since the close (before the open), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:KNTK": {
+   "text": "KNTK (Kinetik Holdings Inc.; Natural Gas Transmission) -7.1% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:LIND": {
+   "text": "LIND (LINDBLAD EXPEDITIONS HOLDINGS, INC.; Transportation Services) +24.1% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:SMMT": {
+   "text": "SMMT (Summit Therapeutics Inc.; Pharmaceutical Preparations) +71.7% since the close (before the open), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:SR": {
+   "text": "SR (SPIRE INC; Natural Gas Distribution) -4.2% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:ZBIO": {
+   "text": "ZBIO (Zenas BioPharma, Inc.; Pharmaceutical Preparations) -16.0% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "n:SMMT": {
+   "text": "SMMT accounts: market value $8.5 bn; cash and equivalents $150.8 m (2026-09-30; investments not counted); net income $-832.7 m over the four quarters to 2026-09-30; that cash alone covers about 0.7 quarters of such losses"
+  },
+  "p:KNTK~TRGP": {
+   "text": "KNTK and TRGP: market-adjusted daily returns correlated 0.68 over the last 250 sessions; TRGP +1.6% since the close"
+  },
+  "s1": {
+   "text": "2026-11-30T12:00Z finance.yahoo.com: Candel Therapeutics Provides Regulatory Update on Aglatimagene Besadenovec for Localized Prostate Cancer -- NEEDHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Candel Therapeutics, Inc. (Candel or the Company) (Nasdaq: CADL), a clinical-stage biopharmaceutical company focused on developing multimodal immunotherapies to improve outcomes for patients with cancer, today provided an update on its ongoing discussions with the U.S. Food and Drug Administration (FDA) ",
+   "url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-provides-regulatory-aglatimagene-120000003.html?.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-11-30T11:45Z finance.yahoo.com: Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes -- Spire Inc. (NYSE: SR) (\"Spire\" or the \"Company\") today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \"Notes\") in a private offering (the \"Offering\") to persons reasonably believed to be qualified institutional buyers pursuant to Rule 144A under the Securities Act o",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-inc-announces-proposed-offering-114500965.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-11-30T12:00Z finance.yahoo.com: Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months -- MIAMI, November 30, 2026--Summit Therapeutics Inc. (NASDAQ: SMMT) today announced positive topline results for ivonescimab, an investigational novel PD-1 x VEGF bispecific antibody, from the squamous cohort of",
+   "url": "https://finance.yahoo.com/healthcare/articles/ivonescimab-plus-chemo-demonstrates-statistically-120000801.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-11-30T12:33Z www.wsj.com: Cond\u00e9 Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad -- Advance, which houses the Newhouse family\u2019s media empire, has been investing in live experiences for years.",
+   "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-11-30T12:00Z finance.yahoo.com: Lindblad Expeditions Announces Agreement to be Acquired by Advance -- Lindblad Expeditions Holdings, Inc. (\"Lindblad\" or the \"Company\") (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today announced that it has entered into a definitive agreement to be acquired by Advance, a private, family-held business that owns and invests in a broad range of companies acro",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-announces-agreement-acquired-120000115.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-11-30T12:00Z finance.yahoo.com: Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus -- WALTHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Zenas BioPharma, Inc. (\u201cZenas,\u201d \u201cZenas BioPharma\u201d or the \u201cCompany\u201d) (Nasdaq: ZBIO), a clinical-stage global biopharmaceutical company committed to being a leader in the development and commercialization of transformative therapies for patients living with autoimmune diseases, today announced t",
+   "url": "https://finance.yahoo.com/healthcare/articles/zenas-biopharma-announces-topline-results-120000351.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-11-30T12:46Z stocktwits.com: Targa Strikes $13.3B Deal For Kinetik \u2014 Here's What Shareholders Get -- The acquisition would add around 4,000 miles of natural gas gathering pipelines and 2.8 Bcf/d of processing capacity in the Permian Delaware Basin.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/targa-strikes-13-3-b-deal-for-kinetik-here-s-what-shareholders-get/cNR4WJ1R9Fr?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-11-30T11:42Z finance.yahoo.com: Targa Resources to buy Kinetik in $13.3B deal -- Investing.com -- Targa Resources Corp. agreed Monday to acquire Kinetik Holdings Inc. in a cash-and-stock deal valued at roughly $13.3 billion, including about $4.1 billion of net debt.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-buy-kinetik-13-114229322.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-11-30T11:00Z finance.yahoo.com: Targa Resources Corp. to Acquire Kinetik Holdings Inc. in an Immediately Accretive Transaction -- Complementary, fee-based gathering and processing assets to connect into Targa's integrated wellhead-to-water system; transaction is expected to be immediately accretive and increases Targa's free cash flow outlook Highlights Targa to acquire Kinetik in immediately accretive cash and stock transaction valued at ~$13.3 billionNatural extension of Targa's Permian D",
+   "url": "https://finance.yahoo.com/energy/articles/targa-resources-corp-acquire-kinetik-110000458.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-11-28T0418Z), theme 'The rebound holds to the close; Nvidia sits it out': The broad rise of the morning held: the Nasdaq 100 fund ended almost exactly at Monday's close and the S&P 500 fund above it (StockTitan, k). Chips led to the end: SanDisk +15.96%, Micron +7.60% (to $646.95), AMD +4.56%, Broadcom +3.82%. Nvidia closed +0.80% at $150.49 (StockTitan; Yahoo closes)."
+  },
+  "t3": {
+   "text": "the last note (2026-11-28T0418Z), theme 'A buyer for Kinetik is reported': Kinetik closed +9.25% at $59.76 and Targa -1.74% at $280.55 (Yahoo closes; t3). GuruFocus tied the session's rise to the reported interest from Targa (the GuruFocus page). No filing from either company and no new report."
+  },
+  "x:LIND": {
+   "text": "LIND: the market carried +0.8% (beta 1.78); 10-year yield carried +0.0% (-15.90% per point, t -4.0); its industry (Transportation services (broad), 12 stocks) moved +0.1%; left over after the market and its drivers +23.3%"
+  },
+  "z:SMMT": {
+   "text": "SMMT mosaic: at the close of 2026-11-27, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.8% (the usual stock: 0.3%; raised most by 60% below its 52-week high, about $90.0 m traded a day); a sale of new shares 4.6% (the usual stock: 0.9%; raised most by 4 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction ("
+  },
+  "z:ZBIO": {
+   "text": "ZBIO mosaic: at the close of 2026-11-27, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.3% (the usual stock: 0.3%); a sale of new shares 13.3% (the usual stock: 0.9%; raised most by 3 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Before Monday's open the market is a little higher: the S&P 500 fund +0.5%, the Nasdaq 100 fund +0.8%, small caps +0.4%, futures +0.5%, the VIX down 1% (k). It is the last trading day of November, and the month is still down: the S&P 500 fund was about 3.3% below its October 30 close and the Nasdaq 100 fund 13.8% below its October 6 record at 7:00 a.m. ET (StockTitan). Memory and storage makers lead among large companies: Seagate +7.2%, SanDisk +6.4%, the US shares of SK hynix +5.9%, after CNBC reported a rally in Asian tech stocks; Nvidia is lower again (StockTitan). Oil is +1.5%, gold +0.9%, the 10-year yield flat (d:oil, d:gold, d:10-year yield). The morning's large moves are company news, not the market: five stocks are outside their 9-in-10 range and twelve outside their 2-in-3 range, each on its own. Outside the scan: Tesla +2.0% and SpaceX -1.9% after CNBC, citing The Wall Street Journal, reported the two are nearing an all-stock merger that neither has announced; Sol-Gel +95.74% on a late-stage skin cancer trial; Microchip +3.38% on a plan to spin off its data center chip unit and a raised sales forecast (StockTitan).",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:10-year yield",
+   "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-11-30T1331Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-11-30T12:19:55Z",
+    "says": "At 7:00 a.m. ET against Friday's close: QQQ +0.63%; Seagate +7.21%, SanDisk +6.4%, SK hynix's US shares +5.9%, Western Digital and Micron higher, AMD and Broadcom higher, Nvidia lower; CNBC reported Asian tech stocks rallied with SK hynix and Samsung jumping in Seoul. SPY about 3.3% and QQQ about 5.1% below their October 30 closes; QQQ 13.8% below its October 6 record close. Tesla +2.0%, SpaceX -1.9%: CNBC, citing The Wall Street Journal, reported the two are nearing an all-stock merger; neither had announced one. Sol-Gel +95.74% after saying its skin cancer gel met the main goal of a late-stage trial (it was already +54% at 6:31 a.m. ET, before the release). Microchip +3.38%: it plans to spin off its data center chip unit and raised its December-quarter sales forecast to the upper half of its range. DBV Technologies -24.66%: the FDA accepted its peanut patch application with a decision date of September 29, 2027.",
+    "tier": "reported",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-30T12:46:16Z",
+    "says": "Targa agreed on Monday to buy Kinetik for about $13.3 billion including about $4.1 billion of net debt. Each Kinetik share or unit gets $26.25 in cash and 0.1042 Targa shares, worth $56 at Targa's Nov 25 close; Targa expects to issue about 17.3 million shares; closing is expected in the first quarter of 2027, subject to a vote of Kinetik's shareholders. Kinetik was 6.7% lower premarket and Targa a little lower when it was written.",
+    "ticker": "KNTK",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/targa-strikes-13-3-b-deal-for-kinetik-here-s-what-shareholders-get/cNR4WJ1R9Fr"
+   },
+   {
+    "direction": "up",
+    "published": "2026-11-30T12:00:00Z",
+    "says": "Summit Therapeutics: in the squamous group (603 patients) of its global Phase 3 HARMONi-3 trial in first-line lung cancer, ivonescimab with chemotherapy beat pembrolizumab with chemotherapy on progression-free survival: a hazard ratio of 0.70 and a median 4.0 months longer, with a favorable trend in overall survival at an interim look and no new safety signals. Summit will talk to regulators about next steps. The non-squamous group (about 1,000 patients) is analysed separately.",
+    "ticker": "SMMT",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/ivonescimab-plus-chemo-demonstrates-statistically-120000801.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-11-30T12:00:00Z",
+    "says": "Candel Therapeutics: FDA minutes of a recent meeting, received on Nov 23, say the agency believes Candel's planned application for its prostate cancer therapy aglatimagene is insufficient to support filing, because biopsies not collected in the pivotal trial may have hidden events and so undermine its main result. Candel disagrees, says it was surprised, and still intends to complete the application in mid-2027.",
+    "ticker": "CADL",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-provides-regulatory-aglatimagene-120000003.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-11-30T12:00:00Z",
+    "says": "Zenas BioPharma: its Phase 2 SunStone trial of obexelimab in lupus did not meet its primary endpoint at week 24; results leaned toward the drug on a secondary measure and in a biomarker subgroup of about half the patients; it was generally well tolerated. Further analysis will inform any future development in lupus.",
+    "ticker": "ZBIO",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/zenas-biopharma-announces-topline-results-120000351.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "At +24.1% against a 26% premium the stock sits a little under the offer: the market expects the deal to close. On Friday's scan Lindblad was 1,041st of 2,452 by the chance of a 20%+ day (the recorded scan of 2026-11-27): a takeover is the kind of jump the list does not see.",
+    "cause": "Lindblad agreed to be bought by Advance for $41.00 a share in cash, a 26% premium, about $2.7 bn (f:LIND:1, s3, s4). The stock is +24.1%, outside its 9-in-10 range (m:LIND).",
+    "evidence": [
+     "f:LIND:1",
+     "s3",
+     "s4",
+     "m:LIND",
+     "x:LIND"
+    ],
+    "kind": "reported",
+    "t": "LIND"
+   },
+   {
+    "beneath": "Notes that can turn into shares add to the share count later, and the buyers of such notes often sell the stock against them; a fall of this size on the day is usual. That is the mechanism as inference; the price itself rests on a single trade so far.",
+    "cause": "Spire said it intends to sell $450 million of convertible notes (s10, f:SR:1); the stock is -4.2% on one pre-market price (m:SR).",
+    "evidence": [
+     "s10",
+     "f:SR:1",
+     "m:SR"
+    ],
+    "kind": "reported",
+    "t": "SR"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The price is 2.4% above Kinetik's $54.70 close of Wednesday, before the first report: almost no premium. Friday's +9% was a bet on a higher price, and the bet lost. My reading in Friday's notes was wrong: I inferred from the two stocks' moves that the market expected Targa to pay up and that two owners holding about two thirds of Kinetik could refuse a low price. They accepted a price near where the stock already stood. What the earlier note had right was the other half: the stock already held two sale reports and a 62% rise this year, so little was left to pay for. The lesson I take, as inference: the jump on a rumour measures the crowd's guess, not the deal.",
+    "cause": "Targa agreed to buy Kinetik for $26.25 in cash and 0.1042 Targa shares a share, about $13.3 bn with debt, to close in the first quarter of 2027 (s6, s9). Kinetik is -7.1% before the open and Targa +1.6% (m:KNTK, p:KNTK~TRGP).",
+    "evidence": [
+     "t3",
+     "s6",
+     "s7",
+     "s9",
+     "m:KNTK",
+     "p:KNTK~TRGP",
+     "https://stocktwits.com/news-articles/markets/equity/targa-strikes-13-3-b-deal-for-kinetik-here-s-what-shareholders-get/cNR4WJ1R9Fr"
+    ],
+    "kind": "reported",
+    "mechanism": "The package was worth $56.00 at Targa's close of Nov 25 (s6) and $55.48 at Targa's Friday close of $280.55. Kinetik closed Friday at $59.76, so it falls to the deal's value; Targa rises because it paid less than the market had feared (t3).",
+    "members": [
+     "KNTK",
+     "TRGP"
+    ],
+    "name": "Targa's deal for Kinetik is signed, below Friday's price",
+    "read_through": [],
+    "watch": "The merger agreement in an 8-K; the vote of Kinetik's shareholders; any rival bid (none is reported). Kinetik should now trade near $26.25 plus 0.1042 Targa shares."
+   },
+   {
+    "beneath": "For the question of seeing such moves coming: on Friday's scan all three sat in about the top tenth of 2,452 stocks by the chance of a 20%+ day (Candel 121st, Summit 228th, Zenas 256th; the recorded scan of 2026-11-27). So the list knew where to look, and could not say which way: one jump and two falls. Two notes on money, each a chance of a filing and not a direction. Before today the mosaic put a sale of new shares in the next 20 sessions at 13.3% for Zenas and 4.6% for Summit against 0.9% for the usual stock (z:ZBIO, z:SMMT); a company whose stock has just risen 70% often sells shares, and that is my inference, not a report. The case file's line that Summit's cash covers 0.7 quarters leaves out its investments, as it did for Vera last week (n:SMMT). Candel's notice came a week after it received the minutes on Nov 23 (s1).",
+    "cause": "Summit +71.7%: its drug beat the standard one in a large late-stage lung cancer trial (s2). Candel -43.5%: the FDA's minutes say its planned application is not sufficient to file (s1). Zenas -16.0%: its mid-stage lupus trial missed its main goal (s5, f:ZBIO:1). Each move is the company's own and rests on real trading (m:SMMT, m:CADL, m:ZBIO).",
+    "evidence": [
+     "s1",
+     "s2",
+     "s5",
+     "f:ZBIO:1",
+     "m:SMMT",
+     "m:CADL",
+     "m:ZBIO",
+     "z:ZBIO",
+     "z:SMMT",
+     "n:SMMT",
+     "https://finance.yahoo.com/healthcare/articles/ivonescimab-plus-chemo-demonstrates-statistically-120000801.html",
+     "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-provides-regulatory-aglatimagene-120000003.html",
+     "https://finance.yahoo.com/healthcare/articles/zenas-biopharma-announces-topline-results-120000351.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Nothing ties the three but the calendar: each is a yes or a no on one drug. Summit's result is against the drug that leads the market, not against a placebo, which is why the move is so large: a 30% lower risk of the disease worsening or death and four more months before it worsens (s2). Candel's problem is with how its trial was run, missing biopsies, which more data cannot easily mend (s1). Zenas keeps its other programmes (s5).",
+    "members": [
+     "SMMT",
+     "CADL",
+     "ZBIO"
+    ],
+    "name": "Three drug companies, three verdicts",
+    "read_through": [],
+    "watch": "The regular session: whether each move holds on full volume. A sale of new shares by Summit or Zenas. Summit's talks with regulators and the non-squamous group's result."
+   },
+   {
+    "beneath": "Nothing new is reported on Nvidia's two open matters, the watch on its credit rating and the chips reported installed in Shanghai (t1). My inference is unchanged: the market prices those as Nvidia's own and not as weaker demand, since the companies that sell memory into the same machines keep rising. The index is still in a correction, 13.8% below its record, on the last day of a down month (StockTitan).",
+    "cause": "Memory and storage makers rose most among large companies before the open (Seagate +7.2%, SanDisk +6.4%, Micron higher) after a rally in Asian tech stocks, while Nvidia was lower (StockTitan). Microchip rose 3.38% on a spin-off plan and a raised sales forecast (StockTitan).",
+    "evidence": [
+     "t1",
+     "k",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    ],
+    "kind": "reported",
+    "mechanism": "The same split as on Friday (t1): the wider chip trade rises and Nvidia does not.",
+    "members": [
+     "NVDA",
+     "MU",
+     "MCHP"
+    ],
+    "name": "Memory leads the chips again; Nvidia lags again",
+    "read_through": [],
+    "watch": "The close: Nvidia against $150.49 (Friday) and $165.05 (last Monday); the Nasdaq 100 fund against $650.99."
+   }
+  ],
+  "threads": [
+   "The regular session: do Summit (+72%), Candel (-44%), Zenas (-16%) and Lindblad (+24%) hold; does Universal Logistics' -26% vanish at the open?",
+   "Kinetik and Targa: the merger agreement in an 8-K; the vote; closing in the first quarter of 2027.",
+   "Nvidia: the chips reported installed in Shanghai; S&P Global Ratings' watch on its credit rating; against $150.49 and $165.05.",
+   "Tesla and SpaceX: a merger reported by The Wall Street Journal, not announced.",
+   "Gold +3.75% on Friday with no report found for the cause; +0.9% this morning.",
+   "Against the analysts: Rubrik reports today after the close; Box, Okta, NetApp, Marvell, nCino, Credo, Asana on Tuesday; readout Dec 4.",
+   "A sale of new shares by Summit, Zenas or Vera after their moves.",
+   "Vertex: what the FDA asked for; decision due by Feb 28, 2027.",
+   "The job openings survey, Tuesday Dec 1 at 10 a.m. ET.",
+   "Tariff proposals: comments due Jan 5, 2027, hearings from Jan 25."
+  ],
+  "unexplained": [
+   {
+    "t": "ULH",
+    "tried": "-26.4% before the open, outside its 9-in-10 range, on a single price; no filing, no story in its feed, and a search found no report (m:ULH). Its partners are flat (p:ULH~ODFL). Most likely a stray print; the open will tell."
+   },
+   {
+    "t": "MIRM",
+    "tried": "+9.6% on a single pre-market price; no filing and no story (m:MIRM)."
+   },
+   {
+    "t": "KBDC",
+    "tried": "-4.1% on a single pre-market price; no filing and no story (m:KBDC)."
+   },
+   {
+    "t": "DRH",
+    "tried": "+3.8% on a single pre-market price; no filing and no story (m:DRH)."
+   },
+   {
+    "t": "SLM",
+    "tried": "Unchanged: -9.8% on one price from Friday afternoon; nothing has traded since (m:SLM)."
+   },
+   {
+    "t": "MTD",
+    "tried": "Unchanged: -5.0% on prices from Friday afternoon; nothing has traded since (m:MTD)."
+   }
+  ]
+ },
+ "recorded_at": "2026-11-30T13:40:12Z"
+}

@@ -1,0 +1,757 @@
+{
+ "check": "2026-11-30T1331Z",
+ "asof": "2026-11-27",
+ "built_at": "2026-11-30T13:38:19Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 39,
+ "focus": [
+  {
+   "t": "LIND",
+   "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+   "move": 0.2409971535243367,
+   "z": 7.8283558641080075,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5849202436462242,
+   "parts": {
+    "surprise": 0.818,
+    "unexplained": 0.965,
+    "news": 1.0,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "2 stories name it"
+   ],
+   "attention": 0.17957076903628533,
+   "bars": 9,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01",
+     "at": "2026-11-30T12:23:10Z",
+     "title": "November 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_ex99-1.htm",
+     "key": [
+      "Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash.",
+      "The purchase price represents a 26% premium to Lindblad\u2019s share price at market close on November 27, 2026.",
+      "This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy.",
+      "We are delighted to partner with Advance, whose long-term vision and values align closely with our own,\u201d said Natalya Leahy, Chief Executive Officer of Lindblad. \u201cI am proud of and grateful to our team, whose hard work, focus, and dedication to our mission have built the strong business we have today.",
+      "Transaction Details The transaction was unanimously approved by Lindblad\u2019s Board of Directors, is expected to close in Spring 2027 and is subject to customary closing conditions, including receipt of required regulatory approvals and approval by Lindblad shareholders.",
+      "Together, they beneficially own approximately 19% of Lindblad's outstanding common stock."
+     ],
+     "text": "EX-99.1 4 tm2630824d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 November 30, 2026 Lindblad Expeditions Announces Agreement to be Acquired by Advance Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK \u2013 November 30, 2026 Lindblad Expeditions Holdings, Inc. (\u201cLindblad\u201d or the \u201cCompany\u201d) (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today announced that it has entered into a definitive agreement to be acquired by Advance, a private, family-held business that owns and invests in a broad range of companies across media, entertainment, live experiences, communications, technology and education, in an all-cash transaction that values Lindblad at an enterprise value of approximately $3.2 billion. Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash. The purchase price represents a 26% premium to Lindblad\u2019s share price at market close on November 27, 2026. This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy. Together, Advance and Lindblad intend to continue delivering extraordinary experiences for guests around the world. Lindblad today operates eight brands \u2013 National Geographic-Lindblad Expeditions, Natural Habitat Adventures, Off the Beaten Path, DuVine Cycling + Adventure Co., Classic Journeys, Wineland-Thomson Adventures, White Desert and Echo Charlie \u2013 that welcome approximately 60,000 guests each year on expeditions by air, land and sea. Through its experiential travel platform, Lindblad enables guests to connect more deeply with some of the world's most remarkable places through authentic, immersive experiences. Lindblad was founded on the simple belief that experiencing extraordinary places can inspire a lifelong commitment to protecting them. Lindblad will continue to collaborate with the organizations that support our mission and business, including global nonprofit National Geographic and other partnerships. \u201cIt has been a privilege over the past eleven years to help transform Lindblad into one of the world\u2019s great travel companies. Our team\u2019s relentless focus on making every aspect of the guest experience exceptional and creating a portfolio of journeys that travelers around the world seek out has built a truly extraordinary business. The significant premium achieved in this transaction reflects the strength of what we have built, and our Board unanimously believes it delivers compelling and certain value to our shareholders,\u201d said Mark Ein, Co-Chairman of the Board and Lead Independent Director of Lindblad. \u201cOur Board and leadership team have successfully executed a strategy to build a strong, diversified company, and today\u2019s milestone is a testament to that achievement. We look forward to partnering with Advance to build on this success, expand our unparalleled portfolio of experiences around the globe, and introduce even more travelers to the extraordinary world of Lindblad Expeditions.\u201d This transaction is the latest example of Advance\u2019s continued investment in a wide range of live experiences including Stage Entertainment, The IRONMAN Group and PADI, the Professional Association of Diving Instructors. Advance values the strength of Lindblad\u2019s brands, the teams that support them, and the loyalty of their guests and looks forward to partnering with the Company through its next phase of growth. \u201cAt Advance, we look to partner with exceptional businesses and outstanding management teams over the long-term to foster growth and innovation,\u201d said Steve Newhouse, Co-President at Advance. \u201cLindblad embodies what we look for in a business. We are impressed by the strength of its brands, its commitment to travelers and the natural world, the results its team has delivered, and the opportunities ahead. We look forward to working together to build on the Company\u2019s momentum and supporting the Lindblad team in its next chapter of growth.\u201d November 30, 2026 \u201cToday marks an important milestone for Lindblad. We are delighted to partner with Advance, whose long-term vision and values align closely with our own,\u201d said Natalya Leahy, Chief Executive Officer of Lindblad. \u201cI am proud of and grateful to our team, whose hard work, focus, and dedication to our mission have built the strong business we have today. For nearly six decades, we have taken travelers to some of the most remarkable places in the world. With Advance as our partner, we will continue to deliver extraordinary guest experiences and create new opportunities for growth.\u201d \u201cOur partnerships have always been crucial to our success, and even more so, the people behind those partnerships. Through our extensive conversations with the Newhouses, it is clear they understand our mission and what drives us. I believe Advance will provide an exceptional and secure home for Lindblad and the people who have made us what we are today,\u201d said Sven-Olof Lindblad, Founder and Co-Chairman of Lindblad. Transaction Details The transaction was unanimously approved by Lindblad\u2019s Board of Directors, is expected to close in Spring 2027 and is subject to customary closing conditions, including receipt of required regulatory approvals and approval by Lindblad shareholders. The transaction is not subject to any financing contingency. In connection with the transaction, Sven-Olof Lindblad, Founder and Co-Chairman of Lindblad and one of its largest shareholders, and Mark Ein, Co-Chairman of the Board and Lead Independent Director, have entered into agreements to vote their shares in favor of the transaction and \u201croll over\u201d a portion of their respective shares in connection with this transaction. Together, they beneficially own approximately 19% of Lindblad's outstanding common stock. Upon completion of the transaction, Lindblad will become a privately held company, and its com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-announces-agreement-acquired-120000115.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T12:00:00Z",
+     "key": [
+      "Lindblad Expeditions Logo Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash.",
+      "The purchase price represents a 26% premium to Lindblad's share price at market close on November 27, 2026.",
+      "This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy.",
+      "Together, Advance and Lindblad intend to continue delivering extraordinary experiences for guests around the world.",
+      "Lindblad today operates eight brands \u2013 National Geographic-Lindblad Expeditions, Natural Habitat Adventures, Off the Beaten Path, DuVine Cycling + Adventure Co., Classic Journeys, Wineland-Thomson Adventures, White Desert and Echo Charlie \u2013 that welcome approximately 60,000 guests each year on expeditions by air, land and sea.",
+      "Through its experiential travel platform, Lindblad enables guests to connect more deeply with some of the world's most remarkable places through authentic, immersive experiences."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,340.75 +32.50 +0.44% Dow Futures 50,941.00 +120.00 +0.24% Nasdaq Futures 26,994.75 +229.75 +0.86% Russell 2000 Futures 2,762.70 +8.30 +0.30% 10-Yr Bond 4.9360 0.0000 0.00% VIX 23.64 -0.17 -0.71% Gold 3,671.70 +3.20 +0.09% Bitcoin USD 59,422.16 -196.51 -0.33% Crude Oil Jan 27 84.17 +1.09 +1.31% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Lindblad Expeditions Announces Agreement to be Acquired by Advance PR Newswire Mon, November 30, 2026 at 4:00 AM PST 12 min read LIND +2.30% Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Lindblad Expeditions Holdings, Inc. (\"Lindblad\" or the \"Company\") (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today announced that it has entered into a definitive agreement to be acquired by Advance, a private, family-held business that owns and invests in a broad range of companies across media, entertainment, live experiences, communications, technology and education, in an all-cash transaction that values Lindblad at an enterprise value of approximately $3.2 billion. Lindblad Expeditions Logo Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash. The purchase price represents a 26% premium to Lindblad's share price at market close on November 27, 2026. This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy. Together, Advance and Lindblad intend to continue delivering extraordinary experiences for guests around the world. Lindblad today operates eight brands \u2013 National Geographic-Lindblad Expeditions, Natural Habitat Adventures, Off the Beaten Path, DuVine Cycling + Adventure Co., Classic Journeys, Wineland-Thomson Adventures, White Desert and Echo Charlie \u2013 that welcome approximately 60,000 guests each year on expeditions by air, land and sea. Through its experiential travel platform, Lindblad enables guests to connect more deeply with some of the world's most remarkable places through authentic, immersive experiences. Lindblad was founded on the simple belief that experiencing extraordinary places can inspire a lifelong commitment to protecting them. Lindblad will continue to collaborate with the organizations that support our mission and business, including global nonprofit National Geographic and other partnerships. \"It has been a privilege over the past eleven years to help transform Lindblad into one of the world's great travel companies. Our team's relentless focus on making every aspect of the guest experience exceptional and creating a portfolio of journeys that travelers around the world seek out has built a truly extraordinary business. The significant premium achieved in this transaction reflects the strength of what we have built, and our Board unanimously believes it delivers compelling and certain value to our shareholders,\" said Mark Ein, Co-Chairman of the Board and Lead Independent Director of Lindblad. \"Our Board and leadership team have successfully executed a strategy to build a strong, diversified company, and today's milestone is a testament to that achievement. We look forward to partnering with Advance to build on this success, expand our unparalleled portfolio of experiences around the globe, and introduce even more travelers to the extraordinary world of Lindblad Expeditions.\" This transaction is the latest example of Advance's continued investment in a wide range of live experiences including Stage Entertainme"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.8283558641080075,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CCL",
+      0.54,
+      0.00497
+     ],
+     [
+      "NCLH",
+      0.52,
+      0.0053
+     ],
+     [
+      "RCL",
+      0.52,
+      0.00092
+     ],
+     [
+      "DAL",
+      0.44,
+      -0.00943
+     ],
+     [
+      "UAL",
+      0.43,
+      -0.00241
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CADL",
+   "company": "Candel Therapeutics, Inc.",
+   "move": -0.43499999999999994,
+   "z": -9.697164589182458,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5633566963790257,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.684
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 2.6% against 0.3% usually"
+   ],
+   "attention": 0.15003568405027976,
+   "bars": 15,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/candel-therapeutics-provides-regulatory-aglatimagene-120000003.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T12:00:00Z",
+     "key": [
+      "Per FDA minutes from a recent Type B meeting received by the Company on the 23rd of November, FDA indicated that it believes Candel's proposed BLA is insufficient to support filing.",
+      "Candel had not submitted any new data or information in connection with this meeting and was surprised to learn for the first time that the FDA thought the package was scientifically incomplete for filing.",
+      "Candel respectfully disagrees with the FDA's determination that the Company's data is scientifically incomplete for filing.",
+      "Candel is confident that it will appropriately and thoroughly fulfill the regulatory filing requirements and believes that a full review of patient level data in the context of a review of the entire BLA submission is warranted to make a determination on the robustness of the clinical package.",
+      "Candel intends to complete BLA submission in mid-2027, as planned, and will continue to pursue a path to approval through ongoing discussions with the FDA, as mandated under provisions of the RMAT designation.",
+      "Most importantly, our focus remains on bringing this potentially important new treatment option to men with localized prostate cancer, a disease that continues to represent a significant unmet medical need.\" Candel remains confident in the strength of its position: Study PrTK03 was conducted according to a protocol agreed with the FDA during the Special Protocol Assessment (SPA)"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,338.50 +30.25 +0.41% Dow Futures 50,927.00 +106.00 +0.21% Nasdaq Futures 26,978.75 +213.75 +0.80% Russell 2000 Futures 2,762.00 +7.60 +0.28% 10-Yr Bond 4.9360 0.0000 0.00% VIX 23.74 -0.07 -0.29% Gold 3,668.50 0.00 0.00% Bitcoin USD 59,371.65 -247.02 -0.41% Crude Oil Jan 27 84.22 +1.14 +1.37% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Candel Therapeutics Provides Regulatory Update on Aglatimagene Besadenovec for Localized Prostate Cancer Candel Therapeutics Mon, November 30, 2026 at 4:00 AM PST 12 min read CADL +6.29% Candel Therapeutics NEEDHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Candel Therapeutics, Inc. (Candel or the Company) (Nasdaq: CADL), a clinical-stage biopharmaceutical company focused on developing multimodal immunotherapies to improve outcomes for patients with cancer, today provided an update on its ongoing discussions with the U.S. Food and Drug Administration (FDA) regarding the planned Biologics License Application (BLA) for aglatimagene besadenovec (aglatimagene) for the treatment of newly diagnosed, localized, intermediate- to high-risk prostate cancer. Per FDA minutes from a recent Type B meeting received by the Company on the 23rd of November, FDA indicated that it believes Candel's proposed BLA is insufficient to support filing. Specifically, the Agency cites the proportion of biopsies not collected during the pivotal trial as part of the disease-free survival (DFS) endpoint, which the FDA believes may have led to undetected DFS events, undermining the validity of the DFS results. Candel had not submitted any new data or information in connection with this meeting and was surprised to learn for the first time that the FDA thought the package was scientifically incomplete for filing. Candel respectfully disagrees with the FDA's determination that the Company's data is scientifically incomplete for filing. Candel is confident that it will appropriately and thoroughly fulfill the regulatory filing requirements and believes that a full review of patient level data in the context of a review of the entire BLA submission is warranted to make a determination on the robustness of the clinical package. Candel intends to complete BLA submission in mid-2027, as planned, and will continue to pursue a path to approval through ongoing discussions with the FDA, as mandated under provisions of the RMAT designation. Candel will continue to work collaboratively with the FDA throughout this process and will provide updates as appropriate. \"Our confidence in aglatimagene and its potential to meaningfully improve outcomes for patients with localized prostate cancer remains unchanged,\" said Paul Peter Tak, M.D., Ph.D., FMedSci, President and Chief Executive Officer of Candel Therapeutics. \"We are disappointed by the FDA's feedback, particularly given that our phase 3 trial was conducted under a Special Protocol Assessment, received both RMAT and Fast Track designations and successfully achieved its primary endpoint. We believe the totality of the evidence supports a full regulatory review and continue to believe that the strength of the data warrants consideration of this application. We remain committed to working constructively with the FDA to determine the most appropriate and efficient path forward. Most importantly, our focus remains on bringing this potentially important new treatment option to men with localized prostate cancer, a disease that continues to represent a significant unmet medical need.\" Candel remains confident in the strength of its position: Study PrTK03 was conducted according to a protocol agreed with the FDA during the Special Protocol Assessment (SPA)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-13",
+     "kind": "me",
+     "text": "... 500 futures \u22120.3%. Bitcoin is down 6.8%. 3 stocks are outside their 9-in-10 range and 10 outside their 2-in-3 range; the usual over a full five sessions is about 10% and 32%. - **CADL \u221239.1%:** \"Candel Pushes Prostate Cancer FDA Application Timeline To Mid-2027\". It also filed results and a share-sale filing. - **MOD +27.4%:** a headline asks \"Why Is MOD Stock Soaring 28% Overnight Today?\", and there is no filing...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -9.697164589182458,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "VIR",
+      0.45,
+      0.00502
+     ],
+     [
+      "NTLA",
+      0.45,
+      0.00775
+     ],
+     [
+      "IMVT",
+      0.43,
+      -0.0
+     ],
+     [
+      "FDMT",
+      0.43,
+      -0.0
+     ],
+     [
+      "ABSI",
+      0.42,
+      0.00889
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ZBIO",
+   "company": "Zenas BioPharma, Inc.",
+   "move": -0.1597247678477085,
+   "z": -2.7233056731908265,
+   "wave": 0.19898012280464172,
+   "mover": true,
+   "score": 0.5534797640775909,
+   "parts": {
+    "surprise": 0.534,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-11-30T12:09Z",
+    "1 story names it",
+    "chance of a sale of new shares 13.3% against 0.9% usually",
+    "cash covers about 1.3 quarters of losses"
+   ],
+   "attention": 0.13818113408015165,
+   "bars": 4,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-11-30T12:09:59Z",
+     "title": "Zenas BioPharma Announces Topline Results from Phase 2 SunStone",
+     "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-1.htm",
+     "key": [
+      "In the pre-specified mITT biomarker subgroup, obexelimab demonstrated improvement over placebo on SRI-4 at week 24, with the biomarker-positive population representing approximately 50% of the patient population.",
+      "Biomarker-positive status was defined by a pre-specified gene expression signature, with biomarker-positive patients representing approximately 50% of the mITT population.",
+      "This unique inhibitory mechanism of action and self-administered, subcutaneous injection regimen may broadly and effectively modulate the pathogenic role of the B cell lineage in chronic autoimmune and inflammatory diseases."
+     ],
+     "text": "EX-99.1 2 tm2630810d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus November 30, 2026 WALTHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Zenas BioPharma, Inc. (\u201cZenas,\u201d \u201cZenas BioPharma\u201d or the \u201cCompany\u201d) (Nasdaq: ZBIO), a clinical-stage global biopharmaceutical company committed to being a leader in the development and commercialization of transformative therapies for patients living with autoimmune diseases, today announced topline results from the Phase 2 SunStone trial of obexelimab in Systemic Lupus Erythematosus (SLE). The primary endpoint of BILAG-Based Composite Lupus Assessment (BICLA) was not met in the primary analysis population (modified intent-to-treat; mITT) at week 24. SunStone trial results numerically favored obexelimab in the mITT population, most notably in the prespecified Systemic Lupus Erythematosus Responder Index 4 (SRI-4) assessments. In the pre-specified mITT biomarker subgroup, obexelimab demonstrated improvement over placebo on SRI-4 at week 24, with the biomarker-positive population representing approximately 50% of the patient population. Obexelimab was generally well tolerated, and no new safety signals were identified. These Phase 2 results support the clinical activity and safety data to date for obexelimab. Full results from SunStone are expected to be presented at a future medical meeting. \u201cToday\u2019s Phase 2 SunStone results add to the body of clinical activity and safety data from the Phase 3 INDIGO trial in IgG4-RD and the Phase 2 MoonStone trial in relapsing multiple sclerosis,\u201d said Lisa von Moltke, M.D., Head of Research and Development and Chief Medical Officer of Zenas. \u201cWe are grateful to the patients, families, and investigators who made the SunStone trial possible, and although the trial did not meet its primary endpoint, the safety data is in line with prior studies of obexelimab and the SRI-4 analyses are supportive of clinical activity in both the overall and biomarker populations. Many people living with lupus remain poorly controlled on current therapies, and further analysis of data from SunStone will inform our strategy for any future development in SLE.\" Phase 2 SunStone Trial of Obexelimab in SLE SunStone is a randomized, double-blind, placebo-controlled Phase 2 trial in which 190 patients with moderate-to-severe active SLE were randomized 1:1 to obexelimab or placebo, administered as a once-weekly subcutaneous injection for 24 weeks. The trial was powered for the BICLA primary endpoint at an alpha of 0.10, and SRI-4 was a secondary endpoint in the trial. Biomarker-positive status was defined by a pre-specified gene expression signature, with biomarker-positive patients representing approximately 50% of the mITT population. SRI-4 Data in the mITT population (obexelimab n=81, placebo n=80); all p-values are nominal \u00b7 SRI-4 response rate was 61% vs. 48% (obexelimab vs. placebo) with a calculated adjusted risk difference of 12% (p=0.12) \u00b7 In biomarker-positive patients, the response rate was 63% vs 42% with a calculated risk difference of 20% (p=0.08) \u00b7 In patients with baseline corticosteroid dose \u226510mg/day the response rate was 76% vs. 44% with a calculated risk difference of 32% (p=0.04) \u00b7 In female patients, the response rate was 61% vs 42% with a calculated risk difference of 19% (p=0.03) SunStone Safety Data \u00b7 The SunStone safety population consisted of 190 patients (obexelimab n=96, placebo n=94). Treatment-emergent adverse events (TEAEs) related to study medication were reported in 32% of patients treated with obexelimab and 36% of patients treated with placebo. o Grade 3 or higher TEAEs were reported in 10% of patients treated with obexelimab and 12% of patients on placebo. o SAEs were reported in 5% of patients on obexelimab and 6% of patients on placebo. o TEAEs leading to discontinuation were reported in 6% of patients treated with obexelimab and 9% with placebo. o There was one death in the placebo arm. Corporate Priorities and Upcoming Milestones \u00b7 ZB021 Phase 1 data: Initial data from the ongoing single ascending dose (SAD) and multiple ascending dose (MAD) Phase 1 trial of ZB021, a potentially best-in-class oral IL-17 inhibitor, are expected imminently. \u00b7 Obexelimab IgG4-RD Regulatory Reviews: The Biologics License Application (BLA) for obexelimab in IgG4-RD is under FDA review, with a Prescription Drug User Fee Act (PDUFA) target action date of May 27, 2027. The European Medicines Agency (EMA) validated the Marketing Authorization Application (MAA) for obexelimab in IgG4-RD. The application includes the global Phase 3 INDIGO results and bioequivalence data for the single-dose prefilled pen. \u00b7 Obexelimab IgG4-RD Commercial Readiness: Zenas is preparing to be launch-ready ahead of the May PDUFA date, with market research, payer discussions and recruitment of field teams, including market access, sales professionals and nurse educators underway. \u00b7 Upcoming Investor Conferences: Lonnie Moulder, Founder and CEO of Zenas will further discuss the SunStone Phase 2 results and promising ZB021 (oral IL-17 inhibitor) data at Citi\u2019s 2026 Global Healthcare Conference fireside chat December 1st at 11am EST and at the 9th Annual Evercore Healthcare Conference fireside chat December 2nd at 9:10am EST. About Obexelimab Obexelimab is a bifunctional monoclonal antibody designed to bind both CD19 and Fc\u03b3RIIb, which are broadly present across B cell lineage, to inhibit the activity of cells that are implicated in many autoimmune diseases without depleting them. This unique inhibitory mechanism of action and self-administered, subcutaneous injection regimen may broadly and effectively modulate the pathogenic role of the B cell lineage in chronic autoimmune and inflammatory diseases. Obexelimab has been evaluated in ten clinical trials in a total of 857 subjects, including INDIGO, SunStone, and MoonStone. Obexelimab was well tolerated and d"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/zenas-biopharma-announces-topline-results-120000351.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T12:00:00Z",
+     "key": [
+      "In the pre-specified mITT biomarker subgroup, obexelimab demonstrated improvement over placebo on SRI-4 at week 24, with the biomarker-positive population representing approximately 50% of the patient population.",
+      "Biomarker-positive status was defined by a pre-specified gene expression signature, with biomarker-positive patients representing approximately 50% of the mITT population."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,336.75 +28.50 +0.39% Dow Futures 50,924.00 +103.00 +0.20% Nasdaq Futures 26,967.75 +202.75 +0.76% Russell 2000 Futures 2,761.60 +7.20 +0.26% 10-Yr Bond 4.9360 0.0000 0.00% VIX 23.73 -0.08 -0.34% Gold 3,666.30 -2.20 -0.06% Bitcoin USD 59,335.11 -283.56 -0.48% Crude Oil Jan 27 84.24 +1.16 +1.40% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus Zenas BioPharma Mon, November 30, 2026 at 4:00 AM PST 9 min read ZBIO +1.77% Zenas BioPharma WALTHAM, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Zenas BioPharma, Inc. (\"Zenas,\" \"Zenas BioPharma\" or the \"Company\") (Nasdaq: ZBIO), a clinical-stage global biopharmaceutical company committed to being a leader in the development and commercialization of transformative therapies for patients living with autoimmune diseases, today announced topline results from the Phase 2 SunStone trial of obexelimab in Systemic Lupus Erythematosus (SLE). The primary endpoint of BILAG-Based Composite Lupus Assessment (BICLA) was not met in the primary analysis population (modified intent-to-treat; mITT) at week 24. SunStone trial results numerically favored obexelimab in the mITT population, most notably in the prespecified Systemic Lupus Erythematosus Responder Index 4 (SRI-4) assessments. In the pre-specified mITT biomarker subgroup, obexelimab demonstrated improvement over placebo on SRI-4 at week 24, with the biomarker-positive population representing approximately 50% of the patient population. Obexelimab was generally well tolerated, and no new safety signals were identified. These Phase 2 results support the clinical activity and safety data to date for obexelimab. Full results from SunStone are expected to be presented at a future medical meeting. \"Today's Phase 2 SunStone results add to the body of clinical activity and safety data from the Phase 3 INDIGO trial in IgG4-RD and the Phase 2 MoonStone trial in relapsing multiple sclerosis,\" said Lisa von Moltke, M.D., Head of Research and Development and Chief Medical Officer of Zenas. \"We are grateful to the patients, families, and investigators who made the SunStone trial possible, and although the trial did not meet its primary endpoint, the safety data is in line with prior studies of obexelimab and the SRI-4 analyses are supportive of clinical activity in both the overall and biomarker populations. Many people living with lupus remain poorly controlled on current therapies, and further analysis of data from SunStone will inform our strategy for any future development in SLE.\" Phase 2 SunStone Trial of Obexelimab in SLE SunStone is a randomized, double-blind, placebo-controlled Phase 2 trial in which 190 patients with moderate-to-severe active SLE were randomized 1:1 to obexelimab or placebo, administered as a once-weekly subcutaneous injection for 24 weeks. The trial was powered for the BICLA primary endpoint at an alpha of 0.10, and SRI-4 was a secondary endpoint in the trial. Biomarker-positive status was defined by a pre-specified gene expression signature, with biomarker-positive patients representing approximately 50% of the mITT population. SRI-4 Data in the mITT population (obexelimab n=81, placebo n=80); all p-values are nominal SRI-4 response rate was 61% vs. 48% (obexelimab vs. placebo) with a calculated adjusted risk difference of 12% (p=0.12) In biomarker-positive patients, the response rate was 63% vs 42% with a calculated risk difference of 20% (p=0.08) In patients with baseline corticosteroid dose \u226510mg/day the response rate was 76% vs. 44% with a calculated risk difference of 32% (p=0."
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "**Phase 2 worth watching:** SNDX (axatilimab + ruxolitinib in GVHD; revumenib full data), ZBIO (obexelimab in lupus), SYRE (SPY072 in PsA/axSpA), ZURA (HS), ATAI (BPL-003 in treatment-resistant depression), BHVN (taldefgrobep in obesity), GPCR (aleniglipron in T2D, plus the body-composition study), CELC (gedatolisib in prostate cancer), IMVT (imero..."
+    }
+   ],
+   "pond": {
+    "wave": 0.19898012280464172,
+    "own": -2.7233056731908265,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "MIRM",
+      0.16
+     ],
+     [
+      "CADL",
+      -0.14
+     ],
+     [
+      "ULH",
+      0.08
+     ],
+     [
+      "SMMT",
+      0.08
+     ]
+    ],
+    "reaches": [
+     [
+      "IMVT",
+      0.43,
+      -0.0
+     ],
+     [
+      "PVLA",
+      0.42,
+      0.0
+     ],
+     [
+      "KURA",
+      0.4,
+      -0.00822
+     ],
+     [
+      "SVRA",
+      0.4,
+      0.00858
+     ],
+     [
+      "ROIV",
+      0.4,
+      0.01387
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SMMT",
+   "company": "Summit Therapeutics Inc.",
+   "move": 0.7173095014111004,
+   "z": 15.48615872934733,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.55,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 4.6% against 0.9% usually",
+    "cash covers about 0.7 quarters of losses"
+   ],
+   "attention": 0.13423169262606993,
+   "bars": 11,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/ivonescimab-plus-chemo-demonstrates-statistically-120000801.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T12:00:00Z",
+     "key": [
+      "In the safety analysis set of this study, serious treatment-emergent adverse events related to ivonescimab or pembrolizumab were 30.6% for the ivonescimab arm, and 23.1% for the pembrolizumab arm.",
+      "Treatment emergent adverse events related to ivonescimab or pembrolizumab leading to death were 5.1% (n=15) and 4.1% (n=12) in the ivonescimab arm and the pembrolizumab arm, respectively.",
+      "Summit plans to discuss the res"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 55m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 55m S&P Futures 7,336.00 +27.75 +0.38% Dow Futures 50,919.00 +98.00 +0.19% Nasdaq Futures 26,966.00 +201.00 +0.75% Russell 2000 Futures 2,761.60 +7.20 +0.26% 10-Yr Bond 4.9360 0.0000 0.00% VIX 23.71 -0.10 -0.42% Gold 3,665.60 -2.90 -0.08% Bitcoin USD 59,345.14 -273.53 -0.46% Crude Oil Jan 27 84.20 +1.12 +1.35% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months Business Wire Mon, November 30, 2026 at 4:00 AM PST 11 min read SMMT +0.57% Global Phase III HARMONi-3 Study Is the First Global Trial to Demonstrate a Decisive PFS Benefit Compared to Current Standard of Care in Squamous Lung Cancer Progression-Free Survival Hazard Ratio of 0.70; Favorable Overall Survival Trend at Interim Analysis; No New Safety Signals Observed Summit to Engage with Regulatory Agencies Regarding Next Steps MIAMI, November 30, 2026--(BUSINESS WIRE)--Summit Therapeutics Inc. (NASDAQ: SMMT) today announced positive topline results for ivonescimab, an investigational novel PD-1 x VEGF bispecific antibody, from the squamous cohort of the global Phase III HARMONi-3 clinical trial. The study is evaluating ivonescimab combined with chemotherapy compared to current standard-of-care pembrolizumab combined with chemotherapy as a first-line treatment in patients with metastatic non-small cell lung cancer (NSCLC), irrespective of PD-L1 expression. The randomized, double-blind, multiregional HARMONi-3 trial is the largest global Phase III study to directly compare a treatment regimen with a pembrolizumab-based standard of care in first-line metastatic NSCLC, which has completed enrollment with approximately 1,600 patients randomized at sites in North America, Europe, and Asia. The squamous (n=603 patients) and non-squamous (~1,000 patients) histologies are separately powered cohorts in the study, each with independent statistical analyses. Progression-free survival (PFS), as assessed by independent radiologic review committee per RECIST v1.1, and overall survival (OS) are dual primary endpoints. In the primary PFS analysis of the HARMONi-3 squamous cohort, ivonescimab plus chemotherapy demonstrated a statistically significant and clinically meaningful improvement in PFS compared to pembrolizumab plus chemotherapy. Median PFS improved by 4.0 months in the ivonescimab arm compared to the pembrolizumab arm, with a hazard ratio of 0.70. The PFS results were consistent across predefined clinical subgroups, including between those patients enrolled in Asia and western countries. These unprecedented results mark the first global Phase III study to demonstrate a statistically significant PFS benefit over pembrolizumab plus chemotherapy in first-line metastatic squamous NSCLC. At the prespecified interim analysis of OS, ivonescimab plus chemotherapy showed a favorable trend compared to pembrolizumab plus chemotherapy. OS will continue to be followed for additional prespecified analysis. Ivonescimab plus chemotherapy demonstrated a manageable safety profile, and no new safety signals were identified. In the safety analysis set of this study, serious treatment-emergent adverse events related to ivonescimab or pembrolizumab were 30.6% for the ivonescimab arm, and 23.1% for the pembrolizumab arm. Treatment emergent adverse events related to ivonescimab or pembrolizumab leading to death were 5.1% (n=15) and 4.1% (n=12) in the ivonescimab arm and the pembrolizumab arm, respectively. Summit plans to discuss the res"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| **Oct 17** (Sat) | **IRD** / VTRS | MR-141, presbyopia | sNDA \u2014 label expansion of approved Ryzumvi | \u2713 | $5.05 \u00b7 $11.6M | **+39%** | | Oct 23\u201327 | SMMT, CMPX, GSK/ANAB | ESMO \u2014 SMMT's HARMONi-GI1 in the Presidential Symposium, Oct 25 | Phase 3 data | | | | | **Oct 26** | IONS / GSK | bepirovirsen, hepatitis B | GSK sponsors; Ionis earns royalties | | $45.89 \u00b7 near 52-week low | | | **Oct 30** | **INO** |..."
+    },
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "| Oct 24 | CLYM, VERA | PrisMN / PIONEER, kidney | Phase 2, ASN orals | | **Oct 25** | **SMMT** | **HARMONi-GI1, ivonescimab in biliary cancer** | **Phase 3, ESMO Presidential Symposium \u2014 the biggest event of the week** | | Oct 25 | ANAB / GSK | AZUR-1, Jemperli in rectal cancer | Pivotal Phase 2, ESMO late-breaker | | Oct 25 | INBX | HexAgon-HN, ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...f they were headline binaries. Both are **supplemental** applications \u2014 label expansions for drugs already on the market. A rejection hurts, but these aren't make-or-break the way SMMT, CAPR or INO are. ## A pattern to watch \u2014 not a signal - **Ran up into the event:** INO +68%, IRD +39%. That's SRRK's shape \u2014 it went $46 \u2192 $60 into approval, got approved, and fell 14%. - **Sold off into the event:** EVMN \u221228%, TECX \u221216%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 15.48615872934733,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CLDX",
+      0.44,
+      0.01911
+     ],
+     [
+      "SNDX",
+      0.41,
+      0.01795
+     ],
+     [
+      "KURA",
+      0.39,
+      -0.00822
+     ],
+     [
+      "ROIV",
+      0.39,
+      0.01387
+     ],
+     [
+      "RLAY",
+      0.39,
+      0.00537
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KNTK",
+   "company": "Kinetik Holdings Inc.",
+   "move": -0.07128510948076006,
+   "z": -3.3826934127920203,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4825003830340804,
+   "parts": {
+    "surprise": 0.15,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "50 stocks moved closely with it over the year",
+    "in the last note's theme 'A buyer for Kinetik is reported'"
+   ],
+   "attention": 0.07648315712297009,
+   "bars": 11,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/targa-strikes-13-3-b-deal-for-kinetik-here-s-what-shareholders-get/cNR4WJ1R9Fr?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T12:46:16Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.12% SPY0.23% QQQ0.49% Trending SMMT69.52% CADL46.17% TSLA3.20% RBLX2.18% WLFI21.47% PHAT4.57% MLTX1.20% XCN1.77% WDC6.76% T1.85% HomeNewsMarketsEquityTarga Strikes $13.3B Deal For Kinetik \u2014 Here's What Shareholders Get Advertisement|Remove ads.",
+      "Targa Strikes $13.3B Deal For Kinetik \u2014 Here's What Shareholders Get The acquisition would add around 4,000 miles of natural gas gathering pipelines and 2.8 Bcf/d of processing capacity in the Permian Delaware Basin.",
+      "The transaction is expected to close in the first quarter of 2027, subject to Kinetik shareholder approval and customary closing conditions.",
+      "Energy infrastructure company Targa Resources Corp. (TRGP) agreed on Monday to acquire Kinetik Holdings (KNTK) in a cash-and-stock transaction valued at about $13.3 billion, including around $4.1 billion in net debt, expanding its natural gas gathering and processing footprint in the Permian Delaware Basin.",
+      "In premarket trading at the time of writing, KNTK shares traded 6.7% lower, while TRGP shares also edged lower.",
+      "Kinetik also holds a 55.5% non-operated interest in the Permian Highway natural gas pipeline and a 33% non-operated interest in the Shin Oak natural gas liquids (NGL) pipeline."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.12% SPY0.23% QQQ0.49% Trending SMMT69.52% CADL46.17% TSLA3.20% RBLX2.18% WLFI21.47% PHAT4.57% MLTX1.20% XCN1.77% WDC6.76% T1.85% HomeNewsMarketsEquityTarga Strikes $13.3B Deal For Kinetik \u2014 Here's What Shareholders Get Advertisement|Remove ads. Targa Strikes $13.3B Deal For Kinetik \u2014 Here's What Shareholders Get The acquisition would add around 4,000 miles of natural gas gathering pipelines and 2.8 Bcf/d of processing capacity in the Permian Delaware Basin. In this photo illustration, the Targa Resources company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Heera Hari\u00b7Stocktwits Published Nov 30, 2026 | 7:46 AM EST Share \u00b7 Add us on Kinetik common shareholders and Kinetik Holdings LP common unitholders will receive $26.25 in cash and 0.1042 Targa shares per share or unit, valuing the consideration at $56 based on Targa\u2019s Nov. 25 closing price, subject to election and proration procedures. Targa CEO Matt Meloy said the additional assets would create more opportunities for the company's commercial team to add volume to its system over time. The transaction is expected to close in the first quarter of 2027, subject to Kinetik shareholder approval and customary closing conditions. Advertisement|Remove ads. Energy infrastructure company Targa Resources Corp. (TRGP) agreed on Monday to acquire Kinetik Holdings (KNTK) in a cash-and-stock transaction valued at about $13.3 billion, including around $4.1 billion in net debt, expanding its natural gas gathering and processing footprint in the Permian Delaware Basin. Under the agreement, holders of Kinetik common stock and Kinetik Holdings LP common units will receive $26.25 in cash and 0.1042 shares of Targa common stock for each share or unit held, subject to election and proration procedures. The consideration was valued at $56 per share or unit based on Targa\u2019s closing price on Nov. 25. Targa expects to issue around 17.3 million common shares. Read Next Tom Lee Says 2027 Has The \u2018Best Odds Of A Double-Digit Gain\u2019 For S&P 500 Since 2023, Sees 20% Rally Next Year Prabhjote Gill Targa CEO Matt Meloy said the acquired assets would create \u201cmore opportunities for our commercial team to add more volume to our system over time.\u201d Advertisement|Remove ads. In premarket trading at the time of writing, KNTK shares traded 6.7% lower, while TRGP shares also edged lower. What Does The Deal Include? The acquisition adds around 4,000 miles of natural gas gathering pipelines and 2.8 billion cubic feet per day (Bcf/d) of processing capacity in the Permian Delaware Basin. Kinetik also holds a 55.5% non-operated interest in the Permian Highway natural gas pipeline and a 33% non-operated interest in the Shin Oak natural gas liquids (NGL) pipeline. Targa expects the acquisition to increase its overall Permian processing footprint by approximately 25% to 14 Bcf/d. Kinetik\u2019s gathering and processing network is also expected to provide additional NGL and residue gas supply to Targa\u2019s downstream systems, creating commercial opportunities across transportation, fractionation, marketing and exports. Advertisement|Remove ads. The company also expects the transaction to be immediately accretive to key per-share metrics, including mid-single-digit accretion to adjusted cash flow from operations per share. Targa also expects to generate synergies through expanded commercial opportunities, integration and cost savings. Targa expects its pro forma leverage ratio of approximately 4.0x at closing, followed by meaningful deleveraging, while maintaining its long-term leverage target of 3.0x to 4.0x. Following the transaction, Targa expects to remain well positioned to continue meaningfully increasing capital returned to shareholders through higher common dividends per share and opportunistic repurchases of Targa common stock. Advertisement|Remove ads. When Is The Deal Expected To Close? The boards of both compa"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/targa-resources-buy-kinetik-13-114229322.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T11:42:29Z",
+     "key": [
+      "Finance readers: 55% off for Black Friday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Under the terms of the agreement, Kinetik shareholders will receive $56.00 per share or unit, based on Targa's closing price on November 25, 2026.",
+      "The consideration consists of $26.25 in cash and 0.1042 shares of Targa common stock for each Kinetik share or unit.",
+      "Targa shares fell about 0.9% in pre-market trading Monday following the announcement, while Kinetik shares dropped 6.3%, after rising 9.25% Friday.",
+      "Join today! \u00bb Kinetik also holds a 55.5% non-operated interest in the Permian Highway natural gas pipeline, a 33% non-operated interest in the Shin Oak NGL pipeline, and wholly owned intra-basin residue and NGL pipelines.",
+      "Kinetik shareholders representing more than 50% of outstanding voting power have already signed voting and support agreements."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,335.50 +27.25 +0.37% Dow Futures 50,913.00 +92.00 +0.18% Nasdaq Futures 26,965.50 +200.50 +0.75% Russell 2000 Futures 2,761.10 +6.70 +0.24% 10-Yr Bond 4.9320 -0.0040 -0.08% VIX 23.69 -0.12 -0.50% Gold 3,664.50 -4.00 -0.11% Bitcoin USD 59,363.61 -255.06 -0.43% Crude Oil Jan 27 84.23 +1.15 +1.38% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT Targa Resources to buy Kinetik in $13.3B deal Vlad Schepkov Mon, November 30, 2026 at 3:42 AM PST 3 min read TRGP +1.59% KNTK -6.96% NG=F -2.69% Investing.com -- Targa Resources Corp. agreed Monday to acquire Kinetik Holdings Inc. in a cash-and-stock deal valued at roughly $13.3 billion, including about $4.1 billion of net debt. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Black Friday, plus an extra 15% at checkout. Subscribe today! \u00bb Under the terms of the agreement, Kinetik shareholders will receive $56.00 per share or unit, based on Targa's closing price on November 25, 2026. The consideration consists of $26.25 in cash and 0.1042 shares of Targa common stock for each Kinetik share or unit. Targa expects to issue approximately 17.3 million common shares in connection with the deal. Targa shares fell about 0.9% in pre-market trading Monday following the announcement, while Kinetik shares dropped 6.3%, after rising 9.25% Friday. The deal would expand Targa's footprint in the Permian Delaware Basin. Kinetik brings roughly 4,000 miles of natural gas gathering pipeline and approximately 2.8 billion cubic feet per day (Bcf/d) of natural gas processing capacity. The acquisition would increase Targa's total Permian processing capacity by about 25%, bringing it to roughly 14 Bcf/d. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Black Friday price. Join today! \u00bb Kinetik also holds a 55.5% non-operated interest in the Permian Highway natural gas pipeline, a 33% non-operated interest in the Shin Oak NGL pipeline, and wholly owned intra-basin residue and NGL pipelines. Its assets are backed by long-term, fee-based contracts with a diversified group of producers. Targa said it expects the transaction to be immediately accretive to per-share metrics, including mid-single-digit accretion to adjusted cash flow from operations per share. The company projects a pro forma leverage ratio of approximately 4.0x at closing, with plans to reduce leverage over time, maintaining its long-term target of 3.0x to 4.0x. Matt Meloy, Chief Executive Officer of Targa, said: \"We are excited to announce this transaction as it broadens our footprint in the Delaware Basin through a highly complementary asset base that fits naturally within Targa's existing Delaware gathering and processing system.\" Jamie Welch, President & Chief Executive Officer of Kinetik, said: \"Our team has built Kinetik into one of the premier midstream businesses in the Delaware Basin, and I could not be prouder of what we have accomplished. This transaction delivers compelling value to all of our stakeholders, while providing the opportunity to participate in the future growth of the combined company.\" The deal was unanimously approved by the boards of both companies and is expected to close in the first quarter of 2027, subject to Kinetik shareholder approval, antitrust clearance under the Hart-Scott-Rodino Act, and other customary closing conditions. Kinetik shareholders representing more than 50% of outstanding voting power have already signed voting and support agreements. Original Article Targa Re"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-26",
+     "kind": "me",
+     "text": "...surges](https://stocktwits.com/news-articles/markets/equity/vrtx-tumbles-after-hours-as-fda-delays-kidney-drug-decision-rival-vera-surges/cNbHueUR9mU) - [Stocktwits, Sep 9: Why is KNTK stock up 5% after-hours?](https://stocktwits.com/news-articles/markets/equity/why-is-kntk-stock-up-5-after-hours/cZt7lulRJC5)..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.3826934127920203,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OKE",
+      0.7,
+      0.0
+     ],
+     [
+      "TRGP",
+      0.68,
+      0.01586
+     ],
+     [
+      "PR",
+      0.62,
+      0.00743
+     ],
+     [
+      "OVV",
+      0.62,
+      0.00016
+     ],
+     [
+      "DVN",
+      0.61,
+      0.01097
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TRGP",
+   "company": "Targa Resources Corp.",
+   "move": 0.01586,
+   "z": 0.8589369417795253,
+   "wave": -0.36690083146095276,
+   "mover": false,
+   "score": 0.3165780784816271,
+   "parts": {
+    "surprise": 0.286,
+    "unexplained": 0.0,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "4 stories name it",
+    "60 stocks moved closely with it over the year",
+    "in the last note's theme 'A buyer for Kinetik is reported'"
+   ],
+   "attention": 0.019189911092449392,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": -0.36690083146095276,
+    "own": 0.8589369417795253,
+    "how": "with the water",
+    "from": [
+     [
+      "KNTK",
+      -0.39
+     ],
+     [
+      "SLM",
+      0.09
+     ],
+     [
+      "SR",
+      -0.07
+     ],
+     [
+      "MIRM",
+      -0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "OKE",
+      0.75,
+      0.0
+     ],
+     [
+      "KMI",
+      0.73,
+      -0.0131
+     ],
+     [
+      "WMB",
+      0.7,
+      0.00209
+     ],
+     [
+      "KNTK",
+      0.68,
+      -0.07129
+     ],
+     [
+      "AM",
+      0.67,
+      0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "FCNCA",
+   "score": 0.31350442832191017,
+   "attention": 0.01870462698604994,
+   "reasons": [
+    "165 stocks moved closely with it over the year",
+    "moved against its wave (+1.7 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "MTD",
+   "score": 0.30669886270558055,
+   "attention": 0.01767335041758318,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "12 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "SLM",
+   "score": 0.2992724612179597,
+   "attention": 0.016612762076841373,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "DRH",
+   "score": 0.2951637474464408,
+   "attention": 0.016053580653457574,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "15 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MPC",
+   "score": 0.2532155136517006,
+   "attention": 0.0113176482951197,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "ULH",
+   "score": 0.2529978616858415,
+   "attention": 0.011297139329975116,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.25181320091167286,
+   "attention": 0.011186160716142715,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'The rebound holds to the close; Nvidia sits it out'"
+   ]
+  },
+  {
+   "t": "SR",
+   "score": 0.24739712766248778,
+   "attention": 0.010781985729729993,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-11-30T11:52Z",
+    "1 story names it",
+    "69 stocks moved closely with it over the year",
+    "chance of a sale of new shares 3.2% against 0.9% usually",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "HOMB",
+   "score": 0.2468046224759322,
+   "attention": 0.010728880421943577,
+   "reasons": [
+    "246 stocks moved closely with it over the year",
+    "moved against its wave (+1.1 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "THG",
+   "score": 0.2460481455742441,
+   "attention": 0.010661458572852453,
+   "reasons": [
+    "53 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "RF",
+   "score": 0.238925838069364,
+   "attention": 0.010047086314936959,
+   "reasons": [
+    "214 stocks moved closely with it over the year",
+    "moved against its wave (+1.1 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "GMED",
+   "score": 0.2337096599577999,
+   "attention": 0.009619713885747415,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "CDE",
+   "score": 0.22931786290000566,
+   "attention": 0.009274013241842185,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'Gold and its miners jump with no report behind them'"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.22743878823891783,
+   "attention": 0.009129922976888845,
+   "reasons": [
+    "51 stocks moved closely with it over the year",
+    "in the last note's theme 'The rebound holds to the close; Nvidia sits it out'"
+   ]
+  },
+  {
+   "t": "BCPC",
+   "score": 0.2269637969711517,
+   "attention": 0.009093855791560388,
+   "reasons": [
+    "moved against its wave (+1.3 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "HL",
+   "score": 0.2235009953887011,
+   "attention": 0.008835187411022623,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'Gold and its miners jump with no report behind them'"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.22337236170110658,
+   "attention": 0.008825721629195218,
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "GNL",
+   "score": 0.22333307729959956,
+   "attention": 0.008822832825474284,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.22057826355675023,
+   "attention": 0.008622596171228679,
+   "reasons": [
+    "in the last note's theme 'The rebound holds to the close; Nvidia sits it out'"
+   ]
+  },
+  {
+   "t": "NEM",
+   "score": 0.2147296886453653,
+   "attention": 0.008212423716204821,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'Gold and its miners jump with no report behind them'"
+   ]
+  }
+ ]
+}
