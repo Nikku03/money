@@ -1,0 +1,792 @@
+{
+ "check": "2026-11-30T1736Z",
+ "asof": "2026-11-27",
+ "built_at": "2026-11-30T17:45:16Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 41,
+ "focus": [
+  {
+   "t": "SMMT",
+   "company": "Summit Therapeutics Inc.",
+   "move": 0.8753527249240246,
+   "z": 18.855228224242133,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7678271370478325,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.989,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-11-30T14:13Z",
+    "4 stories name it",
+    "in the last note's theme 'Three drug companies, three verdicts'",
+    "chance of a sale of new shares 4.6% against 0.9% usually",
+    "cash covers about 0.7 quarters of losses"
+   ],
+   "attention": 0.37017922498922484,
+   "bars": 58,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-11-30T14:13:25Z",
+     "title": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months Global Phase III HARMONi-3 Study Is the First Glo",
+     "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm",
+     "key": [
+      "In the safety analysis set of this study, serious treatment-emergent adverse events related to ivonescimab or pembrolizumab were 30.6% for the ivonescimab arm, and 23.1% for the pembrolizumab arm.",
+      "Treatment emergent adverse events related to ivonescimab or pembrolizumab leading to death were 5.1% (n=15) and 4.1% (n=12) in the ivonescimab arm and the pembrolizumab arm, respectively.",
+      "Summit plans to discuss the results and data package for its proposed marketing applications with global regulatory agencies. \u201cThis is a historic moment for ivonescimab, patients, physicians, and for Summit employees as well as stakeholders.",
+      "Maky Zanganeh, President and Co-Chief Executive Officer of Summit. \u201cHARMONi-3 further demonstrates the opportunity for ivonescimab to become a global backbone therapy for solid tumors as the next generation immunotherapy, with six total positive Phase III studies \u2013 five in lung cancer and one in biliary tract cancer.",
+      "We are grateful to the patients, families, and investigators who made the HARMONi-3 study possible.\u201d Ivonescimab is an investigational therapy that is not approved by any regulatory authority in Summit\u2019s license territories, including the United States and Europe.",
+      "Conference Call Information Summit will host a conference call this morning, Monday, November 30, 2026, at 8:00 a.m."
+     ],
+     "text": "EX-99.1 2 a2026_prx1130xharmoni-3s.htm EX-99.1 Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months Global Phase III HARMONi-3 Study Is the First Global Trial to Demonstrate a Decisive PFS Benefit Compared to Current Standard of Care in Squamous Lung Cancer Progression-Free Survival Hazard Ratio of 0.70; Favorable Overall Survival Trend at Interim Analysis; No New Safety Signals Observed Summit to Engage with Regulatory Agencies Regarding Next Steps Miami, Florida, November 30, 2026 \u2013 Summit Therapeutics Inc. (NASDAQ: SMMT) today announced positive topline results for ivonescimab, an investigational novel PD-1 x VEGF bispecific antibody, from the squamous cohort of the global Phase III HARMONi-3 clinical trial. The study is evaluating ivonescimab combined with chemotherapy compared to current standard-of-care pembrolizumab combined with chemotherapy as a first-line treatment in patients with metastatic non-small cell lung cancer (NSCLC), irrespective of PD-L1 expression. The randomized, double-blind, multiregional HARMONi-3 trial is the largest global Phase III study to directly compare a treatment regimen with a pembrolizumab-based standard of care in first-line metastatic NSCLC, which has completed enrollment with approximately 1,600 patients randomized at sites in North America, Europe, and Asia. The squamous (n=603 patients) and non-squamous (~1,000 patients) histologies are separately powered cohorts in the study, each with independent statistical analyses. Progression-free survival (PFS), as assessed by independent radiologic review committee per RECIST v1.1, and overall survival (OS) are dual primary endpoints. In the primary PFS analysis of the HARMONi-3 squamous cohort, ivonescimab plus chemotherapy demonstrated a statistically significant and clinically meaningful improvement in PFS compared to pembrolizumab plus chemotherapy. Median PFS improved by 4.0 months in the ivonescimab arm compared to the pembrolizumab arm, with a hazard ratio of 0.70. The PFS results were consistent across predefined clinical subgroups, including between those patients enrolled in Asia and western countries. These unprecedented results mark the first global Phase III study to demonstrate a statistically significant PFS benefit over pembrolizumab plus chemotherapy in first-line metastatic squamous NSCLC. At the prespecified interim analysis of OS, ivonescimab plus chemotherapy showed a favorable trend compared to pembrolizumab plus chemotherapy. OS will continue to be followed for additional prespecified analysis. Ivonescimab plus chemotherapy demonstrated a manageable safety profile, and no new safety signals were identified. In the safety analysis set of this study, serious treatment-emergent adverse events related to ivonescimab or pembrolizumab were 30.6% for the ivonescimab arm, and 23.1% for the pembrolizumab arm. Treatment emergent adverse events related to ivonescimab or pembrolizumab leading to death were 5.1% (n=15) and 4.1% (n=12) in the ivonescimab arm and the pembrolizumab arm, respectively. Summit plans to discuss the results and data package for its proposed marketing applications with global regulatory agencies. \u201cThis is a historic moment for ivonescimab, patients, physicians, and for Summit employees as well as stakeholders. HARMONi-3 is the first global Phase III study to take on pembrolizumab plus chemotherapy, head- to-head, in first-line metastatic non-small cell lung cancer and deliver a statistically significant PFS benefit in a squamous population. Moreover, HARMONi-3 is the first successful global Phase III study of a PD-1 x VEGF bispecific antibody against a standard-of-care PD-1-based regimen, in any tumor type,\u201d said Robert W. Duggan, Chairman and Co-Chief Executive Officer of Summit Therapeutics. \u201cWe are eager to share the detailed results at an upcoming medical meeting and to discuss these data with global regulatory authorities, including the FDA.\u201d \u201cYears into the immunotherapy era, disease progression on first-line therapy remains the central challenge for patients with metastatic squamous non-small cell lung cancer, and options that build on the PD-1 backbone have been limited,\u201d said Dr. Maky Zanganeh, President and Co-Chief Executive Officer of Summit. \u201cHARMONi-3 further demonstrates the opportunity for ivonescimab to become a global backbone therapy for solid tumors as the next generation immunotherapy, with six total positive Phase III studies \u2013 five in lung cancer and one in biliary tract cancer. We are grateful to the patients, families, and investigators who made the HARMONi-3 study possible.\u201d Ivonescimab is an investigational therapy that is not approved by any regulatory authority in Summit\u2019s license territories, including the United States and Europe. Ivonescimab is currently approved for marketing authorization in China for three lung cancer indications. Conference Call Information Summit will host a conference call this morning, Monday, November 30, 2026, at 8:00 a.m. EST. The conference call will be accessible by dialing (833) 461-5787 (toll-free domestic) or (585) 542-9983 (international) using conference code 692900104. Listeners are encouraged to join the live webcast, which is accessible through Summit\u2019s website at www.smmttx.com, as slides will be displayed simultaneously. The archived webcast will be available after the call. About Ivonescimab Ivonescimab, known as SMT112 in Summit\u2019s license territories, North America, South America, Europe, the Middle East, Africa, and Japan, and as AK112 outside of Summit\u2019s license territories, is a novel, potential first-in-class investigational novel PD-1 x VEGF bispecific antibody combining the effects of immunotherapy via a blockade of PD-1 with the anti-angiogenesis effects associated with blocking VEGF into a single"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/options/articles/unusual-options-volume-report-smmt-163829176.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T16:38:29Z",
+     "key": [
+      "Options traders are leaning bullish on SMMT and XIFR, while EWTX is seeing bearish positioning.",
+      "SMMT stock is soaring 80.7% to trade at $19.21, following positive Phase 3 trial results for its lung cancer drug ivonescimab.",
+      "XIFR is up 3.3% to trade at $6.86, brushing off a price-target cut from Barclays to $8 from $11, with options volume running at 10 times the usual intraday pace.",
+      "XIFR remains down 31% for 2026.",
+      "Meanwhile, EWTX is down 2.1% at $47.24, pulling back from its earlier surge to record highs, as options volume runs at 10.7 times the usual intraday pace."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 7,342.36 +44.87 +0.61% Dow 30 50,852.23 +77.29 +0.15% Nasdaq 24,425.44 +295.94 +1.23% Russell 2000 2,750.93 +0.64 +0.02% 10-Yr Bond 4.9700 +0.0340 +0.69% VIX 22.31 -1.50 -6.30% Gold 3,659.00 -9.50 -0.26% Bitcoin USD 58,972.69 -1,022.40 -1.70% Crude Oil Jan 27 83.61 +0.53 +0.64% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT Unusual Options Volume Report: SMMT, XIFR, EWTX Laura McCandless Mon, November 30, 2026 at 8:38 AM PST 1 min read SMMT +0.57% XIFR +1.88% EWTX +2.11% Three stocks are seeing unusual options activity today, with Summit Therapeutics Inc (NASDAQ:SMMT), XPLR Infrastructure LP (NYSE:XIFR), and Edgewise Therapeutics Inc (NASDAQ:EWTX) drawing elevated trading volume. Options traders are leaning bullish on SMMT and XIFR, while EWTX is seeing bearish positioning. SMMT stock is soaring 80.7% to trade at $19.21, following positive Phase 3 trial results for its lung cancer drug ivonescimab. Options volume is running at four times the average pace, with bullish sentiment prevailing and positive net option delta volume equivalent to roughly 776,890 shares. The Jan. 15, 2027 expiration is seeing the most activity, with 29,241 contracts traded, followed by the weekly 11/4 expiration with 16,148. SMMT is up 13% year-to-date. XIFR is up 3.3% to trade at $6.86, brushing off a price-target cut from Barclays to $8 from $11, with options volume running at 10 times the usual intraday pace. Bullish positioning dominates, with positive net option delta volume equivalent to roughly 1.3 million shares. The Jan. 15, 2027 expiration is particularly popular, with 14,325 contracts exchanged, followed by the April 16, 2027 expiration with 4,000. XIFR remains down 31% for 2026. Meanwhile, EWTX is down 2.1% at $47.24, pulling back from its earlier surge to record highs, as options volume runs at 10.7 times the usual intraday pace. Bearish positioning prevails, with negative net option delta volume equivalent to roughly 6,116 shares. The Feb. 19, 2027 expiration is drawing nearly all the attention, with 10,005 contracts traded. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1102671/summit-therapeutics-surges-88-as-lung-cancer-drug-beats-merck-s-keytruda-in-late-stage-trial-1102671.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T16:15:00Z",
+     "key": [
+      "Summit Therapeutics PLC ( NASDAQ:SMMT ) View Price & Profile Summit Therapeutics surges 88% as lung cancer drug beats Merck's Keytruda in late-stage trial Published: 11:15 30 Nov 2026 EST Summit Therapeutics PLC (NASDAQ:SMMT) shares surged 88% to US$19.94 after its experimental lung cancer drug ivonescimab outperformed Merck's Keytruda in a global Phase III trial.",
+      "The HARMONi-3 study met its primary progression-free survival endpoint, with the combination reducing the risk of disease progression or death by 30%.",
+      "The result gives Summit a significant clinical development following earlier regulatory difficulties, although the treatment has yet to secure approval in the United States or Europe.",
+      "Learn more about Summit Therapeutics Read more about Summit Therapeutics Safety will also require scrutiny, as serious treatment-related adverse events affected 30.6% of patients receiving ivonescimab, against 23.1% in the Keytruda group.",
+      "Treatment-related adverse events leading to death were reported in 5.1% of the ivonescimab group, compared with 4.1% among patients receiving Keytruda."
+     ],
+     "text": "What are you searching for? HealthPharma & Biotech Written by: Krisana Estaura Edited by: Angela Harmantas Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Krisana Estaura Krisana Estaura is a journalist and editor with more than a decade of experience in business, financial and general news reporting. She began her career at BusinessWorld, covering economic developments, industry trends, listed companies and the Philippine stock market. She contributed to Economic Indicators, Stock Picks, Popular Economics and Quarterly Banking Reports, and worked on special reports and the Top 1000 Companies magazine. She later served as Senior Reporter and Research... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Summit Therapeutics PLC ( NASDAQ:SMMT ) View Price & Profile Summit Therapeutics surges 88% as lung cancer drug beats Merck's Keytruda in late-stage trial Published: 11:15 30 Nov 2026 EST Summit Therapeutics PLC (NASDAQ:SMMT) shares surged 88% to US$19.94 after its experimental lung cancer drug ivonescimab outperformed Merck's Keytruda in a global Phase III trial. The combination of ivonescimab and chemotherapy extended median progression-free survival by four months compared with Keytruda and chemotherapy in patients with metastatic squamous non-small cell lung cancer. The HARMONi-3 study met its primary progression-free survival endpoint, with the combination reducing the risk of disease progression or death by 30%. The result gives Summit a significant clinical development following earlier regulatory difficulties, although the treatment has yet to secure approval in the United States or Europe. The findings came from the squamous cohort, which included 603 patients, within a wider trial involving approximately 1,600 participants across North America, Europe and Asia. The trial's separate non-squamous cohort, involving approximately 1,000 patients, has not yet reported its results. However, the survival data remain incomplete, with the interim analysis showing only a favourable trend towards improved overall survival rather than a confirmed benefit. Learn more about Summit Therapeutics Read more about Summit Therapeutics Safety will also require scrutiny, as serious treatment-related adverse events affected 30.6% of patients receiving ivonescimab, against 23.1% in the Keytruda group. Treatment-related adverse events leading to death were reported in 5.1% of the ivonescimab group, compared with 4.1% among patients receiving Keytruda. The results follow a setback earlier in November when the "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| **Oct 17** (Sat) | **IRD** / VTRS | MR-141, presbyopia | sNDA \u2014 label expansion of approved Ryzumvi | \u2713 | $5.05 \u00b7 $11.6M | **+39%** | | Oct 23\u201327 | SMMT, CMPX, GSK/ANAB | ESMO \u2014 SMMT's HARMONi-GI1 in the Presidential Symposium, Oct 25 | Phase 3 data | | | | | **Oct 26** | IONS / GSK | bepirovirsen, hepatitis B | GSK sponsors; Ionis earns royalties | | $45.89 \u00b7 near 52-week low | | | **Oct 30** | **INO** |..."
+    },
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "| Oct 24 | CLYM, VERA | PrisMN / PIONEER, kidney | Phase 2, ASN orals | | **Oct 25** | **SMMT** | **HARMONi-GI1, ivonescimab in biliary cancer** | **Phase 3, ESMO Presidential Symposium \u2014 the biggest event of the week** | | Oct 25 | ANAB / GSK | AZUR-1, Jemperli in rectal cancer | Pivotal Phase 2, ESMO late-breaker | | Oct 25 | INBX | HexAgon-HN, ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...f they were headline binaries. Both are **supplemental** applications \u2014 label expansions for drugs already on the market. A rejection hurts, but these aren't make-or-break the way SMMT, CAPR or INO are. ## A pattern to watch \u2014 not a signal - **Ran up into the event:** INO +68%, IRD +39%. That's SRRK's shape \u2014 it went $46 \u2192 $60 into approval, got approved, and fell 14%. - **Sold off into the event:** EVMN \u221228%, TECX \u221216%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 18.855228224242133,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CLDX",
+      0.44,
+      -0.01449
+     ],
+     [
+      "SNDX",
+      0.41,
+      -0.02792
+     ],
+     [
+      "KURA",
+      0.39,
+      -0.01486
+     ],
+     [
+      "ROIV",
+      0.39,
+      0.00983
+     ],
+     [
+      "RLAY",
+      0.39,
+      0.00027
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CADL",
+   "company": "Candel Therapeutics, Inc.",
+   "move": -0.6299999952316284,
+   "z": -14.04574807407156,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6633566963790257,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.684
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "in the last note's theme 'Three drug companies, three verdicts'",
+    "chance of a restructuring or a write-off 2.6% against 0.3% usually"
+   ],
+   "attention": 0.15499614949575105,
+   "bars": 55,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/40891/candel-therapeutics-shares-fall-44-after-fda-raises-concerns-over-prostate-cancer-treatment-application?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T13:49:32Z",
+     "key": [
+      "FDA Questions Validity of Disease-Free Survival Results According to minutes from a recent Type B meeting received by Candel on November 23, the FDA raised concerns regarding the proportion of biopsies that were not collected during the pivotal clinical trial as part of the disease-free survival (DFS) endpoint assessment.",
+      "Candel expressed surprise at the FDA\u2019s assessment, stating that this was the first time the regulator had indicated that the clinical package was scientifically incomplete for filing.",
+      "Candel Disputes FDA Assessment of Clinical Trial Data Candel disagreed with the regulator\u2019s assessment, maintaining that the totality of its clinical data supports the robustness of the pivotal trial results.",
+      "Candel also noted that more than 70% of enrolled patients had scheduled biopsy windows that overlapped with the COVID-19 pandemic period.",
+      "Company Maintains Mid-2027 Regulatory Submission Target Despite the FDA\u2019s concerns, Candel intends to complete its BLA submission for aglatimagene besadenovec in mid-2027, consistent with its previously communicated development timeline.",
+      "Regulatory Uncertainty Remains Following FDA Feedback The FDA\u2019s assessment introduces uncertainty surrounding the planned regulatory submission and the potential approval pathway for Candel\u2019s investigational prostate cancer treatment."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,347.84 2.30% US Tech 100 26,381.20 1.31% Dow Jones 50,873.78 0.19% Brent Oil 90.895 0.83% Bitcoin 59,018.68 -1.54% Register for Free to get streaming real-time quotes, interactive charts, live options flow, and more. Get Started Candel Therapeutics Shares Fall 44% After FDA Raises Concerns Over Prostate Cancer Treatment Application Fiona Craig NASDAQ:CADL Latest News November 30 2026 8:49AM Add as preferred source \u00a9 Adobe Stock Images Candel Therapeutics (NASDAQ:CADL) shares fell 44% after the biotechnology company disclosed that the US Food and Drug Administration (FDA) considers the clinical data package supporting its planned Biologics License Application (BLA) for aglatimagene besadenovec insufficient to support filing. The investigational treatment is being developed for patients with newly diagnosed, localised, intermediate- to high-risk prostate cancer. Despite the regulatory setback, Candel maintains that its clinical findings support the planned application and intends to proceed with its previously announced submission timeline of mid-2027. FDA Questions Validity of Disease-Free Survival Results According to minutes from a recent Type B meeting received by Candel on November 23, the FDA raised concerns regarding the proportion of biopsies that were not collected during the pivotal clinical trial as part of the disease-free survival (DFS) endpoint assessment. The regulator indicated that missing biopsies may have resulted in undetected disease-free survival events, potentially undermining the validity of the reported DFS results. Candel expressed surprise at the FDA\u2019s assessment, stating that this was the first time the regulator had indicated that the clinical package was scientifically incomplete for filing. The company noted that no new clinical data or information had been submitted in connection with the meeting. Candel Disputes FDA Assessment of Clinical Trial Data Candel disagreed with the regulator\u2019s assessment, maintaining that the totality of its clinical data supports the robustness of the pivotal trial results. The company highlighted that biopsy completion rates were nearly identical between the treatment and placebo groups, at 60.5% and 60.6%, respectively. Candel also noted that more than 70% of enrolled patients had scheduled biopsy windows that overlapped with the COVID-19 pandemic period. Furthermore, the pivotal trial was conducted under a Special Protocol Assessment (SPA) agreed with the FDA. According to Candel, the agreed statistical analysis plan did not specify a mandatory minimum number of biopsies. Company Maintains Mid-2027 Regulatory Submission Target Despite the FDA\u2019s concerns, Candel intends to complete its BLA submission for aglatimagene besadenovec in mid-2027, consistent with its previously communicated development timeline. The company plans to continue discussions with the regulator under the provisions of its Regenerative Medicine Advanced Therapy (RMAT) designation. Aglatimagene besadenovec also holds Fast Track designation from the FDA. Regulatory Uncertainty Remains Following FDA Feedback The FDA\u2019s assessment introduces uncertainty surrounding the planned regulatory submission and the potential approval pathway for Candel\u2019s investigational prostate cancer treatment. Further discussions between Candel and the regulator will focus o"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/candel-therapeutics-stock-sinks-44-132941065.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T13:29:41Z",
+     "key": [
+      "Finance readers: 55% off for Black Friday, plus an extra 15% at checkout.",
+      "Candel said it was surprised to learn for the first time that the FDA considered the package scientifically incomplete for filing, as no new data or information had been submitted in connection with the meeting.",
+      "Finance readers get an extra 15% off on top of the 55% off Black Friday price.",
+      "Join today! \u00bb Candel disputed the FDA's assessment, stating it believes the totality of its data supports the robustness of the trial's results.",
+      "The company noted that biopsy completion rates were essentially identical between treatment arms, at 60.5% for aglatimagene versus 60.6% for placebo, and that more than 70% of enrolled patients had their biopsy windows overlapping the COVID-19 pandemic period.",
+      "Candel said it intends to complete its BLA submission in mid-2027, as previously planned, and will continue pursuing approval through ongoing discussions with the FDA under provisions of its Regenerative Medicine Advanced Therapy (RMAT) designation."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,345.68 +48.19 +0.66% Dow 30 50,869.08 +94.14 +0.19% Nasdaq 24,434.57 +305.07 +1.26% Russell 2000 2,751.33 +1.04 +0.04% 10-Yr Bond 4.9700 +0.0340 +0.69% VIX 22.28 -1.53 -6.43% Gold 3,659.60 -8.90 -0.24% Bitcoin USD 59,018.76 -976.33 -1.63% Crude Oil Jan 27 83.62 +0.54 +0.65% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT Candel Therapeutics stock sinks 44% on FDA regulatory setback Louis Juricic Mon, November 30, 2026 at 5:29 AM PST 2 min read CADL +6.29% Investing.com -- Candel Therapeutics (NASDAQ:CADL) stock fell 44% after the company disclosed that the U.S. Food and Drug Administration (FDA) indicated its planned Biologics License Application (BLA) for aglatimagene besadenovec, a treatment for newly diagnosed, localized, intermediate- to high-risk prostate cancer, is insufficient to support filing. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Black Friday, plus an extra 15% at checkout. Subscribe today! \u00bb According to minutes from a recent Type B meeting received by the company on November 23, the FDA cited the proportion of biopsies not collected during the pivotal trial as part of the disease-free survival (DFS) endpoint, stating this may have led to undetected DFS events and undermined the validity of the DFS results. Candel said it was surprised to learn for the first time that the FDA considered the package scientifically incomplete for filing, as no new data or information had been submitted in connection with the meeting. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Black Friday price. Join today! \u00bb Candel disputed the FDA's assessment, stating it believes the totality of its data supports the robustness of the trial's results. The company noted that biopsy completion rates were essentially identical between treatment arms, at 60.5% for aglatimagene versus 60.6% for placebo, and that more than 70% of enrolled patients had their biopsy windows overlapping the COVID-19 pandemic period. The company added that the trial was conducted under a Special Protocol Assessment (SPA) agreed to with the FDA, and that the agreed statistical analysis plan contained no mandatory minimum number of biopsies. Candel said it intends to complete its BLA submission in mid-2027, as previously planned, and will continue pursuing approval through ongoing discussions with the FDA under provisions of its Regenerative Medicine Advanced Therapy (RMAT) designation. The company also holds Fast Track designation for the treatment. Original Article Candel Therapeutics stock sinks 44% on FDA regulatory setback Anthropic delays next-generation AI model training by six weeks, citing safety Serve Robotics stock rises on expanded Nvidia collaboration Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-13",
+     "kind": "me",
+     "text": "... 500 futures \u22120.3%. Bitcoin is down 6.8%. 3 stocks are outside their 9-in-10 range and 10 outside their 2-in-3 range; the usual over a full five sessions is about 10% and 32%. - **CADL \u221239.1%:** \"Candel Pushes Prostate Cancer FDA Application Timeline To Mid-2027\". It also filed results and a share-sale filing. - **MOD +27.4%:** a headline asks \"Why Is MOD Stock Soaring 28% Overnight Today?\", and there is no filing...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -14.04574807407156,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "VIR",
+      0.45,
+      -0.00753
+     ],
+     [
+      "NTLA",
+      0.45,
+      -0.00921
+     ],
+     [
+      "IMVT",
+      0.43,
+      0.00501
+     ],
+     [
+      "FDMT",
+      0.43,
+      0.02698
+     ],
+     [
+      "ABSI",
+      0.42,
+      0.00784
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LIND",
+   "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+   "move": 0.2449984079083607,
+   "z": 7.841961044995733,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5912119143000062,
+   "parts": {
+    "surprise": 0.837,
+    "unexplained": 0.973,
+    "news": 1.0,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "4 stories name it"
+   ],
+   "attention": 0.08496112146487272,
+   "bars": 13,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01",
+     "at": "2026-11-30T12:23:10Z",
+     "title": "November 30, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_ex99-1.htm",
+     "key": [
+      "Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash.",
+      "The purchase price represents a 26% premium to Lindblad\u2019s share price at market close on November 27, 2026.",
+      "This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy.",
+      "We are delighted to partner with Advance, whose long-term vision and values align closely with our own,\u201d said Natalya Leahy, Chief Executive Officer of Lindblad. \u201cI am proud of and grateful to our team, whose hard work, focus, and dedication to our mission have built the strong business we have today.",
+      "Transaction Details The transaction was unanimously approved by Lindblad\u2019s Board of Directors, is expected to close in Spring 2027 and is subject to customary closing conditions, including receipt of required regulatory approvals and approval by Lindblad shareholders.",
+      "Together, they beneficially own approximately 19% of Lindblad's outstanding common stock."
+     ],
+     "text": "EX-99.1 4 tm2630824d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 November 30, 2026 Lindblad Expeditions Announces Agreement to be Acquired by Advance Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK \u2013 November 30, 2026 Lindblad Expeditions Holdings, Inc. (\u201cLindblad\u201d or the \u201cCompany\u201d) (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today announced that it has entered into a definitive agreement to be acquired by Advance, a private, family-held business that owns and invests in a broad range of companies across media, entertainment, live experiences, communications, technology and education, in an all-cash transaction that values Lindblad at an enterprise value of approximately $3.2 billion. Under the terms of the agreement, Lindblad shareholders will receive $41.00 per share in cash. The purchase price represents a 26% premium to Lindblad\u2019s share price at market close on November 27, 2026. This transaction delivers an immediate and certain cash premium to Lindblad shareholders and positions the Company to continue to grow by executing on its strategy. Together, Advance and Lindblad intend to continue delivering extraordinary experiences for guests around the world. Lindblad today operates eight brands \u2013 National Geographic-Lindblad Expeditions, Natural Habitat Adventures, Off the Beaten Path, DuVine Cycling + Adventure Co., Classic Journeys, Wineland-Thomson Adventures, White Desert and Echo Charlie \u2013 that welcome approximately 60,000 guests each year on expeditions by air, land and sea. Through its experiential travel platform, Lindblad enables guests to connect more deeply with some of the world's most remarkable places through authentic, immersive experiences. Lindblad was founded on the simple belief that experiencing extraordinary places can inspire a lifelong commitment to protecting them. Lindblad will continue to collaborate with the organizations that support our mission and business, including global nonprofit National Geographic and other partnerships. \u201cIt has been a privilege over the past eleven years to help transform Lindblad into one of the world\u2019s great travel companies. Our team\u2019s relentless focus on making every aspect of the guest experience exceptional and creating a portfolio of journeys that travelers around the world seek out has built a truly extraordinary business. The significant premium achieved in this transaction reflects the strength of what we have built, and our Board unanimously believes it delivers compelling and certain value to our shareholders,\u201d said Mark Ein, Co-Chairman of the Board and Lead Independent Director of Lindblad. \u201cOur Board and leadership team have successfully executed a strategy to build a strong, diversified company, and today\u2019s milestone is a testament to that achievement. We look forward to partnering with Advance to build on this success, expand our unparalleled portfolio of experiences around the globe, and introduce even more travelers to the extraordinary world of Lindblad Expeditions.\u201d This transaction is the latest example of Advance\u2019s continued investment in a wide range of live experiences including Stage Entertainment, The IRONMAN Group and PADI, the Professional Association of Diving Instructors. Advance values the strength of Lindblad\u2019s brands, the teams that support them, and the loyalty of their guests and looks forward to partnering with the Company through its next phase of growth. \u201cAt Advance, we look to partner with exceptional businesses and outstanding management teams over the long-term to foster growth and innovation,\u201d said Steve Newhouse, Co-President at Advance. \u201cLindblad embodies what we look for in a business. We are impressed by the strength of its brands, its commitment to travelers and the natural world, the results its team has delivered, and the opportunities ahead. We look forward to working together to build on the Company\u2019s momentum and supporting the Lindblad team in its next chapter of growth.\u201d November 30, 2026 \u201cToday marks an important milestone for Lindblad. We are delighted to partner with Advance, whose long-term vision and values align closely with our own,\u201d said Natalya Leahy, Chief Executive Officer of Lindblad. \u201cI am proud of and grateful to our team, whose hard work, focus, and dedication to our mission have built the strong business we have today. For nearly six decades, we have taken travelers to some of the most remarkable places in the world. With Advance as our partner, we will continue to deliver extraordinary guest experiences and create new opportunities for growth.\u201d \u201cOur partnerships have always been crucial to our success, and even more so, the people behind those partnerships. Through our extensive conversations with the Newhouses, it is clear they understand our mission and what drives us. I believe Advance will provide an exceptional and secure home for Lindblad and the people who have made us what we are today,\u201d said Sven-Olof Lindblad, Founder and Co-Chairman of Lindblad. Transaction Details The transaction was unanimously approved by Lindblad\u2019s Board of Directors, is expected to close in Spring 2027 and is subject to customary closing conditions, including receipt of required regulatory approvals and approval by Lindblad shareholders. The transaction is not subject to any financing contingency. In connection with the transaction, Sven-Olof Lindblad, Founder and Co-Chairman of Lindblad and one of its largest shareholders, and Mark Ein, Co-Chairman of the Board and Lead Independent Director, have entered into agreements to vote their shares in favor of the transaction and \u201croll over\u201d a portion of their respective shares in connection with this transaction. Together, they beneficially own approximately 19% of Lindblad's outstanding common stock. Upon completion of the transaction, Lindblad will become a privately held company, and its com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-private-3-2-163514741.html?.tsrc=rss",
+     "refused": "the page marks itself as paywalled; not reading behind it"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/c9f77a61-1b8d-36da-b014-01c9ce42126d/cruise-operator-lindblad.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.841961044995733,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CCL",
+      0.54,
+      0.00799
+     ],
+     [
+      "NCLH",
+      0.52,
+      0.01149
+     ],
+     [
+      "RCL",
+      0.52,
+      0.00603
+     ],
+     [
+      "DAL",
+      0.44,
+      -0.00094
+     ],
+     [
+      "UAL",
+      0.43,
+      -0.00486
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SR",
+   "company": "SPIRE INC",
+   "move": -0.04007300295966809,
+   "z": -3.2524002286205516,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4773258790907091,
+   "parts": {
+    "surprise": 0.119,
+    "unexplained": 0.934,
+    "news": 0.8,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.408
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-11-30T11:52Z",
+    "filed 8-K 8.01 at 2026-11-30T13:42Z",
+    "1 story names it",
+    "69 stocks moved closely with it over the year",
+    "chance of a sale of new shares 3.2% against 0.9% usually"
+   ],
+   "attention": 0.0328891713044898,
+   "bars": 11,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-11-30T11:52:34Z",
+     "title": "UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/sr-ex99_1.htm",
+     "key": [
+      "On March 31, 2026, Spire completed the Acquisition, subject to customary purchase price adjustments.",
+      "During Spire\u2019s fiscal year 2026, all amounts outstanding were repaid using proceeds from the sales of Spire Marketing and Spire Storage, and the Term Loan was subsequently terminated.",
+      "No pro forma adjustments are reflected in the unaudited pro forma condensed combined financial information for the sales of Spire Marketing and Spire Storage as they already have been classified and reflected as discontinued operations.",
+      "Spire\u2019s consolidated statement of income for the year ended September 30, 2026 includes the consolidated results of the Acquired Business from April 1, 2026.",
+      "An unaudited pro forma balance sheet as of September 30, 2026 has not been presented as the Acquisition is reflected in Spire\u2019s historical balance sheet as of September 30, 2026, included in the 2026 10-K.",
+      "GAAP\"), with Spire as the acquiring entity for accounting purposes, and reflects estimates and assumptions deemed appropriate by the Company\u2019s management to give effect to the Acquisition and the Financing Transactions as if they had been completed on October 1, 2025."
+     ],
+     "text": "EX-99.1 2 sr-ex99_1.htm EX-99.1 Exhibit 99.1 UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION On July 27, 2025, Spire Inc. (\u201cSpire\u201d or the \u201cCompany\u201d), a Missouri corporation, entered into an Asset Purchase Agreement (the \u201cPurchase Agreement\u201d) with Piedmont Natural Gas Company, Inc. (\u201cPiedmont\u201d), a North Carolina corporation and wholly owned subsidiary of Duke Energy Corporation, pursuant to which Spire agreed to acquire 100% of Piedmont\u2019s Tennessee natural gas local distribution company business (the \u201cAcquired Business\u201d) for cash consideration of $2.49 billion following customary adjustments for net working capital, regulatory assets and liabilities, and capital expenditures at closing (the \u201cAcquisition\u201d). On March 31, 2026, Spire completed the Acquisition, subject to customary purchase price adjustments. Contemporaneously with the execution of the Purchase Agreement, Spire entered into a commitment letter with Bank of Montreal and BMO Capital Markets Corp. (the \u201cCommitment Parties\u201d) pursuant to which the Commitment Parties committed to provide, subject to the terms and conditions therein, senior unsecured bridge term loan facilities in an aggregate principal amount of up to $2.48 billion, comprised of a Tranche A facility of up to $1.88 billion and a Tranche B facility of up to $600 million (together, the \u201cBridge Facilities\u201d). The commitments under the Bridge Facilities were terminated in connection with the closing of the Acquisition. For the purposes of the unaudited pro forma condensed combined financial statements, the Company has assumed that the funding of the Acquisition consists of (i) proceeds from $900 million aggregate principal amount of junior subordinated notes issued on November 24, 2025 (the \u201cJunior Subordinated Notes\u201d), consisting of $450 million of Series A and $450 million of Series B, in each case due June 1, 2056, (ii) proceeds from the concurrent issuance at the closing of the Acquisition of senior unsecured notes (the \u201cSenior Notes\u201d) through a private placement in an aggregate principal amount of approximately $825 million pursuant to a master note purchase agreement dated December 17, 2025, consisting of $130 million due April 1, 2029, $160 million due April 1, 2031, $105 million due April 1, 2033, $250 million due April 1, 2036 and $180 million due April 1, 2038 (collectively, the \u201cSenior Notes\u201d), (iii) proceeds of $800 million from a senior unsecured term loan entered into on March 26, 2026 (the \u201cTerm Loan\u201d), consisting of a Tranche A facility of $600 million maturing on March 30, 2027 and a Tranche B facility of $200 million maturing on March 30, 2027, and (iv) approximately $47 million of net proceeds from the issuance on February 9, 2026 of $400 million aggregate principal amount Senior Notes due September 1, 2031 (the \u201cOther Senior Notes\u201d and, together with the Junior Subordinated Notes, the Senior Notes and the Term Loan, the \u201cFinancing Transactions\u201d). The Term Loan was fully drawn in connection with the Acquisition on March 31, 2026. During Spire\u2019s fiscal year 2026, all amounts outstanding were repaid using proceeds from the sales of Spire Marketing and Spire Storage, and the Term Loan was subsequently terminated. No pro forma adjustments are reflected in the unaudited pro forma condensed combined financial information for the sales of Spire Marketing and Spire Storage as they already have been classified and reflected as discontinued operations. In addition, no pro forma adjustments are recognized to interest expense for the repayment and termination of the Term Loan. The unaudited pro forma condensed combined financial information, is derived from Spire's historical consolidated financial statements as included in its Annual Report on Form 10-K for its fiscal year ended September 30, 2026, filed with the SEC on November 17, 2026 (the \u201c2026 10-K\u201d), and the Acquired Business's historical consolidated financial statements for the pre-acquisition period of October 1, 2025 through March 31, 2026 (the \u201cPre-Acquisition Period\u201d), as provided by Piedmont, which are not required to be included in this Current Report on Form 8-K. Spire\u2019s consolidated statement of income for the year ended September 30, 2026 includes the consolidated results of the Acquired Business from April 1, 2026. An unaudited pro forma balance sheet as of September 30, 2026 has not been presented as the Acquisition is reflected in Spire\u2019s historical balance sheet as of September 30, 2026, included in the 2026 10-K. The following unaudited pro forma condensed combined financial information reflects the Acquisition and the Financing Transactions as described above and has been prepared in accordance with Article 11 of Regulation S-X. The unaudited pro forma condensed combined financial information has been prepared by the Company using the acquisition method of accounting in accordance with generally accepted accounting principles in the United States of America (\"U.S. GAAP\"), with Spire as the acquiring entity for accounting purposes, and reflects estimates and assumptions deemed appropriate by the Company\u2019s management to give effect to the Acquisition and the Financing Transactions as if they had been completed on October 1, 2025. The unaudited pro forma condensed combined financial information has been prepared for illustrative purposes only and is not necessarily indicative of what the combined company\u2019s financial position or results of operations actually would have been if the Acquisition and the Financing Transactions occurred as of the date indicated. The unaudited pro forma condensed combined financial information also should not be considered indicative of the future results of operations or financial position of the combined company following the completion of the Acquisition, which will differ, perhaps materially, from those shown in this information. The unaudited 1 Exhibit 99.1 pro forma adjustments represent Spire\u2019s management\u2019s estimates based on information availabl"
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-11-30T13:42:23Z",
+     "title": "Investor Contact:",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480977/sr-ex99_1.htm",
+     "key": [
+      "EX-99.1 2 sr-ex99_1.htm EX-99.1 Investor Contact: Megan McPhail 314-309-6563 Megan.McPhail@SpireEnergy.com Media Contact: Jason Merrill 314-342-3300 Jason.Merrill@SpireEnergy.com SpireEnergy.com Exhbit 99.1 For Immediate Release Spire Inc.",
+      "Spire also expects to grant the initial purchasers of the Notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date the Notes are first issued, up to an additional $50 million aggregate principal amount of Notes.",
+      "The Notes will be senior, unsecured obligations of Spire and will accrue interest payable semiannually in arrears on January 15 and July 15 of each year, beginning on July 15, 2027.",
+      "Spire intends to use $350 million of the net proceeds from the Offering to repay in full all outstanding borrowings under its delayed draw term loan agreement dated August 31, 2026 (the \u201cterm loan facility\u201d), and, upon such repayment, to terminate the term loan facility, and to use the remainder of the net proceeds for general corporate purposes.",
+      "If the initial purchasers exercise their option to purchase additional Notes, Spire expects to use the additional net proceeds for general corporate purposes.",
+      "Statements that are not historical facts, including statements regarding the proposed Offering, whether Spire will offer the Notes or consummate the Offering, the anticipated terms of the Notes, the expected timing of pricing of the Offering, the grant and exercise of the initial purchasers\u2019 option to pu"
+     ],
+     "text": "EX-99.1 2 sr-ex99_1.htm EX-99.1 Investor Contact: Megan McPhail 314-309-6563 Megan.McPhail@SpireEnergy.com Media Contact: Jason Merrill 314-342-3300 Jason.Merrill@SpireEnergy.com SpireEnergy.com Exhbit 99.1 For Immediate Release Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes ST. LOUIS (November 30, 2026) \u2014 Spire Inc. (NYSE: SR) (\u201cSpire\u201d or the \u201cCompany\u201d) today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \u201cNotes\u201d) in a private offering (the \u201cOffering\u201d) to persons reasonably believed to be qualified institutional buyers pursuant to Rule 144A under the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d). Spire also expects to grant the initial purchasers of the Notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date the Notes are first issued, up to an additional $50 million aggregate principal amount of Notes. The Notes will be senior, unsecured obligations of Spire and will accrue interest payable semiannually in arrears on January 15 and July 15 of each year, beginning on July 15, 2027. The Notes will mature on January 15, 2029, unless earlier converted or repurchased in accordance with their terms. Prior to the close of business on the business day immediately preceding October 15, 2028, noteholders will have the right to convert their Notes only upon the occurrence of certain events and during specified periods. On or after October 15, 2028, noteholders may convert their Notes at any time until the close of business on the second scheduled trading day immediately preceding the maturity date. The Notes will be convertible at the option of the holders in certain circumstances. Upon conversion, Spire will pay cash up to the aggregate principal amount of the Notes to be converted and will pay or deliver, as the case may be, cash, shares of its common stock or a combination of cash and shares of its common stock, at its election, in respect of the remainder, if any, of its conversion obligation in excess of the aggregate principal amount of the Notes being converted. Spire may not redeem the Notes prior to maturity, and no sinking fund will be provided for the Notes. If certain corporate events that constitute a \u201cfundamental change\u201d (as defined in the indenture that will govern the Notes) occur, then, subject to certain conditions and limited exceptions, noteholders may require Spire to repurchase their Notes for cash at a repurchase price equal to 100% of the principal amount of the Notes to be repurchased, plus accrued and unpaid interest to, but excluding, the applicable fundamental change repurchase date. The interest rate, initial conversion rate and other terms of the Notes will be determined at the time of pricing of the Offering. There can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering. Spire intends to use $350 million of the net proceeds from the Offering to repay in full all outstanding borrowings under its delayed draw term loan agreement dated August 31, 2026 (the \u201cterm loan facility\u201d), and, upon such repayment, to terminate the term loan facility, and to use the remainder of the net proceeds for general corporate purposes. If the initial purchasers exercise their option to purchase additional Notes, Spire expects to use the additional net proceeds for general corporate purposes. Certain of the initial purchasers or their affiliates are lenders under the term loan facility and, as a result, may receive a portion of the net proceeds from the Offering. The Notes will be offered only to persons reasonably believed to be qualified institutional buyers pursuant to Rule 144A under the Securities Act. The offer and sale of the Notes and any shares of Spire\u2019s common stock issuable upon conversion of the Notes have not been, and will not be, registered under the Securities Act or the securities laws of any other jurisdiction, and the Notes and any such shares may not be offered or sold in the United States absent registration or an applicable exemption from, or in a transaction not subject to, the registration requirements of the Securities Act and any other applicable securities laws. This press release does not constitute an offer to sell, or a solicitation of an offer to buy, the Notes or any shares of Spire\u2019s common stock issuable upon conversion of the Notes, nor shall there be any offer, solicitation or sale of the Notes or any such shares in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. This press release is being issued pursuant to and in accordance with Rule 135c under the Securities Act. About Spire At Spire (NYSE: SR), our vision is to deliver a stronger energy future as an industry-leading natural gas provider. We safely and reliably serve the natural gas needs of close to 2 million homes and businesses through gas utilities in Alabama, Mississippi, Missouri and Tennessee, making us one of the largest publicly traded natural gas companies in the country. We are committed to transforming our business through growing organically, investing in infrastructure and driving continuous improvement. FORWARD-LOOKING AND CAUTIONARY STATEMENTS This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act, Section 21E of the Securities Exchange Act of 1934, as amended, and the Private Securities Litigation Reform Act of 1995. Statements that are not historical facts, including statements regarding the proposed Offering, whether Spire will offer the Notes or consummate the Offering, the anticipated terms of the Notes, the expected timing of pricing of the Offering, the grant and exercise of the initial purchasers\u2019 option to pu"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spire-inc-announces-proposed-offering-114500965.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T11:45:00Z",
+     "key": [
+      "Announces Proposed Offering of $450 Million of Convertible Senior Notes PR Newswire Mon, November 30, 2026 at 3:45 AM PST 6 min read SR -4.11% ST.",
+      "Spire also expects to grant the initial purchasers of the Notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date the Notes are first issued, up to an additional $50 million aggregate principal amount of Notes.",
+      "Spire logo The Notes will be senior, unsecured obligations of Spire and will accrue interest payable semiannually in arrears on January 15 and July 15 of each year, beginning on July 15, 2027.",
+      "The Notes will be convertible into shares of Spire's common stock at the option of the holders in certain circumstances.",
+      "Upon conversion, Spire will pay cash up to the aggregate principal amount of the Notes to be converted and will pay or deliver, as the case may be, cash, shares of its common stock or a combination of cash and shares of its common stock, at its election, in respect of the remainder, if any, of its conversion obligation in excess of the aggregate principal amount of the Notes being converted.",
+      "Spire intends to use $350 million of the net proceeds from the Offering to repay in full all outstanding borrowings under its delayed draw term loan agreement dated August 31, 2026 (the \"term loan facility\"), and, upon such repayment, to terminate the term loan facility, and to use the remainder of the net proceeds for gen"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 18m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 18m S&P 500 7,344.31 +46.82 +0.64% Dow 30 50,862.01 +87.07 +0.17% Nasdaq 24,429.20 +299.70 +1.24% Russell 2000 2,751.04 +0.74 +0.03% 10-Yr Bond 4.9700 +0.0340 +0.69% VIX 22.35 -1.46 -6.13% Gold 3,659.40 -9.10 -0.25% Bitcoin USD 58,935.40 -1,059.69 -1.77% Crude Oil Jan 27 83.67 +0.59 +0.71% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes PR Newswire Mon, November 30, 2026 at 3:45 AM PST 6 min read SR -4.11% ST. LOUIS, Nov. 30, 2026 /PRNewswire/ -- Spire Inc. (NYSE: SR) (\"Spire\" or the \"Company\") today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \"Notes\") in a private offering (the \"Offering\") to persons reasonably believed to be qualified institutional buyers pursuant to Rule 144A under the Securities Act of 1933, as amended (the \"Securities Act\"). Spire also expects to grant the initial purchasers of the Notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date the Notes are first issued, up to an additional $50 million aggregate principal amount of Notes. Spire logo The Notes will be senior, unsecured obligations of Spire and will accrue interest payable semiannually in arrears on January 15 and July 15 of each year, beginning on July 15, 2027. The Notes will mature on January 15, 2029, unless earlier converted or repurchased in accordance with their terms. Prior to the close of business on the business day immediately preceding October 15, 2028, noteholders will have the right to convert their Notes only upon the occurrence of certain events and during specified periods. On or after October 15, 2028, noteholders may convert their Notes at any time until the close of business on the second scheduled trading day immediately preceding the maturity date. The Notes will be convertible at the option of the holders in certain circumstances. The Notes will be convertible into shares of Spire's common stock at the option of the holders in certain circumstances. Upon conversion, Spire will pay cash up to the aggregate principal amount of the Notes to be converted and will pay or deliver, as the case may be, cash, shares of its common stock or a combination of cash and shares of its common stock, at its election, in respect of the remainder, if any, of its conversion obligation in excess of the aggregate principal amount of the Notes being converted. Spire may not redeem the Notes prior to maturity, and no sinking fund will be provided for the Notes. If certain corporate events that constitute a \"fundamental change\" (as defined in the indenture that will govern the Notes) occur, then, subject to certain conditions and limited exceptions, noteholders may require Spire to repurchase their Notes for cash at a repurchase price equal to 100% of the principal amount of the Notes to be repurchased, plus accrued and unpaid interest to, but excluding, the applicable fundamental change repurchase date. The interest rate, initial conversion rate and other terms of the Notes will be determined at the time of pricing of the Offering. There can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering. Spire intends to use $350 million of the net proceeds from the Offering to repay in full all outstanding borrowings under its delayed draw term loan agreement dated August 31, 2026 (the \"term loan facility\"), and, upon such repayment, to terminate the term loan facility, and to use the remainder of the net proceeds for gen"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.2524002286205516,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OGS",
+      0.83,
+      -0.02243
+     ],
+     [
+      "NWN",
+      0.79,
+      -0.01738
+     ],
+     [
+      "ATO",
+      0.74,
+      -0.01547
+     ],
+     [
+      "LNT",
+      0.74,
+      -0.01236
+     ],
+     [
+      "AEE",
+      0.73,
+      -0.01019
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ABX",
+   "company": "Abacus Global Management, Inc.",
+   "move": -0.10271939613836278,
+   "z": -3.224363496003006,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.47602806277353565,
+   "parts": {
+    "surprise": 0.15,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.885
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a listing notice",
+    "chance of late or unreliable accounts 5.3% against 0.4% usually"
+   ],
+   "attention": 0.03253538700574991,
+   "bars": 32,
+   "filings": [
+    {
+     "what": "8-K 3.01, 8.01",
+     "at": "2026-11-30T13:01:18Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1814287/000162828026076124 Parent Directory Name Size Last Modified 0001628280-26-076124-index-headers.html 2026-11-30 08:01:18 0001628280-26-076124-index.html 2026-11-30 08:01:18 0001628280-26-076124.txt 2026-11-30 08:01:18 0001628280-26-076124-xbrl.zip 13377 2026-11-30 08:01:18 abl-20261125.htm 30304 2026-11-30 08:01:18 abl-20261125.xsd 2607 2026-11-30 08:01:18 abl-20261125_def.xml 16978 2026-11-30 08:01:18 abl-20261125_htm.xml 4069 2026-11-30 08:01:18 abl-20261125_lab.xml 30257 2026-11-30 08:01:18 abl-20261125_pre.xml 17836 2026-11-30 08:01:18 FilingSummary.xml 1668 2026-11-30 08:01:18 MetaLinks.json 22667 2026-11-30 08:01:18 R1.htm 42269 2026-11-30 08:01:18 report.css 2766 2026-11-30 08:01:18 Show.js 1084 2026-11-30 08:01:18 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.224363496003006,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SBGI",
+      0.4,
+      0.00254
+     ],
+     [
+      "BEN",
+      0.36,
+      0.01565
+     ],
+     [
+      "LLYVA",
+      0.35,
+      0.00644
+     ],
+     [
+      "GCMG",
+      0.33,
+      -0.0
+     ],
+     [
+      "V",
+      0.33,
+      -0.00612
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NLST",
+   "company": "NETLIST INC",
+   "move": 0.27857140132359093,
+   "z": 3.7791939842227693,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.46122345041747786,
+   "parts": {
+    "surprise": 0.271,
+    "unexplained": 0.935,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.564
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "3 stories name it",
+    "chance of a sale of new shares 5.1% against 0.9% usually"
+   ],
+   "attention": 0.028759166703977008,
+   "bars": 23,
+   "filings": [
+    {
+     "what": "8-K 5.02, 8.01",
+     "at": "2026-11-30T13:30:26Z",
+     "title": "Netlist Announces Uplisting to Nasdaq Global",
+     "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926132631/tm2630611d1_ex99-1.htm",
+     "key": [
+      "Netlist\u2019s common stock will continue to trade on the OTCQB through Tuesday, December 1, 2026.",
+      "Stockholders are not required to take any action as a result of the uplisting. \u201cReturning to Nasdaq marks an important milestone for Netlist and its stockholders,\u201d said C.K.",
+      "Hong, Chief Executive Officer of Netlist. \u201cIt reflects the significant progress we have made in monetizing our intellectual property, ongoing AI products development and building a debt-free balance sheet.",
+      "With the broader access to institutional investors that a Nasdaq listing provides, and with AI computing driving demand for high-performance memory, Netlist is well positioned for its next phase of growth.\u201d About Netlist Netlist, the AI memory company, is a leading innovator in advanced memory and storage solutions.",
+      "With a rich portfolio of patented technologies, Netlist's inventions are foundational to the advancement of AI computing.",
+      "These forward-looking statements represent Netlist's assumptions, expectations and beliefs only as of the date they are made, and except as required by law, Netlist undertakes no obligation to revise or update any forward-looking statements for any reason."
+     ],
+     "text": "EX-99.1 3 tm2630611d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Netlist Announces Uplisting to Nasdaq Global Select Market IRVINE, Calif., Nov. 30, 2026 /PRNewswire/ -- Netlist, Inc. (OTCQB: NLST), the AI memory company, today announced that its common stock has been approved for listing on the Nasdaq Global Select Market, Nasdaq\u2019s highest listing tier, and is expected to begin trading under its existing ticker symbol, \u201cNLST,\u201d on Wednesday, December 2, 2026. Netlist\u2019s common stock will continue to trade on the OTCQB through Tuesday, December 1, 2026. Stockholders are not required to take any action as a result of the uplisting. \u201cReturning to Nasdaq marks an important milestone for Netlist and its stockholders,\u201d said C.K. Hong, Chief Executive Officer of Netlist. \u201cIt reflects the significant progress we have made in monetizing our intellectual property, ongoing AI products development and building a debt-free balance sheet. With the broader access to institutional investors that a Nasdaq listing provides, and with AI computing driving demand for high-performance memory, Netlist is well positioned for its next phase of growth.\u201d About Netlist Netlist, the AI memory company, is a leading innovator in advanced memory and storage solutions. With a rich portfolio of patented technologies, Netlist's inventions are foundational to the advancement of AI computing. To learn more about Netlist, please visit www.netlist.com. Safe Harbor Statement This news release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements contained in this news release include, without limitation, statements about Netlist's positioning to capitalize on next generation memory products and AI, Netlist\u2019s ability to further progress its intellectual property monetization efforts, the anticipated benefits of the Nasdaq listing, including access to institutional investors, and timing estimates for the commencement of trading on Nasdaq. Forward-looking statements are statements other than historical facts and often address future events or Netlist's future performance. They reflect management's present expectations regarding future events and are subject to known and unknown risks, uncertainties and other factors that could cause actual results to differ materially from those expressed in or implied by any forward-looking statements. These risks, uncertainties and other factors include, among others, risks: Netlist may not be able to collect amounts owed to it pursuant to its agreements with Samsung and Micron and the amount of quarterly license fees payable under the revenue-based formula, which may be subject to adjustment; Netlist may suffer adverse outcomes in its litigation with Google or in its various other active proceedings to defend the validity of its patents; related to Netlist's plans for its intellectual property, including its strategies for monetizing, licensing, expanding, and defending its patent portfolio, which efforts may not be successful; that other patent infringement litigation initiated by Netlist, or by others against Netlist, may not be successful or resolve favorably for Netlist, particularly given the costs and unpredictability of any such litigation; associated with Netlist's product sales, including whether and how long the current market and demand for products sold by Netlist will persist or persist as expected and whether Netlist may successfully develop and launch new products that are attractive to the market; whether Netlist will continue to acquire components or products for resale on favorable terms; associated with the competitive landscape of Netlist's industry, general economic, political and market conditions, factory slowdowns and/or shutdowns, changes in international trade and tariff policies, and whether Netlist will comply or continue to comply with applicable rules and regulations of the Nasdaq Stock Market. All forward-looking statements reflect management's present assumptions, expectations and beliefs regarding future events and are subject to known and unknown risks, uncertainties and other factors that could cause actual results to differ materially from those expressed in or implied by any forward-looking statements. These and other risks and uncertainties are described in Netlist's Annual Report on Form 10-K for the fiscal year ended December 27, 2025, filed with the SEC on March 19, 2026, Quarterly Report on Form 10-Q for the quarter ended June 27, 2026, filed with the SEC on August 11, 2026, and the other filings it makes with the U.S. Securities and Exchange Commission from time to time, including any subsequently filed quarterly and current reports. In light of these risks, uncertainties and other factors, these forward-looking statements should not be relied on as predictions of future events. These forward-looking statements represent Netlist's assumptions, expectations and beliefs only as of the date they are made, and except as required by law, Netlist undertakes no obligation to revise or update any forward-looking statements for any reason. For more information, please contact: Investors / Media Mike Smargiassi The Plunkett Group NLST@theplunkettgroup.com (212) 739-6729"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/nlst-stock-sees-biggest-single-day-gain-since-august-on-nasdaq-return-after-8-years-ceo-sees-next-phase-of-growth/cNR4j2gR982?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T15:47:41Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.11% SPY0.62% QQQ1.20% Trending GOOGL6.03% SMMT87.77% NLST30.16% BB4.53% AAPL1.39% GOOG5.84% COHR9.62% PANW10.91% TSLA2.48% NNE6.81% HomeNewsMarketsEquityNLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase Of Growth' Advertisement|Remove ads.",
+      "In this photo illustration, the Netlist (Net List) logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images) Prabhjote Gill\u00b7Stocktwits Published Nov 30, 2026 | 10:47 AM EST Share \u00b7 Add us on Netlist was delisted from the Nasdaq in September 2018 after its share price remained below the exchange's $1 minimum requirement.",
+      "Netlist (NLST) shares surged Monday after the memory chip company said it had secured approval to return to Nasdaq, ending more than seven years of trading on the over-the-counter market.",
+      "NLST stock jumped as much as 24%, on track to log its biggest one-day gain since August, and was among the top trending tickers on Stocktwits at the time of writing.",
+      "In August, Samsung agreed to pay Netlist approximately $200 million upfront, along with quarterly licensing fees of up to roughly $27.5 million through mid-2031.",
+      "Netlist's third-quarter (Q3) revenue climbed about 149% from a year earlier to around $105 million, including approxima"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.11% SPY0.62% QQQ1.20% Trending GOOGL6.03% SMMT87.77% NLST30.16% BB4.53% AAPL1.39% GOOG5.84% COHR9.62% PANW10.91% TSLA2.48% NNE6.81% HomeNewsMarketsEquityNLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase Of Growth' Advertisement|Remove ads. NLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase Of Growth' The shares are scheduled to begin trading on Nasdaq on Wednesday, under the existing NLST ticker. In this photo illustration, the Netlist (Net List) logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images) Prabhjote Gill\u00b7Stocktwits Published Nov 30, 2026 | 10:47 AM EST Share \u00b7 Add us on Netlist was delisted from the Nasdaq in September 2018 after its share price remained below the exchange's $1 minimum requirement. Netlist CEO C.K. Hong said the company's return to Nasdaq reflects progress in monetizing its intellectual property, developing AI products and building a debt-free balance sheet. Hong also noted that Netlist\u2019s return to Nasdaq listing could broaden the company\u2019s access to institutional investors. Advertisement|Remove ads. Netlist (NLST) shares surged Monday after the memory chip company said it had secured approval to return to Nasdaq, ending more than seven years of trading on the over-the-counter market. NLST stock jumped as much as 24%, on track to log its biggest one-day gain since August, and was among the top trending tickers on Stocktwits at the time of writing. Read Next ANT Stock Tops $115 For First Time Since IPO Day: Anthropic Is Reportedly Planning An Update Related To Post Quantum Security Shashank Nayar NLST stock's single day gains/losses over the past 6 months on November 30 as of 10:30 a.m. ET | Source: Koyfin The move comes after a string of patent licensing settlements with major memory chipmakers helped strengthen its finances and fuel its turnaround. Advertisement|Remove ads. Netlist Secures Nasdaq Global Select Market Listing Netlist said its shares have been approved for listing on the Nasdaq Global Select Market, Nasdaq's highest listing tier, which has stricter requirements for company size, financial standing and trading volume. The shares are scheduled to begin trading on Nasdaq on Wednesday, under the existing NLST ticker. The move marks a return to Nasdaq for Netlist, which was delisted in September 2018 after its share price remained below the exchange's $1 minimum requirement. The stock has traded over the counter since. \"Returning to Nasdaq marks an important milestone for Netlist and its stockholders,\" CEO C.K. Hong said. \"It reflects the significant progress we have made in monetizing our intellectual property, ongoing AI products development and building a debt-free balance sheet.\" Advertisement|Remove ads. \"With the broader access to institutional investors that a Nasdaq listing provides, and with AI computing driving demand for high-performance memory, Netlist is well positioned for its next phase of growth,\" Hong added. Samsung, Micron Settlements Fuel Netlist's Turnaround Much of Netlist's financial turnaround has been driven by patent litigation against Samsung and Micron (MU), with the company alleging that both chipmakers used its memory module technology without compensation. Both disputes have since been settled. In August, Samsung agreed to pay Netlist approximately $200 million upfront, along with quarterly licensing fees of up to roughly $27.5 million through mid-2031. The agreement also allows Netlist to purchase up to $1.5 billion worth of Samsung memory chips over five years. Advertisement|Remove ads. Micron subsequently agreed to a $600 million settlement, payable in quarterly installments of $30 million through the third quarter of 2031. Netlist's third-quarter (Q3) revenue climbed about 149% from a year earlier to around $105 million, including approxima"
+    },
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/40916/netlist-secures-nasdaq-global-select-market-listing-approval-with-trading-expected-to-begin-december-2?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T15:40:34Z",
+     "key": [
+      "The company expects its shares to begin trading on Nasdaq on Wednesday, December 2, 2026, under its existing ticker symbol, NLST.",
+      "Netlist\u2019s common stock will continue trading on the OTCQB market through Tuesday, December 1, 2026.",
+      "Nasdaq Listing Expected to Broaden Access to Institutional Investors The return to Nasdaq forms part of Netlist\u2019s corporate development strategy as the company continues to pursue intellectual property monetisation and develop memory products targeting artificial intelligence applications.",
+      "Management expects the Nasdaq listing to provide broader access to institutional investors and support the company\u2019s future growth initiatives. \u201cReturning to Nasdaq marks an important milestone for Netlist and its stockholders,\u201d said C.K.",
+      "Hong, Chief Executive Officer of Netlist. \u201cIt reflects the significant progress we have made in monetizing our intellectual property, ongoing AI products development and building a debt-free balance sheet.",
+      "With the broader access to institutional investors that a Nasdaq listing provides, and with AI computing driving demand for high-performance memory, Netlist is well positioned for its next phase of growth.\u201d AI Memory Development and Intellectual Property Remain Strategic Priorities Netlist develops advanced memory and storage solutions supported by a portfolio of patented technologies."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,341.09 2.20% US Tech 100 26,345.20 1.17% Dow Jones 50,862.38 0.17% Brent Oil 90.78 0.70% Bitcoin 58,944.29 -1.66% Register for Free to get streaming real-time quotes, interactive charts, live options flow, and more. Get Started Netlist Secures Nasdaq Global Select Market Listing Approval, with Trading Expected to Begin December 2 Fiona Craig USOTC:NLST Latest News November 30 2026 10:40AM Add as preferred source \u00a9 Peachaya Tanomsup Netlist, Inc. (USOTC:NLST), a developer of advanced memory and storage solutions for artificial intelligence computing, announced that its common stock has been approved for listing on the Nasdaq Global Select Market, Nasdaq\u2019s highest listing tier. The company expects its shares to begin trading on Nasdaq on Wednesday, December 2, 2026, under its existing ticker symbol, NLST. Netlist\u2019s common stock will continue trading on the OTCQB market through Tuesday, December 1, 2026. Existing shareholders are not required to take any action in connection with the transition. Nasdaq Listing Expected to Broaden Access to Institutional Investors The return to Nasdaq forms part of Netlist\u2019s corporate development strategy as the company continues to pursue intellectual property monetisation and develop memory products targeting artificial intelligence applications. Management expects the Nasdaq listing to provide broader access to institutional investors and support the company\u2019s future growth initiatives. \u201cReturning to Nasdaq marks an important milestone for Netlist and its stockholders,\u201d said C.K. Hong, Chief Executive Officer of Netlist. \u201cIt reflects the significant progress we have made in monetizing our intellectual property, ongoing AI products development and building a debt-free balance sheet. With the broader access to institutional investors that a Nasdaq listing provides, and with AI computing driving demand for high-performance memory, Netlist is well positioned for its next phase of growth.\u201d AI Memory Development and Intellectual Property Remain Strategic Priorities Netlist develops advanced memory and storage solutions supported by a portfolio of patented technologies. The company continues to focus on intellectual property monetisation and the development of high-performance memory products designed to address the computing requirements of artificial intelligence applications. Management also highlighted the establishment of a debt-free balance sheet as part of the company\u2019s recent financial progress. Netlist Prepares for Transition from OTCQB to Nasdaq The approved uplisting represents a change in Netlist\u2019s trading venue while maintaining its existing NLST ticker symbol. The announcement did not include new financial results, revenue forecasts, capital raising plans or changes to earnings guidance. While management anticipates broader institutional investor access following the transition, the company did not quantify the potential impact on trading liquidity, institutional ownership or future financial performance. Netlist stock price Join the discussion: Connect with other investors on your favorite stocks or explore the top-talked-about stocks on our Breakout Boards. This article was written by the editorial team at InvestorsHub/ADVFN and is provided for informational purposes only. In some cases, editorial staff may use artificial intelligence\u2013b"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-19",
+     "kind": "me",
+     "text": "- `NLST 2 in 3: -15.8%.. +21.2%`: big recent swings, a $4.42 stock. - `AVXL 2 in 3: -15.5%.. +21.3% \u2026 20%+ day 23.7%`: results due within eight days. - Likeliest 20%+ days among the top of the list: `EMAT 20%+ day 25.8%` (a $0.74 stock moving about 16.7% a day), ..."
+    },
+    {
+     "at": "2026-11-05",
+     "kind": "me",
+     "text": "...- **339 winning trades made +$5,268, and 564 losing trades lost \u2212$5,718.** The gains and losses nearly cancel, and the losses won by about $450. - **Best trade:** +$98 on Netlist (NLST) in April 2021, up 50%. - **Worst trade:** \u2212$42 on Novavax (NVAX) in August 2022, down 35%. It gapped through the stop. - Only 3 in 8 trades won, and the winners were capped at +20%. That wasn't enough to make up for the steady stream of \u221210% stops...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.7791939842227693,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "KDP",
+   "score": 0.44857921891768165,
+   "attention": 0.02588304089326525,
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "1 story names it",
+    "12 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MBIN",
+   "score": 0.40965863031805777,
+   "attention": 0.018713584877294416,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "178 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "KNTK",
+   "score": 0.4095603825779223,
+   "attention": 0.018698269752434726,
+   "reasons": [
+    "50 stocks moved closely with it over the year",
+    "in the last note's theme \"Targa's deal for Kinetik is signed, below Friday's price\""
+   ]
+  },
+  {
+   "t": "ZS",
+   "score": 0.39429276627800286,
+   "attention": 0.016464406304388505,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "64 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "PANW",
+   "score": 0.3867828621767728,
+   "attention": 0.01546560186041459,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "20 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RLI",
+   "score": 0.3862691426884374,
+   "attention": 0.015399535201236464,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "45 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RCAT",
+   "score": 0.3655202665516569,
+   "attention": 0.012954329104768977,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "30 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "NET",
+   "score": 0.36388715440810293,
+   "attention": 0.012779224396058428,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "TRGP",
+   "score": 0.35223926057260313,
+   "attention": 0.011597098949347075,
+   "reasons": [
+    "60 stocks moved closely with it over the year",
+    "in the last note's theme \"Targa's deal for Kinetik is signed, below Friday's price\""
+   ]
+  },
+  {
+   "t": "LFST",
+   "score": 0.34467685083082483,
+   "attention": 0.010888801710017746,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B7) at 2026-11-30T12:06Z",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "NEO",
+   "score": 0.3290314670613736,
+   "attention": 0.009557791607713605,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "10 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "DKS",
+   "score": 0.3230166979923586,
+   "attention": 0.009090533718984817,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.31776427458416107,
+   "attention": 0.008701221571814109,
+   "reasons": [
+    "1 story names it",
+    "38 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "FLO",
+   "score": 0.3152909664793117,
+   "attention": 0.008523717103765042,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "KRSA",
+   "score": 0.3066964959999242,
+   "attention": 0.00793459202593194,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 5.5% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.30028132566578825,
+   "attention": 0.007521549636159875,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'Memory leads the chips again; Nvidia lags again'"
+   ]
+  },
+  {
+   "t": "EIG",
+   "score": 0.2984616492643135,
+   "attention": 0.007408353503486603,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "18 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "VFC",
+   "score": 0.2971771594657318,
+   "attention": 0.007329476787185699,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "19 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "LOGI",
+   "score": 0.278967386378775,
+   "attention": 0.006297520752822405,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "VSAT",
+   "score": 0.26824189018591144,
+   "attention": 0.00575907510464897,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  }
+ ]
+}

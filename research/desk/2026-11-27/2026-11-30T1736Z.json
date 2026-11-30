@@ -1,0 +1,509 @@
+{
+ "asof": "2026-11-27",
+ "at": "2026-11-30T17:36:23Z",
+ "calls": [],
+ "case_sha": "7bb7239b9a7c88be",
+ "check": "2026-11-30T1736Z",
+ "claims_noted": 3,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: PANW, NET, ZS (NET~PANW by s23; NET~ZS by s23; PANW~ZS by s23; PANW~ZS by s34; PANW~ZS by p:PANW~ZS; NET~ZS by p:NET~ZS)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.5% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +0.6% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +0.8% since the close (its usual day: 3.7%)"
+  },
+  "f:ABX:1": {
+   "text": "ABX 8-K 3.01, 8.01 at 2026-11-30T13:01Z: false000181428700018142872026-11-252026-11-250001814287us-gaap:CommonStockMember2026-11-252026-11-250001814287abl:FixedUnsecuredNotesMember2026-11-252026-11-25 -- Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing As previously disclosed in a Form 12b-25 Notification of Late Filing (the \u201cForm 12b-25\u201d) filed by Abacus Global Management, Inc. (the \u201cCompany\u201d) on November 17, 2026, the Company is dela",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125.htm"
+  },
+  "f:LFST:1": {
+   "text": "LFST share-sale filing (424B7) at 2026-11-30T12:06Z: Table of Contents -- Table of Contents Filed Pursuant to Rule 424(b)(7) Registration No. 333-279585 The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement is not an offer to sell these securities and is not soliciting an offer to buy these securities in any jurisdiction where the offer or sale is not permitted. Subject to Completion, Dated November 30, 2026 PRELIMINA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1845257/000119312526480843/d175429d424b7.htm"
+  },
+  "f:LIND:1": {
+   "text": "LIND 8-K 1.01, 7.01 at 2026-11-30T12:23Z: November 30, 2026 -- Exhibit 99.1 November 30, 2026 Lindblad Expeditions Announces Agreement to be Acquired by Advance Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK \u2013 November 30, 2026 Lindblad Expeditions Holdings, Inc. (\u201cLindblad\u201d or the \u201cCompany\u201d) (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to over 100 destinations across all seven continents, today anno",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_ex99-1.htm"
+  },
+  "f:NLST:1": {
+   "text": "NLST 8-K 5.02, 8.01 at 2026-11-30T13:30Z: Netlist Announces Uplisting to Nasdaq Global -- Exhibit 99.1 Netlist Announces Uplisting to Nasdaq Global Select Market IRVINE, Calif., Nov. 30, 2026 /PRNewswire/ -- Netlist, Inc. (OTCQB: NLST), the AI memory company, today announced that its common stock has been approved for listing on the Nasdaq Global Select Market, Nasdaq\u2019s highest listing tier, and is expected to begin trading under its existing ticker symbol, \u201cNLST,\u201d on Wednesday, December 2, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1282631/000110465926132631/tm2630611d1_ex99-1.htm"
+  },
+  "f:SMMT:1": {
+   "text": "SMMT 8-K 8.01 at 2026-11-30T14:13Z: Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months Global Phase III HARMONi-3 Study Is the First Glo -- Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"
+  },
+  "f:SR:2": {
+   "text": "SR 8-K 8.01 at 2026-11-30T13:42Z: Investor Contact: -- Investor Contact: Megan McPhail 314-309-6563 Megan.McPhail@SpireEnergy.com Media Contact: Jason Merrill 314-342-3300 Jason.Merrill@SpireEnergy.com SpireEnergy.com Exhbit 99.1 For Immediate Release Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes ST. LOUIS (November 30, 2026) \u2014 Spire Inc. (NYSE: SR) (\u201cSpire\u201d or the \u201cCompany\u201d) today announced that it intends to offer, subject to market and other conditions, $4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480977/sr-ex99_1.htm"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved +5.3%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +5.1%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.7%, Nasdaq 100 (QQQ) +1.3%, Russell 2000 (IWM) -0.0%, S&P 500 futures +0.5%, VIX -5.1% (in session)"
+  },
+  "m:ABX": {
+   "text": "ABX (Abacus Global Management, Inc.; Investment Advice) -10.3% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:BBWI": {
+   "text": "BBWI (Bath & Body Works, Inc.; Retail-Retail Stores, NEC) -8.0% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "m:CADL": {
+   "text": "CADL (Candel Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) -63.0% since the close (in session), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:COCO": {
+   "text": "COCO (Vita Coco Company, Inc.; Beverages) -6.0% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:DKS": {
+   "text": "DKS (DICK'S SPORTING GOODS, INC.; Retail-Miscellaneous Shopping Goods Stores) -7.7% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:FLO": {
+   "text": "FLO (FLOWERS FOODS INC; Food and Kindred Products) -7.5% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:GOOGL": {
+   "text": "GOOGL (Alphabet Inc.; Services-Computer Programming, Data Processing, Etc.) +6.3% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:KDP": {
+   "text": "KDP (Keurig Dr Pepper Inc.; Beverages) -4.9% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:LFST": {
+   "text": "LFST (LifeStance Health Group, Inc.; Services-Health Services) -5.2% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:LIND": {
+   "text": "LIND (LINDBLAD EXPEDITIONS HOLDINGS, INC.; Transportation Services) +24.5% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:LOGI": {
+   "text": "LOGI (LOGITECH INTERNATIONAL S.A.; Computer Peripheral Equipment, NEC) -4.9% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:NEO": {
+   "text": "NEO (NEOGENOMICS INC; Services-Testing Laboratories) +8.3% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:NET": {
+   "text": "NET (Cloudflare, Inc.; Services-Prepackaged Software) +10.3% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:NLST": {
+   "text": "NLST (NETLIST INC; Semiconductors & Related Devices) +27.9% since the close (in session), outside its 2-in-3 range (-13%..+17%)"
+  },
+  "m:PANW": {
+   "text": "PANW (Palo Alto Networks Inc; Computer Peripheral Equipment, NEC) +11.2% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:SMMT": {
+   "text": "SMMT (Summit Therapeutics Inc.; Pharmaceutical Preparations) +87.5% since the close (in session), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:SR": {
+   "text": "SR (SPIRE INC; Natural Gas Distribution) -4.0% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:VFC": {
+   "text": "VFC (V F CORP; Men's & Boys' Furnishgs, Work Clothg, & Allied Garments) -5.1% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:ZS": {
+   "text": "ZS (Zscaler, Inc.; Services-Computer Programming Services) +7.7% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "n:CADL": {
+   "text": "CADL accounts: market value $464.3 m; cash and equivalents $203.1 m (2026-09-30; investments not counted); net income $-99.1 m over the four quarters to 2026-09-30; that cash alone covers about 8.2 quarters of such losses"
+  },
+  "n:SMMT": {
+   "text": "SMMT accounts: market value $8.5 bn; cash and equivalents $150.8 m (2026-09-30; investments not counted); net income $-832.7 m over the four quarters to 2026-09-30; that cash alone covers about 0.7 quarters of such losses"
+  },
+  "p:NET~ZS": {
+   "text": "NET and ZS: market-adjusted daily returns correlated 0.56 over the last 250 sessions; ZS +7.7% since the close"
+  },
+  "p:PANW~ZS": {
+   "text": "PANW and ZS: market-adjusted daily returns correlated 0.66 over the last 250 sessions; ZS +7.7% since the close"
+  },
+  "s1": {
+   "text": "2026-11-30T13:49Z investorshub.advfn.com: Candel Therapeutics Shares Fall 44% After FDA Raises Concerns Over Prostate Cancer Treatment Application -- Candel Therapeutics (NASDAQ:CADL) shares fell 44% after the biotechnology company disclosed that the US Food and Drug Administration (FDA) considers the clinical data package supporting its planned Biologics License Application (BLA) for aglatimagene besadenovec insufficient to support filing. The investigational treatment is being developed for pa",
+   "url": "https://investorshub.advfn.com/market-news/article/40891/candel-therapeutics-shares-fall-44-after-fda-raises-concerns-over-prostate-cancer-treatment-application?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-11-30T12:33Z www.wsj.com: Cond\u00e9 Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad -- Advance, which houses the Newhouse family\u2019s media empire, has been investing in live experiences for years.",
+   "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-11-30T16:02Z www.tikr.com: Palo Alto Soars 10% as AI Encryption Rumors Swirl Through Cybersecurity Stocks -- Key TakeawaysPalo Alto Networks jumped 10% today with no news of its own, on rumors that an AI lab had cracked RSA encryption. No lab has shown such a break, so the rally rests on speculation.",
+   "url": "https://www.tikr.com/blog/palo-alto-soars-10-as-ai-encryption-rumors-swirl-through-cybersecurity-stocks?ref=yahoofinance&tlnk=yf-261130-v39qwp54&.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-11-30T15:47Z stocktwits.com: NLST Stock Sees Biggest Single-Day Gain Since August On Nasdaq Return After 8 Years: CEO Sees 'Next Phase Of Growth' -- The shares are scheduled to begin trading on Nasdaq on Wednesday, under the existing NLST ticker.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nlst-stock-sees-biggest-single-day-gain-since-august-on-nasdaq-return-after-8-years-ceo-sees-next-phase-of-growth/cNR4j2gR982?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-11-30T15:40Z investorshub.advfn.com: Netlist Secures Nasdaq Global Select Market Listing Approval, with Trading Expected to Begin December 2 -- Netlist, Inc. (USOTC:NLST), a developer of advanced memory and storage solutions for artificial intelligence computing, announced that its common stock has been approved for listing on the Nasdaq Global Select Market, Nasdaq\u2019s highest listing tier.",
+   "url": "https://investorshub.advfn.com/market-news/article/40916/netlist-secures-nasdaq-global-select-market-listing-approval-with-trading-expected-to-begin-december-2?.tsrc=rss"
+  },
+  "s19": {
+   "text": "2026-11-30T16:00Z finance.yahoo.com: Black Friday recap: Nike, Lululemon, & more of retail's biggest winners and losers -- Yahoo Finance Executive Editor Brian Sozzi takes a closer look at the holiday season's retail winners and losers so far.",
+   "url": "https://finance.yahoo.com/video/black-friday-recap-nike-lululemon-160000015.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-11-30T13:29Z finance.yahoo.com: Candel Therapeutics stock sinks 44% on FDA regulatory setback -- Investing.com -- Candel Therapeutics (NASDAQ:CADL) stock fell 44% after the company disclosed that the U.S. Food and Drug Administration (FDA) indicated its planned Biologics License Application (BLA) for aglatimagene besadenovec, a treatment for newly diagnosed, localized, intermediate- to high-risk prostate cancer, is insufficient to support filing.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/candel-therapeutics-stock-sinks-44-132941065.html?.tsrc=rss"
+  },
+  "s26": {
+   "text": "2026-11-30T11:45Z finance.yahoo.com: Spire Inc. Announces Proposed Offering of $450 Million of Convertible Senior Notes -- Spire Inc. (NYSE: SR) (\"Spire\" or the \"Company\") today announced that it intends to offer, subject to market and other conditions, $450 million aggregate principal amount of convertible senior notes due 2029 (the \"Notes\") in a private offering (the \"Offering\") to persons reasonably believed to be qualified institutional buyers pursuant to Rule 144A under the Securities Act o",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spire-inc-announces-proposed-offering-114500965.html?.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-11-30T16:21Z www.tikr.com: YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It -- Key TakeawaysYouTube has reportedly agreed in principle to pay about $3 billion to thousands of US school districts over addiction claims, the largest corporate settlement ever with US school districts. For Alphabet (GOOG), that\u2019s a one-time cost of about $0.",
+   "url": "https://www.tikr.com/blog/youtube-school-district-settlement-alphabet-can-afford-it?ref=yahoofinance&tlnk=yf-261130-3q6g27xj&.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-11-30T12:05Z finance.yahoo.com: NeoGenomics Secures Medicare Coverage for RaDaR ST in Colorectal Cancer -- FORT MYERS, Fla., November 30, 2026--NeoGenomics secured CMS MolDX coverage approval for its RaDaR\u00ae ST MRD assay in colorectal cancer, effective March 23, 2026.",
+   "url": "https://finance.yahoo.com/healthcare/articles/neogenomics-secures-medicare-coverage-radar-120500254.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-11-30T15:21Z finance.yahoo.com: LifeStance Health Group Announces Pricing of Secondary Public Offering -- SCOTTSDALE, Ariz., Nov. 30, 2026 (GLOBE NEWSWIRE) -- LifeStance Health Group, Inc. (\u201cLifeStance\u201d or the \u201cCompany\u201d) (Nasdaq: LFST), one of the nation\u2019s largest providers of virtual and in-person outpatient mental health care, today announced the pricing of a secondary underwritten public offering of 50,543,956 shares of LifeStance\u2019s common stock, par value $0.01 per share (the \u201cCommon St",
+   "url": "https://finance.yahoo.com/healthcare/articles/lifestance-health-group-announces-pricing-152100411.html?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-11-30T11:51Z finance.yahoo.com: LifeStance Health Group Announces Launch of Secondary Public Offering -- SCOTTSDALE, Ariz., Nov. 30, 2026 (GLOBE NEWSWIRE) -- LifeStance Health Group, Inc. (\u201cLifeStance\u201d or the \u201cCompany\u201d) (Nasdaq: LFST), one of the nation\u2019s largest providers of virtual and in-person outpatient mental health care, today announced that pursuant to a shelf registration statement filed with the Securities and Exchange Commission (the \u201cSEC\u201d), certain stockholders of the Company (t",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lifestance-health-group-announces-launch-115100615.html?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-11-30T08:27Z www.tikr.com: Not Good: CrowdStrike Will Pay $43.9 Billion in Stock for Zscaler, and Its Shares Are Falling -- Key TakeawaysCrowdStrike (CRWD:NASDAQ) shares fell 9% after it agreed to buy Zscaler (ZS:NASDAQ) for $43. 9 billion in stock.",
+   "url": "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall?ref=yahoofinance&tlnk=yf-261130-q4m2x78h&.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-11-30T13:02Z finance.yahoo.com: J.P. Morgan cuts Logitech to underweight on growth, cost worries; shares down 3% -- Investing.com -- Swiss peripherals maker Logitech International\u2019s shares were down over 3% on Monday after J.P. Morgan cut its rating to \"underweight\" from \"neutral,\u201d saying it expects slower revenue growth and rising costs to squeeze profit.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-cuts-logitech-130222791.html?.tsrc=rss"
+  },
+  "s39": {
+   "text": "2026-11-30T16:47Z finance.yahoo.com: Stock Market Today: Dow Up, Nvidia Slips Ahead Of Huang Testimony; These Black Friday Sales Pop (Live Coverage) -- Stock Market Today: The Dow Jones index rises Monday, but Nvidia slips ahead of Jensen Huang's congressional testimony. Chip plays pop.",
+   "url": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss"
+  },
+  "s40": {
+   "text": "2026-11-30T16:05Z finance.yahoo.com: Wall Street goes Cyber Monday shopping for chip stocks \u2014 just not Nvidia -- A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia.",
+   "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-11-30T16:15Z www.proactiveinvestors.com: Summit Therapeutics surges 88% as lung cancer drug beats Merck's Keytruda in late-stage trial -- Summit Therapeutics PLC (NASDAQ:SMMT) shares surged 88% to US$19.94 after its experimental lung cancer drug ivonescimab outperformed Merck's Keytruda in a global Phase III trial. The combination of ivonescimab and chemotherapy extended median progression-free survival by four months compared...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102671/summit-therapeutics-surges-88-as-lung-cancer-drug-beats-merck-s-keytruda-in-late-stage-trial-1102671.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-11-30T16:35Z finance.yahoo.com: Lindblad Expeditions to Go Private in $3.2 Billion Deal With Conde Nast Parent Advance -- Lindblad Expeditions (LIND) agreed to be acquired and taken private by Conde Nast parent Advance in",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-private-3-2-163514741.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-11-30T1331Z), theme \"Targa's deal for Kinetik is signed, below Friday's price\": Targa agreed to buy Kinetik for $26.25 in cash and 0.1042 Targa shares a share, about $13.3 bn with debt, to close in the first quarter of 2027 (s6, s9). Kinetik is -7.1% before the open and Targa +1.6% (m:KNTK, p:KNTK~TRGP)."
+  },
+  "t2": {
+   "text": "the last note (2026-11-30T1331Z), theme 'Three drug companies, three verdicts': Summit +71.7%: its drug beat the standard one in a large late-stage lung cancer trial (s2). Candel -43.5%: the FDA's minutes say its planned application is not sufficient to file (s1). Zenas -16.0%: its mid-stage lupus trial missed its main goal (s5, f:ZBIO:1). Each move is the company's own and rests on real trading (m:SMMT, m:CADL, m:ZBIO)."
+  },
+  "t3": {
+   "text": "the last note (2026-11-30T1331Z), theme 'Memory leads the chips again; Nvidia lags again': Memory and storage makers rose most among large companies before the open (Seagate +7.2%, SanDisk +6.4%, Micron higher) after a rally in Asian tech stocks, while Nvidia was lower (StockTitan). Microchip rose 3.38% on a spin-off plan and a raised sales forecast (StockTitan)."
+  }
+ },
+ "note": {
+  "backdrop": "At midday the indexes are up and most stocks are not. The S&P 500 fund is +0.7% and the Nasdaq 100 fund +1.3% against Friday's close, small caps are flat, the VIX is down 5% (k). But only 40% of the 2,452 stocks checked are up and the median stock is -0.4% (the check's list): the gain is a few large companies, chips above all. The median chip stock is +5.1% and printed circuit board makers +5.3% (g:3674, g:3672). Yahoo Finance reports the S&P 500 is pressing against its 200-day average from below, where it has closed every session since Nov 17, with more NYSE stocks falling than rising early on (s40). The dollar is +0.5%, more than its usual day; the 10-year yield +0.03 point, oil +0.8%, gold +0.6% (d:dollar, d:10-year yield, d:oil, d:gold). The Dallas Fed's Texas factory production index fell 11 points to 4.4 (StockTitan). Four stocks are outside their 9-in-10 range and 33 outside their 2-in-3 range, still far fewer than a usual week ends with. This morning's single-trade prints are gone: Universal Logistics is -1.4%, not -26%.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3672",
+   "d:dollar",
+   "d:10-year yield",
+   "d:oil",
+   "d:gold",
+   "s40",
+   "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-11-30T1736Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-11-30T12:19:55Z",
+    "says": "Updated 11:14 a.m. ET. At 11:02 a.m. ET against Friday's close: SPY +0.34%, QQQ +0.80%, IWM -0.35%; Seagate +9.63%, Western Digital +9.2%; Summit +88.8% (it was +70.9% an hour earlier); Sol-Gel +191.35%. Nvidia was -2.5% at 9:05 a.m. ET and -1.2% at 10:02; in a 9:00 a.m. ET release it said it is expanding its export control compliance: a chief compliance officer role reporting to the chief executive and the board, and a requirement that some cloud providers outside the US use a tool that confirms where its chips are. The Dallas Fed's Texas factory production index fell 11 points to 4.4. Lindblad +24.1% on Advance's $41.00 cash offer; Kinetik -6.7% on Targa's offer valued at $56.00 by Targa's Nov 25 close.",
+    "tier": "reported",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-30T16:05:38Z",
+    "says": "Yahoo Finance: memory makers Seagate, Western Digital, SK hynix and Micron led chips higher with Broadcom; Morgan Stanley replaced Nvidia with Broadcom as its top chip pick; Nvidia is down more than a quarter for November and its chief executive faces Congress this week; Alphabet and Tesla lifted the large technology stocks; the S&P 500 has closed below its 200-day moving average every session since Nov 17 and sat just under it on Monday morning; more NYSE stocks were falling than rising early on.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-30T16:02:19Z",
+    "says": "TIKR: Palo Alto Networks rose 10% with no news of its own as cybersecurity stocks rallied on online rumours that an AI lab had cracked RSA encryption; no lab has shown such a break (CoinDesk); Cloudflare rose 9% and Zscaler 8%; Okta reports on Tuesday after the close. Palo Alto's last quarter (Nov 18): revenue $3.44 billion, up 39%, with a raised year's forecast.",
+    "ticker": "PANW",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/palo-alto-soars-10-as-ai-encryption-rumors-swirl-through-cybersecurity-stocks"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-30T14:53:00Z",
+    "says": "TIKR: CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9 billion: 1.135 CrowdStrike shares for each Zscaler share, so the value moves with CrowdStrike's stock; CrowdStrike's holders will own 84.1% of the combined company; closing is expected in the second half of CrowdStrike's fiscal 2028.",
+    "ticker": "ZS",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Still a little under the offer: the market expects it to close.",
+    "cause": "Lindblad holds +24.5% on Advance's offer of $41.00 a share in cash (f:LIND:1, m:LIND). Headlines now put the deal at $3.2 bn with debt against the $2.7 bn first reported for the shares (s8, s11).",
+    "evidence": [
+     "f:LIND:1",
+     "s8",
+     "s11",
+     "m:LIND"
+    ],
+    "kind": "reported",
+    "t": "LIND"
+   },
+   {
+    "beneath": "A listing on a main exchange lets more funds own a stock; and it is a memory company on a day memory leads (g:3674). Inside its 9-in-10 range: this stock moves 8% on a usual day lately.",
+    "cause": "Netlist +27.9%: its shares were approved to list on the Nasdaq Global Select Market from Wednesday, Dec 2, after years on the over-the-counter market (f:NLST:1, s16, s17).",
+    "evidence": [
+     "f:NLST:1",
+     "s16",
+     "s17",
+     "m:NLST",
+     "g:3674"
+    ],
+    "kind": "reported",
+    "t": "NLST"
+   },
+   {
+    "beneath": "Late accounts, then the exchange's notice: the order the mosaic's late-accounts picture is built on. A notice like this starts a clock for the company to file.",
+    "cause": "Abacus Global -10.3%: the New York Stock Exchange told it on Nov 25 that it is out of compliance because its quarterly report for September is late (f:ABX:1).",
+    "evidence": [
+     "f:ABX:1",
+     "m:ABX"
+    ],
+    "kind": "reported",
+    "t": "ABX"
+   },
+   {
+    "beneath": "A secondary offering is existing holders selling, usually at a discount to the last price; the stock moves to that price.",
+    "cause": "LifeStance -5.2%: holders are selling shares in a secondary offering launched and priced today (f:LFST:1, s31, s32).",
+    "evidence": [
+     "f:LFST:1",
+     "s31",
+     "s32",
+     "m:LFST"
+    ],
+    "kind": "reported",
+    "t": "LFST"
+   },
+   {
+    "beneath": "As this morning: notes that can become shares, and their buyers often sell the stock against them.",
+    "cause": "Spire -4.0% on its plan to sell $450 million of convertible notes, now on real trading (f:SR:2, s26, m:SR).",
+    "evidence": [
+     "f:SR:2",
+     "s26",
+     "m:SR"
+    ],
+    "kind": "reported",
+    "t": "SR"
+   },
+   {
+    "beneath": "A settlement is a cost, so it does not explain a rise by itself; my inference is that most of the move is the day's buying of the largest technology companies. The size is not explained by anything I read.",
+    "cause": "Alphabet +6.3%, outside its 2-in-3 range. Reported today: YouTube has agreed in principle to pay about $3 billion to settle with US school districts (s27), and Yahoo Finance names Alphabet with Tesla as lifting the large technology stocks (s40).",
+    "evidence": [
+     "s27",
+     "s40",
+     "m:GOOGL"
+    ],
+    "kind": "inferred",
+    "t": "GOOGL"
+   },
+   {
+    "beneath": "Coverage decides whether a test is paid for; this is revenue the company could not bill before.",
+    "cause": "NeoGenomics +8.3%: Medicare will cover its RaDaR ST test in colorectal cancer (s30).",
+    "evidence": [
+     "s30",
+     "m:NEO"
+    ],
+    "kind": "reported",
+    "t": "NEO"
+   },
+   {
+    "beneath": "An analyst's opinion, not an event.",
+    "cause": "Logitech -4.9%: J.P. Morgan cut it to underweight on growth and cost worries (s36).",
+    "evidence": [
+     "s36",
+     "m:LOGI"
+    ],
+    "kind": "reported",
+    "t": "LOGI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Nvidia's release answers Friday's report that barred chips were installed in Shanghai: a compliance officer who reports to the board, and a tool that confirms where chips are. Reported: the release and the stock's path. My inference: the company is treating where its chips end up as a real gap, and the market took the step as dealing with it, since the stock won back three points afterwards. What sits under the day is narrower than the index suggests. Consumer names fall together with no report I have read: Bath & Body Works -8.0%, Dick's -7.7%, Flowers Foods -7.5%, Vita Coco -6.0%, V.F. -5.1%, Keurig Dr Pepper -4.9% (m:BBWI, m:DKS, m:FLO, m:COCO, m:VFC, m:KDP). A Black Friday recap is in the feeds, as a video I could not read (s19). The cause of the consumer fall stays open.",
+    "cause": "Chips carry the day: Western Digital +9.9%, Seagate +9.1%, Micron +8.0%, Broadcom +5.1% by the check, the median chip stock +5.1% (g:3674), while 60% of all stocks are down (the check's list). Nvidia is +0.9% after being -2.5% at 9:05 a.m. ET (StockTitan). Reported behind that: Morgan Stanley replaced Nvidia with Broadcom as its top chip pick, an opinion (s40); Nvidia announced wider export-control checks at 9:00 a.m. ET (StockTitan); its chief executive is due before Congress this week (s40, s39).",
+    "evidence": [
+     "t3",
+     "k",
+     "g:3674",
+     "s39",
+     "s40",
+     "s19",
+     "m:BBWI",
+     "m:DKS",
+     "m:FLO",
+     "m:COCO",
+     "m:VFC",
+     "m:KDP",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+     "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html"
+    ],
+    "kind": "reported",
+    "mechanism": "The same split as Friday and this morning (t3): memory and the wider chip trade rise, Nvidia trails. The S&P 500 is weighted by size, so a few giants lift it while most stocks fall (s40).",
+    "members": [
+     "NVDA",
+     "MU",
+     "AVGO",
+     "BBWI",
+     "DKS",
+     "KDP",
+     "FLO"
+    ],
+    "name": "The index is up; the usual stock is not",
+    "read_through": [],
+    "watch": "The close: the S&P 500 against its 200-day average; Nvidia against $150.49; whether more stocks rise than fall by the close. A report on holiday sales that explains the retailers."
+   },
+   {
+    "beneath": "This is a rally on something nobody has shown. Reported: the rumour and the denial that any break has been demonstrated. My inference: the gains have nothing under them unless a lab comes forward, so they can leave as fast as they came. It matters for three reports this week: Rubrik reports tonight, Okta on Tuesday and Zscaler on Wednesday, each now 5% to 8% higher than on Friday for a reason that has nothing to do with its results. A stock that runs up into its report falls on the report session a little more often (X1a; a tilt of the odds, not a trade).",
+    "cause": "Palo Alto Networks +11.2%, Cloudflare +10.3%, Zscaler +7.7%, with CrowdStrike +7.4%, Okta +7.3%, Rubrik +5.1% and SentinelOne +3.9% inside their ranges (c1, m:PANW, m:NET, m:ZS). TIKR reports the group rose on online rumours that an AI lab had cracked RSA, the encryption behind many logins and websites, and that no lab has shown such a break (s13).",
+    "evidence": [
+     "c1",
+     "s13",
+     "s34",
+     "m:PANW",
+     "m:NET",
+     "m:ZS",
+     "p:PANW~ZS",
+     "p:NET~ZS",
+     "https://www.tikr.com/blog/palo-alto-soars-10-as-ai-encryption-rumors-swirl-through-cybersecurity-stocks",
+     "https://www.tikr.com/blog/crowdstrike-zscaler-acquisition-43-9-billion-stock-deal-shares-fall"
+    ],
+    "kind": "reported",
+    "mechanism": "If the rumour were true, encryption would have to be replaced everywhere and security vendors would be paid for it (s13; the article's reading). Zscaler's move is partly arithmetic: CrowdStrike is buying it for 1.135 of its own shares, so Zscaler follows CrowdStrike (s34, p:PANW~ZS).",
+    "members": [
+     "PANW",
+     "NET",
+     "ZS"
+    ],
+    "name": "Security software jumps on a rumour",
+    "read_through": [],
+    "watch": "A lab or a researcher showing a break, or a clear denial. Rubrik's report tonight, Okta's on Tuesday, Zscaler's on Wednesday."
+   },
+   {
+    "beneath": "The first prices understated both big moves: regular trading took Summit twenty points higher and Candel twenty points lower. In money, Summit's rise is about $7.4 bn on $8.5 bn and Candel's fall about $0.29 bn on $0.46 bn (n:SMMT, n:CADL). Zenas's recovery says the market does not treat the lupus trial as the centre of that company; that is my inference from the price.",
+    "cause": "The open added to two of the three (t2). Summit is +87.5% against +71.7% before the open, with its results now in an 8-K (m:SMMT, f:SMMT:1, s5). Candel is -63.0% against -43.5% (m:CADL, s1, s2). Zenas has won back most of its fall: -5.3% by the check against -16.0%, back inside its range.",
+    "evidence": [
+     "t2",
+     "s1",
+     "s2",
+     "s5",
+     "f:SMMT:1",
+     "m:SMMT",
+     "m:CADL",
+     "n:SMMT",
+     "n:CADL"
+    ],
+    "kind": "reported",
+    "mechanism": "Unchanged (t2): a yes for Summit's lung cancer drug against the leading one, a no from the FDA on how Candel's trial was run, a missed mid-stage trial for Zenas.",
+    "members": [
+     "SMMT",
+     "CADL",
+     "ZBIO"
+    ],
+    "name": "Three drug companies, three verdicts",
+    "read_through": [],
+    "watch": "The close. A sale of new shares by Summit after an 88% rise (the mosaic's chance before today: 4.6% against 0.9% usually; a chance of a filing, not a direction)."
+   },
+   {
+    "beneath": "Targa's rise is the other half of this morning's reading: the market had feared a higher price and is paying Targa back for not paying it (t1). Nothing new is reported.",
+    "cause": "Unchanged terms (t1): $26.25 in cash and 0.1042 Targa shares for each Kinetik share. Kinetik is -5.3% by the check and Targa +3.4% (the check's list).",
+    "evidence": [
+     "t1",
+     "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    ],
+    "kind": "reported",
+    "mechanism": "With Targa up 3.4% from $280.55 the package is worth about $56.48, and Kinetik at -5.3% from $59.76 is about $56.59: the stock now trades at the deal's value, as a signed deal should (t1).",
+    "members": [
+     "KNTK",
+     "TRGP"
+    ],
+    "name": "Targa's deal for Kinetik is signed, below Friday's price",
+    "read_through": [],
+    "watch": "The merger agreement in an 8-K; the vote of Kinetik's shareholders."
+   }
+  ],
+  "threads": [
+   "The close and tonight's scan: does the S&P 500 get back above its 200-day average; do more stocks rise than fall?",
+   "Security software's jump on the RSA rumour: a demonstration or a denial. Rubrik reports tonight, Okta on Tuesday, Zscaler on Wednesday, each after a 5-8% run-up today.",
+   "Why consumer names fell together (Bath & Body Works, Dick's, Flowers Foods, Vita Coco, V.F., Keurig Dr Pepper): no report read yet.",
+   "Nvidia: its chief executive before Congress this week; the export-control steps; S&P Global Ratings' watch on its credit rating.",
+   "Summit: a sale of new shares after +88%; its talks with regulators. Candel: its plan to file in mid-2027.",
+   "Kinetik and Targa: the merger agreement in an 8-K; the vote.",
+   "RLI -6.3% with no news: a cause, or an insurance-wide move.",
+   "Tesla and SpaceX: a merger reported by The Wall Street Journal, not announced.",
+   "Against the analysts: readout Dec 4.",
+   "The job openings survey, Tuesday Dec 1 at 10 a.m. ET.",
+   "Tariff proposals: comments due Jan 5, 2027, hearings from Jan 25."
+  ],
+  "unexplained": [
+   {
+    "t": "RLI",
+    "tried": "-6.3%, outside its 9-in-10 range; no filing and no story; the price source shows no dividend today. Insurers are down with it (Employers Holdings -4.2%; the median of 44 insurers -1.3%), and a headline says Progressive was downgraded (s42), which does not name RLI (m:RLI, m:EIG)."
+   },
+   {
+    "t": "RCAT",
+    "tried": "+21.9%, inside its 9-in-10 range; no filing and no story (m:RCAT)."
+   },
+   {
+    "t": "VSXY",
+    "tried": "+9.7% with no filing and no story naming it; it reports on Thursday (m:VSXY, s29)."
+   },
+   {
+    "t": "VSAT",
+    "tried": "+10.7%; no filing and no story (m:VSAT)."
+   },
+   {
+    "t": "KRSA",
+    "tried": "+12.5%; no filing and no story (m:KRSA)."
+   },
+   {
+    "t": "MBIN",
+    "tried": "-6.0%; no filing; its one story is from Sunday and gives no cause (m:MBIN, s12)."
+   },
+   {
+    "t": "LVS",
+    "tried": "-5.6%; no filing and no story (m:LVS)."
+   },
+   {
+    "t": "UTHR",
+    "tried": "-4.5%; no filing and no story (m:UTHR)."
+   },
+   {
+    "t": "PSEC",
+    "tried": "-6.8%; no filing and no story (m:PSEC)."
+   },
+   {
+    "t": "CASY",
+    "tried": "-4.3%; nothing in its feed gives a cause (m:CASY)."
+   }
+  ]
+ },
+ "recorded_at": "2026-11-30T17:39:50Z"
+}
