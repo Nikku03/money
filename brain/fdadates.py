@@ -5,6 +5,7 @@ it, read from its 8-Ks.
     python -m brain fdadates build                            # the library of dated events, from what was read
     python -m brain fdadates calendar [--days 90]             # decisions due, the soonest first
     python -m brain fdadates show TICKER                      # a company's dates, as it announced them
+    python -m brain fdadates score                            # the forward record: each decision since FORWARD
 
 Asked for on 2026-11-30: "how can we pin point to a stock or series of stocks and in which way?" A decision date
 (the "PDUFA date") is the one kind of large move whose day is public weeks or months ahead. Companies name it in
@@ -22,7 +23,13 @@ is not in the search, so the day it was filed is not counted). When a company la
 same review the old one simply stops being repeated; ``events`` keeps both, each with the last filing that named
 it, and ``current`` is the latest set a company has named.
 
-Nothing here is a forecast. A date says when to look; which way the FDA rules is not in it.
+What was tested (U1a PASS, ``brain/research/fdatest.py``, research/RESULTS.md): across such a date, from the close
+before it to the close after it, stocks fell more than their own usual two sessions, on 2011-2023 and again on
+2024-2026 (a mean -2.88% against SPY, median -0.42%, 45% rose). That is a lean in the average, carried by the falls
+of 20%+ (8% of decisions against 5% for rises of 20%+): most single decisions do not fall much, and many rise.
+``score`` keeps the forward record of every decision from FORWARD on. A date can also be wrong: a company may move
+it by a press release that is never furnished on an 8-K (Vertex's Nov 30, 2026 date was moved to Feb 28, 2027 that
+way), so the calendar shows when each date was last named.
 """
 from __future__ import annotations
 
@@ -43,6 +50,8 @@ DOC = "https://www.sec.gov/Archives/edgar/data/{cik}/{adsh}/{name}"
 PAGE = 100                 # hits a page of the search
 MAX_AHEAD = 550            # a decision date this far after its filing is a misread
 STALE = 200                # a date last named this many days ago is no longer repeated: dropped from ``current``
+FORWARD = "2026-12-01"     # the forward record starts with decisions due on or after this day (after U1a was run)
+MIN_FORWARD = 30           # decisions in the forward record before it says anything
 READER = 1
 
 _MONTHS = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
@@ -233,8 +242,11 @@ def calendar_lines(evs: list[dict], asof: str, days: int = 90) -> list[str]:
         left = (date.fromisoformat(e["date"]) - date.fromisoformat(asof)).days
         L.append(f"  {e['date']} (in {left} days)  {e['t'] or '?':<6} {e['company'] or ''}: first named {e['first']}, "
                  f"last {e['last']}, in {e['n']} filing{'s' if e['n'] != 1 else ''}")
-    L.append("A date says when to look. The FDA can rule earlier or move the date, and which way it rules is not in "
-             "the calendar: untested, not a forecast (docs/FDADATES.md).")
+    L.append("Tested (U1a PASS, research/RESULTS.md): across such dates stocks fell more than usual on average, 2011-2023 "
+             "and 2024-2026 (mean -2.88% against SPY from the close before to the close after, median -0.42%, 45% "
+             "rose). A lean in the average, carried by a few large falls; not a call on any one company. A date may "
+             "have been moved by a release never filed on an 8-K: check the last time it was named "
+             "(docs/FDADATES.md).")
     return L
 
 
@@ -249,6 +261,36 @@ def show_lines(evs: list[dict], ticker: str) -> list[str]:
     return L
 
 
+def forward(evs: list[dict], series: dict, asof: str) -> list[dict]:
+    """Every decision from FORWARD whose window has closed by ``asof``: its move from the close before the date to
+    the close after it and the stock's own usual two sessions, both against SPY (U1a's measure, kept live)."""
+    from brain.research import fdatest
+    out = []
+    for e in evs:
+        if not (FORWARD <= e["date"] < asof) or e.get("t") not in series:
+            continue
+        cal, ex = series[e["t"]]
+        out += fdatest.stock_rows(cal, ex, [e], "U1a")
+    return sorted(out, key=lambda r: r["date"])
+
+
+def score_lines(rows: list[dict]) -> list[str]:
+    if not rows:
+        return [f"No decision from {FORWARD} on has closed its window yet."]
+    import numpy as np
+    mv = np.array([r["move"] for r in rows])
+    val = np.array([r["value"] for r in rows])
+    L = [f"Forward record from {FORWARD}: {len(rows)} decisions closed. From the close before each date to the close "
+         f"after it: mean {mv.mean() * 100:+.2f}% against SPY, median {np.median(mv) * 100:+.2f}%, {np.mean(mv > 0) * 100:.0f}% "
+         f"rose; {val.mean() * 100:+.2f} points worse than each stock's usual two sessions. (U1a on 2024-2026: -2.88%, "
+         f"median -0.42%, 45% rose.)"]
+    for r in rows[-10:]:
+        L.append(f"  {r['date']} {r['t']:<6} {r['move'] * 100:+.1f}% (its usual {r['own'] * 100:+.1f}%)")
+    if len(rows) < MIN_FORWARD:
+        L.append(f"Under {MIN_FORWARD} decisions this record says nothing yet, either way.")
+    return L
+
+
 def _cmd(a) -> int:
     if a.action == "read":
         res = collect(a.first, a.last or int(today()[:4]))
@@ -259,6 +301,12 @@ def _cmd(a) -> int:
         print(f"{len(evs)} dated events of {len({e['cik'] for e in evs})} companies written to {library_path()}")
         return 0
     evs = load()
+    if a.action == "score":
+        from brain.bank import Bank
+        from brain.research import fdatest
+        ser = fdatest.series_from_bank(Bank(), {e["t"] for e in evs if e.get("t") and e["date"] >= FORWARD})
+        print("\n".join(score_lines(forward(evs, ser, today()))))
+        return 0
     if a.action == "calendar":
         print("\n".join(calendar_lines(evs, today(), a.days)))
     else:
@@ -270,7 +318,7 @@ def _cmd(a) -> int:
 def add_cli(sub) -> None:
     p = sub.add_parser("fdadates", help="FDA decision dates as companies announced them in their 8-Ks: a calendar of "
                                         "large moves whose day is known ahead")
-    p.add_argument("action", choices=["read", "build", "calendar", "show"])
+    p.add_argument("action", choices=["read", "build", "calendar", "show", "score"])
     p.add_argument("tickers", nargs="*")
     p.add_argument("--from", dest="first", type=int, default=2011)
     p.add_argument("--to", dest="last", type=int, default=None)

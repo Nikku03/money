@@ -251,4 +251,12 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   jumps come from: yes (top 20% of stocks holds 82%). Which way: no (a jump-only model adds nothing; crashes sit
   beside jumps). Buying the list: positive on paper, not trusted (survivorship, costs); in the nine live scans it
   lost. Built `brain moonshots list|score` (5 tests), docs/MOONSHOTS.md, CLAUDE.md item 21.
+## 2026-11-30: a stock, a day and a way
+
+- Checks before the open and at midday (Targa signed for Kinetik at almost no premium, my Friday reading wrong;
+  Summit +88%, Candel -63%; security software jumped on an unproven RSA rumour).
+- "how can we pin point to a stock or series of stocks and in which way?": built the FDA decision-date calendar from
+  every 8-K since 2011 naming a PDUFA date; on 2011-2023 stocks fell across their dates; declared U1a and ran it
+  once on 2024-2026: PASS (-2.88% against SPY, median -0.42%, 45% rose). The first tested direction that names the
+  stocks and the day ahead; a lean of the group, not a call on one company.
 

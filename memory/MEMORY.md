@@ -304,6 +304,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   apply through Reddit's help centre. When a key exists: `reddit check`, then `reddit collect` at every
   after-close check; declare a test after about eight weeks of record.
 
+## FDA decision dates and U1a PASS (2026-11-30; `docs/FDADATES.md`, `brain/fdadates.py`, `brain/research/fdatest.py`)
+
+- The person: "but how can we pin point to a stock or series of stocks and in which way?" Answer built: the one
+  kind of big move whose day is public ahead, the FDA decision (PDUFA) date. SEC full-text search
+  (efts.sec.gov/LATEST/search-index, keyless with the SEC user agent) for 8-Ks naming "PDUFA", 2011-2026: 4,462
+  documents read (about 90 minutes), 1,045 events of 350 companies in `var/fdadates/` (outside git). Prices for
+  missing event tickers were fetched with `brain ingest T --skip sec filings news` (prices only).
+- TRAIN 2011-2023: no run-up into the date; across it (close d-1 to close d+1) -3.66% against SPY, median -0.89%,
+  39% rose, -3.73% against the stock's own usual (t -4.8), both halves; 20 sessions after -3.32% event by event but
+  p 0.11 by month, NOT declared.
+- **U1a PASS (2026-11-30):** 2024-01..2026-09, 210 decisions of 93 stocks in 31 months, mean -2.88% (median -0.42%,
+  45% rose) against +0.16% usually, 25 of 31 months, p 0.0002, q 0.001, placebo 9.5% (limit 10%). 74 verdicts, 13
+  PASS. A lean of the group, carried by the 8% that fell 20%+; not a call on one company.
+- Known gaps: dates moved by press release only (Vertex's Nov 30 to Feb 28 was missed); companies gone (258 of 746
+  events of 2011-2023; 3 of 235 in 2024-2026).
+- Forward record: `fdadates score` from 2026-12-01. Keep the library fresh: `fdadates read --from 2026` then `build`
+  (add to the after-close checks; not yet in the stored prompts).
+
 ## Moonshots (2026-11-28; `docs/MOONSHOTS.md`, `brain/moonshots.py`)
 
 - The person: "i don't need just the revenue guess, i want to predict every moonshots before they happen or atleast
