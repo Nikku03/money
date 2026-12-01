@@ -1,0 +1,588 @@
+{
+ "check": "2026-12-01T1330Z",
+ "asof": "2026-11-30",
+ "built_at": "2026-12-01T13:35:42Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 15,
+ "focus": [
+  {
+   "t": "RBRK",
+   "company": "Rubrik, Inc.",
+   "move": -0.16645251863824595,
+   "z": -4.31863259190943,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6416550195638357,
+   "parts": {
+    "surprise": 0.369,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.993,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "7 stories name it",
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software after the rumour: Rubrik's smaller next quarter\""
+   ],
+   "attention": 0.6200468935236282,
+   "bars": 51,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-11-30T21:09:11Z",
+     "title": "Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+     "key": [
+      "We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year.",
+      "Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026.",
+      "Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026.",
+      "Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026.",
+      "Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026.",
+      "Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026."
+     ],
+     "text": "EX-99.1 2 rubrikinc-991pressrelease1.htm EX-99.1 Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results \u2022Results exceeded all guided metrics \u2022Raising guidance for all guided metrics \u2022Third quarter subscription ARR grew 32% year-over-year to $1.78 billion \u2022Third quarter revenue grew 32% year-over-year to $461.5 million \u2022Operating cash flow margin of 24%; free cash flow margin of 21% Palo Alto, California, November 30, 2026 \u2013 Rubrik, Inc. (NYSE: RBRK), the Security and AI Operations company, today announced financial results for the third quarter of fiscal year 2027, ended October 31, 2026. \u201cAI is changing both sides of the cybersecurity equation, with attackers moving at machine speed and enterprise AI agents capable of going rogue. Rubrik\u2019s Agentic Cyber Resilience is built for both, which is why enterprises are increasingly choosing us as AI adoption accelerates. Our third quarter results clearly demonstrate Rubrik\u2019s momentum, and we are more confident than ever in the opportunity ahead,\u201d said Bipul Sinha, Rubrik\u2019s Chief Executive Officer, Chairman, and Co-Founder. Commenting on the company\u2019s financial results, Kiran Choudary, Rubrik\u2019s Chief Financial Officer, added, \u201cGrowing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage. We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year. Cloud ARR grew 36% year-over-year to $1.59 billion as of October 31, 2026. Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026. Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026. Revenue normalized for material rights increased 40% year-over-year in the third quarter of fiscal 2027. Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026. Non-GAAP gross margin was 81.2%, compared to 82.8% in the third quarter of fiscal 2026. \u2022Subscription ARR Contribution Margin: Subscription ARR contribution margin was 16.4% compared to 10.3% in the third quarter of fiscal 2026, reflecting the strong net new subscription ARR in the quarter and an improvement in operating leverage in the business. \u2022Net Income/Loss per Share: GAAP net loss per share was $(0.23), compared to $(0.32) in the third quarter of fiscal 2026. Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026. Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026. Recent Business Highlights \u2022As of October 31, 2026, Rubrik had 3,206 customers with Subscription ARR of $100,000 or more, up 22% year-over-year. \u2022Announced the expansion of Project Hourglass, adding AHEAD, Trace3, and WWT as partners to deliver Rubrik Code Guardian, powered by Anthropic\u2019s Claude, alongside Rubrik Agent Cloud to red-team customer code in air-gapped environments. 1 Adjusted net new Cloud ARR excludes impact related to migrations, including existing non-Cloud ARR customers transitioning into Cloud products during the standard renewal cycle and to a lesser extent, maintenance customers buying our cloud subscription products. \u2022Announced Rubrik MCP (Model Context Protocol), which gives customers\u2019 AI agents a secure, programmable path into Rubrik\u2019s data, identity, and application intelligence. Rubrik MCP expands Rubrik AI, which unites Anthropic\u2019s frontier models with Rubrik\u2019s domain expertise and security guardrails to deliver a multi-step reasoning agent engineered for critical incident response. \u2022Unveiled the private preview of Rubrik Code Guardian, a custom harness for Anthropic\u2019s Claude Mythos 5 that red-teams customer code on an air-gapped copy of their repository, enabling frontier model level vulnerability analysis while minimizing risk and impact on production environments. \u2022Launched Rubrik Apache Iceberg Protection for Amazon Web Services (AWS), which lets customers back up and fully recover complete and queryable Iceberg tables, with immutable backups stored in their own AWS accounts. The new solution expands Rubrik\u2019s cloud data security and AI governance portfolio on AWS. \u2022Expanded our partnership with CrowdStrike to provide closed-loop agentic identity resilience workflows, orchestrated by Charlotte Agentic SOAR. This integration combines Falcon Next-Gen Identity Security with Rubrik Identity Resilience, to recover from identity-based attacks at machine speed. Fourth Quarter and Fiscal Year 2027 Outlook Rubrik is providing the following guidance for the fourth quarter of fiscal year 2027 and the full fiscal year 2027: \u2022Fourth Quarter Fiscal 2027 Outlook: \u25aaRevenue of $456 million to $458 million. \u25aaNon-GAAP subscription ARR contribution margin of approximately 17.5%. \u25aaNon-GAAP net income per share of $0.07 to $0.09. \u25aaWeighted-average shares outstanding of approximately 233 million. \u2022Full Fiscal Year 2027 Outlook: \u25aaSubscription ARR between $1,900 million and $1,904 million. \u25aaRevenue of $1,732 million to $1,734 million. \u25aaNon-GAAP subsc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-platform-expansion-remains-apos-114922096.html?.tsrc=rss",
+     "refused": "the page marks itself as paywalled; not reading behind it"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/8492ef09-e07f-3ad0-9978-d32034b7b2e8/rubrik-posts-strong-earnings..html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.31863259190943,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRWD",
+      0.72,
+      -0.02058
+     ],
+     [
+      "OKTA",
+      0.71,
+      -0.01203
+     ],
+     [
+      "ZS",
+      0.67,
+      -0.02615
+     ],
+     [
+      "NTSK",
+      0.64,
+      -0.0433
+     ],
+     [
+      "PANW",
+      0.63,
+      -0.02626
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PRGS",
+   "company": "PROGRESS SOFTWARE CORP /MA",
+   "move": -0.053926183867695876,
+   "z": -1.623477475373564,
+   "wave": -0.08234811574220657,
+   "mover": true,
+   "score": 0.4619279385975608,
+   "parts": {
+    "surprise": 0.048,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it",
+    "76 stocks moved closely with it over the year"
+   ],
+   "attention": 0.13866617628429245,
+   "bars": 3,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-11-30T21:10:21Z",
+     "title": "Progress Software Announces CEO Succession",
+     "url": "https://www.sec.gov/Archives/edgar/data/876167/000155278126000571/e26461_ex99-1.htm",
+     "key": [
+      "Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company\u2019s Digital Experience business, with full P&L responsibility.",
+      "Throughout her tenure at the company, she has played a key role in helping to define and execute Progress\u2019 business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \u201cThe Board conducted a thoughtful and deliberate CEO succession process over the last year,\u201d said John R.",
+      "Egan, Chairman of the Progress Board of Directors. \u201cLoren emerged as the clear choice to lead Progress into its next chapter.",
+      "Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress\u2019 success.\u201d The appointment of Jarrett reflects the Board\u2019s focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI.",
+      "At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress\u2019 position in the AI and enterprise software markets.",
+      "His focus on employee engagement, his commitment to innovation and his discipline in execution have made Progress a great place to work and a respected enterprise software leader."
+     ],
+     "text": "EX-99.1 6 e26461_ex99-1.htm Exhibit 99.1 Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board Burlington, Mass., November 30, 2026\u2014Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member of the Board of Directors, effective December 1, 2026. Jarrett succeeds Yogesh Gupta, who is retiring as CEO after a decade of leadership and transformation. Gupta will continue as a strategic advisor to the CEO through the end of fiscal year 2027 and remain on the Board to support a seamless leadership transition. Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company\u2019s Digital Experience business, with full P&L responsibility. Throughout her tenure at the company, she has played a key role in helping to define and execute Progress\u2019 business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \u201cThe Board conducted a thoughtful and deliberate CEO succession process over the last year,\u201d said John R. Egan, Chairman of the Progress Board of Directors. \u201cLoren emerged as the clear choice to lead Progress into its next chapter. She combines deep institutional knowledge, broad operating experience, a strong connection to our culture and values, and a proven track record of execution. Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress\u2019 success.\u201d The appointment of Jarrett reflects the Board\u2019s focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI. At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress\u2019 position in the AI and enterprise software markets. Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \u201cI am proud to have been a part of Progress\u2019 growth story over the last 10 years,\u201d said Jarrett. \u201cWe have built a strong business focused on customer success, innovation and growth. I\u2019m confident in the team we\u2019ve assembled and our ability to leverage Progress\u2019 products to help our customers succeed in an AI-enabled world. It has been a privilege working with and learning from Yogesh over the years. I could not be more thrilled to have the opportunity to take forward what we have built and lead this business to even greater heights for our customers, our employees and our investors.\u201d Gupta Retires After 10-year Legacy with Progress During Gupta\u2019s time as CEO, Progress more than tripled its revenue, significantly expanded its product portfolio through a series of strategic acquisitions, strengthened customer success and delivered substantial shareholder value. Over the past decade, the company evolved into a leading provider of AI infrastructure software that delivers the context and control for AI so organizations can achieve their business goals with confidence. Continued Egan, \u201cOn behalf of the entire Board, I want to recognize Yogesh for a decade of leadership that transformed Progress. His focus on employee engagement, his commitment to innovation and his discipline in execution have made Progress a great place to work and a respected enterprise software leader. He leaves the company stronger than ever. We wish him well in retirement.\u201d \u201cIt has been an honor to lead Progress and work alongside such an exceptional team,\u201d said Gupta. \u201cTogether, we have built a highly successful company with a strong culture, a disciplined growth strategy and a talented leadership team. Loren has been an important partner in that journey and has helped drive many of our strategic and operational successes. I am confident that Progress is in excellent hands and that the company is well positioned for continued growth and success.\u201d About Progress Software Progress Software (Nasdaq: PRGS) provides the context and control organizations need to reliably extract value from AI\u2014context drawn from an organization\u2019s data, content and workflows, and control over the security, governance and cost of their AI initiatives. Learn how hundreds of thousands of businesses, powering the work of tens of millions of professionals worldwide, realize value from trusted, enterprise-ready AI at www.progress.com. # # # Progress is a trademark or registered trademark of Progress Software Corporation and/or its subsidiaries or affiliates in the U.S. and other countries. Any other names contained herein may be trademarks of their respective owners. Press Contact: Jeff Young VP, Corporate Communications Progress Software +1 781-280-4000 pr@progress.com Investor Relations: Mike Micciche SVP, Investor Relations Progress Software +1 781-280-4000 Investor-relations@progress.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-names-insider-loren-215929476.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T21:59:29Z",
+     "key": [
+      "Finance readers: 55% off for Black Friday, plus an extra 15% at checkout.",
+      "Jarrett, a ten-year veteran of Progress's executive leadership team, will also join the company's board of directors while Gupta transitions to a strategic advisor role through the end of fiscal year 2027 and retains his board seat.",
+      "Finance readers get an extra 15% off on top of the 55% off Black Friday price.",
+      "Throughout her tenure, she has overseen global teams of more than 1,000 employees and spearheaded major growth initiatives, including the acquisition and integration of ShareFile. \"Loren emerged as the clear choice to lead Progress into its next chapter,\" said Board Chairman John R.",
+      "Prior to joining Progress, Jarrett held senior leadership roles at enterprise technology and financial firms including Acquia, American Express, Oracle, and CA Technologies.",
+      "The leadership handoff concludes a transformative ten-year run under Gupta, during which Progress more than tripled its annual revenue through disciplined mergers and acquisitions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,380.25 +29.25 +0.40% Dow Futures 50,870.00 +19.00 +0.04% Nasdaq Futures 27,228.25 +127.75 +0.47% Russell 2000 Futures 2,764.50 +11.10 +0.40% 10-Yr Bond 4.9230 0.0000 0.00% VIX 21.00 -0.96 -4.37% Gold 3,681.80 +16.00 +0.44% Bitcoin USD 60,812.90 +1,720.79 +2.91% Crude Oil Jan 27 84.63 +2.23 +2.71% US Private Equity 10,658.22 0.00 0.00% ADVERTISEMENT Progress Software names insider Loren Jarrett as CEO; shares slip Luke Juricic Mon, November 30, 2026 at 1:59 PM PST 2 min read PRGS +0.89% Investing.com -- Progress Software Corporation (NASDAQ:PRGS) announced on Monday that Executive Vice President Loren Jarrett will become its next President and Chief Executive Officer, effective December 1, 2026. Shares of the AI infrastructure software provider ticked down 3% in after-hours trading following the news, which marks the retirement of longtime CEO Yogesh Gupta after a decade at the helm. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Black Friday, plus an extra 15% at checkout. Subscribe today! \u00bb The appointment underscores the board's commitment to strategic continuity following a year-long succession process. Jarrett, a ten-year veteran of Progress's executive leadership team, will also join the company's board of directors while Gupta transitions to a strategic advisor role through the end of fiscal year 2027 and retains his board seat. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Black Friday price. Join today! \u00bb Jarrett brings extensive operational experience to the top post, having most recently managed full profit-and-loss responsibility for the company's Digital Experience division. Throughout her tenure, she has overseen global teams of more than 1,000 employees and spearheaded major growth initiatives, including the acquisition and integration of ShareFile. \"Loren emerged as the clear choice to lead Progress into its next chapter,\" said Board Chairman John R. Egan, noting her deep institutional knowledge and proven track record of execution. Prior to joining Progress, Jarrett held senior leadership roles at enterprise technology and financial firms including Acquia, American Express, Oracle, and CA Technologies. The leadership handoff concludes a transformative ten-year run under Gupta, during which Progress more than tripled its annual revenue through disciplined mergers and acquisitions. Under his guidance, the Burlington, Massachusetts-based firm evolved its portfolio to focus on AI infrastructure software designed to manage data context, security, and governance for enterprise clients. Original Article Progress Software names insider Loren Jarrett as CEO; shares slip Reformation stock drops as shareholder plans secondary share sale TSX closes higher as AI optimism offsets rate concerns after strong GDP data Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/progress-software-announces-ceo-succession-210500961.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T21:05:00Z",
+     "key": [
+      "Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company's Digital Experience business, with full P&L responsibility.",
+      "Throughout her tenure at the company, she has played a key role in helping to define and execute Progress' business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \"The Board conducted a thoughtful and deliberate CEO succession process over the last year,\" said John R.",
+      "Egan, Chairman of the Progress Board of Directors. \"Loren emerged as the clear choice to lead Progress into its next chapter.",
+      "Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress' success.\" The appointment of Jarrett reflects the Board's focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI.",
+      "At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress' position in the AI and enterprise software markets.",
+      "Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \"I am proud to have been a part of Progress' growth story over the last 10 years,\" said Jarrett. \"We have built a strong business focused on customer success, innovation and growth."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,380.50 +29.50 +0.40% Dow Futures 50,870.00 +19.00 +0.04% Nasdaq Futures 27,227.75 +127.25 +0.47% Russell 2000 Futures 2,764.50 +11.10 +0.40% 10-Yr Bond 4.9230 0.0000 0.00% VIX 21.00 -0.96 -4.37% Gold 3,681.80 +16.00 +0.44% Bitcoin USD 60,812.90 +1,720.79 +2.91% Crude Oil Jan 27 84.63 +2.23 +2.71% US Private Equity 10,658.22 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Progress Software Announces CEO Succession Progress Software Corporation Mon, November 30, 2026 at 1:05 PM PST 4 min read PRGS +0.89% Progress Software Corporation Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board BURLINGTON, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member of the Board of Directors, effective December 1, 2026. Jarrett succeeds Yogesh Gupta, who is retiring as CEO after a decade of leadership and transformation. Gupta will continue as a strategic advisor to the CEO through the end of fiscal year 2027 and remain on the Board to support a seamless leadership transition. Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company's Digital Experience business, with full P&L responsibility. Throughout her tenure at the company, she has played a key role in helping to define and execute Progress' business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \"The Board conducted a thoughtful and deliberate CEO succession process over the last year,\" said John R. Egan, Chairman of the Progress Board of Directors. \"Loren emerged as the clear choice to lead Progress into its next chapter. She combines deep institutional knowledge, broad operating experience, a strong connection to our culture and values, and a proven track record of execution. Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress' success.\" The appointment of Jarrett reflects the Board's focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI. At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress' position in the AI and enterprise software markets. Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \"I am proud to have been a part of Progress' growth story over the last 10 years,\" said Jarrett. \"We have built a strong business focused on customer success, innovation and growth. I'm confident in the team we've assembled and our ability to leverage Progress' products to help our customers succeed in an AI-enabled world. It has been a privilege working with and learning from Yogesh over the years. I could not be more thrilled to have the opportunity to take forward what we have built and lead this business to even greater heights for our customers, our employees and our investors.\" Gupta Retires After 10-year Legacy with Progress During Gupta's time as CEO, Progress more than tripled its revenue, significantly expanded its product portfolio through a series of strategic acquis"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": -0.08234811574220657,
+    "own": -1.623477475373564,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.2
+     ],
+     [
+      "JCAP",
+      0.12
+     ]
+    ],
+    "reaches": [
+     [
+      "OTEX",
+      0.58,
+      -0.0
+     ],
+     [
+      "CRM",
+      0.57,
+      -0.00372
+     ],
+     [
+      "WK",
+      0.57,
+      -0.0
+     ],
+     [
+      "VERX",
+      0.57,
+      0.0
+     ],
+     [
+      "AVPT",
+      0.56,
+      0.0017
+     ]
+    ]
+   }
+  },
+  {
+   "t": "VICR",
+   "company": "VICOR CORP",
+   "move": 0.1528730978154058,
+   "z": 2.5534524667646887,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3215328185612935,
+   "parts": {
+    "surprise": 0.086,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "55 stocks moved closely with it over the year"
+   ],
+   "attention": 0.04303914720039399,
+   "bars": 25,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "... mean | $40 \u2192 | |---|---|---|---| | all priced | 31 | \u22124.7% | **$0.00** | | tradeable contract | 12 | **+6.8%** | **$8.70** | 12 of 45 had no weekly expiry (LSCC 11 days, RMBS 18, VICR 25, DGXX 35) \u2014 the capacity limit again. ## Why a real edge lost \u2014 two reasons that compound **1. The premium is exactly the move you win.**..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.5534524667646887,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "COHU",
+      0.61,
+      0.00582
+     ],
+     [
+      "KEYS",
+      0.59,
+      0.02753
+     ],
+     [
+      "FORM",
+      0.58,
+      0.04878
+     ],
+     [
+      "AMKR",
+      0.57,
+      0.04213
+     ],
+     [
+      "KLIC",
+      0.56,
+      0.00653
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PANW",
+   "company": "Palo Alto Networks Inc",
+   "move": -0.02626,
+   "z": -1.0037665612442386,
+   "wave": -0.3677517771720886,
+   "mover": false,
+   "score": 0.2643170434482258,
+   "parts": {
+    "surprise": 0.335,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.807,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software after the rumour: Rubrik's smaller next quarter\""
+   ],
+   "attention": 0.0267173181661454,
+   "bars": 14,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": -0.3677517771720886,
+    "own": -1.0037665612442386,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.36
+     ],
+     [
+      "JCAP",
+      -0.01
+     ]
+    ],
+    "reaches": [
+     [
+      "CRWD",
+      0.84,
+      -0.02058
+     ],
+     [
+      "FTNT",
+      0.76,
+      -0.00914
+     ],
+     [
+      "OKTA",
+      0.7,
+      -0.01203
+     ],
+     [
+      "ZS",
+      0.66,
+      -0.02615
+     ],
+     [
+      "S",
+      0.63,
+      -0.0089
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ZS",
+   "company": "Zscaler, Inc.",
+   "move": -0.02615,
+   "z": -0.7496803928970234,
+   "wave": -0.3522176146507263,
+   "mover": false,
+   "score": 0.26247336607475197,
+   "parts": {
+    "surprise": 0.25,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software after the rumour: Rubrik's smaller next quarter\""
+   ],
+   "attention": 0.026309971123035254,
+   "bars": 14,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-23",
+     "kind": "summary",
+     "text": "...s 9-in-10 range): BROADEN2 positive. Mid dose: 72% mean EASI reduction against 27% placebo; EASI-75 in 62% against 22%; all three doses met their endpoints; Phase 3 by mid-2027. - ZS +18.9%: CrowdStrike agreed to buy it, all-stock, 1.135 CRWD per ZS, about $43.9bn EV, $260.41 a share at Friday's prices (a 34% premium); its founder and affiliates (about 34%) agreed to vote for it. CRWD reported revenue +28% to $1.58bn and raised its outl..."
+    }
+   ],
+   "pond": {
+    "wave": -0.3522176146507263,
+    "own": -0.7496803928970234,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.39
+     ],
+     [
+      "JCAP",
+      0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "OKTA",
+      0.74,
+      -0.01203
+     ],
+     [
+      "CRWD",
+      0.69,
+      -0.02058
+     ],
+     [
+      "S",
+      0.68,
+      -0.0089
+     ],
+     [
+      "RBRK",
+      0.67,
+      -0.16645
+     ],
+     [
+      "PANW",
+      0.66,
+      -0.02626
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CRWD",
+   "company": "CrowdStrike Holdings, Inc.",
+   "move": -0.02058,
+   "z": -0.7281906618161837,
+   "wave": -0.41599801182746887,
+   "mover": false,
+   "score": 0.2473612506781831,
+   "parts": {
+    "surprise": 0.243,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.867,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software after the rumour: Rubrik's smaller next quarter\""
+   ],
+   "attention": 0.023196785255878413,
+   "bars": 18,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-23",
+     "kind": "summary",
+     "text": "...SI reduction against 27% placebo; EASI-75 in 62% against 22%; all three doses met their endpoints; Phase 3 by mid-2027. - ZS +18.9%: CrowdStrike agreed to buy it, all-stock, 1.135 CRWD per ZS, about $43.9bn EV, $260.41 a share at Friday's prices (a 34% premium); its founder and affiliates (about 34%) agreed to vote for it. CRWD reported revenue +28% to $1.58bn and raised its outlook; ZS withdrew its outlook. - CRWD -6.7%...."
+    }
+   ],
+   "pond": {
+    "wave": -0.41599801182746887,
+    "own": -0.7281906618161837,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.41
+     ],
+     [
+      "JCAP",
+      -0.0
+     ]
+    ],
+    "reaches": [
+     [
+      "PANW",
+      0.84,
+      -0.02626
+     ],
+     [
+      "OKTA",
+      0.76,
+      -0.01203
+     ],
+     [
+      "FTNT",
+      0.72,
+      -0.00914
+     ],
+     [
+      "RBRK",
+      0.72,
+      -0.16645
+     ],
+     [
+      "ZS",
+      0.69,
+      -0.02615
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "S",
+   "score": 0.23286497976346962,
+   "attention": 0.02055720411861855,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "V",
+   "score": 0.2155498778105926,
+   "attention": 0.01779502508483416,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "CDRE",
+   "score": 0.20909307991007833,
+   "attention": 0.016862838229944187,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "ET",
+   "score": 0.20321034416297182,
+   "attention": 0.016056110306061234,
+   "reasons": [
+    "44 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "P",
+   "score": 0.1708037302495446,
+   "attention": 0.012256229834149404,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "JCAP",
+   "score": 0.15035929708075235,
+   "attention": 0.010336321890397536,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "GTN",
+   "score": 0.14945191309254655,
+   "attention": 0.01025845820431943,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "F",
+   "score": 0.14650014091506172,
+   "attention": 0.010009197842363284,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ACM",
+   "score": 0.11798646718378858,
+   "attention": 0.007892322935938363,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  }
+ ]
+}

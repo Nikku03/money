@@ -1,0 +1,277 @@
+{
+ "asof": "2026-11-30",
+ "at": "2026-12-01T13:30:51Z",
+ "calls": [],
+ "case_sha": "acaca9bca8e66c80",
+ "check": "2026-12-01T1330Z",
+ "claims_noted": 2,
+ "evidence": {
+  "c:VICR": {
+   "text": "VICR customers: its largest customer, unnamed, brings 11% of revenue (annual report filed 2026-03-02). Read from annual reports; a read-through from a customer's results to its supplier's stock did not pass its tests (C1a FAIL, C1b FAIL)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +2.2% since the close (its usual day: 2.7%)"
+  },
+  "d:oil": {
+   "text": "oil +2.8% since the close (its usual day: 3.7%)"
+  },
+  "e:RBRK": {
+   "text": "RBRK expected: before the report: into the report it kept close to the market: -0.5 of its usual months against the market over 21 sessions (+0.4 over 5, +1.0 over 63); 14% below its 52-week high; its usual report move 8.4%, last 3.3%; at its last eight reports it rose 25% of the time, mean -0.02 of its usual move; VIX 22.0, the market -4.7% over the last month. Of the 100 most similar past setups, 54% rose on the report session (all reports 51%), mean +1.34%; their kinds: surprise up 44, surpri"
+  },
+  "f:PRGS:1": {
+   "text": "PRGS 8-K 5.02, 7.01 at 2026-11-30T21:10Z: Progress Software Announces CEO Succession -- Exhibit 99.1 Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board Burlington, Mass., November 30, 2026\u2014Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000155278126000571/e26461_ex99-1.htm"
+  },
+  "f:RBRK:1": {
+   "text": "RBRK results report (8-K 2.02) at 2026-11-30T21:09Z: Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results -- Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results \u2022Results exceeded all guided metrics \u2022Raising guidance for all guided metrics \u2022Third quarter subscription ARR grew 32% year-over-year to $1.78 billion \u2022Third quarter revenue grew 32% year-over-year to $461.5 million \u2022Operating cash flow margin of 24%; free cash flow margin of 21% Palo Alto, California, November 30,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm"
+  },
+  "g:1040": {
+   "text": "Gold and Silver Ores: the median of its 10 checked stocks moved +3.3%"
+  },
+  "g:6199": {
+   "text": "Finance Services: the median of its 34 checked stocks moved +3.6%"
+  },
+  "g:RBRK": {
+   "text": "RBRK promised: for the quarter it has just reported it had promised revenue of $429.0 million to $431.0 million (on 2026-08-27); its record over its last 8 quarterly promises: kept 100%, beat 100%; its habit (+8.7% against the midpoint over its last 4 deliveries on file) put the delivery near $467.2 million; its new promise for the next quarter is $456.0 million to $458.0 million, which asks for +21% over the year-ago quarter after +38% in its last quarter on file; its promise for the year is $1"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.4%, Nasdaq 100 (QQQ) +0.7%, Russell 2000 (IWM) +0.5%, S&P 500 futures +0.6%, VIX -5.8% (before the open)"
+  },
+  "m:PRGS": {
+   "text": "PRGS (PROGRESS SOFTWARE CORP /MA; Services-Prepackaged Software) -5.4% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:RBRK": {
+   "text": "RBRK (Rubrik, Inc.; Services-Prepackaged Software) -16.6% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:VICR": {
+   "text": "VICR (VICOR CORP; Electronic Components, NEC) +15.3% since the close (before the open), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "n:PRGS": {
+   "text": "PRGS accounts: market value $1.8 bn; cash and equivalents $113.7 m (2026-08-31; investments not counted); long-term debt $1.2 bn (2026-08-31); revenue $999.9 m over the four quarters to 2026-08-31; net income $92.4 m over the four quarters to 2026-08-31"
+  },
+  "n:RBRK": {
+   "text": "RBRK accounts: market value $24.1 bn; cash and equivalents $416.2 m (2026-07-31; investments not counted); revenue $1.5 bn over the four quarters to 2026-07-31; net income $-254.4 m over the four quarters to 2026-07-31; that cash alone covers about 6.5 quarters of such losses"
+  },
+  "p:RBRK~CRWD": {
+   "text": "RBRK and CRWD: market-adjusted daily returns correlated 0.72 over the last 250 sessions; CRWD -2.1% since the close"
+  },
+  "p:RBRK~NTSK": {
+   "text": "RBRK and NTSK: market-adjusted daily returns correlated 0.64 over the last 250 sessions; NTSK -4.3% since the close"
+  },
+  "p:RBRK~OKTA": {
+   "text": "RBRK and OKTA: market-adjusted daily returns correlated 0.71 over the last 250 sessions; OKTA -1.2% since the close"
+  },
+  "p:RBRK~PANW": {
+   "text": "RBRK and PANW: market-adjusted daily returns correlated 0.63 over the last 250 sessions; PANW -2.6% since the close"
+  },
+  "p:RBRK~TENB": {
+   "text": "RBRK and TENB: market-adjusted daily returns correlated 0.62 over the last 250 sessions; TENB -2.1% since the close"
+  },
+  "p:RBRK~ZS": {
+   "text": "RBRK and ZS: market-adjusted daily returns correlated 0.67 over the last 250 sessions; ZS -2.6% since the close"
+  },
+  "p:VICR~AMKR": {
+   "text": "VICR and AMKR: market-adjusted daily returns correlated 0.57 over the last 250 sessions; AMKR +4.2% since the close"
+  },
+  "p:VICR~FORM": {
+   "text": "VICR and FORM: market-adjusted daily returns correlated 0.58 over the last 250 sessions; FORM +4.9% since the close"
+  },
+  "p:VICR~LRCX": {
+   "text": "VICR and LRCX: market-adjusted daily returns correlated 0.56 over the last 250 sessions; LRCX +3.0% since the close"
+  },
+  "p:VICR~TER": {
+   "text": "VICR and TER: market-adjusted daily returns correlated 0.56 over the last 250 sessions; TER +3.3% since the close"
+  },
+  "s1": {
+   "text": "2026-12-01T11:49Z finance.yahoo.com: Rubrik Platform Expansion Remains 'Healthy' Despite Expected Sequential Revenue Decline, Truist Says -- Rubrik's (RBRK) platform expansion remains \"healthy\" amid strength in identity, software-as-a-servic",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-platform-expansion-remains-apos-114922096.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-11-30T21:59Z finance.yahoo.com: Progress Software names insider Loren Jarrett as CEO; shares slip -- Investing.com -- Progress Software Corporation (NASDAQ:PRGS) announced on Monday that Executive Vice President Loren Jarrett will become its next President and Chief Executive Officer, effective December 1, 2026. Shares of the AI infrastructure software provider ticked down 3% in after-hours trading following the news, which marks the retirement of longtime CEO Yogesh Gupta after a decade at",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-names-insider-loren-215929476.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-11-30T21:05Z finance.yahoo.com: Progress Software Announces CEO Succession -- Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board BURLINGTON, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appo",
+   "url": "https://finance.yahoo.com/technology/ai/articles/progress-software-announces-ceo-succession-210500961.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-01T13:12Z finance.yahoo.com: Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage) -- Tech futures rally premarket Tuesday, as Nvidia stock jumps ahead of Jensen Huang's congressional hearing.",
+   "url": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-01T11:13Z investorshub.advfn.com: Rubrik Shares Fall 20.1% in Pre-Market Trading as Fourth-Quarter Revenue Guidance Points to Sequential Decline -- Rubrik (NYSE:RBRK) shares fell 20. 1% in pre-market trading on Tuesday after the data security company reported third-quarter fiscal 2027 earnings that exceeded consensus estimates but issued fourth-quarter revenue guidance indicating a sequential decline and slower growth in net new annual recurring revenue (ARR).",
+   "url": "https://investorshub.advfn.com/market-news/article/40961/rubrik-shares-fall-20-1-in-pre-market-trading-as-fourth-quarter-revenue-guidance-points-to-sequential-decline?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-01T10:33Z stocktwits.com: Stock Futures Tick Higher After November\u2019s Choppy AI Trade \u2014 NVDA, MRVL, RBRK, NLST In Focus -- Brent crude and WTI futures climbed more than 1% as new attacks in the Strait of Hormuz raised supply concerns.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-tick-higher-after-november-s-choppy-ai-trade-nvda-mrvl-rbrk-nlst-in-focus/cNP6eTJR9of?.tsrc=rss"
+  },
+  "x:RBRK": {
+   "text": "RBRK: the market carried +0.7% (beta 1.59); its industry (Services-Prepackaged Software, 104 stocks) moved +0.0%; left over after the market and its drivers -17.3%"
+  },
+  "x:VICR": {
+   "text": "VICR: the market carried +1.6% (beta 3.61); its industry (Electronic equipment, group 367, 80 stocks) moved +2.5%; left over after the market and its drivers +13.7%"
+  },
+  "z:VICR": {
+   "text": "VICR mosaic: at the close of 2026-11-30, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.8% (the usual stock: 0.3%; raised most by 64% below its 52-week high, about $111.4 m traded a day); a sale of new shares 0.1% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Futures point up before the open (k: SPY +0.4%, QQQ +0.7%, IWM +0.5%, VIX -5.8%), led by technology: Nvidia jumps ahead of its chief executive's hearing in Congress today, as reported (s7). Oil is +2.8% (d:oil), with new attacks in the Strait of Hormuz reported as the reason crude climbed (s9). Two industries move together: finance services +3.6% (g:6199), alongside bitcoin +2.2% (d:bitcoin; the link is my inference), and gold and silver miners +3.3% (g:1040) with gold +0.6%. The S&P 500 starts the day about 0.1% under its 200-day average (the last note). The job openings survey comes at 10 a.m. ET.",
+  "backdrop_evidence": [
+   "k",
+   "s7",
+   "s9",
+   "d:oil",
+   "d:bitcoin",
+   "g:6199",
+   "g:1040"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-01T1330Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-01T13:01:11Z",
+    "says": "Vaxcyte calls its VAX-31 infant Phase 2 results positive: well tolerated; the Optimized Dose met the reference threshold for all 11 serotypes unique to VAX-31, all 9 shared serotypes above 1% of child IPD, and 7 of the 11 shared serotypes below 1%; functional (OPA) and booster results come in Q2 2027; Phase 3 subject to an FDA meeting",
+    "ticker": "PCVX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex991.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T13:35:00Z",
+    "says": "Vaxcyte's last pre-market trade at 13:35Z was $58.00 against Monday's regular close of $65.04 (-10.8%), after its after-hours jump",
+    "tier": "reported",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/PCVX?range=2d&interval=5m&includePrePost=true"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T13:11:59Z",
+    "says": "Summit's 8-K of Dec 1 restates Monday's HARMONi-3 squamous result (median PFS 10.4 months for ivonescimab plus chemotherapy against 6.4 for pembrolizumab plus chemotherapy; about 60% of patients from North America and Europe); it is not a sale of shares",
+    "ticker": "SMMT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000099/smmt-20261130.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Inferred: the market reads the end of a ten-year run built on acquisitions (revenue more than tripled, as reported in s5) as uncertainty about the next deals; it carries $1.2 billion of long-term debt against a $1.8 billion market value (n:PRGS).",
+    "cause": "Progress Software named an insider, its executive vice president for Digital Experience, as chief executive; the retiring chief executive stays as an adviser and on the board (f:PRGS:1, s5, s6). It is -5.4% before the open, just outside its 2-in-3 range (m:PRGS).",
+    "evidence": [
+     "f:PRGS:1",
+     "s5",
+     "s6",
+     "m:PRGS",
+     "n:PRGS"
+    ],
+    "kind": "reported",
+    "t": "PRGS"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Rubrik delivered +7.3% over the midpoint of its promise against a habit of +8.7% (g:RBRK); the drop since Monday's close (-16.6%) is about twice its usual report move of 8.4% (e:RBRK). The partners' moves are each one usual day or less (attention's pond), so most of the group is moving with the water, not on news of its own.",
+    "cause": "Reported: Rubrik beat and raised but guided Q4 revenue below Q3 (f:RBRK:1, the last note's pages); before the open it is -16.6%, outside its 9-in-10 range (m:RBRK), and a report puts it -20.1% earlier in pre-market trading (s8); Truist calls its platform expansion healthy despite the expected sequential decline (s1, behind a paywall, not read). Its partners are lower again: Netskope -4.3%, Palo Alto -2.6%, Zscaler -2.6%, CrowdStrike -2.1%, Tenable -2.1%, Okta -1.2%. Inferred: the group gives back part of Monday's 8-10% rumour jump, with Rubrik's step down as the first fact after a claim nobody has shown.",
+    "evidence": [
+     "m:RBRK",
+     "x:RBRK",
+     "f:RBRK:1",
+     "s1",
+     "s8",
+     "g:RBRK",
+     "e:RBRK",
+     "n:RBRK",
+     "p:RBRK~NTSK",
+     "p:RBRK~PANW",
+     "p:RBRK~ZS",
+     "p:RBRK~CRWD"
+    ],
+    "kind": "inferred",
+    "mechanism": "The group trades on one story about the pace of security spending; Rubrik's price of about 16 times sales (n:RBRK) is paid for that pace, and its partners moved with it for a year (p:RBRK~CRWD 0.72, p:RBRK~OKTA 0.71).",
+    "members": [
+     "RBRK",
+     "NTSK",
+     "PANW",
+     "ZS",
+     "CRWD"
+    ],
+    "name": "Security software after the rumour: Rubrik's smaller next quarter, day two",
+    "read_through": [
+     {
+      "evidence": [
+       "p:RBRK~OKTA"
+      ],
+      "t": "OKTA",
+      "why": "moved with Rubrik for a year (0.71); -1.2% before its own report tonight, after +4.2% on Monday"
+     },
+     {
+      "evidence": [
+       "p:RBRK~TENB"
+      ],
+      "t": "TENB",
+      "why": "moved with Rubrik (0.62); -2.1%"
+     }
+    ],
+    "watch": "Okta's report tonight and Zscaler's on Wednesday: a step down in next quarter would repeat Rubrik's pattern. A demonstration or a denial of the RSA claim would move all of them."
+   },
+   {
+    "beneath": "Vicor is 64% below its 52-week high (z:VICR), so a rebound from a deep fall moves a lot of percent on little; its largest customer, unnamed, brings 11% of revenue (c:VICR). No filing and no story were found for it.",
+    "cause": "Reported: tech futures rally and Nvidia jumps ahead of its chief executive's hearing (s7). Vicor is +15.3% with no news (m:VICR), while the chip-equipment stocks it moved with for a year rise too: FormFactor +4.9%, Amkor +4.2%, Teradyne +3.3%, Lam Research +3.0%.",
+    "evidence": [
+     "s7",
+     "m:VICR",
+     "x:VICR",
+     "z:VICR",
+     "c:VICR",
+     "p:VICR~FORM",
+     "p:VICR~AMKR",
+     "p:VICR~TER",
+     "p:VICR~LRCX"
+    ],
+    "kind": "inferred",
+    "mechanism": "Vicor moves about 3.6 times the market (x:VICR, beta 3.61) and its industry is +2.5%; the case file leaves +13.7% as its own. Inferred: the chip rally at a high beta explains part of it, not most of it.",
+    "members": [
+     "VICR",
+     "FORM",
+     "AMKR"
+    ],
+    "name": "Chips lead the futures before Nvidia's hearing",
+    "read_through": [],
+    "watch": "The hearing today; whether Vicor holds after the open or the move was its own news that has not reached a feed."
+   }
+  ],
+  "threads": [
+   "Vaxcyte: its after-hours jump (+19.4%) turned into -10.8% before the open once the data came (read). Inferred: the market weighs the 4 shared serotypes that missed the reference threshold and the wait to Q2 2027 for functional and booster data. Watch the open, and a sale of new shares (the mosaic's chance was 17.1% against 0.9% usually).",
+   "La-Z-Boy and Commerce Bancshares are no longer flagged: La-Z-Boy's last pre-market trade equals Monday's close, so its +9.8% after-hours print did not hold (thin trading, inferred).",
+   "Rubrik at the open; Okta tonight; Zscaler Wednesday; the RSA claim.",
+   "Nvidia's chief executive before Congress today; the export-control steps.",
+   "The job openings survey at 10 a.m. ET; the S&P 500 against its 200-day average.",
+   "Summit: Monday's +92% after HARMONi-3; today's 8-K restates the data; a sale of new shares has not come.",
+   "FDA dates: Cogent's Nov 30 decision (outcome not yet read); Exelixis on Dec 3; Vanda, the one thinly traded name, on Dec 12.",
+   "Why consumer names fell together on Monday: no cause found yet.",
+   "Kinetik and Targa: the merger agreement in an 8-K. Against the analysts: readout Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "JCAP",
+    "tried": "+7.5% before the open: no filing, no story, its lender partners flat (m:JCAP)"
+   },
+   {
+    "t": "GTN",
+    "tried": "+9.4% before the open after four rising sessions: no filing, no story, its broadcaster partners flat (m:GTN, h:GTN)"
+   },
+   {
+    "t": "ACM",
+    "tried": "+5.5% still carried from an after-hours print with no trade since (m:ACM 'overnight'); no filing, no story"
+   },
+   {
+    "t": "CDRE",
+    "tried": "-5.5% still carried from an after-hours print with no trade since (m:CDRE 'overnight'); no filing, no story"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-01T13:37:37Z"
+}
