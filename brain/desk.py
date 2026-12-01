@@ -51,9 +51,12 @@ EXPOSED = 6             # stocks shown for a driver that moved
 DRIVER_BIG = 1.5        # a driver's move this many times its usual day is shown with the stocks it reaches
 CLUSTER_CORR = 0.40     # two movers that moved the same way today are tied when their year's correlation is this
 EVIDENCE_CHARS = 500    # characters of a cited item's text kept in the recorded note
-KINDS = ("reported", "inferred")
+KINDS = ("verified", "reported", "inferred")
+SOURCED = {"record": "an independent record", "own": "the company's own filing or release", "press": "press only",
+           None: "no source: the reasoner's own"}
 CALLS = ("up", "down", "move", "shock")
 _ITEM = re.compile(r"Item\s+\d\.\d\d", re.IGNORECASE)
+_READ: dict[str, str] = {}      # pages read to check a quote, kept for this run (check, then record)
 
 
 def cases_dir() -> Path:
@@ -630,8 +633,54 @@ def _cited(ids, ev: dict, pages: set[str], where: str, need_source: bool, proble
         problems.append(f"{where}: marked reported, but cites no story, filing or page that reports it")
 
 
-def check(note: dict, case: dict) -> list[str]:
-    """What is wrong with a note against its case file; an empty list means it can be recorded."""
+def _parties(tickers) -> dict:
+    """The SEC numbers of a note's stocks, for telling a company's own filing from another's (no lookup fails a note)."""
+    from brain import detective
+    try:
+        return detective.party_ciks(tickers)
+    except Exception:  # noqa: BLE001 - offline: an SEC page then grades as a record, which is no weaker
+        return {}
+
+
+def sourcing(ids, ev: dict, pages: dict[str, dict], tickers) -> str | None:
+    """The best grade among what a cause cites (brain/detective.py): a filing of the case file is the company's own;
+    a page under 'read' is graded by where it is; a story is press."""
+    from brain import detective
+    best, order = None, {"press": 0, "own": 1, "record": 2}
+    ciks = None
+    for i in ids or []:
+        if i in ev and i.startswith("f:"):
+            g = "own"
+        elif i in pages:
+            if ciks is None:
+                ciks = _parties(tickers) if any("sec.gov" in u for u in pages) else {}
+            g = detective.grade(i, ciks)[0]
+        elif i in ev and re.match(r"s\d+$", i):
+            g = "press"
+        else:
+            continue
+        if best is None or order[g] > order[best]:
+            best = g
+    return best
+
+
+def _verified(ids, ev: dict, quoted: dict[str, dict], tickers, where: str, problems: list[str]) -> None:
+    """A cause marked verified rests on a filing the case file read at the SEC, or on a page of a record or of the
+    company's own whose quoted words the engine found in it."""
+    from brain import detective
+    if any(i in ev and i.startswith("f:") for i in ids or []):
+        return
+    ciks = _parties(tickers) if any(i in quoted and "sec.gov" in i for i in ids or []) else {}
+    if any(i in quoted and detective.grade(i, ciks)[0] in ("record", "own") for i in ids or []):
+        return
+    problems.append(f"{where}: marked verified, but cites no filing of the case file and no page of a record or of the "
+                    "company's own with a 'quote' the engine found in it; read the record, or mark it reported "
+                    "(docs/DETECTIVE.md)")
+
+
+def check(note: dict, case: dict, reader=None) -> list[str]:
+    """What is wrong with a note against its case file; an empty list means it can be recorded. A page under 'read'
+    that carries a 'quote' is read by the engine (``reader``: brain/detective.read_page) and must contain it."""
     ev = evidence(case)
     problems: list[str] = []
     known = set(json.loads((scan.scans_dir() / case["scan"]).read_text())["rows"])
@@ -640,6 +689,7 @@ def check(note: dict, case: dict) -> list[str]:
     if not str(note.get("by") or "").strip():
         problems.append("'by' is empty: who reasoned (the agent, or a model's name)")
     pages = set()
+    quoted: dict[str, dict] = {}
     for k, r in enumerate(note.get("read") or []):
         url = str(r.get("url") or "")
         if not re.match(r"https?://[^/\s]+", url):
@@ -647,6 +697,19 @@ def check(note: dict, case: dict) -> list[str]:
         if not str(r.get("says") or "").strip():
             problems.append(f"read[{k}]: 'says' is empty (what the page states, in one line)")
         pages.add(url)
+        if str(r.get("quote") or "").strip():
+            from brain import detective
+            try:
+                text = _READ[url] if url in _READ else (reader or detective.read_page)(url)["text"]
+                _READ[url] = text
+            except detective.Unread as e:
+                problems.append(f"read[{k}]: its quote cannot be checked, the page was not read ({e}); drop the quote "
+                                "and cite the page as reported, or find the record somewhere it can be read")
+                continue
+            if why := detective.quote_problem(r["quote"], text):
+                problems.append(f"read[{k}]: {why}")
+            else:
+                quoted[url] = r
     if not str(note.get("backdrop") or "").strip():
         problems.append("'backdrop' is empty: what the market as a whole is doing, and why")
     _cited(note.get("backdrop_evidence"), ev, pages, "backdrop", False, problems)
@@ -668,7 +731,9 @@ def check(note: dict, case: dict) -> list[str]:
             if t not in known:
                 problems.append(f"{where}: {t} is not a stock of the scan")
         covered |= set(members)
-        _cited(th.get("evidence"), ev, pages, where, th.get("kind") == "reported", problems)
+        _cited(th.get("evidence"), ev, pages, where, th.get("kind") in ("reported", "verified"), problems)
+        if th.get("kind") == "verified":
+            _verified(th.get("evidence"), ev, quoted, members, where, problems)
         for x in th.get("read_through") or []:
             t = str(x.get("t") or "").upper()
             if t not in known:
@@ -687,7 +752,9 @@ def check(note: dict, case: dict) -> list[str]:
         if s.get("kind") not in KINDS:
             problems.append(f"{where}: 'kind' is one of {KINDS}")
         covered.add(t)
-        _cited(s.get("evidence"), ev, pages, where, s.get("kind") == "reported", problems)
+        _cited(s.get("evidence"), ev, pages, where, s.get("kind") in ("reported", "verified"), problems)
+        if s.get("kind") == "verified":
+            _verified(s.get("evidence"), ev, quoted, [t], where, problems)
     for k, u in enumerate(note.get("unexplained") or []):
         t = str(u.get("t") or "").upper()
         if t not in known:
@@ -765,7 +832,12 @@ def record_note(bank: Bank, case: dict, note: dict, *, calls_file: Path | None =
                 noted += 1
             except ValueError:
                 pass            # a page with a bad date is still listed in the note; it is just not kept as a claim
-    rec = {"check": case["check"], "asof": case["asof"], "at": case["at"], "recorded_at": now_iso(),
+    read_pages = {str(r.get("url")): r for r in note.get("read") or []}
+    sourced = {th["name"]: SOURCED[sourcing(th.get("evidence"), ev, read_pages, th.get("members"))]
+               for th in note.get("themes") or []}
+    sourced.update({s["t"]: SOURCED[sourcing(s.get("evidence"), ev, read_pages, [s["t"]])]
+                    for s in note.get("singles") or []})
+    rec = {"check": case["check"], "asof": case["asof"], "at": case["at"], "recorded_at": now_iso(), "sourced": sourced,
            "case_sha": hashlib.sha256(canon(case).encode()).hexdigest()[:16], "note": note,
            "evidence": {i: {**ev[i], "text": ev[i]["text"][:EVIDENCE_CHARS]} for i in sorted(cited) if i in ev},
            "calls": calls, "claims_noted": noted}
@@ -778,10 +850,13 @@ def show_note(rec: dict) -> str:
     """A recorded note as text."""
     n = rec["note"]
     L = [f"Desk note for the check {rec['check']} (against the close of {rec['asof']}), reasoned by {n['by']}.",
-         "It explains; it is not evidence. Reported: a source states the cause. Inferred: the reasoner's own.", "",
+         "It explains; it is not evidence. Verified: a record or the company's own filing states the cause, in words "
+         "the engine found there. Reported: a source states it. Inferred: the reasoner's own.", "",
          f"Backdrop: {n['backdrop']} [{', '.join(n.get('backdrop_evidence') or [])}]"]
     for th in n.get("themes") or []:
-        L += ["", f"Theme: {th['name']} ({th['kind']}). Stocks: {', '.join(th['members'])}.",
+        best = (rec.get("sourced") or {}).get(th["name"])
+        L += ["", f"Theme: {th['name']} ({th['kind']}" + (f"; best source: {best}" if best else "")
+              + f"). Stocks: {', '.join(th['members'])}.",
               f"  Cause: {th['cause']} [{', '.join(th['evidence'])}]", f"  How it reaches them: {th['mechanism']}",
               f"  Beneath: {th['beneath']}"]
         L += [f"  May also reach {x['t']} (untested): {x['why']} [{', '.join(x.get('evidence') or [])}]"
@@ -789,7 +864,9 @@ def show_note(rec: dict) -> str:
         if th.get("watch"):
             L.append(f"  Watch: {th['watch']}")
     for s in n.get("singles") or []:
-        L += ["", f"{s['t']} ({s['kind']}): {s['cause']} [{', '.join(s['evidence'])}]", f"  Beneath: {s['beneath']}"]
+        best = (rec.get("sourced") or {}).get(s["t"])
+        L += ["", f"{s['t']} ({s['kind']}" + (f"; best source: {best}" if best else "")
+              + f"): {s['cause']} [{', '.join(s['evidence'])}]", f"  Beneath: {s['beneath']}"]
     if n.get("unexplained"):
         L += ["", "Unexplained:"] + [f"  {u['t']}: looked at {u['tried']}" for u in n["unexplained"]]
     if n.get("calls"):
@@ -811,13 +888,15 @@ TEMPLATE = {
     "backdrop": "what the market as a whole is doing, and why", "backdrop_evidence": ["k"],
     "read": [{"url": "https://...", "says": "what the page states, in one line", "published": "ISO time",
               "ticker": "optional: keeps it as a claim in the bank", "tier": "reported|opinion",
-              "direction": "up|down|none"}],
-    "themes": [{"name": "short name", "kind": "reported|inferred", "cause": "what happened",
+              "direction": "up|down|none",
+              "quote": "optional: the page's own words; the engine reads the page and refuses a quote that is not "
+                       "in it (a verified cause needs one, or a filing of the case file)"}],
+    "themes": [{"name": "short name", "kind": "verified|reported|inferred", "cause": "what happened",
                 "mechanism": "how it reaches each stock", "beneath": "the underlying driver, with numbers",
                 "members": ["AAA", "BBB"], "evidence": ["s1", "p:AAA~BBB"],
                 "read_through": [{"t": "CCC", "why": "why it may reach it", "evidence": ["p:AAA~CCC"]}],
                 "watch": "what would confirm it or kill it"}],
-    "singles": [{"t": "DDD", "kind": "reported|inferred", "cause": "what happened", "beneath": "what lies under it",
+    "singles": [{"t": "DDD", "kind": "verified|reported|inferred", "cause": "what happened", "beneath": "what lies under it",
                  "evidence": ["f:DDD:1"]}],
     "unexplained": [{"t": "EEE", "tried": "what was looked at"}],
     "calls": [{"ticker": "CCC", "call": "move|up|down|shock", "threshold": 5.0, "prob": 0.35, "by": "YYYY-MM-DD",

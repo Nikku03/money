@@ -92,6 +92,7 @@ A note has a backdrop, themes, singles, the unexplained, calls and open question
 |---|---|
 | Every cause cites items of the case file, or pages the reasoner read and listed under `read` | nothing is asserted from memory |
 | A cause is marked `reported` or `inferred`; a reported one must cite a story, a filing or a page | a source's statement and the reasoner's own inference stay apart |
+| A cause marked `verified` must cite a filing of the case file, or a page of a record or of the company's own with a `quote` the engine finds in the page when it reads it (`docs/DETECTIVE.md`) | "a news page said so" and "the record says so" stay apart, and a note cannot say a page states what it does not |
 | A theme ties at least two stocks and says the cause, how it reaches each of them, and what lies beneath | a shared headline is not a mechanism |
 | Every stock outside its 9-in-10 range is in a theme, a single, or the unexplained list | "no news found" is said out loud, not skipped |
 | A read-through (a stock the theme may also reach) is printed as untested | it is a hypothesis |

@@ -236,6 +236,38 @@ class NoteTest(DeskCase):
         self.assertIn("'says' is empty", wrong(read=[{"url": page, "says": ""}]))
         self.assertIn("not an http(s) page", wrong(read=[{"url": "llm:guess", "says": "x"}]))
 
+    def test_a_verified_cause_rests_on_a_record_the_engine_read(self):
+        from brain import detective
+        case = self.build()
+        theme = self.note()["themes"][0]
+        gov = "https://www.regulator.gov/permit/123"
+        news = "https://news.test/brazil"
+        texts = {gov: "The permit authorises 4.3 gigawatts of fuel cell generation at the site.",
+                 news: "Sources say the permit authorises 4.3 gigawatts of fuel cell generation."}
+
+        def reader(url):
+            if url not in texts:
+                raise detective.Unread("robots.txt disallows it")
+            return {"text": texts[url], "at": "2026-11-10T12:00:00Z", "kind": "html"}
+
+        def wrong(read, **th):
+            desk._READ.clear()
+            return " | ".join(desk.check(self.note(themes=[{**theme, "kind": "verified", **th}], read=read), case,
+                                         reader=reader))
+        quote = "authorises 4.3 gigawatts of fuel cell generation"
+        self.assertIn("marked verified, but cites no filing", wrong([], evidence=["s1"]))             # a story only
+        self.assertIn("marked verified", wrong([{"url": gov, "says": "x"}], evidence=[gov]))            # no quote
+        self.assertIn("marked verified", wrong([{"url": news, "says": "x", "quote": quote}], evidence=[news]))  # press
+        self.assertIn("the page does not say that",
+                      wrong([{"url": gov, "says": "x", "quote": "authorises 9.9 gigawatts of fuel cell generation"}],
+                            evidence=[gov]))
+        self.assertIn("its quote cannot be checked",
+                      wrong([{"url": "https://www.other.gov/x", "says": "x", "quote": quote}], evidence=[gov]))
+        self.assertEqual(wrong([{"url": gov, "says": "the permit is for 4.3 GW", "quote": quote}], evidence=[gov]), "")
+        self.assertEqual(desk.sourcing([gov, "s1"], desk.evidence(case), {gov: {}}, ["AAA"]), "record")
+        self.assertEqual(desk.sourcing(["s1"], desk.evidence(case), {}, ["AAA"]), "press")
+        self.assertIsNone(desk.sourcing(["p:AAA~BBB"], desk.evidence(case), {}, ["AAA"]))
+
     def test_a_note_is_recorded_once_with_its_calls_and_the_items_it_cites(self):
         case = self.build()
         noted = []
@@ -265,7 +297,9 @@ class NoteTest(DeskCase):
         with self.assertRaisesRegex(ValueError, "already recorded"):
             desk.record_note(self.bank, case, self.note(calls=[]), claim=claim)
         text = desk.show_note(kept)
-        for part in ("Theme: Brazil demand (reported)", "May also reach CCC (untested)", "Unexplained:", "DDD",
+        self.assertEqual(kept["sourced"], {"Brazil demand": "press only", "EEE": "no source: the reasoner's own"})
+        for part in ("Theme: Brazil demand (reported; best source: press only)", "May also reach CCC (untested)",
+                     "Unexplained:", "DDD",
                      "chance 30%", "Open questions"):
             self.assertIn(part, text)
         s = desk.score(self.bank)

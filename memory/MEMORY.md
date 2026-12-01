@@ -304,6 +304,28 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   apply through Reddit's help centre. When a key exists: `reddit check`, then `reddit collect` at every
   after-close check; declare a test after about eight weeks of record.
 
+## The detective (2026-12-01; `docs/DETECTIVE.md`, `brain/detective.py`, `brain/products.py`)
+
+- The person: "we need to be detective, look at everything, believe nothing unless verified ... the 2 trades we took,
+  one was phase 3 results [Kodiak, Sept 28, +177%] and the other was spacex revenue report ... we took the data
+  present on web and also verified it on our own. digging into company, its products in and out, sale figures ...
+  and connecting the things is important." (The SpaceX trade's details were not found in the memory bank.)
+- Built: cases in `research/cases.jsonl` (a claim in parts; a check needs a URL and a quote the engine finds in the
+  page it reads itself; grades record / own / press by host, `knowledge/record_sources.json`; standings on record,
+  first-hand, press only, unverified, contradicted; leads; a sum against the company's revenue and market value;
+  `connect` by parties). `products show T`: revenue by product, segment, region, large customer from the reports'
+  XBRL data files. Desk notes: kind `verified` needs a case-file filing or a record's/own page with a checked quote;
+  each recorded cause keeps its best source.
+- **Standing step at every check from now:** for each claim a theme rests on, open or update a case and mark the
+  cause verified / reported / inferred; say facts to the person with their standing; run `products show` for a
+  mover whose story is about its sales.
+- First six cases (Dec 1): Hut 8's $7.2bn lease first-hand, tenant unnamed, lease not filed, due Q2 2027; the
+  American Bitcoin buyout is with Hut 8's own controlled affiliate, $460.7M is the maximum, and its 200 MW removal
+  notice is the lease's capacity (one story); SpaceX-Bloom 4.3 GW is press only (Bloomberg citing a permit; neither
+  filed; TCEQ search refuses programs; Bloom's 10-K: factory 1 GW a year, 2 GW by end 2026); Vaxcyte first-hand
+  (7 of 11 smaller serotypes); Rubrik first-hand, and the press misquoted its EPS guide tenfold ($0.07-0.09); the
+  RSA rumour has no source. clinicaltrials.gov's search and API refuse programs (robots.txt).
+
 ## FDA decision dates and U1a PASS (2026-11-30; `docs/FDADATES.md`, `brain/fdadates.py`, `brain/research/fdatest.py`)
 
 - The person: "but how can we pin point to a stock or series of stocks and in which way?" Answer built: the one

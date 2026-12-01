@@ -15,7 +15,7 @@ card prints it, with the verdict of the test behind it as recorded in `research/
 | Section | What it shows | From | Tested by |
 |---|---|---|---|
 | 1. What it is | industry, exchange, fiscal year end, market value | the bank's identity facts, `brain/metrics.py` | facts, not a claim |
-| 2. Its accounts | the latest fiscal year and quarter as filed; margins; cash and debt; P/E on the fiscal year and on the last four quarters; price to sales | SEC XBRL (`brain ingest`) | facts, not a claim |
+| 2. Its accounts | the latest fiscal year and quarter as filed; margins; cash and debt; P/E on the fiscal year and on the last four quarters; price to sales; what it sells, by product, segment or region, once `brain products show T` has read its reports' data files (`docs/DETECTIVE.md`) | SEC XBRL (`brain ingest`, `brain products`) | facts, not a claim |
 | 3. What it promised, and whether it delivered | its record of revenue promises, its open promises, where its habit puts the next delivery | `brain/promises.py` (`docs/PROMISES.md`) | G1a |
 | 4. What it needs and what is on file | cash against what operations use, a registration to sell shares, past sales, late filings, officer changes; the chance of a share sale, late accounts or a write-off in 20 sessions | `brain/mosaic.py` (`docs/MOSAIC.md`) | P1a, P2a, P3a (and P1b-P3b: no direction) |
 | 5. Who it sells to, and who it moves with | its customers as its annual report names them, the largest customer's share, and who names it as a customer; then the stocks that moved most with it over a year | `brain/customers.py` (`docs/CUSTOMERS.md`), `brain/connect.py` | C1a, C1b: a customer's report and its supplier's stock (both FAIL); R1b-R1d: what follows a partner's move |

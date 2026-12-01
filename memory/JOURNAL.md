@@ -264,3 +264,12 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   (thin: median -6.76%, 27% rose), U2a FAIL (its 9-in-10 range held 84.8%). The calendar now says which group each
   upcoming decision is in; of the next 45 days only Vanda (Dec 12) trades thinly.
 
+## 2026-12-01: the detective
+
+- After-close note for Nov 30, then checks before the open and at midday (Vaxcyte +19% after hours on a booked call,
+  -23% once the data came; Rubrik -14% on a lower guide; AI-power rally: Hut 8's lease, Bloom-SpaceX report).
+- "be detective ... believe nothing unless verified ... products in and out ... connecting the things": built the
+  case method (a quote must be in the page the engine reads), the products reader (sales by product from the
+  reports' data files) and the desk's `verified` kind; ran six cases on the day's claims. Found: Hut 8's lease and
+  its buyout of its own affiliate's sites are one story (the same 200 MW); the Bloom-SpaceX order rests on press
+  alone; the press misquoted Rubrik's guide.

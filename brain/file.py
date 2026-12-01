@@ -11,7 +11,8 @@ the verdict of the test behind it as recorded in ``research/RESULTS.md``:
 
 1. What it is: its industry, exchange, fiscal year and market value (the bank's identity facts).
 2. Its accounts: the latest fiscal year and quarter as filed at the SEC, and what the price pays for them (P/E,
-   price to sales).
+   price to sales); then what it sells, by product, segment or region, from its reports' data files
+   (``brain/products.py``).
 3. What it promised and whether it delivered: the promise record (``brain/promises.py``; G1a).
 4. What it needs and what is on file: the mosaic's pieces and the chance that a share sale, late accounts or a
    restructuring comes (``brain/mosaic.py``; P1a-P3a).
@@ -195,6 +196,20 @@ def needs(bank: Bank, t: str) -> tuple[list[str], list[str]]:
     return ["  " + x if not x.startswith(" ") else x for x in body], partners
 
 
+def what_it_sells(t: str) -> list[str]:
+    """Its sales by product, segment or region as last read from its reports' data files (brain/products.py)."""
+    import json
+
+    from brain import products
+    p = products.cache_path(t)
+    if not p.exists():
+        return [f"  what it sells, by product and segment: not read yet (python -m brain products show {t})"]
+    try:
+        return products.brief(json.loads(p.read_text()))
+    except Exception as e:  # noqa: BLE001 - a broken cache is said, the file goes on
+        return [f"  what it sells: not shown ({type(e).__name__})"]
+
+
 def sells_to(t: str) -> list[str]:
     """Who it sells to and who names it as a customer, as the customers card prints them (brain/customers.py)."""
     from brain import customers
@@ -309,7 +324,7 @@ def build(bank: Bank, ticker: str, asof: str | None = None) -> list[str]:
         eps, setup = expect.own(bank, t)
         return dates(view, t, eps, asof)
     section("1. What it is", lambda: what_it_is(view, t, book))
-    section("2. Its accounts (as filed at the SEC)", lambda: accounts(view, t, book))
+    section("2. Its accounts (as filed at the SEC)", lambda: accounts(view, t, book) + what_it_sells(t))
     section("3. What it promised, and whether it delivered (docs/PROMISES.md)", lambda: promised(view, t, now_iso()))
     section("4. What it needs and what is on file (the mosaic, docs/MOSAIC.md)", _needs)
     section("5. Who it sells to, and who it moves with (docs/CUSTOMERS.md)", lambda: sells_to(t) + moves_with(partners))
