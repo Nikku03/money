@@ -1,0 +1,784 @@
+{
+ "check": "2026-12-01T1736Z",
+ "asof": "2026-11-30",
+ "built_at": "2026-12-01T17:44:11Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 73,
+ "focus": [
+  {
+   "t": "PCVX",
+   "company": "Vaxcyte, Inc.",
+   "move": -0.23231858029682717,
+   "z": -7.092361527364911,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6886652411238944,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-01T13:01Z",
+    "5 stories name it",
+    "chance of a sale of new shares 17.1% against 0.9% usually",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.19407476904779022,
+   "bars": 43,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-01T13:01:11Z",
+     "title": "Vaxcyte Announces Positive Topline Safety, Tolerability and Post-Dose 3 IgG Results from VAX-31 Infant Phase 2 Dose-Finding Study",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex991.htm",
+     "key": [
+      "Food and Drug Administration (FDA).",
+      "PD3 functional antibody results, measured by opsonophagocytic activity (OPA) geometric mean titers (GMTs), and post-dose 4 (PD4) IgG GMR and OPA GMT results are expected to be announced in the second quarter of 2027.",
+      "As always, we want to thank everyone involved in this ongoing study, especially the study participants and their families, trial investigators and sites.\u201d The timing of this readout follows a prespecified supplemental vaccination assessment (PSVA) to determine whether a supplemental standard-of-care dose should be offered based on PD3 IgG seroresponder rates.",
+      "Reviewing the need for supplemental vaccination is an established practice in infant PCV development.3 Based on this PD3 analysis, all participants in two of the lower VAX-31 dose cohorts will be offered a supplemental PCV20 dose.",
+      "The integrity of PD3 and PD4 data for the two lower dose cohorts offered supplemental vaccination is not expected to be materially affected, and all of the doses evaluated in the study will be included in the upcoming readout of the complete data."
+     ],
+     "text": "EX-99.1 2 d171432dex991.htm EX-99.1 Exhibit 99.1 Vaxcyte Announces Positive Topline Safety, Tolerability and Post-Dose 3 IgG Results from VAX-31 Infant Phase 2 Dose-Finding Study At All Doses Evaluated, VAX-31 Was Well Tolerated and Demonstrated a Safety Profile Similar to Prevnar 20\u00ae (PCV20) Optimized Dose Demonstrated Positive Post-Dose 3 (PD3) IgG Results, Supporting Potential Advancement to Phase 3 Program Company Commences Preparations for a Potential Global Phase 3 Pivotal Program in Infants Remaining Phase 2 Safety, Tolerability and Immunogenicity Results, Including Booster Data, Expected in Second Quarter 2027 VAX-31 Designed to Broaden Coverage to ~91% of Invasive Pneumococcal Disease in U.S. Children, Representing an Incremental ~27% Coverage Compared to PCV201 Company to Host Webcast/Conference Call Today at 8:00am ET / 5:00am PT SAN CARLOS, Calif., Dec. 1, 2026 \u2013 Vaxcyte, Inc. (Nasdaq: PCVX), a clinical-stage vaccine innovation company, today shared positive topline safety, tolerability and post-dose 3 (PD3) immunoglobulin G (IgG) results from its Phase 2 dose-finding study evaluating VAX-31, the Company\u2019s 31-valent pneumococcal conjugate vaccine (PCV) candidate designed to prevent invasive pneumococcal disease (IPD), compared to Prevnar 20\u00ae (PCV20) in healthy infants. In this study, VAX-31 was well tolerated and demonstrated a safety profile similar to PCV20 across all doses evaluated. Most solicited local and systemic reactions were mild or moderate. No serious adverse events were considered to be related to study vaccines; safety follow-up is ongoing. The Optimized Dose demonstrated positive PD3 IgG results and the most favorable overall profile among the formulations evaluated. It has been prioritized for potential advancement to an infant Phase 3 program, subject to the remaining study results and an End-of-Phase 2 meeting with the U.S. Food and Drug Administration (FDA). Using the precedent Phase 2 immunogenicity benchmark2 for descriptive interpretation, IgG seroresponder rate comparisons for the Optimized Dose met the reference threshold for: \u2022 All 11 serotypes unique to VAX-31 and cross-reactive serotype 20B. \u2022 All nine serotypes shared with PCV20 that each account for more than 1% of IPD in U.S. children under five.1 \u2022 Seven of the 11 shared serotypes that each account for less than 1% of IPD in this population.1 Complementary IgG geometric mean ratios (GMRs) descriptive findings were directionally consistent with seroresponder rates. PD3 functional antibody results, measured by opsonophagocytic activity (OPA) geometric mean titers (GMTs), and post-dose 4 (PD4) IgG GMR and OPA GMT results are expected to be announced in the second quarter of 2027. Additional safety and tolerability results will accompany these data. The Company plans to review the complete Phase 2 data set with the FDA at a future End-of-Phase 2 meeting to inform final dose selection and the design of a potential infant Phase 3 program. \u201cThese positive Phase 2 results validate our thesis behind the Optimized Dose, which was formulated with the objective of delivering robust booster responses, and support its potential advancement to an infant Phase 3 program,\u201d said Grant Pickering, Chief Executive Officer and Co-Founder of Vaxcyte. \u201cThe overall safety and tolerability profile was consistent across doses and with PCV20, and the positive PD3 IgG results observed with the Optimized Dose reinforce our confidence in the potential of VAX-31 to deliver the broadest disease coverage of any infant PCV in development to approximately 91% of IPD circulating in U.S. children.1 Based on the strength of the results announced today, we have initiated preparations for a potential global Phase 3 infant pivotal program. We look forward to evaluating the remaining Phase 2 data, expected in the second quarter of 2027, to round out the totality of evidence that will form the basis of an End-of-Phase 2 meeting with the FDA.\u201d \u201cGiven these results, we are optimistic about the potential clinical and regulatory path to Phase 3 for the Optimized Dose, and the remaining functional antibody and booster responses will further inform our assessment,\u201d said Luis Jodar, Chief Medical Officer of Vaxcyte. \u201cWe will evaluate these PD3 data and forthcoming results for this Phase 2 study in the context of the totality of the data and the benefit of broader disease coverage, along with FDA feedback, to inform final dose selection and the design of a potential Phase 3 program. For the four shared serotypes that did not meet the descriptive precedent Phase 2 PD3 IgG seroresponder benchmark (6A, 6B, 12F and 18C), we are exploring opportunities to fine-tune specifications to further improve immunogenicity in the potential Phase 3 program. As always, we want to thank everyone involved in this ongoing study, especially the study participants and their families, trial investigators and sites.\u201d The timing of this readout follows a prespecified supplemental vaccination assessment (PSVA) to determine whether a supplemental standard-of-care dose should be offered based on PD3 IgG seroresponder rates. Reviewing the need for supplemental vaccination is an established practice in infant PCV development.3 Based on this PD3 analysis, all participants in two of the lower VAX-31 dose cohorts will be offered a supplemental PCV20 dose. The Optimized Dose did not trigger the criterion for supplemental vaccination. The integrity of PD3 and PD4 data for the two lower dose cohorts offered supplemental vaccination is not expected to be materially affected, and all of the doses evaluated in the study will be included in the upcoming readout of the complete data. About the VAX-31 Infant Phase 2 Dose-Finding Study The VAX-31 infant Phase 2 study is a randomized, double-blind, active-controlled, three-stage, dose-finding study evaluating safety, tolerability and immunogenicity in healthy infants, with 900 infants dosed across four VAX-31 formulations and PCV20. The in"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/c8c720c8-1e20-37a9-9859-d22255b17db3/vaxcyte-crashes-on-comparison.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/41023/vaxcyte-reports-phase-2-infant-vaccine-results-supporting-potential-advancement-of-vax-31-to-phase-3?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-01T15:16:48Z",
+     "key": [
+      "Vaxcyte has prioritised its Optimized Dose formulation for potential advancement into a Phase 3 infant clinical programme, subject to the remaining study results and discussions with the US Food and Drug Administration (FDA).",
+      "All nine serotypes shared with PCV20 that individually account for more than 1% of invasive pneumococcal disease in US children under five.",
+      "Seven of the 11 shared serotypes that individually account for less than 1% of invasive pneumococcal disease in this population.",
+      "Following a prespecified supplemental vaccination assessment, the company determined that participants in two lower-dose VAX-31 cohorts would be offered an additional dose of PCV20.",
+      "Vaxcyte does not expect supplemental vaccination to materially affect the integrity of post-dose three and post-dose four data from the two lower-dose cohorts."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,390.47 0.62% US Tech 100 26,652.80 1.24% Dow Jones 50,970.27 0.29% Brent Oil 93.825 3.67% Bitcoin 60,588.55 1.71% News Focus SPONSORED Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started Vaxcyte Reports Phase 2 Infant Vaccine Results Supporting Potential Advancement of VAX-31 to Phase 3 Fiona Craig NASDAQ:PCVX Latest News December 01 2026 10:16AM Add as preferred source \u00a9 Adobe Stock Images Vaxcyte, Inc. (NASDAQ:PCVX) announced topline safety, tolerability and immunogenicity results from its Phase 2 infant dose-finding study evaluating VAX-31, a 31-valent pneumococcal conjugate vaccine candidate designed to prevent invasive pneumococcal disease (IPD). The study compared four formulations of VAX-31 with Prevnar 20 (PCV20) in healthy infants. According to the company, VAX-31 demonstrated a safety profile similar to PCV20 across all doses evaluated. Vaxcyte has prioritised its Optimized Dose formulation for potential advancement into a Phase 3 infant clinical programme, subject to the remaining study results and discussions with the US Food and Drug Administration (FDA). VAX-31 Optimized Dose Meets Immunogenicity Reference Thresholds Across Multiple Serotypes The Optimized Dose demonstrated the most favourable overall profile among the formulations evaluated, according to Vaxcyte. Using a precedent Phase 2 immunogenicity benchmark for descriptive interpretation, post-dose three immunoglobulin G (IgG) seroresponder rate comparisons met the reference threshold for: All 11 pneumococcal serotypes unique to VAX-31, as well as cross-reactive serotype 20B. All nine serotypes shared with PCV20 that individually account for more than 1% of invasive pneumococcal disease in US children under five. Seven of the 11 shared serotypes that individually account for less than 1% of invasive pneumococcal disease in this population. Complementary findings based on IgG geometric mean ratios were directionally consistent with the seroresponder rate results. Four shared serotypes, identified as 6A, 6B, 12F and 18C, did not meet the descriptive Phase 2 immunogenicity benchmark. Vaxcyte is evaluating potential formulation specification adjustments intended to improve immune responses to these serotypes in a potential Phase 3 programme. The immunogenicity analyses were descriptive and should not be interpreted as demonstrating formal regulatory noninferiority or clinical efficacy. Safety Profile Comparable to PCV20 Across Evaluated Doses Vaxcyte reported that VAX-31 was well tolerated across all evaluated dose formulations, with most solicited local and systemic reactions classified as mild or moderate. No serious adverse events were considered related to the study vaccines. Safety monitoring remains ongoing. Following a prespecified supplemental vaccination assessment, the company determined that participants in two lower-dose VAX-31 cohorts would be offered an additional dose of PCV20. The Optimized Dose did not trigger the supplemental vaccination criterion. Vaxcyte does not expect supplemental vaccination to materially affect the integrity of post-dose three and post-dose four data from the two lower-dose cohorts. Results from all evaluated formulations will be included in the forthcoming complete study re"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "...pline | | NKTR | rezpegaldesleukin, atopic dermatitis | topline | | BMEA, ATYR, ORKA, DYN, TTRX | various | Phase 2 | **H1 2027 pivotal, for later:** LBRX (NOVA-2, schizophrenia), PCVX (VAX-31), RCUS (pancreatic cancer), IMTX (melanoma), TSHA (Rett), VOR (myasthenia gravis), HRMY (rare epilepsy), MLTX (IZAR-1), KOD (Pivotal Analysis 2, Q2). Three notes on using this: - Only RGNX, IVA and HELP were re-checked against company sources toda..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -7.092361527364911,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "VIR",
+      0.47,
+      0.01589
+     ],
+     [
+      "MIRM",
+      0.45,
+      -0.00352
+     ],
+     [
+      "PTGX",
+      0.44,
+      -0.00071
+     ],
+     [
+      "CLDX",
+      0.43,
+      -0.00446
+     ],
+     [
+      "IMMX",
+      0.43,
+      0.00127
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RBRK",
+   "company": "Rubrik, Inc.",
+   "move": -0.14257261240814922,
+   "z": -3.8205992174587693,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6164551371480994,
+   "parts": {
+    "surprise": 0.268,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.993,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "6 stories name it",
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software after the rumour: Rubrik's smaller next quarter, day two\""
+   ],
+   "attention": 0.10632416903840503,
+   "bars": 72,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-11-30T21:09:11Z",
+     "title": "Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+     "key": [
+      "We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year.",
+      "Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026.",
+      "Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026.",
+      "Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026.",
+      "Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026.",
+      "Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026."
+     ],
+     "text": "EX-99.1 2 rubrikinc-991pressrelease1.htm EX-99.1 Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results \u2022Results exceeded all guided metrics \u2022Raising guidance for all guided metrics \u2022Third quarter subscription ARR grew 32% year-over-year to $1.78 billion \u2022Third quarter revenue grew 32% year-over-year to $461.5 million \u2022Operating cash flow margin of 24%; free cash flow margin of 21% Palo Alto, California, November 30, 2026 \u2013 Rubrik, Inc. (NYSE: RBRK), the Security and AI Operations company, today announced financial results for the third quarter of fiscal year 2027, ended October 31, 2026. \u201cAI is changing both sides of the cybersecurity equation, with attackers moving at machine speed and enterprise AI agents capable of going rogue. Rubrik\u2019s Agentic Cyber Resilience is built for both, which is why enterprises are increasingly choosing us as AI adoption accelerates. Our third quarter results clearly demonstrate Rubrik\u2019s momentum, and we are more confident than ever in the opportunity ahead,\u201d said Bipul Sinha, Rubrik\u2019s Chief Executive Officer, Chairman, and Co-Founder. Commenting on the company\u2019s financial results, Kiran Choudary, Rubrik\u2019s Chief Financial Officer, added, \u201cGrowing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage. We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year. Cloud ARR grew 36% year-over-year to $1.59 billion as of October 31, 2026. Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026. Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026. Revenue normalized for material rights increased 40% year-over-year in the third quarter of fiscal 2027. Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026. Non-GAAP gross margin was 81.2%, compared to 82.8% in the third quarter of fiscal 2026. \u2022Subscription ARR Contribution Margin: Subscription ARR contribution margin was 16.4% compared to 10.3% in the third quarter of fiscal 2026, reflecting the strong net new subscription ARR in the quarter and an improvement in operating leverage in the business. \u2022Net Income/Loss per Share: GAAP net loss per share was $(0.23), compared to $(0.32) in the third quarter of fiscal 2026. Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026. Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026. Recent Business Highlights \u2022As of October 31, 2026, Rubrik had 3,206 customers with Subscription ARR of $100,000 or more, up 22% year-over-year. \u2022Announced the expansion of Project Hourglass, adding AHEAD, Trace3, and WWT as partners to deliver Rubrik Code Guardian, powered by Anthropic\u2019s Claude, alongside Rubrik Agent Cloud to red-team customer code in air-gapped environments. 1 Adjusted net new Cloud ARR excludes impact related to migrations, including existing non-Cloud ARR customers transitioning into Cloud products during the standard renewal cycle and to a lesser extent, maintenance customers buying our cloud subscription products. \u2022Announced Rubrik MCP (Model Context Protocol), which gives customers\u2019 AI agents a secure, programmable path into Rubrik\u2019s data, identity, and application intelligence. Rubrik MCP expands Rubrik AI, which unites Anthropic\u2019s frontier models with Rubrik\u2019s domain expertise and security guardrails to deliver a multi-step reasoning agent engineered for critical incident response. \u2022Unveiled the private preview of Rubrik Code Guardian, a custom harness for Anthropic\u2019s Claude Mythos 5 that red-teams customer code on an air-gapped copy of their repository, enabling frontier model level vulnerability analysis while minimizing risk and impact on production environments. \u2022Launched Rubrik Apache Iceberg Protection for Amazon Web Services (AWS), which lets customers back up and fully recover complete and queryable Iceberg tables, with immutable backups stored in their own AWS accounts. The new solution expands Rubrik\u2019s cloud data security and AI governance portfolio on AWS. \u2022Expanded our partnership with CrowdStrike to provide closed-loop agentic identity resilience workflows, orchestrated by Charlotte Agentic SOAR. This integration combines Falcon Next-Gen Identity Security with Rubrik Identity Resilience, to recover from identity-based attacks at machine speed. Fourth Quarter and Fiscal Year 2027 Outlook Rubrik is providing the following guidance for the fourth quarter of fiscal year 2027 and the full fiscal year 2027: \u2022Fourth Quarter Fiscal 2027 Outlook: \u25aaRevenue of $456 million to $458 million. \u25aaNon-GAAP subscription ARR contribution margin of approximately 17.5%. \u25aaNon-GAAP net income per share of $0.07 to $0.09. \u25aaWeighted-average shares outstanding of approximately 233 million. \u2022Full Fiscal Year 2027 Outlook: \u25aaSubscription ARR between $1,900 million and $1,904 million. \u25aaRevenue of $1,732 million to $1,734 million. \u25aaNon-GAAP subsc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/etf/2026/12/01/rubrik-beat-earnings-estimates-and-still-plunged-heres-how-much-cibr-had-at-stake/?.tsrc=rss",
+     "refused": "could not read it (TimeoutError: The read operation timed out)"
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/12/01/rubrik-stock-plunges-15-after-hours-despite-32-revenue-growth-and-higher-guidance/?.tsrc=rss",
+     "refused": "could not read it (TimeoutError: The read operation timed out)"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.8205992174587693,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRWD",
+      0.72,
+      -0.01492
+     ],
+     [
+      "OKTA",
+      0.71,
+      -0.04713
+     ],
+     [
+      "ZS",
+      0.67,
+      -0.01129
+     ],
+     [
+      "NTSK",
+      0.64,
+      -0.03969
+     ],
+     [
+      "PANW",
+      0.63,
+      -0.02114
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PRGS",
+   "company": "PROGRESS SOFTWARE CORP /MA",
+   "move": -0.13836326473953364,
+   "z": -4.119124756934531,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6110870881067753,
+   "parts": {
+    "surprise": 0.644,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it",
+    "76 stocks moved closely with it over the year"
+   ],
+   "attention": 0.10167270542515339,
+   "bars": 30,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-11-30T21:10:21Z",
+     "title": "Progress Software Announces CEO Succession",
+     "url": "https://www.sec.gov/Archives/edgar/data/876167/000155278126000571/e26461_ex99-1.htm",
+     "key": [
+      "Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company\u2019s Digital Experience business, with full P&L responsibility.",
+      "Throughout her tenure at the company, she has played a key role in helping to define and execute Progress\u2019 business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \u201cThe Board conducted a thoughtful and deliberate CEO succession process over the last year,\u201d said John R.",
+      "Egan, Chairman of the Progress Board of Directors. \u201cLoren emerged as the clear choice to lead Progress into its next chapter.",
+      "Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress\u2019 success.\u201d The appointment of Jarrett reflects the Board\u2019s focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI.",
+      "At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress\u2019 position in the AI and enterprise software markets.",
+      "His focus on employee engagement, his commitment to innovation and his discipline in execution have made Progress a great place to work and a respected enterprise software leader."
+     ],
+     "text": "EX-99.1 6 e26461_ex99-1.htm Exhibit 99.1 Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board Burlington, Mass., November 30, 2026\u2014Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member of the Board of Directors, effective December 1, 2026. Jarrett succeeds Yogesh Gupta, who is retiring as CEO after a decade of leadership and transformation. Gupta will continue as a strategic advisor to the CEO through the end of fiscal year 2027 and remain on the Board to support a seamless leadership transition. Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company\u2019s Digital Experience business, with full P&L responsibility. Throughout her tenure at the company, she has played a key role in helping to define and execute Progress\u2019 business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \u201cThe Board conducted a thoughtful and deliberate CEO succession process over the last year,\u201d said John R. Egan, Chairman of the Progress Board of Directors. \u201cLoren emerged as the clear choice to lead Progress into its next chapter. She combines deep institutional knowledge, broad operating experience, a strong connection to our culture and values, and a proven track record of execution. Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress\u2019 success.\u201d The appointment of Jarrett reflects the Board\u2019s focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI. At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress\u2019 position in the AI and enterprise software markets. Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \u201cI am proud to have been a part of Progress\u2019 growth story over the last 10 years,\u201d said Jarrett. \u201cWe have built a strong business focused on customer success, innovation and growth. I\u2019m confident in the team we\u2019ve assembled and our ability to leverage Progress\u2019 products to help our customers succeed in an AI-enabled world. It has been a privilege working with and learning from Yogesh over the years. I could not be more thrilled to have the opportunity to take forward what we have built and lead this business to even greater heights for our customers, our employees and our investors.\u201d Gupta Retires After 10-year Legacy with Progress During Gupta\u2019s time as CEO, Progress more than tripled its revenue, significantly expanded its product portfolio through a series of strategic acquisitions, strengthened customer success and delivered substantial shareholder value. Over the past decade, the company evolved into a leading provider of AI infrastructure software that delivers the context and control for AI so organizations can achieve their business goals with confidence. Continued Egan, \u201cOn behalf of the entire Board, I want to recognize Yogesh for a decade of leadership that transformed Progress. His focus on employee engagement, his commitment to innovation and his discipline in execution have made Progress a great place to work and a respected enterprise software leader. He leaves the company stronger than ever. We wish him well in retirement.\u201d \u201cIt has been an honor to lead Progress and work alongside such an exceptional team,\u201d said Gupta. \u201cTogether, we have built a highly successful company with a strong culture, a disciplined growth strategy and a talented leadership team. Loren has been an important partner in that journey and has helped drive many of our strategic and operational successes. I am confident that Progress is in excellent hands and that the company is well positioned for continued growth and success.\u201d About Progress Software Progress Software (Nasdaq: PRGS) provides the context and control organizations need to reliably extract value from AI\u2014context drawn from an organization\u2019s data, content and workflows, and control over the security, governance and cost of their AI initiatives. Learn how hundreds of thousands of businesses, powering the work of tens of millions of professionals worldwide, realize value from trusted, enterprise-ready AI at www.progress.com. # # # Progress is a trademark or registered trademark of Progress Software Corporation and/or its subsidiaries or affiliates in the U.S. and other countries. Any other names contained herein may be trademarks of their respective owners. Press Contact: Jeff Young VP, Corporate Communications Progress Software +1 781-280-4000 pr@progress.com Investor Relations: Mike Micciche SVP, Investor Relations Progress Software +1 781-280-4000 Investor-relations@progress.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-names-insider-loren-215929476.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T21:59:29Z",
+     "key": [
+      "Finance readers: 55% off for Black Friday, plus an extra 15% at checkout.",
+      "Jarrett, a ten-year veteran of Progress's executive leadership team, will also join the company's board of directors while Gupta transitions to a strategic advisor role through the end of fiscal year 2027 and retains his board seat.",
+      "Finance readers get an extra 15% off on top of the 55% off Black Friday price.",
+      "Throughout her tenure, she has overseen global teams of more than 1,000 employees and spearheaded major growth initiatives, including the acquisition and integration of ShareFile. \"Loren emerged as the clear choice to lead Progress into its next chapter,\" said Board Chairman John R.",
+      "Prior to joining Progress, Jarrett held senior leadership roles at enterprise technology and financial firms including Acquia, American Express, Oracle, and CA Technologies.",
+      "The leadership handoff concludes a transformative ten-year run under Gupta, during which Progress more than tripled its annual revenue through disciplined mergers and acquisitions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 7,399.65 +54.92 +0.75% Dow 30 50,994.13 +170.40 +0.34% Nasdaq 24,753.17 +273.96 +1.12% Russell 2000 2,774.14 +22.88 +0.83% 10-Yr Bond 5.05 +0.13 +2.66% VIX 19.91 -2.05 -9.34% Gold 3,631.60 -34.20 -0.93% Bitcoin USD 60,642.66 +1,796.43 +3.05% Crude Oil Jan 27 86.08 +3.68 +4.47% US Private Equity 10,658.22 0.00 0.00% ADVERTISEMENT Live updates Nvidia CEO Jensen Huang testifies before Congress as company event kicks off in DC Progress Software names insider Loren Jarrett as CEO; shares slip Luke Juricic Mon, November 30, 2026 at 1:59 PM PST 2 min read PRGS +0.89% Investing.com -- Progress Software Corporation (NASDAQ:PRGS) announced on Monday that Executive Vice President Loren Jarrett will become its next President and Chief Executive Officer, effective December 1, 2026. Shares of the AI infrastructure software provider ticked down 3% in after-hours trading following the news, which marks the retirement of longtime CEO Yogesh Gupta after a decade at the helm. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Black Friday, plus an extra 15% at checkout. Subscribe today! \u00bb The appointment underscores the board's commitment to strategic continuity following a year-long succession process. Jarrett, a ten-year veteran of Progress's executive leadership team, will also join the company's board of directors while Gupta transitions to a strategic advisor role through the end of fiscal year 2027 and retains his board seat. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Black Friday price. Join today! \u00bb Jarrett brings extensive operational experience to the top post, having most recently managed full profit-and-loss responsibility for the company's Digital Experience division. Throughout her tenure, she has overseen global teams of more than 1,000 employees and spearheaded major growth initiatives, including the acquisition and integration of ShareFile. \"Loren emerged as the clear choice to lead Progress into its next chapter,\" said Board Chairman John R. Egan, noting her deep institutional knowledge and proven track record of execution. Prior to joining Progress, Jarrett held senior leadership roles at enterprise technology and financial firms including Acquia, American Express, Oracle, and CA Technologies. The leadership handoff concludes a transformative ten-year run under Gupta, during which Progress more than tripled its annual revenue through disciplined mergers and acquisitions. Under his guidance, the Burlington, Massachusetts-based firm evolved its portfolio to focus on AI infrastructure software designed to manage data context, security, and governance for enterprise clients. Original Article Progress Software names insider Loren Jarrett as CEO; shares slip Reformation stock drops as shareholder plans secondary share sale TSX closes higher as AI optimism offsets rate concerns after strong GDP data Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/progress-software-announces-ceo-succession-210500961.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T21:05:00Z",
+     "key": [
+      "Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company's Digital Experience business, with full P&L responsibility.",
+      "Throughout her tenure at the company, she has played a key role in helping to define and execute Progress' business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \"The Board conducted a thoughtful and deliberate CEO succession process over the last year,\" said John R.",
+      "Egan, Chairman of the Progress Board of Directors. \"Loren emerged as the clear choice to lead Progress into its next chapter.",
+      "Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress' success.\" The appointment of Jarrett reflects the Board's focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI.",
+      "At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress' position in the AI and enterprise software markets.",
+      "Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \"I am proud to have been a part of Progress' growth story over the last 10 years,\" said Jarrett. \"We have built a strong business focused on customer success, innovation and growth."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,399.65 +54.92 +0.75% Dow 30 50,994.13 +170.40 +0.34% Nasdaq 24,753.17 +273.96 +1.12% Russell 2000 2,774.14 +22.88 +0.83% 10-Yr Bond 5.05 +0.13 +2.66% VIX 19.91 -2.05 -9.34% Gold 3,631.60 -34.20 -0.93% Bitcoin USD 60,642.66 +1,796.43 +3.05% Crude Oil Jan 27 86.08 +3.68 +4.47% US Private Equity 10,658.22 0.00 0.00% ADVERTISEMENT Live updates Nvidia CEO Jensen Huang testifies before Congress as company event kicks off in DC This is a paid press release. Contact the press release distributor directly with any inquiries. Progress Software Announces CEO Succession Progress Software Corporation Mon, November 30, 2026 at 1:05 PM PST 4 min read PRGS +0.89% Progress Software Corporation Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board BURLINGTON, Mass., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member of the Board of Directors, effective December 1, 2026. Jarrett succeeds Yogesh Gupta, who is retiring as CEO after a decade of leadership and transformation. Gupta will continue as a strategic advisor to the CEO through the end of fiscal year 2027 and remain on the Board to support a seamless leadership transition. Jarrett has been a member of the Progress executive leadership team for a decade, and most recently served as Executive Vice President and General Manager of the company's Digital Experience business, with full P&L responsibility. Throughout her tenure at the company, she has played a key role in helping to define and execute Progress' business strategy, leading large global teams in excess of 1,000 employees, and driving major growth initiatives including the successful acquisition and integration of ShareFile. \"The Board conducted a thoughtful and deliberate CEO succession process over the last year,\" said John R. Egan, Chairman of the Progress Board of Directors. \"Loren emerged as the clear choice to lead Progress into its next chapter. She combines deep institutional knowledge, broad operating experience, a strong connection to our culture and values, and a proven track record of execution. Just as importantly, she has been instrumental in helping shape and deliver the strategy that has fueled Progress' success.\" The appointment of Jarrett reflects the Board's focus on strategic continuity as Progress remains well-positioned to continue to help organizations achieve the context and control required to realize the full potential of AI. At Progress, Jarrett has been instrumental in driving growth, improving customer retention and expansion, and strengthening Progress' position in the AI and enterprise software markets. Prior to Progress, she held leadership positions at Acquia, American Express, Oracle and CA Technologies, among others. \"I am proud to have been a part of Progress' growth story over the last 10 years,\" said Jarrett. \"We have built a strong business focused on customer success, innovation and growth. I'm confident in the team we've assembled and our ability to leverage Progress' products to help our customers succeed in an AI-enabled world. It has been a privilege working with and learning from Yogesh over the years. I could not be more thrilled to have the opportunity to take forward what we have built and lead this business to even greater heights for our customers, our employees and our investors.\" Gupta Retires After 10-year Legacy with Progress During Gupta's time as CEO, Progress more than tripled its revenue, sig"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.119124756934531,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OTEX",
+      0.58,
+      -0.02326
+     ],
+     [
+      "CRM",
+      0.57,
+      0.00041
+     ],
+     [
+      "WK",
+      0.57,
+      -0.01717
+     ],
+     [
+      "VERX",
+      0.57,
+      0.00055
+     ],
+     [
+      "AVPT",
+      0.56,
+      0.00962
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ITIC",
+   "company": "INVESTORS TITLE CO",
+   "move": -0.11794114202284846,
+   "z": -6.497197907228187,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.49278609920483135,
+   "parts": {
+    "surprise": 0.605,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.965,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "1 story names it",
+    "35 stocks moved closely with it over the year"
+   ],
+   "attention": 0.03793663658256952,
+   "bars": 17,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-01T02:23:33Z",
+     "key": [
+      "Seagate Technology grew its share price by 10.58 percent on Monday to end at $563.59 apiece, as investor sentiment was bolstered by its addition to Morgan Stanley's buy list.",
+      "This followed Seagate Technology Holdings' (NASDAQ:STX) stellar earnings performance in the first quarter of fiscal year 2027, with net income surging by 221 percent to $1.761 billion from $549 million in the same period last year.",
+      "Revenues increased by 61 percent to $4.2 billion from $2.6 billion year-on-year.",
+      "Looking ahead, Seagate Technology Holdings (NASDAQ:STX) is expecting revenues to grow by 70 percent to a midpoint of $4.8 billion, plus or minus $100 million.",
+      "Non-GAAP earnings per share are projected to soar by 196 percent to $9.20, plus or minus $0.20, versus $3.11 year-on-year.",
+      "If you are looking for an AI stock more promising than STX that operates as a critical AI tollbooth and stands as the most important company in the world, check out our report about this must-own AI stock."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,400.73 +56.00 +0.76% Dow 30 50,989.08 +165.35 +0.33% Nasdaq 24,759.39 +280.18 +1.14% Russell 2000 2,775.02 +23.76 +0.86% 10-Yr Bond 5.05 +0.13 +2.66% VIX 19.81 -2.15 -9.76% Gold 3,630.60 -35.20 -0.96% Bitcoin USD 60,677.30 +1,831.07 +3.11% Crude Oil Jan 27 86.08 +3.68 +4.47% US Private Equity 10,658.22 0.00 0.00% ADVERTISEMENT Live updates Nvidia CEO Jensen Huang testifies before Congress as company event kicks off in DC Seagate (STX) Is Giving Investors Another Reason to Cheer Angelica Ballesteros Mon, November 30, 2026 at 6:23 PM PST 2 min read STX +7.36% AVGO +3.59% TSM +3.11% ASML +1.47% BE +16.76% Seagate Technology Holdings (NASDAQ:STX) is one of the 10 Stocks Delivering Eye-Popping Gains. Seagate Technology grew its share price by 10.58 percent on Monday to end at $563.59 apiece, as investor sentiment was bolstered by its addition to Morgan Stanley's buy list. In a market note on the same day, Morgan Stanley added 10 companies to its overweight-rated stocks, including Broadcom, Taiwan Semiconductor, ASML, Lam Research, Alphabet, Lowe's, Bloom Energy, Hut 8, and GE Vernova, noting \"the next leg of the bull market is beginning.\" For illustration purposes only. Photo by Lilzidesigns on Unsplash \"Last week's re-test of the lows on lower volume and less downside momentum reinforces our view that the correction that began in June is complete,\" he noted. The rally can also be supported by Seagate Technology Holdings' (NASDAQ:STX) payment of $0.76 in dividends per share to all shareholders as of the December 23 record, payable on January 7, 2027. This followed Seagate Technology Holdings' (NASDAQ:STX) stellar earnings performance in the first quarter of fiscal year 2027, with net income surging by 221 percent to $1.761 billion from $549 million in the same period last year. Revenues increased by 61 percent to $4.2 billion from $2.6 billion year-on-year. Looking ahead, Seagate Technology Holdings (NASDAQ:STX) is expecting revenues to grow by 70 percent to a midpoint of $4.8 billion, plus or minus $100 million. Non-GAAP earnings per share are projected to soar by 196 percent to $9.20, plus or minus $0.20, versus $3.11 year-on-year. While we acknowledge the risk and potential of STX as an investment, we believe certain AI infrastructure stocks offer far stronger long-term potential at a much more attractive entry point. If you are looking for an AI stock more promising than STX that operates as a critical AI tollbooth and stands as the most important company in the world, check out our report about this must-own AI stock. Wait up! Insider Monkey is now on YouTube. Subscribe to our channel and watch our latest video about the billionaire hedge fund manager who only buys 10 stocks (and beat the market). READ NEXT: 10 Stocks That Will Make You Rich in 10 Years This article was originally published at Insider Monkey. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.497197907228187,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "STC",
+      0.57,
+      -0.00095
+     ],
+     [
+      "DGICA",
+      0.57,
+      -0.01574
+     ],
+     [
+      "FNF",
+      0.57,
+      0.00919
+     ],
+     [
+      "HIG",
+      0.55,
+      -0.01064
+     ],
+     [
+      "ORI",
+      0.55,
+      -0.00729
+     ]
+    ]
+   }
+  },
+  {
+   "t": "HUT",
+   "company": "Hut 8 Corp.",
+   "move": 0.1725820637694111,
+   "z": 2.45303803459094,
+   "wave": 0.6132325530052185,
+   "mover": true,
+   "score": 0.47592329956757584,
+   "parts": {
+    "surprise": 0.162,
+    "unexplained": 0.879,
+    "news": 1.0,
+    "reach": 0.691,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.405
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-11-30T21:16Z",
+    "filed a material deal",
+    "4 stories name it",
+    "12 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ],
+   "attention": 0.0329632722422028,
+   "bars": 43,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-11-30T21:16:02Z",
+     "title": "IN THE UNITED STATES DISTRICT COURT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926132818/tm2630556d1_ex99-1.htm",
+     "key": [
+      "Case No. 1:24-cv-20890-DSL NOTICE OF PENDENCY AND PROPOSED SETTLEMENT OF STOCKHOLDER DERIVATIVE MATTERS TO: ALL RECORD HOLDERS AND BENEFICIAL OWNERS OF HUT 8 CORP. (\u201cHUT 8\u201d OR THE \u201cCOMPANY\u201d) COMMON STOCK AS OF OCTOBER 30, 2026.",
+      "IF THE COURT APPROVES THE SETTLEMENT OF THE DERIVATIVE Matters, HUT 8 STOCKHOLDERS WILL BE FOREVER BARRED FROM CONTESTING THE APPROVAL OF THE PROPOSED SETTLEMENT AND DISMISSAL WITH PREJUDICE, AND FROM PURSUING PLAINTIFFS\u2019 RELEASED CLAIMS.",
+      "The Stipulation and the Settlement, subject to the Court\u2019s final approval, are intended by the Parties to fully, finally, and forever compromise, resolve, discharge, and settle Plaintiffs\u2019 Released Claims and to result in the dismissal of the Derivative Matters with prejudice, upon the terms and subject to the conditions set forth in the Stipulation.",
+      "The consideration for the proposed Settlement includes Hut 8\u2019s agreement to adopt and maintain certain corporate governance reforms and procedures, substantially in the form of Exhibit A to the Stipulation (the \u201cReforms\u201d).",
+      "Additionally, Hut 8 or its insurers shall pay or cause to be paid, subject to Court approval, $500,000 to Plaintiffs\u2019 Counsel for their attorneys\u2019 fees and expenses (the \u201cFee and Expense Amount\u201d) based on the substantial benefit that will be conferred upon the Company and its stockholders by the settlement consideration.",
+      "The Derivative Matters arise from allegedly false statements contained in a Registration Statement, and subsequent amendments, issued in connection with the merger of Hut 8 Mining Corp. and U.S."
+     ],
+     "text": "EX-99.1 2 tm2630556d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 IN THE UNITED STATES DISTRICT COURT FOR THE SOUTHERN DISTRICT OF FLORIDA WESLEY ALIKO, Derivatively on Behalf of HUT 8 CORP., Plaintiff, v. BILL TAI, MIKE HO, ASHER GENOOT, ALEXIA HEFTI, JOSEPH FLINN, MAYO A. SHATTUCK, III, STANLEY O\u2019NEAL, AMY WILKINSON, RICK RICKERTSEN, JAIME LEVERTON, and SHENIF VISRAM, Defendants, and, HUT 8 CORP., Nominal Defendant. Case No. 1:24-cv-20890-DSL NOTICE OF PENDENCY AND PROPOSED SETTLEMENT OF STOCKHOLDER DERIVATIVE MATTERS TO: ALL RECORD HOLDERS AND BENEFICIAL OWNERS OF HUT 8 CORP. (\u201cHUT 8\u201d OR THE \u201cCOMPANY\u201d) COMMON STOCK AS OF OCTOBER 30, 2026. PLEASE READ THIS NOTICE CAREFULLY AND IN ITS ENTIRETY. THIS NOTICE RELATES TO A PROPOSED SETTLEMENT AND DISMISSAL WITH PREJUDICE OF STOCKHOLDER DERIVATIVE LITIGATION AND CONTAINS IMPORTANT INFORMATION REGARDING YOUR RIGHTS. IF THE COURT APPROVES THE SETTLEMENT OF THE DERIVATIVE Matters, HUT 8 STOCKHOLDERS WILL BE FOREVER BARRED FROM CONTESTING THE APPROVAL OF THE PROPOSED SETTLEMENT AND DISMISSAL WITH PREJUDICE, AND FROM PURSUING PLAINTIFFS\u2019 RELEASED CLAIMS. THESE ACTIONS ARE NOT \u201cCLASS ACTIONS.\u201d THUS, THERE IS NO COMMON FUND UPON WHICH YOU CAN MAKE A CLAIM FOR A MONETARY PAYMENT. PLEASE TAKE NOTICE that these actions are being settled on the terms set forth in a Stipulation and Agreement of Settlement dated October 30, 2026 (the \u201cStipulation\u201d).1 The purpose of this Notice is to inform you of: \u00b7 the existence of the above-captioned consolidated stockholder derivative action pending in the United States District Court for the Southern District of Florida (the \u201cCourt\u201d), Aliko v. Tai, et al., Case No. 1:24-cv-20890-DSL (S.D. Fla.) (the \u201cAction\u201d); \u00b7 the existence of similar stockholder derivative actions pending in the Court, captioned: (i) Torres v. Genoot, et al., No. 1:26-cv-21158-KMW (S.D. Fla.); (ii) Wells Capital, Inc. v. Flinn, et al., No. 1:26-cv-22309-DSL (S.D. Fla.); and (iii) Bertolino v. Genoot, et al., No. 1:26-cv-22459-DSL (S.D. Fla.) (all together with the Action, the \u201cDerivative Actions\u201d); \u00b7 the existence of litigation demands by stockholders Stephane Roy (\u201cRoy\u201d) and Juha Julius Huttunen (\u201cHuttunen\u201d) (and with the Derivative Actions, the \u201cDerivative Matters\u201d); \u00b7 the proposed Settlement between Plaintiffs and Defendants (together, the \u201cParties\u201d) reached in the Derivative Matters (the \u201cSettlement\u201d); \u00b7 the hearing to be held by the Court to consider the fairness, reasonableness, and adequacy of the Settlement and dismissal of the Derivative Matters with prejudice; and \u00b7 Plaintiffs\u2019 Counsel\u2019s application to the Court for the Fee and Expense Amount and Service Awards to Plaintiffs. 1 Except as otherwise expressly provided below or as the context otherwise requires, all capitalized terms contained herein shall have the same meanings and/or definitions as set forth in the Stipulation. 1 This Notice describes what steps you may take in relation to the Settlement. This Notice is not an expression of any opinion by the Court about the truth or merits of Plaintiffs\u2019 claims or Defendants\u2019 defenses. This Notice is solely to advise you of the proposed Settlement of the Derivative Matters and of your rights in connection with the proposed Settlement. Summary On October 30, 2026, the Parties entered into the Stipulation to resolve the Derivative Matters, which Stipulation was filed with the Court. The Derivative Matters were brought derivatively on behalf of Hut 8 against certain of its current and former directors and officers. The Stipulation and the Settlement, subject to the Court\u2019s final approval, are intended by the Parties to fully, finally, and forever compromise, resolve, discharge, and settle Plaintiffs\u2019 Released Claims and to result in the dismissal of the Derivative Matters with prejudice, upon the terms and subject to the conditions set forth in the Stipulation. The consideration for the proposed Settlement includes Hut 8\u2019s agreement to adopt and maintain certain corporate governance reforms and procedures, substantially in the form of Exhibit A to the Stipulation (the \u201cReforms\u201d). Additionally, Hut 8 or its insurers shall pay or cause to be paid, subject to Court approval, $500,000 to Plaintiffs\u2019 Counsel for their attorneys\u2019 fees and expenses (the \u201cFee and Expense Amount\u201d) based on the substantial benefit that will be conferred upon the Company and its stockholders by the settlement consideration. Plaintiffs\u2019 Counsel may apply to the Court for service awards of up to two thousand five hundred dollars ($2,500.00) for each of the Plaintiffs to be paid out of the Fee and Expense Amount in recognition of Plaintiffs\u2019 participation and effort in the prosecution of the Derivative Matters (the \u201cService Awards\u201d). This Notice is a summary only and does not describe all of the details of the Stipulation. For full details of the matters discussed in this summary, please see the full Stipulation and its exhibits, together filed as exhibits to Hut 8\u2019s Form 8-K filed on November 30, 2026 and made available on its Investor Relations site, contact Plaintiffs\u2019 Counsel as set forth below, or inspect the full Stipulation filed with the Clerk of the Court. What Are the Lawsuits About? The Derivative Matters arise from allegedly false statements contained in a Registration Statement, and subsequent amendments, issued in connection with the merger of Hut 8 Mining Corp. and U.S. Data Mining Group, Inc. d/b/a US Bitcoin Corp. (\u201cUSBTC\u201d) in November 2023 (the \u201cMerger\u201d). At the time of the Merger, USBTC held a 50% membership interest in a Bitcoin mining joint venture in King Mountain, Texas (the \u201cKing Mountain JV\u201d). Plaintiffs allege that, among other things, the Individual Defendants, certain current and former officers and directors of Hut 8, breached their fiduciary duties, causing the Company to issue allegedly false and misleading statements to the public regarding the King Mountain JV\u2019s energy and internet capacity, which allegedly resulted in harm to Hut 8. The Derivat"
+    },
+    {
+     "what": "8-K 1.01, 8.01",
+     "at": "2026-12-01T11:35:26Z",
+     "title": "Hut 8 Signs 18-Year, $7.2 Billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+     "key": [
+      "Under the Transaction, Hut 8 will execute its first in-house AI data center build-out, leveraging existing energized, interconnected utility capacity.",
+      "Hut 8 most recently applied its first-principles approach to design, build, and operationalize an ASIC compute facility, which it brought online within one year of acquisition.",
+      "The facility introduced a proprietary, rack-based architecture for ASIC compute with direct-to-chip liquid cooling designed in-house by Hut 8 against requirements it determined no third-party solution could meet.",
+      "Asher Genoot, CEO of Hut 8, said: \u201cOur customer\u2019s decision to entrust us with the development and construction of this infrastructure reflects confidence in Hut 8\u2019s ability to rapidly deliver new AI capacity.",
+      "Cumulative contract value increases by approximately 31% to approximately $89.1 billion inclusive of all renewal options. - Utility Capacity: Utility capacity supporting Hut 8\u2019s contracted AI leases is expected to total approximately 1,530 MW, comprising approximately 200 MW under the Agreement, 1,000 MW at Beacon Point, and 330 MW at River Bend.",
+      "Additional Transaction Information and Upcoming Communications Hut 8 has made available on its website an investor presentation with further details regarding the Transaction."
+     ],
+     "text": "EX-99.1 2 tm2630922d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out Hut 8 will self-perform the AI build-out, guided by its first-principles approach and with a focus on speed to compute Increases base-term contract value across Hut 8\u2019s contracted AI leases by 26% to approximately $35.4 billion and expected average annual NOI to approximately $2.2 billion, supported by approximately 1,530 MW of utility capacity Approximately 200 MW of energized, interconnected utility capacity supports a target of Q2 2027 for completion of the AI build-out MIAMI, December 1, 2026 \u2013 Hut 8 Corp. (Nasdaq, TSX: HUT) (\u201cHut 8\u201d or the \u201cCompany\u201d), an energy infrastructure platform integrating power, digital infrastructure, and compute at scale to fuel next-generation, energy-intensive technologies, today announced that it has signed an 18-year, $7.2 billion lease (the \u201cAgreement\u201d) with a developer of frontier AI models (the \u201cTenant\u201d), supported by approximately 200 megawatts (MW) of existing Energy Capacity Under Management (the \u201cTransaction\u201d). Under the Transaction, Hut 8 will execute its first in-house AI data center build-out, leveraging existing energized, interconnected utility capacity. Drawing on its heritage of rapid ASIC compute infrastructure development, the Company aims to complete the build-out in Q2 2027. Hut 8 most recently applied its first-principles approach to design, build, and operationalize an ASIC compute facility, which it brought online within one year of acquisition. The facility introduced a proprietary, rack-based architecture for ASIC compute with direct-to-chip liquid cooling designed in-house by Hut 8 against requirements it determined no third-party solution could meet. Asher Genoot, CEO of Hut 8, said: \u201cOur customer\u2019s decision to entrust us with the development and construction of this infrastructure reflects confidence in Hut 8\u2019s ability to rapidly deliver new AI capacity. In an industry where infrastructure is the constraint, speed to compute is increasingly a competitive differentiator. By integrating design, engineering, and construction capabilities in house, we believe we can accelerate the deployment of AI infrastructure at scale and establish a new standard for speed, efficiency, and execution.\u201d Transaction Highlights - Lease Structure: Triple net (NNN) lease. A Hut 8 project subsidiary will serve as landlord. - Tenant Profile: A developer of frontier AI models. - Capacity Profile: Approximately 200 MW of energized, interconnected utility capacity. - Build Approach: A Hut 8 affiliate to self-perform the AI build-out. - Base-Term Contract Value: Total contract value of $7.2 billion over an 18-year base lease term, inclusive of a 3.0% annual base rent escalator. - NOI Contribution: Expected average annual NOI contribution of $400 million over the base term. - Upside Economics: Two 10-year renewal options increase potential contract value to approximately $21.3 billion if both options are exercised. - Project-level Funding: Hut 8 expects to fund its Transaction-related obligations at the project level, supported by existing parent-level liquidity or project-level cash flows. The Company does not expect to issue equity for this Transaction. - Relationship Profile: The Agreement contemplates additional AI deployments at other Hut 8 sites, subject to the satisfaction of site-specific conditions. 1 Contracted Portfolio Highlights - Contract Value and NOI Contribution: Cumulative base-term contract value across Hut 8\u2019s contracted AI leases increases by approximately 26% to $35.4 billion, and aggregate expected average annual NOI increases by approximately 22% to approximately $2.2 billion, calculated as the sum of each lease\u2019s expected average annual NOI. Cumulative contract value increases by approximately 31% to approximately $89.1 billion inclusive of all renewal options. - Utility Capacity: Utility capacity supporting Hut 8\u2019s contracted AI leases is expected to total approximately 1,530 MW, comprising approximately 200 MW under the Agreement, 1,000 MW at Beacon Point, and 330 MW at River Bend. Additional Transaction Information and Upcoming Communications Hut 8 has made available on its website an investor presentation with further details regarding the Transaction. For important news and information regarding the Company, including investor presentations and timing of future investor conferences, visit the Investor Relations section of the Company's website, hut8.com/investors, and its social media accounts, including on LinkedIn and X. The Company uses its website and social media accounts as primary channels for disclosing key information to its investors, some of which may contain material and previously non-public information. About Hut 8 Hut 8 is an energy infrastructure platform integrating power, digital infrastructure, and compute at scale to fuel next-generation, energy-intensive technologies such as AI, high-performance computing, and ASIC compute. The Company develops, commercializes, and operates industrial-scale energy and data center infrastructure through a power-first, innovation-driven approach. For more information, visit hut8.com. Non-GAAP Financial Measures This press release includes a non-GAAP financial measure, expected net operating income (NOI) contribution, which the Company defines as expected lease revenue for a particular lease less any non-reimbursable operating expenses attributable to the leased property. The Company\u2019s management team uses expected NOI contribution to measure the expected operating performance of a particular lease. Operating income is the GAAP measure most directly comparable to expected NOI contribution. In evaluating expected NOI contribution, you should be aware that in the future the Company may incur non-reimbursable lease operating expenses that are not currently known. The Company\u2019s presentatio"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1102748/hut-8-shares-jump-13-on-7-2-billion-ai-infrastructure-deal-1102748.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-01T15:11:00Z",
+     "key": [
+      "Hut 8 Mining Corp ( TSX:HUT ) View Price & Profile Hut 8 shares jump 13% on $7.2 billion AI infrastructure deal Published: 10:11 01 Dec 2026 EST Hut 8 Mining Corp (TSX:HUT, Unlisted (US):HUTMF) shares jumped 13% to $63.60 on Tuesday after signing an $7.2 billion artificial intelligence (AI) infrastructure deal, strengthening its position in the data centre market.",
+      "The agreement lifts the base-term value of Hut 8's contracted AI portfolio by 26% to approximately $35.4 billion, while expected average annual net operating income rises 22% to $2.2 billion.",
+      "The latest contract carries expected average annual net operating income of $400 million, with a 3% annual rent increase built into the agreement.",
+      "The announcement also accelerates Hut 8's transition from cryptocurrency mining towards AI infrastructure, with the company preparing to reclaim capacity currently occupied by mining equipment.",
+      "Hut 8 has agreed to pay majority-owned affiliate American Bitcoin Corp up to approximately $460 million as miners are removed from selected facilities.",
+      "Learn more about Hut 8 Read more about Hut 8 A removal notice has already been issued covering facilities with approximately 200MW of utility capacity, matching the capacity underpinning the new AI lease."
+     ],
+     "text": "What are you searching for? TechHardware & Electrical Equipment Written by: Krisana Estaura Edited by: Angela Harmantas Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Krisana Estaura Krisana Estaura is a journalist and editor with more than a decade of experience in business, financial and general news reporting. She began her career at BusinessWorld, covering economic developments, industry trends, listed companies and the Philippine stock market. She contributed to Economic Indicators, Stock Picks, Popular Economics and Quarterly Banking Reports, and worked on special reports and the Top 1000 Companies magazine. She later served as Senior Reporter and Research... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Hut 8 Mining Corp ( TSX:HUT ) View Price & Profile Hut 8 shares jump 13% on $7.2 billion AI infrastructure deal Published: 10:11 01 Dec 2026 EST Hut 8 Mining Corp (TSX:HUT, Unlisted (US):HUTMF) shares jumped 13% to $63.60 on Tuesday after signing an $7.2 billion artificial intelligence (AI) infrastructure deal, strengthening its position in the data centre market. The Bitcoin mining and data centre operator secured an 18-year lease with an undisclosed developer of frontier AI models, covering approximately 200 megawatts (MW) of existing power capacity. The agreement lifts the base-term value of Hut 8's contracted AI portfolio by 26% to approximately $35.4 billion, while expected average annual net operating income rises 22% to $2.2 billion. The latest contract carries expected average annual net operating income of $400 million, with a 3% annual rent increase built into the agreement. Two additional 10-year renewal options could take its potential value to approximately $21.3 billion if both are exercised. The announcement also accelerates Hut 8's transition from cryptocurrency mining towards AI infrastructure, with the company preparing to reclaim capacity currently occupied by mining equipment. Hut 8 has agreed to pay majority-owned affiliate American Bitcoin Corp up to approximately $460 million as miners are removed from selected facilities. The arrangement includes an initial $25 million payment, with further consideration linked to the removal of equipment and sites being vacated over time. Learn more about Hut 8 Read more about Hut 8 A removal notice has already been issued covering facilities with approximately 200MW of utility capacity, matching the capacity underpinning the new AI lease. However, the scale of the opportunity brings significant delivery requirements, as H"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "...ionally the rally was the market being *early* \u2014 the report confirms it and the stock runs: ``` SITM ran +18% in \u2192 gapped +34% \u2192 put \u221296% DOCN ran +10% in \u2192 gapped +20% \u2192 put \u221299% HUT ran +12% in \u2192 gapped +26% \u2192 put \u221296% ```..."
+    }
+   ],
+   "pond": {
+    "wave": 0.6132325530052185,
+    "own": 2.45303803459094,
+    "how": "with the water",
+    "from": [
+     [
+      "PRGS",
+      0.1
+     ],
+     [
+      "PALI",
+      0.09
+     ],
+     [
+      "DJT",
+      0.09
+     ],
+     [
+      "VLGEA",
+      0.08
+     ]
+    ],
+    "reaches": [
+     [
+      "CIFR",
+      0.77,
+      0.16013
+     ],
+     [
+      "WULF",
+      0.75,
+      0.10453
+     ],
+     [
+      "CLSK",
+      0.72,
+      0.13431
+     ],
+     [
+      "CORZ",
+      0.72,
+      0.06336
+     ],
+     [
+      "RIOT",
+      0.72,
+      0.06532
+     ]
+    ]
+   }
+  },
+  {
+   "t": "EMAT",
+   "company": "Evolution Metals & Technologies Corp.",
+   "move": 0.4580368264321171,
+   "z": 4.875361318601251,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.44668010626643895,
+   "parts": {
+    "surprise": 0.587,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 12.6% against 0.4% usually"
+   ],
+   "attention": 0.02583423891360519,
+   "bars": 23,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-10",
+     "kind": "me",
+     "text": "The moves are real trades, not data errors (EMAT went from $2.18 to $1.33, MUX from $16.23 to $13.05). Committing the docs and the first live check...."
+    },
+    {
+     "at": "2026-11-11",
+     "kind": "me",
+     "text": "| EMAT | \u221215.9% to +21.5% | moving about 27% a day lately; at its 52-week low; a $1.22 stock | **Highest chance of a 20%+ day:** EMAT 45%, SLNH 32% (results due about Nov 16), STLN 29%, ABEO 29%, CCOI 25%, TE 23%, UAMY 22% (results due about Nov 11). These are s..."
+    },
+    {
+     "at": "2026-11-13",
+     "kind": "me",
+     "text": "...ranges:** - **CCOI** \u221216.6%..+23.1% (2 in 3): it moved about 10.5% a day over its last five sessions, it is down 51% against the market in a month, and results came out Nov 5. - **EMAT** \u221216.1%..+21.8%: it moved about 28.1% a day, and it is \"a $0.99 stock\". - **EYPT** \u221215.9%..+21.4%: it is down 90% against the market in a month, and it is \"a $0.32 stock\". - **Likeliest 20%+ days:** - EMAT 43.0%..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.875361318601251,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IDR",
+      0.35,
+      -0.00261
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "VLGEA",
+   "score": 0.43904406642166877,
+   "attention": 0.024241524143315388,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "OGS",
+   "score": 0.4255839759195614,
+   "attention": 0.02166936724577442,
+   "reasons": [
+    "76 stocks moved closely with it over the year",
+    "moved against its wave (+2.7 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "SANA",
+   "score": 0.42236443814552604,
+   "attention": 0.02109571911014324,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-01T13:00Z",
+    "chance of a sale of new shares 7.9% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "DJT",
+   "score": 0.4168825593699948,
+   "attention": 0.020153698319754273,
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "filed 8-K 7.01 at 2026-12-01T13:46Z",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 1.0% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "CHRN",
+   "score": 0.3799728904416663,
+   "attention": 0.014817475134932586,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 4.6% against 0.3% usually",
+    "chance of a sale of new shares 6.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "KNTK",
+   "score": 0.37766726020934055,
+   "attention": 0.014535495903565059,
+   "reasons": [
+    "46 stocks moved closely with it over the year",
+    "moved against its wave (+2.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "OSCR",
+   "score": 0.3753336242393503,
+   "attention": 0.014255555421827226,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-01T11:01Z",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "FCEL",
+   "score": 0.366191302941969,
+   "attention": 0.013209822400126142,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of a restructuring or a write-off 7.0% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "AR",
+   "score": 0.36414982278119434,
+   "attention": 0.01298699327652792,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "moved against its wave (+2.1 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "CNR",
+   "score": 0.36005881309904497,
+   "attention": 0.012551705993403193,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "MARA",
+   "score": 0.3542558448315182,
+   "attention": 0.011959172093472355,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "17 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "PII",
+   "score": 0.3431051771733743,
+   "attention": 0.010897967377182377,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "27 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "AGEN",
+   "score": 0.3391119655417979,
+   "attention": 0.010541285810636507,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 4.5% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "NEO",
+   "score": 0.33549428470608034,
+   "attention": 0.010228236590338165,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "10 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "FWRD",
+   "score": 0.3248230923191678,
+   "attention": 0.009357943787839185,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "cash covers about 2.9 quarters of losses"
+   ]
+  },
+  {
+   "t": "GO",
+   "score": 0.3230604752031741,
+   "attention": 0.00922149442525814,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 1.9% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "AM",
+   "score": 0.3229419900992112,
+   "attention": 0.009212393837800457,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (+1.9 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "PTEN",
+   "score": 0.3199169876478688,
+   "attention": 0.008983067172686286,
+   "reasons": [
+    "83 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "ET",
+   "score": 0.31889074624678326,
+   "attention": 0.008906571439763497,
+   "reasons": [
+    "44 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "LNG",
+   "score": 0.31888564692999993,
+   "attention": 0.008906192969228103,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.3)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "asof": "2026-11-30",
+ "at": "2026-12-01T17:36:39Z",
+ "calls": [],
+ "case_sha": "eb6d1487323148eb",
+ "check": "2026-12-01T1736Z",
+ "claims_noted": 3,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ITIC, HUT, MARA (HUT~ITIC by s8; HUT~MARA by s19)"
+  },
+  "c2": {
+   "text": "movers tied together: FCEL, BE (BE~FCEL by s29; BE~FCEL by p:BE~FCEL)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.13 pt since the close (its usual day: 0.04 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +1.7% since the close (its usual day: 2.7%)"
+  },
+  "d:oil": {
+   "text": "oil +4.4% since the close (its usual day: 3.7%)"
+  },
+  "f:DJT:1": {
+   "text": "DJT 8-K 1.01, 1.02, 2.03, 7.01 at 2026-11-30T21:19Z: Trump Media Completes Repurchase of All $883.5 Million in Outstanding Convertible Notes -- Exhibit 99.1 Trump Media Completes Repurchase of All $883.5 Million in Outstanding Convertible Notes Repurchases Funded With Cash on Hand and New Bitcoin-Secured Financing SARASOTA, Fla., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Trump Media & Technology Group Corp. (Nasdaq, NYSE Texas: DJT) (\"TMTG\" or the \"Company\"), operator of the social media platform Truth ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/ex_1051936.htm"
+  },
+  "f:HUT:2": {
+   "text": "HUT 8-K 1.01, 8.01 at 2026-12-01T11:35Z: Hut 8 Signs 18-Year, $7.2 Billion -- Exhibit 99.1 Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out Hut 8 will self-perform the AI build-out, guided by its first-principles approach and with a focus on speed to compute Increases base-term contract value across Hut 8\u2019s contracted AI leases by 26% to approximately $35.4 billion and expected average annual NOI to approximat",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm"
+  },
+  "f:PCVX:1": {
+   "text": "PCVX 8-K 7.01, 8.01 at 2026-12-01T13:01Z: Vaxcyte Announces Positive Topline Safety, Tolerability and Post-Dose 3 IgG Results from VAX-31 Infant Phase 2 Dose-Finding Study -- Exhibit 99.1 Vaxcyte Announces Positive Topline Safety, Tolerability and Post-Dose 3 IgG Results from VAX-31 Infant Phase 2 Dose-Finding Study At All Doses Evaluated, VAX-31 Was Well Tolerated and Demonstrated a Safety Profile Similar to Prevnar 20\u00ae (PCV20) Optimized Dose Demonstrated Positive Post-Dose 3 (PD3) IgG Results,",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex991.htm"
+  },
+  "f:PRGS:1": {
+   "text": "PRGS 8-K 5.02, 7.01 at 2026-11-30T21:10Z: Progress Software Announces CEO Succession -- Exhibit 99.1 Progress Software Announces CEO Succession Loren Jarrett Named President & Chief Executive Officer Yogesh Gupta Retires; Will Serve as Advisor and Remain on the Board Burlington, Mass., November 30, 2026\u2014Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced that its Board of Directors has appointed Loren Jarrett as President & Chief Executive Officer and a member",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000155278126000571/e26461_ex99-1.htm"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +4.4%"
+  },
+  "h:NEO": {
+   "text": "NEO against the market, last sessions: 11-23 -2.6%, 11-24 +0.4%, 11-25 -2.9%, 11-27 -0.9%, 11-30 +8.9%; flagged before: 11-30 17:36Z +8.3%"
+  },
+  "h:PCVX": {
+   "text": "PCVX against the market, last sessions: 11-23 -2.9%, 11-24 +11.5%, 11-25 +0.8%, 11-27 -2.3%, 11-30 +1.7%; flagged before: 12-01 04:19Z +19.4%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.7%, Nasdaq 100 (QQQ) +1.3%, Russell 2000 (IWM) +1.0%, S&P 500 futures +0.8%, VIX -10.1% (in session)"
+  },
+  "m:CNR": {
+   "text": "CNR (Core Natural Resources, Inc.; Silver Ores) -8.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:DJT": {
+   "text": "DJT (Trump Media & Technology Group Corp.; Services-Computer Programming, Data Processing, Etc.) +17.0% since the close (in session), outside its 2-in-3 range (-10%..+12%)"
+  },
+  "m:NEO": {
+   "text": "NEO (NEOGENOMICS INC; Services-Testing Laboratories) +11.4% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:PCVX": {
+   "text": "PCVX (Vaxcyte, Inc.; Biological Products, (No Diagnostic Substances)) -23.2% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "m:PLTR": {
+   "text": "PLTR (Palantir Technologies Inc.; Services-Prepackaged Software) +7.0% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:PRGS": {
+   "text": "PRGS (PROGRESS SOFTWARE CORP /MA; Services-Prepackaged Software) -13.8% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:RBRK": {
+   "text": "RBRK (Rubrik, Inc.; Services-Prepackaged Software) -14.3% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:VLGEA": {
+   "text": "VLGEA (VILLAGE SUPER MARKET INC; Retail-Grocery Stores) -14.0% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "n:PCVX": {
+   "text": "PCVX accounts: market value $9.7 bn; cash and equivalents $125.5 m (2026-09-30; investments not counted); net income $-1.1 bn over the four quarters to 2026-09-30; that cash alone covers about 0.4 quarters of such losses"
+  },
+  "n:PRGS": {
+   "text": "PRGS accounts: market value $1.8 bn; cash and equivalents $113.7 m (2026-08-31; investments not counted); long-term debt $1.2 bn (2026-08-31); revenue $999.9 m over the four quarters to 2026-08-31; net income $92.4 m over the four quarters to 2026-08-31"
+  },
+  "n:RBRK": {
+   "text": "RBRK accounts: market value $24.1 bn; cash and equivalents $416.2 m (2026-07-31; investments not counted); revenue $1.5 bn over the four quarters to 2026-07-31; net income $-254.4 m over the four quarters to 2026-07-31; that cash alone covers about 6.5 quarters of such losses"
+  },
+  "p:BE~APLD": {
+   "text": "BE and APLD: market-adjusted daily returns correlated 0.51 over the last 250 sessions; APLD +12.2% since the close"
+  },
+  "p:BE~FCEL": {
+   "text": "BE and FCEL: market-adjusted daily returns correlated 0.49 over the last 250 sessions; FCEL +15.4% since the close"
+  },
+  "p:CNR~AMR": {
+   "text": "CNR and AMR: market-adjusted daily returns correlated 0.73 over the last 250 sessions; AMR +1.9% since the close"
+  },
+  "p:CNR~BTU": {
+   "text": "CNR and BTU: market-adjusted daily returns correlated 0.81 over the last 250 sessions; BTU +0.5% since the close"
+  },
+  "p:DJT~COIN": {
+   "text": "DJT and COIN: market-adjusted daily returns correlated 0.30 over the last 250 sessions; COIN +7.9% since the close"
+  },
+  "p:DJT~HOOD": {
+   "text": "DJT and HOOD: market-adjusted daily returns correlated 0.34 over the last 250 sessions; HOOD +8.3% since the close"
+  },
+  "p:FCEL~PLUG": {
+   "text": "FCEL and PLUG: market-adjusted daily returns correlated 0.52 over the last 250 sessions; PLUG +10.1% since the close"
+  },
+  "p:HUT~APLD": {
+   "text": "HUT and APLD: market-adjusted daily returns correlated 0.66 over the last 250 sessions; APLD +12.2% since the close"
+  },
+  "p:HUT~CIFR": {
+   "text": "HUT and CIFR: market-adjusted daily returns correlated 0.77 over the last 250 sessions; CIFR +16.0% since the close"
+  },
+  "p:MARA~HUT": {
+   "text": "MARA and HUT: market-adjusted daily returns correlated 0.59 over the last 250 sessions; HUT +17.3% since the close"
+  },
+  "p:RBRK~NTSK": {
+   "text": "RBRK and NTSK: market-adjusted daily returns correlated 0.64 over the last 250 sessions; NTSK -4.0% since the close"
+  },
+  "p:RBRK~OKTA": {
+   "text": "RBRK and OKTA: market-adjusted daily returns correlated 0.71 over the last 250 sessions; OKTA -4.7% since the close"
+  },
+  "p:VLGEA~KR": {
+   "text": "VLGEA and KR: market-adjusted daily returns correlated 0.42 over the last 250 sessions; KR -1.5% since the close"
+  },
+  "p:VLGEA~WMT": {
+   "text": "VLGEA and WMT: market-adjusted daily returns correlated 0.48 over the last 250 sessions; WMT -2.2% since the close"
+  },
+  "r:10-year yield": {
+   "text": "the stocks that moved most with 10-year yield over the year, today: TOL -0.7% (its rate implies -3.5%), RKT +1.7% (its rate implies -5.7%), DHI -1.3% (its rate implies -3.7%), MHO -1.1% (its rate implies -3.3%), PHM -1.3% (its rate implies -3.4%), MTH -0.9% (its rate implies -3.8%)"
+  },
+  "s1": {
+   "text": "2026-12-01T15:55Z finance.yahoo.com: Vaxcyte Crashes On Comparison To Pfizer. Why It Might Be A Rash Move. -- Vaxcyte stock crashed Tuesday as investors compared its pneumococcal vaccine test results to Pfizer's Prevnar 20.",
+   "url": "https://finance.yahoo.com/m/c8c720c8-1e20-37a9-9859-d22255b17db3/vaxcyte-crashes-on-comparison.html?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-01T14:34Z www.tikr.com: Rubrik Sinks 12% as Q4 Guide Points to Revenue Dip, but Truist Calls Platform Expansion \u201cHealthy\u201d -- Key TakeawaysRubrik shares fell 12% after guiding fourth-quarter revenue below the third quarter\u2019s $461. 5 million.",
+   "url": "https://www.tikr.com/blog/rubrik-sinks-12-as-q4-guide-points-to-revenue-dip-but-truist-calls-platform-expansion-healthy?ref=yahoofinance&tlnk=yf-261201-jff95r4m&.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-01T13:55Z finance.yahoo.com: Core Natural Resources Takes Steps to Address Combustion-Related Activity at its Leer South Mine -- Today, Core Natural Resources, Inc. (NYSE: CNR) (\"Core\" or the \"company\") announced that it was taking steps to address combustion-related activity at its Leer South mine.",
+   "url": "https://finance.yahoo.com/energy/articles/core-natural-resources-takes-steps-135500489.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-01T17:04Z finance.yahoo.com: Trump Media borrowed against Bitcoin to pay off its Bitcoin debt -- Trump Media took a $450M loan against its Bitcoin to retire the notes it originally borrowed to buy that Bitcoin, World Liberty Financial is dumping assets at a 50% haircut to repay loans it took from itself, and Galaxy is stepping in with a $103M bailout of Sky tokens. Plus, why Anthropic's \"Claude broke encryption\" scare had nothing to do with Bitcoin, what the Senate's 23-0 CFTC vote means",
+   "url": "https://finance.yahoo.com/video/trump-media-borrowed-against-bitcoin-to-pay-off-its-bitcoin-debt-170458773.html?.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-01T16:07Z 247wallst.com: Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral -- Trump Media cleared its convertible notes without selling a single coin, but a mystery lender now holds a claim on its bitcoin. The undisclosed terms and a looming December vote could decide what shareholders actually own.",
+   "url": "https://247wallst.com/investing/2026/12/01/trump-media-just-paid-off-all-883-5-million-of-its-notes-using-its-bitcoin-as-collateral/?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-01T15:07Z 247wallst.com: Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady -- Trump Media just wiped a massive pile of convertible debt off its books, and the timing is no accident. With a fusion energy merger vote looming, the stock's bounce raises a bigger question about what shareholders are really buying.",
+   "url": "https://247wallst.com/investing/2026/12/01/trump-media-rises-9-after-retiring-883-5-million-in-notes-ahead-of-tae-merger-vote-rumble-gains-4-meta-holds-steady/?.tsrc=rss"
+  },
+  "s19": {
+   "text": "2026-12-01T15:32Z finance.yahoo.com: Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease -- Bitcoin miners rally as Hut 8 announces $7.2 billion AI lease. Strikes deal with American Bitcoin to remove mining rigs.",
+   "url": "https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-01T14:05Z finance.yahoo.com: Hut 8 shares surge after signing 18-year, $7.2 billion frontier AI lease -- Investing.com -- Shares of Hut 8 Corp (NASDAQ:HUT) surged nearly 8% in premarket trading Tuesday after the energy infrastructure platform announced an 18-year, $7.2 billion data center lease with an unnamed developer of frontier artificial intelligence models. The agreement marks a strategic milestone for the company, which will self-perform its first in-house AI data center build-out",
+   "url": "https://finance.yahoo.com/technology/ai/articles/hut-8-shares-surge-signing-140525504.html?.tsrc=rss"
+  },
+  "s23": {
+   "text": "2026-11-30T23:47Z finance.yahoo.com: NeoGenomics Secures Medicare Coverage for RaDaR ST in Colorectal Cancer -- FORT MYERS, Fla., November 30, 2026--NeoGenomics secured CMS MolDX coverage approval for its RaDaR\u00ae ST MRD assay in colorectal cancer, effective March 23, 2026.",
+   "url": "https://finance.yahoo.com/healthcare/articles/neogenomics-secures-medicare-coverage-radar-120500254.html?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-01T17:07Z www.tikr.com: 63% Upside for Palantir? Bernstein Thinks So, and Here\u2019s How -- Key TakeawaysBernstein initiated coverage of Palantir with an Outperform rating and a $274 price target, 63% above the current price. Bernstein\u2019s case is that Palantir becomes the AI decision-making platform for some of the world\u2019s largest companies, and it models 54% revenue growth and a 69% free cash flow margin a year out.",
+   "url": "https://www.tikr.com/blog/63-upside-for-palantir-bernstein-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261201-44g5w7pv&.tsrc=rss"
+  },
+  "s26": {
+   "text": "2026-12-01T16:42Z stocktwits.com: Palantir Strikes Five-Year AI Deal With Bain Capital-Backed FIS To Optimize Drug Manufacturing -- FIS will deploy Palantir\u2019s Foundry and Artificial Intelligence Platform to improve R&D and forecast demand.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/palantir-strikes-five-year-ai-deal-with-bain-capital-backed-fis-to-optimize-drug-manufacturing/cNP60DzR9ox?.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-01T16:34Z finance.yahoo.com: Bernstein and Stifel Start Palantir With Bullish Calls -- Bernstein estimates AI could add more than $2 trillion in value for large enterprises",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-stifel-start-palantir-bullish-163446575.html?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-01T16:48Z www.trefis.com: Bloom Energy Stock: What Triggered Monday's Jump? -- Bloom Energy stock rose about 18% on Monday, November 30, 2026, closing at $192.42, while the S&P 500 gained 0.7%. The gain came on news about Bloom itself. SpaceX plans to use Bloom's fuel cells to power an AI data center in Texas, and UBS kept its buy rating the same day. For a holder, the day shows how much this stock rides on large AI power orders, and the next report is where they have to sho",
+   "url": "https://www.trefis.com/stock/be/articles/630111/bloom-energy-stock-what-triggered-monday-s-jump/2026-12-01?.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-01T16:33Z finance.yahoo.com: Bloom Energy Rockets On Huge SpaceX AI Data Center Order -- Bloom Energy was Monday's top S&P 500 stock on news that SpaceX plans to use lots of its fuel cells for an AI data center project. Shares kept running early Tuesday.",
+   "url": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-01T16:46Z finance.yahoo.com: Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage) -- Stock Market Today: The Dow Jones index rises Tuesday. Nvidia stock jumps as Jensen Huang testifies on Capitol Hill. Chip and energy plays pop.",
+   "url": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss"
+  },
+  "s38": {
+   "text": "2026-12-01T15:59Z finance.yahoo.com: Vaxcyte Stock Sinks After Vaccine Trial Results. Wall Street Is More Optimistic. -- Vaxcyte\u2019s experimental vaccine for infants falls short of some key immune-response benchmarks when compared with Pfizer\u2019s vaccine.",
+   "url": "https://finance.yahoo.com/m/2a396938-94e8-37bb-83f8-dc12b9ea0cf8/vaxcyte-stock-sinks-after.html?.tsrc=rss"
+  },
+  "s39": {
+   "text": "2026-12-01T15:51Z finance.yahoo.com: Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers -- On this episode of Stock Movers: - Bloom Energy (BE) is continuing its rise today after SpaceX said it plans to use Bloom Energy systems to power a super-compute facility at its main hub in Texas, according to an air quality permit filed with a regulator in the state. - Cerebras (CBRS) jumped after the chipmaker and Nvidia announced a multiyear partnership focused on computing for",
+   "url": "https://finance.yahoo.com/video/bloom-energy-spacex-news-cerebras-155134059.html?.tsrc=rss"
+  },
+  "s40": {
+   "text": "2026-12-01T15:40Z stocktwits.com: RBRK Stock Tumbles Over 13% \u2013 A Look At Wall Street\u2019s Take On The Firm\u2019s Outlook -- DA Davidson said Rubrik's subscription net new ARR of $118 million fell short of elevated buy-side expectations of $123 million to $125 million.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rbrk-stock-tumbles-over-13-a-look-at-wall-street-s-take-on-the-firm-s-outlook/cNP6L7rR9ow?.tsrc=rss"
+  },
+  "s43": {
+   "text": "2026-12-01T13:57Z finance.yahoo.com: Anthropic, Nvidia, Bloom Energy, Marvell, Cerebras, and More Stocks That Explain Today\u2019s Market -- Nvidia rises following a report that President Donald Trump is serious about the U.S. government taking a stake in the chipmaker.",
+   "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/anthropic%2C-nvidia%2C-bloom.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-11-30T21:59Z finance.yahoo.com: Progress Software names insider Loren Jarrett as CEO; shares slip -- Investing.com -- Progress Software Corporation (NASDAQ:PRGS) announced on Monday that Executive Vice President Loren Jarrett will become its next President and Chief Executive Officer, effective December 1, 2026. Shares of the AI infrastructure software provider ticked down 3% in after-hours trading following the news, which marks the retirement of longtime CEO Yogesh Gupta after a decade at",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/progress-software-names-insider-loren-215929476.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-01T13:00Z finance.yahoo.com: Village Super Market, Inc. Reports Results For The First Quarter Ended October 24, 2026 -- SPRINGFIELD, N.J., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Village Super Market, Inc. (NSD-VLGEA) today reported its results of operations for the first quarter ended October 24, 2026. First Quarter of Fiscal 2027 Highlights Net income of $8.8 million, or $0.59 per Class A diluted shareSales increased 1.2% and same store sales increased 1.0%Same store digital sales increased ",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/village-super-market-inc-reports-130000960.html?.tsrc=rss"
+  },
+  "x:BE": {
+   "text": "BE: the market carried +2.8% (beta 4.28); its industry (Electronic equipment (broad), 129 stocks) moved +4.2%; left over after the market and its drivers +14.4%"
+  },
+  "x:DJT": {
+   "text": "DJT: the market carried +1.0% (beta 1.46); bitcoin carried +0.7% (+0.39% per 1%, t 4.0); its industry (Services-Computer Programming, Data Processing, Etc., 27 stocks) moved +1.5%; left over after the market and its drivers +15.3%"
+  },
+  "x:HUT": {
+   "text": "HUT: the market carried +2.1% (beta 3.15); its industry (Finance Services, 33 stocks) moved +5.6%; left over after the market and its drivers +15.2%"
+  },
+  "x:MARA": {
+   "text": "MARA: the market carried +1.3% (beta 1.94); bitcoin carried +1.4% (+0.85% per 1%, t 7.9); its industry (Finance Services, 33 stocks) moved +5.6%; left over after the market and its drivers +10.8%"
+  },
+  "z:PCVX": {
+   "text": "PCVX mosaic: at the close of 2026-11-30, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.3% (the usual stock: 0.3%); a sale of new shares 17.1% (the usual stock: 0.9%; raised most by 5 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "A broad rally by midday, stronger than before the open (k: SPY +0.7%, QQQ +1.3%, IWM +1.0%, VIX -10.1%, against +0.4%, +0.7%, +0.5% and -5.8% at 13:30Z). Chips lead: the median of 59 chip stocks is +4.4% (g:3674), and Nvidia jumps as its chief executive testifies, as reported (s37); another report ties its rise to talk of a U.S. government stake (s43), a report, not a fact. Oil is +4.4% (d:oil), after attacks in the Strait of Hormuz reported this morning (the last note). The 10-year yield is +0.13 point, about three times its usual day (d:10-year yield); the job openings survey was due at 10 a.m. ET and I have not read it, so the link is unverified. The stocks that move most with that yield barely moved: homebuilders -0.7% to -1.3% where their usual rate implies -3% to -6% (r:10-year yield).",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "s37",
+   "s43",
+   "d:oil",
+   "d:10-year yield",
+   "r:10-year yield"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-01T1736Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-01T16:58:35Z",
+    "says": "Bloomberg reported, citing a Texas air-quality permit filing, that SpaceX plans a 4.3-gigawatt fuel-cell power center from Bloom Energy to run an AI training data center; FuelCell rose with it; JPMorgan calls it Bloom's first reported SpaceX contract",
+    "ticker": "BE",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/01/why-fuelcell-energy-exploded-higher-today/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T15:40:03Z",
+    "says": "DA Davidson: Rubrik's net new subscription ARR of $118 million fell short of buy-side hopes of $123-125 million; the raised year implies Q4 net new ARR of about $121-125 million; Wedbush expects the weaker Q4 outlook to weigh; several target cuts",
+    "ticker": "RBRK",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/rbrk-stock-tumbles-over-13-a-look-at-wall-street-s-take-on-the-firm-s-outlook/cNP6L7rR9ow"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T15:16:48Z",
+    "says": "Vaxcyte's Optimized Dose met the reference threshold for 7 of the 11 smaller shared serotypes; participants in two lower-dose VAX-31 cohorts will be offered an extra dose of Pfizer's PCV20",
+    "ticker": "PCVX",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/41023/vaxcyte-reports-phase-2-infant-vaccine-results-supporting-potential-advancement-of-vax-31-to-phase-3"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "From the after-hours high to midday the stock lost about 36% of its value. Inferred: the after-hours jump priced the booked call, not the data. A $9.7 billion company with no product on sale (n:PCVX), its functional and booster data due in Q2 2027; the mosaic gave a sale of new shares 17.1% against 0.9% usually (z:PCVX), a chance of a filing, not a direction.",
+    "cause": "Vaxcyte is -23.2% (m:PCVX), from +19.4% after Monday's close: its infant Phase 2 results (f:PCVX:1) fell short of some key immune-response benchmarks against Pfizer's vaccine, as reported (s38, s1); the release says its chosen dose met the threshold for 7 of the 11 smaller shared serotypes and that two lower-dose cohorts will be offered an extra dose of Pfizer's vaccine (the page read).",
+    "evidence": [
+     "m:PCVX",
+     "f:PCVX:1",
+     "s1",
+     "s38",
+     "n:PCVX",
+     "z:PCVX",
+     "h:PCVX"
+    ],
+    "kind": "reported",
+    "t": "PCVX"
+   },
+   {
+    "beneath": "Inferred: the market prices the end of an acquisition-led run (revenue more than tripled, s5) with $1.2 billion of debt against a $1.8 billion value (n:PRGS); the fall is about 4 of its usual days, a stone of its own news (attention).",
+    "cause": "Progress Software is -13.8% (m:PRGS), from -5.4% before the open, after naming an insider as chief executive (f:PRGS:1, s5) with no other news.",
+    "evidence": [
+     "m:PRGS",
+     "f:PRGS:1",
+     "s5",
+     "n:PRGS"
+    ],
+    "kind": "inferred",
+    "t": "PRGS"
+   },
+   {
+    "beneath": "Its partners are the bitcoin and retail-trading names (p:DJT~HOOD +8.3%, p:DJT~COIN +7.9%), all up today; the case file leaves +15.3% as its own (x:DJT).",
+    "cause": "Trump Media repurchased all $883.5 million of its convertible notes with cash and a new $450 million loan secured by its bitcoin (f:DJT:1, s14, s15), ahead of a merger vote (s17); +17.0% (m:DJT).",
+    "evidence": [
+     "f:DJT:1",
+     "s14",
+     "s15",
+     "s17",
+     "m:DJT",
+     "x:DJT",
+     "p:DJT~HOOD",
+     "p:DJT~COIN"
+    ],
+    "kind": "reported",
+    "t": "DJT"
+   },
+   {
+    "beneath": "Analyst calls are opinions; their record here is unscored.",
+    "cause": "Bernstein and Stifel started coverage of Palantir with bullish calls (s27, s24: Outperform, $274 target), and it announced a five-year AI deal with FIS (s26); +7.0% (m:PLTR).",
+    "evidence": [
+     "s24",
+     "s26",
+     "s27",
+     "m:PLTR"
+    ],
+    "kind": "reported",
+    "t": "PLTR"
+   },
+   {
+    "beneath": "The release was not read in full, so what in it moved the stock is not known; its grocery partners are -0.7% to -2.2% (p:VLGEA~WMT, p:VLGEA~KR).",
+    "cause": "Village Super Market reported its first-quarter results this morning (s7) and is -14.0%, outside its 9-in-10 range (m:VLGEA).",
+    "evidence": [
+     "s7",
+     "m:VLGEA",
+     "p:VLGEA~WMT",
+     "p:VLGEA~KR"
+    ],
+    "kind": "reported",
+    "t": "VLGEA"
+   },
+   {
+    "beneath": "A one-mine problem: the partners' rise says the market reads it as Core's, not coal's.",
+    "cause": "Core Natural Resources said it is addressing combustion-related activity at its Leer South mine (s13); -8.1% (m:CNR) while its coal partners rise (p:CNR~BTU +0.5%, p:CNR~AMR +1.9%).",
+    "evidence": [
+     "s13",
+     "m:CNR",
+     "p:CNR~BTU",
+     "p:CNR~AMR"
+    ],
+    "kind": "reported",
+    "t": "CNR"
+   },
+   {
+    "beneath": "Coverage turns a test into reimbursed revenue; the size of that revenue was not read.",
+    "cause": "NeoGenomics secured Medicare (MolDX) coverage for its RaDaR ST test in colorectal cancer (s23); +11.4% (m:NEO), after +8.9% on Monday.",
+    "evidence": [
+     "s23",
+     "m:NEO",
+     "h:NEO"
+    ],
+    "kind": "reported",
+    "t": "NEO"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The miners moved far more than bitcoin (+1.7%, d:bitcoin): for MARA the case file leaves +10.8% after the market, bitcoin and its industry (x:MARA). Hut 8 moves about 3.2 times the market (x:HUT); Bloom about 4.3 times (x:BE). Bloom already rose about 18% on Monday on the same report (s32), so two days carry one permit filing. FuelCell's link is only that it makes fuel cells: the Fool page says they are very different companies.",
+    "cause": "Two reported deals: Hut 8 signed an 18-year, $7.2 billion lease with a developer of frontier AI models and takes over American Bitcoin's mining sites (f:HUT:2, s19, s22); SpaceX plans a 4.3-gigawatt Bloom fuel-cell power center for an AI training data center, per a permit filing reported by Bloomberg (the Fool page read, s39, s33). Hut 8 +17.3%, MARA +13.5%, Bloom +17.2%, FuelCell +15.4% (c1, c2); with them Keel +16.8%, Cipher +16.0%, CleanSpark +13.4%, Applied Digital +12.2%, Plug +10.1%, all inside their wider ranges.",
+    "evidence": [
+     "f:HUT:2",
+     "s19",
+     "s22",
+     "s32",
+     "s33",
+     "s39",
+     "c1",
+     "c2",
+     "x:MARA",
+     "x:HUT",
+     "x:BE",
+     "p:MARA~HUT",
+     "p:BE~FCEL",
+     "d:bitcoin"
+    ],
+    "kind": "inferred",
+    "mechanism": "Bitcoin miners own power contracts and sites; one long AI lease at Hut 8 is read as a price for every miner's megawatts. Fuel cells are power that can be placed beside a data center without waiting for the grid; one large order is read across Bloom's rivals. My inference: both are the same bet, that whoever holds power for AI gets paid.",
+    "members": [
+     "HUT",
+     "MARA",
+     "BE",
+     "FCEL"
+    ],
+    "name": "Power and sites for AI compute",
+    "read_through": [
+     {
+      "evidence": [
+       "p:HUT~CIFR"
+      ],
+      "t": "CIFR",
+      "why": "moved with Hut 8 for a year (0.77), +16.0%"
+     },
+     {
+      "evidence": [
+       "p:BE~APLD",
+       "p:HUT~APLD"
+      ],
+      "t": "APLD",
+      "why": "moved with Bloom (0.51) and Hut 8 (0.66), +12.2%"
+     },
+     {
+      "evidence": [
+       "p:FCEL~PLUG"
+      ],
+      "t": "PLUG",
+      "why": "moved with FuelCell (0.52), +10.1%"
+     }
+    ],
+    "watch": "Whether SpaceX or Bloom confirms the order (a permit filing is not a contract); whether other miners sign leases. A sale of new shares by any of them after the jump would be the usual next filing."
+   },
+   {
+    "beneath": "The miss is in pace, not size: $118 million against $123-125 million hoped for is a 4-6% shortfall on one quarter's new business, yet the stock lost about 14% of a $24.1 billion value (n:RBRK). That is a repricing of growth, my inference, not of the quarter.",
+    "cause": "Reported: analysts cut targets on Rubrik; DA Davidson says its net new ARR of $118 million missed buy-side hopes of $123-125 million and the year's raised range implies only $121-125 million in Q4 (the stocktwits page read, s40). Rubrik is -14.3% at midday, a little better than -16.6% before the open (m:RBRK). Okta, reporting tonight, is -4.7% (from -1.2% this morning); Netskope -4.0%.",
+    "evidence": [
+     "m:RBRK",
+     "s40",
+     "s12",
+     "n:RBRK",
+     "p:RBRK~NTSK",
+     "p:RBRK~OKTA"
+    ],
+    "kind": "inferred",
+    "mechanism": "The group shares one story about the pace of security spending; Rubrik's partners moved with it for a year (p:RBRK~OKTA 0.71, p:RBRK~NTSK 0.64).",
+    "members": [
+     "RBRK",
+     "NTSK"
+    ],
+    "name": "Security software after the rumour, day three",
+    "read_through": [
+     {
+      "evidence": [
+       "p:RBRK~OKTA"
+      ],
+      "t": "OKTA",
+      "why": "moved with Rubrik (0.71); -4.7% before its report tonight"
+     }
+    ],
+    "watch": "Okta tonight and Zscaler Wednesday: next quarter's new business against what was hoped."
+   }
+  ],
+  "threads": [
+   "AI power: a confirmation of SpaceX's Bloom order (a permit filing so far); other miners' leases; share sales after the jumps.",
+   "Okta's report tonight (-4.7% into it) and Zscaler's Wednesday, after Rubrik's step down.",
+   "Vaxcyte at the close (-23.2%) and a sale of new shares (17.1% against 0.9% usually).",
+   "The 10-year yield +0.13 point: the job openings survey not yet read; homebuilders have not followed the yield.",
+   "Nvidia: what its chief executive told Congress (reported only in headlines so far); the talk of a government stake.",
+   "Health insurers lower together (Oscar, Centene, Elevance, Molina): no cause read.",
+   "Village Super Market -14% on its results: the release not yet read.",
+   "FDA dates: Cogent's Nov 30 decision (outcome not read); Exelixis Dec 3; Vanda Dec 12.",
+   "Kinetik and Targa: the merger agreement. Against the analysts: readout Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "ITIC",
+    "tried": "-11.8%, outside its 9-in-10 range: no filing, no story naming it (its feed's one story is about Seagate), title-insurance partners flat (m:ITIC, p:ITIC~STC)"
+   },
+   {
+    "t": "EMAT",
+    "tried": "+45.8%, outside its 9-in-10 range: no filing, no story; its small industry +5.1% (m:EMAT, x:EMAT)"
+   },
+   {
+    "t": "CHRN",
+    "tried": "+23.9%, outside its 9-in-10 range: no filing, no story; beta 2.97 carries about +2% (m:CHRN, x:CHRN)"
+   },
+   {
+    "t": "AGEN",
+    "tried": "+15.5%, outside its 9-in-10 range: no filing, no story (m:AGEN)"
+   },
+   {
+    "t": "DBI",
+    "tried": "-14.6%: no filing, no story; shoe-retail partners -1% to -3% (m:DBI)"
+   },
+   {
+    "t": "FWRD",
+    "tried": "+14.6%: no filing, no story; freight partners +1% to +5% (m:FWRD)"
+   },
+   {
+    "t": "OSCR",
+    "tried": "-8.2%: only a conference appearance on file (f:OSCR:1); its health-insurer partners are also lower (Centene -3.5%, Elevance -3.7%, Molina -3.0%), so a group move with no cause read (m:OSCR, p:OSCR~CNC)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-01T17:45:42Z"
+}
