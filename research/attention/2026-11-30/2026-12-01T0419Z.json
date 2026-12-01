@@ -1,0 +1,679 @@
+{
+ "check": "2026-12-01T0419Z",
+ "asof": "2026-11-30",
+ "built_at": "2026-12-01T04:24:47Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 32,
+ "focus": [
+  {
+   "t": "PCVX",
+   "company": "Vaxcyte, Inc.",
+   "move": 0.19449567659139477,
+   "z": 5.70426695906857,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5785462290329455,
+   "parts": {
+    "surprise": 0.864,
+    "unexplained": 0.994,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a sale of new shares 17.1% against 0.9% usually",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.3622098450285622,
+   "bars": 23,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/vaxcyte-host-webcast-conference-call-210500759.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-11-30T21:05:00Z",
+     "key": [
+      "Vaxcyte to Host Webcast and Conference Call to Present Topline Post-Dose 3 Data from Infant Phase 2 Study of VAX-31, the Company\u2019s 31-Valent Pneumococcal Conjugate Vaccine Candidate Vaxcyte, Inc.",
+      "Mon, November 30, 2026 at 1:05 PM PST 3 min read PCVX -0.24% Vaxcyte, Inc.",
+      "SAN CARLOS, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Vaxcyte, Inc. (Nasdaq: PCVX), a clinical-stage vaccine innovation company, today announced it will host a webcast and conference call tomorrow, December 1, 2026, at 8:00 a.m.",
+      "To participate in the conference call, please dial 888-660-6196 (domestic) or 929-203-1911 (international) and refer to conference ID PCVX1201."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,367.50 +16.50 +0.22% Dow Futures 50,913.00 +62.00 +0.12% Nasdaq Futures 27,178.50 +78.00 +0.29% Russell 2000 Futures 2,759.00 +5.60 +0.20% 10-Yr Bond 4.9230 -0.0130 -0.26% VIX 21.96 -1.85 -7.77% Gold 3,662.40 -3.40 -0.09% Bitcoin USD 60,343.39 +89.56 +0.15% Crude Oil Jan 27 83.70 +1.30 +1.58% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Vaxcyte to Host Webcast and Conference Call to Present Topline Post-Dose 3 Data from Infant Phase 2 Study of VAX-31, the Company\u2019s 31-Valent Pneumococcal Conjugate Vaccine Candidate Vaxcyte, Inc. Mon, November 30, 2026 at 1:05 PM PST 3 min read PCVX -0.24% Vaxcyte, Inc. SAN CARLOS, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Vaxcyte, Inc. (Nasdaq: PCVX), a clinical-stage vaccine innovation company, today announced it will host a webcast and conference call tomorrow, December 1, 2026, at 8:00 a.m. ET / 5:00 a.m. PT to present topline safety and tolerability findings and post-dose 3 immunoglobulin G (IgG) results from the ongoing VAX-31 infant Phase 2 study. The Phase 2 dose-finding study is evaluating VAX-31, the Company's 31-valent pneumococcal conjugate vaccine (PCV) candidate designed to prevent invasive pneumococcal disease (IPD), compared to Prevnar 20\u00ae (PCV20), in healthy infants. To participate in the conference call, please dial 888-660-6196 (domestic) or 929-203-1911 (international) and refer to conference ID PCVX1201. A live webcast of the conference call will also be available on the investor relations page of the Vaxcyte corporate website at www.vaxcyte.com. After the live webcast, the event will remain archived on the Vaxcyte website for at least 30 days. About Vaxcyte Vaxcyte is a vaccine innovation company engineering high-fidelity vaccines to protect humankind from the consequences of bacterial diseases. VAX-31, a 31-valent PCV candidate being evaluated in the OPUS Phase 3 adult clinical program and in a Phase 2 infant clinical program, is being developed for the prevention of IPD and is the broadest-spectrum PCV candidate in the clinic today. VAX-24, a 24-valent PCV candidate, has generated positive Phase 2 clinical results in both adults and infants and is designed to cover more serotypes than any PCV on-market. VAX-31 and VAX-24 are designed to improve upon standard-of-care PCVs by covering the serotypes in circulation that cause a significant portion of IPD and are associated with high case-fatality rates, antibiotic resistance and meningitis, while maintaining coverage of previously circulating strains. VAX-XL, in earlier-stage development, also leverages the Company's carrier-sparing, site-specific conjugation technology with the aim of further expanding coverage to deliver the broadest-spectrum candidate in the Company's PCV franchise. VAX-A1 is a prophylactic vaccine candidate designed to provide broad, strain-independent protection against disease caused by Group A Strep and is currently being evaluated in a Phase 1 clinical study in adults. Group A Strep remains a significant global cause of morbidity and mortality across both adult and pediatric populations and is a leading driver of antibiotic use, underscoring the substantial public health burden. Vaxcyte is re-engineering the way highly complex vaccines are made through XpressCF\u00ae, its cell-free protein synthesis platform exclusively licensed from Sutro Biopharma, Inc. Unlike conventional cell-based approaches, the Company's system for producing difficult-to-make proteins and antigens is intended to develop and deliver high-fidelity vaccines with enhanced immunological benefits. Vaxcyte's pipeline also includes VAX-GI, a vaccine candidate designed to prevent Shigella. For more informat"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "...pline | | NKTR | rezpegaldesleukin, atopic dermatitis | topline | | BMEA, ATYR, ORKA, DYN, TTRX | various | Phase 2 | **H1 2027 pivotal, for later:** LBRX (NOVA-2, schizophrenia), PCVX (VAX-31), RCUS (pancreatic cancer), IMTX (melanoma), TSHA (Rett), VOR (myasthenia gravis), HRMY (rare epilepsy), MLTX (IZAR-1), KOD (Pivotal Analysis 2, Q2). Three notes on using this: - Only RGNX, IVA and HELP were re-checked against company sources toda..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.70426695906857,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "VIR",
+      0.47,
+      0.0
+     ],
+     [
+      "MIRM",
+      0.45,
+      -0.0
+     ],
+     [
+      "PTGX",
+      0.44,
+      -0.0
+     ],
+     [
+      "CLDX",
+      0.43,
+      -0.00016
+     ],
+     [
+      "IMMX",
+      0.43,
+      0.00888
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RBRK",
+   "company": "Rubrik, Inc.",
+   "move": -0.15212800945443306,
+   "z": -3.8273405147153414,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5265387145156916,
+   "parts": {
+    "surprise": 0.309,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.993,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "39 stocks moved closely with it over the year"
+   ],
+   "attention": 0.2348219980359132,
+   "bars": 25,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-11-30T21:09:11Z",
+     "title": "Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+     "key": [
+      "We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year.",
+      "Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026.",
+      "Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026.",
+      "Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026.",
+      "Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026.",
+      "Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026."
+     ],
+     "text": "EX-99.1 2 rubrikinc-991pressrelease1.htm EX-99.1 Rubrik Reports Third Quarter Fiscal Year 2027 Financial Results \u2022Results exceeded all guided metrics \u2022Raising guidance for all guided metrics \u2022Third quarter subscription ARR grew 32% year-over-year to $1.78 billion \u2022Third quarter revenue grew 32% year-over-year to $461.5 million \u2022Operating cash flow margin of 24%; free cash flow margin of 21% Palo Alto, California, November 30, 2026 \u2013 Rubrik, Inc. (NYSE: RBRK), the Security and AI Operations company, today announced financial results for the third quarter of fiscal year 2027, ended October 31, 2026. \u201cAI is changing both sides of the cybersecurity equation, with attackers moving at machine speed and enterprise AI agents capable of going rogue. Rubrik\u2019s Agentic Cyber Resilience is built for both, which is why enterprises are increasingly choosing us as AI adoption accelerates. Our third quarter results clearly demonstrate Rubrik\u2019s momentum, and we are more confident than ever in the opportunity ahead,\u201d said Bipul Sinha, Rubrik\u2019s Chief Executive Officer, Chairman, and Co-Founder. Commenting on the company\u2019s financial results, Kiran Choudary, Rubrik\u2019s Chief Financial Officer, added, \u201cGrowing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage. We are raising our outlook for the full year and look forward to ending the year strong.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Subscription Annual Recurring Revenue (ARR): Subscription ARR grew 32% year-over-year to $1.78 billion as of October 31, 2026 with net new Subscription ARR up 25% year-over-year. Cloud ARR grew 36% year-over-year to $1.59 billion as of October 31, 2026. Adjusted net new Cloud ARR grew 17% year-over-year in the third quarter of fiscal 20271. \u2022Revenue: Subscription revenue was $439.4 million, a 31% increase compared to $336.4 million in the third quarter of fiscal 2026. Total revenue was $461.5 million, a 32% increase compared to $350.2 million in the third quarter of fiscal 2026. Revenue normalized for material rights increased 40% year-over-year in the third quarter of fiscal 2027. Please note that revenue from material rights was $5.1 million in the third quarter of fiscal 2027 and $24.5 million in the third quarter of fiscal 2026. \u2022Gross Margin: GAAP gross margin was 78.9%, compared to 80.5% in the third quarter of fiscal 2026. Non-GAAP gross margin was 81.2%, compared to 82.8% in the third quarter of fiscal 2026. \u2022Subscription ARR Contribution Margin: Subscription ARR contribution margin was 16.4% compared to 10.3% in the third quarter of fiscal 2026, reflecting the strong net new subscription ARR in the quarter and an improvement in operating leverage in the business. \u2022Net Income/Loss per Share: GAAP net loss per share was $(0.23), compared to $(0.32) in the third quarter of fiscal 2026. Non-GAAP net income per share, diluted, was $0.27, compared to non-GAAP net income per share, diluted, of $0.10 in the third quarter of fiscal 2026. \u2022Cash Flow from Operations: Cash flow from operations was $112.3 million, compared to $85.5 million in the third quarter of fiscal 2026. Free cash flow was $96.3 million, compared to $76.9 million in the third quarter of fiscal 2026. \u2022Cash, Cash Equivalents, and Short-Term Investments: Cash, cash equivalents, and short-term investments were $1.78 billion as of October 31, 2026. Recent Business Highlights \u2022As of October 31, 2026, Rubrik had 3,206 customers with Subscription ARR of $100,000 or more, up 22% year-over-year. \u2022Announced the expansion of Project Hourglass, adding AHEAD, Trace3, and WWT as partners to deliver Rubrik Code Guardian, powered by Anthropic\u2019s Claude, alongside Rubrik Agent Cloud to red-team customer code in air-gapped environments. 1 Adjusted net new Cloud ARR excludes impact related to migrations, including existing non-Cloud ARR customers transitioning into Cloud products during the standard renewal cycle and to a lesser extent, maintenance customers buying our cloud subscription products. \u2022Announced Rubrik MCP (Model Context Protocol), which gives customers\u2019 AI agents a secure, programmable path into Rubrik\u2019s data, identity, and application intelligence. Rubrik MCP expands Rubrik AI, which unites Anthropic\u2019s frontier models with Rubrik\u2019s domain expertise and security guardrails to deliver a multi-step reasoning agent engineered for critical incident response. \u2022Unveiled the private preview of Rubrik Code Guardian, a custom harness for Anthropic\u2019s Claude Mythos 5 that red-teams customer code on an air-gapped copy of their repository, enabling frontier model level vulnerability analysis while minimizing risk and impact on production environments. \u2022Launched Rubrik Apache Iceberg Protection for Amazon Web Services (AWS), which lets customers back up and fully recover complete and queryable Iceberg tables, with immutable backups stored in their own AWS accounts. The new solution expands Rubrik\u2019s cloud data security and AI governance portfolio on AWS. \u2022Expanded our partnership with CrowdStrike to provide closed-loop agentic identity resilience workflows, orchestrated by Charlotte Agentic SOAR. This integration combines Falcon Next-Gen Identity Security with Rubrik Identity Resilience, to recover from identity-based attacks at machine speed. Fourth Quarter and Fiscal Year 2027 Outlook Rubrik is providing the following guidance for the fourth quarter of fiscal year 2027 and the full fiscal year 2027: \u2022Fourth Quarter Fiscal 2027 Outlook: \u25aaRevenue of $456 million to $458 million. \u25aaNon-GAAP subscription ARR contribution margin of approximately 17.5%. \u25aaNon-GAAP net income per share of $0.07 to $0.09. \u25aaWeighted-average shares outstanding of approximately 233 million. \u2022Full Fiscal Year 2027 Outlook: \u25aaSubscription ARR between $1,900 million and $1,904 million. \u25aaRevenue of $1,732 million to $1,734 million. \u25aaNon-GAAP subsc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-rubrik-q3-earnings-call-highlights-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-inc-rbrk-q3-2027-002024755.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-01T00:20:24Z",
+     "key": [
+      "GuruFocus News Mon, November 30, 2026 at 4:20 PM PST 7 min read RBRK -12.48% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Rubrik Inc (NYSE:RBRK) exceeded all guided metrics for Q3 FY2027, with subscription ARR growing 32% year-over-year to $1.78 billion and subscription revenue up 31% to $439 million.",
+      "Rubrik Inc (NYSE:RBRK) achieved significant profitability improvements, with subscription ARR contribution margin up over 600 basis points year-over-year to 16.4% and free cash flow of $96.3 million.",
+      "The company raised its full-year outlook, expecting subscription ARR of $1.9-$1.904 billion (30% growth) and non-GAAP EPS of $0.70-$0.72, reflecting confidence in its cyber resilience platform.",
+      "Negative Points Q4 revenue guidance of $456-$458 million is below Q3 revenue of $461.5 million, due to lower hardware revenue, reduced material rights, and a strong Q3 for Rubrik Security Cloud private, with no pull-forward anticipated.",
+      "Rubrik Inc (NYSE:RBRK) expects total revenue growth on a reported basis to lag subscription ARR growth by a few percentage points in fiscal 2028, due to lower hardware revenue and continued reduction in material rights from cloud transformation."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,367.50 +16.50 +0.22% Dow Futures 50,914.00 +63.00 +0.12% Nasdaq Futures 27,180.00 +79.50 +0.29% Russell 2000 Futures 2,759.00 +5.60 +0.20% 10-Yr Bond 4.9230 -0.0130 -0.26% VIX 21.96 -1.85 -7.77% Gold 3,661.40 -4.40 -0.12% Bitcoin USD 60,319.91 +66.08 +0.11% Crude Oil Jan 27 83.71 +1.31 +1.59% US Private Equity 10,640.09 0.00 0.00% ADVERTISEMENT Rubrik Inc (RBRK) (Q3 2027) Earnings Call Highlights: Subscription ARR Jumps 32% as Cyber ... GuruFocus News Mon, November 30, 2026 at 4:20 PM PST 7 min read RBRK -12.48% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: November 30, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Rubrik Inc (NYSE:RBRK) exceeded all guided metrics for Q3 FY2027, with subscription ARR growing 32% year-over-year to $1.78 billion and subscription revenue up 31% to $439 million. Net new subscription ARR reached approximately $118 million, up 25% year-over-year, and subscription net retention rate remained strong at approximately 119%. Rubrik Inc (NYSE:RBRK) achieved significant profitability improvements, with subscription ARR contribution margin up over 600 basis points year-over-year to 16.4% and free cash flow of $96.3 million. The company raised its full-year outlook, expecting subscription ARR of $1.9-$1.904 billion (30% growth) and non-GAAP EPS of $0.70-$0.72, reflecting confidence in its cyber resilience platform. Rubrik Inc (NYSE:RBRK) is seeing strong momentum in emerging products like Identity Resilience and Rubrik Agent Cloud, with identity resilience being one of the fastest-growing product lines and Agent Cloud converting proofs-of-concept to production. Negative Points Q4 revenue guidance of $456-$458 million is below Q3 revenue of $461.5 million, due to lower hardware revenue, reduced material rights, and a strong Q3 for Rubrik Security Cloud private, with no pull-forward anticipated. Rubrik Inc (NYSE:RBRK) expects total revenue growth on a reported basis to lag subscription ARR growth by a few percentage points in fiscal 2028, due to lower hardware revenue and continued reduction in material rights from cloud transformation. Subscription net retention rate is expected to moderate further as the company scales and lands larger deals, impacting expansion revenue despite remaining best-in-class. Rubrik Agent Cloud is still early-stage and not expected to contribute meaningfully to ARR in FY2028, with the company planning increased investments in product and go-to-market, which may pressure margins. The company faces a modest headwind to reported total revenue growth in fiscal 2028 from lower hardware revenue and declining material rights, as it transitions remaining hardware sales to partners. Q & A Highlights Warning! GuruFocus has detected 2 Warning Sign with RBRK. Is RBRK fairly valued? Test your thesis with our free DCF calculator. Q: Given the more dangerous threat environment, how are customers thinking about cyber resilience versus prevention tools? A: CEO Bipul Sinha said there is heightened awareness around keeping mission-critical applications running amid cyberattacks. He noted that while prevention and detection tools are the first line of defense, Rubrik is the last line of defense, and customer interest in cyber resilience has increased significantly, though these deals take time to materialize in sales. Q: What is the monetization potential for Rubrik Agent Cloud across DIY/customer-built agents versus third-party agents over 12, 24, and 36 months? A: CEO Bipul Sinha described two opportunities: packaged agents (fast-growing standard use c"
+    }
+   ],
+   "memory": [
+    {
+     "at": "",
+     "kind": "note",
+     "text": "...l (closer in 62% of 214 quarters, not a test, the live record empty) and that it is not better on the stock. \"ok, track it and tell me after the reports\": ten more lines recorded (RBRK, MRVL, NCNO, CRDO, ASAN, CRM, CXM, SIG, VSXY, PATH; 19 in all); IOT timed out; ADBE, PL, JBL, MU and IOT on Nov 28; readouts scheduled for Dec 4, 11 and 18. - Asked to track employees' LinkedIn, Twitter and Reddit: declined following people, offered compa..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.8273405147153414,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRWD",
+      0.72,
+      -0.02436
+     ],
+     [
+      "OKTA",
+      0.71,
+      -0.0012
+     ],
+     [
+      "ZS",
+      0.67,
+      -0.02311
+     ],
+     [
+      "NTSK",
+      0.64,
+      -0.02493
+     ],
+     [
+      "PANW",
+      0.63,
+      -0.02466
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PANW",
+   "company": "Palo Alto Networks Inc",
+   "move": -0.02466,
+   "z": -0.8284359507417141,
+   "wave": -0.40097230672836304,
+   "mover": false,
+   "score": 0.2497061592396821,
+   "parts": {
+    "surprise": 0.276,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.807,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software jumps on a rumour'"
+   ],
+   "attention": 0.023380207037512493,
+   "bars": 9,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": -0.40097230672836304,
+    "own": -0.8284359507417141,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.36
+     ],
+     [
+      "CBSH",
+      -0.03
+     ],
+     [
+      "PCVX",
+      -0.02
+     ],
+     [
+      "LZB",
+      0.01
+     ]
+    ],
+    "reaches": [
+     [
+      "CRWD",
+      0.84,
+      -0.02436
+     ],
+     [
+      "FTNT",
+      0.76,
+      -0.00055
+     ],
+     [
+      "OKTA",
+      0.7,
+      -0.0012
+     ],
+     [
+      "ZS",
+      0.66,
+      -0.02311
+     ],
+     [
+      "S",
+      0.63,
+      -0.00657
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ZS",
+   "company": "Zscaler, Inc.",
+   "move": -0.02311,
+   "z": -0.5796077194909502,
+   "wave": -0.42825302481651306,
+   "mover": false,
+   "score": 0.24830064329091253,
+   "parts": {
+    "surprise": 0.193,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software jumps on a rumour'"
+   ],
+   "attention": 0.02310796072810015,
+   "bars": 6,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-23",
+     "kind": "summary",
+     "text": "...s 9-in-10 range): BROADEN2 positive. Mid dose: 72% mean EASI reduction against 27% placebo; EASI-75 in 62% against 22%; all three doses met their endpoints; Phase 3 by mid-2027. - ZS +18.9%: CrowdStrike agreed to buy it, all-stock, 1.135 CRWD per ZS, about $43.9bn EV, $260.41 a share at Friday's prices (a 34% premium); its founder and affiliates (about 34%) agreed to vote for it. CRWD reported revenue +28% to $1.58bn and raised its outl..."
+    }
+   ],
+   "pond": {
+    "wave": -0.42825302481651306,
+    "own": -0.5796077194909502,
+    "how": "with the water",
+    "from": [
+     [
+      "RBRK",
+      -0.39
+     ],
+     [
+      "PCVX",
+      -0.05
+     ],
+     [
+      "CBSH",
+      0.0
+     ],
+     [
+      "LZB",
+      0.0
+     ]
+    ],
+    "reaches": [
+     [
+      "OKTA",
+      0.74,
+      -0.0012
+     ],
+     [
+      "CRWD",
+      0.69,
+      -0.02436
+     ],
+     [
+      "S",
+      0.68,
+      -0.00657
+     ],
+     [
+      "RBRK",
+      0.67,
+      -0.15213
+     ],
+     [
+      "PANW",
+      0.66,
+      -0.02466
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ACM",
+   "company": "AECOM",
+   "move": 0.05469002046466853,
+   "z": 2.351914055821091,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.23597293436757716,
+   "parts": {
+    "surprise": 0.069,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ],
+   "attention": 0.020851925012664092,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.351914055821091,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "J",
+      0.53,
+      -0.0
+     ],
+     [
+      "EXPO",
+      0.45,
+      -0.0
+     ],
+     [
+      "EFX",
+      0.4,
+      -0.0
+     ],
+     [
+      "ICFI",
+      0.39,
+      0.0
+     ],
+     [
+      "EXLS",
+      0.39,
+      -0.00067
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMRZ",
+   "company": "Amrize Ltd",
+   "move": -0.02162,
+   "z": -1.0650017242575078,
+   "wave": 0.32429295778274536,
+   "mover": false,
+   "score": 0.2350599635056687,
+   "parts": {
+    "surprise": 0.355,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.463,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "72 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.3)"
+   ],
+   "attention": 0.020693883638602018,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.32429295778274536,
+    "own": -1.0650017242575078,
+    "how": "against its wave",
+    "from": [
+     [
+      "LZB",
+      0.14
+     ],
+     [
+      "CBSH",
+      0.09
+     ],
+     [
+      "RBRK",
+      0.05
+     ],
+     [
+      "PCVX",
+      0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "MLM",
+      0.66,
+      -0.00015
+     ],
+     [
+      "EXP",
+      0.66,
+      -0.0
+     ],
+     [
+      "VMC",
+      0.65,
+      -0.0
+     ],
+     [
+      "CRH",
+      0.64,
+      -0.0
+     ],
+     [
+      "BLDR",
+      0.61,
+      0.00164
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "NET",
+   "score": 0.2311877398410749,
+   "attention": 0.020036781302621147,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software jumps on a rumour'"
+   ]
+  },
+  {
+   "t": "ADAM",
+   "score": 0.22132147213609954,
+   "attention": 0.018455284498047366,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "moved against its wave (-1.2 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.21654314842925212,
+   "attention": 0.017734845700575444,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "V",
+   "score": 0.21473886673088455,
+   "attention": 0.01747018488501642,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.2065043134275085,
+   "attention": 0.016311566046055638,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's theme 'The index is up; the usual stock is not'"
+   ]
+  },
+  {
+   "t": "TRGP",
+   "score": 0.20294791906763196,
+   "attention": 0.015835239583873287,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "in the last note's theme \"Targa's deal for Kinetik is signed, below Friday's price\""
+   ]
+  },
+  {
+   "t": "RLI",
+   "score": 0.20230462683828365,
+   "attention": 0.01575057765833356,
+   "reasons": [
+    "46 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ET",
+   "score": 0.20086939754111516,
+   "attention": 0.015563318966217692,
+   "reasons": [
+    "44 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "LZB",
+   "score": 0.19475023151317963,
+   "attention": 0.014789592840159568,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "48 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CBSH",
+   "score": 0.18107483216928644,
+   "attention": 0.013196637809464768,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "226 stocks moved closely with it over the year",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "KDP",
+   "score": 0.17381984472953882,
+   "attention": 0.01242243183277146,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'The index is up; the usual stock is not'"
+   ]
+  },
+  {
+   "t": "JAZZ",
+   "score": 0.1693003707343447,
+   "attention": 0.01196327539857262,
+   "reasons": [
+    "moved against its wave (-1.4 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "FLO",
+   "score": 0.16492937579952321,
+   "attention": 0.011535354411051735,
+   "reasons": [
+    "in the last note's theme 'The index is up; the usual stock is not'"
+   ]
+  },
+  {
+   "t": "CMS",
+   "score": 0.16224198683053295,
+   "attention": 0.01127989241019039,
+   "reasons": [
+    "79 stocks moved closely with it over the year",
+    "moved against its wave (-1.8 usual days against a wave of +0.4)",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CWK",
+   "score": 0.14545736481294733,
+   "attention": 0.009807524113461355,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.3)",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "F",
+   "score": 0.1453872002817227,
+   "attention": 0.009801791286863435,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "AVGO",
+   "score": 0.14482645963403903,
+   "attention": 0.009756095943541074,
+   "reasons": [
+    "in the last note's theme 'The index is up; the usual stock is not'"
+   ]
+  },
+  {
+   "t": "CDRE",
+   "score": 0.1413141508625938,
+   "attention": 0.009474680924193318,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "moved against its wave (-1.9 usual days against a wave of +0.3)",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "DKS",
+   "score": 0.13770659779159677,
+   "attention": 0.009194083070116536,
+   "reasons": [
+    "in the last note's theme 'The index is up; the usual stock is not'"
+   ]
+  },
+  {
+   "t": "P",
+   "score": 0.1367621209215669,
+   "attention": 0.009122003773983603,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  }
+ ]
+}
