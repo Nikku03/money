@@ -1,0 +1,316 @@
+{
+ "asof": "2026-12-01",
+ "at": "2026-12-02T04:22:37Z",
+ "calls": [],
+ "case_sha": "0198aeb1a2d6c671",
+ "check": "2026-12-02T0422Z",
+ "claims_noted": 3,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: GTLB, MDB, OKTA (GTLB~MDB by s7; MDB~OKTA by p:MDB~OKTA)"
+  },
+  "d:oil": {
+   "text": "oil +5.3% since the close (its usual day: 3.7%)"
+  },
+  "f:GTLB:1": {
+   "text": "GTLB results report (8-K 2.02) at 2026-12-01T21:13Z: GitLab Reports Third Quarter Fiscal Year 2027 Financial Results -- Exhibit 99.1 GitLab Reports Third Quarter Fiscal Year 2027 Financial Results Third Quarter Fiscal Year 2027 Highlights: \u2022Total revenue of $293.6 million, up 20.2% year-over-year; Strong Flex adoption had a $6 million impact on revenue recognition timing \u2022GAAP operating margin of (14)%; non-GAAP operating margin of 14.8% \u2022Operating cash flow of $63.5 million and non-GAAP adjuste",
+   "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm"
+  },
+  "f:INN:1": {
+   "text": "INN 8-K 7.01, 8.01 at 2026-12-01T21:19Z: 13215 Bee Cave Pkwy, Suite B-300, Austin, -- Exhibit 99.1 13215 Bee Cave Pkwy, Suite B-300, Austin, TX 78738 Telephone: 512-538-2300 Fax: 512-538-2333 www.shpreit.com NEWS RELEASE SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK Austin, Texas, December 1, 2026 - - - Summit Hotel Properties, Inc. (\u201cSummit\u201d or the \u201cCompany\u201d) (NYSE: INN) today announced that it has commenced an underwritten registered public offering to sell 24,000,000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926133360/tm2630956d2_ex99-1.htm"
+  },
+  "f:INN:2": {
+   "text": "INN share-sale filing (424B5) at 2026-12-01T21:34Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not soliciting an offer to buy these securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(5)\u200b Registration State",
+   "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926133382/tm2630956-1_424b5.htm"
+  },
+  "f:MDB:1": {
+   "text": "MDB results report (8-K 2.02) at 2026-12-01T21:06Z: MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results -- Exhibit 99.1 MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results Third quarter fiscal 2027 total revenue of $781.7 million, up 24% year-over-year Atlas revenue up 29% year-over-year in the third quarter fiscal 2027 EA & other revenue up 10% year-over-year in the third quarter fiscal 2027 Raising full year fiscal 2027 guidance due to strength in Atlas and EA N",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm"
+  },
+  "f:OKTA:1": {
+   "text": "OKTA results report (8-K 2.02) at 2026-12-01T21:02Z: Okta Announces Third Quarter Fiscal Year 2027 Financial Results -- Exhibit 99.1 Okta Announces Third Quarter Fiscal Year 2027 Financial Results \u2022Q3 revenue grew 12% and subscription revenue grew 13% year-over-year \u2022Remaining performance obligations (RPO) grew 17% year-over-year; current remaining performance obligations (cRPO) grew 15% year-over-year \u2022Operating cash flow of $230 million and free cash flow of $225 million SAN FRANCISCO \u2013 Decemb",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm"
+  },
+  "g:MDB": {
+   "text": "MDB promised: for the quarter it has just reported it had promised revenue of $756.0 million to $761.0 million (on 2026-09-01); its new promise for the next quarter is $814.0 million to $819.0 million, which asks for +17% over the year-ago quarter after +24% in its last quarter on file; its promise for the year is $3.06 billion to $3.06 billion (raised +1.6% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the releas"
+  },
+  "g:OKTA": {
+   "text": "OKTA promised: for the quarter it has just reported it had promised revenue of $813.0 million to $817.0 million (on 2026-08-26); its record over its last 8 quarterly promises: kept 100%, beat 100%; its habit (+1.7% against the midpoint over its last 4 deliveries on file) put the delivery near $829.0 million; its new promise for the next quarter is $837.0 million to $841.0 million, which asks for +10% over the year-ago quarter after +11% in its last quarter on file; its promise for the year is $3"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) -0.1%, Russell 2000 (IWM) +0.0%, S&P 500 futures +0.5%, VIX +0.0% (after the close)"
+  },
+  "m:COLL": {
+   "text": "COLL (COLLEGIUM PHARMACEUTICAL, INC; Pharmaceutical Preparations) -8.2% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:GTLB": {
+   "text": "GTLB (Gitlab Inc.; Services-Prepackaged Software) +28.4% since the close (after the close), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:INN": {
+   "text": "INN (Summit Hotel Properties, Inc.; Real Estate Investment Trusts) -7.3% since the close (after the close), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:MDB": {
+   "text": "MDB (MongoDB, Inc.; Services-Prepackaged Software) -9.5% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:OKTA": {
+   "text": "OKTA (Okta, Inc.; Services-Prepackaged Software) -8.4% since the close (after the close), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "n:COLL": {
+   "text": "COLL accounts: market value $967.2 m; cash and equivalents $144.8 m (2026-09-30; investments not counted); revenue $815.2 m over the four quarters to 2026-09-30; net income $38.2 m over the four quarters to 2026-09-30"
+  },
+  "n:INN": {
+   "text": "INN accounts: market value $773.8 m; cash and equivalents $61.3 m (2026-09-30; investments not counted); long-term debt $1.4 bn (2026-09-30); revenue $744.7 m over the four quarters to 2026-09-30; net income $-3.9 m over the four quarters to 2026-09-30; that cash alone covers about 62.3 quarters of such losses"
+  },
+  "p:MDB~OKTA": {
+   "text": "MDB and OKTA: market-adjusted daily returns correlated 0.58 over the last 250 sessions; OKTA -8.4% since the close"
+  },
+  "p:OKTA~CRWD": {
+   "text": "OKTA and CRWD: market-adjusted daily returns correlated 0.76 over the last 250 sessions; CRWD -1.0% since the close"
+  },
+  "p:OKTA~RBRK": {
+   "text": "OKTA and RBRK: market-adjusted daily returns correlated 0.71 over the last 250 sessions; RBRK -2.1% since the close"
+  },
+  "p:OKTA~ZS": {
+   "text": "OKTA and ZS: market-adjusted daily returns correlated 0.74 over the last 250 sessions; ZS -1.5% since the close"
+  },
+  "s10": {
+   "text": "2026-12-01T22:52Z finance.yahoo.com: Collegium Pharmaceutical stock drops on $200M convertible notes plan -- Investing.com -- Collegium Pharmaceutical Inc (NASDAQ:COLL) stock fell 10.7% in after-hours trading Tuesday after the company announced plans to offer $200 million in convertible senior notes due 2032 in a private placement to qualified institutional buyers under Rule 144A.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/collegium-pharmaceutical-stock-drops-200m-225233200.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-01T21:30Z finance.yahoo.com: Collegium Pharmaceutical, Inc. Announces Proposed Convertible Senior Notes Offering -- STOUGHTON, Mass., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Collegium Pharmaceutical, Inc. (Nasdaq: COLL), a leading biopharmaceutical company focused on improving the lives of people living with serious and often misunderstood conditions, today announced its intention to offer, subject to market and other conditions, $200.0 million aggregate principal amount of convertible senior ",
+   "url": "https://finance.yahoo.com/healthcare/articles/collegium-pharmaceutical-inc-announces-proposed-213000387.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-02T04:07Z finance.yahoo.com: Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 -- The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+   "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-techs-fall.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-01T21:01Z finance.yahoo.com: SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK -- Summit Hotel Properties, Inc. (\"Summit\" or the \"Company\") (NYSE: INN) today announced that it has commenced an underwritten registered public offering to sell 24,000,000 shares of its common stock. The Company expects to grant the underwriters in the offering a 30-day option to purchase up to an additional 3,600,000 shares of its common stock. The offering is subject to market conditio",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/summit-hotel-properties-inc-announces-210100064.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-01T23:52Z finance.yahoo.com: MongoDB Delivers a Beat and Raise\u2014and the Stock Gets Punished Anyway -- The stock fell 8% in late trading on Tuesday after the earnings report revealed a slowing pace of revenue growth.",
+   "url": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html?.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "Tuesday closed higher and broader than Monday. By the scan's closing prices SPY rose 0.8% to $739.05, back above its 200-day average ($733.89), which it had ended Monday just under; 53% of the scan's 2,447 stocks rose (41% on Monday) and the median stock gained 0.1%. Chips led again (AMD +8.4%, Micron +6.0%, Broadcom +5.4%, Nvidia +2.7%). After the close the market is flat (k), with S&P 500 futures +0.5%, while a headline says tech futures fell as lawmakers criticised Nvidia's chief executive at his hearing (s16, a headline; the hearing itself was not read). Oil is +5.3% since the close, more than its usual day (d:oil); the Strait of Hormuz attacks were reported this morning. Berkshire Hathaway announced the death of its chairman emeritus (see BRK-B below).",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "s16"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-02T0422Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-01T11:35:00Z",
+    "quote": "today announced that it has signed an 18-year, $7.2 billion lease",
+    "says": "Hut 8's own release: an 18-year, $7.2 billion lease with a developer of frontier AI models, the tenant unnamed, about 200 MW, the build due in Q2 2027",
+    "ticker": "HUT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T11:35:00Z",
+    "quote": "issued a removal notice to ABTC with respect to one or more Facilities with approximately 200 MW of utility capacity",
+    "says": "Hut 8's 8-K: a buyout agreement with American Bitcoin, its own controlled affiliate; a removal notice went out the same day for about 200 MW; payments of at most about $460.7 million",
+    "ticker": "HUT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T16:58:35Z",
+    "quote": "SpaceX is planning to build a power center equipped with 4.3 gigawatts of fuel cell electricity-generating capacity from Bloom",
+    "says": "Press: Bloomberg reported, citing a Texas air-quality permit filing, that SpaceX plans 4.3 gigawatts of Bloom fuel cells; FuelCell rose with Bloom",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/01/why-fuelcell-energy-exploded-higher-today/"
+   },
+   {
+    "direction": "none",
+    "quote": "does not plan to perform industry-wide score recalculations following court losses",
+    "says": "Press: the Medicare agency warned insurers it will not recalculate 2027 star ratings industry-wide after court losses; the reports surfaced late in the day",
+    "tier": "reported",
+    "url": "https://api.finexus.net/api/news/earnings/131249/html"
+   },
+   {
+    "direction": "none",
+    "quote": "Move as of 12:30 p.m. ET -7.8%",
+    "says": "Press: Alignment Healthcare was -7.8% by 12:30 p.m. ET with no company news; Elevance -3.5%, CVS -2.0%, UnitedHealth -1.4% at the same time",
+    "tier": "reported",
+    "url": "https://www.gurufocus.com/news/9233046/alignment-healthcare-alhc-stock-is-down-78-today-without-company-news"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T23:01:00Z",
+    "quote": "Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, passed away peacefully today at the age of 96",
+    "says": "Yahoo's copy of Berkshire Hathaway's Business Wire release: its chairman emeritus died on December 1, 2026, aged 96",
+    "ticker": "BRK-B",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html"
+   },
+   {
+    "direction": "none",
+    "quote": "Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman",
+    "says": "Berkshire's own news page: on September 18, 2026 he became chairman emeritus and a new chairman was elected; the page did not yet carry the Dec 1 release at 04:30Z",
+    "tier": "reported",
+    "url": "https://www.berkshirehathaway.com/news/2026news.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The handover was already done, on the company's own record: he became chairman emeritus on September 18, 2026 when a new chairman was elected (Berkshire's news page, read and quoted), and the release itself names a chief executive already in office. At 04:30Z the release was not yet on Berkshire's own page or in an SEC filing, so its standing here is a press copy of the company's words.",
+    "cause": "Berkshire Hathaway announced that its chairman emeritus died on December 1, 2026, aged 96 (Yahoo's copy of its Business Wire release, read and quoted; case c32732ca). Its B shares last traded 1.1% below the close after hours, inside their range.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html",
+     "https://www.berkshirehathaway.com/news/2026news.html"
+    ],
+    "kind": "reported",
+    "t": "BRK-B"
+   },
+   {
+    "beneath": "New shares dilute the old: the usual fall on a share sale. It carries $1.4 billion of long-term debt against a $774 million market value (n:INN).",
+    "cause": "Summit Hotel Properties announced a public offering of common stock (f:INN:1) and filed its prospectus supplement (f:INN:2); -7.3% after hours (m:INN).",
+    "evidence": [
+     "f:INN:1",
+     "f:INN:2",
+     "s5",
+     "m:INN",
+     "n:INN"
+    ],
+    "kind": "verified",
+    "t": "INN"
+   },
+   {
+    "beneath": "Convertible notes can become shares, and their buyers often sell the stock short to hedge; $200 million is about a fifth of its $967 million market value (n:COLL).",
+    "cause": "Collegium Pharmaceutical proposed an offering of $200 million of convertible notes (s11, its release as carried by Yahoo; s10); -8.2% after hours (m:COLL). No filing had reached the SEC by the check.",
+    "evidence": [
+     "s10",
+     "s11",
+     "m:COLL",
+     "n:COLL"
+    ],
+    "kind": "reported",
+    "t": "COLL"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "These stocks are priced on growth, so a guide is read as the growth rate to come. Okta delivered +2.3% over the midpoint of its promise ($834 million against $813-817 million), close to its habit of +1.7% (g:OKTA): an ordinary beat, and it still fell. That fits G1b in research/RESULTS.md (the report session follows the change in what is promised more than the delivery), which explains a day and is not a forecast.",
+    "cause": "Three results after the close, each read in its own filing (detective case 2d4e23fd). GitLab: revenue $293.6 million, +20.2%, and a guide for next quarter of $312-314 million, above the quarter just reported (f:GTLB:1); +28.4% after hours, outside its 9-in-10 range (m:GTLB). MongoDB: revenue $781.7 million, +24%, and a guide of $814-819 million (f:MDB:1), which is +17% on the year-ago quarter (g:MDB); -9.5% (m:MDB); Barron's headline: a beat and raise, punished for a slowing pace (s9). Okta: revenue $834 million, +12%, and a guide of $837-841 million, growth of 10% to 11% (f:OKTA:1); -8.4% (m:OKTA). Rubrik on Monday guided below the quarter it had just reported and closed Tuesday -13.6% (the scan's closing prices; case 1be9f6e1).",
+    "evidence": [
+     "f:GTLB:1",
+     "f:MDB:1",
+     "f:OKTA:1",
+     "g:MDB",
+     "g:OKTA",
+     "m:GTLB",
+     "m:MDB",
+     "m:OKTA",
+     "c1",
+     "s9",
+     "p:MDB~OKTA",
+     "p:OKTA~RBRK"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: all four beat what they had promised, so the beat is not what moved them. What separates the one that rose from the three that fell is the next quarter's pace: GitLab guides up from the quarter just reported; MongoDB from 24% growth to 17%, Okta from 12% to 10-11%, Rubrik to a lower revenue figure.",
+    "members": [
+     "GTLB",
+     "MDB",
+     "OKTA",
+     "RBRK"
+    ],
+    "name": "Software reports: the guide decides",
+    "read_through": [
+     {
+      "evidence": [
+       "p:OKTA~ZS"
+      ],
+      "t": "ZS",
+      "why": "moved with Okta for a year (0.74), -1.5% after hours; it reports on Wednesday"
+     },
+     {
+      "evidence": [
+       "p:OKTA~CRWD"
+      ],
+      "t": "CRWD",
+      "why": "moved with Okta (0.76), -1.0% after hours"
+     }
+    ],
+    "watch": "Zscaler's guide on Wednesday: next quarter's growth against the quarter it reports. Whether GitLab holds +28% at the open."
+   },
+   {
+    "beneath": "Hut 8's two announcements are one story: the same day it signed the lease it sent its own controlled affiliate, American Bitcoin, a notice to vacate about 200 MW, the lease's capacity, for payments of at most about $460.7 million (its 8-K, read and quoted; case 913a44dc). The lease's $400 million a year is 1.3 times Hut 8's revenue of the last four quarters. Bloom's annual report puts its factory at 1 gigawatt a year, 2 by the end of 2026, so 4.3 gigawatts would be more than two years of its whole output; Bloom is up about 39% in two sessions on a report nobody has confirmed.",
+    "cause": "At the close (the scan's prices): FuelCell +24.0%, Bloom +18.1%, Hut 8 +15.2%, MARA +6.9%. Verified, first-hand: Hut 8's 18-year, $7.2 billion lease is in its own filing (read, quoted; case f3b6d1db); the tenant is unnamed, the lease itself is not filed and the building is due in Q2 2027. Press only: the SpaceX order for 4.3 gigawatts of Bloom fuel cells rests on Bloomberg's report of a Texas permit filing (the Fool page read; case 8d514406); two sessions on, neither Bloom nor SpaceX has filed anything at the SEC, and the permit record could not be read by a program.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+     "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+     "https://www.fool.com/investing/2026/12/01/why-fuelcell-energy-exploded-higher-today/"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred: one bet, that whoever holds power for AI data centers gets paid; FuelCell rises only for making fuel cells too.",
+    "members": [
+     "BE",
+     "FCEL",
+     "HUT",
+     "MARA"
+    ],
+    "name": "Power for AI, second day: one verified deal, one press report",
+    "read_through": [],
+    "watch": "An 8-K from Bloom or a statement from SpaceX: a signed order would move the Bloom case from press only to first-hand; silence leaves it a permit application."
+   },
+   {
+    "beneath": "Inferred, from the timing: the same press page says the reports surfaced late in the day, yet the insurers were already down at midday (Alignment -7.8% by 12:30 p.m. ET with no company news, GuruFocus read; Centene -3.5% and Elevance -3.7% at this desk's 17:36Z check). So the warning cannot be the morning's cause as reported; either it was known earlier than the page says or something else started the fall. The agency's own memo is not in its public archive yet (the week of Nov 30 holds two memos, neither on star ratings).",
+    "cause": "Reported (press only; case 8e8af3fc): the Medicare agency warned insurers that winning their lawsuits over 2027 star ratings will not bring an industry-wide recalculation, and may lower other scores (the finexus page read). At the close: Oscar -7.5%, Alignment -8.5%, Centene -4.1%, Elevance -3.5%, Molina -2.1%, UnitedHealth -1.3% (the scan's prices).",
+    "evidence": [
+     "https://api.finexus.net/api/news/earnings/131249/html",
+     "https://www.gurufocus.com/news/9233046/alignment-healthcare-alhc-stock-is-down-78-today-without-company-news"
+    ],
+    "kind": "reported",
+    "mechanism": "Star ratings set the bonus payments Medicare Advantage plans receive, so a rule that keeps a court win from lifting everyone's ratings lowers what the group could hope for.",
+    "members": [
+     "ELV",
+     "CNC",
+     "MOH",
+     "OSCR",
+     "ALHC"
+    ],
+    "name": "Health insurers fall together; the reported cause came after the fall",
+    "read_through": [],
+    "watch": "The memo itself when the agency posts the week's archive: what it says and when it was sent."
+   }
+  ],
+  "threads": [
+   "Zscaler reports Wednesday: its guide for next quarter's growth, after Rubrik, Okta and MongoDB fell on theirs and GitLab rose.",
+   "Bloom and SpaceX: any filing or statement on the reported 4.3 gigawatt order (press only so far; case 8d514406).",
+   "The Medicare agency's star-ratings memo: its text and time, when the week's archive is posted (case 8e8af3fc).",
+   "Berkshire: its own page or an 8-K carrying the release; how its shares open.",
+   "Nvidia: what its chief executive told Congress (headlines only so far).",
+   "Vaxcyte closed -23.1%: a sale of new shares (17.1% against 0.9% usually before the fall).",
+   "Cogent: two sessions after its Nov 30 FDA date it has filed nothing; Exelixis's date is Thursday Dec 3; Vanda's is Dec 12.",
+   "Hut 8: the tenant's name; the lease as an exhibit to its annual report.",
+   "Against the analysts: readout Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "PSTL",
+    "tried": "-5.8% after hours: no filing since the close, no story, its REIT partners flat (m:PSTL); may rest on a few after-hours trades"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-02T04:27:16Z",
+ "sourced": {
+  "BRK-B": "press only",
+  "COLL": "press only",
+  "Health insurers fall together; the reported cause came after the fall": "press only",
+  "INN": "the company's own filing or release",
+  "Power for AI, second day: one verified deal, one press report": "the company's own filing or release",
+  "Software reports: the guide decides": "the company's own filing or release"
+ }
+}
