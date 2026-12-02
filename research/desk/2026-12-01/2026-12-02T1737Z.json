@@ -1,0 +1,432 @@
+{
+ "asof": "2026-12-01",
+ "at": "2026-12-02T17:37:04Z",
+ "calls": [],
+ "case_sha": "9f0579553408352d",
+ "check": "2026-12-02T1737Z",
+ "claims_noted": 0,
+ "evidence": {
+  "c:F": {
+   "text": "F customers: named as a customer by BWA (12% of its revenue, -0.9% since the close), LEA (12% of its revenue, -0.6% since the close). Read from annual reports; a read-through from a customer's results to its supplier's stock did not pass its tests (C1a FAIL, C1b FAIL)"
+  },
+  "e:DCI": {
+   "text": "DCI expected: before the report: into the report it kept close to the market: +1.0 of its usual months against the market over 21 sessions (-0.5 over 5, -0.2 over 63); 22% below its 52-week high; its usual report move 4.0%, last 1.9%; at its last eight reports it rose 62% of the time, mean -0.02 of its usual move; VIX 19.3, the market -2.2% over the last month. Of the 100 most similar past setups, 59% rose on the report session (all reports 51%), mean +0.32%; their kinds: surprise up 39, surpris"
+  },
+  "e:M": {
+   "text": "M expected: before the report: into the report it kept close to the market: +0.4 of its usual months against the market over 21 sessions (+0.9 over 5, +0.8 over 63); 5% below its 52-week high; its usual report move 4.1%, last 1.4%; at its last eight reports it rose 62% of the time, mean +1.30 of its usual move; VIX 19.3, the market -2.2% over the last month. Of the 100 most similar past setups, 55% rose on the report session (all reports 51%), mean +0.05%; their kinds: surprise up 45, surprise d"
+  },
+  "f:ARE:1": {
+   "text": "ARE 8-K 7.01 at 2026-12-02T13:14Z: 1ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ESTATE EQUITIES, INC. DECEMBER 2, 2026 ALEXANDRIA CENTER\u00ae for LIFE SCIENCE \u2013 NYC MEGACAMPUS\u2122 \u201cThe biggest innovations of the 21st century wil -- 1ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ES",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex991-2026investordaydec.htm"
+  },
+  "f:DCI:1": {
+   "text": "DCI results report (8-K 2.02) at 2026-12-02T23:59Z: Donaldson Reports Record First Quarter Fiscal 2027 Sales and Earnings -- Exhibit 99.1 Donaldson Reports Record First Quarter Fiscal 2027 Sales and Earnings Sales of $1.03 billion, up 10.0%, with growth across all segments Operating margin expansion of 80 basis points, or 130 basis points on an adjusted basis EPS of $1.07, an increase of 10.8% or 13.8% on an adjusted basis Raising fiscal 2027 EPS and operating margin guidance following strong fi",
+   "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm"
+  },
+  "f:DLX:1": {
+   "text": "DLX 8-K 8.01 at 2026-12-01T21:05Z: SECURITIES AND EXCHANGE COMMISSION -- Item 8.01 Other Events. On November 30, 2026, Deluxe Corporation (the \u201cCompany\u201d) and certain of its subsidiaries (\u201cSeller Entities\u201d) entered into an Asset Purchase Agreement (the \u201cPurchase Agreement\u201d) by and among the Seller Entities, the Company, PFG-SG Operating Group Enterprise LLC (\u201cPurchaser\u201d), and PFG Ventures, L.P. Subject to the terms and conditions of the Purchase Agreement, on the closing date, Purchaser will acqu",
+   "url": "https://www.sec.gov/Archives/edgar/data/27996/000110465926133331/tm2630780d1_8k.htm"
+  },
+  "f:DLX:2": {
+   "text": "DLX 8-K 7.01 at 2026-12-02T13:00Z: Brian Anderson, VP, Strategy & Investor Relations -- Exhibit 99.1 Contact: Brian Anderson, VP, Strategy & Investor Relations Keith Negrin, VP, Communications 651-447-4197 612-669-1459 brian.anderson@deluxe.com keith.negrin@deluxe.com Deluxe highlights shareholder value creation drivers and multi-year strategy at Investor Day DETAILS PORTFOLIO TRANSFORMATION PROGRESS ENABLING ORGANIC GROWTH OUTLOOK AND INTRODUCES FULL-YEAR 2027 GUIDANCE Affirms 2026 outlook Prov",
+   "url": "https://www.sec.gov/Archives/edgar/data/27996/000002799626000141/exhibit991120220268-k.htm"
+  },
+  "f:INN:1": {
+   "text": "INN 8-K 7.01, 8.01 at 2026-12-01T21:19Z: 13215 Bee Cave Pkwy, Suite B-300, Austin, -- Exhibit 99.1 13215 Bee Cave Pkwy, Suite B-300, Austin, TX 78738 Telephone: 512-538-2300 Fax: 512-538-2333 www.shpreit.com NEWS RELEASE SUMMIT HOTEL PROPERTIES, INC. ANNOUNCES PUBLIC OFFERING OF COMMON STOCK Austin, Texas, December 1, 2026 - - - Summit Hotel Properties, Inc. (\u201cSummit\u201d or the \u201cCompany\u201d) (NYSE: INN) today announced that it has commenced an underwritten registered public offering to sell 24,000,000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926133360/tm2630956d2_ex99-1.htm"
+  },
+  "f:INN:2": {
+   "text": "INN share-sale filing (424B5) at 2026-12-01T21:34Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not soliciting an offer to buy these securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(5)\u200b Registration State",
+   "url": "https://www.sec.gov/Archives/edgar/data/1497645/000110465926133382/tm2630956-1_424b5.htm"
+  },
+  "f:M:1": {
+   "text": "M results report (8-K 2.02) at 2026-12-02T12:04Z: Macy\u2019s, Inc. Builds on Strong Performance with Third Quarter 2026 Results -- Exhibit 99.1 Macy\u2019s, Inc. Builds on Strong Performance with Third Quarter 2026 Results Macy\u2019s, Inc. delivered comparable sales growth for the sixth straight quarter, driven by Bold New Chapter GAAP EPS was $0.06; Adjusted EPS of $(0.06) exceeded guidance Raised outlook for annual comparable sales and Adjusted EBITDA NEW YORK\u2014December 2, 2026\u2014 Macy\u2019s, Inc. (NYSE: M) today",
+   "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm"
+  },
+  "f:MDB:1": {
+   "text": "MDB results report (8-K 2.02) at 2026-12-01T21:06Z: MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results -- Exhibit 99.1 MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results Third quarter fiscal 2027 total revenue of $781.7 million, up 24% year-over-year Atlas revenue up 29% year-over-year in the third quarter fiscal 2027 EA & other revenue up 10% year-over-year in the third quarter fiscal 2027 Raising full year fiscal 2027 guidance due to strength in Atlas and EA N",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm"
+  },
+  "f:PLTK:1": {
+   "text": "PLTK 8-K 2.05, 7.01 at 2026-12-02T11:01Z: CEO Communication \u2013 Memo (FINAL) Dear Playtikans, As we conclude 2026 and look forward to 2027, we are doing what we have always done at Playtika: facing reality head-on and taking the action the business requires. AI is changing our world and our business. AI tools and agents have matured and are r -- CEO Communication \u2013 Memo (FINAL) Dear Playtikans, As we conclude 2026 and look forward to 2027, we are doing what we have always done at Playtika: facing ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1828016/000182801626000059/ceomemo.htm"
+  },
+  "f:SIGA:1": {
+   "text": "SIGA 8-K 1.01, 7.01 at 2026-12-02T12:35Z: SIGA Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX\u00ae -- Exhibit 99.1 SIGA Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX\u00ae Follows recent Canadian Department of National Defence award, reflecting Canada\u2019s comprehensive approach to smallpox preparedness NEW YORK, December 2, 2026 (GLOBE NEWSWIRE) -- SIGA Technologies, Inc. (SIGA) (Nasdaq: SIGA), a commer",
+   "url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/ef20086917_ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) -0.6%, Russell 2000 (IWM) +0.5%, S&P 500 futures -0.0%, VIX -2.9% (in session)"
+  },
+  "m:ALAB": {
+   "text": "ALAB (Astera Labs, Inc.; Semiconductors & Related Devices) -12.1% since the close (in session), outside its 2-in-3 range (-10%..+12%)"
+  },
+  "m:ARE": {
+   "text": "ARE (ALEXANDRIA REAL ESTATE EQUITIES, INC.; Real Estate Investment Trusts) -8.7% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:DCI": {
+   "text": "DCI (DONALDSON Co INC; Industrial & Commercial Fans & Blowers & Air Purifing Equip) +8.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:DLX": {
+   "text": "DLX (DELUXE CORP; Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work) -12.3% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:F": {
+   "text": "F (FORD MOTOR CO; Motor Vehicles & Passenger Car Bodies) -6.1% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:INN": {
+   "text": "INN (Summit Hotel Properties, Inc.; Real Estate Investment Trusts) -8.1% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:M": {
+   "text": "M (Macy's, Inc.; Retail-Department Stores) -15.0% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:MDB": {
+   "text": "MDB (MongoDB, Inc.; Services-Prepackaged Software) -16.9% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:NWL": {
+   "text": "NWL (NEWELL BRANDS INC.; Plastics Products, NEC) +19.9% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:PLTK": {
+   "text": "PLTK (Playtika Holding Corp.; Services-Computer Processing & Data Preparation) -10.4% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:SIGA": {
+   "text": "SIGA (SIGA TECHNOLOGIES INC; Pharmaceutical Preparations) +24.7% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:SWKS": {
+   "text": "SWKS (SKYWORKS SOLUTIONS, INC.; Semiconductors & Related Devices) -8.4% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:VC": {
+   "text": "VC (VISTEON CORP; Motor Vehicle Parts & Accessories) +8.7% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "n:ARE": {
+   "text": "ARE accounts: market value $7.5 bn; cash and equivalents $508.9 m (2026-09-30; investments not counted); long-term debt $12.9 bn (2026-09-30); net income $-1.4 bn over the four quarters to 2026-09-30; that cash alone covers about 1.4 quarters of such losses"
+  },
+  "n:DLX": {
+   "text": "DLX accounts: market value $1.2 bn; cash and equivalents $74.9 m (2026-09-30; investments not counted); long-term debt $2.0 bn (2026-09-30); revenue $2.1 bn over the four quarters to 2026-09-30; net income $79.9 m over the four quarters to 2026-09-30"
+  },
+  "n:F": {
+   "text": "F accounts: market value $50.2 bn; cash and equivalents $22.3 bn (2026-09-30; investments not counted); revenue $187.0 bn over the four quarters to 2026-09-30; net income $-7.8 bn over the four quarters to 2026-09-30; that cash alone covers about 11.5 quarters of such losses"
+  },
+  "n:M": {
+   "text": "M accounts: market value $6.7 bn; cash and equivalents $1.3 bn (2026-08-01; investments not counted); long-term debt $2.4 bn (2026-08-01); revenue $22.8 bn over the four quarters to 2026-08-01; net income $750.0 m over the four quarters to 2026-08-01"
+  },
+  "n:MDB": {
+   "text": "MDB accounts: market value $27.7 bn; cash and equivalents $899.8 m (2026-10-31; investments not counted); revenue $2.9 bn over the four quarters to 2026-10-31; net income $121.9 m over the four quarters to 2026-10-31"
+  },
+  "n:NWL": {
+   "text": "NWL accounts: market value $2.5 bn; cash and equivalents $249.0 m (2026-09-30; investments not counted); long-term debt $4.8 bn (2026-09-30); revenue $7.3 bn over the four quarters to 2026-09-30; net income $-323.0 m over the four quarters to 2026-09-30; that cash alone covers about 3.1 quarters of such losses"
+  },
+  "n:SIGA": {
+   "text": "SIGA accounts: market value $189.7 m; cash and equivalents $116.4 m (2026-09-30; investments not counted); revenue $52.4 m over the four quarters to 2026-09-30; net income $686,200 over the four quarters to 2026-09-30"
+  },
+  "p:MDB~OKTA": {
+   "text": "MDB and OKTA: market-adjusted daily returns correlated 0.58 over the last 250 sessions; OKTA +3.8% since the close"
+  },
+  "s10": {
+   "text": "2026-12-02T13:05Z finance.yahoo.com: Deluxe Highlights Shareholder Value Creation Drivers and Multi-Year Strategy at Investor Day -- MINNEAPOLIS, December 02, 2026--Today in New York City, Deluxe (NYSE: DLX), a trusted Payments and Data company, is hosting its Investor Day featuring members of the company\u2019s executive leadership team (ELT). Analysts and investors will join President and CEO Barry McCarthy and the ELT, both in-person and via live webcast, to learn more about the company\u2019s plans to",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/deluxe-highlights-shareholder-value-creation-130500881.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-02T12:30Z finance.yahoo.com: SIGA Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX\u00ae -- Follows recent Canadian Department of National Defence award, reflecting Canada\u2019s comprehensive approach to smallpox preparednessNEW YORK, Dec. 02, 2026 (GLOBE NEWSWIRE) -- SIGA Technologies, Inc. (SIGA) (Nasdaq: SIGA), a commercial-stage pharmaceutical company, today announced that Public Services and Procurement Canada (PSPC) has awarded SIGA a new co",
+   "url": "https://finance.yahoo.com/healthcare/articles/siga-secures-contract-valued-47-123000367.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-02T16:52Z finance.yahoo.com: Ford stock drops after 700K cars recalled for possible carbon monoxide leaks -- Ford shares slipped Wednesday after the automaker recalled 704,152 Bronco Sport and Escape SUVs over a defect that can let carbon monoxide into the cabin and led to two deaths.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/ford-stock-drops-after-700k-cars-recalled-for-possible-carbon-monoxide-leaks-165225483.html?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-02T15:44Z finance.yahoo.com: Ford recalls 700,000 vehicles due to potential deadly toxic fumes -- Ford recalled 700,000 vehicles. It is aware of two deaths possible related to a defect that allows fumes into the cabin when the car is idling.",
+   "url": "https://finance.yahoo.com/video/ford-recalls-700-000-vehicles-154431029.html?.tsrc=rss"
+  },
+  "s21": {
+   "text": "2026-12-02T17:02Z www.fool.com: Why Visteon Corporation Stock Popped Today -- An activist investor floats a plan to turnaround Visteon stock.",
+   "url": "https://www.fool.com/investing/2026/12/02/why-visteon-corporation-stock-popped-today/?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-02T13:15Z finance.yahoo.com: MAGNETAR SENDS LETTER AND PRESENTATION TO VISTEON BOARD OF DIRECTORS DETAILING STEPS REQUIRED TO ADDRESS PROLONGED SHARE PRICE UNDERPERFORMANCE -- Magnetar Financial LLC (\"Magnetar\"), one of the largest stakeholders of Visteon Corporation (NASDAQ: VC) (\"Visteon\" or the \"Company\"), today sent a letter and presentation to the Company's Board of Directors (the \"Board\") outlining actionable steps to restore investor confidence and help Visteon realize its full po",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/magnetar-sends-letter-presentation-visteon-131500716.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-02T17:13Z www.marketbeat.com: Donaldson Q1 Earnings Call Highlights -- Donaldson (NYSE:DCI) raised its fiscal 2027 earnings and operating margin forecasts after first-quarter sales topped $1 billion, as demand strengthened across its filtration businesses and operating expenses grew more slowly than revenue. The company reported sales growth of 10%, including 7% organ",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-donaldson-q1-earnings-call-highlights-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-02T17:11Z finance.yahoo.com: Astera Labs Chairman's Stock Sale Plan Rattles Investors -- Strong business fundamentals are taking a backseat to sentiment.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-chairmans-stock-sale-171136023.html?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-02T17:03Z finance.yahoo.com: Astera Labs Slides as Marvell Says UALink Switches Are Over -- Murphy said leading customers have shifted to Ethernet for scale-up networking",
+   "url": "https://finance.yahoo.com/technology/ai/articles/astera-labs-slides-marvell-says-170326595.html?.tsrc=rss"
+  },
+  "s42": {
+   "text": "2026-12-02T14:56Z finance.yahoo.com: Nvidia, Marvell, Berkshire, MongoDB, Sandisk, and More Stocks That Explain Today\u2019s Market -- Nvidia falls as lawmakers criticize CEO Jensen Huang, with concerns about the chip maker having a knock-on effect on the AI trade.",
+   "url": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-berkshire%2C.html?.tsrc=rss"
+  },
+  "s44": {
+   "text": "2026-12-02T13:58Z finance.yahoo.com: Astera Labs stock falls premarket on Credo margin outlook, insider filings -- Investing.com -- Astera Labs Inc (NASDAQ:ALAB) shares dropped roughly 7.5% in premarket trading Wednesday as investors weighed margin headwinds from a key rival alongside planned insider stock sales and broader semiconductor sector pressure.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-stock-falls-premarket-135824551.html?.tsrc=rss"
+  },
+  "s46": {
+   "text": "2026-12-02T12:57Z finance.yahoo.com: Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks -- Investing.com - U.S. stock index futures were mixed on Wednesday, with Nasdaq and S&P 500 contracts retreating as Nvidia came under pressure following a lengthy congressional interview with Chief Executive Jensen Huang.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-slides-gitlab-125701589.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-02T16:58Z finance.yahoo.com: Newell Brands Entering 'Sweet Spot' as Market Share Gains Offset Category Weakness, RBC Says -- Newell Brands' (NWL) current management team and recovery strategy is credible, and the company is e",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/newell-brands-entering-apos-sweet-165830025.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-02T16:11Z www.fool.com: Why Macy's Stock Crashed Today -- Macy's delivers a beat-and-raise quarter, so why are investors selling?",
+   "url": "https://www.fool.com/investing/2026/12/02/why-macy-s-stock-crashed-today/?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-02T15:13Z www.marketbeat.com: Macy's Q3 Earnings Call Highlights -- Macy's (NYSE:M) raised its full-year comparable sales and adjusted EBITDA outlook after third-quarter results exceeded expectations, though profit declined from a year earlier and the retailer maintained its fourth-quarter sales forecast. The company reported net sales of $4.7 billion, down 0.3% fr",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-macys-q3-earnings-call-highlights-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "x:MDB": {
+   "text": "MDB: the market carried -0.0% (beta 1.88); its industry (Services-Prepackaged Software, 104 stocks) moved +0.6%; left over after the market and its drivers -16.9%"
+  },
+  "x:SWKS": {
+   "text": "SWKS: the market carried -0.0% (beta 1.48); its industry (Semiconductors & Related Devices, 58 stocks) moved -2.2%; left over after the market and its drivers -8.4%"
+  }
+ },
+ "note": {
+  "backdrop": "At midday the market is split: SPY flat, the Nasdaq 100 -0.6%, the Russell 2000 +0.5%, VIX -2.9% (k). Reported: Nvidia falls as lawmakers criticise its chief executive, with a knock-on effect on the AI trade (s42, s46); the hearing was not read; Nvidia is -2.8% by the price feed. What changed since this morning's note: most of the pre-market moves on results did not hold. GitLab kept +8.6% of +26.7%, Sprinklr is -4.4% from -17.8%, Credo -3.7% from -10.7%, Signet -4.2% from -10.5%, and Okta turned from -5.1% to +3.8% (p:MDB~OKTA). MongoDB went the other way, to -16.9%. So this morning's reading (the guide decides) described the first reaction, and the first reaction was larger than what the session kept; only NetApp (-6.5%) and MongoDB held or grew.",
+  "backdrop_evidence": [
+   "k",
+   "s42",
+   "s46",
+   "p:MDB~OKTA"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-02T1737Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-02T17:39:00Z",
+    "says": "Price feed at 17:39Z, against Tuesday's close: GitLab +8.6%, Sprinklr -4.4%, Credo -3.7%, Signet -4.2%, NetApp -6.5%, Nvidia -2.8%, Bloom -0.2%, Hut 8 +4.5%, Berkshire B flat (one request each, the same feed)",
+    "tier": "reported",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GTLB?range=1d&interval=5m"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "It is the one results mover that kept falling through the morning while the others recovered, and its partners did not follow (Snowflake -0.4%, Datadog -0.5%, Okta +3.8%; x:MDB): the market treats the customer slowdown as MongoDB's own, not software's. About $4.7 billion of a $27.7 billion market value (n:MDB).",
+    "cause": "MongoDB is -16.9%, outside its 9-in-10 range (m:MDB), from -11.6% before the open, on last night's results (f:MDB:1): its own table shows about 1,300 Atlas customers added in the quarter against 2,500 to 2,900 in each of the six before (case bd1a25d7).",
+    "evidence": [
+     "m:MDB",
+     "f:MDB:1",
+     "x:MDB",
+     "n:MDB",
+     "p:MDB~OKTA"
+    ],
+    "kind": "verified",
+    "t": "MDB"
+   },
+   {
+    "beneath": "Inferred: sales came with higher costs (selling and administrative expense rose 130 basis points to 42.5% of revenue, per the release), so the raise in the outlook is small beside a profit that fell 12% in the quarter; and the stock was 5% below its 52-week high going in (e:M). The fall is about $1.0 billion of a $6.7 billion market value (n:M), nearly four times its usual report move of 4.1% (e:M).",
+    "cause": "Macy's reported a sixth straight quarter of comparable sales growth and raised its yearly outlook (comparable sales to 1.2%-1.6% from 1.0%-1.5%; adjusted earnings to $2.20-2.35 a share from $2.15-2.35), but its adjusted profit fell: adjusted EBITDA of $238 million against $269 million a year earlier, and an adjusted loss of $0.06 a share against a profit of $0.05 (f:M:1, read; case de3d0d35). It is -15.0%, outside its 9-in-10 range (m:M). Press: a beat-and-raise quarter, so why are investors selling (s6).",
+    "evidence": [
+     "f:M:1",
+     "m:M",
+     "e:M",
+     "n:M",
+     "s6",
+     "s8"
+    ],
+    "kind": "verified",
+    "t": "M"
+   },
+   {
+    "beneath": "In proportion: $47 million is 90% of its revenue of the last four quarters ($52.4 million) and a quarter of its $189.7 million market value (n:SIGA); the move added about $47 million of value, the contract's full face amount, though only $27 million is firm and the rest are options to 2031.",
+    "cause": "SIGA signed a contract with Canada's public health agency for up to about $47 million of its smallpox drug, of which about $27 million is firm, for delivery by February 28, 2028 (f:SIGA:1, read and quoted; case b10ea7d5); +24.7%, outside its 9-in-10 range (m:SIGA).",
+    "evidence": [
+     "f:SIGA:1",
+     "m:SIGA",
+     "n:SIGA",
+     "s11"
+    ],
+    "kind": "verified",
+    "t": "SIGA"
+   },
+   {
+    "beneath": "A landlord to life-science tenants with $12.9 billion of long-term debt against a $7.5 billion market value (n:ARE), telling investors more space will sit empty next year; the presentation also shows its yearly dividend at $2.88 a share. I did not find last year's comparable figure in what was read, so how large a step down $4.75 is cannot be said here.",
+    "cause": "At its investor day Alexandria Real Estate gave 2027 guidance: funds from operations of $4.50 to $5.00 a share, and occupancy expected to fall in 2027, from a guidance midpoint of 87.0% at the end of 2026 to 85.0% a year later (f:ARE:1, the presentation, read; case de3d0d35). It is -8.7%, outside its 9-in-10 range (m:ARE).",
+    "evidence": [
+     "f:ARE:1",
+     "m:ARE",
+     "n:ARE"
+    ],
+    "kind": "verified",
+    "t": "ARE"
+   },
+   {
+    "beneath": "Revenue over the last four quarters was $2.1 billion (n:DLX), so the outlook is about flat sales; $2.0 billion of long-term debt against a $1.2 billion market value (n:DLX). The sale's price is not in the filing's summary as read. Why the market took it this badly is my inference (a flat outlook), not something a source states.",
+    "cause": "Deluxe gave its first outlook for 2027 at its investor day: revenue of $2.12-2.16 billion and adjusted earnings of $4.00-4.25 a share (f:DLX:2, read; case de3d0d35), the day after filing an agreement to sell assets to a buyer (f:DLX:1). It is -12.3%, outside its 9-in-10 range (m:DLX).",
+    "evidence": [
+     "f:DLX:1",
+     "f:DLX:2",
+     "m:DLX",
+     "n:DLX",
+     "s10"
+    ],
+    "kind": "verified",
+    "t": "DLX"
+   },
+   {
+    "beneath": "Dilution; unchanged since this morning's note.",
+    "cause": "Summit Hotel Properties' share offering (f:INN:1, f:INN:2) keeps it at -8.1%, outside its 9-in-10 range (m:INN).",
+    "evidence": [
+     "f:INN:1",
+     "f:INN:2",
+     "m:INN"
+    ],
+    "kind": "verified",
+    "t": "INN"
+   },
+   {
+    "beneath": "An opinion, not a fact about the business: a fifth of the company's value on one analyst's change of view. It lost $323 million over the last four quarters and carries $4.8 billion of long-term debt against a $2.5 billion market value (n:NWL), which is why a small change in what it is thought to be worth moves the shares a lot.",
+    "cause": "Newell Brands is +19.9%, outside its 9-in-10 range (m:NWL), with no filing. Reported: RBC says it is entering a 'sweet spot' as market share gains offset weak categories (s5, a headline; the page is behind a paywall and was not read); other press reports an upgrade to Outperform with a target of $12 from $5 and a conference appearance with no new guidance.",
+    "evidence": [
+     "s5",
+     "m:NWL",
+     "n:NWL"
+    ],
+    "kind": "reported",
+    "t": "NWL"
+   },
+   {
+    "beneath": "The memo ties the cut to the weak performance of its own games and to AI changing its business.",
+    "cause": "Playtika is cutting about 15% of its workforce, in a memo it filed (f:PLTK:1, read and quoted; case de3d0d35); -10.4% (m:PLTK).",
+    "evidence": [
+     "f:PLTK:1",
+     "m:PLTK"
+    ],
+    "kind": "verified",
+    "t": "PLTK"
+   },
+   {
+    "beneath": "The suppliers that name Ford as a customer barely moved (BorgWarner -0.9%, Lear -0.6%; c:F): the market reads it as Ford's cost, not a production stop. A $50.2 billion company (n:F).",
+    "cause": "Ford recalled 704,152 Bronco Sport and Escape vehicles over a defect that can let fumes into the cabin (s17, s18; press only, case eac89253: the regulator's record may not be read by a program); -6.1% (m:F).",
+    "evidence": [
+     "s17",
+     "s18",
+     "m:F",
+     "c:F",
+     "n:F"
+    ],
+    "kind": "reported",
+    "t": "F"
+   },
+   {
+    "beneath": "About twice its usual report move of 4.0% (e:DCI). Its card was recorded before the report (research/earn_calls.jsonl).",
+    "cause": "Donaldson reported record first-quarter sales of $1.03 billion, up 10.0%, and wider margins (f:DCI:1), and raised its outlook (s25); +8.1% (m:DCI).",
+    "evidence": [
+     "f:DCI:1",
+     "m:DCI",
+     "e:DCI",
+     "s25"
+    ],
+    "kind": "verified",
+    "t": "DCI"
+   },
+   {
+    "beneath": "An outside holder pressing for change; the company has filed nothing in reply.",
+    "cause": "An investor, Magnetar, sent Visteon's board a letter and a plan to address its share price (s22, its own release; s21); +8.7% (m:VC).",
+    "evidence": [
+     "s21",
+     "s22",
+     "m:VC"
+    ],
+    "kind": "reported",
+    "t": "VC"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Inferred: three unrelated reports landed on Astera in one morning, so its fall cannot be split among them; none of the three was read at its source here (headlines only). Skyworks' move is 6.2 points beyond its industry's with nothing found, so it stays unexplained in substance.",
+    "cause": "Astera Labs is -12.1% (m:ALAB) and Skyworks -8.4% (m:SWKS) while the median chip stock is -2.2% (x:SWKS). Reported for Astera: its chairman plans to sell stock (s33), Marvell's chief executive said leading customers have moved to Ethernet and UALink switches are over (s34), and Credo's margin outlook weighed on it before the open (s44). For Skyworks no filing or story was found.",
+    "evidence": [
+     "m:ALAB",
+     "m:SWKS",
+     "x:SWKS",
+     "s33",
+     "s34",
+     "s42",
+     "s44"
+    ],
+    "kind": "reported",
+    "mechanism": "Reported: concern about Nvidia after the hearing spreads to the AI trade (s42). Astera sells connectivity chips for AI servers, so a rival's thinner margin (Credo's, verified this morning in its own filing) and a larger rival's statement about the technology it backs both bear on it.",
+    "members": [
+     "ALAB",
+     "SWKS"
+    ],
+    "name": "Chips slip with Nvidia; Astera falls on three reports at once",
+    "read_through": [],
+    "watch": "Astera's own filing on the planned sale (a Form 144 or an 8-K); Marvell's remarks at their source; Nvidia into the Senate hearing reported for Thursday."
+   }
+  ],
+  "threads": [
+   "Do this morning's faded moves hold at the close: GitLab (+8.6% of +26.7%), Sprinklr, Credo, Signet; MongoDB's fall.",
+   "Zscaler reports tonight.",
+   "Nvidia (-2.8%) into the Senate hearing reported for Thursday; Astera's planned stock sale and Marvell's remarks at their source.",
+   "Bloom and SpaceX: still no filing (Bloom flat today). Hut 8 +4.5%.",
+   "Alexandria: last year's funds from operations, to size the 2027 guide. Deluxe: the price of its asset sale.",
+   "Ford: the regulator's recall record. Newell: whether the company itself says anything new.",
+   "Cogent: no filing after its Nov 30 FDA date; Exelixis's date is Thursday Dec 3.",
+   "The Medicare agency's memo (case 8e8af3fc). Against the analysts: readout Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "CACI",
+    "tried": "+6.9%: only an announcement of an investor day in February (s16); no filing"
+   },
+   {
+    "t": "CERT",
+    "tried": "+7.5% with IQVIA +4.7% and other contract researchers +3% to +5% (c1): a group move, no cause read"
+   },
+   {
+    "t": "SLNH",
+    "tried": "+22.5%: no filing, no story (m:SLNH)"
+   },
+   {
+    "t": "QURE",
+    "tried": "+13.4%: no filing, no story (m:QURE)"
+   },
+   {
+    "t": "LCTX",
+    "tried": "+14.4%: no filing, no story"
+   },
+   {
+    "t": "WEST",
+    "tried": "+12.1%: no filing, no story (m:WEST)"
+   },
+   {
+    "t": "MSA",
+    "tried": "+5.4%: no filing, no story (m:MSA)"
+   },
+   {
+    "t": "HGV",
+    "tried": "-5.6%: no filing, no story (m:HGV)"
+   },
+   {
+    "t": "DNTH",
+    "tried": "-7.9%: no filing, no story (m:DNTH)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-02T17:41:44Z",
+ "sourced": {
+  "ARE": "the company's own filing or release",
+  "Chips slip with Nvidia; Astera falls on three reports at once": "press only",
+  "DCI": "the company's own filing or release",
+  "DLX": "the company's own filing or release",
+  "F": "press only",
+  "INN": "the company's own filing or release",
+  "M": "the company's own filing or release",
+  "MDB": "the company's own filing or release",
+  "NWL": "press only",
+  "PLTK": "the company's own filing or release",
+  "SIGA": "the company's own filing or release",
+  "VC": "press only"
+ }
+}
