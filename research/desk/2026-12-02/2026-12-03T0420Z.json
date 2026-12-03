@@ -1,0 +1,303 @@
+{
+ "asof": "2026-12-02",
+ "at": "2026-12-03T04:20:21Z",
+ "calls": [],
+ "case_sha": "febf4060ec8e2cff",
+ "check": "2026-12-03T0420Z",
+ "claims_noted": 2,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: AI, CRM (AI~CRM by p:AI~CRM)"
+  },
+  "d:gold": {
+   "text": "gold +1.8% since the close (its usual day: 1.8%)"
+  },
+  "f:AEO:1": {
+   "text": "AEO results report (8-K 2.02) at 2026-12-02T21:11Z: AEO Inc. Reports Third Quarter Fiscal 2026 Results -- Exhibit 99.1 AEO Inc. Reports Third Quarter Fiscal 2026 Results \u2022 Comparable sales up 5% with revenue increasing to $1.43 billion \u2022 Aerie and OFFLINE total revenue grew 22% \u2013 including 18% comparable sales growth \u2022 Based on the strong start to the holiday season, fourth quarter outlook updated to high single digit comp growth and operating income guidance of $195 to $200 million PITTSBURGH--",
+   "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526485200/aeo-ex99_1.htm"
+  },
+  "f:AI:1": {
+   "text": "AI results report (8-K 2.02) at 2026-12-02T21:11Z: C3 AI Announces Fiscal Second Quarter 2027 Results -- C3 AI Announces Fiscal Second Quarter 2027 Results Revenue of $53.2 million, within guidance C3 Code transformation complete REDWOOD CITY, Calif. \u2014 December 2, 2026 \u2014 C3.ai, Inc. (\u201cC3 AI,\u201d \u201cC3,\u201d or the \u201cCompany\u201d) (NYSE: AI), the Enterprise AI software company, today announced financial results for its fiscal second quarter ended October 31, 2026. \u201cIn the second quarter, we delivered revenue w",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+  },
+  "f:BLBD:1": {
+   "text": "BLBD results report (8-K 2.02) at 2026-12-02T21:15Z: BLUE BIRD REPORTS RECORD FISCAL 2026 -- BLUE BIRD REPORTS RECORD FISCAL 2026 FOURTH QUARTER & FULL YEAR RESULTS Net Sales of $1,806M and GAAP Net Income of $294M Adj. EBITDA of $252M with 14.0% Margin and 11,724 Buses Sold MACON, Ga. (December 2, 2026) \u2013 Blue Bird Corporation (\u201cBlue Bird\u201d) (Nasdaq: BLBD), the leader in electric and low-emission school buses, announced today its fiscal 2026 fourth quarter financial results. Highlights (in milli",
+   "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm"
+  },
+  "f:CRM:1": {
+   "text": "CRM results report (8-K 2.02) at 2026-12-02T21:06Z: Salesforce Delivers Record Third Quarter Fiscal 2027 Results -- Exhibit 99.1 Salesforce Delivers Record Third Quarter Fiscal 2027 Results Subscription & support revenue growth accelerates Y/Y, excluding Informatica; Raises midpoint of FY27 revenue guidance by $75M, $175M in CC SAN FRANCISCO, Calif. - December 2, 2026 - Salesforce (NYSE: CRM), the world's #1 AI CRM, today announced results for its third quarter fiscal 2027 ended October 31, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+  },
+  "f:JCAP:1": {
+   "text": "JCAP share-sale filing (424B7) at 2026-12-02T21:08Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement is not an offer to sell nor does it seek an offer to buy these securities in any state or jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(7)\u200b Registration No. 333-297235\u200b Subject to completion, dated December 2, 2026 PRELIMINARY PROSPECTU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926133770/tm2631062-1_424b7.htm"
+  },
+  "f:NTSK:1": {
+   "text": "NTSK results report (8-K 2.02) at 2026-12-02T21:10Z: Netskope Announces Strong Third Quarter Fiscal 2027 Financial -- Exhibit 99.1 Netskope Announces Strong Third Quarter Fiscal 2027 Financial Results \u2022 Annual Recurring Revenue increased 27% year-over-year to $960 million \u2022 Q3 revenue increased 27% year-over-year to $233 million \u2022 Results exceeded guidance across every guided metric SANTA CLARA, Calif. \u2013 December 2, 2026 \u2013 Netskope, Inc. (NASDAQ: NTSK) a leader in modern security and networking ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm"
+  },
+  "g:CRM": {
+   "text": "CRM promised: for the quarter it has just reported it had promised revenue of $11.42 billion to $11.50 billion (on 2026-08-26); its record over its last 8 quarterly promises: kept 100%, beat 38%; its habit (+0.2% against the midpoint over its last 4 deliveries on file) put the delivery near $11.49 billion; its new promise for the next quarter is $12.14 billion to $12.29 billion, which asks for +9% over the year-ago quarter after +11% in its last quarter on file; its promise for the year is $46.2"
+  },
+  "g:NTSK": {
+   "text": "NTSK promised: for the quarter it has just reported it had promised revenue of $227.0 million to $229.0 million (on 2026-09-02); its new promise for the next quarter is $244.0 million to $246.0 million, which asks for +25% over the year-ago quarter after +27% in its last quarter on file; its promise for the year is $899.0 million to $901.0 million (raised +1.1% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the rel"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.3%, Nasdaq 100 (QQQ) -0.4%, Russell 2000 (IWM) -0.3%, S&P 500 futures +0.1%, VIX +0.0% (after the close)"
+  },
+  "m:AEO": {
+   "text": "AEO (AMERICAN EAGLE OUTFITTERS INC; Retail-Family Clothing Stores) -10.5% since the close (after the close), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:AI": {
+   "text": "AI (C3.ai, Inc.; Services-Prepackaged Software) -18.3% since the close (after the close), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:BLBD": {
+   "text": "BLBD (Blue Bird Corp; Truck & Bus Bodies) -18.0% since the close (after the close), OUTSIDE its 9-in-10 range (-5%..+5%)"
+  },
+  "m:CRM": {
+   "text": "CRM (Salesforce, Inc.; Services-Prepackaged Software) -10.7% since the close (after the close), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:JCAP": {
+   "text": "JCAP (Jefferson Capital, Inc. / DE; Short-Term Business Credit Institutions) -5.4% since the close (after the close), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:NTSK": {
+   "text": "NTSK (Netskope Inc; Services-Prepackaged Software) +11.9% since the close (after the close), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:WMB": {
+   "text": "WMB (WILLIAMS COMPANIES, INC.; Natural Gas Transmission) +4.3% since the close (after the close), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "n:AI": {
+   "text": "AI accounts: market value $1.7 bn; cash and equivalents $136.4 m (2026-07-31; investments not counted); revenue $232.4 m over the four quarters to 2026-07-31; net income $-446.4 m over the four quarters to 2026-07-31; that cash alone covers about 1.2 quarters of such losses"
+  },
+  "n:BLBD": {
+   "text": "BLBD accounts: market value $2.0 bn; cash and equivalents $166.7 m (2026-10-03; investments not counted); long-term debt $85.1 m (2026-10-03); revenue $1.8 bn over the four quarters to 2026-10-03; net income $294.5 m over the four quarters to 2026-10-03"
+  },
+  "n:CRM": {
+   "text": "CRM accounts: market value $157.9 bn; cash and equivalents $8.3 bn (2026-07-31; investments not counted); long-term debt $39.3 bn (2026-07-31); revenue $43.9 bn over the four quarters to 2026-07-31; net income $9.7 bn over the four quarters to 2026-07-31"
+  },
+  "p:AI~CRM": {
+   "text": "AI and CRM: market-adjusted daily returns correlated 0.48 over the last 250 sessions; CRM -10.7% since the close"
+  },
+  "p:CRM~NOW": {
+   "text": "CRM and NOW: market-adjusted daily returns correlated 0.80 over the last 250 sessions; NOW -2.2% since the close"
+  },
+  "p:CRM~WDAY": {
+   "text": "CRM and WDAY: market-adjusted daily returns correlated 0.78 over the last 250 sessions; WDAY -2.6% since the close"
+  },
+  "s1": {
+   "text": "2026-12-03T00:14Z www.marketbeat.com: Blue Bird Q4 Earnings Call Highlights -- Blue Bird (NASDAQ:BLBD) reported record fiscal 2026 revenue and adjusted earnings, but forecast a sharp decline in adjusted EBITDA for fiscal 2027 as it plans $80 million in strategic investments and confronts tariffs, higher costs and delays in electric school bus funding. The school bus manufactu",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-blue-bird-q4-earnings-call-highlights-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-02T23:42Z stocktwits.com: CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It \u2018Absolutely Won\u2019t Fly\u2019 -- The company guided to about 9% growth in current remaining performance obligation for Q4, below the ~11% analysts expected.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crm-stock-drops-after-hours-on-soft-q4-guidance-analyst-says-it-absolutely-won-t-fly/cN5TzJVR9qc?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-02T22:32Z finance.yahoo.com: Another Same-Store Sales Miss Is Dragging American Eagle\u2019s Stock Lower -- Same-store sales at its namesake brand were weaker than expected for the second consecutive quarter.",
+   "url": "https://finance.yahoo.com/m/396bc5cb-ffe3-3e63-8156-91b6c2ad0a33/another-same-store-sales-miss.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-02T22:29Z finance.yahoo.com: Jefferson Capital stock drops after J.C. Flowers plans share sale -- Investing.com -- Jefferson Capital Inc (NASDAQ:JCAP) stock fell 5.5% in after-hours trading Wednesday after an affiliate of J.C. Flowers & Co. announced plans to sell 6 million shares of the company's common stock in an underwritten secondary offering.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferson-capital-stock-drops-j-222905510.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-02T21:01Z finance.yahoo.com: Jefferson Capital Announces Launch of Secondary Public Offering and Concurrent Share Repurchase -- MINNEAPOLIS, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Jefferson Capital, Inc. (Nasdaq: JCAP) (\u201cJefferson Capital\u201d), a leading analytically driven purchaser and manager of charged-off, insolvency and active consumer accounts, today announced that an affiliate of J.C. Flowers & Co. (the \u201cselling stockholder\u201d) intends to offer for sale in an underwritten secondary offerin",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferson-capital-announces-launch-secondary-210100208.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-03T03:15Z finance.yahoo.com: What Could Williams Companies (WMB) 2.5 Gigawatt Texas Power Project Change? -- Williams Companies (NYSE:WMB) unveiled Project Argo, a 2.5-gigawatt power generation project in Texas backed by a 20-year contract. The long-term agreement is with a leading hyperscaler that plans to use Project Argo to support its growing data center power needs. Management framed Project Argo as a major expansion of Williams' power business, involving large-scale infrastructure ",
+   "url": "https://finance.yahoo.com/energy/articles/could-williams-companies-wmb-2-031534832.html?.tsrc=rss"
+  },
+  "s23": {
+   "text": "2026-12-02T21:01Z finance.yahoo.com: Williams Expands Power Platform with 2.5-Gigawatt Project -- TULSA, Okla., December 02, 2026--Williams Expands Power Platform with 2.5-Gigawatt Project",
+   "url": "https://finance.yahoo.com/energy/articles/williams-expands-power-platform-2-210100757.html?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-03T03:53Z finance.yahoo.com: Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing -- Stocks were mixed but ended off lows. Salesforce led earnings movers late. Nvidia CEO Huang faces a Senate panel Thursday.",
+   "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-02T21:32Z finance.yahoo.com: Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage) -- The Dow Jones keeps rising on the stock market today, but the Nasdaq is down on tech earnings and lawmakers ripping Nvidia CEO Jensen Huang.",
+   "url": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jumps.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-02T22:41Z www.fool.com: Blue Bird Calls 2027 an Investment Year, Stock Drops 16%: Rapid Earnings Reaction -- The school bus maker's record quarter rests on a recent acquisition, and its core business faces an expensive year ahead.",
+   "url": "https://www.fool.com/investing/2026/12/02/blue-bird-calls-2027-an-investment-year-stock-drops-16-rapid-earnings-reaction/?.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "Wednesday ended flat on top and quiet underneath: by the scan's closing prices SPY was -0.03% at $738.86, still above its 200-day average ($734.17); 54% of the scan's 2,444 stocks rose and the median gained 0.2%. Nvidia closed -3.0% after lawmakers' criticism (reported, s25), with Astera Labs -8.3%, Skyworks -8.4% and Western Digital -4.2%. The morning's results moves mostly shrank by the close: GitLab +12.9% (it was +26.7% before the open), Sprinklr -4.1% (-17.8%), Credo -3.4% (-10.7%), Signet -2.0% (-10.5%), Okta +2.0% (-5.1%); MongoDB (-19.4%), Macy's (-15.4%) and NetApp (-6.8%) held or deepened. The health insurers that fell on Tuesday rose (UnitedHealth +2.5%, Elevance +2.0%, Alignment +3.3%). After the close the market is a little lower (k: SPY -0.3%, QQQ -0.4%), Salesforce leading the earnings movers down; Nvidia's chief executive faces a Senate panel on Thursday, as reported (s24). Gold is +1.8% since the close (d:gold).",
+  "backdrop_evidence": [
+   "k",
+   "s24",
+   "s25",
+   "d:gold"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-03T0420Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-01T21:35:00Z",
+    "quote": "150000 32887500.00 174782075 12/01/2026",
+    "says": "A notice of proposed sale (Form 144) for a director of Astera Labs: 150,000 shares worth $32,887,500, dated December 1, 2026; two more notices the same evening bring it to 353,000 shares, about $77.4 million, of 174.8 million shares outstanding",
+    "ticker": "ALAB",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1736297/000195004726011722/xsl144X01/primary_doc.xml"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-02T22:16:00Z",
+    "quote": "50000 350739.57 426000000 12/02/2026",
+    "says": "A notice of proposed sale (Form 144) for an officer of Newell Brands: 50,000 shares worth $350,739.57, dated December 2, 2026, of 426 million shares outstanding",
+    "ticker": "NWL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/814453/000195917326008532/xsl144X01/primary_doc.xml"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "A record behind it and a lower year ahead: the stock is priced on the year ahead. About $360 million of a $2.0 billion market value (n:BLBD).",
+    "cause": "Blue Bird reported a record year (net sales of $1,806 million, adjusted EBITDA of $252 million) and said fiscal 2027 will be an investment year, with one-time spending and new emissions costs, tariffs and timing against it (f:BLBD:1, read). Press: it forecast a sharp decline in adjusted EBITDA for 2027 (s1). It is -18.0% after hours, outside its 9-in-10 range (m:BLBD).",
+    "evidence": [
+     "f:BLBD:1",
+     "m:BLBD",
+     "n:BLBD",
+     "s1",
+     "s3"
+    ],
+    "kind": "verified",
+    "t": "BLBD"
+   },
+   {
+    "beneath": "Inferred: the raise rests on Aerie; the larger brand is shrinking, in the week Macy's fell 15% on thinner profit and retailers were sold despite good holiday data.",
+    "cause": "American Eagle's comparable sales rose 5% and it raised its fourth-quarter outlook, but the namesake brand's comparable sales fell 1% while Aerie's rose 18% (f:AEO:1, read; case 5307cb71). Press: a second straight miss at the namesake brand is dragging the stock (s14). It is -10.5% after hours (m:AEO).",
+    "evidence": [
+     "f:AEO:1",
+     "m:AEO",
+     "s14"
+    ],
+    "kind": "verified",
+    "t": "AEO"
+   },
+   {
+    "beneath": "More shares for sale from a large holder; the company itself raises nothing.",
+    "cause": "A holder of Jefferson Capital is selling shares in a public offering (a resale prospectus, f:JCAP:1), with the company buying some back at the same time (s17; the seller is an affiliate of J.C. Flowers, s16); -5.4% (m:JCAP). It had risen 7.5% before Tuesday's open with no news.",
+    "evidence": [
+     "f:JCAP:1",
+     "s16",
+     "s17",
+     "m:JCAP"
+    ],
+    "kind": "verified",
+    "t": "JCAP"
+   },
+   {
+    "beneath": "Inferred, connecting the week: the third power-for-data-centers item in Texas in three days, after Hut 8's lease (verified) and the reported SpaceX order for Bloom fuel cells (still press only, no filing by either company). The release was not read at its source, so who the power is for is not verified here.",
+    "cause": "Williams announced a 2.5-gigawatt power generation project in Texas (s23, its release as carried by Yahoo; s22); +4.3% (m:WMB). No filing had reached the SEC by the check.",
+    "evidence": [
+     "s22",
+     "s23",
+     "m:WMB"
+    ],
+    "kind": "reported",
+    "t": "WMB"
+   },
+   {
+    "beneath": "In proportion it is small: 0.2% of the 174.8 million shares outstanding. So the sale itself cannot account for an 8% fall in a company worth about $38 billion; the other two reports (a rival's margin outlook, verified; Marvell's remarks on the technology, not read) carry more, and how much each carries cannot be told apart.",
+    "cause": "Follow-up to the midday note: the reported plan of Astera Labs' chairman to sell stock is on record. Three notices of proposed sale were filed for a director on the evening of December 1: 353,000 shares, about $77.4 million (the Form 144s, read and quoted; case bbd0ed6d). Astera closed -8.3% on Wednesday (the scan's prices).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1736297/000195004726011722/xsl144X01/primary_doc.xml"
+    ],
+    "kind": "verified",
+    "t": "ALAB"
+   },
+   {
+    "beneath": "Small (0.01% of the shares) and common after a jump; it is noted because the jump rested on an opinion, with nothing new from the company itself.",
+    "cause": "Follow-up: on the day Newell Brands rose 17.7% at the close on an analyst's upgrade, an officer filed a notice to sell 50,000 shares, about $351,000 (the Form 144, read and quoted; case 49dddb30).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/814453/000195917326008532/xsl144X01/primary_doc.xml"
+    ],
+    "kind": "verified",
+    "t": "NWL"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "A caution from this morning: first reactions were larger than what the session kept (GitLab kept half of its jump; Okta's fall became a gain), so tonight's sizes are first reactions too. In proportion, Salesforce's fall is about $17 billion of a $157.9 billion market value (n:CRM) on a guide one to three points slower; C3.ai lost $446 million over its last four quarters on $232 million of revenue (n:AI), so a withdrawn guide leaves little to hold on to.",
+    "cause": "Each from the company's own filing (detective case 5307cb71 for Salesforce). Salesforce: revenue $11.6 billion, +13%, and a guide for next quarter of $12.14-12.29 billion, +8% to 10% (f:CRM:1), which its own promise record reads as +9% after +11% (g:CRM); -10.7% after hours (m:CRM). C3.ai: revenue $53.2 million, within its guidance, and it withdrew its guidance for the full year because of a change of business model (f:AI:1); -18.3%, outside its 9-in-10 range (m:AI). Netskope: revenue +27% to $233 million, above guidance on every guided measure, a guide of $244-246 million and a raised year (f:NTSK:1, g:NTSK); +11.9% (m:NTSK). Snowflake, read in its filing too, guides product revenue growth of 40% to 41% after 45%; it is not outside its range.",
+    "evidence": [
+     "f:CRM:1",
+     "f:AI:1",
+     "f:NTSK:1",
+     "g:CRM",
+     "g:NTSK",
+     "m:CRM",
+     "m:AI",
+     "m:NTSK",
+     "n:CRM",
+     "n:AI",
+     "c1",
+     "s10",
+     "p:AI~CRM"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: the same split as the last two nights. The one that raises and keeps its pace rises; the one that guides slower growth, or takes its guide away, falls. Press: Salesforce's guide for contracted revenue growth, about 9%, was below the roughly 11% analysts looked for (s10, an analyst's figure, not the company's).",
+    "members": [
+     "CRM",
+     "AI",
+     "NTSK"
+    ],
+    "name": "Software reports, third night: the growth guide again",
+    "read_through": [
+     {
+      "evidence": [
+       "p:CRM~NOW"
+      ],
+      "t": "NOW",
+      "why": "moved with Salesforce for a year (0.80), -2.2% after hours"
+     },
+     {
+      "evidence": [
+       "p:CRM~WDAY"
+      ],
+      "t": "WDAY",
+      "why": "moved with Salesforce (0.78), -2.6% after hours"
+     }
+    ],
+    "watch": "How much of Salesforce's fall is left by Thursday's close, given how Wednesday's first reactions shrank."
+   }
+  ],
+  "threads": [
+   "Salesforce, C3.ai, Blue Bird and American Eagle at Thursday's open and close: how much of the first reaction is kept.",
+   "Nvidia's chief executive before a Senate panel on Thursday.",
+   "Exelixis's FDA decision date is Thursday Dec 3; Cogent has still filed nothing after its Nov 30 date; Vanda's is Dec 12.",
+   "Bloom and SpaceX: no filing after three sessions (press only); Williams's Texas project at its source.",
+   "The Medicare agency's memo (case 8e8af3fc): the insurers bounced on Wednesday before any record of it was found.",
+   "MongoDB closed -19.4%: any company comment on its customer count.",
+   "Thursday before the open: Kroger, Dollar General, Hormel, PVH, SAIC report (cards recorded).",
+   "Against the analysts: readout Friday Dec 4 (Salesforce, Sprinklr, Signet, Rubrik and Credo have now reported)."
+  ],
+  "unexplained": [
+   {
+    "t": "HWBK",
+    "tried": "-14.7% after hours, outside its 9-in-10 range: no filing, no story, its bank partners flat (m:HWBK); a $285 million bank, so it may rest on a few after-hours trades"
+   },
+   {
+    "t": "MOS",
+    "tried": "-5.8% after hours: no filing, no story; Bunge, which moved with it, -4.0% (m:MOS)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-03T04:22:27Z",
+ "sourced": {
+  "AEO": "the company's own filing or release",
+  "ALAB": "the company's own filing or release",
+  "BLBD": "the company's own filing or release",
+  "JCAP": "the company's own filing or release",
+  "NWL": "the company's own filing or release",
+  "Software reports, third night: the growth guide again": "the company's own filing or release",
+  "WMB": "press only"
+ }
+}
