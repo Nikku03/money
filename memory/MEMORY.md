@@ -325,6 +325,22 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   filed; TCEQ search refuses programs; Bloom's 10-K: factory 1 GW a year, 2 GW by end 2026); Vaxcyte first-hand
   (7 of 11 smaller serotypes); Rubrik first-hand, and the press misquoted its EPS guide tenfold ($0.07-0.09); the
   RSA rumour has no source. clinicaltrials.gov's search and API refuse programs (robots.txt).
+- **Corrected on Dec 3:** the RSA rumour had a real event behind it. A lab (Anthropic) disclosed on Nov 30 weaknesses
+  in two lattice-based post-quantum standards (not RSA; only on quantum computers, key sizes larger than in use),
+  and on Dec 2 three U.S. agencies (ONCD, NSA, CISA) and eight technology companies urged a faster move to new
+  encryption. On Dec 1 the agencies' pages were searched and the lab's own site was not. **Lesson: when a rumour
+  names a kind of source (a lab, a company), search that source's own pages, not only the regulators'.** Case
+  3a33a750: the agencies' statement on record (cisa.gov), the companies' statement first-hand (anthropic.com), the
+  finding itself press only (red.anthropic.com gives the reader only its index). The agencies say no immediate and
+  widespread threat. Market on Dec 3 before the open: bitcoin -12%, crypto stocks -8% to -17%, security stocks
+  +7% to +10%, VIX +18.6%.
+- Cases of Dec 2-3: MongoDB's Atlas customers (+1,300 against 2,500-2,900 before), SIGA's Canada contract ($27M
+  firm of $47M), Astera's director Form 144s (353,000 shares, 0.2%), Newell's officer Form 144, Salesforce / Snowflake
+  / Five Below / American Eagle, Macy's / Alexandria / Deluxe / Playtika: all first-hand. Ford's recall and the
+  Medicare star-ratings memo: press only (nhtsa.gov refuses programs; the reader cannot open the CMS weekly zips).
+- Seen three days running (Dec 1-3): first reactions before the open were larger than what the close kept (GitLab
+  +26.7% to +12.9%, Okta -5.1% to +2.0%); MongoDB, Macy's and Blue Bird went the other way. Not tested: do not
+  present "the first move fades" as a rule.
 
 ## FDA decision dates and U1a PASS (2026-11-30; `docs/FDADATES.md`, `brain/fdadates.py`, `brain/research/fdatest.py`)
 

@@ -273,3 +273,16 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   reports' data files) and the desk's `verified` kind; ran six cases on the day's claims. Found: Hut 8's lease and
   its buyout of its own affiliate's sites are one story (the same 200 MW); the Bloom-SpaceX order rests on press
   alone; the press misquoted Rubrik's guide.
+
+## 2026-12-02 and 12-03: the detective at every check
+
+- Six checks (after the close of Dec 1 to before the open of Dec 3), each with causes marked verified / reported /
+  inferred and cases opened: software guides (GitLab up; MongoDB, Sprinklr, Okta, Salesforce, C3.ai down), AI hardware
+  margins (Credo, NetApp), retailers that raised and fell (Macy's, American Eagle, Victoria's Secret), SIGA's contract,
+  Astera's Form 144s. Dec 2's morning reading ("the guide decides") overstated: most pre-market moves shrank by the
+  close; said so in the midday and after-close notes.
+- Dec 3 before the open: a market-wide fall with fear flagged. Cause on record: the agencies' joint statement on
+  cryptography (case 3a33a750). It showed that the Dec 1 "no lab, no paper" rating of the RSA rumour had missed a
+  real Nov 30 disclosure; case 98121219 and MEMORY.md carry the correction and the lesson. DexCom -9% to -12% with
+  nothing found: left unexplained.
+
