@@ -1,0 +1,631 @@
+{
+ "asof": "2026-12-02",
+ "at": "2026-12-03T17:35:52Z",
+ "calls": [],
+ "case_sha": "ad995c4f9ee4c60c",
+ "check": "2026-12-03T1735Z",
+ "claims_noted": 2,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: FFIV, NTSK, NET, ZS, PANW, FTNT, CRWD, QLYS, OKTA, CSCO, CVLT, SAIL, TENB (CRWD~FFIV by s18; CRWD~FTNT by s18; FFIV~FTNT by s18; FFIV~NET by s19; CRWD~NTSK by s29; CRWD~PANW by s29; CRWD~ZS by s29; NTSK~PANW by s29; NTSK~ZS by s29; PANW~ZS by s29; FTNT~NET by s32; FTNT~PANW by s32; NET~PANW by s32; CRWD~ZS by s36; CRWD~FTNT by s37; CRWD~PANW by s37; CRWD~ZS by s37; FTNT~PANW by s37; FTNT~ZS by s37; PANW~ZS by s37; FTNT~PANW by s38; FTNT~ZS by s38; PANW~ZS by s38; CRWD~FTNT "
+  },
+  "c2": {
+   "text": "movers tied together: AI, BAH, SAIC (AI~SAIC by s12; BAH~SAIC by p:BAH~SAIC)"
+  },
+  "c3": {
+   "text": "movers tied together: IBM, IONQ (IBM~IONQ by s71; IBM~IONQ by s74)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -9.4% since the close (its usual day: 2.7%)"
+  },
+  "d:gold": {
+   "text": "gold +2.4% since the close (its usual day: 1.8%)"
+  },
+  "e:AI": {
+   "text": "AI expected: before the report: into the report it kept close to the market: -0.2 of its usual months against the market over 21 sessions (+1.3 over 5, +0.3 over 63); 32% below its 52-week high; its usual report move 9.8%, last 0.1%; at its last eight reports it rose 38% of the time, mean -0.60 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean -0.90%; their kinds: surprise down 44, surpri"
+  },
+  "e:BBW": {
+   "text": "BBW expected: before the report: into the report it kept close to the market: -0.5 of its usual months against the market over 21 sessions (-1.0 over 5, -0.3 over 63); 61% below its 52-week high; its usual report move 6.5%, last 24.6%; at its last eight reports it rose 38% of the time, mean -0.15 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 40% rose on the report session (all reports 51%), mean -1.51%; their kinds: surprise down 42, surp"
+  },
+  "e:HRL": {
+   "text": "HRL expected: before the report: into the report it kept close to the market: +0.5 of its usual months against the market over 21 sessions (-1.8 over 5, +0.3 over 63); 14% below its 52-week high; its usual report move 5.4%, last 8.0%; at its last eight reports it rose 50% of the time, mean -0.32 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 57% rose on the report session (all reports 51%), mean +0.09%; their kinds: surprise up 47, surpris"
+  },
+  "e:NTSK": {
+   "text": "NTSK expected: before the report: into the report it ran up: +1.6 of its usual months against the market over 21 sessions (+0.9 over 5, +3.3 over 63); 1% below its 52-week high; its usual report move 15.5%, last 1.9%; at its last eight reports it rose 0% of the time, mean -0.81 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean +2.75%; their kinds: confirmed 30, no reaction 26, priced in 1"
+  },
+  "e:SAIC": {
+   "text": "SAIC expected: before the report: into the report it kept close to the market: -0.0 of its usual months against the market over 21 sessions (+0.2 over 5, +1.3 over 63); 2% below its 52-week high; its usual report move 10.0%, last 0.5%; at its last eight reports it rose 50% of the time, mean -0.06 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 47% rose on the report session (all reports 51%), mean -0.61%; their kinds: surprise down 40, surp"
+  },
+  "f:AI:1": {
+   "text": "AI results report (8-K 2.02) at 2026-12-02T21:11Z: C3 AI Announces Fiscal Second Quarter 2027 Results -- C3 AI Announces Fiscal Second Quarter 2027 Results Revenue of $53.2 million, within guidance C3 Code transformation complete REDWOOD CITY, Calif. \u2014 December 2, 2026 \u2014 C3.ai, Inc. (\u201cC3 AI,\u201d \u201cC3,\u201d or the \u201cCompany\u201d) (NYSE: AI), the Enterprise AI software company, today announced financial results for its fiscal second quarter ended October 31, 2026. \u201cIn the second quarter, we delivered revenue w",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+  },
+  "f:BBW:1": {
+   "text": "BBW results report (8-K 2.02) at 2026-12-03T11:55Z: BUILD-A-BEAR WORKSHOP REPORTS FISCAL THIRD QUARTER 2026 RESULTS -- Exhibit 99.1 BUILD-A-BEAR WORKSHOP REPORTS FISCAL THIRD QUARTER 2026 RESULTS ST. LOUIS, MO (December 3, 2026) \u2013 Build-A-Bear Workshop, Inc. (NYSE: BBW) today announced results for the third quarter of fiscal year 2026 ended October 31, 2026. \u25cf Third-quarter total revenues were $112.5 million, compared to $122.7 million \u25cf Third-quarter pre-tax income was $4.6 million, compared to",
+   "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm"
+  },
+  "f:BLBD:1": {
+   "text": "BLBD results report (8-K 2.02) at 2026-12-02T21:15Z: BLUE BIRD REPORTS RECORD FISCAL 2026 -- BLUE BIRD REPORTS RECORD FISCAL 2026 FOURTH QUARTER & FULL YEAR RESULTS Net Sales of $1,806M and GAAP Net Income of $294M Adj. EBITDA of $252M with 14.0% Margin and 11,724 Buses Sold MACON, Ga. (December 2, 2026) \u2013 Blue Bird Corporation (\u201cBlue Bird\u201d) (Nasdaq: BLBD), the leader in electric and low-emission school buses, announced today its fiscal 2026 fourth quarter financial results. Highlights (in milli",
+   "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm"
+  },
+  "f:HRL:1": {
+   "text": "HRL results report (8-K 2.02) at 2026-12-03T23:59Z: HORMEL FOODS REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS -- HORMEL FOODS REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS Company Delivers Growth and Strong Cash Flow in Fiscal 2026; Expects to Build on Progress in Fiscal 2027 AUSTIN, Minn. (Dec. 3, 2026) \u2013 Hormel Foods Corporation (NYSE: HRL), a Fortune 500 global branded food company, today reported fourth quarter and full-year fiscal 2026 results. All comparisons are to ",
+   "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm"
+  },
+  "f:JCAP:1": {
+   "text": "JCAP share-sale filing (424B7) at 2026-12-02T21:08Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement is not an offer to sell nor does it seek an offer to buy these securities in any state or jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(7)\u200b Registration No. 333-297235\u200b Subject to completion, dated December 2, 2026 PRELIMINARY PROSPECTU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926133770/tm2631062-1_424b7.htm"
+  },
+  "f:NTSK:1": {
+   "text": "NTSK results report (8-K 2.02) at 2026-12-02T21:10Z: Netskope Announces Strong Third Quarter Fiscal 2027 Financial -- Exhibit 99.1 Netskope Announces Strong Third Quarter Fiscal 2027 Financial Results \u2022 Annual Recurring Revenue increased 27% year-over-year to $960 million \u2022 Q3 revenue increased 27% year-over-year to $233 million \u2022 Results exceeded guidance across every guided metric SANTA CLARA, Calif. \u2013 December 2, 2026 \u2013 Netskope, Inc. (NASDAQ: NTSK) a leader in modern security and networking ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm"
+  },
+  "f:SAIC:1": {
+   "text": "SAIC results report (8-K 2.02) at 2026-12-03T11:55Z: SAIC Announces Third Quarter of Fiscal Year 2027 Results -- Exhibit 99.1 SAIC Announces Third Quarter of Fiscal Year 2027 Results \u2022Revenues of $1.93 billion, approximately 3.5% growth; 3.0% organic growth(1) \u2022Net income of $97 million; Adjusted EBITDA(1) of $203 million or 10.5% of revenues \u2022Diluted earnings per share of $2.27; Adjusted diluted earnings per share(1) of $3.07 \u2022Cash flows provided by operating activities of $169 million; Free ca",
+   "url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm"
+  },
+  "f:VSXY:1": {
+   "text": "VSXY results report (8-K 2.02) at 2026-12-03T12:31Z: Victoria\u2019s Secret & Co. Reports Third Quarter 2026 Results -- Exhibit 99.1 Victoria\u2019s Secret & Co. Reports Third Quarter 2026 Results \u2022Net Sales Increased 11% to $1.637 Billion, Exceeding Guidance \u2022Operating Income Increased to $12 Million; Adjusted Operating Income of $18 Million Near High-End of Guidance \u2022VS&Co Raises Full Year 2026 Net Sales Guidance Reynoldsburg, Ohio (December 3, 2026)\u2014Victoria\u2019s Secret & Co. (\u201cVS&Co\u201d or the \u201cCompany\u201d) (N",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+  },
+  "g:3559": {
+   "text": "Special Industry Machinery, NEC: the median of its 8 checked stocks moved +3.7%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +4.8%"
+  },
+  "g:3825": {
+   "text": "Instruments For Meas & Testing of  Electricity & Elec Signals: the median of its 8 checked stocks moved +4.8%"
+  },
+  "g:NTSK": {
+   "text": "NTSK promised: for the quarter it has just reported it had promised revenue of $227.0 million to $229.0 million (on 2026-09-02); its new promise for the next quarter is $244.0 million to $246.0 million, which asks for +25% over the year-ago quarter after +27% in its last quarter on file; its promise for the year is $899.0 million to $901.0 million (raised +1.1% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the rel"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.1%, Nasdaq 100 (QQQ) +1.0%, Russell 2000 (IWM) -0.1%, S&P 500 futures +0.1%, VIX +1.3% (in session)"
+  },
+  "m:AI": {
+   "text": "AI (C3.ai, Inc.; Services-Prepackaged Software) -29.0% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:BAH": {
+   "text": "BAH (Booz Allen Hamilton Holding Corp; Services-Management Consulting Services) +12.0% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:BBW": {
+   "text": "BBW (BUILD-A-BEAR WORKSHOP INC; Retail-Hobby, Toy & Game Shops) -35.7% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:BIIB": {
+   "text": "BIIB (BIOGEN INC.; Biological Products, (No Diagnostic Substances)) +15.0% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:BLBD": {
+   "text": "BLBD (Blue Bird Corp; Truck & Bus Bodies) -23.9% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+5%)"
+  },
+  "m:CVLT": {
+   "text": "CVLT (COMMVAULT SYSTEMS INC; Services-Prepackaged Software) +9.3% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:DXCM": {
+   "text": "DXCM (DEXCOM INC; Surgical & Medical Instruments & Apparatus) -13.9% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:FFIV": {
+   "text": "FFIV (F5, INC.; Computer Communications Equipment) +19.1% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:HRL": {
+   "text": "HRL (HORMEL FOODS CORP /DE/; Meat Packing Plants) -13.3% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:IBM": {
+   "text": "IBM (INTERNATIONAL BUSINESS MACHINES CORP; Computer & office Equipment) +7.8% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:IONQ": {
+   "text": "IONQ (IonQ, Inc.; Services-Computer Integrated Systems Design) +18.8% since the close (in session), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:JCAP": {
+   "text": "JCAP (Jefferson Capital, Inc. / DE; Short-Term Business Credit Institutions) -7.4% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:LSCC": {
+   "text": "LSCC (LATTICE SEMICONDUCTOR CORP; Semiconductors & Related Devices) +18.2% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:MSTR": {
+   "text": "MSTR (Strategy Inc; Finance Services) -13.6% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:NET": {
+   "text": "NET (Cloudflare, Inc.; Services-Prepackaged Software) +17.0% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:NTSK": {
+   "text": "NTSK (Netskope Inc; Services-Prepackaged Software) +28.8% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:PANW": {
+   "text": "PANW (Palo Alto Networks Inc; Computer Peripheral Equipment, NEC) +16.9% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:SAIC": {
+   "text": "SAIC (Science Applications International Corp; Services-Computer Integrated Systems Design) +14.8% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:SAIL": {
+   "text": "SAIL (SailPoint, Inc.; Services-Prepackaged Software) +14.8% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "m:VSXY": {
+   "text": "VSXY (Victoria's Secret & Co.; Retail-Women's Clothing Stores) -23.5% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "n:AI": {
+   "text": "AI accounts: market value $1.7 bn; cash and equivalents $136.4 m (2026-07-31; investments not counted); revenue $232.4 m over the four quarters to 2026-07-31; net income $-446.4 m over the four quarters to 2026-07-31; that cash alone covers about 1.2 quarters of such losses"
+  },
+  "n:BBW": {
+   "text": "BBW accounts: market value $334.2 m; cash and equivalents $14.0 m (2026-08-01; investments not counted); revenue $517.8 m over the four quarters to 2026-08-01; net income $51.6 m over the four quarters to 2026-08-01"
+  },
+  "n:BIIB": {
+   "text": "BIIB accounts: market value $38.4 bn; long-term debt $7.3 bn (2026-09-30); revenue $10.3 bn over the four quarters to 2026-09-30; net income $347.5 m over the four quarters to 2026-09-30"
+  },
+  "n:DXCM": {
+   "text": "DXCM accounts: market value $32.6 bn; cash and equivalents $961.4 m (2026-09-30; investments not counted); revenue $5.1 bn over the four quarters to 2026-09-30; net income $991.0 m over the four quarters to 2026-09-30"
+  },
+  "n:HRL": {
+   "text": "HRL accounts: market value $12.2 bn; cash and equivalents $839.6 m (2026-07-26; investments not counted); long-term debt $2.3 bn (2026-07-26); net income $342.7 m over the four quarters to 2026-07-26"
+  },
+  "n:NET": {
+   "text": "NET accounts: market value $117.8 bn; cash and equivalents $2.0 bn (2026-09-30; investments not counted); revenue $2.7 bn over the four quarters to 2026-09-30; net income $-239.1 m over the four quarters to 2026-09-30; that cash alone covers about 33.0 quarters of such losses"
+  },
+  "n:NTSK": {
+   "text": "NTSK accounts: market value $11.7 bn; cash and equivalents $252.1 m (2026-10-31; investments not counted); revenue $851.8 m over the four quarters to 2026-10-31; net income $-435.9 m over the four quarters to 2026-10-31; that cash alone covers about 2.3 quarters of such losses"
+  },
+  "n:ZS": {
+   "text": "ZS accounts: market value $43.2 bn; cash and equivalents $1.2 bn (2026-10-31; investments not counted); revenue $3.5 bn over the four quarters to 2026-10-31; net income $-79.0 m over the four quarters to 2026-10-31; that cash alone covers about 60.5 quarters of such losses"
+  },
+  "p:BAH~SAIC": {
+   "text": "BAH and SAIC: market-adjusted daily returns correlated 0.70 over the last 250 sessions; SAIC +14.8% since the close"
+  },
+  "p:BIIB~AMGN": {
+   "text": "BIIB and AMGN: market-adjusted daily returns correlated 0.52 over the last 250 sessions; AMGN -1.4% since the close"
+  },
+  "p:BIIB~VRTX": {
+   "text": "BIIB and VRTX: market-adjusted daily returns correlated 0.49 over the last 250 sessions; VRTX -2.0% since the close"
+  },
+  "p:DXCM~ABT": {
+   "text": "DXCM and ABT: market-adjusted daily returns correlated 0.39 over the last 250 sessions; ABT -3.7% since the close"
+  },
+  "p:DXCM~PODD": {
+   "text": "DXCM and PODD: market-adjusted daily returns correlated 0.51 over the last 250 sessions; PODD -2.2% since the close"
+  },
+  "p:HRL~CAG": {
+   "text": "HRL and CAG: market-adjusted daily returns correlated 0.52 over the last 250 sessions; CAG -2.1% since the close"
+  },
+  "p:HRL~CPB": {
+   "text": "HRL and CPB: market-adjusted daily returns correlated 0.50 over the last 250 sessions; CPB -2.1% since the close"
+  },
+  "p:HRL~GIS": {
+   "text": "HRL and GIS: market-adjusted daily returns correlated 0.54 over the last 250 sessions; GIS -2.4% since the close"
+  },
+  "p:IONQ~RGTI": {
+   "text": "IONQ and RGTI: market-adjusted daily returns correlated 0.87 over the last 250 sessions; RGTI +15.7% since the close"
+  },
+  "p:MSTR~COIN": {
+   "text": "MSTR and COIN: market-adjusted daily returns correlated 0.77 over the last 250 sessions; COIN -7.6% since the close"
+  },
+  "p:SAIC~CACI": {
+   "text": "SAIC and CACI: market-adjusted daily returns correlated 0.59 over the last 250 sessions; CACI +2.7% since the close"
+  },
+  "p:SAIC~LDOS": {
+   "text": "SAIC and LDOS: market-adjusted daily returns correlated 0.58 over the last 250 sessions; LDOS +6.6% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR -13.6% (its rate implies -12.6%), SBET -5.9% (its rate implies -11.9%), BMNR -3.5% (its rate implies -12.1%), COIN -7.6% (its rate implies -10.3%), ASST -13.7% (its rate implies -15.0%), FWDI -3.0% (its rate implies -11.6%)"
+  },
+  "s11": {
+   "text": "2026-12-02T23:12Z www.marketbeat.com: What C3.ai (AI) Said on Its Q2 Earnings Call -- C3.ai (NYSE:AI) withdrew its full fiscal 2027 guidance as it shifts to a new business model centered on C3 Code, an enterprise AI application builder. Executives said the transition makes near-term revenue difficult to predict because the company lacks sufficient historical data on how quickly custo",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-what-c3ai-ai-said-on-its-q2-earnings-call-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-03T15:53Z www.tikr.com: DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage -- Key TakeawaysDexCom shares fell 15% after Medicare\u2019s contractors proposed narrower-than-expected glucose monitor coverage for Type 2 patients who don\u2019t take insulin. Baird downgraded DexCom to Neutral, saying the proposal could shrink that market by 30%-40%.",
+   "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage?ref=yahoofinance&tlnk=yf-261203-gc2gh5vx&.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-03T15:50Z finance.yahoo.com: Abbott, Dexcom Collapse. Medicare Recommends Glucose Coverage \u2014 For Some. -- Dexcom and Abbott stocks collapsed Thursday after Medicare proposed covering CGMs for some type 2 diabetes patients \u2014 but not all.",
+   "url": "https://finance.yahoo.com/m/7d38b8a7-88dc-3422-9ad6-396ad893b6ff/abbott%2C-dexcom-collapse..html?.tsrc=rss"
+  },
+  "s21": {
+   "text": "2026-12-03T16:34Z finance.yahoo.com: Victoria's Secret Shares Slump as Profit Forecasts Miss Market Estimates -- Victoria's Secret (VSXY) shares slumped Thursday after the company's full-year and fourth-quarter ea",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/victoria-apos-secret-shares-slump-163452639.html?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-03T17:08Z finance.yahoo.com: One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 16%? -- Biogen stock surged early Thursday despite mixed test results for its experimental lupus treatment, litifilimab.",
+   "url": "https://finance.yahoo.com/m/ca66c1d1-7451-3391-a085-63231241351f/one-of-biogen%27s-lupus-studies.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-03T15:57Z www.biopharmadive.com: Biogen\u2019s closely watched lupus drug delivers mixed results in late-stage trials -- The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market.",
+   "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/?.tsrc=rss"
+  },
+  "s26": {
+   "text": "2026-12-03T15:18Z www.tikr.com: Biogen Soars 15% on Skin Lupus Win Despite Systemic Misses: Investigator Sees Potential to \u201cTransform the Treatment\u201d -- Key TakeawaysBiogen shares jumped 15% after its lupus drug litifilimab met every goal of a Phase 3 skin lupus trial but missed two systemic lupus trials. At least 300,000 people in the US have skin lupus and no targeted treatment.",
+   "url": "https://www.tikr.com/blog/biogen-soars-15-on-skin-lupus-win-despite-systemic-misses-investigator-sees-potential-to-transform-the-treatment?ref=yahoofinance&tlnk=yf-261203-rhr29vr4&.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-03T15:03Z investorshub.advfn.com: Biogen Shares Reverse Losses After Mixed Phase 3 Results for Experimental Lupus Treatment -- Biogen (NASDAQ:BIIB) shares recovered from an initial 5% decline to trade 2% higher on Thursday after the biotechnology company reported mixed Phase 3 clinical trial results for its investigational lupus treatment, litifilimab. The drug met its primary and all key secondary endpoints in a study evaluating cutaneous lupus erythematosus (CLE), while two separate tr",
+   "url": "https://investorshub.advfn.com/market-news/article/41219/biogen-shares-reverse-losses-after-mixed-phase-3-results-for-experimental-lupus-treatment?.tsrc=rss"
+  },
+  "s29": {
+   "text": "2026-12-03T15:01Z www.tikr.com: Netskope Soars 30% on Beat-and-Raise Quarter: CEO Says It\u2019s \u201cRight at the Epicenter\u201d -- Key TakeawaysNetskope shares jumped 30% after fiscal third-quarter revenue rose 27% to $233. 3 million and its full-year guide rose.",
+   "url": "https://www.tikr.com/blog/netskope-soars-30-on-beat-and-raise-quarter-ceo-says-its-right-at-the-epicenter?ref=yahoofinance&tlnk=yf-261203-g6cjw9mw&.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-03T16:55Z stocktwits.com: Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen \u2013 Says NET, FTNT Have Strong Product Fit -- TD Cowen analyst Shaul Eyal said the government's joint statement is a call to accelerate cryptographic modernization, not a declaration that encryption has been broken.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/encryption-migration-points-to-multi-year-security-upgrade-cycle-says-td-cowen-says-net-ftnt-have-strong-product-fit/cN55vjuR9Ag?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-03T16:11Z finance.yahoo.com: CrowdStrike Stocks Jump 11.18% on Encryption Warning With $43.9 Billion Zscaler Deal Pending -- The NSA's post-quantum push lands while CrowdStrike is mid-way through an all-share takeover priced in its own shares.",
+   "url": "https://finance.yahoo.com/news/crowdstrike-stocks-jump-11-18-161129032.html?.tsrc=rss"
+  },
+  "s42": {
+   "text": "2026-12-03T15:13Z www.tikr.com: Hormel Sinks 14% on Profit Outlook Far Below Forecasts: CEO Says It\u2019s \u201cThe Right Time to Invest\u201d -- Key TakeawaysHormel Foods fell 14% after guiding fiscal 2027 adjusted EPS of $1. 32 to $1.",
+   "url": "https://www.tikr.com/blog/hormel-sinks-14-on-profit-outlook-far-below-forecasts-ceo-says-its-the-right-time-to-invest?ref=yahoofinance&tlnk=yf-261203-wc23ffhj&.tsrc=rss"
+  },
+  "s62": {
+   "text": "2026-12-03T05:48Z finance.yahoo.com: Jefferson Capital Announces Pricing of Secondary Public Offering and Concurrent Share Repurchase -- MINNEAPOLIS, Dec. 03, 2026 (GLOBE NEWSWIRE) -- Jefferson Capital, Inc. (Nasdaq: JCAP) (\u201cJefferson Capital\u201d), a leading analytically driven purchaser and manager of charged-off, insolvency and active consumer accounts, today announced the pricing of the underwritten public offering of 6,000,000 shares of common stock by an affiliate of J.C. Flowers & Co. (the \u201cs",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferson-capital-announces-pricing-secondary-054800599.html?.tsrc=rss"
+  },
+  "s71": {
+   "text": "2026-12-03T15:54Z 247wallst.com: IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December? -- An NSA warning sent quantum stocks surging while the broader market slipped, and IBM caught the wave. A pending Fed decision and a December 10 event could decide whether the rally has real staying power.",
+   "url": "https://247wallst.com/investing/2026/12/03/ibm-jumps-7-on-encryption-jitters-can-ibm-stock-break-above-300-in-december/?.tsrc=rss"
+  },
+  "s75": {
+   "text": "2026-12-03T14:50Z 247wallst.com: IonQ and D-Wave Jump 9% as Encryption Risk Fears Grip Crypto Market; Rigetti Rallies 8% -- Bitcoin is sliding while quantum stocks surge, all because traders fear machines that could one day break the code protecting digital assets. IonQ's rally rests on speculation, and its widening losses raise a harder question about how long the fear can carry it.",
+   "url": "https://247wallst.com/investing/2026/12/03/ionq-and-d-wave-jump-9-as-encryption-risk-fears-grip-crypto-market-rigetti-rallies-8/?.tsrc=rss"
+  },
+  "s82": {
+   "text": "2026-12-03T17:14Z finance.yahoo.com: Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage) -- Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
+   "url": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow%2C.html?.tsrc=rss"
+  },
+  "s83": {
+   "text": "2026-12-03T16:26Z www.tikr.com: Okta Soars 15% as Big Tech Urges Post-Quantum Switch: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d -- Key TakeawaysOkta shares jumped 15% today after eight US tech companies, Cloudflare among them, urged a fast switch to post-quantum encryption. Okta\u2019s $5.",
+   "url": "https://www.tikr.com/blog/okta-soars-15-as-big-tech-urges-post-quantum-switch-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-4v5wqg3f&.tsrc=rss"
+  },
+  "s84": {
+   "text": "2026-12-03T16:16Z www.tikr.com: SailPoint Soars 13% as Cybersecurity Stocks Rally on Post-Quantum Push: Cloudflare CEO Says \u201cIt Is Urgent\u201d -- Key TakeawaysSailPoint rose 13% today as cybersecurity and quantum stocks rallied after the NSA urged a faster move to post-quantum encryption. SailPoint had no news of its own, and its link to the push is its AI-agent security business.",
+   "url": "https://www.tikr.com/blog/sailpoint-soars-13-as-cybersecurity-stocks-rally-on-post-quantum-push-cloudflare-ceo-says-it-is-urgent?ref=yahoofinance&tlnk=yf-261203-fg8gf5h9&.tsrc=rss"
+  },
+  "s87": {
+   "text": "2026-12-03T15:46Z www.tikr.com: Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push -- Key TakeawaysBooz Allen shares jumped 12% after SAIC raised its fiscal 2027 guidance and the NSA urged a faster move to post-quantum encryption. SAIC\u2019s raise suggests federal IT budgets are holding up better than feared, and Leidos and CACI rose with it.",
+   "url": "https://www.tikr.com/blog/booz-allen-soars-12-as-saic-raises-guidance-and-nsa-urges-post-quantum-encryption-push?ref=yahoofinance&tlnk=yf-261203-7x6xrvj4&.tsrc=rss"
+  },
+  "s88": {
+   "text": "2026-12-03T15:32Z finance.yahoo.com: Palo Alto, CrowdStrike, Strategy, Quantinuum, Nvidia, Salesforce, Tesla, and More Stocks That Explain Today\u2019s Market -- Cybersecurity stocks soar on an encryption technology warning. Investors focus is also on Nvidia CEO Jensen Huang\u2019s congressional testimony.",
+   "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/palo-alto%2C-crowdstrike%2C.html?.tsrc=rss"
+  },
+  "s89": {
+   "text": "2026-12-03T15:13Z www.tikr.com: IonQ Soars 13% as Encryption Warning Lifts Quantum Stocks: Cloudflare CEO Says \u201cNo Longer a Drill\u201d -- Key TakeawaysIonQ rose 13% after U. S.",
+   "url": "https://www.tikr.com/blog/ionq-soars-13-as-encryption-warning-lifts-quantum-stocks-cloudflare-ceo-says-no-longer-a-drill?ref=yahoofinance&tlnk=yf-261203-hhrcj3xj&.tsrc=rss"
+  },
+  "x:LSCC": {
+   "text": "LSCC: the market carried +0.2% (beta 3.22); its industry (Semiconductors & Related Devices, 58 stocks) moved +4.6%; left over after the market and its drivers +18.1%"
+  },
+  "x:MSTR": {
+   "text": "MSTR: the market carried +0.1% (beta 1.12); bitcoin carried -12.6% (+1.34% per 1%, t 17.7); its industry (Finance Services, 33 stocks) moved -1.5%; left over after the market and its drivers -1.1%"
+  }
+ },
+ "note": {
+  "backdrop": "By midday the morning's fear is gone: SPY +0.1%, the Nasdaq 100 +1.0%, the Russell 2000 -0.1%, VIX +1.3% (k), against -1.0%, -0.9%, -0.7% and +18.6% before the open. Chips did it: the median of 59 chip stocks is +4.8% (g:3674), chip-equipment makers +3.7% (g:3559), test instruments +4.8% (g:3825). Reported, press only: investors took the Senate testimony of Nvidia's chief executive as steady (he said China is now under 10% of Nvidia's revenue), and South Korea's chip exports for November were strong; Nvidia itself is -0.4% while AMD is +6.9% and Micron +7.1% (price feed). Neither the hearing nor the export data was read at its source. Bitcoin's fall eased to -9.4% (d:bitcoin); gold is +2.4% (d:gold). Of 2,444 stocks, 28 are outside their 9-in-10 range and 80 outside their 2-in-3 range. What changed since this morning's note: the security stocks doubled their gains; the crypto stocks other than Strategy recovered part of their falls; C3.ai, Build-A-Bear and Victoria's Secret fell further; DexCom's fall now has a reported cause; and Core & Main's +13.0% before the open became -3.7% (price feed), so this morning's inference that its deal was being taken at its word did not survive the open. Cintas eased to -2.9% and American Eagle to -1.5% (price feed). Kroger is +2.0%, Dollar General -0.3%, PVH +1.4%.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3559",
+   "g:3825",
+   "d:bitcoin",
+   "d:gold",
+   "s82",
+   "s88",
+   "https://api.finexus.net/api/news/earnings/132499/html",
+   "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=1d&interval=5m"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-03T1735Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-03T04:59:00Z",
+    "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography",
+    "says": "A joint statement of the Office of the National Cyber Director, the NSA and CISA, dated December 2, 2026 (time of day not stated): American AI companies have disclosed discoveries that affect the security of some cryptography in use; the agencies assess no immediate and widespread threat to it and urge a quick upgrade",
+    "tier": "reported",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T15:35:00Z",
+    "says": "Press: the NSA told operators of U.S. national security systems to speed up their move to post-quantum encryption right away; Cloudflare +13% at the time, with Fortinet, CrowdStrike and Zscaler rallying",
+    "ticker": "NET",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-soars-13-nsa-urges-153536092.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T16:14:00Z",
+    "says": "Press: the chip fund SMH rose as investors reacted to the Senate testimony of Nvidia's chief executive, who said China is now under 10% of Nvidia's revenue, and to strong export data from South Korea",
+    "tier": "reported",
+    "url": "https://api.finexus.net/api/news/earnings/132499/html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T17:39:00Z",
+    "says": "Price feed between 17:14Z and 17:39Z, against Wednesday's close: the chip fund SMH +3.4%, Nvidia -0.4%, AMD +6.9%, Micron +7.1%, Intel +4.7%, Lam Research +6.7%; Core & Main -3.7%, Cintas -2.9%, UniFirst -6.4%, American Eagle -1.5%, Abbott -3.5%, Kroger +2.0%, Dollar General -0.3%, PVH +1.4%, Exelixis +0.6% (one request each, the same feed)",
+    "tier": "reported",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SMH?range=1d&interval=5m"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-01T20:13:00Z",
+    "quote": "1100 91223.00 372950922 12/01/2026",
+    "says": "A notice of proposed sale (Form 144) for a director of DexCom: 1,100 shares worth $91,223, of 373 million shares outstanding, dated December 1, 2026, under a trading plan adopted on August 24, 2026",
+    "ticker": "DXCM",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1093557/000195917326008450/xsl144X01/primary_doc.xml"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The draft itself was not found: two searches and the Medicare coverage database turned up only the 2022 version, so what it says is press only (a lead). In proportion: about $4.5 billion off a $32.6 billion company (n:DXCM) over a market it has yet to sell into; the press notes management had called this coverage upside to its outlook, not part of it (s13). Abbott, which sells the rival sensor, is -3.7% and Insulet -2.2% (p:DXCM~ABT, p:DXCM~PODD). This morning's 'routine insider forms' are now read: a director's notice for 1,100 shares, about $91,000, under a plan adopted in August (the Form 144, quoted): nothing to do with the fall.",
+    "cause": "DexCom is -13.9%, outside its 9-in-10 range (m:DXCM); this morning it was unexplained. Reported, press only (case e36308ce): Medicare's regional contractors put out a draft that would cover glucose monitors for Type 2 patients not on insulin only if they miss their blood-sugar goals after at least three months on other drugs, narrower than investors expected; an analyst cut the stock to neutral and said the draft could shrink that market by 30% to 40% (s13, read; an opinion; s14).",
+    "evidence": [
+     "s13",
+     "s14",
+     "m:DXCM",
+     "n:DXCM",
+     "p:DXCM~ABT",
+     "p:DXCM~PODD",
+     "https://www.sec.gov/Archives/edgar/data/1093557/000195917326008450/xsl144X01/primary_doc.xml"
+    ],
+    "kind": "reported",
+    "t": "DXCM"
+   },
+   {
+    "beneath": "About $5.8 billion added to a $38.4 billion company (n:BIIB) on a mixed result. Reported: the stock first fell about 5% and then reversed (s27), and the skin form has no targeted treatment today (s26). The large drug makers it moved with for a year are down 1% to 2% (p:BIIB~AMGN, p:BIIB~VRTX), so the move is its own.",
+    "cause": "Biogen is +15.0%, outside its 9-in-10 range (m:BIIB). Reported, press only (case aeb27c6c): its lupus drug met every goal of a Phase 3 trial in skin lupus and missed in two trials in the more common systemic form (s26, read; s24, s25). No filing at the SEC by the check; the company's own release was not read.",
+    "evidence": [
+     "s24",
+     "s25",
+     "s26",
+     "s27",
+     "m:BIIB",
+     "n:BIIB",
+     "p:BIIB~AMGN",
+     "p:BIIB~VRTX"
+    ],
+    "kind": "reported",
+    "t": "BIIB"
+   },
+   {
+    "beneath": "About $490 million of a $1.7 billion company (n:AI), three times its usual report move of 9.8% (e:AI). It lost $446 million over its last four quarters on $232 million of revenue, and its cash alone covers about 1.2 quarters of such losses (n:AI; its investments are not counted in that line), so without a guide there is little to anchor it. Here the first reaction grew through the morning.",
+    "cause": "C3.ai is -29.0%, outside its 9-in-10 range (m:AI), from -19.2% before the open: it withdrew its guidance for the year as it changes its business model (f:AI:1).",
+    "evidence": [
+     "f:AI:1",
+     "m:AI",
+     "n:AI",
+     "e:AI",
+     "s11"
+    ],
+    "kind": "verified",
+    "t": "AI"
+   },
+   {
+    "beneath": "About $3.4 billion added to an $11.7 billion company (n:NTSK), nearly twice its usual report move of 15.5% (e:NTSK). How much is its results and how much the encryption bid cannot be told apart: Rubrik, with no news today, is +16.1% (c1).",
+    "cause": "Netskope is +28.8%, outside its 9-in-10 range (m:NTSK), from +12.1% before the open: revenue +27% and a raised year (f:NTSK:1, g:NTSK), on the day security stocks are bid (c1).",
+    "evidence": [
+     "f:NTSK:1",
+     "g:NTSK",
+     "m:NTSK",
+     "n:NTSK",
+     "e:NTSK",
+     "c1",
+     "s29"
+    ],
+    "kind": "verified",
+    "t": "NTSK"
+   },
+   {
+    "beneath": "Unchanged: a large holder sells, the company buys some back and raises nothing.",
+    "cause": "Jefferson Capital is -7.4%, outside its 9-in-10 range (m:JCAP), from -5.3% before the open: the holder's sale of shares, priced overnight (f:JCAP:1; s62, the company's release).",
+    "evidence": [
+     "f:JCAP:1",
+     "s62",
+     "m:JCAP"
+    ],
+    "kind": "verified",
+    "t": "JCAP"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion: Cloudflare's rise adds about $20 billion to a $117.8 billion company whose revenue over the last four quarters was $2.7 billion (n:NET): more than seven years of its current sales, added in a morning, with no order, contract or number from any company. Zscaler (+16.4%, about $7 billion; n:ZS) is being bought by CrowdStrike for shares, as reported (s36), so it largely follows CrowdStrike: inferred. Cisco, Commvault, Qualys, SailPoint and Tenable have no story of their own (m:CVLT, m:SAIL): they move as a group. Lattice Semiconductor still has no story and no filing, and its move left over after its industry's is +18.1% (x:LSCC), so the chip rally does not explain it either: unexplained in substance. The crypto side split: Strategy fell as its tie to bitcoin implies (-13.6% against -12.6%; r:bitcoin, x:MSTR), while Coinbase (-7.6% against -10.3% implied) and BitMine (-3.5% against -12.1%) fell much less. The agencies' sentence that there is no 'immediate and widespread threat' has not changed, and nothing on record says bitcoin is at risk: that part is still press only. This morning I noted that Wednesday's first moves mostly shrank by the close; today the security stocks' first move doubled instead, so that observation is no rule.",
+    "cause": "The record is unchanged from this morning: the agencies' joint statement of December 2 (their own page, read and quoted again; case 3a33a750). What changed is the size. Security stocks are now +13% to +19%: F5 +19.1% (m:FFIV), Cloudflare +17.0% (m:NET), Palo Alto Networks +16.9% (m:PANW), Zscaler +16.4%, CrowdStrike +16.2%, Qualys +16.0%, Okta +15.4%, SailPoint +14.8%, Fortinet +14.5%, Tenable +12.9%; Cisco +9.4% and Commvault +9.3% rose with them (c1). Quantum stocks joined: IonQ +18.8% (m:IONQ) and IBM +7.8% (m:IBM), with Rigetti +15.7% and D-Wave +13.6% (c3). Lattice Semiconductor is +18.2% (m:LSCC). On the other side Strategy is still -13.6%, outside its 9-in-10 range (m:MSTR), with bitcoin -9.4% (d:bitcoin).",
+    "evidence": [
+     "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+     "https://finance.yahoo.com/markets/stocks/articles/cloudflare-soars-13-nsa-urges-153536092.html",
+     "c1",
+     "c3",
+     "d:bitcoin",
+     "r:bitcoin",
+     "m:FFIV",
+     "m:NET",
+     "m:PANW",
+     "m:IONQ",
+     "m:IBM",
+     "m:LSCC",
+     "x:LSCC",
+     "m:MSTR",
+     "x:MSTR",
+     "n:NET",
+     "n:ZS",
+     "m:CVLT",
+     "m:SAIL",
+     "s32",
+     "s36",
+     "s71",
+     "s75",
+     "s83",
+     "s84",
+     "s89"
+    ],
+    "kind": "verified",
+    "mechanism": "Reported: the press ties all of it to the warning (s83, s84, s89, s71, s75). New since this morning, all press or opinion: the NSA separately told operators of national security systems to speed up their move (a press page, read); an analyst called the statement the start of a multi-year upgrade cycle (s32, an opinion); Cloudflare's chief executive is quoted urging companies not to ignore it (s83, s89, headlines). Inferred: an analyst's 'multi-year cycle' gave buyers a story with a size, which the morning lacked.",
+    "members": [
+     "FFIV",
+     "NET",
+     "PANW",
+     "ZS",
+     "CRWD",
+     "QLYS",
+     "OKTA",
+     "SAIL",
+     "FTNT",
+     "TENB",
+     "CSCO",
+     "CVLT",
+     "IONQ",
+     "IBM",
+     "LSCC",
+     "MSTR"
+    ],
+    "name": "The encryption warning by midday: security and quantum stocks doubled, crypto eased",
+    "read_through": [
+     {
+      "evidence": [
+       "c1"
+      ],
+      "t": "RBRK",
+      "why": "moved with Palo Alto Networks for a year, +16.1% with no news of its own today"
+     },
+     {
+      "evidence": [
+       "p:IONQ~RGTI"
+      ],
+      "t": "RGTI",
+      "why": "moved with IonQ for a year (0.87), +15.7%"
+     },
+     {
+      "evidence": [
+       "p:MSTR~COIN",
+       "r:bitcoin"
+      ],
+      "t": "COIN",
+      "why": "moved with Strategy (0.77), -7.6%, less than its tie to bitcoin implies"
+     }
+    ],
+    "watch": "The close; whether any company puts a number on the upgrade work; the lab's own post at its source."
+   },
+   {
+    "beneath": "In proportion: Hormel's fall is about $1.6 billion of $12.2 billion (n:HRL), two and a half times its usual report move of 5.4% (e:HRL), for a guide whose midpoint ($1.37) is 5% under last year's $1.44. Build-A-Bear has lost over a third of its value, about $119 million of $334 million (n:BBW), five and a half times its usual report move of 6.5% (e:BBW). The packaged-food stocks that moved with Hormel for a year are down about 2% (General Mills -2.4%, Conagra -2.1%, Campbell's -2.1%), so a little of it is read as the industry's. In all four the first reaction grew or held through the morning.",
+    "cause": "Each from the company's own filing. Hormel: adjusted earnings of $1.44 a share in fiscal 2026 and a guide of $1.32 to $1.42 for fiscal 2027, with marketing and advertising 'significantly above recent levels' and about $0.09 a share of interest and tax headwinds (f:HRL:1, read and quoted; case 764db284); -13.3%, outside its 9-in-10 range (m:HRL). Blue Bird: a record year and a lower-profit investment year ahead (f:BLBD:1); -23.9% (m:BLBD). Victoria's Secret: sales raised, profit outlook only narrowed (f:VSXY:1); -23.5% (m:VSXY), from -18.5% before the open. Build-A-Bear: sales fell and the year was cut (f:BBW:1); -35.7% (m:BBW), from -25.7%.",
+    "evidence": [
+     "f:HRL:1",
+     "f:BLBD:1",
+     "f:VSXY:1",
+     "f:BBW:1",
+     "m:HRL",
+     "m:BLBD",
+     "m:VSXY",
+     "m:BBW",
+     "n:HRL",
+     "n:BBW",
+     "e:HRL",
+     "e:BBW",
+     "s42",
+     "s21",
+     "p:HRL~GIS",
+     "p:HRL~CAG",
+     "p:HRL~CPB"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: three of the four are spending (Hormel on marketing, Blue Bird on plants and products, Victoria's Secret on freight) and told investors next year's profit pays for it. The market prices the year ahead, so the record behind them did not help. Press: Hormel's profit outlook was far below forecasts (s42); Victoria's Secret's profit forecasts missed estimates (s21, a headline; the page is paywalled and was not read).",
+    "members": [
+     "HRL",
+     "BLBD",
+     "VSXY",
+     "BBW"
+    ],
+    "name": "A good year behind, a thinner one ahead",
+    "read_through": [
+     {
+      "evidence": [
+       "p:HRL~GIS"
+      ],
+      "t": "GIS",
+      "why": "moved with Hormel for a year (0.54), -2.4%"
+     },
+     {
+      "evidence": [
+       "p:HRL~CAG"
+      ],
+      "t": "CAG",
+      "why": "moved with Hormel (0.52), -2.1%"
+     }
+    ],
+    "watch": "Whether these falls hold at the close."
+   },
+   {
+    "beneath": "SAIC's own filing is less one-sided than the move: its bookings equalled its revenue in the quarter (a book-to-bill ratio of 1.0) and over the last twelve months were 0.8 of it, so its backlog of work shrank over the year. Its move is one and a half times its usual report move of 10.0% (e:SAIC).",
+    "cause": "SAIC reported revenue of $1.93 billion, up about 3.5%, and raised its fiscal 2027 guidance for revenue, profit and earnings per share (f:SAIC:1, read and quoted; case 764db284); +14.8%, outside its 9-in-10 range (m:SAIC). Booz Allen, which moved with it for a year (0.70), is +12.0% with no filing and no story of its own (m:BAH, p:BAH~SAIC); Leidos is +6.6% and CACI +2.7%.",
+    "evidence": [
+     "f:SAIC:1",
+     "m:SAIC",
+     "m:BAH",
+     "p:BAH~SAIC",
+     "p:SAIC~LDOS",
+     "p:SAIC~CACI",
+     "e:SAIC",
+     "s87",
+     "c2"
+    ],
+    "kind": "verified",
+    "mechanism": "Reported: SAIC's raise is read as federal technology budgets holding up better than feared, and the NSA's encryption push as work for these contractors (s87, read). Inferred: Booz Allen's move is a read-across from a rival, not news about Booz Allen.",
+    "members": [
+     "SAIC",
+     "BAH"
+    ],
+    "name": "Government technology: SAIC's raise lifts the group",
+    "read_through": [
+     {
+      "evidence": [
+       "p:SAIC~LDOS"
+      ],
+      "t": "LDOS",
+      "why": "moved with SAIC for a year (0.58), +6.6%"
+     },
+     {
+      "evidence": [
+       "p:SAIC~CACI"
+      ],
+      "t": "CACI",
+      "why": "moved with SAIC (0.59), +2.7%"
+     }
+    ],
+    "watch": "Booz Allen's own next report; whether any contract follows the NSA's push."
+   }
+  ],
+  "threads": [
+   "The close: security, quantum and crypto stocks; C3.ai, Build-A-Bear, Victoria's Secret, Hormel.",
+   "DexCom: the Medicare contractors' draft at its source, and its comment period.",
+   "Biogen: its own release and any filing.",
+   "Nvidia's hearing and South Korea's export data at their source; chips at the close.",
+   "Exelixis's FDA decision date is today: nothing filed by 17:14Z. Cogent: nothing after its Nov 30 date. Vanda's is Dec 12.",
+   "Core & Main turned from +13.0% to about -3.7%: the unregistered share sale in its filing (item 3.02), not read.",
+   "Cintas and UniFirst: the regulator's complaint at its source.",
+   "Bloom and SpaceX: still no filing. The Medicare agency's star-ratings memo (case 8e8af3fc).",
+   "Against the analysts: readout Friday Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "CD",
+    "tried": "-27.2%, outside its 9-in-10 range: no filing, no story (m:CD); a $570 million company in the finance-services group beside the crypto stocks, but its move left over after the market is -27.3% (x:CD), far more than theirs"
+   },
+   {
+    "t": "GALT",
+    "tried": "-14.8%: no filing, no story (m:GALT)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-03T17:42:05Z",
+ "sourced": {
+  "A good year behind, a thinner one ahead": "the company's own filing or release",
+  "AI": "the company's own filing or release",
+  "BIIB": "press only",
+  "DXCM": "the company's own filing or release",
+  "Government technology: SAIC's raise lifts the group": "the company's own filing or release",
+  "JCAP": "the company's own filing or release",
+  "NTSK": "the company's own filing or release",
+  "The encryption warning by midday: security and quantum stocks doubled, crypto eased": "an independent record"
+ }
+}
