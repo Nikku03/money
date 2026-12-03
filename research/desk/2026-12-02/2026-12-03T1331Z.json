@@ -1,0 +1,553 @@
+{
+ "asof": "2026-12-02",
+ "at": "2026-12-03T13:31:31Z",
+ "calls": [],
+ "case_sha": "715fb9dc11f44f73",
+ "check": "2026-12-03T1331Z",
+ "claims_noted": 0,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: MSTR, CRCL, GLXY, COIN, ASST, SBET, FWDI, XXI, HOOD, LSCC, PURR (COIN~LSCC by s44; COIN~MSTR by s44; LSCC~MSTR by s44; MSTR~SBET by p:MSTR~SBET; MSTR~XXI by p:MSTR~XXI; CRCL~SBET by p:CRCL~SBET; CRCL~MSTR by p:CRCL~MSTR; CRCL~HOOD by p:CRCL~HOOD; CRCL~FWDI by p:CRCL~FWDI; CRCL~XXI by p:CRCL~XXI; COIN~MSTR by p:COIN~MSTR; COIN~SBET by p:COIN~SBET; COIN~CRCL by p:COIN~CRCL; COIN~HOOD by p:COIN~HOOD; COIN~FWDI by p:COIN~FWDI; COIN~XXI by p:COIN~XXI; ASST~MSTR by p:ASST~MSTR; A"
+  },
+  "c2": {
+   "text": "movers tied together: FFIV, NET, PANW, NTSK, ZS, CRWD, FTNT (FFIV~NET by s25; NET~PANW by s26; CRWD~FTNT by s45; CRWD~PANW by s45; CRWD~ZS by s45; FTNT~PANW by s45; FTNT~ZS by s45; PANW~ZS by s45; CRWD~ZS by s47; CRWD~ZS by s48; CRWD~ZS by s49; FFIV~FTNT by p:FFIV~FTNT; NET~ZS by p:NET~ZS; PANW~ZS by p:PANW~ZS; NTSK~ZS by p:NTSK~ZS; CRWD~PANW by p:CRWD~PANW; CRWD~FTNT by p:CRWD~FTNT; CRWD~ZS by p:CRWD~ZS; FTNT~PANW by p:FTNT~PANW; FTNT~ZS by p:FTNT~ZS)"
+  },
+  "c3": {
+   "text": "movers tied together: AI, CRM (AI~CRM by p:AI~CRM)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -11.9% since the close (its usual day: 2.7%)"
+  },
+  "d:gold": {
+   "text": "gold +2.8% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -2.2% since the close (its usual day: 3.7%)"
+  },
+  "e:BBW": {
+   "text": "BBW expected: before the report: into the report it kept close to the market: -0.5 of its usual months against the market over 21 sessions (-1.0 over 5, -0.3 over 63); 61% below its 52-week high; its usual report move 6.5%, last 24.6%; at its last eight reports it rose 38% of the time, mean -0.15 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 40% rose on the report session (all reports 51%), mean -1.51%; their kinds: surprise down 42, surp"
+  },
+  "e:BLBD": {
+   "text": "BLBD expected: before the report: into the report it kept close to the market: +0.2 of its usual months against the market over 21 sessions (-0.1 over 5, -0.2 over 63); 29% below its 52-week high; its usual report move 7.7%, last 11.9%; at its last eight reports it rose 50% of the time, mean +0.53 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 57% rose on the report session (all reports 51%), mean +0.00%; their kinds: surprise up 45, surpr"
+  },
+  "e:VSXY": {
+   "text": "VSXY expected: before the report: into the report it kept close to the market: -0.0 of its usual months against the market over 21 sessions (+0.1 over 5, +0.7 over 63); 15% below its 52-week high; its usual report move 15.9%, last 11.3%; at its last eight reports it rose 38% of the time, mean -0.03 of its usual move; VIX 18.4, the market -1.8% over the last month. Of the 100 most similar past setups, 48% rose on the report session (all reports 51%), mean +0.91%; their kinds: surprise up 38, surp"
+  },
+  "f:AEO:1": {
+   "text": "AEO results report (8-K 2.02) at 2026-12-02T21:11Z: AEO Inc. Reports Third Quarter Fiscal 2026 Results -- Exhibit 99.1 AEO Inc. Reports Third Quarter Fiscal 2026 Results \u2022 Comparable sales up 5% with revenue increasing to $1.43 billion \u2022 Aerie and OFFLINE total revenue grew 22% \u2013 including 18% comparable sales growth \u2022 Based on the strong start to the holiday season, fourth quarter outlook updated to high single digit comp growth and operating income guidance of $195 to $200 million PITTSBURGH--",
+   "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526485200/aeo-ex99_1.htm"
+  },
+  "f:AI:1": {
+   "text": "AI results report (8-K 2.02) at 2026-12-02T21:11Z: C3 AI Announces Fiscal Second Quarter 2027 Results -- C3 AI Announces Fiscal Second Quarter 2027 Results Revenue of $53.2 million, within guidance C3 Code transformation complete REDWOOD CITY, Calif. \u2014 December 2, 2026 \u2014 C3.ai, Inc. (\u201cC3 AI,\u201d \u201cC3,\u201d or the \u201cCompany\u201d) (NYSE: AI), the Enterprise AI software company, today announced financial results for its fiscal second quarter ended October 31, 2026. \u201cIn the second quarter, we delivered revenue w",
+   "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+  },
+  "f:BBW:1": {
+   "text": "BBW results report (8-K 2.02) at 2026-12-03T11:55Z: BUILD-A-BEAR WORKSHOP REPORTS FISCAL THIRD QUARTER 2026 RESULTS -- Exhibit 99.1 BUILD-A-BEAR WORKSHOP REPORTS FISCAL THIRD QUARTER 2026 RESULTS ST. LOUIS, MO (December 3, 2026) \u2013 Build-A-Bear Workshop, Inc. (NYSE: BBW) today announced results for the third quarter of fiscal year 2026 ended October 31, 2026. \u25cf Third-quarter total revenues were $112.5 million, compared to $122.7 million \u25cf Third-quarter pre-tax income was $4.6 million, compared to",
+   "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm"
+  },
+  "f:BLBD:1": {
+   "text": "BLBD results report (8-K 2.02) at 2026-12-02T21:15Z: BLUE BIRD REPORTS RECORD FISCAL 2026 -- BLUE BIRD REPORTS RECORD FISCAL 2026 FOURTH QUARTER & FULL YEAR RESULTS Net Sales of $1,806M and GAAP Net Income of $294M Adj. EBITDA of $252M with 14.0% Margin and 11,724 Buses Sold MACON, Ga. (December 2, 2026) \u2013 Blue Bird Corporation (\u201cBlue Bird\u201d) (Nasdaq: BLBD), the leader in electric and low-emission school buses, announced today its fiscal 2026 fourth quarter financial results. Highlights (in milli",
+   "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm"
+  },
+  "f:CNM:1": {
+   "text": "CNM 8-K 1.01, 3.02, 7.01 at 2026-12-03T12:41Z: FOR IMMEDIATE RELEASE -- Exhibit 99.1 News Release FOR IMMEDIATE RELEASE Core & Main to Acquire Harrington Process Solutions, Expanding its Total Addressable Market by 50% and Enhancing its Water Infrastructure and Specialty Flow Control Capabilities Strategic acquisition advances Core & Main\u2019s leading municipal water capabilities, adds recurring maintenance, repair and operations (\u201cMRO\u201d) revenue and expands addressable market by $20 billion Enhance",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856525/000119312526485974/d93295dex991.htm"
+  },
+  "f:CRM:1": {
+   "text": "CRM results report (8-K 2.02) at 2026-12-02T21:06Z: Salesforce Delivers Record Third Quarter Fiscal 2027 Results -- Exhibit 99.1 Salesforce Delivers Record Third Quarter Fiscal 2027 Results Subscription & support revenue growth accelerates Y/Y, excluding Informatica; Raises midpoint of FY27 revenue guidance by $75M, $175M in CC SAN FRANCISCO, Calif. - December 2, 2026 - Salesforce (NYSE: CRM), the world's #1 AI CRM, today announced results for its third quarter fiscal 2027 ended October 31, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+  },
+  "f:CRM:2": {
+   "text": "CRM share-sale filing (S-3ASR) at 2026-12-03T23:59Z: As filed with the Securities and Exchange Commission on December 3, 2026 -- As filed with the Securities and Exchange Commission on December 3, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form S-3 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 Salesforce, Inc. (Exact name of registrant as specified in its charter) Delaware 94-3320693 (State or other jurisdiction of incorporation o",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000162828026076867/salesforce-sx3asr.htm"
+  },
+  "f:JCAP:1": {
+   "text": "JCAP share-sale filing (424B7) at 2026-12-02T21:08Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement is not an offer to sell nor does it seek an offer to buy these securities in any state or jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(7)\u200b Registration No. 333-297235\u200b Subject to completion, dated December 2, 2026 PRELIMINARY PROSPECTU",
+   "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926133770/tm2631062-1_424b7.htm"
+  },
+  "f:NTSK:1": {
+   "text": "NTSK results report (8-K 2.02) at 2026-12-02T21:10Z: Netskope Announces Strong Third Quarter Fiscal 2027 Financial -- Exhibit 99.1 Netskope Announces Strong Third Quarter Fiscal 2027 Financial Results \u2022 Annual Recurring Revenue increased 27% year-over-year to $960 million \u2022 Q3 revenue increased 27% year-over-year to $233 million \u2022 Results exceeded guidance across every guided metric SANTA CLARA, Calif. \u2013 December 2, 2026 \u2013 Netskope, Inc. (NASDAQ: NTSK) a leader in modern security and networking ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm"
+  },
+  "f:VSXY:1": {
+   "text": "VSXY results report (8-K 2.02) at 2026-12-03T12:31Z: Victoria\u2019s Secret & Co. Reports Third Quarter 2026 Results -- Exhibit 99.1 Victoria\u2019s Secret & Co. Reports Third Quarter 2026 Results \u2022Net Sales Increased 11% to $1.637 Billion, Exceeding Guidance \u2022Operating Income Increased to $12 Million; Adjusted Operating Income of $18 Million Near High-End of Guidance \u2022VS&Co Raises Full Year 2026 Net Sales Guidance Reynoldsburg, Ohio (December 3, 2026)\u2014Victoria\u2019s Secret & Co. (\u201cVS&Co\u201d or the \u201cCompany\u201d) (N",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+  },
+  "g:1040": {
+   "text": "Gold and Silver Ores: the median of its 10 checked stocks moved +4.1%"
+  },
+  "g:6199": {
+   "text": "Finance Services: the median of its 34 checked stocks moved -3.6%"
+  },
+  "g:CRM": {
+   "text": "CRM promised: for the quarter it has just reported it had promised revenue of $11.42 billion to $11.50 billion (on 2026-08-26); its record over its last 8 quarterly promises: kept 100%, beat 38%; its habit (+0.2% against the midpoint over its last 4 deliveries on file) put the delivery near $11.49 billion; its new promise for the next quarter is $12.14 billion to $12.29 billion, which asks for +9% over the year-ago quarter after +11% in its last quarter on file; its promise for the year is $46.2"
+  },
+  "g:NTSK": {
+   "text": "NTSK promised: for the quarter it has just reported it had promised revenue of $227.0 million to $229.0 million (on 2026-09-02); its new promise for the next quarter is $244.0 million to $246.0 million, which asks for +25% over the year-ago quarter after +27% in its last quarter on file; its promise for the year is $899.0 million to $901.0 million (raised +1.1% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the rel"
+  },
+  "g:VSXY": {
+   "text": "VSXY promised: for the quarter it has just reported it had promised revenue of $1.57 billion to $1.60 billion (on 2026-09-03); its record over its last 8 quarterly promises: kept 100%, beat 75%; its habit (+3.7% against the midpoint over its last 4 deliveries on file) put the delivery near $1.64 billion. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five session"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -1.0%, Nasdaq 100 (QQQ) -0.9%, Russell 2000 (IWM) -0.7%, S&P 500 futures -1.2%, VIX +18.6% (before the open)"
+  },
+  "m:AEO": {
+   "text": "AEO (AMERICAN EAGLE OUTFITTERS INC; Retail-Family Clothing Stores) -7.9% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:AI": {
+   "text": "AI (C3.ai, Inc.; Services-Prepackaged Software) -19.2% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:BBW": {
+   "text": "BBW (BUILD-A-BEAR WORKSHOP INC; Retail-Hobby, Toy & Game Shops) -25.7% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:BLBD": {
+   "text": "BLBD (Blue Bird Corp; Truck & Bus Bodies) -24.5% since the close (before the open), OUTSIDE its 9-in-10 range (-5%..+5%)"
+  },
+  "m:CNM": {
+   "text": "CNM (Core & Main, Inc.; Wholesale-Durable Goods, NEC) +13.0% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:COIN": {
+   "text": "COIN (Coinbase Global, Inc.; Finance Services) -12.3% since the close (before the open), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:CRM": {
+   "text": "CRM (Salesforce, Inc.; Services-Prepackaged Software) -8.2% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:CRWD": {
+   "text": "CRWD (CrowdStrike Holdings, Inc.; Services-Prepackaged Software) +8.8% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:CTAS": {
+   "text": "CTAS (CINTAS CORP; Men's & Boys' Furnishgs, Work Clothg, & Allied Garments) -5.7% since the close (before the open), OUTSIDE its 9-in-10 range (-3%..+3%)"
+  },
+  "m:JCAP": {
+   "text": "JCAP (Jefferson Capital, Inc. / DE; Short-Term Business Credit Institutions) -5.3% since the close (before the open), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:LSCC": {
+   "text": "LSCC (LATTICE SEMICONDUCTOR CORP; Semiconductors & Related Devices) +9.2% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:MSTR": {
+   "text": "MSTR (Strategy Inc; Finance Services) -17.2% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:NET": {
+   "text": "NET (Cloudflare, Inc.; Services-Prepackaged Software) +9.6% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:NTSK": {
+   "text": "NTSK (Netskope Inc; Services-Prepackaged Software) +12.1% since the close (before the open), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:PANW": {
+   "text": "PANW (Palo Alto Networks Inc; Computer Peripheral Equipment, NEC) +9.5% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:VSXY": {
+   "text": "VSXY (Victoria's Secret & Co.; Retail-Women's Clothing Stores) -18.5% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "n:BBW": {
+   "text": "BBW accounts: market value $334.2 m; cash and equivalents $14.0 m (2026-08-01; investments not counted); revenue $517.8 m over the four quarters to 2026-08-01; net income $51.6 m over the four quarters to 2026-08-01"
+  },
+  "n:BLBD": {
+   "text": "BLBD accounts: market value $2.0 bn; cash and equivalents $166.7 m (2026-10-03; investments not counted); long-term debt $85.1 m (2026-10-03); revenue $1.8 bn over the four quarters to 2026-10-03; net income $294.5 m over the four quarters to 2026-10-03"
+  },
+  "n:CNM": {
+   "text": "CNM accounts: market value $8.3 bn; cash and equivalents $312.0 m (2026-08-02; investments not counted); long-term debt $2.4 bn (2026-08-02); revenue $7.7 bn over the four quarters to 2026-08-02; net income $459.0 m over the four quarters to 2026-08-02"
+  },
+  "n:CTAS": {
+   "text": "CTAS accounts: market value $90.4 bn; cash and equivalents $243.6 m (2026-08-31; investments not counted); long-term debt $1.4 bn (2026-08-31); revenue $11.6 bn over the four quarters to 2026-08-31; net income $2.1 bn over the four quarters to 2026-08-31"
+  },
+  "n:VSXY": {
+   "text": "VSXY accounts: market value $8.1 bn; cash and equivalents $522.0 m (2026-08-01; investments not counted); long-term debt $971.0 m (2026-08-01); revenue $6.9 bn over the four quarters to 2026-08-01; net income $378.0 m over the four quarters to 2026-08-01"
+  },
+  "p:CRM~NOW": {
+   "text": "CRM and NOW: market-adjusted daily returns correlated 0.80 over the last 250 sessions; NOW -2.8% since the close"
+  },
+  "p:CRM~WDAY": {
+   "text": "CRM and WDAY: market-adjusted daily returns correlated 0.78 over the last 250 sessions; WDAY -3.4% since the close"
+  },
+  "p:GLXY~HUT": {
+   "text": "GLXY and HUT: market-adjusted daily returns correlated 0.61 over the last 250 sessions; HUT -4.6% since the close"
+  },
+  "p:GLXY~MARA": {
+   "text": "GLXY and MARA: market-adjusted daily returns correlated 0.63 over the last 250 sessions; MARA -9.7% since the close"
+  },
+  "p:MSTR~BMNR": {
+   "text": "MSTR and BMNR: market-adjusted daily returns correlated 0.75 over the last 250 sessions; BMNR -9.9% since the close"
+  },
+  "p:PANW~OKTA": {
+   "text": "PANW and OKTA: market-adjusted daily returns correlated 0.70 over the last 250 sessions; OKTA +7.4% since the close"
+  },
+  "p:PANW~RBRK": {
+   "text": "PANW and RBRK: market-adjusted daily returns correlated 0.62 over the last 250 sessions; RBRK +5.3% since the close"
+  },
+  "p:VSXY~AEO": {
+   "text": "VSXY and AEO: market-adjusted daily returns correlated 0.40 over the last 250 sessions; AEO -7.9% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR -17.2% (its rate implies -16.0%), SBET -11.2% (its rate implies -15.2%), BMNR -9.9% (its rate implies -15.4%), COIN -12.3% (its rate implies -13.1%), ASST -16.9% (its rate implies -19.1%), FWDI -11.2% (its rate implies -14.7%)"
+  },
+  "s14": {
+   "text": "2026-12-03T13:06Z finance.yahoo.com: Bitcoin selloff spurs haven demand as Nvidia testimony adds pressure -- Investing.com -- Bitcoin\u2019s failure to recover alongside equities suggests cryptocurrencies have become the weaker link in the latest risk-off move, raising questions about whether the selloff could spill over into broader retail investor sentiment. The connection remains relatively loose, however, with Bitcoin and the S&P 500 showing an R-squared of just 0.27 so far this year, according t",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-selloff-spurs-haven-demand-130608376.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-03T12:59Z finance.yahoo.com: Bitcoin Slumps 13%. Big Tech\u2019s AI Warning Is a Grave Threat to Cryptos. -- Strategy, Coinbase, and Robinhood stocks drop after the NSA and eight Big Tech companies warn AI poses a threat to encryption systems.",
+   "url": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-slumps-13%25.-big.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-03T12:23Z finance.yahoo.com: Update: Cintas Vows to Fight US, Canadian Efforts to Block $5.5 Billion UniFirst Deal -- (Updates to add UniFirst's comment in the sixth paragraph.) Cintas (CTAS) will challenge efforts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-vows-fight-us-canadian-122313188.html?.tsrc=rss"
+  },
+  "s19": {
+   "text": "2026-12-03T12:00Z finance.yahoo.com: UniFirst Issues Statement Regarding Regulatory Challenges to Proposed Transaction with Cintas Corporation -- WILMINGTON, Mass., Dec. 03, 2026 (GLOBE NEWSWIRE) -- UniFirst Corporation (NYSE: UNF) (\u201cUniFirst\u201d or the \u201cCompany\u201d) today issued the following statement in response to the Federal Trade Commission\u2019s (FTC) lawsuit and the Canadian Competition Bureau\u2019s (CCB) applications challenging Cintas Corporation\u2019s (Nasdaq: CTAS) (\u201cCintas\u201d) proposed acquisition of U",
+   "url": "https://finance.yahoo.com/economy/policy/articles/unifirst-issues-statement-regarding-regulatory-120000108.html?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-03T01:11Z finance.yahoo.com: Cintas Comments on Regulatory Actions to Block Proposed Acquisition of UniFirst -- CINCINNATI, December 03, 2026--Cintas Corporation (Nasdaq: CTAS) (\"Cintas\" or the \"Company\") today issued the following statement in response to regulatory actions from the Federal Trade Commission and Canadian Commissioner of Competition seeking to block the Company's proposed acquisition of UniFirst Corporation (NYSE: UNF).",
+   "url": "https://finance.yahoo.com/economy/policy/articles/cintas-comments-regulatory-actions-block-011100504.html?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-03T12:30Z finance.yahoo.com: Core & Main to Acquire Harrington Process Solutions, Expanding its Total Addressable Market by 50% and Enhancing its Water Infrastructure and Specialty Flow Control Capabilities -- ST. LOUIS & CHINO, Calif., December 03, 2026--Core & Main to Acquire Harrington Process Solutions",
+   "url": "https://finance.yahoo.com/real-estate/articles/core-main-acquire-harrington-process-123000708.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-03T00:14Z www.marketbeat.com: Blue Bird Q4 Earnings Call Highlights -- Blue Bird (NASDAQ:BLBD) reported record fiscal 2026 revenue and adjusted earnings, but forecast a sharp decline in adjusted EBITDA for fiscal 2027 as it plans $80 million in strategic investments and confronts tariffs, higher costs and delays in electric school bus funding. The school bus manufactu",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-blue-bird-q4-earnings-call-highlights-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-03T05:48Z finance.yahoo.com: Jefferson Capital Announces Pricing of Secondary Public Offering and Concurrent Share Repurchase -- MINNEAPOLIS, Dec. 03, 2026 (GLOBE NEWSWIRE) -- Jefferson Capital, Inc. (Nasdaq: JCAP) (\u201cJefferson Capital\u201d), a leading analytically driven purchaser and manager of charged-off, insolvency and active consumer accounts, today announced the pricing of the underwritten public offering of 6,000,000 shares of common stock by an affiliate of J.C. Flowers & Co. (the \u201cs",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferson-capital-announces-pricing-secondary-054800599.html?.tsrc=rss"
+  },
+  "s44": {
+   "text": "2026-12-03T07:20Z www.tikr.com: Anthropic Says Its Lattice Papers Lack \u201cPractical, Real-World Consequences.\u201d Bitcoin Fell Anyway. Bad News for Strategy -- Key TakeawaysAnthropic said its lattice papers have no practical consequences today, yet bitcoin fell below $57,000 on Thursday. Strategy paid an average of $75,424 for its 852,500 bitcoin, about $19,000 above Thursday\u2019s price.",
+   "url": "https://www.tikr.com/blog/anthropic-says-its-lattice-papers-lack-practical-real-world-consequences-bitcoin-fell-anyway-bad-news-for-strategy?ref=yahoofinance&tlnk=yf-261203-8jcc6886&.tsrc=rss"
+  },
+  "s51": {
+   "text": "2026-12-03T13:19Z finance.yahoo.com: Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing -- Futures fell as Salesforce leads earnings movers. Bitcoin dived on cryptography fears. Nvidia CEO Huang faces a Senate panel Thursday.",
+   "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
+  },
+  "s52": {
+   "text": "2026-12-03T13:10Z finance.yahoo.com: Premarket movers: Snowflake, Five Below jump; C3.ai,  American Eagle fall -- Investing.com - U.S. stock index futures fell on Thursday as concerns about artificial intelligence\u2019s potential impact on existing encryption technology rattled risk appetite, triggering a sharp selloff in cryptocurrencies and related stocks. Investors were also awaiting Nvidia Chief Executive Jensen Huang\u2019s public testimony before a Senate committee, following a week of mounting con",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html?.tsrc=rss"
+  },
+  "s53": {
+   "text": "2026-12-03T12:48Z stocktwits.com: CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28 -- Bernstein, BofA and UBS lowered their price targets, while Citi maintained its \u2018Neutral\u2019 rating and $198 target.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crm-stock-eyes-4-month-low-after-q4-outlook-prompts-wall-street-price-target-cuts-citi-warns-of-increased-uncertainty-into-fy-28/cN55oyeR9Ab?.tsrc=rss"
+  },
+  "s54": {
+   "text": "2026-12-03T12:41Z finance.yahoo.com: Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today\u2019s Market -- Shares of crypto companies tumble after the NSA tells businesses to upgrade their encryption methods. Cyber stocks get a boost.",
+   "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/strategy%2C-coinbase%2C-nvidia%2C.html?.tsrc=rss"
+  },
+  "s55": {
+   "text": "2026-12-03T12:03Z finance.yahoo.com: Quantum, security stocks rally as crypto shares sink on encryption warning -- Investing.com -- Quantum computing and cybersecurity stocks are gaining ground ahead of Thursday\u2019s open, while crypto-linked shares have fallen sharply after U.S. agencies and major tech companies urged an encryption overhaul amid threats from artificial intelligence.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html?.tsrc=rss"
+  },
+  "s56": {
+   "text": "2026-12-03T11:13Z finance.yahoo.com: Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up -- Wall Street futures pointed moderately lower pre-bell Thursday, as traders awaited the public testim",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html?.tsrc=rss"
+  },
+  "s57": {
+   "text": "2026-12-03T10:25Z finance.yahoo.com: The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring -- A new warning adds fuel to the red-hot cybersecurity trade.",
+   "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss"
+  },
+  "s58": {
+   "text": "2026-12-03T10:22Z investorshub.advfn.com: Wall Street Futures Decline Ahead of Nvidia Senate Hearing as Salesforce Falls on Weak Outlook: Dow Jones, S&P, Nasdaq -- US stock futures moved lower on Thursday as investors awaited public testimony from Nvidia (NASDAQ:NVDA) Chief Executive Jensen Huang before a Senate committee and Friday\u2019s closely watched US employment report. Meanwhile, Salesforce shares declined sharply in extended trading after the software company issued quarterly guidance below ",
+   "url": "https://investorshub.advfn.com/market-news/article/41142/wall-street-futures-decline-ahead-of-nvidia-senate-hearing-as-salesforce-falls-on-weak-outlook-dow-jones-sp-nasdaq?.tsrc=rss"
+  },
+  "x:MSTR": {
+   "text": "MSTR: the market carried -1.1% (beta 1.12); bitcoin carried -16.0% (+1.34% per 1%, t 17.7); its industry (Finance Services, 33 stocks) moved -3.6%; left over after the market and its drivers -0.1%"
+  }
+ },
+ "note": {
+  "backdrop": "Before Thursday's open the whole market is lower and fear is flagged: SPY -1.0%, the Nasdaq 100 -0.9%, the Russell 2000 -0.7%, S&P 500 futures -1.2%, VIX +18.6% (k). Bitcoin is -11.9% since the close (d:bitcoin), gold +2.8% (d:gold) with the median gold miner +4.1% (g:1040), oil -2.2% (d:oil); the median stock of the finance-services group, where the crypto companies sit, is -3.6% (g:6199). Reported: futures fell on concern about what AI means for today's encryption (s52) and ahead of the Senate testimony of Nvidia's chief executive today (s56, s58), with Salesforce leading the earnings movers down (s51); haven demand is reported as bitcoin sells off (s14). Of 2,444 stocks checked, 8 are outside their 9-in-10 range and 47 outside their 2-in-3 range. By the price feed at 13:40Z the picture had not eased: bitcoin -12.3%, SPY -0.9%. This morning's results from Kroger, Dollar General, PVH and SAIC were read in their filings; none is among the case file's 30 movers.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "d:gold",
+   "d:oil",
+   "g:1040",
+   "g:6199",
+   "s14",
+   "s51",
+   "s52",
+   "s56",
+   "s58"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-03T1331Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-03T04:59:00Z",
+    "quote": "Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.",
+    "says": "A joint statement of the Office of the National Cyber Director, the NSA and CISA, dated December 2, 2026 (time of day not stated): American AI companies have disclosed discoveries that affect the security of some cryptography in use; the agencies assess no immediate and widespread threat to it and urge industry and government to upgrade quickly",
+    "tier": "reported",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T04:59:00Z",
+    "quote": "to accelerate the migration as soon as possible",
+    "says": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, dated December 2, 2026 (time of day not stated), backing the government's guidance to move to the NIST post-quantum standards and to speed the move up",
+    "tier": "reported",
+    "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T07:20:00Z",
+    "quote": "The main result targets the math behind two US post-quantum standards, but only on quantum computers and for key sizes",
+    "says": "Press: the lab said on November 30 that its papers on lattice cryptography have no practical consequences for today's systems; the main result concerns the math behind two U.S. post-quantum standards, only on quantum computers and for key sizes larger than those in use; bitcoin's signatures use a different math that the finding does not touch",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/anthropic-says-its-lattice-papers-lack-practical-real-world-consequences-bitcoin-fell-anyway-bad-news-for-strategy"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T13:40:00Z",
+    "says": "Price feed at 13:40Z, against Wednesday's close: DexCom -11.9%, Victoria's Secret -21.3%, Cintas -5.9%, Strategy -18.8%, Palo Alto Networks +9.8%, Lattice Semiconductor +11.6%, bitcoin -12.3%, SPY -0.9% (one request each, the same feed)",
+    "tier": "reported",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DXCM?range=1d&interval=5m&includePrePost=true"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "About $490 million of a $2.0 billion market value (n:BLBD), three times its usual report move of 7.7% (e:BLBD). Here the first reaction grew overnight instead of shrinking.",
+    "cause": "Blue Bird is -24.5%, outside its 9-in-10 range (m:BLBD), from -18.0% last night: a record year and, for fiscal 2027, an investment year with lower profit (f:BLBD:1, read last night). Press: it forecast a sharp decline in adjusted EBITDA for 2027 (s3).",
+    "evidence": [
+     "f:BLBD:1",
+     "m:BLBD",
+     "n:BLBD",
+     "e:BLBD",
+     "s3"
+    ],
+    "kind": "verified",
+    "t": "BLBD"
+   },
+   {
+    "beneath": "In proportion: the price is a quarter of Core & Main's $8.3 billion market value, on top of $2.4 billion of long-term debt, for a business about an eighth of its size by revenue ($7.7 billion; n:CNM). A buyer usually falls on a deal this large; this one rose. Inferred: the release's pitch (earnings per share higher from fiscal 2027, a market half as large again, data centres among Harrington's end markets) is being taken at its word. The filing also lists an unregistered sale of shares (item 3.02), so part of the price may be paid in stock; that part was not read.",
+    "cause": "Core & Main agreed to buy Harrington Process Solutions for $2.05 billion, about 10.7 times Harrington's forecast 2026 adjusted EBITDA counting $60 million of yearly savings; Harrington expects about $1.0 billion of revenue in 2026 at a margin of about 13% (f:CNM:1, read and quoted); +13.0% (m:CNM).",
+    "evidence": [
+     "f:CNM:1",
+     "m:CNM",
+     "n:CNM",
+     "s24"
+    ],
+    "kind": "verified",
+    "t": "CNM"
+   },
+   {
+    "beneath": "Neither company has filed anything with the SEC and the regulator's own page was not found, so this is not on record here yet. In proportion the fall is as large as the deal: about $5.2 billion off a $90.4 billion company (n:CTAS). Inferred: the market had counted the deal's benefits and now sees a long fight.",
+    "cause": "Cintas is -5.7%, outside its 9-in-10 range (m:CTAS). Reported, in both companies' own statements as the press carries them: the Federal Trade Commission sued, and Canada's competition authority applied, to block Cintas's purchase of UniFirst, a deal the press puts at $5.5 billion; Cintas says it strongly disagrees and will defend it (s20, s19, read; s17).",
+    "evidence": [
+     "s17",
+     "s19",
+     "s20",
+     "m:CTAS",
+     "n:CTAS"
+    ],
+    "kind": "reported",
+    "t": "CTAS"
+   },
+   {
+    "beneath": "Unchanged from last night: a large holder sells, the company buys some back and raises nothing.",
+    "cause": "Jefferson Capital is -5.3% (m:JCAP): the holder's sale of shares was priced overnight (s32, the company's release; the prospectus, f:JCAP:1).",
+    "evidence": [
+     "f:JCAP:1",
+     "s32",
+     "m:JCAP"
+    ],
+    "kind": "verified",
+    "t": "JCAP"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Three things. First, the record is calmer than the market: the agencies' own words are that the advances 'do not present an immediate and widespread threat', and the press says bitcoin's signatures use a different math that the finding does not touch (s44; press only, not checked against a specification). Second, the crypto stocks fell about as much as their year-long tie to bitcoin implies (Strategy -17.2% against -16.0% implied, Coinbase -12.3% against -13.1%; r:bitcoin, x:MSTR): they follow bitcoin, with no news of their own; the press also names expected rate rises and forced selling by leveraged holders, so the warning is not the only weight on bitcoin (s55, read). Third, no security company has said an order changed: the rise rests on an expectation. Lattice Semiconductor, +9.2% (m:LSCC), has only the 'lattice papers' story in its feed (s44): either its name, which has nothing to do with lattice cryptography, or its own chips' security features; nothing from the company was read, so in substance it is unexplained. A correction: on December 1 I rated a rumour that an AI lab had broken RSA as having no lab and no paper behind it. There was a real disclosure on November 30, about lattice-based standards and not RSA; I had searched the agencies' pages and not the lab's own (case 98121219, updated). The lab is Anthropic, which makes the model writing this note; it is treated here as any other party.",
+    "cause": "On record: on December 2 the Office of the National Cyber Director, the NSA and CISA put out a joint statement that American AI companies have disclosed discoveries affecting the security of some cryptography in use, and urged a quick upgrade (the agencies' own page, read and quoted; detective case 3a33a750). First-hand: eight technology companies, Cloudflare among them, backed moving to the post-quantum standards as soon as possible (their statement, read and quoted). Since the close bitcoin is -11.9% (d:bitcoin) and the stocks tied to it fell with it: Strategy -17.2%, outside its 9-in-10 range (m:MSTR), Coinbase -12.3% (m:COIN), Circle -12.0%, Galaxy -15.3%, Robinhood -8.1% (c1). Security stocks rose: Palo Alto Networks +9.5% (m:PANW), Cloudflare +9.6% (m:NET), CrowdStrike +8.8% (m:CRWD), Zscaler +7.6%, Fortinet +7.0%, F5 +7.7% (c2). Reported: the press ties both moves to the warning (s54, s55, s57, s16).",
+    "evidence": [
+     "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "https://www.tikr.com/blog/anthropic-says-its-lattice-papers-lack-practical-real-world-consequences-bitcoin-fell-anyway-bad-news-for-strategy",
+     "c1",
+     "c2",
+     "d:bitcoin",
+     "r:bitcoin",
+     "m:MSTR",
+     "x:MSTR",
+     "m:COIN",
+     "m:PANW",
+     "m:NET",
+     "m:CRWD",
+     "m:LSCC",
+     "s44",
+     "s54",
+     "s55",
+     "s57",
+     "s16"
+    ],
+    "kind": "verified",
+    "mechanism": "Reported, press only: the discovery is one a lab disclosed on November 30, weaknesses in two lattice-based post-quantum standards found with unreleased AI models; it holds only on quantum computers and for key sizes larger than those in use, and the lab said it has no practical consequences for today's systems (s44, read; the lab's own post gave the engine only its index page, so it is a lead, not a check). Inferred: buyers of security stocks expect a forced upgrade to mean orders; sellers of crypto fear for the signatures coins rest on.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "CRCL",
+     "GLXY",
+     "ASST",
+     "SBET",
+     "FWDI",
+     "XXI",
+     "HOOD",
+     "PURR",
+     "PANW",
+     "NET",
+     "CRWD",
+     "ZS",
+     "FTNT",
+     "FFIV",
+     "LSCC"
+    ],
+    "name": "One encryption warning, two sides: crypto sold, security bought",
+    "read_through": [
+     {
+      "evidence": [
+       "p:MSTR~BMNR"
+      ],
+      "t": "BMNR",
+      "why": "moved with Strategy for a year (0.75), -9.9%"
+     },
+     {
+      "evidence": [
+       "p:GLXY~MARA"
+      ],
+      "t": "MARA",
+      "why": "moved with Galaxy (0.63), -9.7%"
+     },
+     {
+      "evidence": [
+       "p:GLXY~HUT"
+      ],
+      "t": "HUT",
+      "why": "moved with Galaxy (0.61), -4.6%"
+     },
+     {
+      "evidence": [
+       "p:PANW~OKTA"
+      ],
+      "t": "OKTA",
+      "why": "moved with Palo Alto Networks (0.70), +7.4%"
+     },
+     {
+      "evidence": [
+       "p:PANW~RBRK"
+      ],
+      "t": "RBRK",
+      "why": "moved with Palo Alto Networks (0.62), +5.3%"
+     }
+    ],
+    "watch": "Bitcoin and both sides at the close (Wednesday's pre-market moves mostly shrank by the close); the lab's own post and the standards body's answer at their source; any security company that says orders changed."
+   },
+   {
+    "beneath": "Press: several analysts cut their targets for Salesforce after the guide (s53; opinions). Salesforce also filed an automatic shelf registration stamped today (f:CRM:2); it was not read, and such filings are often routine renewals. C3.ai's fall has grown a little overnight where Salesforce's shrank.",
+    "cause": "Carried from last night, each from the company's own filing (case 5307cb71 for Salesforce). Salesforce is -8.2% (m:CRM), from -10.7% after hours, on a guide for slower growth (f:CRM:1, g:CRM). C3.ai is -19.2%, outside its 9-in-10 range (m:AI), from -18.3%: it withdrew its guidance for the year (f:AI:1). Netskope is +12.1% (m:NTSK): revenue +27% and a raised year (f:NTSK:1, g:NTSK), and as a security company it also has today's bid behind it (c2).",
+    "evidence": [
+     "f:CRM:1",
+     "f:AI:1",
+     "f:NTSK:1",
+     "g:CRM",
+     "g:NTSK",
+     "m:CRM",
+     "m:AI",
+     "m:NTSK",
+     "c2",
+     "c3",
+     "s53",
+     "f:CRM:2"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred, as on the last three nights: the one that raises and keeps its pace rises; the one that guides slower growth, or takes its guide away, falls.",
+    "members": [
+     "CRM",
+     "AI",
+     "NTSK"
+    ],
+    "name": "Software results, the morning after: the guide again",
+    "read_through": [
+     {
+      "evidence": [
+       "p:CRM~NOW"
+      ],
+      "t": "NOW",
+      "why": "moved with Salesforce for a year (0.80), -2.8%"
+     },
+     {
+      "evidence": [
+       "p:CRM~WDAY"
+      ],
+      "t": "WDAY",
+      "why": "moved with Salesforce (0.78), -3.4%"
+     }
+    ],
+    "watch": "How much of each first reaction is left at the close."
+   },
+   {
+    "beneath": "It is the week's pattern in retail: Macy's closed -15.4% on Wednesday after raising its year while its profit fell, and American Eagle fell on a raise that rests on one brand. Build-A-Bear's fall is about four times its usual report move of 6.5% (e:BBW) and takes about $86 million off a $334 million company (n:BBW). Victoria's Secret's is about $1.5 billion of $8.1 billion (n:VSXY), a little beyond its usual report move of 15.9% (e:VSXY); by the price feed at 13:40Z it had deepened to -21.3%.",
+    "cause": "Each from the company's own filing. Build-A-Bear: revenue of $112.5 million against $122.7 million a year earlier, earnings of $0.23 a share against $0.62, and a lowered year (revenue to $475-490 million, pre-tax income to $45-53 million) on weaker fourth-quarter trends (f:BBW:1, read); -25.7%, outside its 9-in-10 range (m:BBW). Victoria's Secret: net sales +11% to $1.637 billion, above its guidance, and a raised sales outlook for the year ($7.197-7.237 billion from $7.100-7.180 billion), but its profit outlook only narrowed (adjusted operating income of $566-587 million from $560-590 million), with near-term transportation costs named, and it is winding down its Adore Me business (f:VSXY:1, read); -18.5%, outside its 9-in-10 range (m:VSXY). American Eagle is -7.9% (m:AEO), from -10.5% last night, on comparable sales +5% with its namesake brand -1% (f:AEO:1).",
+    "evidence": [
+     "f:BBW:1",
+     "f:VSXY:1",
+     "f:AEO:1",
+     "m:BBW",
+     "m:VSXY",
+     "m:AEO",
+     "g:VSXY",
+     "e:BBW",
+     "e:VSXY",
+     "n:BBW",
+     "n:VSXY",
+     "p:VSXY~AEO",
+     "https://query1.finance.yahoo.com/v8/finance/chart/DXCM?range=1d&interval=5m&includePrePost=true"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: Victoria's Secret delivered what its habit implied ($1.64 billion, g:VSXY), then added about $77 million of sales to the year at the midpoint and about $1.5 million of profit: the extra sales earn almost nothing. Build-A-Bear's case is simpler: sales fell and the year was cut.",
+    "members": [
+     "BBW",
+     "VSXY",
+     "AEO"
+    ],
+    "name": "Retailers: the sales came, the profit did not",
+    "read_through": [],
+    "watch": "This morning's other reporters by midday: Kroger, Dollar General, PVH."
+   }
+  ],
+  "threads": [
+   "The encryption warning at the close: bitcoin, the crypto stocks, the security stocks; the lab's own post and the standards body's answer at their source.",
+   "DexCom: what explains a fall of 9% to 12% before the open.",
+   "Nvidia's chief executive before a Senate panel today.",
+   "Exelixis's FDA decision date is today: nothing filed by 13:40Z. Cogent: nothing filed after its Nov 30 date. Vanda's is Dec 12.",
+   "This morning's reports by midday: Kroger, Dollar General, PVH, SAIC, Hormel.",
+   "Cintas and UniFirst: the regulator's complaint at its source; any filing by either company.",
+   "Salesforce's shelf registration (f:CRM:2), not read.",
+   "Bloom and SpaceX: a fourth session with no filing (press only). The Medicare agency's memo (case 8e8af3fc).",
+   "Against the analysts: readout Friday Dec 4."
+  ],
+  "unexplained": [
+   {
+    "t": "DXCM",
+    "tried": "-8.8% at the check and -11.9% on the price feed at 13:40Z, outside its 9-in-10 range: no filing since the close beyond routine insider forms, no story in its feed (m:DXCM), and a web search found nothing dated today. A $32.6 billion company (n:DXCM): the open question of the morning"
+   },
+   {
+    "t": "HWBK",
+    "tried": "-14.7%, outside its 9-in-10 range: still the after-hours print carried overnight, no filing, no story, its bank partners flat (m:HWBK)"
+   },
+   {
+    "t": "CEVA",
+    "tried": "-10.1%: no filing, no story (m:CEVA)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-03T13:42:45Z",
+ "sourced": {
+  "BLBD": "the company's own filing or release",
+  "CNM": "the company's own filing or release",
+  "CTAS": "press only",
+  "JCAP": "the company's own filing or release",
+  "One encryption warning, two sides: crypto sold, security bought": "an independent record",
+  "Retailers: the sales came, the profit did not": "the company's own filing or release",
+  "Software results, the morning after: the guide again": "the company's own filing or release"
+ }
+}
