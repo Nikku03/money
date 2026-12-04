@@ -286,3 +286,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   real Nov 30 disclosure; case 98121219 and MEMORY.md carry the correction and the lesson. DexCom -9% to -12% with
   nothing found: left unexplained.
 
+## 2026-12-03 midday and close: settled threads, two corrections
+
+- Midday: the morning's fear was gone (SPY +0.1%, QQQ +1.0%); security and quantum stocks had doubled their gains
+  on the agencies' encryption statement, crypto stocks stayed down. Cases: Hormel / SAIC first-hand; DexCom's
+  Medicare draft and Biogen's lupus results press only.
+- Close (note `2026-12-04T0423Z`): scan recorded (2,441 stocks); 13 scans judged, 64.7% and 89.8%. After hours
+  three stocks outside their wide range, all on results: Veeva, UiPath (guided low), PagerDuty (raised). After the
+  after-hours session ended, futures fell about 1-2% on a newspaper report about OpenAI's sales: press only, its
+  internal figures not kept.
+- Corrections: (1) Exelixis's FDA date was not Dec 3; it moved to March 3, 2027 in September and its 10-Q says so.
+  The calendar keeps stale dates; check `fdadates show T` and the latest 10-Q before quoting one. (2) Core & Main's
+  item 3.02 is $750M of convertible preferred sold to fund a $2.05bn purchase (read first-hand).
+- Standing-step gap found: the after-close `expect radar --record` misses companies that report after the next
+  close; run it for the session after next too. `fdadates read --from 2026` found no new documents.

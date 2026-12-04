@@ -202,6 +202,9 @@ idea at a time, checked against the memory bank first.
 - Declared and run once on 2026-11-25: X1a PASS; X1b, X1c, X1d, X1f FAIL; X1e reported.
 - First forward record: Deere (DE) before its report of 2026-11-25. STANDING STEP to propose: at each after-close
   check, `expect radar --report <next session>` and record the confirmed reporters (`expect record`).
+  Run it for the session after next as well (`--confirmed --record`): companies that report after tomorrow's
+  close belong to the session after, and on Dec 3 all nine of them (Veeva, UiPath, SentinelOne ...) were already
+  out by the after-close check, so none was recorded before its report.
 
 ## Promises: said and delivered (2026-11-25, at the person's request; `docs/PROMISES.md`)
 
@@ -341,6 +344,20 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Seen three days running (Dec 1-3): first reactions before the open were larger than what the close kept (GitLab
   +26.7% to +12.9%, Okta -5.1% to +2.0%); MongoDB, Macy's and Blue Bird went the other way. Not tested: do not
   present "the first move fades" as a rule.
+- Cases of Dec 3 (midday and close): Hormel / SAIC (764db284), Cintas-UniFirst (fdb93116: the FTC and seven states
+  sued on Dec 2, Canada's bureau applied to prohibit; both companies' 8-Ks), Core & Main (1835307b: $2.05bn cash for
+  Harrington, part-paid with $750M of 7% convertible preferred), tonight's software reports (1e7dd960: Veeva and
+  UiPath guided low, PagerDuty and SentinelOne raised), Exelixis (ba8820e4, below): all first-hand. DexCom's
+  Medicare draft (e36308ce) and Biogen's lupus results (aeb27c6c): press only (cms.gov draft not found;
+  investors.biogen.com refuses programs). The OpenAI revenue report of the evening of Dec 3 (300dd5fb): press only,
+  and the figures in it come from inside a private company, so they are NOT kept in the bank.
+- Dec 3 corrections said to the person: Core & Main's "+13% taken at its word" was -3.7% at the close; "first moves
+  shrink" did not hold (security stocks doubled their morning gains and kept them); DexCom's insider forms were
+  called routine before being read (one director's 1,100 shares under a plan: they were).
+- After the close the check's oil and bitcoin lines are against their own previous daily close, not the stock
+  close (Dec 3: "bitcoin -12.1% since the close" was -9% in the session and about -4% after). Measure with the
+  feed's 30-minute bars (percent only) before saying what moved after hours. Stocks' after-hours prices stop at
+  8 pm New York time: news later in the evening (the OpenAI report) shows only in futures.
 
 ## FDA decision dates and U1a PASS (2026-11-30; `docs/FDADATES.md`, `brain/fdadates.py`, `brain/research/fdatest.py`)
 
@@ -357,6 +374,12 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   PASS. A lean of the group, carried by the 8% that fell 20%+; not a call on one company.
 - Known gaps: dates moved by press release only (Vertex's Nov 30 to Feb 28 was missed); companies gone (258 of 746
   events of 2011-2023; 3 of 235 in 2024-2026).
+- **A stale date was quoted (found 2026-12-04):** Exelixis's Dec 3, 2026 date had been moved to March 3, 2027 in
+  September (its 10-Q of Oct 29: "The updated PDUFA target action date is March 3, 2027."; case ba8820e4). The
+  calendar kept both dates, and three checks told the person "Exelixis's FDA date is today". Until the engine is
+  fixed (a later date named after the earlier one was last named should replace it; needs the person's OK, and
+  `fdadates score` would count Dec 3 as a decision): **before quoting any calendar date, open `fdadates show T` and
+  the company's latest 10-Q.** Vanda's Dec 12 date was last named on 2026-10-28.
 - Then "and what about predicting the move and direction of these upcoming sec filings?" (read as: each FDA
   decision on the calendar). TRAIN: thin trading (median close x volume over 60 sessions < $5M) fell most (median
   -5.5%, 28% rose); decisions move stocks several usual two-session moves. **U3a PASS** (2024-2026, 11 quarters,
@@ -451,7 +474,16 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-11-20/2026-11-21T0427Z.json`, after Friday's close)
+## The market thread (last desk note: `research/desk/2026-12-03/2026-12-04T0423Z.json`, after Thursday's close)
+
+- Thu 2026-12-03: SPY +0.0%, QQQ +0.9%, IWM -0.1% at the close. The encryption warning held all day: security
+  stocks +10% to +18% (Palo Alto, CrowdStrike, Zscaler, F5), quantum and Lattice up, Strategy -15.5%, Coinbase
+  -9.9%, bitcoin about -9% in the session. Thinner guidance was punished: C3.ai -34.5%, Build-A-Bear -33.7%,
+  Victoria's Secret -28.3%, Blue Bird -24.2%, Hormel -11.6%; DexCom -15.9% (Medicare draft, press only); Biogen
+  +18.7% (press only); SAIC +12.8%. After hours: Veeva -8.6% and UiPath -12.5% on low guides, PagerDuty +12.0%
+  and SentinelOne +13.8% on raises. Later that evening S&P futures -1.0% and Nasdaq futures about -2.0% on a
+  newspaper report that OpenAI's sales are short of its own target (press only). Scan score at 13 judged scans:
+  64.7% and 89.8%. Desk calls 4 of 4 right, Brier 0.312, says nothing yet. The older lines below are Nov 19-20.
 
 - Thu 2026-11-19: Anthropic (ANT) priced $83, opened $111.50, closed $97.17 (+17%); -4.7% after hours. The market
   reversed from +1.3% before the open to S&P 500 -2.02% (7,175.83, sixth loss in a row, longest since April 2024),
