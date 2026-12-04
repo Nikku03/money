@@ -1,0 +1,473 @@
+{
+ "asof": "2026-12-03",
+ "at": "2026-12-04T17:37:38Z",
+ "calls": [],
+ "case_sha": "0071f0cc04283322",
+ "check": "2026-12-04T1737Z",
+ "claims_noted": 5,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: NVDA, CLS, AVGO, WULF, CRWV, ORCL, AMD (AMD~CRWV by s32; AMD~ORCL by s32; CRWV~ORCL by s32; CRWV~ORCL by s35; AMD~AVGO by s53; AMD~AVGO by s55; AMD~NVDA by s55; AVGO~NVDA by s55; AVGO~CLS by p:AVGO~CLS; CRWV~WULF by p:CRWV~WULF; CRWV~ORCL by p:CRWV~ORCL)"
+  },
+  "c2": {
+   "text": "movers tied together: PD, DOCU (DOCU~PD by p:DOCU~PD)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.07 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -4.5% since the close (its usual day: 2.8%)"
+  },
+  "d:gold": {
+   "text": "gold +0.6% since the close (its usual day: 1.8%)"
+  },
+  "e:DOCU": {
+   "text": "DOCU expected: before the report: into the report it kept close to the market: -0.2 of its usual months against the market over 21 sessions (-1.2 over 5, +0.8 over 63); 10% below its 52-week high; its usual report move 6.7%, last 0.6%; at its last eight reports it rose 50% of the time, mean +0.02 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean +0.34%; their kinds: surprise up 43, surpri"
+  },
+  "f:DOCU:1": {
+   "text": "DOCU results report (8-K 2.02) at 2026-12-03T21:06Z: Docusign Announces Third Quarter Fiscal 2027 Financial Results; -- DOCUSIGN, INC. Exhibit 99.1 Docusign Announces Third Quarter Fiscal 2027 Financial Results; Company Increases Fiscal Year 2027 Guidance for Revenue, ARR and IAM's Percentage of Total ARR San Francisco \u2013 December 3, 2026 \u2013 Docusign, Inc. (NASDAQ: DOCU) today announced results for its third fiscal quarter ended October 31, 2026. Prepared remarks and the news release with the fina",
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
+  },
+  "f:PATH:1": {
+   "text": "PATH results report (8-K 2.02) at 2026-12-03T21:13Z: UiPath Reports Third Quarter Fiscal 2027 Financial Results -- UiPath Reports Third Quarter Fiscal 2027 Financial Results Revenue of $461 million increased 12 percent year-over-year ARR of $1.998 billion increased 12 percent year-over-year GAAP operating income of $80 million and non-GAAP operating income of $133 million NEW YORK, NY \u2013 December 3, 2026 \u2013 UiPath, Inc. (NYSE: PATH), a leader in business orchestration and automation, today announc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm"
+  },
+  "f:PD:1": {
+   "text": "PD results report (8-K 2.02) at 2026-12-03T21:07Z: PagerDuty Announces Third Quarter Fiscal 2027 Financial Results -- PagerDuty Announces Third Quarter Fiscal 2027 Financial Results Third quarter revenue increased 1% year over year to $126 million Annual Recurring Revenue (\u201cARR\u201d) grew year over year to $504 million Third quarter operating income was $13 million; non-GAAP operating income was $40 million Net income was $3 million, representing the sixth consecutive quarter of GAAP profitability S",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/ex991-pagerdutyq3fy27earni.htm"
+  },
+  "f:S:1": {
+   "text": "S results report (8-K 2.02) at 2026-12-03T21:12Z: SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results -- Exhibit 99.1 SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results Revenue grew 22% year-over-year to $314.7 million ARR grew 21% year-over-year to $1.276 billion Raising Fiscal Year 2027 Outlook for Revenue, Non-GAAP Operating Income and EPS MOUNTAIN VIEW, Calif. \u2013 December 3, 2026 \u2013 SentinelOne, Inc. (NYSE: S) today announced financial results for the thi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved -4.7%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved -4.7%"
+  },
+  "g:PATH": {
+   "text": "PATH promised: for the quarter it has just reported it had promised revenue of $440.0 million to $445.0 million (on 2026-09-03); its record over its last 8 quarterly promises: kept 100%, beat 88%; its habit (+4.2% against the midpoint over its last 4 deliveries on file) put the delivery near $460.9 million; its new promise for the next quarter is $502.0 million to $507.0 million, which asks for +5% over the year-ago quarter after +13% in its last quarter on file. Read by fixed rules from its rel"
+  },
+  "g:PD": {
+   "text": "PD promised: for the quarter it has just reported it had promised revenue of $123.0 million to $125.0 million (on 2026-08-27); its record over its last 8 quarterly promises: kept 100%, beat 50%; its new promise for the next quarter is $124.0 million to $126.0 million, which asks for +0% over the year-ago quarter after +1% in its last quarter on file; its promise for the year is $495.5 million to $497.5 million (held +0.5% against its last promise for the same year). Read by fixed rules from its "
+  },
+  "g:S": {
+   "text": "S promised: its new promise for the next quarter is $326.0 million, which asks for +20% over the year-ago quarter after +21% in its last quarter on file. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "h:FRHC": {
+   "text": "FRHC against the market, last sessions: 11-27 -5.1%, 11-30 -0.6%, 12-01 -4.2%, 12-02 +3.0%, 12-03 +4.3%; flagged before: 12-04 13:30Z -6.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -1.0%, Nasdaq 100 (QQQ) -2.0%, Russell 2000 (IWM) +0.3%, S&P 500 futures -1.0%, VIX +8.0% (in session)"
+  },
+  "m:AMD": {
+   "text": "AMD (ADVANCED MICRO DEVICES INC; Semiconductors & Related Devices) -8.2% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:ATRC": {
+   "text": "ATRC (AtriCure, Inc.; Surgical & Medical Instruments & Apparatus) +24.2% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:AVGO": {
+   "text": "AVGO (Broadcom Inc.; Semiconductors & Related Devices) -7.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:CLS": {
+   "text": "CLS (CELESTICA INC; Printed Circuit Boards) -10.6% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:CRWV": {
+   "text": "CRWV (CoreWeave, Inc.; Services-Prepackaged Software) -11.5% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "m:DOCU": {
+   "text": "DOCU (DOCUSIGN, INC.; Services-Prepackaged Software) +15.9% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:FRHC": {
+   "text": "FRHC (Freedom Holding Corp.; Security Brokers, Dealers & Flotation Companies) -24.8% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+5%)"
+  },
+  "m:GEV": {
+   "text": "GEV (GE Vernova Inc.; Electronic & Other Electrical Equipment (No Computer Equip)) -6.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:IEP": {
+   "text": "IEP (ICAHN ENTERPRISES L.P.; Petroleum Refining) -19.1% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:NVDA": {
+   "text": "NVDA (NVIDIA CORP; Semiconductors & Related Devices) -7.8% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:ORCL": {
+   "text": "ORCL (ORACLE CORP; Services-Prepackaged Software) -9.0% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:PATH": {
+   "text": "PATH (UiPath, Inc.; Services-Prepackaged Software) -8.2% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:PD": {
+   "text": "PD (PagerDuty, Inc.; Services-Prepackaged Software) +12.9% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "m:S": {
+   "text": "S (SentinelOne, Inc.; Services-Prepackaged Software) +16.6% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:WULF": {
+   "text": "WULF (TERAWULF INC.; Finance Services) -11.6% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "n:IEP": {
+   "text": "IEP accounts: cash and equivalents $2.3 bn (2026-09-30; investments not counted); revenue $11.0 bn over the four quarters to 2026-09-30; net income $-1.0 bn over the four quarters to 2026-09-30; that cash alone covers about 8.8 quarters of such losses"
+  },
+  "p:CRWV~WULF": {
+   "text": "CRWV and WULF: market-adjusted daily returns correlated 0.57 over the last 250 sessions; WULF -11.6% since the close"
+  },
+  "p:WULF~CIFR": {
+   "text": "WULF and CIFR: market-adjusted daily returns correlated 0.80 over the last 250 sessions; CIFR -3.6% since the close"
+  },
+  "r:10-year yield": {
+   "text": "the stocks that moved most with 10-year yield over the year, today: TOL +1.1% (its rate implies +1.9%), DHI +2.4% (its rate implies +2.0%), PHM +1.9% (its rate implies +1.8%), MHO +1.8% (its rate implies +1.8%), MTH +1.1% (its rate implies +2.0%), RKT +1.1% (its rate implies +2.9%)"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR -7.6% (its rate implies -6.0%), SBET -3.0% (its rate implies -5.5%), BMNR -5.9% (its rate implies -5.6%), COIN -4.7% (its rate implies -4.8%), ASST -9.2% (its rate implies -7.2%), XXI -4.7% (its rate implies -4.7%)"
+  },
+  "s1": {
+   "text": "2026-12-04T14:22Z finance.yahoo.com: Freedom Holding shares plunge as SEC charges company and CEO with fraud -- Investing.com -- Shares of Freedom Holding Corp. (NASDAQ: FRHC) plunged 40% on Friday after the Securities and Exchange Commission charged the company and CEO Timur Turlov with fraud, alleging they misled investors about their overseas brokerage business, financial condition and the securities held on behalf of customers.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-04T17:12Z stocktwits.com: DOCU Stock Eyes Biggest One-Day Gain In Two Years, Raised Outlook Sparks Wave Of Analyst Target Hikes -- Generative AI appears to increase the value of systems like DocuSign that provide enterprise context and enable AI agents to take real-world actions, said Citizens.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/docu-stock-eyes-biggest-one-day-gain-in-two-years-raised-outlook-sparks-wave-of-analyst-target-hikes/cN5I2ERR9sg?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-04T17:28Z finance.yahoo.com: Nvidia is 2026's worst chip stock as Micron races ahead -- Micron's memory boom and Nvidia's Washington troubles have flipped the chip trade.",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-04T17:11Z stocktwits.com: NVDA Stock Drops On Another 10-Q Delay: \u2018No Explanation Will Make It Look Good,\u2019 Says Futurum Chief Analyst -- Barron\u2019s reported, citing Semafor reporter Rohan Goswami, that the company won\u2019t file its 10-Q quarterly report by Friday to meet its regulatory deadline.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-on-another-10-q-delay-no-explanation-will-make-it-look-good-says-futurum-chief-analyst/cN5I2dlR9sX?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-04T17:05Z finance.yahoo.com: Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking -- The news piled onto AI worries after a Wall Street Journal report said ChatGPT maker OpenAI is falling behind its fourth-quarter revenue targets.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-red-hot-stock-just-170500926.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-04T16:59Z finance.yahoo.com: AtriCure shares rally as Edwards Lifesciences halts ECLIPTIS rollout -- Investing.com -- Shares of AtriCure Inc (NASDAQ:ATRC) surged 19% on Friday after competitor Edwards Lifesciences Corp (NYSE:EW) disclosed a pause in the commercial rollout of its rival ECLIPTIS surgical left atrial appendage (LAA) closure device. The rally sharply outpaced the broader market, as investors weighed the removal of a near-term competitive threat to AtriCure\u2019s core franchise.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/atricure-shares-rally-edwards-lifesciences-165944923.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-04T15:39Z www.tikr.com: Broadcom Sinks 9% as Report Says OpenAI\u2019s Revenue Stalled at $50 Billion -- Key TakeawaysBroadcom shares fell 9% after The Wall Street Journal reported that OpenAI\u2019s annualized revenue stalled at about $50 billion, nearly 20% below its internal target. OpenAI\u2019s planned fiscal 2028 orders could be $100 billion or more of Broadcom\u2019s $230 billion AI revenue outlook.",
+   "url": "https://www.tikr.com/blog/broadcom-sinks-9-as-report-says-openais-revenue-stalled-at-50-billion?ref=yahoofinance&tlnk=yf-261204-9mrrc2x7&.tsrc=rss"
+  },
+  "s28": {
+   "text": "2026-12-04T16:41Z www.tikr.com: TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is \u201cBackstopped by Google\u201d -- Key TakeawaysTeraWulf fell 13% today on a report that it plans about $5 billion of bonds for an Anthropic data center. Alphabet\u2019s Google will guarantee Anthropic\u2019s rent until Anthropic earns a strong investment-grade rating.",
+   "url": "https://www.tikr.com/blog/terawulf-sinks-13-on-5-billion-anthropic-bond-plan-cfo-says-lease-is-backstopped-by-google?ref=yahoofinance&tlnk=yf-261204-82whgwqq&.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-04T14:54Z finance.yahoo.com: Icahn Enterprises bondholders hire Davis Polk amid debt stress -- Investing.com -- A group of Icahn Enterprises LP bondholders has retained law firm Davis Polk & Wardwell to evaluate their options as the company's debt continues to slide toward distress, according to a Bloomberg report Friday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-bondholders-hire-davis-145428302.html?.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-04T16:40Z www.tikr.com: CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target -- Key TakeawaysCoreWeave fell 11% after a report that OpenAI\u2019s annualized revenue has stalled near $50 billion, nearly 20% below its internal target. OpenAI\u2019s contracts are about a sixth of CoreWeave\u2019s backlog, so the bigger risk is CoreWeave\u2019s cost of borrowing.",
+   "url": "https://www.tikr.com/blog/coreweave-sinks-11-as-openai-trails-internal-revenue-target?ref=yahoofinance&tlnk=yf-261204-9rcpcq8m&.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-04T16:15Z finance.yahoo.com: UiPath Stock Faces Soft Revenue Outlook After Q3 Beat -- UiPath reported third quarter revenue of US$461.45 million and net income of US$97.89 million, with earnings per share from continuing operations at US$0.18 on a diluted basis. The company also issued fourth quarter revenue guidance of US$502 million to US$507 million, which came in below analyst expectations. The firm cited foreign exchange pressures and a tougher macro backdrop as key reasons fo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-stock-faces-soft-revenue-161519758.html?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-04T16:07Z 247wallst.com: UiPath Stock Crashes 12% Despite Beating Earnings -- UiPath delivered a clean quarter, yet investors rushed for the exits within minutes. The real story hides in one forecast number and a pair of signposts that could decide whether this turnaround survives or stalls.",
+   "url": "https://247wallst.com/investing/2026/12/04/uipath-stock-crashes-12-despite-beating-earnings/?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-04T16:49Z www.proactiveinvestors.com: SentinelOne jumps 16% after earnings beat and raised outlook -- SentinelOne Inc. (NYSE: S) the cybersecurity software company, jumped 16% to $30.84 on Friday after beating third-quarter earnings expectations and raising its full-year outlook. The shares gained $4.27 from Thursday\u2019s close of $26.57. Revenue for the three months to October 31 rose 22% year...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103011/sentinelone-jumps-16-after-earnings-beat-and-raised-outlook-1103011.html?.tsrc=rss"
+  },
+  "s54": {
+   "text": "2026-12-04T15:51Z www.tikr.com: AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears -- Key TakeawaysAMD fell 9% after The Wall Street Journal reported OpenAI\u2019s annualized revenue stalled at about $50 billion in November, nearly 20% below its internal target. Meta, Anthropic and AMD\u2019s server chips carry much of its 2027 growth, so the selloff looks overdone.",
+   "url": "https://www.tikr.com/blog/amd-sinks-9-as-openai-revenue-slowdown-report-revives-ai-spending-fears?ref=yahoofinance&tlnk=yf-261204-g697rv8v&.tsrc=rss"
+  },
+  "s57": {
+   "text": "2026-12-04T17:04Z www.fool.com: Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today (And What It Means for Investors) -- One report about one private company knocked billions off six public ones. Here's the thread that connects them, and why the damage isn't equal.",
+   "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/?.tsrc=rss"
+  },
+  "s58": {
+   "text": "2026-12-04T17:01Z finance.yahoo.com: Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage) -- The Dow slipped and the Nasdaq dived as AI stocks sold off on OpenAI and Nvidia reports. Employment unexpectedly fell in November.",
+   "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+  },
+  "s59": {
+   "text": "2026-12-04T16:46Z finance.yahoo.com: Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market -- The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+   "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/nvidia%2C-microsoft%2C-oracle%2C.html?.tsrc=rss"
+  },
+  "x:ATRC": {
+   "text": "ATRC: the market carried -0.2% (beta 0.20); its industry (Surgical & Medical Instruments & Apparatus, 43 stocks) moved +1.3%; left over after the market and its drivers +24.4%"
+  },
+  "x:NVDA": {
+   "text": "NVDA: the market carried -1.9% (beta 1.83); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.5%; left over after the market and its drivers -5.9%"
+  },
+  "z:FRHC": {
+   "text": "FRHC mosaic: at the close of 2026-12-03, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 1.2% (the usual stock: 0.4%; raised most by 3 late-filing notices in three years, 1 late-filing notice in a year); a restructuring or a write-off 0.1% (the usual stock: 0.3%); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:IEP": {
+   "text": "IEP mosaic: at the close of 2026-12-03, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.3% (the usual stock: 0.4%); a restructuring or a write-off 0.9% (the usual stock: 0.3%; raised most by 56% below its 52-week high, -52% against the market over 60 sessions); a sale of new shares 2.0% (the usual stock: 0.9%; raised most by 2 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not "
+  }
+ },
+ "note": {
+  "backdrop": "Midday, Friday Dec 4. The AI sell-off of this morning got deeper, not shallower: the S&P 500 -1.0%, the Nasdaq 100 -2.0% (it was -1.6% before the open), the median chip stock -4.7% (from -4.3%), VIX +8.0%. Two new things joined the OpenAI report: a press report that Nvidia will miss today's deadline for its quarterly report, and a jobs report that showed 6,000 jobs lost in November. The jobs report pushed the 10-year yield down 0.07 pt (about 1.4 of its usual days), homebuilders rose and small stocks held (Russell 2000 +0.3%): money left the AI trade but not stocks as a whole. Six stocks are outside their 9-in-10 range (0.2%), 43 outside their 2-in-3 (1.8%), against about 10% and 32% over a full five sessions; no fear flag, no market-wide flag. Three readings from this morning did not hold: Veeva showed -8.8% before the open, opened -1.8% and is +0.8%; Zumiez showed -13.9%, opened -2.6% and is -0.4%; Smith & Wesson showed +11.7% and is -1.9%. Thin trades before the open were not what the session priced.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3672",
+   "d:10-year yield",
+   "r:10-year yield",
+   "d:gold",
+   "d:bitcoin",
+   "r:bitcoin",
+   "s57",
+   "s58",
+   "s59",
+   "s18",
+   "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-04T1737Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-04T17:20:00Z",
+    "quote": "Total nonfarm payrolls fell by 6,000 after rising by 144,000 in October.",
+    "says": "Morningstar: the US lost 6,000 jobs in November against a forecast of +90,000 (FactSet); October revised to +144,000 from +165,000; unemployment 4.0% from 4.1%; hourly wages +0.2%",
+    "tier": "reported",
+    "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T14:35:00Z",
+    "quote": "The U.S. economy lost 6,000 jobs in November, the Bureau of Labor Statistics said Friday morning.",
+    "says": "24/7 Wall St. on Yahoo: payrolls -6,000 against +90,000 expected; revisions took 78,000 jobs out of September and October; unemployment 4.0%, the lowest since January 2025; traders put a quarter-point rise on Dec 9 at about 92% before the release",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/jobs-report-today-shows-u-143537528.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-04T14:22:00Z",
+    "quote": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov",
+    "says": "The SEC (press release 2026-121): fraud charges against Freedom Holding and its CEO, filed in federal court in New York; it alleges the company had no access to US IPO shares, listed non-existent securities on customer statements, recognized hundreds of millions of dollars of commissions improperly and did not record what it owes customers (almost $4 billion of US shares in 2026)",
+    "ticker": "FRHC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-16T21:06:00Z",
+    "quote": "on March 11, 2026, the Company and Company\u2019s controlling shareholder, chairman and chief executive officer, Timur Turlov received a Wells Notice from the SEC staff",
+    "says": "Freedom Holding's quarterly report (filed 2026-11-16): the company and its chief executive received a Wells notice from the SEC staff on March 11, 2026 and challenged it",
+    "ticker": "FRHC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-04T02:55:00Z",
+    "quote": "The 2027 Notes, of which approximately $1.4 billion aggregate principal amount was outstanding and held by third parties as of September 30, 2026, mature in May 2027",
+    "says": "Icahn Enterprises' quarterly report (filed 2026-11-04): about $1.4 billion of its 2027 notes held by others mature in May 2027; it expects to meet them by refinancing, cash or redemptions from its funds; the holding company had about $921 million of cash and $1.4 billion in its funds",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-17T21:20:00Z",
+    "quote": "We plan to file our 10-Q in the coming weeks. In the interim, we have provided a supplemental document with additional financial information on our investor website.",
+    "says": "Nvidia's CFO commentary with its results (2026-11-17): it would file its 10-Q in the coming weeks and posted supplemental financial information meanwhile",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-04T13:16:00Z",
+    "quote": "pursuant to which Google agreed to backstop (the \u201cJustified Google Backstop\u201d) certain obligations of Anthropic under the Justified Leases",
+    "says": "TeraWulf's 8-K (2026-11-04): its 20-year lease of about 401 MW in Kentucky is to Anthropic, and Google agreed to backstop certain of Anthropic's obligations under it",
+    "ticker": "WULF",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "These are the SEC's allegations, not findings. This morning's -6.0% (13:30Z) came before any story the engine saw; whether the charges were known earlier cannot be told from here. The mosaic already had it at 1.2% for late or unreliable accounts within 20 sessions, three times the usual stock, from three late-filing notices in three years (z:FRHC): a chance a filing comes, not a direction.",
+    "cause": "The SEC charged Freedom Holding and its chief executive with fraud today (its press release, read and quoted; case e95be2c9). The company had disclosed a Wells notice from the SEC staff in March (its 10-Q). -24.8%, outside its 9-in-10 range (m:FRHC).",
+    "evidence": [
+     "m:FRHC",
+     "h:FRHC",
+     "z:FRHC",
+     "s1",
+     "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+     "https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm"
+    ],
+    "kind": "verified",
+    "t": "FRHC"
+   },
+   {
+    "beneath": "Edwards' own slides or release were not found; its last filing is from November 19. The story says Edwards intends to reintroduce the device, with no date.",
+    "cause": "Press only (case 7dd8db3c): at its investor conference Edwards Lifesciences said it halted the launch of ECLIPTIS, a device that competes with AtriCure's AtriClip, after feedback from physicians (s2). AtriCure +24.2%, outside its 9-in-10 range; Edwards +3.0%.",
+    "evidence": [
+     "m:ATRC",
+     "x:ATRC",
+     "s2"
+    ],
+    "kind": "reported",
+    "t": "ATRC"
+   },
+   {
+    "beneath": "The 10-Q gave the holding company about $921 million of cash and $1.4 billion in its funds. The mosaic had a restructuring or write-off at 0.9% within 20 sessions, three times the usual stock (z:IEP).",
+    "cause": "Press (Bloomberg via Investing.com; case 42419e31): a group of Icahn Enterprises bondholders hired Davis Polk to weigh their options (s3). Beneath it, first-hand: about $1.4 billion of its notes mature in May 2027 and it plans to meet them by refinancing, cash or redemptions from its funds (its 10-Q). -19.1%, outside its 9-in-10 range.",
+    "evidence": [
+     "m:IEP",
+     "z:IEP",
+     "n:IEP",
+     "s3",
+     "https://www.sec.gov/Archives/edgar/data/813762/000110465926122308/tmb-20260930x10q.htm"
+    ],
+    "kind": "reported",
+    "t": "IEP"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "No AI stock is outside its 9-in-10 range; seven are outside their 2-in-3. The OpenAI figure remains one newspaper's, from unnamed people, and is not confirmed. Whether Nvidia misses the deadline will show on EDGAR: a 10-Q or a late-filing notice (NT 10-Q) is due by Monday; at about 17:50Z there was neither. A delay is not, by itself, a finding about its accounts.",
+    "cause": "Reported, press only for the trigger (case 300dd5fb): a newspaper says OpenAI's annualized revenue stalled at about $50 billion, behind its own fourth-quarter target. Since the morning the fall went further: CoreWeave -11.5% (from -8.2% before the open), Oracle -9.0% (from -5.8%), AMD -8.2%, Nvidia -7.8% (from -4.4%), Broadcom -7.8%, Celestica -10.6%, Credo -9.1%, Vertiv -6.5%, GE Vernova -6.1%, and the AI data-centre builders TeraWulf -11.6%, IREN -9.1%, Applied Digital -8.2% (c1). Apple +0.4%, Meta +1.1% and Alphabet -1.2% stay nearly untouched. Nvidia has its own second reason: a press report (Barron's, citing Semafor) that it will not file its quarterly report by today's deadline (case 95302965). Its own CFO commentary of November 17 said only that it would file 'in the coming weeks'.",
+    "evidence": [
+     "c1",
+     "g:3674",
+     "g:3672",
+     "m:NVDA",
+     "x:NVDA",
+     "m:CRWV",
+     "m:ORCL",
+     "m:AVGO",
+     "m:AMD",
+     "m:CLS",
+     "m:WULF",
+     "m:GEV",
+     "p:CRWV~WULF",
+     "s16",
+     "s17",
+     "s18",
+     "s25",
+     "s28",
+     "s33",
+     "s54",
+     "s57",
+     "s59",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred. The morning's map still holds: the stocks that fall most are paid by a few AI buyers' long promises (CoreWeave and Oracle, case 9c33901f, first-hand), then those who build for them (chips, boards, optics, power gear), while companies that fund AI from their own profits hold. Two things are new. First, TeraWulf fell with the group although its tenant is Anthropic, with Google backing the rent (its 8-K, case 80039297, first-hand), not OpenAI: it carries its own news, a reported $5 billion bond plan, and it has moved with CoreWeave all year (p:CRWV~WULF), so it was sold as one of the group. Second, Nvidia fell about 3% more than its industry (x:NVDA): the missed-filing report gives it a reason beyond the AI news, and Nvidia's chief executive resigned and was reinstated within the last month amid an export-control investigation.",
+    "members": [
+     "CRWV",
+     "ORCL",
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "CLS",
+     "CRDO",
+     "WULF",
+     "IREN",
+     "APLD",
+     "VRT",
+     "GEV"
+    ],
+    "name": "The AI sell-off deepens, and Nvidia adds a reason of its own",
+    "read_through": [
+     {
+      "evidence": [
+       "p:WULF~CIFR"
+      ],
+      "t": "CIFR",
+      "why": "an AI data-centre builder that moved with TeraWulf all year (0.80); it fell only 3.6%. Untested whether the group's partners catch up later (R1b-R1d failed for what follows the day)."
+     }
+    ],
+    "watch": "EDGAR for Nvidia's 10-Q or NT 10-Q by Monday; any first-hand word from OpenAI; TeraWulf's bond pricing; whether the AI group closes outside its ranges."
+   },
+   {
+    "beneath": "Software as a group rose (+0.7%, x:PD) on a day AI hardware fell: whether money moved from one to the other is not shown by anything here. G2c and G2d failed: the days after a raise or a cut do not follow it.",
+    "cause": "Each company's own release (case 1e7dd960 and Docusign's release, f:DOCU:1). SentinelOne +16.6%: revenue +22% and a raised outlook for the year (f:S:1). Docusign +15.9%: raised guidance for the year for revenue and ARR (f:DOCU:1). PagerDuty +12.9%: a raised year's promise, $495.5 to $497.5 million (f:PD:1, g:PD). All three are outside their 9-in-10 range. UiPath -8.2%: it beat its promise as its habit said (g:PATH) but its next quarter's promise asks for +5% after +13% (f:PATH:1, g:PATH). Veeva +0.8%: its -8.8% before the open did not hold (it opened -1.8%).",
+    "evidence": [
+     "m:S",
+     "f:S:1",
+     "g:S",
+     "m:DOCU",
+     "f:DOCU:1",
+     "e:DOCU",
+     "m:PD",
+     "f:PD:1",
+     "g:PD",
+     "m:PATH",
+     "f:PATH:1",
+     "g:PATH",
+     "c2",
+     "s4",
+     "s13",
+     "s36",
+     "s37"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred from the releases: the stock followed the promise for what comes next, not the quarter just reported. All four beat; the two that raised the year rose and UiPath, which asked for slower growth, fell. That matches the reported G1b pattern (cut -3.70%, raised +3.29% on the report session) and is an explanation, not a forecast.",
+    "members": [
+     "S",
+     "DOCU",
+     "PD",
+     "PATH"
+    ],
+    "name": "Software reports: guidance up wins, guidance soft loses",
+    "read_through": [],
+    "watch": "Where the four settle by the close."
+   },
+   {
+    "beneath": "The press says a rate rise on December 9 was priced at about 92% before the release; how far the report moved that is not in the bank. The 'rates' link to next month's returns failed its test (L1): this explains today's move, nothing after.",
+    "cause": "Reported, press only (the Bureau of Labor Statistics' own page refuses programs): payrolls fell by 6,000 in November against about +90,000 expected, October was revised to +144,000, and unemployment fell to 4.0% from 4.1%. The 10-year yield is -0.07 pt since the close, about 1.4 of its usual days (d:10-year yield). The stocks that move most with that yield rose: D.R. Horton +2.4%, PulteGroup +1.9%, M/I Homes +1.8% (r:10-year yield). The Russell 2000 is +0.3% while the S&P 500 is -1.0% (k).",
+    "evidence": [
+     "d:10-year yield",
+     "r:10-year yield",
+     "k",
+     "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+     "https://finance.yahoo.com/economy/policy/articles/jobs-report-today-shows-u-143537528.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred: weaker hiring lowers the yields that set mortgage rates, which helps homebuilders; the AI fall is concentrated in large stocks, which is why the small-stock index held.",
+    "members": [
+     "DHI",
+     "PHM",
+     "MHO",
+     "TOL"
+    ],
+    "name": "The jobs report: lower yields, homebuilders up, small stocks hold",
+    "read_through": [],
+    "watch": "The Fed's decision on December 9."
+   }
+  ],
+  "threads": [
+   "Nvidia: a 10-Q or a late-filing notice on EDGAR by Monday (case 95302965).",
+   "The OpenAI report: any first-hand word; where the AI group closes against its ranges.",
+   "Freedom Holding: the company's response and any trading halt; the SEC's complaint itself.",
+   "Icahn Enterprises: a refinancing plan for the May 2027 notes; Edwards' own word on ECLIPTIS.",
+   "TeraWulf's $5 billion bond pricing (its tenant is Anthropic, backstopped by Google).",
+   "The software five at the close; Veeva and Zumiez erased their early falls.",
+   "Exelixis's FDA date is March 3, 2027; the calendar fix waits for the person's OK. Vanda's date is December 12.",
+   "Today: the against-the-analysts readout (21:47Z) and the first week-end scan of the moonshot reading."
+  ],
+  "unexplained": [
+   {
+    "t": "WHR",
+    "tried": "-10.2%, outside its 2-in-3 range only: no filing since the close, the only story is yesterday's; a web search found nothing dated today; its partners, the homebuilders, rose (p:WHR~X); the mosaic had a restructuring or write-off at 11.3% within 20 sessions (z:WHR)"
+   },
+   {
+    "t": "DFTX",
+    "tried": "+10.0%, outside its 2-in-3 range only: no filing since the close and no story in its feed (m:DFTX)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-04T17:45:06Z",
+ "sourced": {
+  "ATRC": "press only",
+  "FRHC": "an independent record",
+  "IEP": "the company's own filing or release",
+  "Software reports: guidance up wins, guidance soft loses": "the company's own filing or release",
+  "The AI sell-off deepens, and Nvidia adds a reason of its own": "the company's own filing or release",
+  "The jobs report: lower yields, homebuilders up, small stocks hold": "press only"
+ }
+}
