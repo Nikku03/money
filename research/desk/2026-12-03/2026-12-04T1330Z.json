@@ -1,0 +1,419 @@
+{
+ "asof": "2026-12-03",
+ "at": "2026-12-04T13:30:53Z",
+ "calls": [],
+ "case_sha": "5b100625796fbd95",
+ "check": "2026-12-04T1330Z",
+ "claims_noted": 6,
+ "evidence": {
+  "d:gold": {
+   "text": "gold -2.9% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -2.3% since the close (its usual day: 3.7%)"
+  },
+  "e:SWBI": {
+   "text": "SWBI expected: before the report: into the report it ran up: +3.2 of its usual months against the market over 21 sessions (+2.1 over 5, +2.7 over 63); 0% below its 52-week high; its usual report move 18.5%, last 3.4%; at its last eight reports it rose 62% of the time, mean +0.18 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 45% rose on the report session (all reports 51%), mean +1.05%; their kinds: priced in 40, confirmed 28, no reaction "
+  },
+  "e:ZUMZ": {
+   "text": "ZUMZ expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (-1.2 over 5, -1.0 over 63); 57% below its 52-week high; its usual report move 7.6%, last 17.9%; at its last eight reports it rose 38% of the time, mean -0.23 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 50% rose on the report session (all reports 51%), mean -0.57%; their kinds: surprise down 39, sur"
+  },
+  "f:PATH:1": {
+   "text": "PATH results report (8-K 2.02) at 2026-12-03T21:13Z: UiPath Reports Third Quarter Fiscal 2027 Financial Results -- UiPath Reports Third Quarter Fiscal 2027 Financial Results Revenue of $461 million increased 12 percent year-over-year ARR of $1.998 billion increased 12 percent year-over-year GAAP operating income of $80 million and non-GAAP operating income of $133 million NEW YORK, NY \u2013 December 3, 2026 \u2013 UiPath, Inc. (NYSE: PATH), a leader in business orchestration and automation, today announc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm"
+  },
+  "f:PD:1": {
+   "text": "PD results report (8-K 2.02) at 2026-12-03T21:07Z: PagerDuty Announces Third Quarter Fiscal 2027 Financial Results -- PagerDuty Announces Third Quarter Fiscal 2027 Financial Results Third quarter revenue increased 1% year over year to $126 million Annual Recurring Revenue (\u201cARR\u201d) grew year over year to $504 million Third quarter operating income was $13 million; non-GAAP operating income was $40 million Net income was $3 million, representing the sixth consecutive quarter of GAAP profitability S",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/ex991-pagerdutyq3fy27earni.htm"
+  },
+  "f:S:1": {
+   "text": "S results report (8-K 2.02) at 2026-12-03T21:12Z: SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results -- Exhibit 99.1 SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results Revenue grew 22% year-over-year to $314.7 million ARR grew 21% year-over-year to $1.276 billion Raising Fiscal Year 2027 Outlook for Revenue, Non-GAAP Operating Income and EPS MOUNTAIN VIEW, Calif. \u2013 December 3, 2026 \u2013 SentinelOne, Inc. (NYSE: S) today announced financial results for the thi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm"
+  },
+  "f:SWBI:1": {
+   "text": "SWBI results report (8-K 2.02) at 2026-12-03T21:05Z: Smith & Wesson Brands, Inc. Reports -- Exhibit 99.1 Smith & Wesson Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results - Q2 Net Sales of $151.8 Million - Q2 Gross Margin of 28.0% - Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share - Increasing Outlook on Strong Demand - Acquired Savage Arms MARYVILLE, Tenn., December 3, 2026 \u2013 Smith & Wesson Brands, Inc. (NASDAQ Global Select: SWBI), a U.S.-based leader in firearm manufacturi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/swbi-ex99_1.htm"
+  },
+  "f:VEEV:1": {
+   "text": "VEEV results report (8-K 2.02) at 2026-12-03T21:05Z: FOR IMMEDIATE RELEASE -- Exhibit 99.1 FOR IMMEDIATE RELEASE Veeva Announces Fiscal 2027 Third Quarter Results Total Revenues of $953.4M, up 18% Year Over Year Subscription Revenues of $792.2M, up 16% Year Over Year PLEASANTON, CA \u2014 Dec 3, 2026 \u2014 Veeva Systems Inc. (NYSE: VEEV), a leading provider of industry cloud solutions for the global life sciences industry, today announced results for its third quarter ended October 31, 2026. \u201cWe are ente",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm"
+  },
+  "f:WLTH:1": {
+   "text": "WLTH results report (8-K 2.02) at 2026-12-03T21:06Z: Wealthfront Reports Fiscal Third Quarter 2027 Results -- Wealthfront Reports Fiscal Third Quarter 2027 Results Total Platform Assets up 8% year-over-year to $101 billion at the end of the quarter Funded clients up 12% year-over-year to 1.55 million at the end of the quarter Funded accounts up 13% year-over-year, surpassing 2 million funded accounts at the end of the quarter Palo Alto, CA - December 3, 2026 - Wealthfront Corporation (Nasdaq: WL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm"
+  },
+  "f:ZUMZ:1": {
+   "text": "ZUMZ results report (8-K 2.02) at 2026-12-03T21:15Z: Zumiez Inc. Announces Fiscal 2026 Third Quarter Results -- EXHIBIT 99.1 Zumiez Inc. Announces Fiscal 2026 Third Quarter Results LYNNWOOD, Wash., Dec. 03, 2026 (GLOBE NEWSWIRE) -- Zumiez Inc. (NASDAQ: ZUMZ) a leading specialty retailer of apparel, footwear, equipment and accessories for young men and women, today reported results for the third quarter ended October 31, 2026. Net sales for the third quarter ended October 31, 2026 (13 weeks) decr",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved -4.1%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved -4.3%"
+  },
+  "g:ZUMZ": {
+   "text": "ZUMZ promised: for the quarter it has just reported it had promised revenue of $222.0 million to $226.0 million (on 2026-09-10); its record over its last 8 quarterly promises: kept 88%, beat 25%; its new promise for the next quarter is $253.0 million to $259.0 million, which asks for -12% over the year-ago quarter after -7% in its last quarter on file. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -1.6%, Russell 2000 (IWM) -0.4%, S&P 500 futures -0.5%, VIX +7.7% (before the open)"
+  },
+  "m:LNT": {
+   "text": "LNT (ALLIANT ENERGY CORP; Electric & Other Services Combined) -4.9% since the close (overnight), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:PATH": {
+   "text": "PATH (UiPath, Inc.; Services-Prepackaged Software) -9.8% since the close (before the open), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:PD": {
+   "text": "PD (PagerDuty, Inc.; Services-Prepackaged Software) +14.5% since the close (before the open), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "m:S": {
+   "text": "S (SentinelOne, Inc.; Services-Prepackaged Software) +9.9% since the close (before the open), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:SWBI": {
+   "text": "SWBI (SMITH & WESSON BRANDS, INC.; Ordnance & Accessories, (No Vehicles/Guided Missiles)) +11.7% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:TTD": {
+   "text": "TTD (Trade Desk, Inc.; Services-Computer Programming, Data Processing, Etc.) +8.6% since the close (before the open), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:VEEV": {
+   "text": "VEEV (VEEVA SYSTEMS INC; Services-Prepackaged Software) -8.8% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:WLTH": {
+   "text": "WLTH (WEALTHFRONT CORP; Finance Services) +10.4% since the close (overnight), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:ZUMZ": {
+   "text": "ZUMZ (Zumiez Inc; Retail-Apparel & Accessory Stores) -13.9% since the close (before the open), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "n:ZUMZ": {
+   "text": "ZUMZ accounts: market value $197.4 m; cash and equivalents $42.2 m (2026-10-31; investments not counted); revenue $916.8 m over the four quarters to 2026-10-31; net income $7.5 m over the four quarters to 2026-10-31"
+  },
+  "p:LNT~WEC": {
+   "text": "LNT and WEC: market-adjusted daily returns correlated 0.89 over the last 250 sessions; WEC +1.0% since the close"
+  },
+  "p:PD~DOCU": {
+   "text": "PD and DOCU: market-adjusted daily returns correlated 0.69 over the last 250 sessions; DOCU +8.3% since the close"
+  },
+  "p:ZUMZ~AEO": {
+   "text": "ZUMZ and AEO: market-adjusted daily returns correlated 0.44 over the last 250 sessions; AEO -0.0% since the close"
+  },
+  "r:gold": {
+   "text": "the stocks that moved most with gold over the year, today: RGLD -1.3% (its rate implies -1.7%), NEM -2.3% (its rate implies -1.9%), HL -4.1% (its rate implies -2.6%), MUX -2.8% (its rate implies -2.4%), DC -2.2% (its rate implies -2.5%), CDE -4.1% (its rate implies -2.3%)"
+  },
+  "s18": {
+   "text": "2026-12-04T11:39Z finance.yahoo.com: UiPath Growth Trajectory Uncertain Despite Upbeat Quarterly Results, Truist Says -- UiPath's (PATH) growth trajectory faces uncertainty despite better-than-expected fiscal third-quarte",
+   "url": "https://finance.yahoo.com/technology/articles/uipath-growth-trajectory-uncertain-despite-113918862.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-04T11:57Z finance.yahoo.com: SentinelOne Jumps on Record Profitability and a $300 Million Buyback -- Non-GAAP operating margin more than doubled to 14.4% from 6.8% a year earlier",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-jumps-record-profitability-300-115706480.html?.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-12-04T13:29Z finance.yahoo.com: Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage) -- The Dow Jones rose while the Nasdaq tumbled as AI stocks sold off on an OpenAI revenue report. November jobs data is due.",
+   "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-04T13:13Z finance.yahoo.com: Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks -- Tech futures tumble as OpenAI news hits Anthropic, Nvidia on renewed AI fears. The jobs report looms.",
+   "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-04T13:02Z finance.yahoo.com: Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps -- Investing.com - U.S. stock index futures fell on Friday, with technology shares leading declines after a report that OpenAI had fallen short of its internal revenue targets reignited concerns about the returns on massive investments in artificial intelligence.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html?.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-04T12:36Z finance.yahoo.com: Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today\u2019s Market -- The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+   "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/microsoft%2C-oracle%2C-nvidia%2C.html?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-04T10:49Z stocktwits.com: Stock Futures Slide As AI Fears Rattle Tech \u2014 NVDA, S, AMZN In Focus, While Jobs Data Looms -- Oil prices extended losses as rising U.S. supplies eased concerns over Middle East disruptions.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss"
+  },
+  "x:S": {
+   "text": "S: the market carried -0.8% (beta 1.44); its industry (Services-Prepackaged Software, 103 stocks) moved -0.2%; left over after the market and its drivers +10.7%"
+  },
+  "x:TTD": {
+   "text": "TTD: the market carried -0.7% (beta 1.15); its industry (Services-Computer Programming, Data Processing, Etc., 27 stocks) moved -0.1%; left over after the market and its drivers +9.2%"
+  },
+  "z:LNT": {
+   "text": "LNT mosaic: at the close of 2026-12-03, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.5% (the usual stock: 0.3%); a sale of new shares 4.9% (the usual stock: 0.9%; raised most by 2 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:TTD": {
+   "text": "TTD mosaic: at the close of 2026-12-03, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.4% (the usual stock: 0.4%); a restructuring or a write-off 7.5% (the usual stock: 0.3%; raised most by 63% below its 52-week high, 1 restructuring or write-off notice in three years); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Before the open the fall is in technology, not in everything: SPY -0.6%, the Nasdaq 100 -1.6%, the Russell 2000 -0.4%, VIX +7.7% (k). The median of 59 chip stocks is -4.3% and of 8 circuit-board makers -4.1% (g:3674, g:3672), yet only 2 of 2,441 stocks are outside their 9-in-10 range, both on their own results: the chip stocks' ranges are wide enough to hold a 4% to 5% fall. The cause is reported, press only (case 300dd5fb): a newspaper report, citing unnamed people, that OpenAI is behind its own revenue target for the quarter (s32, s33; a news agency's account, read). The press quotes the company answering in general terms without denying it; nothing first-hand was found. Also reported: Asian markets fell on it overnight; traders expect the Federal Reserve to raise rates at its meeting of December 8-9 (the news agency's account, read). Gold is -2.9%, one and a half times its usual day, and gold miners follow at their usual rate (d:gold, r:gold); oil is -2.3%, reported as rising U.S. stocks of crude (d:oil, s34, read). The monthly jobs report came out at 13:30Z, the minute this check was read: no price here reflects it.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3672",
+   "d:gold",
+   "r:gold",
+   "d:oil",
+   "s32",
+   "s33",
+   "s34",
+   "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-04T1330Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-04T10:37:00Z",
+    "quote": "A Wall Street Journal report said that OpenAI is falling behind internal targets it set for fourth-quarter revenue",
+    "says": "A news agency (Reuters, on Yahoo): Nasdaq 100 futures fell more than 2% after a newspaper reported, citing people familiar with the matter, that OpenAI is behind its own fourth-quarter revenue target; AMD, Broadcom and Intel fell 4.5% to 6.3% before the bell, CoreWeave, Nebius and IREN 6.2% to 7.5%, Nvidia 4.3%; a jobs report was due; traders expect a rate rise on December 8-9",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-12T21:30:00Z",
+    "quote": "OpenAI committed to pay us up to approximately $6.5 billion through May 31, 2031",
+    "says": "CoreWeave's quarterly report (filed 2026-11-12): OpenAI committed up to about $6.5 billion through May 2031 under a September 2025 order and is expected to be a significant customer; two customers brought 24% and 30% of third-quarter revenue",
+    "ticker": "CRWV",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-09-11T20:30:00Z",
+    "quote": "Remaining performance obligations were $664 billion and $455 billion as of August 31, 2026 and 2025, respectively.",
+    "says": "Oracle's quarterly report (filed 2026-09-11): contracted work not yet delivered was $664 billion at August 31, 2026, against $455 billion a year before, about 13% of it due as revenue within twelve months",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-06-22T20:30:00Z",
+    "quote": "No single customer accounted for 10% or more of our total revenues in fiscal 2026, 2025 or 2024.",
+    "says": "Oracle's annual report (filed 2026-06-22): no single customer brought a tenth of its revenue in fiscal 2026",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T21:07:00Z",
+    "quote": "Comparable sales increased 5.8%",
+    "says": "Ulta Beauty's release of December 3: net sales up 7.8%, comparable sales up 5.8%, and it raised its guidance for the year",
+    "ticker": "ULTA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T21:06:00Z",
+    "quote": "we are raising our full year Fiscal 2027 guidance for ARR growth, revenue and operating margin",
+    "says": "Docusign's release of December 3: revenue of $896.9 million, up 9.6%, and raised guidance for the year",
+    "ticker": "DOCU",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T13:14:00Z",
+    "quote": "YouTube, Google and Yahoo have not confirmed active negotiations, and no timeline has been disclosed.",
+    "says": "A news site, relaying a subscription publication: YouTube is considering letting outside advertising platforms buy and sell its ad space; none of the companies has confirmed it, and no timeline or scope is known. The page does not name The Trade Desk",
+    "ticker": "TTD",
+    "tier": "reported",
+    "url": "https://www.tokenpost.com/news/business/68523"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Its usual report move is 18.5%, so this is still a modest one for it (e:SWBI).",
+    "cause": "Smith & Wesson is +11.7%, from +9.3% last night, on the same release: sales up 21.8% and a raised outlook after a sharp rise in orders in late November (f:SWBI:1, m:SWBI).",
+    "evidence": [
+     "f:SWBI:1",
+     "m:SWBI",
+     "e:SWBI"
+    ],
+    "kind": "verified",
+    "t": "SWBI"
+   },
+   {
+    "beneath": "Revenue up 1%, net income down 9%, a larger buyback (f:WLTH:1): the open will price it.",
+    "cause": "Wealthfront still shows +10.4%, but on last night's after-hours trade: it has not traded this morning (m:WLTH, f:WLTH:1).",
+    "evidence": [
+     "f:WLTH:1",
+     "m:WLTH"
+    ],
+    "kind": "verified",
+    "t": "WLTH"
+   },
+   {
+    "beneath": "The relay itself says none of the companies has confirmed talks and that the scope and timing are unknown. Nothing first-hand from YouTube, Google or The Trade Desk. The stock was 63% below its 52-week high before this (z:TTD), so a small piece of news moves it a long way.",
+    "cause": "The Trade Desk is +8.6% with no filing (m:TTD). Reported, press only (case 69287673): a news site says YouTube is considering letting outside advertising platforms buy and sell its ad space (a relay, read and quoted). That The Trade Desk is among the platforms considered comes only from a search summary of a page that refuses programs: not read.",
+    "evidence": [
+     "m:TTD",
+     "x:TTD",
+     "z:TTD",
+     "https://www.tokenpost.com/news/business/68523"
+    ],
+    "kind": "reported",
+    "t": "TTD"
+   },
+   {
+    "beneath": "The mosaic gave it a 4.9% chance of a share sale within 20 sessions, because of a registration on file (z:LNT): no filing has come.",
+    "cause": "Alliant Energy still shows -4.9% on the single trade of 21:09Z last night; it has not traded since, there is no filing, and its partners are up about 1% this morning (m:LNT, p:LNT~WEC). Inferred: a stray print, to be settled at the open.",
+    "evidence": [
+     "m:LNT",
+     "p:LNT~WEC",
+     "z:LNT"
+    ],
+    "kind": "inferred",
+    "t": "LNT"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Three limits. The report is about one private company's target, from unnamed people, and the company has not confirmed it. Oracle's filing does not name which customers make up its $664 billion. And none of these stocks is outside its range: a 4% to 8% fall is within what the scan allowed them for a week (two outside 9-in-10 in all, neither an AI stock). This is the third such scare since November 19-20, when chip stocks fell far more.",
+    "cause": "Reported, press only (case 300dd5fb): a newspaper says OpenAI is behind its own revenue target. By the watch, before the open: CoreWeave -8.2%, Oracle -5.8%, Bloom Energy -5.4%, Intel -5.1%, AMD -4.9%, Super Micro -4.9%, Dell -4.8%, Nvidia -4.4%, Broadcom -4.4%, Vertiv -4.3%, Micron -4.0%, Microsoft -2.5%; the median chip stock -4.3% (g:3674). Apple +0.5%, Meta +0.1% and Alphabet -0.6% are barely touched.",
+    "evidence": [
+     "k",
+     "g:3674",
+     "g:3672",
+     "s30",
+     "s31",
+     "s32",
+     "s33",
+     "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+     "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+     "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+     "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred, with the companies' own filings beneath it (case 9c33901f, first-hand): the stocks that fall most are those whose future sales are contracts a few AI buyers have promised to pay for years ahead. CoreWeave's quarterly report says OpenAI committed up to about $6.5 billion through May 2031 and that two customers brought 24% and 30% of its revenue last quarter. Oracle's says its contracted work not yet delivered grew from $455 billion to $664 billion in a year, with only about 13% of it due within twelve months, while its annual report says no customer was a tenth of revenue through May 2026: its exposure is in promises, not in sales already made. Chip makers stand one step behind: they sell to those who build for such buyers. Companies that fund AI from their own profits and do not depend on OpenAI paying them (Apple, Meta, Alphabet) hold.",
+    "members": [
+     "CRWV",
+     "ORCL",
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "INTC",
+     "MU",
+     "MSFT",
+     "SMCI",
+     "DELL",
+     "VRT",
+     "BE"
+    ],
+    "name": "The OpenAI report: the fall follows who is owed money by it",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+      ],
+      "t": "IREN",
+      "why": "an AI data-centre host, -4.9% by the watch; the news agency names it among the fallers"
+     },
+     {
+      "evidence": [
+       "g:3674"
+      ],
+      "t": "ANET",
+      "why": "network gear for the same data centres, -3.3% by the watch"
+     }
+    ],
+    "watch": "Any first-hand word from OpenAI or from a company that names it as a customer; whether the fall deepens past the stocks' ranges at the open; Oracle's results, due this month."
+   },
+   {
+    "beneath": "Reported: an analyst called UiPath's growth path uncertain despite the quarter (s18), and SentinelOne's board approved a $300 million share buyback (s22). Docusign, which moved with UiPath and PagerDuty for a year, is +8.3% on its own raised guidance (p:PD~DOCU; its release, read and quoted).",
+    "cause": "Unchanged in cause (each company's own release; case 1e7dd960), changed a little in size. PagerDuty +14.5%, from +12.0% last night, and Veeva -8.8%, from -8.6%: both outside their 9-in-10 range (m:PD, m:VEEV, f:PD:1, f:VEEV:1). UiPath -9.8%, from -12.5% (m:PATH, f:PATH:1). SentinelOne +9.9%, from +13.8% (m:S, f:S:1).",
+    "evidence": [
+     "m:PD",
+     "m:VEEV",
+     "m:PATH",
+     "m:S",
+     "f:PD:1",
+     "f:VEEV:1",
+     "f:PATH:1",
+     "f:S:1",
+     "x:S",
+     "s18",
+     "s22",
+     "p:PD~DOCU",
+     "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "As last night: the two that guided the next quarter lower fell, the two that raised rose. Inferred for this morning: SentinelOne gave back about four points as the market turned down (its beta is 1.4; x:S), and UiPath recovered some as buyers stepped in; neither changes the cause.",
+    "members": [
+     "PD",
+     "VEEV",
+     "PATH",
+     "S"
+    ],
+    "name": "Last night's software reports, at the open",
+    "read_through": [
+     {
+      "evidence": [
+       "p:PD~DOCU",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
+      ],
+      "t": "DOCU",
+      "why": "moved with PagerDuty for a year (0.69); +8.3% on its own raise"
+     }
+    ],
+    "watch": "Where the four settle by the close."
+   },
+   {
+    "beneath": "Zumiez's profit was flattered: $0.12 of its $0.27 a share came from tariff refunds (f:ZUMZ:1). It is a $197 million company, 57% below its high before this (n:ZUMZ, e:ZUMZ). Its partners, other clothing chains, did not move (p:ZUMZ~AEO): its own news.",
+    "cause": "Zumiez: net sales fell 6.7% to $223.2 million, comparable sales in the 31 days to December 1 fell 10.6%, and it guided the holiday quarter to $253 to $259 million, which asks for -12% on a year ago (f:ZUMZ:1, g:ZUMZ; case 54e8565b); -13.9% (m:ZUMZ). Ulta Beauty, the same evening: net sales up 7.8%, comparable sales up 5.8%, guidance for the year raised (its release, read and quoted); +3.1% by the watch.",
+    "evidence": [
+     "f:ZUMZ:1",
+     "g:ZUMZ",
+     "m:ZUMZ",
+     "n:ZUMZ",
+     "e:ZUMZ",
+     "p:ZUMZ~AEO",
+     "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: the same week's reports split by what is sold, not by 'the consumer': Ulta and Macy's raised, while Build-A-Bear, Victoria's Secret and now Zumiez fell on weaker holiday guides.",
+    "members": [
+     "ZUMZ",
+     "ULTA"
+    ],
+    "name": "The shopper splits: beauty raises, teen clothing cuts",
+    "read_through": [
+     {
+      "evidence": [
+       "p:ZUMZ~AEO"
+      ],
+      "t": "AEO",
+      "why": "moved with Zumiez for a year (0.44); flat this morning"
+     }
+    ],
+    "watch": "Holiday sales updates from the other teen and mall chains."
+   }
+  ],
+  "threads": [
+   "The jobs report (13:30Z): its numbers and the market's reaction, and what they do to the rate rise expected on December 8-9.",
+   "The OpenAI report: any first-hand word; whether AI stocks leave their ranges at the open.",
+   "Veeva, UiPath, PagerDuty, SentinelOne, Zumiez at the close; Wealthfront's and Alliant's first trades.",
+   "Day two of the encryption warning: security stocks are flat to -2% before the open, crypto stocks about flat.",
+   "Exelixis's FDA date is March 3, 2027 (corrected last night); the calendar fix waits for the person's OK. Vanda's date is December 12.",
+   "Cintas and UniFirst: the court's ruling on the restraining order. DexCom's Medicare draft and Biogen's release at their source.",
+   "Today: the against-the-analysts readout (21:47Z) and the first week-end scan of the moonshot reading."
+  ],
+  "unexplained": [
+   {
+    "t": "FRHC",
+    "tried": "-6.0%, outside its 2-in-3 range only: no filing since the close, no story in its feed, and a web search found nothing dated today (m:FRHC); it rose 3.0% and 4.3% in the last two sessions (h:FRHC)"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-04T13:36:56Z",
+ "sourced": {
+  "LNT": "no source: the reasoner's own",
+  "Last night's software reports, at the open": "an independent record",
+  "SWBI": "the company's own filing or release",
+  "TTD": "press only",
+  "The OpenAI report: the fall follows who is owed money by it": "the company's own filing or release",
+  "The shopper splits: beauty raises, teen clothing cuts": "the company's own filing or release",
+  "WLTH": "the company's own filing or release"
+ }
+}
