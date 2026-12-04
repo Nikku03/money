@@ -300,3 +300,10 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   item 3.02 is $750M of convertible preferred sold to fund a $2.05bn purchase (read first-hand).
 - Standing-step gap found: the after-close `expect radar --record` misses companies that report after the next
   close; run it for the session after next too. `fdadates read --from 2026` found no new documents.
+
+## 2026-12-04 against-the-analysts readout 1 of 3 (reports Nov 30 - Dec 3)
+- `against score` (as printed): "Recorded 24, judged 13, void 1 (the report was out). The habit's guess was closer in 62%, the analysts in 38%; median miss 1.23% against 1.55%. The revenue beat the analysts in 92%. The 2-in-3 range held 77%, the 9-in-10 range 100%." Second guess: closer in 54%, median miss 1.56%; 2-in-3 held 85%, 9-in-10 92%. "Under 30 judged lines this says nothing yet."
+- Brain closer: BOX, OKTA, NTAP, FIVE, RBRK, ASAN, CRM, VSXY (8). Analysts closer: MRVL, NCNO, CRDO, CXM, SIG (5). Sizes: NTAP delivered $2,300M against the brain's $2,158M and the analysts' $2,108M (both far under, outside the 2-in-3 range); SIG $1,346M was under both (the one company under the analysts); CRDO $540M against the brain's $572M (habit overshot; the second guess $556M was inside its range).
+- Void: Zscaler. It released its quarter on 2026-11-23 (8-K 2.02 at 12:33Z, with its agreement to be acquired by CrowdStrike), four days before the line was written on 11-27; the calendar's guess of Dec 2 was wrong. My error in recording; the engine voided it correctly. Lesson: before `against add`, check EDGAR for an 8-K 2.02 since the quarter's end.
+- By hand, from filings not yet in the library (official judging waits for the library): Veeva $953.4M (10-Q filed 2026-12-04T21:06Z) against the brain's $960.6M and the analysts' $935.2M; UiPath $461.4M (release) against $460.9M and $443.0M; Samsara $541.2M (release) against $542.1M and $515.2M. All three: the brain closer, inside the 2-in-3 range.
+- Next: readout 2 on Dec 11 (LULU, AVGO, PLAB, ADBE, PL), readout 3 on Dec 18 (JBL, MU).
