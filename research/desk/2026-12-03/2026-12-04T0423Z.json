@@ -1,0 +1,306 @@
+{
+ "asof": "2026-12-03",
+ "at": "2026-12-04T04:23:44Z",
+ "calls": [],
+ "case_sha": "76a8e6627a2cd47f",
+ "check": "2026-12-04T0423Z",
+ "claims_noted": 4,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin -12.1% since the close (its usual day: 2.7%)"
+  },
+  "d:oil": {
+   "text": "oil -3.8% since the close (its usual day: 3.7%)"
+  },
+  "e:S": {
+   "text": "S expected: before the report: into the report it ran up: +1.1 of its usual months against the market over 21 sessions (+1.0 over 5, +1.5 over 63); 0% below its 52-week high; its usual report move 5.6%, last 7.6%; at its last eight reports it rose 38% of the time, mean -0.49 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean +0.34%; their kinds: confirmed 28, priced in 22, no reaction 19, "
+  },
+  "e:SWBI": {
+   "text": "SWBI expected: before the report: into the report it ran up: +3.2 of its usual months against the market over 21 sessions (+2.1 over 5, +2.7 over 63); 0% below its 52-week high; its usual report move 18.5%, last 3.4%; at its last eight reports it rose 62% of the time, mean +0.18 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 45% rose on the report session (all reports 51%), mean +1.05%; their kinds: priced in 40, confirmed 28, no reaction "
+  },
+  "e:VEEV": {
+   "text": "VEEV expected: before the report: into the report it kept close to the market: -0.8 of its usual months against the market over 21 sessions (-0.8 over 5, -0.1 over 63); 17% below its 52-week high; its usual report move 9.0%, last 0.5%; at its last eight reports it rose 62% of the time, mean +0.36 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 51% rose on the report session (all reports 51%), mean -0.26%; their kinds: surprise down 33, surp"
+  },
+  "e:WLTH": {
+   "text": "WLTH expected: before the report: into the report it kept close to the market: -0.5 of its usual months against the market over 21 sessions (-0.6 over 5, +0.3 over 63); 31% below its 52-week high; its usual report move 14.5%, last 8.0%; at its last eight reports it rose 25% of the time, mean -0.82 of its usual move; VIX 18.5, the market -2.0% over the last month. Of the 100 most similar past setups, 46% rose on the report session (all reports 51%), mean +0.10%; their kinds: surprise down 33, no "
+  },
+  "f:PATH:1": {
+   "text": "PATH results report (8-K 2.02) at 2026-12-03T21:13Z: UiPath Reports Third Quarter Fiscal 2027 Financial Results -- UiPath Reports Third Quarter Fiscal 2027 Financial Results Revenue of $461 million increased 12 percent year-over-year ARR of $1.998 billion increased 12 percent year-over-year GAAP operating income of $80 million and non-GAAP operating income of $133 million NEW YORK, NY \u2013 December 3, 2026 \u2013 UiPath, Inc. (NYSE: PATH), a leader in business orchestration and automation, today announc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm"
+  },
+  "f:PD:1": {
+   "text": "PD results report (8-K 2.02) at 2026-12-03T21:07Z: PagerDuty Announces Third Quarter Fiscal 2027 Financial Results -- PagerDuty Announces Third Quarter Fiscal 2027 Financial Results Third quarter revenue increased 1% year over year to $126 million Annual Recurring Revenue (\u201cARR\u201d) grew year over year to $504 million Third quarter operating income was $13 million; non-GAAP operating income was $40 million Net income was $3 million, representing the sixth consecutive quarter of GAAP profitability S",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000049/ex991-pagerdutyq3fy27earni.htm"
+  },
+  "f:S:1": {
+   "text": "S results report (8-K 2.02) at 2026-12-03T21:12Z: SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results -- Exhibit 99.1 SentinelOne Announces Third Quarter Fiscal Year 2027 Financial Results Revenue grew 22% year-over-year to $314.7 million ARR grew 21% year-over-year to $1.276 billion Raising Fiscal Year 2027 Outlook for Revenue, Non-GAAP Operating Income and EPS MOUNTAIN VIEW, Calif. \u2013 December 3, 2026 \u2013 SentinelOne, Inc. (NYSE: S) today announced financial results for the thi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm"
+  },
+  "f:SWBI:1": {
+   "text": "SWBI results report (8-K 2.02) at 2026-12-03T21:05Z: Smith & Wesson Brands, Inc. Reports -- Exhibit 99.1 Smith & Wesson Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results - Q2 Net Sales of $151.8 Million - Q2 Gross Margin of 28.0% - Q2 EPS of $0.08/Share; Q2 Adjusted EPS of $0.15/Share - Increasing Outlook on Strong Demand - Acquired Savage Arms MARYVILLE, Tenn., December 3, 2026 \u2013 Smith & Wesson Brands, Inc. (NASDAQ Global Select: SWBI), a U.S.-based leader in firearm manufacturi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/swbi-ex99_1.htm"
+  },
+  "f:VEEV:1": {
+   "text": "VEEV results report (8-K 2.02) at 2026-12-03T21:05Z: FOR IMMEDIATE RELEASE -- Exhibit 99.1 FOR IMMEDIATE RELEASE Veeva Announces Fiscal 2027 Third Quarter Results Total Revenues of $953.4M, up 18% Year Over Year Subscription Revenues of $792.2M, up 16% Year Over Year PLEASANTON, CA \u2014 Dec 3, 2026 \u2014 Veeva Systems Inc. (NYSE: VEEV), a leading provider of industry cloud solutions for the global life sciences industry, today announced results for its third quarter ended October 31, 2026. \u201cWe are ente",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm"
+  },
+  "f:WLTH:1": {
+   "text": "WLTH results report (8-K 2.02) at 2026-12-03T21:06Z: Wealthfront Reports Fiscal Third Quarter 2027 Results -- Wealthfront Reports Fiscal Third Quarter 2027 Results Total Platform Assets up 8% year-over-year to $101 billion at the end of the quarter Funded clients up 12% year-over-year to 1.55 million at the end of the quarter Funded accounts up 13% year-over-year, surpassing 2 million funded accounts at the end of the quarter Palo Alto, CA - December 3, 2026 - Wealthfront Corporation (Nasdaq: WL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1524566/000162828026077077/q327earningsrelease.htm"
+  },
+  "g:PATH": {
+   "text": "PATH promised: for the quarter it has just reported it had promised revenue of $440.0 million to $445.0 million (on 2026-09-03); its record over its last 8 quarterly promises: kept 100%, beat 88%; its habit (+4.2% against the midpoint over its last 4 deliveries on file) put the delivery near $460.9 million; its new promise for the next quarter is $502.0 million to $507.0 million, which asks for +5% over the year-ago quarter after +13% in its last quarter on file. Read by fixed rules from its rel"
+  },
+  "g:PD": {
+   "text": "PD promised: for the quarter it has just reported it had promised revenue of $123.0 million to $125.0 million (on 2026-08-27); its record over its last 8 quarterly promises: kept 100%, beat 50%; its new promise for the next quarter is $124.0 million to $126.0 million, which asks for +0% over the year-ago quarter after +1% in its last quarter on file; its promise for the year is $495.5 million to $497.5 million (held +0.5% against its last promise for the same year). Read by fixed rules from its "
+  },
+  "g:S": {
+   "text": "S promised: its new promise for the next quarter is $326.0 million, which asks for +20% over the year-ago quarter after +21% in its last quarter on file. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "g:VEEV": {
+   "text": "VEEV promised: for the quarter it has just reported it had promised revenue of $932.0 million to $935.0 million (on 2026-08-26); its record over its last 8 quarterly promises: kept 100%, beat 100%; its habit (+2.9% against the midpoint over its last 4 deliveries on file) put the delivery near $960.6 million; its new promise for the next quarter is $950.0 million to $953.0 million, which asks for +14% over the year-ago quarter after +18% in its last quarter on file; its promise for the year is $3"
+  },
+  "h:WLTH": {
+   "text": "WLTH against the market, last sessions: 11-27 +1.0%, 11-30 -0.5%, 12-01 +0.9%, 12-02 +2.9%, 12-03 -7.5%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) +0.0%, Russell 2000 (IWM) -0.0%, S&P 500 futures -1.0%, VIX +0.0% (after the close)"
+  },
+  "m:LNT": {
+   "text": "LNT (ALLIANT ENERGY CORP; Electric & Other Services Combined) -4.9% since the close (after the close), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:PATH": {
+   "text": "PATH (UiPath, Inc.; Services-Prepackaged Software) -12.5% since the close (after the close), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:PD": {
+   "text": "PD (PagerDuty, Inc.; Services-Prepackaged Software) +12.0% since the close (after the close), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "m:S": {
+   "text": "S (SentinelOne, Inc.; Services-Prepackaged Software) +13.8% since the close (after the close), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:SWBI": {
+   "text": "SWBI (SMITH & WESSON BRANDS, INC.; Ordnance & Accessories, (No Vehicles/Guided Missiles)) +9.3% since the close (after the close), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:VEEV": {
+   "text": "VEEV (VEEVA SYSTEMS INC; Services-Prepackaged Software) -8.6% since the close (after the close), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:WLTH": {
+   "text": "WLTH (WEALTHFRONT CORP; Finance Services) +10.4% since the close (after the close), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "p:LNT~WEC": {
+   "text": "LNT and WEC: market-adjusted daily returns correlated 0.89 over the last 250 sessions; WEC -0.0% since the close"
+  },
+  "p:PATH~DOCU": {
+   "text": "PATH and DOCU: market-adjusted daily returns correlated 0.67 over the last 250 sessions; DOCU +4.1% since the close"
+  },
+  "p:PATH~NOW": {
+   "text": "PATH and NOW: market-adjusted daily returns correlated 0.69 over the last 250 sessions; NOW +0.1% since the close"
+  },
+  "p:PD~DOCU": {
+   "text": "PD and DOCU: market-adjusted daily returns correlated 0.69 over the last 250 sessions; DOCU +4.1% since the close"
+  },
+  "p:PD~WDAY": {
+   "text": "PD and WDAY: market-adjusted daily returns correlated 0.74 over the last 250 sessions; WDAY -0.3% since the close"
+  },
+  "p:VEEV~CRM": {
+   "text": "VEEV and CRM: market-adjusted daily returns correlated 0.72 over the last 250 sessions; CRM -0.4% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: SBET +0.2% (its rate implies -15.5%), MSTR +1.4% (its rate implies -16.3%), BMNR +0.7% (its rate implies -15.7%), COIN +0.8% (its rate implies -13.3%), ASST +4.5% (its rate implies -19.3%), XXI +1.9% (its rate implies -12.5%)"
+  },
+  "s25": {
+   "text": "2026-12-04T04:08Z finance.yahoo.com: Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys -- Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
+   "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-03T21:50Z finance.yahoo.com: Veeva Systems stock falls despite earnings beat and upbeat guidance -- Investing.com -- Veeva Systems Inc (NYSE:VEEV) reported third quarter fiscal 2027 results Thursday, posting adjusted earnings per share of $2.40, beating the analyst consensus of $2.34 by $0.06. Total revenue came in at $953.4 million, above the consensus estimate of $935.21 million and up 18% YoY from $811.2 million in the same quarter last year. Subscription revenues rose 16% YoY to $792",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-stock-falls-despite-215004173.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-04T02:12Z stocktwits.com: After Losing Nearly A Third In Value This Year, PATH Tumbles More On Soft Forecast \u2013 Retail Turns Bullish -- The growth of generative AI solutions has emerged as a competitive threat for UiPath and has pressured its stock in the last few years.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/after-losing-nearly-a-third-in-value-this-year-path-tumbles-more-on-soft-forecast-retail-turns-bullish/cN540dbR9Au?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-03T22:30Z finance.yahoo.com: UiPath stock sinks as revenue guidance disappoints -- Investing.com -- UiPath Inc (NYSE:PATH) reported third-quarter fiscal 2027 results that beat analyst estimates on both earnings and revenue, but issued fourth-quarter revenue guidance that fell short of expectations, sending shares down 8.5% in after-hours trading Thursday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-stock-sinks-revenue-guidance-223038155.html?.tsrc=rss"
+  },
+  "x:LNT": {
+   "text": "LNT: the market carried +0.0% (beta -0.04); 10-year yield carried -0.0% (-6.87% per point, t -4.5); its industry (Electric & Other Services Combined, 13 stocks) moved +0.0%; left over after the market and its drivers -4.9%"
+  },
+  "z:LNT": {
+   "text": "LNT mosaic: at the close of 2026-12-03, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.5% (the usual stock: 0.3%); a sale of new shares 4.9% (the usual stock: 0.9%; raised most by 2 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Two different evenings. Until the after-hours session ended at 8 pm New York time the market was flat: SPY -0.1%, the Nasdaq 100 +0.0%, the Russell 2000 -0.0% (k), and only 3 of 2,441 stocks were outside their 9-in-10 range, all three on their own results. Then, later in the evening, S&P 500 futures fell to -1.0% (k) and Nasdaq futures to about -2.0% (the price feed, percent only). Reported, press only (case 300dd5fb): a newspaper report, citing unnamed people, that OpenAI's revenue is running short of its own target (s25, a headline the reader may not open; a relay of it was read). No stock in the bank has traded on that report yet: every after-hours price here is from before it. The figures in that report come from inside a private company and are not kept here. The case file's oil -3.8% and bitcoin -12.1% lines are measured against their own previous daily close, not the stock close: oil's fall was Thursday's session; bitcoin fell about 9% during the session and about 4% more since (d:oil, d:bitcoin; the price feed). The crypto stocks did not move further after hours (r:bitcoin). How Thursday closed, by the price feed: SPY +0.0%, the Nasdaq 100 +0.9%, the Russell 2000 -0.1%. The encryption warning's two sides both held to the close (case 3a33a750): security stocks kept gains of 10% to 18% and Strategy ended -15.5%, Coinbase -9.9%. The morning's falls on thinner guidance grew or held: C3.ai -34.5%, Build-A-Bear -33.7%, Victoria's Secret -28.3%, Blue Bird -24.2%, DexCom -15.9%, Hormel -11.6%; Biogen ended +18.7% and SAIC +12.8%.",
+  "backdrop_evidence": [
+   "k",
+   "s25",
+   "d:oil",
+   "d:bitcoin",
+   "r:bitcoin",
+   "https://www.kucoin.com/news/flash/u-s-major-stock-index-futures-drop-amid-openai-revenue-miss",
+   "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?range=5d&interval=30m&includePrePost=true"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-04T0423Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-04T03:09:00Z",
+    "quote": "the three major U.S. index futures declined rapidly",
+    "says": "A relay (an exchange's news flash, time zone not stated) of a newspaper report citing unnamed people: OpenAI's fourth-quarter revenue is short of its own target; the three main U.S. index futures fell quickly on it. Press only; the newspaper's own article is behind a paywall and was not read",
+    "tier": "reported",
+    "url": "https://www.kucoin.com/news/flash/u-s-major-stock-index-futures-drop-amid-openai-revenue-miss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T04:29:00Z",
+    "says": "The price feed's 30-minute bars for index futures, oil, gold, bitcoin and large stocks, used for percent moves only (during Thursday's session, to 8 pm New York time, and since); no price is kept",
+    "tier": "reported",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?range=5d&interval=30m&includePrePost=true"
+   },
+   {
+    "direction": "none",
+    "published": "2026-10-29T20:05:00Z",
+    "quote": "The updated PDUFA target action date is March 3, 2027.",
+    "says": "Exelixis's quarterly report of October 29, 2026: the FDA extended its review of zanzalintinib by three months; the decision date is March 3, 2027, not December 3, 2026",
+    "ticker": "EXEL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/exel-20261002.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T12:41:36.000Z",
+    "quote": "at a purchase price of $1,000 per share, for an aggregate purchase price of $750.0 million",
+    "says": "Core & Main's 8-K: it will buy Harrington Industrial Plastics for $2.05 billion in cash and sell $750.0 million of 7% convertible preferred stock to an investor to help pay for it",
+    "ticker": "CNM",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856525/000119312526485974/d93295d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T22:28:00Z",
+    "quote": "Cintas and UniFirst believe the Mergers are lawful and intend to contest the Actions. The Merger Agreement remains in effect.",
+    "says": "Cintas's 8-K: the FTC and seven state attorneys general sued on December 2 to block its purchase of UniFirst; Canada's Competition Bureau applied to prohibit it; both companies will contest",
+    "ticker": "CTAS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-03T21:08:00Z",
+    "quote": "Canada\u2019s Competition Bureau filed an application requesting that Canada\u2019s Competition Tribunal prohibit the Mergers",
+    "says": "UniFirst's 8-K, the same facts in its own filing",
+    "ticker": "UNF",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/717954/000119312526486962/d106295d8k.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "It had run up into the report (+3.2 of its usual months against the market) and sat at its 52-week high (e:SWBI). The tested lean says a run-up makes a fall on the report more likely, not certain (X1a), and here it rose. Its usual report move is 18.5%, so +9.3% is half of one.",
+    "cause": "Smith & Wesson reported net sales of $151.8 million, up 21.8%, a gross margin of 28.0% against 24.3%, and raised its outlook after 'a sharp increase in order rates from our customers during the second half of November'; it also bought Savage Arms (f:SWBI:1). +9.3% (m:SWBI).",
+    "evidence": [
+     "f:SWBI:1",
+     "m:SWBI",
+     "e:SWBI"
+    ],
+    "kind": "verified",
+    "t": "SWBI"
+   },
+   {
+    "beneath": "Inferred: the buyback and relief, not growth. It had fallen 7.5% in the session before the report (h:WLTH), so most of the jump returns that day; its usual report move is 14.5% (e:WLTH).",
+    "cause": "Wealthfront reported revenue of $94.0 million, up 1%, with net income down 9%; platform assets rose 8% to $101 billion and its board added $150 million to its share buyback (f:WLTH:1). +10.4% (m:WLTH).",
+    "evidence": [
+     "f:WLTH:1",
+     "m:WLTH",
+     "h:WLTH",
+     "e:WLTH"
+    ],
+    "kind": "verified",
+    "t": "WLTH"
+   },
+   {
+    "beneath": "One thing would change that reading: before this move the mosaic gave it a 4.9% chance of a share sale in the next 20 sessions, against 0.9% for the usual stock, because it has a registration on file (z:LNT). No such filing has come.",
+    "cause": "Alliant Energy shows -4.9% after hours on a last trade at 21:09Z, minutes after the close, with no filing and no story (m:LNT); its partners, the other utilities, are flat (p:LNT~WEC). Inferred: one thin after-hours trade, not news.",
+    "evidence": [
+     "m:LNT",
+     "x:LNT",
+     "p:LNT~WEC",
+     "z:LNT"
+    ],
+    "kind": "inferred",
+    "t": "LNT"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "UiPath is the clean case of knowing the number and not the stock: the engine's habit put its delivery near $460.9 million and it delivered $461 million (g:PATH), yet the stock fell 12.5% on the next promise. Veeva's own release adds one thing its headline does not: 'With all top 20 CRM decisions now complete, Veeva has secured a total of 14 top 20 commitments', so six of the twenty largest drug makers chose otherwise (f:VEEV:1); inferred, that may weigh too. PagerDuty's jump rests on profit and a raise, not growth: its revenue grew 1% (f:PD:1). The partners of all four were flat after hours (p:VEEV~CRM, p:PATH~NOW, p:PD~WDAY), so these are each company's own news, not a move in software. SentinelOne reported the day security stocks jumped on the encryption warning; it had run up into the report and sat at its 52-week high (e:S).",
+    "cause": "Each from the company's own release (case 1e7dd960). Veeva reported revenue of $953.4 million, up 18%, above the $932 to $935 million it had promised, and guided the next quarter to $950 to $953 million: no higher than the quarter it has just reported (f:VEEV:1, g:VEEV); -8.6%, outside its 9-in-10 range (m:VEEV). UiPath reported revenue of $461 million, up 12%, and guided the next quarter to $502 to $507 million, which asks for +5% on a year ago after +13% (f:PATH:1, g:PATH); -12.5%, outside its 9-in-10 range (m:PATH). PagerDuty reported revenue of $126 million, above the $123 to $125 million it had promised, and now expects $495.5 to $497.5 million for the year (f:PD:1, g:PD); +12.0%, outside its 9-in-10 range (m:PD). SentinelOne reported revenue up 22% to $314.7 million, raised its outlook for the year and guided the next quarter to $326 million, +20% (f:S:1, g:S); +13.8% (m:S).",
+    "evidence": [
+     "f:VEEV:1",
+     "f:PATH:1",
+     "f:PD:1",
+     "f:S:1",
+     "g:VEEV",
+     "g:PATH",
+     "g:PD",
+     "g:S",
+     "m:VEEV",
+     "m:PATH",
+     "m:PD",
+     "m:S",
+     "e:VEEV",
+     "e:S",
+     "s4",
+     "s5",
+     "s8",
+     "p:VEEV~CRM",
+     "p:PATH~NOW",
+     "p:PD~WDAY"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred: all four beat what they had promised, and the two that fell are the two whose next promise slows. Reported for UiPath: its guide's midpoint is below the analysts' $520.6 million, and its finance chief blamed currency and the economy (s8, read; s5). Reported for Veeva, an opinion: the beat was 'already priced in' after a rise of nearly 50% in six months (s4, read). That sits oddly with the case file: before the report Veeva was 17% below its 52-week high and behind the market over the last month (e:VEEV).",
+    "members": [
+     "VEEV",
+     "PATH",
+     "PD",
+     "S"
+    ],
+    "name": "Software after the close: the next promise decided, not the quarter",
+    "read_through": [
+     {
+      "evidence": [
+       "p:PATH~DOCU",
+       "p:PD~DOCU"
+      ],
+      "t": "DOCU",
+      "why": "moved with UiPath and PagerDuty for a year (0.67, 0.69); it also reported tonight and is +4.1% after hours"
+     }
+    ],
+    "watch": "Whether the four moves hold at the open, now that futures have fallen on the OpenAI report; the calls' own words on next year."
+   }
+  ],
+  "threads": [
+   "The open: how stocks take the OpenAI report (Nvidia, AMD, Microsoft, Oracle, CoreWeave have not traded on it), and the monthly jobs report the press says is due before the open.",
+   "Veeva, UiPath, PagerDuty, SentinelOne at the open.",
+   "Day two of the encryption warning: security, quantum and crypto stocks; bitcoin is still falling tonight.",
+   "Exelixis: corrected. Its FDA date is March 3, 2027, not December 3 (its own quarterly report, read and quoted; case ba8820e4). The engine's calendar still lists December 3 and its forward record would count it: a fix needs the person's OK. Vanda's date is December 12.",
+   "Core & Main: read. $2.05 billion in cash for Harrington, part-paid with $750 million of 7% convertible preferred stock (its 8-K, read and quoted; case 1835307b). It ended the day -3.7%.",
+   "Cintas and UniFirst: now first-hand from both companies' filings (case fdb93116). Open: the court's ruling on the restraining order; the regulators' own pages (the reader got HTTP 404 and a robots.txt timeout).",
+   "DexCom: the Medicare contractors' draft at its source. Biogen: its own release (its investor site refuses programs; no filing).",
+   "Bloom and SpaceX: still no filing. The Medicare agency's star-ratings memo (case 8e8af3fc).",
+   "Friday: the against-the-analysts readout; the first week-end scan of the moonshot reading."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-04T04:31:34Z",
+ "sourced": {
+  "LNT": "no source: the reasoner's own",
+  "SWBI": "the company's own filing or release",
+  "Software after the close: the next promise decided, not the quarter": "the company's own filing or release",
+  "WLTH": "the company's own filing or release"
+ }
+}
