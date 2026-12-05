@@ -307,3 +307,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Void: Zscaler. It released its quarter on 2026-11-23 (8-K 2.02 at 12:33Z, with its agreement to be acquired by CrowdStrike), four days before the line was written on 11-27; the calendar's guess of Dec 2 was wrong. My error in recording; the engine voided it correctly. Lesson: before `against add`, check EDGAR for an 8-K 2.02 since the quarter's end.
 - By hand, from filings not yet in the library (official judging waits for the library): Veeva $953.4M (10-Q filed 2026-12-04T21:06Z) against the brain's $960.6M and the analysts' $935.2M; UiPath $461.4M (release) against $460.9M and $443.0M; Samsara $541.2M (release) against $542.1M and $515.2M. All three: the brain closer, inside the 2-in-3 range.
 - Next: readout 2 on Dec 11 (LULU, AVGO, PLAB, ADBE, PL), readout 3 on Dec 18 (JBL, MU).
+
+## 2026-12-04 midday and close: Nvidia's own notice, bitcoin's evening fall
+
+- Midday (note `2026-12-04T1737Z`): the AI sell-off deepened on the OpenAI report and press accounts of a Nvidia
+  filing delay (reported); software reports held (verified); the jobs report (reported, no case: no company party).
+  Freedom Holding's SEC charges first-hand; Icahn's refinancing partly; AtriCure press only; Whirlpool and DFTX
+  left unexplained.
+- Close (note `2026-12-05T0418Z`): S&P 500 -1.5%, Nasdaq 100 -2.6%. Scan recorded (2,442 stocks, 95 left out;
+  first week-end scan for the moonshot reading); 14 scans judged, 65.2% and 90.1%. After the close Nvidia's NT
+  10-Q (case a61c6bbc, first-hand): material weaknesses, past controls conclusions withdrawn, Taiwan shipments
+  re-checked, no misstatement, 10-Q by Dec 9. Bitcoin about -10% in half an hour, below $50,000 (reported); the
+  agencies' statement on record still says the threat is not immediate. Modexus +63.8% on a press-only Samsung
+  report (case 65792270). Garrett to the S&P SmallCap 600. Unexplained: SAFT, JCI. No calls.
+- Ripple record, expect radar for Dec 7 and Dec 8 (11 cards), fdadates read/build, explorer v38 done.

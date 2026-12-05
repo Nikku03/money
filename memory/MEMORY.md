@@ -147,6 +147,10 @@ idea at a time, checked against the memory bank first.
   --skip filings news prices` per ticker, then `promises build` with NO tickers (with tickers it overwrites the
   library), then `against score`. Accounts reach the bank 0-15 days after a release; until then compare with the
   release's revenue by hand, labelled.
+  Readout 1 (Dec 4, reports Nov 30-Dec 3): judged 13, void 1; the habit closer in 62% (8 of 13), median miss
+  1.23% against the analysts' 1.55%; says nothing under 30. Zscaler void: it had reported on Nov 23, before the
+  line was written (my error). Before `against add`, check EDGAR for an 8-K item 2.02 since the quarter's end.
+  Veeva, UiPath, Samsara by hand: the habit closer in all three (official judging waits for the library).
 - S1 calls (`research/s1_calls.jsonl`, 27), predictions (`research/predictions.jsonl`, 31), M1 calls (99).
 
 ## The neuron ladder (2026-11-20, at the person's request; `docs/NEURONS.md`)
@@ -358,6 +362,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   close (Dec 3: "bitcoin -12.1% since the close" was -9% in the session and about -4% after). Measure with the
   feed's 30-minute bars (percent only) before saying what moved after hours. Stocks' after-hours prices stop at
   8 pm New York time: news later in the evening (the OpenAI report) shows only in futures.
+- Cases of Dec 4: Freedom Holding's SEC fraud charges (e95be2c9, first-hand: SEC release, 10-Q's Wells notice),
+  Icahn Enterprises (42419e31, partly: 10-Q's 2027 notes; the plan press only), Nvidia's late 10-Q (95302965) and
+  material weaknesses (a61c6bbc), both first-hand from its own NT 10-Q and CFO commentary; TeraWulf (80039297,
+  partly: Google's backstop in its 8-K; the bond size press only); Edwards halting ECLIPTIS (7dd8db3c) and
+  Samsung-Modexus about $15bn (65792270): press only. The jobs report could not be a case (no company party).
+- Thin prints before the open mislead (Dec 4: Veeva -8.8% before the open, opened -1.8%; Zumiez -13.9% to -2.6%;
+  Smith & Wesson +11.7% to -1.9%). On a Friday after the close the futures line is just the day's settlement
+  against Thursday's (futures stop at 22:00Z), not new news.
 
 ## FDA decision dates and U1a PASS (2026-11-30; `docs/FDADATES.md`, `brain/fdadates.py`, `brain/research/fdatest.py`)
 
@@ -405,6 +417,8 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   jumps and crashes held, paper return). First nine scans (Nov 9-19): top 20% held 49 of 62 jumps (79%); the top
   5% lost a mean 6.2% a reading. Reading fixed 2026-11-28: week-end scans from 2026-12-04, top 5%, mean return
   against SPY; 30 weekly readings before it says anything, then declare and judge once.
+- First week-end scan recorded 2026-12-04 (`research/scans/2026-12-04.json`); its reading is judged after the
+  close of Dec 11. `moonshots score` printed "Weekly readings from 2026-12-04 (0): none yet."
 - Old-years rows are kept outside git: `var/moon_train.npz` (features, outcomes) and `var/moon_train_fwd.npz`.
 - Not built, offered: dated events (FDA decisions, trial results); option prices and short interest (paid data).
 
@@ -474,7 +488,21 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-03/2026-12-04T0423Z.json`, after Thursday's close)
+## The market thread (last desk note: `research/desk/2026-12-04/2026-12-05T0418Z.json`, after Friday's close)
+
+- Fri 2026-12-04: S&P 500 -1.5%, Nasdaq 100 -2.6%, Russell 2000 -0.3% at the close (midday they were -1.0% and
+  -2.0%). The AI group fell on the evening-before OpenAI report and press accounts of a Nvidia filing delay: Nvidia
+  -7.8%, CoreWeave -12.2%, Oracle -9.4%, TeraWulf -14.5%. Software reports held: SentinelOne +20.0%, Docusign
+  +15.1%; PagerDuty faded to +5.8%. Freedom Holding -25.4% (SEC fraud charges, first-hand), Icahn Enterprises
+  -18.5% (refinancing, partly first-hand), AtriCure +23.9% (Edwards halting a rival device, press only), Whirlpool
+  -10.0% (unexplained in session; after the close moved from the MidCap 400 to the SmallCap 600). After the close:
+  Nvidia's own late-filing notice (21:45Z) said material weaknesses in internal control, past controls conclusions
+  no longer to be relied on, a re-check of certain Taiwan shipments; no misstatement of past statements; 10-Q
+  within the extension (by Wed Dec 9). Nvidia -3.6% more after hours. Bitcoin fell about 10% in half an hour from
+  22:30Z, below $50,000; Strategy -5.2%, Coinbase -3.1% after hours. Modexus (formerly Modine) +63.8% on a press
+  report that Samsung is in advanced talks to buy it for about $15bn (press only; about +95% on its value).
+  Garrett Motion joins the S&P SmallCap 600 on Dec 21. After hours the check flagged a market-wide move. Scan score
+  at 14 judged scans: 65.2% and 90.1%. Desk calls 4 of 4 right, Brier 0.312, says nothing yet.
 
 - Thu 2026-12-03: SPY +0.0%, QQQ +0.9%, IWM -0.1% at the close. The encryption warning held all day: security
   stocks +10% to +18% (Palo Alto, CrowdStrike, Zscaler, F5), quantum and Lattice up, Strategy -15.5%, Coinbase
