@@ -1,0 +1,194 @@
+{
+ "asof": "2026-12-04",
+ "at": "2026-12-05T04:18:47Z",
+ "calls": [],
+ "case_sha": "680518130c5f86b2",
+ "check": "2026-12-05T0418Z",
+ "claims_noted": 1,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin -15.7% since the close (its usual day: 2.8%)"
+  },
+  "d:gold": {
+   "text": "gold +1.3% since the close (its usual day: 1.8%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.7%, Nasdaq 100 (QQQ) -1.0%, Russell 2000 (IWM) -0.4%, S&P 500 futures -1.6%, VIX +0.0% (after the close)"
+  },
+  "m:GTX": {
+   "text": "GTX (Garrett Motion Inc.; Motor Vehicle Parts & Accessories) +5.8% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +63.8% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "n:MOD": {
+   "text": "MOD accounts: market value $7.7 bn; cash and equivalents $150.6 m (2026-09-30; investments not counted); revenue $3.6 bn over the four quarters to 2026-09-30; net income $129.8 m over the four quarters to 2026-09-30"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR -5.2% (its rate implies -21.1%), SBET -3.2% (its rate implies -19.3%), BMNR -4.5% (its rate implies -19.5%), COIN -3.1% (its rate implies -17.0%), ASST -4.9% (its rate implies -25.1%), XXI +1.9% (its rate implies -16.5%)"
+  },
+  "s2": {
+   "text": "2026-12-04T22:52Z stocktwits.com: MOD Stock Soars After-Hours On $15B Samsung Buyout Report -- Samsung is finalizing a transaction for Modexus which could be announced as early as next week, Bloomberg reported on Friday, citing people familiar with the matter.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-04T21:51Z finance.yahoo.com: Modexus shares surge on rumored $15b takeover by Samsung -- Investing.com -- Shares of Modexus Solutions surged more than 62% in after-hours trading Friday after Bloomberg reported that Samsung Electronics is in advanced talks to acquire the cooling-systems maker for approximately $15 billion.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-04T22:59Z finance.yahoo.com: Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600 -- S&P Dow Jones Indices will make the following changes to the S&P 500, S&P MidCap 400, and S&P SmallCap 600 indices effective prior to the open of trading on Monday, December 21, 2026, to coincide with the quarterly rebalance. The changes ensure that each index is more representative of its market capitalization range. The companies being removed fro",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-225900999.html?.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "After the close of Friday Dec 4. The day settled lower than midday: the S&P 500 closed -1.5% and the Nasdaq 100 -2.6% (they were -1.0% and -2.0% at 17:37Z), the Russell 2000 -0.3%. After the close two things happened. At 21:45Z Nvidia filed its own late-filing notice, and it said more than the press had: material weaknesses in its internal controls, past conclusions on those controls to be no longer relied upon, and a re-check of certain shipments in Taiwan (case a61c6bbc, first-hand). Nvidia went from -0.5% to -2.3% within minutes of the notice and ended the evening -3.6%. Then, from about 22:30Z, bitcoin fell about 10% in half an hour; crypto-linked stocks and the market drifted lower after it. By 8 pm New York the S&P 500 traded -0.7% and the Nasdaq 100 -1.0% (k); the engine flags this as a market-wide move, so every range is likely too narrow until Monday's scan. The futures line (-1.6%) is not new news: futures stopped trading at 22:00Z for the weekend and the line compares Friday's settlement with Thursday's. Only 2 stocks are outside their 9-in-10 range, 8 outside their 2-in-3.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "r:bitcoin",
+   "d:gold",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-05T0418Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-04T21:45:00Z",
+    "quote": "NVIDIA identified material weaknesses in its internal control over financial reporting",
+    "says": "Nvidia's notice of late filing (Form 12b-25, accepted 2026-12-04T21:45Z): it cannot file its 10-Q for the quarter to Oct 25 on time; in connection with the board's independent investigation it identified material weaknesses in its internal control over financial reporting; management's and PwC's conclusions on those controls as of Jan 25, 2026 and its disclosure-control conclusions in the 10-K and two 10-Qs should no longer be relied upon; the weaknesses did not result in a misstatement of past financial statements; it is re-evaluating certain shipments of controlled products in Taiwan; it intends to file within the extension period",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-02T23:59:00Z",
+    "quote": "recent SI advances do not present an immediate and widespread threat to that cryptography",
+    "says": "The joint statement of the National Cyber Director, the NSA and CISA (December 2): American AI companies disclosed discoveries that affect the security of some cryptography in use; the advances do not present an immediate and widespread threat",
+    "tier": "reported",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-05T04:30:00Z",
+    "quote": "The slide started after U.S. agencies and big tech pushed for faster adoption of quantum-resistant encryption.",
+    "says": "TheStreet on Yahoo: bitcoin fell below $50,000 for the first time since February 2024, more than 60% under its October 2025 high; the slide started after US agencies and big tech pushed for faster adoption of quantum-resistant encryption; it fell nearly 14% on Thursday and 6% on Friday, with about $2.7 billion of crypto liquidations on Thursday",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-05T04:30:00Z",
+    "quote": "hit $48,234 on Friday evening in New York",
+    "says": "Gulf News (AFP): bitcoin hit $48,234 on Friday evening in New York after a 12% fall on Thursday; a broker's analyst ties the week to quantum and AI fears for encryption, the OpenAI report and the scrutiny of Nvidia",
+    "tier": "reported",
+    "url": "https://gulfnews.com/your-money/cryptocurrency/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen-1.500770806"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "In proportion (inferred): its market value was about $7.7 billion at the close (n:MOD), so $15 billion is about +95%; the price went about two thirds of the way, which leaves room for doubt about the deal or the figure (the report may mean the price including debt). Bloomberg first reported Samsung's interest in November. No filing from the company since November 18.",
+    "cause": "Press only (case 65792270): Bloomberg reported, via Investing.com, that Samsung Electronics is in advanced talks to buy Modexus Solutions, the cooling-systems maker formerly called Modine, for about $15 billion in cash, possibly announced next week (s3, s2). +63.8% after the close, outside its 9-in-10 range (m:MOD).",
+    "evidence": [
+     "m:MOD",
+     "n:MOD",
+     "s2",
+     "s3"
+    ],
+    "kind": "reported",
+    "t": "MOD"
+   },
+   {
+    "beneath": "The same list moves Whirlpool from the MidCap 400 down to the SmallCap 600; Whirlpool fell 10.0% during Friday's session, before the list was published, with no story the engine found.",
+    "cause": "S&P Dow Jones Indices said after the close that Garrett Motion joins the S&P SmallCap 600 before the open on December 21 (s5). +5.8% after the close, outside its 2-in-3 range.",
+    "evidence": [
+     "m:GTX",
+     "s5"
+    ],
+    "kind": "reported",
+    "t": "GTX"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion: Friday's day already cost Nvidia 7.8% on the OpenAI report and the press account of a delay; the notice added 3.6% in thin after-hours trade, which is within its 2-in-3 range for a week. The notice is about controls and disclosures, not a restatement of numbers. What would confirm a deeper problem: a 10-Q not filed by the extension's end (Wednesday December 9, five calendar days), a restatement, or new findings on the Taiwan shipments. What would ease it: the 10-Q filed within the extension with no change to the reported quarter.",
+    "cause": "First-hand (case a61c6bbc; case 95302965 now first-hand too): Nvidia's late-filing notice says the board's investigation led it to identify material weaknesses in its internal control over financial reporting; that management's and its auditor's conclusions on those controls as of January 25, 2026 should no longer be relied upon; that it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules; and that it intends to file the 10-Q within the extension period. It also says the weaknesses did not result in a misstatement of its past financial statements. Nvidia closed -7.8% on the day and fell a further -3.6% after the notice; the AI group it leads slid with it after hours: CoreWeave -3.0%, AMD -2.1%, Broadcom -1.5%, Oracle -1.2%.",
+    "evidence": [
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Inferred. A material weakness and a withdrawn controls opinion do not change Nvidia's revenue; they raise two questions the price must now carry: what the investigation and the Taiwan shipment review may still find (fines, restated disclosures), and whether the 10-Q arrives within the five extra days. The rest of the AI group falls because Nvidia is the group's anchor: the same buyers hold all of them, and they moved together all year.",
+    "members": [
+     "NVDA",
+     "CRWV",
+     "AMD",
+     "AVGO",
+     "ORCL"
+    ],
+    "name": "Nvidia's own notice: weak controls, past conclusions withdrawn",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      ],
+      "t": "SMCI",
+      "why": "the notice says the investigation also covers conduct of a former Nvidia executive involving Super Micro; whether that reaches Super Micro's business is untested and stated nowhere"
+     }
+    ],
+    "watch": "Nvidia's 10-Q on EDGAR by Wednesday December 9; any restatement or new finding; Monday's open for the AI group."
+   },
+   {
+    "beneath": "The record says the threat is not immediate; the market sold anyway. The weekend is open for bitcoin and closed for the stocks. Whether a crypto fall reaches these stocks fully by Monday is not tested here (the bitcoin link's next-month test L1 failed).",
+    "cause": "Reported (TheStreet, AFP): bitcoin fell below $50,000 for the first time since early 2024, and on Friday evening in New York hit about $48,234; the press ties the week's fall to fears that AI advances weaken the encryption crypto depends on. Beneath it, on the record (case 3a33a750): the joint statement of December 2 from the National Cyber Director, the NSA and CISA says AI companies disclosed discoveries affecting some cryptography in use, and that they do not present an immediate and widespread threat. By the bank's prices bitcoin fell about 10% between 22:30Z and 23:00Z, -15.7% against its own last daily close (d:bitcoin). After hours: Strategy -5.2%, BitMine -4.5%, Coinbase -3.1%, SharpLink -3.2% (r:bitcoin).",
+    "evidence": [
+     "d:bitcoin",
+     "r:bitcoin",
+     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html",
+     "https://gulfnews.com/your-money/cryptocurrency/bitcoin-slumps-10-to-fall-below-50000-as-tech-doubts-deepen-1.500770806",
+     "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred: the evening leg came with no new statement the engine found; the press reports heavy forced selling (about $2.7 billion of liquidations on Thursday), which can carry a fall on its own once it starts. Companies that hold bitcoin move with it, a bit less after hours because their trading stops at 8 pm while bitcoin trades all night: their rates imply falls near -20% (r:bitcoin), well beyond their -3% to -5%, so Monday's open may still have to price the rest.",
+    "members": [
+     "MSTR",
+     "BMNR",
+     "COIN",
+     "SBET"
+    ],
+    "name": "Bitcoin's evening fall, and the crypto stocks after it",
+    "read_through": [],
+    "watch": "Bitcoin over the weekend; the crypto-linked stocks at Monday's open."
+   }
+  ],
+  "threads": [
+   "Nvidia: the 10-Q within the extension (by Wednesday December 9); any restatement or finding on the Taiwan shipments.",
+   "Bitcoin over the weekend and the crypto-linked stocks at Monday's open; the after-hours market-wide flag.",
+   "Modexus: a deal announcement by Samsung or the company next week (press only so far).",
+   "Friday's close settled the midday themes: the AI group closed lower still (CoreWeave -12.2%, Oracle -9.4%, TeraWulf -14.5%); SentinelOne +20.0% and Docusign +15.1% held, PagerDuty faded to +5.8%; homebuilders +0.9% to +1.7%.",
+   "Freedom Holding (-25.4% Friday): no company response found yet; Icahn Enterprises (-18.5%): the refinancing plan; AtriCure (+23.9%): Edwards' own word.",
+   "Exelixis's FDA date is March 3, 2027; the calendar fix waits for the person's OK. Vanda's date is December 12.",
+   "The Fed decides on December 9. Reports next week: Core & Main, AutoZone, Toll Brothers and others on Dec 7-8; Broadcom, Adobe, Lululemon later."
+  ],
+  "unexplained": [
+   {
+    "t": "SAFT",
+    "tried": "+4.8% after the close, outside its 9-in-10 range: no filing since the close, no story in its feed; its partners did not move (p:SAFT~X); after-hours prices of small insurers rest on few trades"
+   },
+   {
+    "t": "JCI",
+    "tried": "-4.0% after the close, outside its 2-in-3 range only: the only story (s4) describes its 2027 growth goal and $21 billion backlog and does not say why the stock fell; no filing since the close"
+   }
+  ]
+ },
+ "recorded_at": "2026-12-05T04:22:48Z",
+ "sourced": {
+  "Bitcoin's evening fall, and the crypto stocks after it": "an independent record",
+  "GTX": "press only",
+  "MOD": "press only",
+  "Nvidia's own notice: weak controls, past conclusions withdrawn": "the company's own filing or release"
+ }
+}
