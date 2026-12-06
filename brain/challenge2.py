@@ -178,15 +178,22 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
     m, L = rule.market, rule.lev
     eq, q, p0, base = cash, 0.0, 0.0, cash       # money, units held (signed), their entry price, money at entry
     costs, stops, hit, done = 0.0, 0, False, False
-    nav, log, sides = [], [], []
+    nav, log, sides, book = [], [], [], []
 
     def note(i, text):
         if diary:
             log.append(f"{B.dates[i]}  {text}")
 
+    def order(i, when, units, price, fee, carry=0.0):
+        """One line of the order book: units bought (+) or sold (-), at what price, what it cost."""
+        if diary:
+            book.append({"date": str(B.dates[i]), "when": when, "units": float(units), "price": float(price),
+                         "fee": float(fee), "carry": float(carry)})
+
     for i in range(s, s + n):
         if q != 0.0 and eq < DUST:               # dust: what is held is closed at the open and nothing more is traded
             fee = m.cost * abs(q) * B.px[i]
+            order(i, "open", -q, B.px[i], fee)
             eq, costs, q = max(eq - fee, 0.0), costs + fee, 0.0
         if done or eq < DUST:
             nav.append(eq)
@@ -198,6 +205,7 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
             fee = m.cost * abs(want - q) * B.px[i]
             fresh = q == 0.0 or (q > 0) != (want > 0)
             base = eq
+            order(i, "open", want - q, B.px[i], fee, m.carry * abs(want) * B.px[i] * int(B.days[i]))
             eq, costs, q, p0 = eq - fee, costs + fee, want, float(B.px[i])
             if fresh:
                 note(i, f"{'long' if d > 0 else 'short'} {m.name} at {p0:,.4f}, {L}x: ${abs(q) * p0:,.2f} held "
@@ -216,6 +224,7 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
             nav.append(eq if rule.shape == "p" else eq + q * (p - p0))
             continue
         fee = m.cost * abs(q) * p
+        order(i, what, -q, p, fee)
         eq, costs = max(eq + q * (p - p0) - fee, 0.0), costs + fee
         q = 0.0
         if what == "target":
@@ -229,11 +238,12 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
     if q != 0.0:                                 # the month's end: closed at the last day's end
         p = float(B.end[s + n - 1])
         fee = m.cost * abs(q) * p
+        order(s + n - 1, "end", -q, p, fee)
         eq, costs = max(eq + q * (p - p0) - fee, 0.0), costs + fee
         note(s + n - 1, f"month's end: closed at {p:,.4f}, ${eq:,.2f}")
         nav[-1] = eq
     return {"final": float(eq), "hit": hit, "stops": stops, "costs": float(costs), "nav": [float(x) for x in nav],
-            "sides": sides, "log": log}
+            "sides": sides, "log": log, "book": book}
 
 
 def study(B: Bars, rules, first: str = STUDY_FROM, target: float = TARGET) -> list[dict]:
@@ -335,6 +345,42 @@ def show_open(res: dict) -> None:
     print("One draw of a leveraged ticket: it says nothing about skill, either way.")
 
 
+def show_trades(res: dict, name: str) -> None:
+    """Every order of a run, in the order it was placed: what was sold or bought, at what price, what it cost,
+    what was held after it, and the money at the end of that day."""
+    money = {d[0]: d[3] for d in res["days"]}
+    book, held = res["book"], 0.0
+    words = {"open": "the open", "stop": "the stop", "target": "the target", "end": "month's end"}
+    print(f"  {'day':10} {'at':11} {'order':>30} {'price':>11} {'costs':>8} {'held after':>20} {'money at day end':>17}")
+    for k, o in enumerate(book):
+        usd = abs(o["units"]) * o["price"]
+        was, held = held, held + o["units"]
+        if abs(held) * o["price"] < 0.005:
+            held = 0.0
+        if o["units"] < 0:
+            what = f"sold ${usd:,.2f}" + (" more" if was < 0 else " to close" if held == 0 else "")
+        else:
+            what = f"bought ${usd:,.2f}" + (" more" if was > 0 else " to close" if held == 0 else " back")
+        after = "nothing" if held == 0 else f"${abs(held) * o['price']:,.2f} {'short' if held < 0 else 'long'}"
+        day_done = k + 1 == len(book) or book[k + 1]["date"] != o["date"]
+        end = f"{money[o['date']]:,.2f}" if day_done else ""
+        print(f"  {o['date']:10} {words[o['when']]:11} {what:>30} {o['price']:11,.2f} {o['fee'] + o['carry']:8.2f} "
+              f"{after:>20} {end:>17}")
+    costs = sum(o["fee"] + o["carry"] for o in book)
+    print(f"  {len(book)} orders, {name}. Fees and holding costs ${costs:,.2f}. End ${res['final']:,.2f}.")
+
+
+def trades(view, rule: Rule, target: float, stored: dict, name: str) -> None:
+    """The order book of a run, worked out again from the bank's rows and held against the run as it was saved."""
+    res = _run_rule(view, rule, diary=True, target=target)
+    print(f"Rule {rule.key}: {rule.label}. Paper only: no order was placed anywhere.")
+    show_trades(res, name)
+    if abs(res["final"] - stored["final"]) > 0.005:
+        print(f"  NOTE: the saved run ended at ${stored['final']:,.2f}; the bank's rows have changed since.")
+    else:
+        print("  Matches the run as saved.")
+
+
 def cmd_open(a, view, by_key, out) -> int:
     """The third run (asked for on 2026-12-06: "now there is no upper limit, just trade for 30 days"): the rule
     already declared, the same engine, no target. The rule is not chosen again: the agent has seen the month."""
@@ -368,6 +414,9 @@ def cmd_open(a, view, by_key, out) -> int:
         return 0
     if not p.exists():
         raise SystemExit("not run yet")
+    if a.what == "trades":
+        trades(view, by_key[DECLARED], OPEN, json.loads(p.read_text()), "the run with no upper limit")
+        return 0
     if a.what == "after":                        # context, after the run: every rule over the month with no limit
         rows = [{"key": r.key, "label": r.label,
                  **{k: v for k, v in _run_rule(view, r, target=OPEN).items() if k not in ("log", "sides")}}
@@ -419,6 +468,9 @@ def cmd(a) -> int:
         return 0
     if not p.exists():
         raise SystemExit("not run yet")
+    if a.what == "trades":
+        trades(view, by_key[DECLARED], TARGET, json.loads(p.read_text()), "the run closed at $1,000")
+        return 0
     if a.what == "after":                        # context, after the run: what every other rule did that month
         rows = [{"key": r.key, "label": r.label, **{k: v for k, v in _run_rule(view, r).items() if k != "log"}}
                 for r in CANDIDATES]
@@ -437,7 +489,7 @@ def cmd(a) -> int:
 def add_cli(sub) -> None:
     p = sub.add_parser("challenge2", help="the $100 challenge with currencies and crypto at leverage "
                                           "(docs/CHALLENGE.md)")
-    p.add_argument("what", choices=("study", "run", "show", "after"))
+    p.add_argument("what", choices=("study", "run", "show", "after", "trades"))
     p.add_argument("--again", action="store_true", help="run again over a saved run (say why in the write-up)")
     p.add_argument("--no-limit", dest="open", action="store_true",
                    help="the third run: the declared rule with no target, all 30 days")

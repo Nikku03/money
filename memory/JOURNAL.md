@@ -369,3 +369,9 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Shown as hindsight only: the best of the 112 rules was short bitcoin at 10x, $2,998.09.
 - Lesson kept: "no limit" does not mean more; it means the same fair coin with a wider spread. When a rerun follows
   a table I have already read, the only honest move is to change nothing that I could choose.
+
+## 2026-12-06 "show me the trades"
+
+- The engine now keeps an order book in diary mode; `challenge2 trades [--no-limit]` prints it and checks it against
+  the saved run. Showed the person all three runs' orders. No new run, no new result.
+

@@ -182,6 +182,25 @@ class NoLimit(unittest.TestCase):
                 self.assertEqual(a, b, r.key)
 
 
+class Book(unittest.TestCase):
+    def test_every_order_is_kept_and_adds_up_to_the_end(self):
+        opens = [100, 100, 95, 104.5, 104.5, 100]        # short 10x: +50%, stopped (-10%), in again, +43%
+        B = c2.bars_from(table(opens), "2099-01-01")
+        r = c2.simulate(B, c2.Rule(PAID, "S", "p", 10), 1, 4, target=c2.OPEN, diary=True)
+        book = r["book"]
+        self.assertEqual([o["when"] for o in book], ["open", "open", "stop", "open", "open", "end"])
+        self.assertEqual(book[0]["date"], "2026-01-02")
+        self.assertAlmostEqual(book[0]["units"] * book[0]["price"], -1000.0, places=6)   # sold $1,000 on $100
+        self.assertAlmostEqual(sum(o["units"] for o in book), 0.0, places=9)             # flat at the end
+        self.assertAlmostEqual(sum(o["fee"] + o["carry"] for o in book), r["costs"], places=9)
+        cash = -sum(o["units"] * o["price"] for o in book)                               # what the orders made
+        self.assertAlmostEqual(100.0 + cash - r["costs"], r["final"], places=6)
+
+    def test_no_diary_no_book(self):
+        B = c2.bars_from(table(flat(8)), "2099-01-01")
+        self.assertEqual(c2.simulate(B, c2.Rule(PAID, "L", "t", 10), 1, 5)["book"], [])
+
+
 class Rows(unittest.TestCase):
     def test_a_wild_range_can_stop_a_position_but_cannot_pay_it(self):
         opens = flat(30)

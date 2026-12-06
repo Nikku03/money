@@ -468,6 +468,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   (12.9% touched it with the ceiling), under $10 in 69%, under $1 in 55%, mean end $100, best $10,662. Hindsight
   best of the 112 rules that month: short bitcoin at 10x, $2,998.09 (never stopped). Quote the three runs together:
   stocks $114.58; any market closed at $1,000; any market no limit $1,645.59. None is an edge.
+- "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
+  run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
+  run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
 - Yahoo's currency rows: `close` equals `open` (a snapshot at the row's start); the high and low cover the 24 hours
   after; summer rows are dated a day early (Sunday to Thursday). Use the next row's open as the day's end.
 

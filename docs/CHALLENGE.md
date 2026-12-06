@@ -325,3 +325,13 @@ ended at $79.69. Nobody could have known in advance that 10x would survive Novem
 
 None is an edge. The rule was fixed before the month was run, but the month was known to the agent in outline,
 and a bet at twenty times the money on a market that then fell 40% proves only that such bets sometimes pay.
+
+### The orders
+
+`python -m brain challenge2 trades` (the run closed at $1,000: 10 orders) and
+`python -m brain challenge2 trades --no-limit` (31 orders) print every order: what was sold or bought at each
+open, the price, the fee and holding cost, what was held after it and the money at the day's end. The book is
+worked out again from the bank's rows and held against the run as saved; it says so when they no longer match.
+The stock run's orders are in `python -m brain challenge show`. A row dated November 6 opens at 7 pm in New
+York on November 5. The pyramid sells more after a day that went its way and buys back after one that did not,
+so that what it holds is twenty times its money at every open. Paper only: no order was placed anywhere.
