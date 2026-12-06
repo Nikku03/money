@@ -63,8 +63,12 @@ class Rule:
 CANDIDATES = tuple(Rule(f"{'S' if by == 'chance' else 'W'}{k}{'d' if keep == k else 'h'}", by, k, keep)
                    for by in ("chance", "half") for k in (1, 2, 3, 5) for keep in (k, max(3 * k, 5)))
 
-# The rule for the month. None until the study has been read; set, committed, then ``run`` is run once.
-DECLARED: Rule | None = None
+# The rule for the month: set after the study was read, committed, then ``run`` is run once.
+# Declared 2026-12-06 from research/challenge/study-2026-11.json (694 windows that ended by 2026-11-04). Three rules
+# reached $1,000 equally often (S1h, S2d, S2h: 14 windows each, 2.0%, all of them one episode, SharpLink in late May
+# 2025). The tie goes to the rule that most often reached $500 (S1h 3.6% against 2.6%) and $200 (11.8%): the one
+# name the scan gives the highest chance of a 20%+ day, all the money in it, kept while it stays in the top five.
+DECLARED: Rule | None = next(r for r in CANDIDATES if r.key == "S1h")
 
 
 @dataclass
@@ -330,4 +334,4 @@ def add_cli(sub) -> None:
     p = sub.add_parser("challenge", help="the $100 challenge: a blind paper replay of one month (docs/CHALLENGE.md)")
     p.add_argument("what", choices=("study", "run", "show"))
     p.add_argument("--again", action="store_true", help="run again over a saved run (say why in the write-up)")
-    p.set_defaults(func=cmd)
+    p.set_defaults(fn=cmd)
