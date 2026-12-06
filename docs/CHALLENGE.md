@@ -335,3 +335,58 @@ worked out again from the bank's rows and held against the run as saved; it says
 The stock run's orders are in `python -m brain challenge show`. A row dated November 6 opens at 7 pm in New
 York on November 5. The pyramid sells more after a day that went its way and buys back after one that did not,
 so that what it holds is twenty times its money at every open. Paper only: no order was placed anywhere.
+
+## October, with nothing borrowed (asked for on 2026-12-06, after the leveraged runs)
+
+"okay, you made it easier, i want no borrowing or leverage. you just have 100 dollars. now rerun the test and
+this time from 1 october to 1 november."
+
+`python -m brain challenge3 study|run|show|after` (`brain/challenge3.py`). This section was written and
+committed before any study of the new rules and before October was run.
+
+**What "nothing borrowed" means here.** Only buying, with the $100 and nothing else. No margin. No short sale
+(a short borrows the thing it sells). No option and no futures (leverage inside a contract; the bank holds no
+option history in any case). So the book can never be worth less than nothing, and it can only grow as far as
+what it holds rises.
+
+**The candidates (20).** The sixteen stock rules of the first run, unchanged (the scan's two lists, one to five
+names, re-picked every morning or kept), and four plain holdings: bitcoin, ether, euros, yen, bought once with
+all the money and held to the end. Spot fees: crypto 0.10% a side, a currency 0.005% a side; nothing is charged
+for holding.
+
+**The clock.** It is 9 am in New York on October 1, 2026.
+
+- Stocks: each morning's choice reads the scan at the previous close only (the first run's engine and its
+  test). The first order fills at the open of October 1; the book is sold at the close of Friday October 30,
+  the last session before November 1. 22 sessions.
+- Bitcoin and ether: bought at the open of the row dated October 2 (8 pm in New York on October 1), sold when
+  the row dated October 31 ends (8 pm in New York on October 31). 30 rows.
+- Euros and yen: Yahoo dates a summer row a day early, so the row dated Thursday October 1 starts at 7 pm in
+  New York that day; that is the first. The last is dated Friday October 30 and ends when the market reopens
+  at 7 pm in New York on Sunday November 1. 21 rows.
+
+**No upper limit.** The person's last word on it stands ("there is no upper limit"): nothing is closed at
+$1,000. Whether $1,000 was ever reached is reported.
+
+**How the rule is chosen.** The rule declared for November (S1h) is not carried over: its study ran to
+November 4 and so read October. The twenty are studied again on windows of one month's length that ended before
+9 am on October 1 (stock windows to the close of September 30; crypto rows to September 30; currency rows to
+September 29, since the row dated September 30 ends on the evening of October 1). The order, fixed here: the
+highest share of windows that ended at $1,000 or more; ties go to the higher share at $500 or more, then at
+$200 or more, then the higher mean end, then the key. The first rule by that order is declared, committed, and
+October is run once.
+
+**What is known to the agent, and what flatters the replay.**
+
+- The agent worked through October 2026 with the person. It knows less about that month's prices than it did
+  about November's (it has seen that bitcoin opened lower on November 5 than on October 16, and that no stock
+  rule's window ending in October 2026 reached $1,000 in the earlier study). So the replay stays mechanical:
+  no judgment calls on days already lived.
+- The stock lists were drawn up on 2026-10-13, 2026-10-19 and 2026-11-10, after the month began. A company
+  that failed in October is missing, and one that rose may be in a list only because it rose. That flatters
+  any stock rule in this month.
+- The scan's models were fitted on 2011-2023, so their readings in October are honest.
+- Without borrowing, earlier months turned $100 into $1,000 in about one window in fifty at best, all of them
+  one episode (the first study). Nobody should expect $1,000.
+
+Paper only: nothing here places an order.
