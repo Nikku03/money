@@ -151,3 +151,44 @@ to the higher share at $500 or more, then the lower leverage, then the key. Decl
 **The ceiling.** Without an edge in direction, no shape of bet turns $100 into $1,000 more than about one time
 in ten: leverage, pyramids and options choose how the ticket loses, not how often it wins. The engine has no
 tested edge in the direction of currencies or crypto (its links' next-month tests, L1, FAILED).
+
+### One correction before the choice
+
+The engine as first committed (4d26bbd) did not use the high and low of a row whose range was five times the
+usual one: the rule was meant for bad prints in the currency rows. The first study showed that almost all such
+rows are real days (the crypto falls of 2024-08-05, 2025-10-10 and 2026-02-05, the yen's sharpest days), and
+skipping their ranges would let a position sit through a fall that would have stopped it. Corrected before the
+choice, in the stricter direction: such a row can stop a position, and it cannot pay one (its target is judged
+on the day's end). Both studies are kept (`research/challenge/study2-2026-11-first.json`, the first;
+`study2-2026-11.json`, the one used). The rule chosen is the same in both, and nothing after 2026-11-04 had been
+read.
+
+### What the study said (windows that ended by 2026-11-04)
+
+1,010 windows of 29 days for crypto (35 that do not overlap), 717 of 21 rows for currencies. $100 at the start.
+
+| rule | what it is | reached $1,000 | of 35 apart | $500+ | median end | under $50 |
+|---|---|---|---|---|---|---|
+| **BTCTp20** | bitcoin, with the trend, 20x pyramid | **12.9%** | 5 | 13.3% | $1 | 76.8% |
+| ETHLp20 | ether, long, 20x pyramid | 12.3% | 3 | 12.4% | $1 | 86.2% |
+| BTCLp20 | bitcoin, long, 20x pyramid | 11.0% | 3 | 11.5% | $1 | 76.8% |
+| ETHTp20 | ether, with the trend, 20x pyramid | 10.8% | 3 | 10.8% | $1 | 87.7% |
+| BTCSp20 | bitcoin, short, 20x pyramid | 9.9% | 4 | 10.1% | $1 | 84.0% |
+| ETHSp20 | ether, short, 20x pyramid | 9.2% | 2 | 9.4% | $1 | 86.1% |
+| ETHLp10 | ether, long, 10x pyramid | 8.3% | 3 | 9.1% | $16 | 67.2% |
+| JPYCp100 | USD/JPY, against the trend, 100x pyramid | 7.9% | 3 of 34 | 8.2% | $1 | 81.2% |
+| S1h | the first run's stock rule | 2.0% | 1 of 34 | 3.6% | $92 | 9.5% |
+
+- This is the ceiling, seen in the data: at 20x, long and short of the same coin each reached $1,000 in about one
+  window in ten, and ended under $1 in about half of them. 41 of the 128 rules reached $1,000 at least once; the
+  mean end across all 128 was $97 from $100.
+- The leader's 130 winning windows are eight clusters (bitcoin's runs of February 2024 and October-November
+  2024, the falls of February 2025 and early 2026, and four more). In two windows of three it ended under $10.
+- First of 128 by a point or two is luck as much as anything: "with the trend" beat "long" by 1.9 points.
+- No currency rule at the leverage allowed in the United States (50x) reached $1,000 in more than 2.4% of
+  windows; EUR/USD and USD/JPY move too little in a month.
+
+**Declared:** `BTCTp20`: every day at 00:00 UTC, bitcoin at 20 times the money, long if its price is above
+where it stood 20 days before and short if below; closed with a tenth left if it goes 4.5% the wrong way inside
+a day, then set again at the next open with what is left; everything closed at $1,000. Committed before the
+month was run.

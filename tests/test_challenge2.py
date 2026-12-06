@@ -141,14 +141,26 @@ class Pyramid(unittest.TestCase):
 
 
 class Rows(unittest.TestCase):
-    def test_a_wild_range_is_not_used(self):
+    def test_a_wild_range_can_stop_a_position_but_cannot_pay_it(self):
         opens = flat(30)
         hi, lo = [100.5] * 30, [99.5] * 30
-        hi[20], lo[20] = 140.0, 60.0                     # 80 times the usual range: a bad print
+        hi[20], lo[20] = 300.0, 99.5                     # a print 400 times the usual range, upward only
         B = c2.bars_from(table(opens, hi, lo), "2099-01-01")
         self.assertEqual(B.wild, 1)
-        self.assertEqual((B.hi[20], B.lo[20]), (100.0, 100.0))
-        self.assertEqual((B.hi[21], B.lo[21]), (100.5, 99.5))
+        self.assertTrue(B.odd[20])
+        long = c2.simulate(B, c2.Rule(FREE, "L", "t", 10), 18, 6)
+        self.assertFalse(long["hit"])                    # 300 would be the target: not paid
+        self.assertAlmostEqual(long["final"], 100.0, places=6)
+        short = c2.simulate(B, c2.Rule(FREE, "S", "t", 10), 18, 6)
+        self.assertEqual(short["stops"], 1)              # the same print stops the short
+        self.assertAlmostEqual(short["final"], 10.0, places=6)
+
+    def test_a_row_without_a_range_is_judged_on_its_end(self):
+        df = table(flat(5))
+        df.loc[2, ["high", "low"]] = np.nan
+        B = c2.bars_from(df, "2099-01-01")
+        self.assertTrue(B.odd[2])
+        self.assertEqual((B.hi[2], B.lo[2]), (100.0, 100.0))
 
     def test_a_currency_friday_carries_the_weekend(self):
         df = table([1.0, 1.0, 1.0], start="2026-11-05")  # Thu, Fri, then Monday

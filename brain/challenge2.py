@@ -43,7 +43,8 @@ FIRST_FILL = "2026-11-06"       # the first daily row that opens after 9 am New 
 STOP = 0.10                     # a position is closed when a tenth of the money it started with is left
 LOOK = 20                       # the trend: the sign of the last 20 rows' change
 DUST = 1.0                      # under $1 nothing more is traded
-WILD, WILD_ROWS = 5.0, 60       # a row whose range is 5 times the median of the 60 before it: its high/low are not used
+WILD, WILD_ROWS = 5.0, 60       # a row whose range is 5 times the median of the 60 before it can stop a position
+                                # but cannot pay it: a bad print must never be a win (see docs/CHALLENGE.md)
 
 
 @dataclass(frozen=True)
@@ -91,8 +92,9 @@ class Rule:
 CANDIDATES = tuple(Rule(m, s, h, v) for m in MARKETS for s in SIDES for h in SHAPES for v in m.levs)
 
 # Declared on 2026-12-06 from the study of windows that ended by 2026-11-04 (research/challenge/study2-2026-11.json),
-# before the month was run. None until then.
-DECLARED: str | None = None
+# before the month was run: bitcoin with the last 20 rows' trend, 20x, a pyramid. First by the declared order in
+# both readings of the study (the first, study2-2026-11-first.json, did not use the high and low of wild rows at all).
+DECLARED: str | None = "BTCTp20"
 
 
 @dataclass
@@ -103,7 +105,8 @@ class Bars:
     lo: np.ndarray
     end: np.ndarray             # the price the day ends at: the next row's open
     days: np.ndarray            # calendar days to the next row (a currency's Friday row carries the weekend)
-    wild: int = 0               # rows whose high and low were not used
+    odd: np.ndarray             # rows with a wild range: the range counts against a position, never for it
+    wild: int = 0               # how many
 
 
 def bars_from(df, last: str) -> Bars:
@@ -124,15 +127,15 @@ def bars_from(df, last: str) -> Bars:
     stamp = pd.to_datetime(list(dates) + [str(after["date"].iloc[0]) if len(after) else dates[-1]]).values
     days = np.maximum(np.diff(stamp).astype("timedelta64[D]").astype(int), 1)
     rng = (hi - lo) / px
-    wild = np.zeros(len(px), bool)
+    wild, blank = np.zeros(len(px), bool), np.zeros(len(px), bool)
     for i in range(len(px)):
         past = rng[max(0, i - WILD_ROWS):i]
         past = past[np.isfinite(past)]
-        ok = np.isfinite(rng[i]) and lo[i] > 0
-        wild[i] = not ok or (len(past) >= 10 and rng[i] > WILD * np.median(past))
-    hi = np.where(wild, px, np.maximum(hi, px))
-    lo = np.where(wild, px, np.minimum(lo, px))
-    return Bars(dates, px, hi, lo, end, days, int(wild.sum()))
+        blank[i] = not (np.isfinite(rng[i]) and lo[i] > 0)
+        wild[i] = blank[i] or (len(past) >= 10 and rng[i] > WILD * np.median(past))
+    hi = np.where(blank, px, np.maximum(hi, px))
+    lo = np.where(blank, px, np.minimum(lo, px))
+    return Bars(dates, px, hi, lo, end, days, wild, int(wild.sum()))
 
 
 def bars(view, m: Market, last: str) -> Bars:
@@ -154,11 +157,12 @@ def side(B: Bars, rule: Rule, i: int) -> int:
 
 def _day(B: Bars, i: int, d: int, p_stop: float, p_tp: float) -> tuple[str, float]:
     """What a day does to a position: ('stop' | 'target' | 'held', the price). The row's own range is judged first,
-    and when both levels lie inside it the stop is taken; then the price the day ends at (a gap fills there)."""
+    and when both levels lie inside it the stop is taken; then the price the day ends at (a gap fills there). A row
+    with a wild range can stop the position; its target is judged on the day's end only."""
     adverse, fav = (B.lo[i], B.hi[i]) if d > 0 else (B.hi[i], B.lo[i])
     if d * (adverse - p_stop) <= 0:
         return "stop", p_stop
-    if d * (fav - p_tp) >= 0:
+    if d * (fav - p_tp) >= 0 and not B.odd[i]:
         return "target", p_tp
     if d * (B.end[i] - p_stop) <= 0:
         return "stop", float(B.end[i])
@@ -311,7 +315,7 @@ def cmd(a) -> int:
         for m in MARKETS:
             B = bars(view, m, KNOWN)
             assert str(B.dates[-1]) <= KNOWN
-            print(f"{m.name}: {len(B.dates)} rows to {B.dates[-1]}, {B.wild} with a range not used")
+            print(f"{m.name}: {len(B.dates)} rows to {B.dates[-1]}, {B.wild} with a wild range")
             rows += study(B, [r for r in CANDIDATES if r.market is m])
         rows += stock_rows()
         show_study(rows)
