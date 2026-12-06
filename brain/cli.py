@@ -23,7 +23,7 @@ PLUGINS = ("brain.sources.insiders", "brain.sources.aviation", "brain.sources.sh
            "brain.against",
            "brain.reddit", "brain.moonshots", "brain.fdadates",
            "brain.research.fdatest", "brain.research.fdatest2",
-           "brain.detective", "brain.products")
+           "brain.detective", "brain.products", "brain.challenge")
 
 
 def _bank():
