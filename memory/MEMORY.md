@@ -427,6 +427,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Old-years rows are kept outside git: `var/moon_train.npz` (features, outcomes) and `var/moon_train_fwd.npz`.
 - Not built, offered: dated events (FDA decisions, trial results); option prices and short interest (paid data).
 
+## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`)
+
+- The person: "imagine you are living in 5 november 2026. its 9 am today. and i have just given you 100 dollars and
+  told you to trade. target by end of month is 1000 dollars ... no cheating or peeking in future ... you have 30 days."
+- Done mechanically because the agent had already seen November: a clock in the code (each morning reads the scan
+  at the previous close; fills at the open; unit-tested against lookahead), the rule chosen on windows that ended by
+  2026-11-04, declared and committed (7ce8137), run once (7c6e387).
+- Study (694 windows from 2024, 34 apart): $1,000 reached in 2.0% at best (S1h, S2d, S2h), every hit the same
+  episode (SharpLink, late May 2025). Declared S1h: the single likeliest 20%+ day by S1, all the money, kept while
+  in the top five.
+- Run 2026-11-05 to 12-04: FRMI, ABEO, STLN (down to $58.34 by Nov 17), CD (+18.7% and +30.4% on Nov 23-24), CADL.
+  **End $114.58; target not reached.** Afterwards: the other 15 candidates ended $31-$100; no stock of 2,426 rose
+  tenfold (one doubled, SLS); SPY -4.9%. One draw: says nothing about skill. Never present it as an edge.
+- Said to the person: with no tested edge in direction, ten times in a month is at best about a 1-in-10 bet before
+  costs (a fair bet paying 10 for 1), and far less with stocks alone; options are how people try, the bank holds no
+  option history, and M1's reading against option prices showed no skill.
+- Data kept outside git: `var/challenge/study-data.pkl`, `var/challenge/run-data.pkl` (rebuild with `challenge study`).
+
 ## The company file (2026-11-26; `docs/FILE.md`)
 
 - `python -m brain file TICKER` (`brain/file.py`, about 20 s a company): eight sections on one page: what it is;

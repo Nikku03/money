@@ -67,6 +67,36 @@ and $200. It is the boldest: one stock, all the money.
   price; a $100 order is assumed to fill.
 - Paper only. Nothing here trades.
 
-## The run
+## The run (2026-11-05 to 2026-12-04, 21 sessions, run once on 2026-12-06)
 
-Recorded below after it ran, whatever it showed (`research/challenge/run-2026-11.json`).
+**$100 ended at $114.58. The target of $1,000 was not reached.** Costs paid: $2.18. The low was $58.34 at the close
+of November 17; the high $122.44 at the close of December 3 (`research/challenge/run-2026-11.json`,
+`python -m brain challenge show`).
+
+| held | from (open) | to (open) | the scan's chance of a 20%+ day when bought | money in | money out |
+|---|---|---|---|---|---|
+| FRMI | Nov 5 | Nov 10 | 35.2% | $100.00 | $89.33 |
+| ABEO | Nov 10 | Nov 12 | 46.8% | $89.33 | $76.82 |
+| STLN | Nov 12 | Nov 16 | 26.4% | $76.82 | $65.78 |
+| CD | Nov 16 | Dec 1 | 27.5% | $65.78 | $96.06 |
+| CADL | Dec 1 | Dec 4 (close) | 36.2% | $96.06 | $114.58 |
+
+The first three lost (the money was down 42% by November 17). CD then rose 18.7% and 30.4% on November 23 and 24,
+and CADL, bought after its fall, added about a fifth in four sessions.
+
+Looked at afterwards, for proportion (not part of the run):
+
+- **None of the 16 candidate rules reached $1,000.** The declared rule was the only one that ended above $100; the
+  other fifteen ended between $31 and $100. The rule that differs from it only by re-picking every morning (S1d)
+  ended at $31. Ending first of sixteen siblings is luck, not a finding.
+- **No stock could have done it.** Of the 2,426 tradable stocks at $1 or more on November 4, none rose tenfold
+  from the open of November 5 to the close of December 4; one doubled (SLS, +101%, 17th on that morning's list);
+  12 rose 50% or more; the usual stock fell 3.1%; SPY fell 4.9%. Even one perfect pick held all month would have
+  ended near $200.
+- The month had more crashes than jumps: 74 stock-sessions down 20% or more against 64 up.
+- The five stocks' prices were checked: all between $1.53 and $9.49 through the month, no dividend or split
+  adjustment in the window.
+
+What it says: nothing about skill, in either direction. The rule is a lottery ticket; this month the ticket paid
+back its price and a little more while its siblings lost. The study's base rate stands: about one month in 34
+before, none of 35 now.

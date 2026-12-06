@@ -332,3 +332,13 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   FDA approved Deciphera's Velexbru Dec 3 and revoked AstraZeneca's Andexxa licence at its request (notice Dec 4);
   the Fed meets Dec 8-9 (projections meeting). Nothing new from CISA since the Dec 2 encryption statement, nothing
   from Commerce or the government on Nvidia's Taiwan shipments, nothing on bitcoin. EDGAR takes no filings at weekends.
+
+
+## 2026-12-06 the $100 challenge: November replayed blind
+
+- The person asked for an experiment: live from 9 am on Nov 5 with $100, reach $1,000 in 30 days, no peeking.
+- Built `brain/challenge.py` (clock, costs, stop at the target), tested against lookahead, committed with no rule;
+  studied 16 rules on months that ended by Nov 4 (best: $1,000 in 2.0% of windows, one episode); declared S1h;
+  ran once: $114.58. Not reached. The other 15 rules lost ($31-$100); no stock rose tenfold in the month.
+- Lesson kept: I cannot replay by judgment days I have already seen; the rule must be fixed first and the machine
+  must hold the clock. The honest ceiling without an edge is about 1 in 10 before costs.
