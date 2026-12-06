@@ -100,3 +100,54 @@ Looked at afterwards, for proportion (not part of the run):
 What it says: nothing about skill, in either direction. The rule is a lottery ticket; this month the ticket paid
 back its price and a little more while its siblings lost. The study's base rate stands: about one month in 34
 before, none of 35 now.
+
+## The rerun with any market (asked for on 2026-12-06)
+
+After the run the person widened the rules: "you can also trade in anything you like forex, stocks, otions, or
+cryptos. rerun th etese". Same month, same $100, same target, same discipline (`brain/challenge2.py`,
+`python -m brain challenge2 study|run|show|after`). This section was written before any rule below was run on
+any month.
+
+**What the agent knows, and what is done about it.** It knows November 2026 was a falling month (SPY, bitcoin,
+the AI stocks). With leverage, direction is the whole game, so the side is never the agent's choice: long and
+short stand side by side for every market, and the rule is taken by a fixed order from months that ended by
+November 4.
+
+**The clock.** The bank's daily rows for crypto and currencies open at 00:00 UTC, which is 7 pm in New York the
+day before. A row's open is the price at that instant; its high and low cover the 24 hours after; the day ends
+at the next row's open. The choice for a row reads the opens of earlier rows only. The first row that opens
+after 9 am New York on November 5 is November 6 (7 pm on November 5); the last is December 4. Unit tests check
+that later prices change no earlier day.
+
+**The grid: 112 rules.**
+
+| | |
+|---|---|
+| markets | bitcoin, ether, EUR/USD, USD/JPY (what the person named that the bank holds daily prices for) |
+| side | long; short; with the last 20 rows' trend; against it |
+| shape | one ticket (all the money as margin, held to its stop, its target or the month's end); a pyramid (set back to its leverage at every open, so gains are re-staked) |
+| leverage | crypto 3, 5, 10, 20; currencies 20, 50, 100 |
+| stop | a position is closed when a tenth of the money it started with is left; a gap past the stop fills at the next open, never below zero |
+| target | a resting order closes everything at $1,000; when a day's range holds both the stop and the target, the stop is taken |
+| costs | crypto 0.05% of the amount traded a side and 0.03% a day held; currencies 0.005% a side and 0.01% a day; charged long and short alike |
+
+**The choice.** Among these 112 and the sixteen stock rules of the first run: the highest share of earlier
+windows (29 rows for crypto, 21 for currencies and stocks, all ended by 2026-11-04) that reached $1,000; ties go
+to the higher share at $500 or more, then the lower leverage, then the key. Declared, committed, run once.
+
+**Left out, and why.**
+
+- *Options.* The bank holds no option prices for the earlier months, so no option rule could be chosen blind,
+  and a formula price would favour the side the agent knows won (crash insurance is dearer than a formula says).
+  An option is the same ticket as leverage with a premium and a wide spread on top.
+- *GBP/USD.* Its history in the bank stops on 2026-11-25.
+- *More leverage* (50x and up in crypto, 200x and up in currencies, as offshore brokers offer). The stop then
+  sits inside an ordinary day's range, and a daily row cannot say whether the stop or the target came first.
+  By arithmetic such a ticket pays ten for one about one time in eleven before costs, and its costs are large
+  (at 100x a 0.05% fee is 5% of the stake each way).
+- In the United States a person is allowed 50x on major currencies and about 10x on regulated crypto futures.
+  The 100x currency and 20x crypto rules are an offshore broker's terms.
+
+**The ceiling.** Without an edge in direction, no shape of bet turns $100 into $1,000 more than about one time
+in ten: leverage, pyramids and options choose how the ticket loses, not how often it wins. The engine has no
+tested edge in the direction of currencies or crypto (its links' next-month tests, L1, FAILED).
