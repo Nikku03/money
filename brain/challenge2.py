@@ -43,6 +43,7 @@ FIRST_FILL = "2026-11-06"       # the first daily row that opens after 9 am New 
 STOP = 0.10                     # a position is closed when a tenth of the money it started with is left
 LOOK = 20                       # the trend: the sign of the last 20 rows' change
 DUST = 1.0                      # under $1 nothing more is traded
+OPEN = float("inf")             # no upper limit: nothing is closed at a target (the third run, --no-limit)
 WILD, WILD_ROWS = 5.0, 60       # a row whose range is 5 times the median of the 60 before it can stop a position
                                 # but cannot pay it: a bad print must never be a win (see docs/CHALLENGE.md)
 
@@ -177,7 +178,7 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
     m, L = rule.market, rule.lev
     eq, q, p0, base = cash, 0.0, 0.0, cash       # money, units held (signed), their entry price, money at entry
     costs, stops, hit, done = 0.0, 0, False, False
-    nav, log = [], []
+    nav, log, sides = [], [], []
 
     def note(i, text):
         if diary:
@@ -189,6 +190,7 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
             eq, costs, q = max(eq - fee, 0.0), costs + fee, 0.0
         if done or eq < DUST:
             nav.append(eq)
+            sides.append(0)
             continue
         if q == 0.0 or rule.shape == "p":        # a ticket is entered once; a pyramid is set again at every open
             d = side(B, rule, i)
@@ -201,6 +203,7 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
                 note(i, f"{'long' if d > 0 else 'short'} {m.name} at {p0:,.4f}, {L}x: ${abs(q) * p0:,.2f} held "
                         f"on ${eq:,.2f}")
         d = 1 if q > 0 else -1
+        sides.append(d)
         carry = m.carry * abs(q) * p0 * int(B.days[i])
         eq, costs = eq - carry, costs + carry
         # the money at price p is eq + q * (p - p0); leaving costs m.cost * |q| * p
@@ -230,17 +233,17 @@ def simulate(B: Bars, rule: Rule, s: int, n: int, cash: float = CASH, target: fl
         note(s + n - 1, f"month's end: closed at {p:,.4f}, ${eq:,.2f}")
         nav[-1] = eq
     return {"final": float(eq), "hit": hit, "stops": stops, "costs": float(costs), "nav": [float(x) for x in nav],
-            "log": log}
+            "sides": sides, "log": log}
 
 
-def study(B: Bars, rules, first: str = STUDY_FROM) -> list[dict]:
+def study(B: Bars, rules, first: str = STUDY_FROM, target: float = TARGET) -> list[dict]:
     """Every rule of one market over every window of its month's length that starts on or after ``first``."""
     n = rules[0].market.bars
     lo = max(int(np.searchsorted(B.dates, first)), LOOK + 1)
     starts = list(range(lo, len(B.dates) - n + 1))
     out = []
     for r in rules:
-        res = [simulate(B, r, s, n) for s in starts]
+        res = [simulate(B, r, s, n, target=target) for s in starts]
         fin = np.array([x["final"] for x in res])
         hit = np.array([x["hit"] for x in res])
         apart = fin[::n]
@@ -249,7 +252,9 @@ def study(B: Bars, rules, first: str = STUDY_FROM) -> list[dict]:
                     "hit": float(hit.mean()), "hit_apart": int(hit[::n].sum()),
                     "x5": float((fin >= 5 * CASH).mean()), "x2": float((fin >= 2 * CASH).mean()),
                     "median": float(np.median(fin)), "mean": float(fin.mean()),
-                    "half_lost": float((fin < CASH / 2).mean()), "best": float(fin.max()), "worst": float(fin.min())})
+                    "half_lost": float((fin < CASH / 2).mean()), "best": float(fin.max()), "worst": float(fin.min()),
+                    "k1": float((fin >= 1000 - 1e-6).mean()), "k10": float((fin >= 10000).mean()),
+                    "under10": float((fin < 10).mean()), "under1": float((fin < 1).mean())})
     return out
 
 
@@ -299,17 +304,92 @@ def show_run(res: dict) -> None:
     print("One draw of a leveraged ticket: it says nothing about skill, either way.")
 
 
-def _run_rule(view, rule: Rule, diary: bool = False) -> dict:
+def _run_rule(view, rule: Rule, diary: bool = False, target: float = TARGET) -> dict:
     B = bars(view, rule.market, END)
     s = int(np.searchsorted(B.dates, FIRST_FILL))
     n = len(B.dates) - s
-    return {"first": str(B.dates[s]), "last": str(B.dates[-1]), "rows": n, **simulate(B, rule, s, n, diary=diary)}
+    res = simulate(B, rule, s, n, target=target, diary=diary)
+    out = {"first": str(B.dates[s]), "last": str(B.dates[-1]), "rows": n, **res}
+    if diary:                                    # each day: its date, the side held, the market's move, the money
+        out["days"] = [[str(B.dates[s + i]), res["sides"][i], float(B.end[s + i] / B.px[s + i] - 1), res["nav"][i]]
+                       for i in range(n)]
+    return out
+
+
+def show_open(res: dict) -> None:
+    """The run with no upper limit: every day, then the end."""
+    print(f"The $100 challenge, any market, no upper limit: {res['first']} to {res['last']} ({res['rows']} daily "
+          f"rows). Paper only.")
+    print(f"Rule {res['rule']}: {res['label']}. Nothing is closed at a target.")
+    print(f"  {'day':10} {'held':>5} {'market':>8} {'money at the day\'s end':>24}")
+    for date, sd, move, money in res["days"]:
+        print(f"  {date:10} {'long' if sd > 0 else 'short' if sd < 0 else '-':>5} {move:+8.1%} {money:24,.2f}")
+    for line in res["log"]:
+        print("  " + line)
+    nav = res["nav"]
+    lev = int("".join(c for c in res["rule"] if c.isdigit()))
+    most = lev * max([CASH] + nav[:-1])
+    print(f"Low ${min(nav):,.2f}, high ${max(nav):,.2f} (marked at each day's end). The most held at an open: "
+          f"about ${most:,.0f}.")
+    print(f"End: ${res['final']:,.2f} from ${CASH:.0f} (costs paid ${res['costs']:,.2f}; stops {res['stops']}).")
+    print("One draw of a leveraged ticket: it says nothing about skill, either way.")
+
+
+def cmd_open(a, view, by_key, out) -> int:
+    """The third run (asked for on 2026-12-06: "now there is no upper limit, just trade for 30 days"): the rule
+    already declared, the same engine, no target. The rule is not chosen again: the agent has seen the month."""
+    p = out / "run2-open-2026-11.json"
+    if a.what == "study":                        # context only: what no limit did to the earlier windows
+        rows = []
+        for m in MARKETS:
+            B = bars(view, m, KNOWN)
+            assert str(B.dates[-1]) <= KNOWN
+            rows += study(B, [r for r in CANDIDATES if r.market is m], target=OPEN)
+        (out / "study2-open-2026-11.json").write_text(json.dumps({"known": KNOWN, "rows": rows}, indent=1))
+        print(f"No upper limit, windows that ended by {KNOWN} ($100 at the start of each). Nothing is chosen here.")
+        print(f"{'rule':9} {'windows':>7} {'$1,000+':>8} {'$10,000+':>9} {'under $10':>10} {'under $1':>9} "
+              f"{'median':>8} {'mean':>10} {'best':>14}")
+        top = sorted(rows, key=lambda r: -r["k1"])[:12]
+        mine = [r for r in rows if r["key"] == DECLARED]
+        for r in mine + [r for r in top if r["key"] != DECLARED]:
+            print(f"{r['key']:9} {r['windows']:7d} {r['k1']:8.1%} {r['k10']:9.1%} {r['under10']:10.1%} "
+                  f"{r['under1']:9.1%} {r['median']:8.0f} {r['mean']:10,.0f} {r['best']:14,.0f}")
+        return 0
+    if a.what == "run":
+        if DECLARED not in by_key:
+            raise SystemExit("no leveraged rule declared")
+        if p.exists() and not a.again:
+            raise SystemExit(f"already run once: {p} (python -m brain challenge2 show --no-limit)")
+        rule = by_key[DECLARED]
+        res = {"rule": rule.key, "label": rule.label, "target": None,
+               **_run_rule(view, rule, diary=True, target=OPEN)}
+        p.write_text(json.dumps(res, indent=1))
+        show_open(res)
+        return 0
+    if not p.exists():
+        raise SystemExit("not run yet")
+    if a.what == "after":                        # context, after the run: every rule over the month with no limit
+        rows = [{"key": r.key, "label": r.label,
+                 **{k: v for k, v in _run_rule(view, r, target=OPEN).items() if k not in ("log", "sides")}}
+                for r in CANDIDATES]
+        (out / "after2-open-2026-11.json").write_text(json.dumps({"rows": rows}, indent=1))
+        fin = np.array([r["final"] for r in rows])
+        print(f"After the fact, not part of the run: the {len(rows)} rules over the same month with no upper limit. "
+              f"{int((fin >= 1000).sum())} ended at $1,000 or more, {int((fin >= CASH).sum())} at $100 or more, "
+              f"{int((fin < 10).sum())} under $10; median ${np.median(fin):.2f}.")
+        for r in sorted(rows, key=lambda r: -r["final"]):
+            print(f"  {r['key']:9} ${r['final']:16,.2f}  high ${max(r['nav']):16,.2f}  stops {r['stops']}")
+        return 0
+    show_open(json.loads(p.read_text()))
+    return 0
 
 
 def cmd(a) -> int:
     view = Bank().view()
     by_key = {r.key: r for r in CANDIDATES}
     out = challenge.out_dir()
+    if a.open:
+        return cmd_open(a, view, by_key, out)
     if a.what == "study":
         rows = []
         for m in MARKETS:
@@ -359,4 +439,6 @@ def add_cli(sub) -> None:
                                           "(docs/CHALLENGE.md)")
     p.add_argument("what", choices=("study", "run", "show", "after"))
     p.add_argument("--again", action="store_true", help="run again over a saved run (say why in the write-up)")
+    p.add_argument("--no-limit", dest="open", action="store_true",
+                   help="the third run: the declared rule with no target, all 30 days")
     p.set_defaults(fn=cmd)

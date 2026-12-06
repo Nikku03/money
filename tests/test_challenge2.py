@@ -140,6 +140,48 @@ class Pyramid(unittest.TestCase):
         self.assertLessEqual(max(r["nav"]), 1000.0 + 1e-6)
 
 
+class NoLimit(unittest.TestCase):
+    def test_without_a_target_nothing_is_closed_and_gains_keep_compounding(self):
+        opens = [100] + [100 * 1.08 ** k for k in range(8)]      # +8% a day at 10x: x1.8 a day
+        B = c2.bars_from(table(opens), "2099-01-01")
+        capped = c2.simulate(B, c2.Rule(FREE, "L", "p", 10), 1, 7)
+        free = c2.simulate(B, c2.Rule(FREE, "L", "p", 10), 1, 7, target=c2.OPEN)
+        self.assertAlmostEqual(capped["final"], 1000.0, places=6)
+        self.assertFalse(free["hit"])
+        self.assertAlmostEqual(free["final"], 100 * 1.8 ** 7, places=4)
+        self.assertEqual(free["sides"], [1] * 7)
+
+    def test_without_a_target_a_stop_still_takes_nine_tenths(self):
+        opens = [100, 100, 108, 116.64, 104.0, 104.0]            # x1.8, x1.8, then -10.8%: stopped
+        B = c2.bars_from(table(opens), "2099-01-01")
+        r = c2.simulate(B, c2.Rule(FREE, "L", "p", 10), 1, 4, target=c2.OPEN)
+        self.assertEqual(r["stops"], 1)
+        self.assertAlmostEqual(r["nav"][1], 324.0, places=6)
+        self.assertAlmostEqual(r["final"], 32.4, places=6)
+
+    def test_the_short_side_has_no_target_either(self):
+        opens = [100, 100, 95, 90.25, 90.25]
+        B = c2.bars_from(table(opens), "2099-01-01")
+        r = c2.simulate(B, c2.Rule(FREE, "S", "p", 10), 1, 2, target=c2.OPEN)
+        self.assertAlmostEqual(r["final"], 225.0, places=6)
+
+    def test_later_prices_change_no_earlier_day_without_a_target(self):
+        rng = np.random.default_rng(11)
+        opens = 100 * np.exp(np.cumsum(rng.normal(0, 0.02, 90)))
+        df = table(opens)
+        base = c2.bars_from(df, df["date"].iloc[-1])
+        later = df.copy()
+        later.loc[51:, ["open", "high", "low", "close"]] *= 2.0
+        later.loc[50, ["high", "low", "close"]] *= 2.0
+        other = c2.bars_from(later, later["date"].iloc[-1])
+        for sd in c2.SIDES:
+            for sh in c2.SHAPES:
+                r = c2.Rule(PAID, sd, sh, 20)
+                a = c2.simulate(base, r, 30, 40, target=c2.OPEN)["nav"][:20]
+                b = c2.simulate(other, r, 30, 40, target=c2.OPEN)["nav"][:20]
+                self.assertEqual(a, b, r.key)
+
+
 class Rows(unittest.TestCase):
     def test_a_wild_range_can_stop_a_position_but_cannot_pay_it(self):
         opens = flat(30)

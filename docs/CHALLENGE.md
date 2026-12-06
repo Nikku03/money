@@ -246,3 +246,31 @@ mattered. Bitcoin went on to end the month 40% lower.
 
 Both runs stand side by side: stocks only, $114.58; any market, $1,000.00 on the ninth day. Neither is to be
 presented as an edge. A new month is a new run with its own declaration, made before that month is lived.
+
+## No upper limit (asked for on 2026-12-06, after the rerun)
+
+"now there is no upper limit, just trade for 30 days and give me the best." The third run
+(`python -m brain challenge2 study|run|show|after --no-limit`). This section was written and committed before it
+was run.
+
+**What changes: one thing.** Nothing is closed at $1,000. The money stays in the rule until the last day
+(December 4), re-staked at every open as before. The engine, the costs, the stop (a tenth left after a move of
+4.5% the wrong way inside a day), the clock and the month are the same.
+
+**What does not change: the rule.** It stays `BTCTp20`, declared before the rerun (102a1c1). It is not chosen
+again, and no other rule is tried in its place. By now the agent has seen that month's table for all 112 rules
+(with the $1,000 ceiling), so any fresh choice, or any new way of choosing, would be made knowing which side
+won. Keeping the rule that was already fixed is the only version with nothing left to choose.
+
+**What the agent knows going in.** The first eight days are the rerun's own (short from November 6, $446 at the
+end of November 13). On November 14 the ceiling closed it inside the day; without a ceiling it stays in. It
+knows bitcoin ended the month 40% lower with its low on the last day, and that a short ticket at 20x from
+November 6 was never stopped. It has not seen the days after November 14 one by one: a single day in which
+bitcoin rises 4.5% from its open takes nine tenths of whatever the money has grown to.
+
+**What "the best" can honestly mean.** The run gives what the declared rule did. The best that any of the 112
+rules did will be shown beside it, marked as hindsight: a table read after the fact is not a result.
+
+**Size.** With no ceiling the position can grow past what any exchange lets one account hold at 20x. The run
+prints the most held at an open; where that passes what a real account could carry, the figure is arithmetic,
+not a trade.
