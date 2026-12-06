@@ -375,3 +375,16 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The engine now keeps an order book in diary mode; `challenge2 trades [--no-limit]` prints it and checks it against
   the saved run. Showed the person all three runs' orders. No new run, no new result.
 
+## 2026-12-06 the challenge in October with nothing borrowed: $79.40
+
+- The person, after hearing that the $1,000 came from twenty times borrowed money: no borrowing or leverage, just
+  the $100, October 1 to November 1.
+- A new month, so a new declaration: wrote the engine (`brain/challenge3.py`), the twenty rules and the order of
+  choice, committed, then studied windows that ended before October 1, declared S1h again, committed, ran once.
+- Result: $79.40. One stock (Chaince Digital) took 30% of the money in twelve days. The declared rule was the
+  worst of the twenty that month; the best made $132.86. No stock in the scan rose tenfold, so $1,000 was not on
+  offer without borrowing whatever was chosen.
+- Lesson kept: the two unleveraged months (+15%, -21%) are what the study said the rule does: it loses in more
+  than half of months. The leveraged $1,000 and this $79.40 came from the same honest procedure; the difference
+  was the size of the bet, not any skill. Say the four numbers together.
+

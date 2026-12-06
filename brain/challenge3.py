@@ -204,6 +204,49 @@ def show_run(res: dict) -> None:
     print("One month is one draw: it says nothing about skill, either way.")
 
 
+# ---------- the orders, with the price of each fill ----------
+def book(res: dict, px) -> list[dict]:
+    """Each holding of a run in turn: when it was bought and sold, the quoted price of each fill (``px(ticker,
+    day, "open"|"close")``) and what the money became after costs. What is still held at the end is sold at the
+    last close."""
+    if res.get("bought"):                        # a plain holding: one buy, one sale
+        return [{"t": res["rule"], "in": res["bought"][0], "buy": res["bought"][1], "paid": CASH,
+                 "out": res["sold"][0], "sell": res["sold"][1], "got": res["final"], "at": "the day's end"}]
+    out, held = [], {}
+    for e in res["log"]:
+        if e["do"] == "buy":
+            held[e["t"]] = {"t": e["t"], "in": e["date"], "buy": px(e["t"], e["date"], "open"), "paid": e["money"],
+                            "chance": e.get("chance")}
+        elif e["do"] == "sell":
+            h = held.pop(e["t"])
+            out.append({**h, "out": e["date"], "sell": px(e["t"], e["date"], "open"), "got": e["money"],
+                        "at": "the open"})
+    for h in held.values():                      # one name left: the run's end is what it fetched
+        out.append({**h, "out": res["last"], "sell": px(h["t"], res["last"], "close"),
+                    "got": res["final"] if len(held) == 1 else None, "at": "the close"})
+    return out
+
+
+def show_book(res: dict, rows: list[dict]) -> None:
+    print(f"The orders of the October run, nothing borrowed (rule {res['rule']}). Paper only: none was placed.")
+    for h in rows:
+        got = "" if h["got"] is None else f"   ${h['paid']:,.2f} -> ${h['got']:,.2f} ({h['got'] / h['paid'] - 1:+.1%})"
+        ch = "" if h.get("chance") is None else f"   chance of a 20%+ day when bought {h['chance']:.1%}"
+        print(f"  {h['t']:5} bought {h['in']} at the open, ${h['buy']:,.2f};  sold {h['out']} at {h['at']}, "
+              f"${h['sell']:,.2f}{got}{ch}")
+    print(f"End: ${res['final']:,.2f} from ${CASH:.0f}; fees and spreads ${res['costs']:,.2f}. Each result is "
+          f"after costs, so it differs a little from the two prices.")
+
+
+def bank_px(view):
+    def px(t: str, day: str, col: str) -> float:
+        df = shocks._series(view, t)
+        d = df["date"].to_numpy(dtype=str)
+        i = int(np.searchsorted(d, day))
+        return float(df[col].to_numpy(float)[i]) if i < len(d) and d[i] == day else float("nan")
+    return px
+
+
 def cmd(a) -> int:
     bank = Bank()
     out = challenge.out_dir()
@@ -265,6 +308,10 @@ def cmd(a) -> int:
               f"{market['halved']} halved. The best: "
               + ", ".join(f"{t} {v:+.0%}" for t, v in market["best"]) + ".")
         return 0
+    if a.what == "trades":
+        res = json.loads(p.read_text())
+        show_book(res, book(res, bank_px(bank.view())))
+        return 0
     show_run(json.loads(p.read_text()))
     return 0
 
@@ -272,6 +319,6 @@ def cmd(a) -> int:
 def add_cli(sub) -> None:
     p = sub.add_parser("challenge3", help="the $100 challenge with nothing borrowed, October 2026 "
                                           "(docs/CHALLENGE.md)")
-    p.add_argument("what", choices=("study", "run", "show", "after"))
+    p.add_argument("what", choices=("study", "run", "show", "after", "trades"))
     p.add_argument("--again", action="store_true", help="run again over a saved run (say why in the write-up)")
     p.set_defaults(fn=cmd)

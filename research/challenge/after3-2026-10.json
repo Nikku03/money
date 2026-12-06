@@ -1,0 +1,175 @@
+{
+ "rows": [
+  {
+   "key": "S1d",
+   "label": "the 1 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 106.96618912635465,
+   "low": 104.74224151625474,
+   "high": 174.99814011368136
+  },
+  {
+   "key": "S1h",
+   "label": "the 1 likeliest 20%+ days (S1), kept while in the top 5",
+   "final": 79.40184156568071,
+   "low": 71.7867035392433,
+   "high": 119.93766242161477
+  },
+  {
+   "key": "S2d",
+   "label": "the 2 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 92.75781904062137,
+   "low": 92.80798078646086,
+   "high": 154.209553428501
+  },
+  {
+   "key": "S2h",
+   "label": "the 2 likeliest 20%+ days (S1), kept while in the top 6",
+   "final": 103.40082264097212,
+   "low": 95.77804126932867,
+   "high": 147.86122534028817
+  },
+  {
+   "key": "S3d",
+   "label": "the 3 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 91.90344183183939,
+   "low": 92.05195722338034,
+   "high": 143.4864248427217
+  },
+  {
+   "key": "S3h",
+   "label": "the 3 likeliest 20%+ days (S1), kept while in the top 9",
+   "final": 132.86223093559977,
+   "low": 108.29832248145794,
+   "high": 141.66285237438447
+  },
+  {
+   "key": "S5d",
+   "label": "the 5 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 89.46154446541618,
+   "low": 89.61248299693354,
+   "high": 125.75305037901671
+  },
+  {
+   "key": "S5h",
+   "label": "the 5 likeliest 20%+ days (S1), kept while in the top 15",
+   "final": 113.34294370341736,
+   "low": 101.68065121244977,
+   "high": 127.07850262694777
+  },
+  {
+   "key": "W1d",
+   "label": "the 1 widest ranges (W1), re-picked every morning",
+   "final": 99.38298711176652,
+   "low": 92.94953239646618,
+   "high": 129.266106442577
+  },
+  {
+   "key": "W1h",
+   "label": "the 1 widest ranges (W1), kept while in the top 5",
+   "final": 122.00741064763982,
+   "low": 107.8767507002801,
+   "high": 142.73094754448124
+  },
+  {
+   "key": "W2d",
+   "label": "the 2 widest ranges (W1), re-picked every morning",
+   "final": 81.57250120189546,
+   "low": 81.61729600356362,
+   "high": 114.387212963405
+  },
+  {
+   "key": "W2h",
+   "label": "the 2 widest ranges (W1), kept while in the top 6",
+   "final": 93.90929753478339,
+   "low": 93.98566717365718,
+   "high": 114.22664724379524
+  },
+  {
+   "key": "W3d",
+   "label": "the 3 widest ranges (W1), re-picked every morning",
+   "final": 92.81148452766942,
+   "low": 90.78785255706026,
+   "high": 109.63166838230171
+  },
+  {
+   "key": "W3h",
+   "label": "the 3 widest ranges (W1), kept while in the top 9",
+   "final": 99.02434653043531,
+   "low": 95.98660947113477,
+   "high": 115.82904554823119
+  },
+  {
+   "key": "W5d",
+   "label": "the 5 widest ranges (W1), re-picked every morning",
+   "final": 82.65410855546024,
+   "low": 79.46871625595207,
+   "high": 106.16697092713665
+  },
+  {
+   "key": "W5h",
+   "label": "the 5 widest ranges (W1), kept while in the top 15",
+   "final": 95.26914711987307,
+   "low": 88.96849915573542,
+   "high": 108.48895701423852
+  },
+  {
+   "key": "HBTC",
+   "label": "buy bitcoin with the $100 and hold it to the end",
+   "final": 91.07226137245867,
+   "low": 90.88494890638974,
+   "high": 101.8123476686548
+  },
+  {
+   "key": "HETH",
+   "label": "buy ether with the $100 and hold it to the end",
+   "final": 83.09211295390409,
+   "low": 82.74354946196677,
+   "high": 100.67270566110544
+  },
+  {
+   "key": "HEUR",
+   "label": "buy euros with the $100 and hold it to the end",
+   "final": 99.17559843800102,
+   "low": 98.94650079785934,
+   "high": 100.04558041933177
+  },
+  {
+   "key": "HJPY",
+   "label": "buy yen with the $100 and hold it to the end",
+   "final": 100.15425286852768,
+   "low": 99.62344943083912,
+   "high": 100.89386892777625
+  }
+ ],
+ "market": {
+  "stocks": 2435,
+  "median": 0.03261899976436111,
+  "rose": 0.6168377823408624,
+  "doubled": 1,
+  "tenfold": 0,
+  "halved": 6,
+  "best": [
+   [
+    "BMBL",
+    1.3038461538461537
+   ],
+   [
+    "LQDA",
+    0.8806345108779012
+   ],
+   [
+    "BRZE",
+    0.7402053351005959
+   ],
+   [
+    "SGRY",
+    0.6806661115133961
+   ],
+   [
+    "ADT",
+    0.6137479541734858
+   ]
+  ],
+  "spy": -0.011303592769838722
+ }
+}

@@ -421,3 +421,46 @@ sessions for the stock rules (2024-01-02 to 2026-09-30), 974 windows of 30 rows 
 
 **Declared:** S1h, the first by the order fixed above (`challenge3.DECLARED`), committed before October is run.
 It is the same rule the November study chose, chosen again here on windows that ended before October.
+
+### The October run (2026-10-01 to 2026-10-30, 22 sessions, run once on 2026-12-06)
+
+`python -m brain challenge3 run`, saved in `research/challenge/run3-2026-10.json` (commit 9aa4408, after the
+declaration in 7e980e7). `python -m brain challenge3 show` prints it; `challenge3 trades` prints each holding
+with the quoted price of each fill.
+
+**$100 ended at $79.40. $1,000 was never reached.** The book's high was $119.94 at the close of October 8, its
+low $71.79 on October 14. Fees and spreads cost $1.08.
+
+| stock | bought (9:30 open) | sold | the money | S1's chance of a 20%+ day when bought |
+|---|---|---|---|---|
+| LQDA (Liquidia) | Oct 1 | Oct 8, open | $100.00 to $109.82 (+9.8%) | 23.6% |
+| CD (Chaince Digital) | Oct 8 | Oct 20, open | $109.82 to $76.65 (-30.2%) | 27.9% |
+| QMCO (Quantum) | Oct 20 | Oct 23, open | $76.65 to $76.67 (+0.0%) | 15.4% |
+| AXTI (AXT) | Oct 23 | Oct 30, close | $76.67 to $79.40 (+3.6%) | 39.3% |
+
+The loss was one stock. Chaince Digital rose 10% on the day it was bought, then fell 21% and 17% on the next
+two sessions; the rule kept it while it stayed among the five likeliest movers, which a falling stock does.
+
+**After the fact, not part of the run** (`challenge3 after`, `research/challenge/after3-2026-10.json`). The
+twenty rules over the same month ended between $79.40 and $132.86, and the declared rule was the worst of
+them. Best: three of the likeliest movers, kept (S3h), $132.86; the one widest range, kept (W1h), $122.01.
+The holdings: yen $100.15, euros $99.18, bitcoin $91.07, ether $83.09. No rule's book ever reached $200.
+SPY fell 1.1% over the month. Of 2,435 tradable stocks at $1 or more the usual one rose 3.3% and 62% rose
+(lists drawn up later, so flattered); one doubled (Bumble, +130%), none rose tenfold, six halved. So with
+nothing borrowed, $1,000 was not on offer that month by any choice of one stock held, even with foresight.
+Liquidia, the first stock bought, ended the month 88% above where it was bought; the rule had sold it after a
+week. That is hindsight too: the rule sells what leaves its list, and in other months that saved it.
+
+**The four runs, side by side.**
+
+| run | rule fixed before | end |
+|---|---|---|
+| November, stocks only | S1h | $114.58 |
+| November, any market, 20x borrowed, closed at $1,000 | BTCTp20 | $1,000.00 on November 14 |
+| November, any market, 20x borrowed, no upper limit | BTCTp20, the same | $1,645.59, by way of $2,830 and $87.55 |
+| October, nothing borrowed | S1h, chosen again on earlier months | $79.40 |
+
+What they show together: without borrowing the same rule made 15% one month and lost 21% the next, which is
+what the study said of it (it loses money in more than half of months, and its usual end is about $91). The
+$1,000 came only with twenty times the money on a market that then fell 40%. None of the four is an edge, and
+the two unleveraged months are the fairer picture of what $100 does in a month.

@@ -118,6 +118,35 @@ class NothingBorrowed(unittest.TestCase):
         self.assertIsNone(c3.DECLARED) if c3.DECLARED is None else self.assertIn(c3.DECLARED, keys)
 
 
+class Orders(unittest.TestCase):
+    def test_each_holding_in_turn_with_its_fill_prices(self):
+        D = data(n=8, m=3, seed=2)
+        D.chance[:] = 0.0
+        D.chance[0:3, 0], D.chance[3:, 2] = 0.9, 0.9            # T0 first; T2 from the fourth morning
+        r = ch.simulate(D, ch.Rule("S1d", "chance", 1, 1), 1, 7, target=c3.OPEN, diary=True)
+        res = {"rule": "S1d", "last": str(D.dates[-1]), **r}
+        col = {"open": D.raw_open, "close": D.raw_close}
+        px = lambda t, day, c: float(col[c][list(D.dates).index(day), D.names.index(t)])     # noqa: E731
+        rows = c3.book(res, px)
+        self.assertEqual([h["t"] for h in rows], ["T0", "T2"])
+        self.assertEqual((rows[0]["in"], rows[0]["out"], rows[0]["at"]), ("2026-01-02", "2026-01-05", "the open"))
+        self.assertAlmostEqual(rows[0]["buy"], D.raw_open[1, 0])
+        self.assertAlmostEqual(rows[0]["sell"], D.raw_open[4, 0])
+        self.assertAlmostEqual(rows[0]["paid"], 100.0)
+        self.assertAlmostEqual(rows[1]["paid"], rows[0]["got"], places=2)   # the money moves on whole
+        self.assertEqual((rows[1]["out"], rows[1]["at"]), ("2026-01-08", "the close"))
+        self.assertAlmostEqual(rows[1]["got"], r["final"])
+        self.assertAlmostEqual(rows[1]["sell"], D.raw_close[7, 2])
+
+    def test_a_plain_holding_is_one_buy_and_one_sale(self):
+        B = c2.bars_from(table([10, 11, 12, 15, 9, 20, 99]), "2026-01-06")
+        res = {"rule": "HBTC", "log": [], **c3.hold(B, FREE, 1, 4)}
+        rows = c3.book(res, None)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual((rows[0]["buy"], rows[0]["sell"]), (11.0, 20.0))
+        self.assertAlmostEqual(rows[0]["got"], 100 * 20 / 11)
+
+
 class Choice(unittest.TestCase):
     def row(self, key, fin):
         fin = np.array(fin, float)

@@ -427,7 +427,7 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Old-years rows are kept outside git: `var/moon_train.npz` (features, outcomes) and `var/moon_train_fwd.npz`.
 - Not built, offered: dated events (FDA decisions, trial results); option prices and short interest (paid data).
 
-## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`, `brain/challenge2.py`)
+## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`, `brain/challenge2.py`, `brain/challenge3.py`)
 
 - The person: "imagine you are living in 5 november 2026. its 9 am today. and i have just given you 100 dollars and
   told you to trade. target by end of month is 1000 dollars ... no cheating or peeking in future ... you have 30 days."
@@ -466,8 +466,23 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   days ($141.79 on Dec 2); Dec 3 (-10.4%) and Dec 4 (-14.0%) multiplied it by twelve. Most held about $56,600.
 - Earlier months without the ceiling (context, nothing chosen): BTCTp20 ended at $1,000+ in 2.6% of windows
   (12.9% touched it with the ceiling), under $10 in 69%, under $1 in 55%, mean end $100, best $10,662. Hindsight
-  best of the 112 rules that month: short bitcoin at 10x, $2,998.09 (never stopped). Quote the three runs together:
-  stocks $114.58; any market closed at $1,000; any market no limit $1,645.59. None is an edge.
+  best of the 112 rules that month: short bitcoin at 10x, $2,998.09 (never stopped).
+- The person then asked "so you are saying that you made 1000+ dollars from just 100 by trading only bitcoin?":
+  answered yes on paper only, with twenty times borrowed money on a market that fell 40%; a ticket, not skill.
+- **October, nothing borrowed (same day).** The person: "okay, you made it easier, i want no borrowing or
+  leverage. you just have 100 dollars. now rerun the test and this time from 1 october to 1 november."
+  `brain/challenge3.py` (`python -m brain challenge3 study|run|show|after|trades`): only buying (no margin, short
+  or option); the 16 stock rules plus plain holdings of bitcoin, ether, euros, yen; no ceiling; rules and order of
+  choice committed before any study (5509c0b). The November declaration was not carried over (its study read
+  October); chosen again on windows that ended by 2026-09-30: S1h once more (7e980e7; $1,000+ at the end in 2.1%
+  of 668 windows, one episode, none of the 31 apart; lost money in 58%; mean $142, usual end $91).
+- **Run once (9aa4408): $79.40; $1,000 never reached.** LQDA Oct 1-8 +9.8%, CD Oct 8-20 -30.2%, QMCO flat, AXTI
+  +3.6% to the Oct 30 close; high $119.94, low $71.79. After the fact: the 20 rules ended $79.40-$132.86, the
+  declared one last; bitcoin held $91.07, ether $83.09; SPY -1.1%; one stock of 2,435 doubled (BMBL +130%), none
+  tenfold. The stock lists were drawn up after October began (flattering). Currency rows in summer are dated a
+  day early, so the study read them only to 2026-09-29.
+- Quote the four runs together: November stocks $114.58; any market closed at $1,000; no limit $1,645.59; October
+  nothing borrowed $79.40. Without borrowing the rule made 15% one month and lost 21% the next. None is an edge.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
