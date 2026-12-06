@@ -390,3 +390,34 @@ October is run once.
   one episode (the first study). Nobody should expect $1,000.
 
 Paper only: nothing here places an order.
+
+### What the study said (windows that ended before October 1)
+
+`python -m brain challenge3 study`, saved in `research/challenge/study3-2026-10.json`. 668 windows of 22
+sessions for the stock rules (2024-01-02 to 2026-09-30), 974 windows of 30 rows for bitcoin and ether, 692 of
+21 rows for euros and yen. $100 at the start of each, no upper limit.
+
+| rule | ended at $1,000+ | $500+ | $200+ | mean end | usual end | lost money | best | worst |
+|---|---|---|---|---|---|---|---|---|
+| S1h | 2.1% | 3.7% | 11.2% | $142 | $91 | 57.8% | $2,069 | $7 |
+| S2h | 1.2% | 2.8% | 7.0% | $133 | $100 | 49.7% | $1,657 | $35 |
+| S2d | 0.3% | 2.8% | 3.9% | $123 | $100 | 49.9% | $1,037 | $37 |
+| S3d | 0.0% | 1.8% | 10.8% | $132 | $106 | 43.4% | $626 | $52 |
+| S5d | 0.0% | 0.4% | 9.0% | $128 | $110 | 37.9% | $523 | $60 |
+| bitcoin, held | 0.0% | 0.0% | 0.0% | $103 | $101 | 45.2% | $159 | $67 |
+| ether, held | 0.0% | 0.0% | 0.0% | $102 | $99 | 51.8% | $169 | $55 |
+| euros, held | 0.0% | 0.0% | 0.0% | $100 | $100 | 48.6% | $106 | $96 |
+| yen, held | 0.0% | 0.0% | 0.0% | $100 | $99 | 59.7% | $111 | $93 |
+
+(The other eleven stock rules never ended at $500 or more; the full table is in the saved file.)
+
+- Only three of the twenty rules ever ended a window at $1,000 or more, all three by holding one or two of the
+  likeliest 20%+ movers. For S1h it was 14 of 668 overlapping windows, one episode; of the 31 windows that do
+  not overlap, none.
+- Without borrowing, bitcoin's best month in these years made $159 of $100, ether's $169, a currency's $111.
+  Tenfold in a month can only come from a small stock that explodes.
+- S1h usually loses: its usual end was $91 and it lost money in 58% of windows. Its mean of $142 is a few
+  very large months, and those come from lists that hold only companies still listed today.
+
+**Declared:** S1h, the first by the order fixed above (`challenge3.DECLARED`), committed before October is run.
+It is the same rule the November study chose, chosen again here on windows that ended before October.

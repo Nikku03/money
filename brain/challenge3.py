@@ -70,8 +70,9 @@ HOLDS = (
 STOCK_RULES = challenge.CANDIDATES
 
 # Declared from the study of windows that ended by 2026-09-30 (research/challenge/study3-2026-10.json), before
-# October was run. None until then.
-DECLARED: str | None = None
+# October was run: S1h, the one likeliest 20%+ day by S1, kept while in the top five. It ended at $1,000 or more
+# in 2.1% of 668 earlier windows (one episode), lost money in 58% and had the highest mean end, $142.
+DECLARED: str | None = "S1h"
 
 
 def label(key: str) -> str:
