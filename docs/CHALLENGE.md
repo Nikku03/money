@@ -192,3 +192,57 @@ read.
 where it stood 20 days before and short if below; closed with a tenth left if it goes 4.5% the wrong way inside
 a day, then set again at the next open with what is left; everything closed at $1,000. Committed before the
 month was run.
+
+### The rerun's run (2026-11-06 to 2026-12-04, 29 daily rows, run once on 2026-12-06)
+
+`python -m brain challenge2 show`:
+
+```
+Rule BTCTp20: bitcoin, with the last 20 rows' trend, 20x, a pyramid, set back to its leverage at every open.
+  2026-11-06  short bitcoin at 75,942.1250, 20x: $2,000.00 held on $99.00
+  2026-11-14  target: closed at 63,948.7765, $1,000.00
+Low $102.86, high $1,000.00 (marked at each day's end).
+End: $1,000.00 from $100 (target $1000; costs paid $18.77; stops 0). The target was reached.
+One draw of a leveraged ticket: it says nothing about skill, either way.
+```
+
+| day (opens 7 pm New York the evening before) | bitcoin that day | money at the day's end |
+|---|---|---|
+| Nov 6 | -0.3% | $103.54 |
+| Nov 7 | 0.0% | $102.86 |
+| Nov 8 | -1.5% | $133.82 |
+| Nov 9 | +0.9% | $109.78 |
+| Nov 10 | -2.0% | $152.74 |
+| Nov 11 | +0.3% | $141.25 |
+| Nov 12 | -3.5% | $240.41 |
+| Nov 13 | -4.3% | $446.43 |
+| Nov 14 | -6.0% (target met inside the day, 6.3% below its open) | $1,000.00 |
+
+The rule went short because bitcoin's open on November 5 was 2.1% below its open twenty days before. On no day
+did bitcoin rise more than 1.3% from its open; the stop was 4.5% away, so the order of prices inside a day never
+mattered. Bitcoin went on to end the month 40% lower.
+
+**Read it for what it is.**
+
+- **It is a ticket that paid, not a skill.** In the earlier months the same rule reached $1,000 in about one
+  window in eight and ended under $10 in two of three. This month was one of the eighth.
+- **The choice was close, and the neighbours lost everything.** The rules second and third by the same order
+  (ether long at 20x, bitcoin long at 20x) ended at $0.88 and $0.11. "With the trend" led them by one or two
+  points in a study of 128 rules, and the trend that put it short was 2.1% over twenty days.
+- **The agent knew bitcoin fell that month.** The side was not its choice: long and short stood side by side,
+  the grid and the order of choice were committed before any study (4d26bbd), the rule before the run
+  (102a1c1). But the grid was drawn by an agent that knew, and that cannot be undone; a rerun of a month already
+  seen is weaker evidence than a month not yet lived, however it is fenced.
+- **The month did the work** (looked at afterwards, not part of the run). Of the 112 rules, 8 reached $1,000:
+  every one a 10x or 20x pyramid short of bitcoin or ether (by rule or by trend). All 32 crypto rules that were
+  long or against the trend lost, 28 of them to under $10. No currency rule reached it (EUR/USD fell 3.7%,
+  USD/JPY rose 2.2%; the best, short EUR/USD at 100x, ended at $696).
+  At 10x, the most a person in the United States is allowed on regulated crypto futures, the same rule reached
+  $1,000 on November 21; at 5x it ended at $728. Starting one, two or three days later, or with costs four
+  times as high, it still reached $1,000: a 40% fall carries any short.
+- **Twenty times leverage is not offered to a person in the United States** on a regulated venue.
+- **Nothing here is tested.** One month is one draw. The engine has no tested edge in the direction of bitcoin
+  or of any currency; its tests of direction from market drivers (L1) FAILED.
+
+Both runs stand side by side: stocks only, $114.58; any market, $1,000.00 on the ninth day. Neither is to be
+presented as an edge. A new month is a new run with its own declaration, made before that month is lived.

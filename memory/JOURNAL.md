@@ -342,3 +342,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   ran once: $114.58. Not reached. The other 15 rules lost ($31-$100); no stock rose tenfold in the month.
 - Lesson kept: I cannot replay by judgment days I have already seen; the rule must be fixed first and the machine
   must hold the clock. The honest ceiling without an edge is about 1 in 10 before costs.
+
+## 2026-12-06 the challenge rerun with any market: $1,000 on paper, a ticket that paid
+
+- The person widened the challenge: forex, stocks, options or crypto; rerun.
+- Built `brain/challenge2.py`: leveraged tickets and pyramids on bitcoin, ether, EUR/USD and USD/JPY, 112 rules with
+  long and short side by side, the order of choice fixed and committed before any study. Options left out (no
+  option history to choose a rule blind); GBP/USD left out (stale rows).
+- Found before the choice that the rows I skipped as bad prints were real crash days; made them count against a
+  position and never for it; redid the study; same rule first either way. Kept both studies.
+- Declared BTCTp20; ran once: short bitcoin from Nov 6, $1,000 on Nov 14. The next two rules by the same order
+  lost everything. Eight of 112 rules reached $1,000, all crypto shorts: the month did the work.
+- Lesson kept: with leverage the bet is a 1-in-10 ticket whose side decides everything; a rerun of a month I have
+  already seen is weak evidence however it is fenced, and I said so. The only clean version is a month not yet
+  lived, with the rule declared first.

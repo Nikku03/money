@@ -427,7 +427,7 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Old-years rows are kept outside git: `var/moon_train.npz` (features, outcomes) and `var/moon_train_fwd.npz`.
 - Not built, offered: dated events (FDA decisions, trial results); option prices and short interest (paid data).
 
-## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`)
+## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`, `brain/challenge2.py`)
 
 - The person: "imagine you are living in 5 november 2026. its 9 am today. and i have just given you 100 dollars and
   told you to trade. target by end of month is 1000 dollars ... no cheating or peeking in future ... you have 30 days."
@@ -444,6 +444,22 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   costs (a fair bet paying 10 for 1), and far less with stocks alone; options are how people try, the bank holds no
   option history, and M1's reading against option prices showed no skill.
 - Data kept outside git: `var/challenge/study-data.pkl`, `var/challenge/run-data.pkl` (rebuild with `challenge study`).
+- **The rerun with any market (same day).** The person: "you can also trade in anything you like forex, stocks,
+  otions, or cryptos. rerun th etese". `brain/challenge2.py` (`python -m brain challenge2 study|run|show|after`):
+  leveraged tickets and pyramids on bitcoin, ether, EUR/USD, USD/JPY from the bank's daily rows (a row opens at
+  00:00 UTC = 7 pm New York; the first row after 9 am Nov 5 is Nov 6). 112 rules, long and short side by side,
+  committed with the order of choice before any study (4d26bbd). One correction after the first study and before
+  the choice: rows with a wild range are real crash days, so they can stop a position and cannot pay it (same
+  rule chosen either way). Declared BTCTp20 (102a1c1): bitcoin with its 20-day trend, 20x, re-levered daily;
+  12.9% of 1,010 earlier windows reached $1,000, two of three ended under $10.
+- **Run once (ec3e124): short bitcoin from Nov 6 at 75,942; $1,000 reached on Nov 14** (no stop; bitcoin -40%
+  in the month). Beside it, always: the next two rules by the same order (ether long, bitcoin long, 20x) ended at
+  $0.88 and $0.11; the trend that chose the side was -2.1%; 8 of 112 rules reached $1,000, all crypto shorts at
+  10x or 20x; at 10x (the US limit) the rule reached it on Nov 21, at 5x it ended at $728; I knew bitcoin had
+  fallen when I drew the grid. Options not replayed: no option history in the bank. GBP/USD left out: its rows
+  stop on 2026-11-25 (the source returns nothing new). A ticket that paid, not an edge.
+- Yahoo's currency rows: `close` equals `open` (a snapshot at the row's start); the high and low cover the 24 hours
+  after; summer rows are dated a day early (Sunday to Thursday). Use the next row's open as the day's end.
 
 ## The company file (2026-11-26; `docs/FILE.md`)
 
