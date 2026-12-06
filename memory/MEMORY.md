@@ -367,6 +367,11 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   material weaknesses (a61c6bbc), both first-hand from its own NT 10-Q and CFO commentary; TeraWulf (80039297,
   partly: Google's backstop in its 8-K; the bond size press only); Edwards halting ECLIPTIS (7dd8db3c) and
   Samsung-Modexus about $15bn (65792270): press only. The jobs report could not be a case (no company party).
+- Government pages (2026-12-06): sec.gov, fda.gov, whitehouse.gov, home.treasury.gov, cisa.gov and the Fed's FOMC
+  calendar read; federalregister.gov pages are disallowed by robots.txt for the reader, but its API
+  (`/api/v1/documents.json`, `/api/v1/public-inspection-documents/current.json`) answers with titles and official
+  summaries; the Fed's press feed is XML and refused; bis.gov's news page is a data blob (titles findable). Case of
+  Dec 6: the SEC's $8M penalty on Nasdaq over microcap IPO reviews (fdff66bf, on record; 0% of its revenue).
 - Thin prints before the open mislead (Dec 4: Veeva -8.8% before the open, opened -1.8%; Zumiez -13.9% to -2.6%;
   Smith & Wesson +11.7% to -1.9%). On a Friday after the close the futures line is just the day's settlement
   against Thursday's (futures stop at 22:00Z), not new news.

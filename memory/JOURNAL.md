@@ -321,3 +321,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   agencies' statement on record still says the threat is not immediate. Modexus +63.8% on a press-only Samsung
   report (case 65792270). Garrett to the S&P SmallCap 600. Unexplained: SAFT, JCI. No calls.
 - Ripple record, expect radar for Dec 7 and Dec 8 (11 cards), fdadates read/build, explorer v38 done.
+
+## 2026-12-06 the person asked: "any government filings or reports from us government"
+
+- Read the government's own pages for Dec 3-8. Market-relevant: the SEC charged Freedom Holding (Dec 4, already a
+  case) and fined Nasdaq $8M over microcap IPO reviews (case fdff66bf); the polysilicon Section 232 measures
+  (Proclamation 11052: minimum import prices, 15% on downstream products) took effect Dec 4, with Commerce's
+  clarifications published Dec 7 and its onshoring-agreement procedures Dec 8 (Federal Register API); the November
+  jobs report Dec 4 (payrolls -6,000, unemployment 4.0%; BLS refuses programs, press and a data calendar only);
+  FDA approved Deciphera's Velexbru Dec 3 and revoked AstraZeneca's Andexxa licence at its request (notice Dec 4);
+  the Fed meets Dec 8-9 (projections meeting). Nothing new from CISA since the Dec 2 encryption statement, nothing
+  from Commerce or the government on Nvidia's Taiwan shipments, nothing on bitcoin. EDGAR takes no filings at weekends.
