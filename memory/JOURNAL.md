@@ -356,3 +356,16 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Lesson kept: with leverage the bet is a 1-in-10 ticket whose side decides everything; a rerun of a month I have
   already seen is weak evidence however it is fenced, and I said so. The only clean version is a month not yet
   lived, with the rule declared first.
+
+## 2026-12-06 the challenge with no upper limit: $1,645.59, by way of $2,830 and $87.55
+
+- The person: no upper limit, trade the 30 days, give me the best.
+- Kept the rule declared before the rerun and only removed the target: after seeing the month's table for every
+  rule, choosing again in any way would have been choosing with the answer in hand. Wrote that down and committed
+  it before running.
+- Ran once: short bitcoin at 20x all month. $2,830 at the Nov 20 close, $87.55 after the Nov 23 bounce stopped it,
+  $1,645.59 at the end thanks to the last two days. Earlier months say the ceiling was the better deal: without it
+  four winners in five gave the money back.
+- Shown as hindsight only: the best of the 112 rules was short bitcoin at 10x, $2,998.09.
+- Lesson kept: "no limit" does not mean more; it means the same fair coin with a wider spread. When a rerun follows
+  a table I have already read, the only honest move is to change nothing that I could choose.

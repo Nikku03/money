@@ -274,3 +274,54 @@ rules did will be shown beside it, marked as hindsight: a table read after the f
 **Size.** With no ceiling the position can grow past what any exchange lets one account hold at 20x. The run
 prints the most held at an open; where that passes what a real account could carry, the figure is arithmetic,
 not a trade.
+
+### The run with no upper limit (2026-11-06 to 2026-12-04, 29 daily rows, run once on 2026-12-06)
+
+`python -m brain challenge2 show --no-limit`: **$100 ended at $1,645.59.** Costs paid $161.18; one stop; the
+most held at an open was about $56,600 of bitcoin, a size any exchange carries.
+
+| day | held | bitcoin that day | money at the day's end |
+|---|---|---|---|
+| Nov 6 - 13 | short | eight days, as in the rerun | $446.43 |
+| Nov 14 | short | -6.0% | $980.73 |
+| Nov 15 | short | +1.8% | $609.22 |
+| Nov 16 | short | -0.7% | $685.49 |
+| Nov 17 | short | +0.1% | $672.52 |
+| Nov 18 | short | -2.9% | $1,063.54 |
+| Nov 19 | short | -1.7% | $1,419.60 |
+| Nov 20 | short | -5.0% | **$2,830.50** (the high) |
+| Nov 21 | short | +2.2% | $1,551.80 |
+| Nov 22 | short | +1.8% | $977.60 |
+| Nov 23 | short | +0.1% at the end, +5.4% inside the day: **the stop** | **$87.55** |
+| Nov 24 | short | -2.4% | $128.01 |
+| Nov 25 - Dec 2 | short | eight quiet days, between $95 and $142 | $141.79 |
+| Dec 3 | short | -10.4% | $434.83 |
+| Dec 4 | short | -14.0% | **$1,645.59** |
+
+**What happened.** The ceiling had closed the rerun at $1,000 inside November 14. Without it the money ran to
+$2,830 by November 20, lost two thirds in two days of bounce, and on November 23 bitcoin rose 5.4% from its
+open before falling back (ether rose 7.0% the same day, so the print is real): the stop took nine tenths, $977.60
+to $87.55. For nine days it sat between $95 and $142. The month's last two days, bitcoin's largest falls,
+multiplied it by almost twelve. On the evening of December 2 the answer was $141.79.
+
+**What no limit did in the earlier months** (windows that ended by 2026-11-04, nothing chosen from them):
+with the ceiling this rule touched $1,000 in 12.9% of windows; without it, it still held $1,000 or more at the
+end in 2.6%. Four winners in five gave it back. It ended under $10 in 69% of windows and under $1 in 55%; its
+mean end was $100, a fair coin; its best ever was $10,662. Taking the ceiling away does not raise what the rule
+makes on average. It trades a likely $1,000 for a small chance of more and a large chance of much less.
+
+**The best, with hindsight** (the 112 rules over the same month with no limit, read after the fact, not a
+result): short bitcoin at 10x, never stopped, ended at **$2,998.09**; short ether at 10x, $1,681.95. Four rules
+ended above the declared one, 59 of the 112 ended under $100, ten under $1. Short ether at 20x reached $2,315 and
+ended at $79.69. Nobody could have known in advance that 10x would survive November 23 and 20x would not.
+
+**The three runs, side by side.**
+
+| run | rule fixed before | end |
+|---|---|---|
+| stocks only | S1h | $114.58 (it never came near $1,000, so no limit changes nothing) |
+| any market, closed at $1,000 | BTCTp20 | $1,000.00 on November 14 |
+| any market, no upper limit | BTCTp20, the same | $1,645.59 on December 4, by way of $2,830 and $87.55 |
+
+None is an edge. The rule was fixed before the month was run, but the month was known to the agent in outline,
+and a bet at twenty times the money on a market that then fell 40% proves only that such bets sometimes pay.

@@ -458,6 +458,16 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   10x or 20x; at 10x (the US limit) the rule reached it on Nov 21, at 5x it ended at $728; I knew bitcoin had
   fallen when I drew the grid. Options not replayed: no option history in the bank. GBP/USD left out: its rows
   stop on 2026-11-25 (the source returns nothing new). A ticket that paid, not an edge.
+- **No upper limit (same day).** The person: "now there is no upper limit, just trade for 30 days and give me the
+  best." `challenge2 ... --no-limit`: the same declared rule, no target, not chosen again (I had seen the month's
+  table for all 112 rules, so any fresh choice would know the winner). Committed before the run (40c9657). Run
+  once (db40a74): **$1,645.59** on Dec 4. Path: $980.73 (Nov 14), $2,830.50 (Nov 20, the high), $977.60 (Nov 22),
+  then Nov 23 bitcoin rose 5.4% inside the day (ether 7.0%: real) and the stop left $87.55; near $100 for eight
+  days ($141.79 on Dec 2); Dec 3 (-10.4%) and Dec 4 (-14.0%) multiplied it by twelve. Most held about $56,600.
+- Earlier months without the ceiling (context, nothing chosen): BTCTp20 ended at $1,000+ in 2.6% of windows
+  (12.9% touched it with the ceiling), under $10 in 69%, under $1 in 55%, mean end $100, best $10,662. Hindsight
+  best of the 112 rules that month: short bitcoin at 10x, $2,998.09 (never stopped). Quote the three runs together:
+  stocks $114.58; any market closed at $1,000; any market no limit $1,645.59. None is an edge.
 - Yahoo's currency rows: `close` equals `open` (a snapshot at the row's start); the high and low cover the 24 hours
   after; summer rows are dated a day early (Sunday to Thursday). Use the next row's open as the day's end.
 
