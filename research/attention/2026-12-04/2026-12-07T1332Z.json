@@ -1,0 +1,767 @@
+{
+ "check": "2026-12-07T1332Z",
+ "asof": "2026-12-04",
+ "built_at": "2026-12-07T13:41:22Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 21,
+ "focus": [
+  {
+   "t": "MOD",
+   "company": "MODEXUS SOLUTIONS, INC.",
+   "move": 0.47969707496169645,
+   "z": 10.904069013583971,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6355326797544959,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.933,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.472
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "5 stories name it",
+    "31 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ],
+   "attention": 0.3619970577745332,
+   "bars": 69,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T08:03:02Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The shares were up 52.88% at $217.99 in overnight trading, compared with their previous regular-session close of $142.59 on Friday.",
+      "The reported transaction would value Modexus at nearly twice its market capitalisation of about $7.6 billion before the news emerged.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "At its November investor day, the company forecast revenue growth of 60% to 80% annually in its data-centre business through fiscal 2029, reflecting continued demand for cooling infrastructure as operators expand computing capacity.",
+      "Original Article Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal European shares slip as Nvidia jitters, central bank rate-hike week weigh Wall Street strategist who called the recent selloff reveals what happens next Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Han"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,816.00 +7.00 +0.01% Nasdaq Futures 26,632.75 -305.00 -1.13% Russell 2000 Futures 2,765.00 -8.50 -0.31% 10-Yr Bond 5.00 -0.02 -0.40% VIX 22.65 +0.98 +4.52% Gold 3,782.70 -0.60 -0.02% Bitcoin USD 46,693.52 +676.43 +1.47% Crude Oil Jan 27 83.31 +0.16 +0.19% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal Roushni Nair Mon, December 7, 2026 at 12:03 AM PST 2 min read 005930.KS -1.75% MOD +46.86% Investing.com -- Modexus Solutions shares jumped more than 52% in overnight trading on Monday, extending a sharp rally after Bloomberg reported that Samsung Electronics was in advanced discussions to acquire the U.S. data-centre cooling systems maker for $15 billion. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The shares were up 52.88% at $217.99 in overnight trading, compared with their previous regular-session close of $142.59 on Friday. The reported transaction would value Modexus at nearly twice its market capitalisation of about $7.6 billion before the news emerged. Samsung is negotiating a potential all-cash acquisition and is putting the final touches on a deal that could be announced as early as this week, Bloomberg reported on Friday, citing people familiar with the matter. No final decision has been made, however, and the timing could change or the discussions could still fall apart, according to Bloomberg. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb If completed, the acquisition would represent the largest overseas takeover by a South Korean company, surpassing Samsung's $8 billion acquisition of Harman International in 2017. The potential deal would give Samsung a stronger position in the rapidly growing data-centre cooling market, where demand for thermal management systems is increasing alongside investment in artificial intelligence infrastructure. Modexus, formerly known as Modine Manufacturing, supplies cooling systems to large hyperscale data-centre operators. Its data-centre business has become a major growth driver, with revenue rising 95% year on year to $439.7 million in the quarter ended September 30. At its November investor day, the company forecast revenue growth of 60% to 80% annually in its data-centre business through fiscal 2029, reflecting continued demand for cooling infrastructure as operators expand computing capacity. The acquisition would build on Samsung's expansion in heating, ventilation and air-conditioning systems following its purchase of Germany's Fl\u00e4ktGroup in 2025. It would also strengthen its ability to compete against established cooling and HVAC providers including Japan's Daikin Industries, South Korea's LG Electronics and U.S.-based Vertiv Holdings. Modexus is headquartered in Racine, Wisconsin, and changed its name from Modine Manufacturing last month. The reported transaction remains subject to negotiations, with neither company having announced a definitive agreement. Original Article Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal European shares slip as Nvidia jitters, central bank rate-hike week weigh Wall Street strategist who called the recent selloff reveals what happens next Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Han"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T07:51:59Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Modexus changed its name from Modine Manufacturing on Nov. 16.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Modexus reported data center revenue of $439.7 million in the July-September quarter, up 95% from a year earlier.",
+      "Operating profit rose 70% to $61.2 million, driven by surging sales of cooling equipment to major North American data center operators.",
+      "Gross profit margin fell to 19.7% from 24.4% a year earlier amid higher raw material and component costs and tariff-related expenses."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,816.00 +7.00 +0.01% Nasdaq Futures 26,632.75 -305.00 -1.13% Russell 2000 Futures 2,765.00 -8.50 -0.31% 10-Yr Bond 5.00 -0.02 -0.40% VIX 22.65 +0.98 +4.52% Gold 3,782.70 -0.60 -0.02% Bitcoin USD 46,693.52 +676.43 +1.47% Crude Oil Jan 27 83.31 +0.16 +0.19% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Modexus shares surge on report of Samsung in talks to buy it Navamya Acharya Sun, December 6, 2026 at 11:51 PM PST 2 min read MOD +46.86% 005930.KS -1.75% Investing.com -- Shares of U.S. data-center cooling company Modexus Solutions jumped more than 50% in overnight trading after Bloomberg News reported that Samsung Electronics is in advanced talks to buy it in a deal that would value it at about $15 billion including debt, roughly double its pre-report market value. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Modexus changed its name from Modine Manufacturing on Nov. 16. The talks are in their final stage, the report said, citing people familiar with the matter . A deal could be announced as early as next week, but the announcement could be delayed or talks could collapse, it said. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The price would rival Samsung's roughly $8 billion takeover of Harman International Industries as its largest acquisition ever. Modexus reported data center revenue of $439.7 million in the July-September quarter, up 95% from a year earlier. Operating profit rose 70% to $61.2 million, driven by surging sales of cooling equipment to major North American data center operators. Gross profit margin fell to 19.7% from 24.4% a year earlier amid higher raw material and component costs and tariff-related expenses. Samsung's profit relies increasingly on memory chips it supplies to Nvidia Corp and other AI hardware providers, while its consumer electronics business is losing money due to higher component costs and flagging demand. Samsung bought Germany's Fl\u00e4ktGroup for \u20ac1.5 billion in November 2025. Original Article Modexus shares surge on report of Samsung in talks to buy it Mercedes-Benz seals \u20ac7 bln German investment deal with unions; shares rise European shares slip as Nvidia jitters, central bank rate-hike week weigh Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-13",
+     "kind": "me",
+     "text": "...ull five sessions is about 10% and 32%. - **CADL \u221239.1%:** \"Candel Pushes Prostate Cancer FDA Application Timeline To Mid-2027\". It also filed results and a share-sale filing. - **MOD +27.4%:** a headline asks \"Why Is MOD Stock Soaring 28% Overnight Today?\", and there is no filing...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 10.904069013583971,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NVT",
+      0.58,
+      0.00812
+     ],
+     [
+      "CAT",
+      0.56,
+      -0.02633
+     ],
+     [
+      "BHE",
+      0.56,
+      -0.0
+     ],
+     [
+      "STRL",
+      0.54,
+      -0.04034
+     ],
+     [
+      "FIX",
+      0.54,
+      -0.03142
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": -0.07355413102493724,
+   "z": -2.8330282313662973,
+   "wave": 0.3178003132343292,
+   "mover": true,
+   "score": 0.5626774439449275,
+   "parts": {
+    "surprise": 0.106,
+    "unexplained": 0.982,
+    "news": 1.0,
+    "reach": 0.897,
+    "against": 1.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "filed share-sale filing (424B2) at 2026-12-07T12:32Z",
+    "2 stories name it",
+    "27 stocks moved closely with it over the year",
+    "moved against its wave (-2.8 usual days against a wave of +0.3)"
+   ],
+   "attention": 0.19725732980660254,
+   "bars": 4,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-07T12:07:25Z",
+     "title": "BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+     "key": [
+      "By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV\u2019s capacity to fund power growth and support growing demand for reliable energy.",
+      "The Company\u2019s previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million.",
+      "Combined with BKV\u2019s existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d.",
+      "The transaction is expected to more than double BKV\u2019s Upstream/Midstream Adjusted EBITDAX on an LQA basis, providing additional capacity to fund growth in its power business and advance its closed-loop strategy. \u00b7 Adds Production and Development Inventory.",
+      "The assets include approximately 278 MMcfe/d of net production, with a product mix of approximately 37% oil, 32% NGLs and 31% natural gas, as well as 560 Bcfe of proved developed producing reserves and approximately 500 gross development locations.",
+      "The transaction is expected to bring BKV\u2019s pro forma 2027E net production to approximately 1.3 Bcfe/d with an expected maintenance capital profile of roughly $475-500 million in 2027E. \u00b7 Creates an Opportunity to Apply BKV\u2019s Operating Playbook."
+     ],
+     "text": "EX-99.1 7 tm2630122d2_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT TO ACQUIRE EAGLE FORD SHALE UPSTREAM ASSETS Transaction expected to establish a scaled position in a third upstream basin and bring 2027E pro forma net production to approximately 1.3 Bcfe/d Expected to significantly increase cash flow generation, providing additional funding for power growth Adds approximately 95,000 net acres and approximately 500 gross development locations, providing more than 20 years of liquids-weighted inventory at a one-rig pace DENVER, CO - December 7, 2026 - BKV Corporation (\"BKV\" or \"the Company\") (NYSE: BKV) today announced that a wholly owned subsidiary has signed a definitive purchase and sale agreement to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments (the \"Transaction\"). The Transaction is expected to close in the first quarter of 2027, subject to customary closing conditions. The Transaction represents a significant expansion of BKV\u2019s upstream business, establishing the Company\u2019s presence at scale in a third basin and strengthening the foundation of its closed-loop energy platform. By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV\u2019s capacity to fund power growth and support growing demand for reliable energy. BKV continues to advance its commercial discussions toward a long-term power purchase agreement. The Company\u2019s previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million. The assets include approximately 278 MMcfe/d of net production and approximately 500 gross development locations, representing more than 20 years of development inventory at a one-rig pace. Combined with BKV\u2019s existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d. The assets generated approximately $555 million of Adjusted EBITDAX on an annualized last quarter basis, which brings combined annualized last quarter Adjusted EBITDAX to roughly ~$1.1 billion. \u201cThis acquisition is a significant step in scaling our closed-loop strategy,\u201d said Chris Kalnin, Chief Executive Officer of BKV. \u201cWe\u2019ve been disciplined in looking for the right opportunity to enter a third upstream basin at scale, and our technical evaluation led us to the Eagle Ford. These assets expand our Texas footprint, roughly double our liquids production and provide exposure to premium Gulf Coast markets, LNG demand and potential power customers. The acquisition gives us a strong position in the basin and is expected to increase cash flow, providing additional capacity to fund growth in our power business. At the same time, we continue to make meaningful progress in our commercial discussions and remain focused on executing a long-term power purchase agreement on our previously stated timelines.\u201d Transaction Highlights \u00b7 Establishes a Scaled Position in the Eagle Ford. The acquisition adds approximately 95,000 net acres primarily in Webb, Dimmit and Maverick Counties, providing BKV with a meaningful position in a third upstream basin. The assets provide additional exposure to Gulf Coast markets and complement BKV\u2019s existing and developing CCUS opportunities in the region. \u00b7 Increases Cash Flow Generation to Fund Power Growth. The transaction is expected to more than double BKV\u2019s Upstream/Midstream Adjusted EBITDAX on an LQA basis, providing additional capacity to fund growth in its power business and advance its closed-loop strategy. \u00b7 Adds Production and Development Inventory. The assets include approximately 278 MMcfe/d of net production, with a product mix of approximately 37% oil, 32% NGLs and 31% natural gas, as well as 560 Bcfe of proved developed producing reserves and approximately 500 gross development locations. The transaction is expected to bring BKV\u2019s pro forma 2027E net production to approximately 1.3 Bcfe/d with an expected maintenance capital profile of roughly $475-500 million in 2027E. \u00b7 Creates an Opportunity to Apply BKV\u2019s Operating Playbook. BKV expects to bring its disciplined approach to production optimization, cost management and capital efficiency to the Eagle Ford assets, with opportunities to create additional value over time. To support the price of the Transaction, BKV has entered into a commitment letter (the \u201cCommitment Letter\u201d) among BKV, its direct subsidiary BKV Upstream/Midstream LLC (together with BKV, the \u201cBKV Parties\u201d), and Citigroup Global Markets Inc. (\u201cCiti\u201d), pursuant to which Citi has committed to provide an aggregate principal amount of up to $1.475 billion in senior unsecured loans under a senior 364-day unsecured bridge term loan facility (the \u201cBridge Facility\u201d) subject to certain conditions. In the event that certain financing arrangements cannot be obtained at all or on terms satisfactory to the BKV Parties, the BKV Parties may borrow under the Bridge Facility, subject to the satisfaction of customary conditions, including the execution and delivery of definitive documentation with respect to the Bridge Facility in accordance with the terms set forth in the Commitment Letter and the consummation of the Transaction. Advisors Citi acted as financial advisor to BKV Corporation on the transaction and sole lender in the Bridge Facility. Sidley Austin LLP and Fox Rothschild LLP acted as legal advisors to BKV Corporation. Conference Call Details BKV plans to host a conference call and webcast at 7:00 a.m. Central Time / 8:00 a.m. Eastern Time on Monday, December 7, 2026. Complete details are below. Date: Monday, December 7, 2026 Time: 7:00 a.m. CT (8:00 a.m. ET) Conference Dial-In: 877-407-0830 / 201-389-0917 (Domestic / International) Meeting ID: 13764094 Webcast Link: https://ir.bkv.com An investor presentation regard"
+    },
+    {
+     "what": "share-sale filing (424B2)",
+     "at": "2026-12-07T12:32:39Z",
+     "title": "Table of Contents",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135018/tm2630122-1_424b2.htm",
+     "key": [
+      "Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (TO PROSPECTUS DATED DECEMBER 1, 2025) BKV CORPORATION Common Stock We are offering to sell $475,000,000 of shares of our common stock, par value $0.01 per share (the \u201ccommon stock\u201d).",
+      "Our shares are listed on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cBKV.\u201d On December 4, 2026, the last reported sale price of our common stock on the NYSE was $17.81 per share.",
+      "We have granted the underwriters an option for a period of 30 days to purchase up to an additional $71,250,000 of shares of our common stock at the public offering price, less underwriting discounts and commissions.",
+      "Banpu North America Corporation (\u201cBNAC\u201d) has indicated an interest in purchasing approximately $250 million in shares of common stock being offered hereby at the public offering price per share.",
+      "Because this indication of interest is not a binding agreement or commitment to purchase, we can provide no assurances with respect to whether BNAC will purchase shares in this offering or, if it elects to purchase shares, the number of shares it ultimately will acquire.",
+      "The underwriters expect to deliver the shares of our common stock on or about December , 2026."
+     ],
+     "text": "424B2 1 tm2630122-1_424b2.htm 424B2 Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not offers to sell the securities described herein, nor are they soliciting offers to buy such securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (TO PROSPECTUS DATED DECEMBER 1, 2025) BKV CORPORATION Common Stock We are offering to sell $475,000,000 of shares of our common stock, par value $0.01 per share (the \u201ccommon stock\u201d). Our shares are listed on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cBKV.\u201d On December 4, 2026, the last reported sale price of our common stock on the NYSE was $17.81 per share. We have granted the underwriters an option for a period of 30 days to purchase up to an additional $71,250,000 of shares of our common stock at the public offering price, less underwriting discounts and commissions. Banpu North America Corporation (\u201cBNAC\u201d) has indicated an interest in purchasing approximately $250 million in shares of common stock being offered hereby at the public offering price per share. Because this indication of interest is not a binding agreement or commitment to purchase, we can provide no assurances with respect to whether BNAC will purchase shares in this offering or, if it elects to purchase shares, the number of shares it ultimately will acquire. In addition, the underwriters may elect to sell fewer shares or not to sell any shares in this offering to BNAC. However, assuming BNAC purchases the full amount of such shares represented by its indication of interest and assuming a public offering price of $17.81 per share, immediately following this offering, BNAC will beneficially own 77,914,672 shares, or approximately 58.7%, of our outstanding common stock (or approximately 57.0%, if the underwriters fully exercise their option to purchase additional shares). \u200b \u200b \u200b Per Share \u200b \u200b Total \u200b Price to the public \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b Underwriting discounts and commissions \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b Proceeds, before expenses, to us(1) \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b (1) The proceeds, before expenses, to us presented in this table do not give effect to any exercise by the underwriters of the option we have granted to the underwriters to purchase additional shares of our common stock from us as described below. \u200b Investing in our common stock involves risks. You should carefully review and consider the risks and uncertainties described under the heading \u201cRisk Factors\u201d contained on page S-17 herein and page 3 of the accompanying prospectus and in the documents incorporated or deemed incorporated by reference in this prospectus supplement before investing in our common stock. NEITHER THE SECURITIES AND EXCHANGE COMMISSION NOR ANY STATE SECURITIES COMMISSION HAS APPROVED OR DISAPPROVED OF THESE SECURITIES OR DETERMINED THAT THIS PROSPECTUS SUPPLEMENT OR THE ACCOMPANYING PROSPECTUS IS ACCURATE OR COMPLETE. ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENSE. The underwriters expect to deliver the shares of our common stock on or about December , 2026. Book-Running Manager Citigroup The date of this prospectus supplement is , 2026. Table of Contents\u200b\u200b TABLE OF CONTENTS PROSPECTUS SUPPLEMENT \u200b \u200b \u200b Page \u200b ABOUT THIS PROSPECTUS SUPPLEMENT AND THE ACCOMPANYING PROSPECTUS \u200b \u200b \u200b \u200b S-ii \u200b \u200b INDUSTRY AND MARKET DATA AND FORECASTS \u200b \u200b \u200b \u200b S-ii \u200b \u200b WHERE YOU CAN FIND MORE INFORMATION \u200b \u200b \u200b \u200b S-iii \u200b \u200b DOCUMENTS INCORPORATED BY REFERENCE INTO THIS PROSPECTUS \u200b \u200b \u200b \u200b S-iv \u200b \u200b FORWARD-LOOKING STATEMENTS \u200b \u200b \u200b \u200b S-v \u200b \u200b SUMMARY \u200b \u200b \u200b \u200b S-1 \u200b \u200b THE OFFERING \u200b \u200b \u200b \u200b S-4 \u200b \u200b SUMMARY HISTORICAL AND PRO FORMA FINANCIAL INFORMATION \u200b \u200b \u200b \u200b S-6 \u200b \u200b SUMMARY HISTORICAL AND PRO FORMA RESERVE, PRODUCTION AND OPERATING DATA \u200b \u200b \u200b \u200b S-14 \u200b \u200b RISK FACTORS \u200b \u200b \u200b \u200b S-17 \u200b \u200b INDICATIONS OF INTEREST \u200b \u200b \u200b \u200b S-22 \u200b \u200b USE OF PROCEEDS \u200b \u200b \u200b \u200b S-23 \u200b \u200b MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS OF OUR COMMON STOCK \u200b \u200b \u200b \u200b S-24 \u200b \u200b UNDERWRITING \u200b \u200b \u200b \u200b S-28 \u200b \u200b LEGAL MATTERS \u200b \u200b \u200b \u200b S-35 \u200b \u200b EXPERTS \u200b \u200b \u200b \u200b S-35 \u200b \u200b PROSPECTUS \u200b \u200b \u200b Page \u200b ABOUT THIS PROSPECTUS \u200b \u200b \u200b \u200b 1 \u200b \u200b WHERE YOU CAN FIND MORE INFORMATION \u200b \u200b \u200b \u200b 1 \u200b \u200b DOCUMENTS INCORPORATED BY REFERENCE INTO THIS PROSPECTUS \u200b \u200b \u200b \u200b 1 \u200b \u200b OUR COMPANY \u200b \u200b \u200b \u200b 3 \u200b \u200b OUR SUBSIDARY GUARANTORS \u200b \u200b \u200b \u200b 3 \u200b \u200b RISK FACTORS \u200b \u200b \u200b \u200b 3 \u200b \u200b FORWARD-LOOKING STATEMENTS \u200b \u200b \u200b \u200b 3 \u200b \u200b USE OF PROCEEDS \u200b \u200b \u200b \u200b 5 \u200b \u200b SELLING STOCKHOLDER \u200b \u200b \u200b \u200b 6 \u200b \u200b DESCRIPTION OF CAPITAL STOCK \u200b \u200b \u200b \u200b 8 \u200b \u200b DESCRIPTION OF RIGHTS \u200b \u200b \u200b \u200b 14 \u200b \u200b DESCRIPTION OF DEBT SECURITIES AND GUARANTEES \u200b \u200b \u200b \u200b 14 \u200b \u200b DESCRIPTION OF WARRANTS \u200b \u200b \u200b \u200b 24 \u200b \u200b DESCRIPTION OF UNITS \u200b \u200b \u200b \u200b 25 \u200b \u200b PLAN OF DISTRIBUTION \u200b \u200b \u200b \u200b 26 \u200b \u200b LEGAL MATTERS \u200b \u200b \u200b \u200b 28 \u200b \u200b EXPERTS \u200b \u200b \u200b \u200b 28 \u200b \u200b S-i Table of Contents\u200b\u200b ABOUT THIS PROSPECTUS SUPPLEMENT AND THE ACCOMPANYING PROSPECTUS This document consists of two parts. The first part is the prospectus supplement, which describes the specific terms of this offering and also supplements and updates the information contained or incorporated by reference in the accompanying prospectus. The second part is the accompanying prospectus, which provides more general information regarding our securities, some of which does not apply to this offering. Generally, when we refer to this \u201cprospectus,\u201d we are referring to both documents combined. If the information varies between this prospectus supplement and the accompanying prospectus or in any document incorporated by reference that was filed with the Securities and Exchange Commission (\u201cSEC\u201d) before the date of this prospectus supplement, you should rely on the information in this prospectus supplement. Any statement made in this prospectus, any free writing prospectus authorized by us or in a document incorporated by reference"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-corporation-announces-launch-public-120500144.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:05:00Z",
+     "key": [
+      "BKV Corporation Announces Launch of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 4:05 AM PST 5 min read BKV -7.36% SM +1.17% DENVER, December 07, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that it has launched an underwritten public offering of $475,000,000 in shares of its common stock (the \"Offering\").",
+      "BKV expects to grant the underwriters a 30-day option to purchase up to an additional $71,250,000 in shares of its common stock at the public offering price on the same terms and conditions.",
+      "About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders.",
+      "BKV's core business is to produce natural gas from its owned and operated upstream assets.",
+      "BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration.",
+      "BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 52m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 52m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,804.00 -5.00 -0.01% Nasdaq Futures 26,638.50 -299.25 -1.11% Russell 2000 Futures 2,764.80 -8.70 -0.31% 10-Yr Bond 5.00 -0.02 -0.36% VIX 22.68 +1.01 +4.66% Gold 3,783.40 +0.10 +0.00% Bitcoin USD 46,693.52 +676.43 +1.47% Crude Oil Jan 27 83.30 +0.15 +0.18% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. BKV Corporation Announces Launch of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 4:05 AM PST 5 min read BKV -7.36% SM +1.17% DENVER, December 07, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that it has launched an underwritten public offering of $475,000,000 in shares of its common stock (the \"Offering\"). BKV expects to grant the underwriters a 30-day option to purchase up to an additional $71,250,000 in shares of its common stock at the public offering price on the same terms and conditions. BKV intends to use the net proceeds from the Offering, together with cash on hand, borrowings under our credit agreement and, opportunistically to the extent market conditions warrant, other capital markets offerings or other debt financings, as appropriate, of approximately $1.0 to $1.3 billion aggregate principal amount, to fund the purchase price of BKV's previously announced acquisition of certain assets from SM Energy Company (\"SM Energy Eagle Ford Acquisition\"), and to pay fees and expenses related to this offering. The completion of this offering is not contingent on the consummation of the SM Energy Eagle Ford Acquisition, and the SM Energy Eagle Ford Acquisition is not contingent on the completion of this offering. In the event the SM Energy Eagle Ford Acquisition is not consummated, we intend to use the net proceeds from this offering for general corporate purposes. Citigroup is acting as book-running manager for the offering. A shelf registration statement (including a prospectus) relating to the offering has been filed with the Securities and Exchange Commission (the \"SEC\") and has become effective. When available, copies of the preliminary prospectus supplement, prospectus supplement and accompanying base prospectus relating to the Offering may be obtained free of charge on the SEC's website at www.sec.gov or by sending a request to Citigroup, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 (Tel: 800-831-9146). This press release shall not constitute an offer to sell or the solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. The offering is being made only by means of a prospectus and related prospectus supplement meeting the requirements of Section 10 of the Securities Act of 1933, as amended. About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders. BKV's core business is to produce natural gas from its owned and operated upstream assets. BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration. BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company. BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnet"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/bkv-corporation-announces-transformative-agreement-120000282.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:00:00Z",
+     "key": [
+      "The Transaction represents a significant expansion of BKV's upstream business, establishing the Company's presence at scale in a third basin and strengthening the foundation of its closed-loop energy platform.",
+      "By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV's capacity to fund power growth and support growing demand for reliable energy.",
+      "BKV continues to advance its commercial discussions toward a long-term power purchase agreement.",
+      "The Company's previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million.",
+      "Combined with BKV's existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d.",
+      "The acquisition adds approximately 95,000 net acres primarily in Webb and Dimmit Counties, providing BKV wit"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 52m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 52m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,804.00 -5.00 -0.01% Nasdaq Futures 26,638.50 -299.25 -1.11% Russell 2000 Futures 2,764.80 -8.70 -0.31% 10-Yr Bond 5.00 -0.02 -0.36% VIX 22.68 +1.01 +4.66% Gold 3,783.40 +0.10 +0.00% Bitcoin USD 46,693.52 +676.43 +1.47% Crude Oil Jan 27 83.30 +0.15 +0.18% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. BKV Corporation Announces Transformative Agreement to Acquire Eagle Ford Shale Upstream Assets Business Wire Mon, December 7, 2026 at 4:00 AM PST 7 min read BKV -7.36% SM +1.17% Transaction expected to establish a scaled position in a third upstream basin and bring 2027E pro forma net production to approximately 1.3 Bcfe/d Expected to significantly increase cash flow generation, providing additional funding for power growth Adds approximately 95,000 net acres and approximately 500 gross development locations, providing more than 20 years of liquids-weighted inventory at a one-rig pace DENVER, December 07, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\" or \"the Company\") (NYSE: BKV) today announced that a wholly owned subsidiary has signed a definitive purchase and sale agreement to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments (the \"Transaction\"). The Transaction is expected to close in the first quarter of 2027, subject to customary closing conditions. The Transaction represents a significant expansion of BKV's upstream business, establishing the Company's presence at scale in a third basin and strengthening the foundation of its closed-loop energy platform. By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV's capacity to fund power growth and support growing demand for reliable energy. BKV continues to advance its commercial discussions toward a long-term power purchase agreement. The Company's previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million. The assets include approximately 278 MMcfe/d of net production and approximately 500 gross development locations, representing more than 20 years of development inventory at a one-rig pace. Combined with BKV's existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d. The assets generated approximately $555 million of Adjusted EBITDAX on an annualized last quarter basis, which brings combined annualized last quarter Upstream/Midstream Adjusted EBITDAX to roughly ~$1.1 billion. \"This acquisition is a significant step in scaling our closed-loop strategy,\" said Chris Kalnin, Chief Executive Officer of BKV. \"We've been disciplined in looking for the right opportunity to enter a third upstream basin at scale, and our technical evaluation led us to the Eagle Ford. These assets expand our Texas footprint, roughly double our liquids production and provide exposure to premium Gulf Coast markets, LNG demand and potential power customers. The acquisition gives us a strong position in the basin and is expected to increase cash flow, providing additional capacity to fund growth in our power business. At the same time, we continue to make meaningful progress in our commercial discussions and remain focused on executing a long-term power purchase agreement on our previously stated timelines.\" Transaction Highlights Establishes a Scaled Position in the Eagle Ford. The acquisition adds approximately 95,000 net acres primarily in Webb and Dimmit Counties, providing BKV wit"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "Facts are checked (Tesla, Brighthouse and BKV are first-hand from their own filings). One more page for the Fed expectation, then I write and record the note...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "Reading the filings behind the big movers (Tesla, Brighthouse, SiTime, BKV) with the engine's reader...."
+    }
+   ],
+   "pond": {
+    "wave": 0.3178003132343292,
+    "own": -2.8330282313662973,
+    "how": "against its wave",
+    "from": [
+     [
+      "MGY",
+      0.3
+     ],
+     [
+      "MOD",
+      0.05
+     ],
+     [
+      "BHF",
+      -0.03
+     ],
+     [
+      "SITM",
+      -0.03
+     ]
+    ],
+    "reaches": [
+     [
+      "GPOR",
+      0.64,
+      -0.0
+     ],
+     [
+      "AR",
+      0.64,
+      0.00137
+     ],
+     [
+      "CRK",
+      0.62,
+      0.0059
+     ],
+     [
+      "EQT",
+      0.6,
+      0.00279
+     ],
+     [
+      "EXE",
+      0.6,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BHF",
+   "company": "Brighthouse Financial, Inc.",
+   "move": -0.16628595628793863,
+   "z": -12.38104521147235,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5466019574580568,
+   "parts": {
+    "surprise": 0.912,
+    "unexplained": 0.992,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 1.02, 7.01 at 2026-12-07T11:05Z",
+    "3 stories name it"
+   ],
+   "attention": 0.17252578984214914,
+   "bars": 18,
+   "filings": [
+    {
+     "what": "8-K 1.02, 7.01",
+     "at": "2026-12-07T11:05:07Z",
+     "title": "PUBLIC RELATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm",
+     "key": [
+      "EX-99.1 2 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N.",
+      "Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aquarian Capital LLC (\u201cAquarian\u201d).",
+      "As of September 30, 2026, Brighthouse Financial\u2019s estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions.",
+      "Statutory combined total adjusted capital was $4.8 billion, and the company had liquid assets at the holding company of approximately $1.0 billion.",
+      "About Brighthouse Financial, Inc.",
+      "Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d \u201cbelieve\u201d and similar expressions or the negative of those expressions or verbs, identify forward-looking statements."
+     ],
+     "text": "EX-99.1 2 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aquarian Capital LLC (\u201cAquarian\u201d). The Board determined that there was not a clear path to closing the proposed acquisition because, among other factors, Aquarian was unable to deliver binding commitment letters to support a fully funded transaction beyond the outside date of December 6. \u201cAfter careful consideration, the board decided that terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities, which include various strategic initiatives,\u201d said C. Edward (\u201cChuck\u201d) Chaplin, Chairman of the Board of Brighthouse Financial. \u201cFor over a decade, we have built a strong business, underpinned by our robust distribution franchise, strong capital and liquidity positions, and disciplined financial and risk management strategies,\u201d said Eric Steigerwalt, President and Chief Executive Officer of Brighthouse Financial. \u201cEven as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" The company has continued to generate strong sales, while maintaining robust capital and liquidity positions. As of September 30, 2026, Brighthouse Financial\u2019s estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions. Statutory combined total adjusted capital was $4.8 billion, and the company had liquid assets at the holding company of approximately $1.0 billion. About Brighthouse Financial, Inc. Brighthouse Financial, Inc. (Brighthouse Financial) (Nasdaq: BHF) is on a mission to help people achieve financial security. As one of the largest providers of annuities and life insurance in the U.S.,(1) we specialize in products designed to help people protect what they\u2019ve earned and ensure it lasts. Learn more at brighthousefinancial.com. Forward-Looking Statements This news release, and any related oral statements, contain various forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the \u201csafe harbor\u201d created by those sections. Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d \u201cbelieve\u201d and similar expressions or the negative of those expressions or verbs, identify forward-looking statements. Readers are cautioned that these statements are not guarantees of future performance. Forward-looking statements are not historical facts but instead represent only Brighthouse Financial\u2019s beliefs regarding future events, which may by their nature be inherently uncertain, and some of which may be outside Brighthouse Financial\u2019s control. Such forward-looking statements are subject to risks, uncertainties and other important factors that could cause actual results and the timing of certain events to differ materially from future results expressed or implied by such forward-looking statements. Factors include, among others, the timing, progress and outcome of our review of strategic alternatives, including whether any transaction to sell the company or other strategic alternative will be identified, pursued or consummated; differences between actual experience and actuarial assumptions and the effectiveness of Brighthouse 1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Financial\u2019s actuarial models; higher risk management costs and exposure to increased market risk due to guarantees within certain of Brighthouse Financial's products; the effectiveness of Brighthouse Financial\u2019s risk management strategy and the impacts of such strategy on volatility in Brighthouse Financial\u2019s profitability measures and the negative effects on Brighthouse Financial\u2019s statutory capital; material differences between actual outcomes and the sensitivities calculated under certain scenarios that Brighthouse Financial may utilize in connection with its risk management strategies; the impact of interest rates on Brighthouse Financial's future universal life with secondary guarantees policyholder obligations and net income volatility; the potential material adverse effect of changes in accounting standards, practices or policies applicable to Brighthouse Financial; loss of business and other negative impacts resulting from a downgrade or a potential downgrade in Brighthouse Financial\u2019s financial strength or credit ratings; the availability of reinsurance and the ability of the counterparties to Brighthouse Financial's reinsurance or indemnification arrangements to perform their obligations thereunder; heightened competition, including with respect to service, product features, product mix, scale, price, actual or perceived financial strength, claims-paying ratings, credit ratings, e-business capabilities and name recognition; Brighthouse Financial\u2019s ability to market and distribute its products through distribution channels and maintain relationships with key distribution partners; any failure of third parties to provide services Brighthouse Financial needs, any failure of the practices and procedures of such third parties and any inability to obtain information or assistance it needs from third parties; the ability of Brighthouse Financial's subsidiaries to pay dividends to it, and its ability to pay d"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-4-1-bln-065500349.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T06:55:00Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Aquarian, a diversified global holding company, agreed on Nov. 6, 2025 to buy Brighthouse for $70 per share in cash, in a deal valued at about $4.1 billion, the companies said at the time.",
+      "The price was a 37% premium to the unaffected share price of $51.09 at the close on Jan. 27, 2025, and 37.7% above Brighthouse's 90-day volume-weighted average price as of Nov. 5, 2025, the last full trading day before the announcement.",
+      "They had expected it to close in 2026, subject to approval by Brighthouse stockholders, antitrust clearance and insurance regulators.",
+      "Chief Executive Eric Steigerwalt said, \"Even as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" Brighthouse said it has continued to generate strong sales while maintaining its capital and liquidity positions.",
+      "As of Sept. 30, 2026, its estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 51m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 51m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,817.00 +8.00 +0.02% Nasdaq Futures 26,639.25 -298.50 -1.11% Russell 2000 Futures 2,764.90 -8.60 -0.31% 10-Yr Bond 5.01 -0.01 -0.28% VIX 22.65 +0.98 +4.52% Gold 3,783.30 0.00 0.00% Bitcoin USD 46,532.48 +515.39 +1.12% Crude Oil Jan 27 83.40 +0.25 +0.30% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline Navamya Acharya Sun, December 6, 2026 at 10:55 PM PST 2 min read BHF -15.96% Investing.com -- Brighthouse Financial said on Monday it terminated its agreement to be acquired by Aquarian Capital after the buyer failed to deliver binding financing commitments by a Dec. 6 deadline, and said it will keep exploring a sale of the annuity and life insurer. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The board said there was not a clear path to closing because, among other factors, Aquarian could not deliver binding commitment letters supporting a fully funded deal beyond the Dec. 6 outside date. Aquarian, a diversified global holding company, agreed on Nov. 6, 2025 to buy Brighthouse for $70 per share in cash, in a deal valued at about $4.1 billion, the companies said at the time. The price was a 37% premium to the unaffected share price of $51.09 at the close on Jan. 27, 2025, and 37.7% above Brighthouse's 90-day volume-weighted average price as of Nov. 5, 2025, the last full trading day before the announcement. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb At announcement, the companies said the merger consideration would be funded with committed financing and that Aquarian receiving financing was not a condition to completing the deal. They had expected it to close in 2026, subject to approval by Brighthouse stockholders, antitrust clearance and insurance regulators. Chairman C. Edward \"Chuck\" Chaplin said terminating the agreement was \"the best course of action\" to let the company continue pursuing a sale. Chief Executive Eric Steigerwalt said, \"Even as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" Brighthouse said it has continued to generate strong sales while maintaining its capital and liquidity positions. As of Sept. 30, 2026, its estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions. Statutory combined total adjusted capital was $4.8 billion, and the holding company had about $1.0 billion in liquid assets, the company said. The company said it is uncertain whether any transaction to sell the company or another strategic alternative will be identified, pursued or completed. Original Article Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline Modexus shares surge on report of Samsung in talks to buy it Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-talks-4-1-064503944.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T06:45:03Z",
+     "key": [
+      "Brighthouse decided there wasn't a clear path to completing the proposed deal as the Dec. 6 deadline passed, according to the statement. \"Terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities,\" Brighthouse Chairman C.",
+      "After several Wall Street heavy hitters passed on the deal, Aquarian has spent months trying to pull off its ambitious acquisition of Brighthouse, which is many times its size.",
+      "Brighthouse shares closed at $43.78 Friday.",
+      "They've traded well below the $70 deal price in recent weeks, in a sign that investors doubted the transaction will proceed."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 51m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 51m S&P Futures 7,274.75 -30.25 -0.41% Dow Futures 50,817.00 +8.00 +0.02% Nasdaq Futures 26,639.25 -298.50 -1.11% Russell 2000 Futures 2,764.90 -8.60 -0.31% 10-Yr Bond 5.01 -0.01 -0.28% VIX 22.65 +0.98 +4.52% Gold 3,783.30 0.00 0.00% Bitcoin USD 46,532.48 +515.39 +1.12% Crude Oil Jan 27 83.40 +0.25 +0.30% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian 1 / 1 Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian Adveith Nair Updated Mon, December 7, 2026 at 2:34 AM PST 2 min read BHF -15.96% (Bloomberg) -- Life insurer Brighthouse Financial Inc. (BHF) said it's ending talks to sell itself to Aquarian Holdings, walking away from a $4.1 billion deal that was first unveiled more than a year ago. Most Read from Bloomberg Mercedes Workers Agree to Work Longer to Keep Plants Open Lawyers Suing Nvidia Seize 'Gold Mine' in Huang Senate Testimony Ocasio-Cortez Gets Warren, Van Hollen Backing for Schumer's Seat Why Ghost Cities Are on the Rise Wall Street's New 23-Hour Trading Day Gets Underway in Asia Aquarian wasn't able to deliver binding commitment letters to show the financing needed to close the transaction, Brighthouse said in a statement Monday. Brighthouse decided there wasn't a clear path to completing the proposed deal as the Dec. 6 deadline passed, according to the statement. \"Terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities,\" Brighthouse Chairman C. Edward Chaplin said in the statement. After several Wall Street heavy hitters passed on the deal, Aquarian has spent months trying to pull off its ambitious acquisition of Brighthouse, which is many times its size. Delaware's insurance regulator has questioned Aquarian's founder, ex-Guggenheim Partners executive Rudy Sahay, about the firm's sources of capital for the acquisition and how it plans to use those funds, Bloomberg News has reported. (BHF ) Go deeper with AlphaSpace 43.78 -1.06 (-2.36%) At close: December 4 at 4:00:01 PM EST 36.79 -6.99 (-15.96%) Pre-Market: 8:38:29 AM EST Mubadala Capital, the alternative asset management arm of Abu Dhabi wealth fund Mubadala Investment Co., was backstopping Aquarian's deal for Brighthouse and had been looking to syndicate some of the financing to pare its exposure to the transaction, people with knowledge of the matter said earlier. Brighthouse shares closed at $43.78 Friday. They've traded well below the $70 deal price in recent weeks, in a sign that investors doubted the transaction will proceed. Most Read from Bloomberg Businessweek How a Tech Star Went From CEO to Indonesian Prison How Claude Became an Accomplice in a Plot to Steal a Startup's Entire Codebase Mexico's Border Towns Are Booming as Migrants Choose to Stay The Best Way to Teach With AI? Make Students Argue With It Ukrainians Powering Poland's Economy Are Starting to Leave \u00a92026 Bloomberg L.P. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -12.38104521147235,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "TSLA",
+   "company": "Tesla, Inc.",
+   "move": -0.08854254116950011,
+   "z": -3.695164028970908,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4131662685019412,
+   "parts": {
+    "surprise": 0.432,
+    "unexplained": 0.926,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-07T11:45Z",
+    "6 stories name it"
+   ],
+   "attention": 0.05674585743706707,
+   "bars": 13,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-07T11:45:20Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1318605/000162828026077532 Parent Directory Name Size Last Modified 0001628280-26-077532-index-headers.html 2026-12-07 06:45:20 0001628280-26-077532-index.html 2026-12-07 06:45:20 0001628280-26-077532.txt 2026-12-07 06:45:20 0001628280-26-077532-xbrl.zip 8477 2026-12-07 06:45:20 FilingSummary.xml 1694 2026-12-07 06:45:20 MetaLinks.json 17454 2026-12-07 06:45:20 R1.htm 38047 2026-12-07 06:45:20 report.css 2766 2026-12-07 06:45:20 Show.js 1084 2026-12-07 06:45:20 tsla-20261207.htm 22755 2026-12-07 06:45:20 tsla-20261207.xsd 1848 2026-12-07 06:45:20 tsla-20261207_htm.xml 2667 2026-12-07 06:45:20 tsla-20261207_lab.xml 21885 2026-12-07 06:45:20 tsla-20261207_pre.xml 12573 2026-12-07 06:45:20 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:26:00Z",
+     "key": [
+      "Watch CBS News MoneyWatch Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says By Aimee Picchi Associate Managing Editor, MoneyWatch Aimee Picchi is the associate managing editor for CBS MoneyWatch, where she covers business and personal finance.",
+      "Read Full Bio Aimee Picchi Updated on: December 7, 2026 / 8:18 AM EST / CBS News Add CBS News on Google Tesla and SpaceX have called off merger discussions after the two Elon Musk-run businesses were \"unable to reach agreement on the terms,\" according to a Monday regulatory filing from Tesla.",
+      "In October, Musk, the CEO of both SpaceX and Tesla, said the two businesses were exploring a merger, a combination that one Wall Street analyst said could be worth nearly $5 trillion.",
+      "That would have made the merger the largest deal in corporate history.",
+      "Tesla shares declined 8.5% in pre-market trading, while SpaceX shares were little changed."
+     ],
+     "text": "Watch CBS News MoneyWatch Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says By Aimee Picchi Associate Managing Editor, MoneyWatch Aimee Picchi is the associate managing editor for CBS MoneyWatch, where she covers business and personal finance. She previously worked at Bloomberg News and has written for national news outlets including USA Today and Consumer Reports. Read Full Bio Aimee Picchi Updated on: December 7, 2026 / 8:18 AM EST / CBS News Add CBS News on Google Tesla and SpaceX have called off merger discussions after the two Elon Musk-run businesses were \"unable to reach agreement on the terms,\" according to a Monday regulatory filing from Tesla. Tesla and SpaceX both formed special committees to discuss a \"potential business combination\" but were unable to agree upon certain terms, including the valuation, the filing said. \"Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated,\" according to the filing. SpaceX and Tesla did not immediately respond to requests for comment. In October, Musk, the CEO of both SpaceX and Tesla, said the two businesses were exploring a merger, a combination that one Wall Street analyst said could be worth nearly $5 trillion. That would have made the merger the largest deal in corporate history. Tesla shares declined 8.5% in pre-market trading, while SpaceX shares were little changed. Edited by Stephen Smith More from CBS News SpaceX launches 2 Canadian Earth observation satellites Would filling space with orbital data centers ruin the night sky? Rocky Huang hearing is a big setback for Nvidia, experts say U.S. labor market unexpectedly shed 6,000 jobs in November Go deeper with The Free Press Elon Musk Left DOGE, but Democrats Want to Close the \u2018Self-Dealing\u2019 Loophole Elon Musk\u2019s Enemies Make His Best Case In: Tesla Elon Musk SpaceX FCC approves SpaceX data-center satellites FCC gives SpaceX approval to send 1 million data-center satellites into orbit 02:47 FCC gives SpaceX approval to send 1 million data-center satellites into orbit (02:47) SpaceX launches 2 Canadian Earth observation satellites Would filling space with orbital data centers ruin the night sky? Rocky Huang hearing is a big setback for Nvidia, experts say Elon Musk Left DOGE, but Democrats Want to Close the \u2018Self-Dealing\u2019 Loophole View CBS News In CBS News App Open Chrome Safari Continue"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:53:02Z",
+     "key": [
+      "By David Jagielski, CPA \u2013 Dec 7, 2026 at 7:53AM EST Key Points A merger between Tesla and SpaceX has been widely anticipated for months.",
+      "While a merger between Tesla and SpaceX remains highly probable, the new date for investors to circle on their calendars is Christmas, as a merger is now expected to be announced by then.",
+      "SPCX - Space Exploration Technologies $132.01-$6.73 (-4.85%) NASDAQ \u00b7 As of 4:00 PM ET 12/04/26 Key data points Market capMarket cap calculated using publicly traded shares outstanding only.",
+      "Implied market cap may vary.$1.79T Day's range$130.69 - $137.68 52wk range$104.83 - $225.64 Volume10.5M Avg volume99.8M But since a lot depends on what that ratio ends up being, it can be difficult to predict exactly what will happen.",
+      "There may be some room for Tesla's stock to rise if, under the merger terms, SpaceX values it at a premium, but I don't think that will happen given that a deal is already widely expected, and Elon Musk runs both businesses; a huge premium may not be necessary.",
+      "TSLA - Tesla $410.65-$14.11 (-3.32%) NASDAQ \u00b7 As of 4:00 PM ET 12/04/26 Premium Feature Moneyball Superscore67/100 Key data points Market capMarket cap calculated using publicly traded s"
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,297.07 -1.5% -108.91 DJI 50,760.79 -0.8% -396.08 NASDAQ 24,186.78 -2.4% -586.24 Bitcoin $46,702.00 +0.2% +$83.03 ANT $126.00 +4.1% +$4.96 SPCX $132.01 -4.9% -$6.73 AAPL $345.87 -0.3% -$0.98 AMZN $254.52 -1.6% -$4.26 GOOG $281.53 -2.1% -$5.99 META $625.70 -0.3% -$1.81 MSFT $450.00 -3.7% -$17.11 NVDA $138.81 -7.8% -$11.76 TSLA $410.65 -3.3% -$14.11 Free ArticleExplore Premium Services Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then? The companies are reportedly working on a potential deal that could be announced before the end of the year. By David Jagielski, CPA \u2013 Dec 7, 2026 at 7:53AM EST Key Points A merger between Tesla and SpaceX has been widely anticipated for months. Tesla's recent annual meeting didn't give investors any update, but talks are reportedly heating up. There may be limited room for either stock to rise, given that a merger is expected and interest rates are rising. 10 stocks we like better than Tesla \u203a Tesla (TSLA -3.32%) held its annual shareholder meeting last week, and despite there being much anticipation around a possible announcement involving a merger with Space Exploration Technologies Corp (SPCX -4.85%), there wasn't any earth-shattering news to come out. While a merger between Tesla and SpaceX remains highly probable, the new date for investors to circle on their calendars is Christmas, as a merger is now expected to be announced by then. With talks heating up and a merger looking as though it's on the horizon, could investing in SpaceX or Tesla be a good move right now? Image source: Getty Images. What could happen to the stocks when the merger is announced? When a merger is announced, shares of both companies could move significantly, depending on the exchange ratio. If, for instance, the deal values Tesla at a higher premium, which may be necessary for shareholders to approve the merger, the stock could rise in value. Meanwhile, if SpaceX investors believe the price is too high for the electric vehicle company, then its value may proceed to decline on the news. SPCX - Space Exploration Technologies $132.01-$6.73 (-4.85%) NASDAQ \u00b7 As of 4:00 PM ET 12/04/26 Key data points Market capMarket cap calculated using publicly traded shares outstanding only. Does not include unlisted, private, or dual-class non-traded shares. Implied market cap may vary.$1.79T Day's range$130.69 - $137.68 52wk range$104.83 - $225.64 Volume10.5M Avg volume99.8M But since a lot depends on what that ratio ends up being, it can be difficult to predict exactly what will happen. It's also important to consider that a deal of this size, involving two large companies with valuations in excess of $1 trillion, will attract plenty of scrutiny and is by no means a guarantee of going through. While there may be room for these stocks to rise further, the near-term upside may be limited given how expensive and highly valued both stocks are right now. The real payoff remains the largest over the long haul. Why there's no rush to buy either stock today A merger isn't likely to send either one of these stocks skyrocketing, which is why I don't think there's a huge incentive to buy before a deal is announced. There may be some room for Tesla's stock to rise if, under the merger terms, SpaceX values it at a premium, but I don't think that will happen given that a deal is already widely expected, and Elon Musk runs both businesses; a huge premium may not be necessary. Meanwhile, with interest rates on the rise, the value of both companies is likely to decline in the coming weeks and months, given the negative impact of rising rates on growth stocks. TSLA - Tesla $410.65-$14.11 (-3.32%) NASDAQ \u00b7 As of 4:00 PM ET 12/04/26 Premium Feature Moneyball Superscore67/100 Key data points Market capMarket cap calculated using publicly traded s"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-13",
+     "kind": "me",
+     "text": "TSLA, MSFT, AMZN, GOOGL, AAPL, META \u2014 real mega caps. Let me price their weekly options across those exact earnings...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.695164028970908,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "SITM",
+   "company": "SITIME Corp",
+   "move": -0.6800216807523823,
+   "z": -13.670061992369359,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3297528351665167,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.983,
+    "news": 0.5,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.38
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 5.03 at 2026-12-04T22:16Z",
+    "64 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.0% against 0.3% usually",
+    "chance of a sale of new shares 2.9% against 0.9% usually",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ],
+   "attention": 0.028317237340515486,
+   "bars": 0,
+   "filings": [
+    {
+     "what": "8-K 5.03",
+     "at": "2026-12-04T22:16:06Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526488538/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1451809/000119312526488538 Parent Directory Name Size Last Modified 0001193125-26-488538-index-headers.html 2026-12-04 17:16:06 0001193125-26-488538-index.html 2026-12-04 17:16:06 0001193125-26-488538.txt 2026-12-04 17:16:06 0001193125-26-488538-xbrl.zip 10559 2026-12-04 17:16:06 d271157d8k.htm 26975 2026-12-04 17:16:06 d271157d8k_htm.xml 3741 2026-12-04 17:16:06 d271157dex31.htm 8097 2026-12-04 17:16:06 FilingSummary.xml 1712 2026-12-04 17:16:06 MetaLinks.json 19269 2026-12-04 17:16:06 R1.htm 39603 2026-12-04 17:16:06 report.css 2766 2026-12-04 17:16:06 Show.js 1084 2026-12-04 17:16:06 sitm-20261204.xsd 3174 2026-12-04 17:16:06 sitm-20261204_lab.xml 17978 2026-12-04 17:16:06 sitm-20261204_pre.xml 11254 2026-12-04 17:16:06 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-09-13",
+     "kind": "me",
+     "text": "...run-up fades a bit and we make a little. But sometimes the run-up happened because smart money knew the news was good \u2014 and then the report confirms it and the stock explodes: - **SITM** rose 18% before, then jumped **34%** more \u2192 our put lost **96%** - **DOCN** rose 10% before, then jumped **20%** \u2192 lost **99%** You can't recover from a \u221296% with a +50%. **What this actually tells us.** Every earlier version failed because we couldn't ..."
+    },
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "...at rallied into their report. Usually the rally fizzles and you earn a little. Occasionally the rally was the market being *early* \u2014 the report confirms it and the stock runs: ``` SITM ran +18% in \u2192 gapped +34% \u2192 put \u221296% DOCN ran +10% in \u2192 gapped +20% \u2192 put \u221299% HUT ran +12% in \u2192 gapped +26% \u2192 put \u221296% ```..."
+    },
+    {
+     "at": "2026-09-13",
+     "kind": "me",
+     "text": "...nd it still lost money.** Because we won small and lost big \u2014 right by 6%, wrong by 13.6%. Fade a stock that's been climbing, and occasionally it was climbing for a *good reason*: SITM ran up 18%, then jumped another 34%, and our option lost 96%. *Lesson: a genuine edge isn't enough if losses are near-total and wins aren't.* **6. Is any option ever underpriced?**..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -13.670061992369359,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MTSI",
+      0.74,
+      -0.03159
+     ],
+     [
+      "SMTC",
+      0.67,
+      -0.04128
+     ],
+     [
+      "DIOD",
+      0.67,
+      -0.00214
+     ],
+     [
+      "FORM",
+      0.61,
+      -0.04685
+     ],
+     [
+      "VIAV",
+      0.6,
+      -0.03716
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CRWV",
+   "company": "CoreWeave, Inc.",
+   "move": -0.09992,
+   "z": -1.5772033371234635,
+   "wave": 0.009968890808522701,
+   "mover": false,
+   "score": 0.3005032110304944,
+   "parts": {
+    "surprise": 0.526,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.691,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "in the last note's theme \"Nvidia's own notice: weak controls, past conclusions withdrawn\""
+   ],
+   "attention": 0.022191822046592386,
+   "bars": 7,
+   "filings": [
+    {
+     "what": "share-sale filing (424B2)",
+     "at": "2026-12-07T13:08:04Z",
+     "title": "Filed Pursuant to Rule 424(b)(2)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm",
+     "key": [
+      "SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (To Prospectus dated December 7, 2026) 7,000,000 shares of Class A common stock 50,000,000 warrants to purchase 50,000,000 shares of Class A common stock and 43,000,000 pre-funded warrants to purchase 43,000,000 shares of Class A common stock CoreWeave, Inc.",
+      "Each share of our Class A common stock is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00.",
+      "Each Pre-funded Warrant is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant).",
+      "Each Detachable Warrant is exercisable for one share of our Class A common stock at an exercise price of $95.00 per share of Class A common stock.",
+      "Each Pre-funded Warrant is exercisable for one share of our Class A common stock at an exercise price of $0.000005 per share of Class A common stock.",
+      "Our Class A common stock is listed on The Nasdaq Global Select Market under the symbol \u201cCRWV.\u201d We do not intend to list the Warrants on any exchange."
+     ],
+     "text": "424B2 1 coreweave-prelimprosupp.htm 424B2 Filed Pursuant to Rule 424(b)(2) Registration No. 333-300448 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell the securities and are not soliciting an offer to buy the securities in any jurisdiction where the offer or sale is not permitted. SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (To Prospectus dated December 7, 2026) 7,000,000 shares of Class A common stock 50,000,000 warrants to purchase 50,000,000 shares of Class A common stock and 43,000,000 pre-funded warrants to purchase 43,000,000 shares of Class A common stock CoreWeave, Inc. We are offering (i) 7,000,000 shares of our Class A common stock, $0.000005 par value per share (\u201cClass A common stock\u201d), (ii) 50,000,000 warrants to purchase 50,000,000 shares of our Class A common stock on or prior to December 19, 2031 (the \u201cDetachable Warrants\u201d), (iii) 43,000,000 warrants which have been pre-funded to purchase 43,000,000 shares of our Class A common stock on or prior to December 19, 2031 (the \u201cPre-funded Warrants\u201d and, together with the Detachable Warrants, the \u201cWarrants\u201d), and (iv) 93,000,000 shares of our Class A common stock issuable upon the exercise of the Warrants. Each share of our Class A common stock is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00. Each Pre-funded Warrant is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant). The shares of our Class A common stock (or Pre-funded Warrants) and the Detachable Warrants can only be purchased together in this offering, but will be issued separately and will be immediately separable upon issuance. Each Detachable Warrant is exercisable for one share of our Class A common stock at an exercise price of $95.00 per share of Class A common stock. Each Pre-funded Warrant is exercisable for one share of our Class A common stock at an exercise price of $0.000005 per share of Class A common stock. The shares of our Class A common stock, the Warrants, and the shares of Class A common stock issuable upon the exercise of the Warrants are sometimes collectively referred to herein as the \u201csecurities.\u201d See \u201cDescription of Capital Stock\u201d on page 6 of the accompanying prospectus and \u201cDescription of Warrants\u201d on page S-10 of this prospectus supplement and page 24 of the accompanying prospectus for a more complete description of the securities offered hereby. Our Class A common stock is listed on The Nasdaq Global Select Market under the symbol \u201cCRWV.\u201d We do not intend to list the Warrants on any exchange. On December 4, 2026, the last reported sale price of our Class A common stock on The Nasdaq Global Select Market was $47.94 per share. Per share(1)(2) Per Pre-funded Warrant(2)(3) Total Public offering price $ 60.00 $ 59.999995 $ 2,999,999,785.00 Underwriting discounts(4) $ 0.60 $ 0.60 $ 30,000,000.00 Proceeds, before expenses, to us $ 59.40 $ 59.399995 $ 2,969,999,785.00 __________________ (1)The above proceeds do not include proceeds from the exercise price for shares of Class A common stock that may be issued upon the exercise of the Warrants. (2)The public offering price per share and per Pre-funded Warrant each includes a nominal amount of consideration allocated to each accompanying Detachable Warrant. (3)Each Pre-funded Warrant and accompanying one Detachable Warrant is being sold together at a combined offering price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant). (4)No underwriting compensation is payable in connection with the Detachable Warrants. See \u201cUnderwriting\u201d for a description of all underwriting compensation payable in connection with this offering. Investing in our securities involves risks. See \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement and \u201cItem 1A-Risk Factors\u201d of our most recent report on Form 10-K or 10-Q that is incorporated by reference in this prospectus supplement, before making a decision to invest in our securities. Neither the Securities and Exchange Commission (the \u201cSEC\u201d) nor any state securities commission has approved or disapproved of these securities or determined that this prospectus supplement or the accompanying prospectus is accurate or complete. Any representation to the contrary is a criminal offense. References to \u201cunderwriter\u201d in this prospectus supplement refer to the underwriters named in the \u201cUnderwriting\u201d section of this prospectus supplement. Lead Book-Running Manager J.P. Morgan Joint Book-Running Managers Goldman Sachs & Co. LLC Morgan Stanley Citigroup Deutsche Bank Securities MUFG Book-Running Managers BTIG Cantor Credit Agricole CIB Jefferies Northland Capital Markets PNC Capital Markets LLC Societe Generale TD Securities Wells Fargo Securities The date of this prospectus supplement is December , 2026. NOTICE TO INVESTORS We urge you to carefully read this prospectus supplement and the accompanying prospectus, which describe the terms of the offering, before you make your investment decision. We have not, and the underwriter has not, authorized anyone to provide you with any information other than the information contained in or incorporated by reference into this prospectus supplement, the accompanying prospectus or in any free writing prospectus filed by us with the SEC. Neither we nor the underwriter take responsibility for, and can provide no assurance as to the reliability of, any information that others may give you. We and the underwriter are offering to sell the securities only in p"
+    },
+    {
+     "what": "share-sale filing (424B2)",
+     "at": "2026-12-07T13:33:19Z",
+     "title": "Filed Pursuant to Rule 424(b)(2)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+     "key": [
+      "424B2 1 coreweave-finalprosupp.htm 424B2 Filed Pursuant to Rule 424(b)(2) Registration No. 333-300448 PROSPECTUS SUPPLEMENT (To Prospectus dated December 7, 2026) 7,000,000 shares of Class A common stock 50,000,000 warrants to purchase 50,000,000 shares of Class A common stock and 43,000,000 pre-funded warrants to purchase 43,000,000 shares of Class A common stock CoreWeave, Inc.",
+      "Each share of our Class A common stock is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00.",
+      "Each Pre-funded Warrant is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant).",
+      "Each Detachable Warrant is exercisable for one share of our Class A common stock at an exercise price of $95.00 per share of Class A common stock.",
+      "Each Pre-funded Warrant is exercisable for one share of our Class A common stock at an exercise price of $0.000005 per share of Class A common stock.",
+      "Our Class A common stock is listed on The Nasdaq Global Select Market under the symbol \u201cCRWV.\u201d We do not intend to list the Warrants on any exchange."
+     ],
+     "text": "424B2 1 coreweave-finalprosupp.htm 424B2 Filed Pursuant to Rule 424(b)(2) Registration No. 333-300448 PROSPECTUS SUPPLEMENT (To Prospectus dated December 7, 2026) 7,000,000 shares of Class A common stock 50,000,000 warrants to purchase 50,000,000 shares of Class A common stock and 43,000,000 pre-funded warrants to purchase 43,000,000 shares of Class A common stock CoreWeave, Inc. We are offering (i) 7,000,000 shares of our Class A common stock, $0.000005 par value per share (\u201cClass A common stock\u201d), (ii) 50,000,000 warrants to purchase 50,000,000 shares of our Class A common stock on or prior to December 19, 2031 (the \u201cDetachable Warrants\u201d), (iii) 43,000,000 warrants which have been pre-funded to purchase 43,000,000 shares of our Class A common stock on or prior to December 19, 2031 (the \u201cPre-funded Warrants\u201d and, together with the Detachable Warrants, the \u201cWarrants\u201d), and (iv) 93,000,000 shares of our Class A common stock issuable upon the exercise of the Warrants. Each share of our Class A common stock is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00. Each Pre-funded Warrant is being offered with one Detachable Warrant to purchase one share of our Class A common stock at a combined price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant). The shares of our Class A common stock (or Pre-funded Warrants) and the Detachable Warrants can only be purchased together in this offering, but will be issued separately and will be immediately separable upon issuance. Each Detachable Warrant is exercisable for one share of our Class A common stock at an exercise price of $95.00 per share of Class A common stock. Each Pre-funded Warrant is exercisable for one share of our Class A common stock at an exercise price of $0.000005 per share of Class A common stock. The shares of our Class A common stock, the Warrants, and the shares of Class A common stock issuable upon the exercise of the Warrants are sometimes collectively referred to herein as the \u201csecurities.\u201d See \u201cDescription of Capital Stock\u201d on page 6 of the accompanying prospectus and \u201cDescription of Warrants\u201d on page S-10 of this prospectus supplement and page 24 of the accompanying prospectus for a more complete description of the securities offered hereby. Our Class A common stock is listed on The Nasdaq Global Select Market under the symbol \u201cCRWV.\u201d We do not intend to list the Warrants on any exchange. On December 4, 2026, the last reported sale price of our Class A common stock on The Nasdaq Global Select Market was $47.94 per share. Per share(1)(2) Per Pre-funded Warrant(2)(3) Total Public offering price $ 60.00 $ 59.999995 $ 2,999,999,785.00 Underwriting discounts(4) $ 0.60 $ 0.60 $ 30,000,000.00 Proceeds, before expenses, to us $ 59.40 $ 59.399995 $ 2,969,999,785.00 __________________ (1)The above proceeds do not include proceeds from the exercise price for shares of Class A common stock that may be issued upon the exercise of the Warrants. (2)The public offering price per share and per Pre-funded Warrant each includes a nominal amount of consideration allocated to each accompanying Detachable Warrant. (3)Each Pre-funded Warrant and accompanying one Detachable Warrant is being sold together at a combined offering price of $60.00 (with a nominal exercise price of $0.000005 per share remaining unpaid as of the issuance date with respect to each Pre-funded Warrant). (4)No underwriting compensation is payable in connection with the Detachable Warrants. See \u201cUnderwriting\u201d for a description of all underwriting compensation payable in connection with this offering. Investing in our securities involves risks. See \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement and \u201cItem 1A-Risk Factors\u201d of our most recent report on Form 10-K or 10-Q that is incorporated by reference in this prospectus supplement, before making a decision to invest in our securities. Neither the Securities and Exchange Commission (the \u201cSEC\u201d) nor any state securities commission has approved or disapproved of these securities or determined that this prospectus supplement or the accompanying prospectus is accurate or complete. Any representation to the contrary is a criminal offense. References to \u201cunderwriter\u201d in this prospectus supplement refer to the underwriters named in the \u201cUnderwriting\u201d section of this prospectus supplement. Lead Book-Running Manager J.P. Morgan Joint Book-Running Managers Goldman Sachs & Co. LLC Morgan Stanley Citigroup Deutsche Bank Securities MUFG Book-Running Managers BTIG Cantor Credit Agricole CIB Jefferies Northland Capital Markets PNC Capital Markets LLC Societe Generale TD Securities Wells Fargo Securities The date of this prospectus supplement is December 7, 2026. NOTICE TO INVESTORS We urge you to carefully read this prospectus supplement and the accompanying prospectus, which describe the terms of the offering, before you make your investment decision. We have not, and the underwriter has not, authorized anyone to provide you with any information other than the information contained in or incorporated by reference into this prospectus supplement, the accompanying prospectus or in any free writing prospectus filed by us with the SEC. Neither we nor the underwriter take responsibility for, and can provide no assurance as to the reliability of, any information that others may give you. We and the underwriter are offering to sell the securities only in places where offers and sales are permitted. You should not assume that the information contained in this prospectus supplement, the accompanying prospectus, any free writing prospectus, or any document incorporated by reference into this prospectus supplement or the accompanying prospectus is accurate as of any date other than their respective dates. Our business, financial condition, results of operations, cash flows"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-11",
+     "kind": "me",
+     "text": "| CRWV | +25.8% | results | | AZTA | +23.5% | results | | REZI | +15.5% | results | | BV | \u221215.7% | results | - **Past their 2-in-3 range with nothing filed:** mostly tech, moving with the Nasdaq. DELL +14.3%, SMCI +11.7%, FORM +14.7%, MTSI +13.5%, BE +16.9%. - ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.009968890808522701,
+    "own": -1.5772033371234635,
+    "how": "with the water",
+    "from": [
+     [
+      "MOD",
+      0.1
+     ],
+     [
+      "RICK",
+      -0.08
+     ],
+     [
+      "SITM",
+      -0.07
+     ],
+     [
+      "MGY",
+      0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "CORZ",
+      0.66,
+      -0.03501
+     ],
+     [
+      "APLD",
+      0.6,
+      -0.05176
+     ],
+     [
+      "IREN",
+      0.59,
+      -0.02898
+     ],
+     [
+      "WULF",
+      0.58,
+      -0.04812
+     ],
+     [
+      "CIFR",
+      0.55,
+      -0.04826
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "AMD",
+   "score": 0.29339640485181967,
+   "attention": 0.020915708089623827,
+   "reasons": [
+    "54 stocks moved closely with it over the year",
+    "in the last note's theme \"Nvidia's own notice: weak controls, past conclusions withdrawn\""
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.26981013192458747,
+   "attention": 0.017183475332186587,
+   "reasons": [
+    "in the last note's theme \"Nvidia's own notice: weak controls, past conclusions withdrawn\""
+   ]
+  },
+  {
+   "t": "LXU",
+   "score": 0.2615461332544594,
+   "attention": 0.0160399346771166,
+   "reasons": [
+    "18 stocks moved closely with it over the year",
+    "moved against its wave (-1.5 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "EVLV",
+   "score": 0.24207590996873674,
+   "attention": 0.013637586162782244,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "IONQ",
+   "score": 0.21545853118262537,
+   "attention": 0.01092461149589089,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "moved against its wave (+1.0 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "MGY",
+   "score": 0.19295896686228362,
+   "attention": 0.009056853917234027,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "74 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "SAFT",
+   "score": 0.1887897662847221,
+   "attention": 0.008747592081832956,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "19 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "RICK",
+   "score": 0.18512590128555426,
+   "attention": 0.008484544917849467,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 5.4% against 0.4% usually",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "SBET",
+   "score": 0.18392741816348362,
+   "attention": 0.008400228469026145,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme \"Bitcoin's evening fall, and the crypto stocks after it\""
+   ]
+  },
+  {
+   "t": "BMNR",
+   "score": 0.18351366311854878,
+   "attention": 0.008371314703508641,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme \"Bitcoin's evening fall, and the crypto stocks after it\""
+   ]
+  },
+  {
+   "t": "COIN",
+   "score": 0.18143021782275753,
+   "attention": 0.008227226024683528,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme \"Bitcoin's evening fall, and the crypto stocks after it\""
+   ]
+  },
+  {
+   "t": "AI",
+   "score": 0.17699109137655653,
+   "attention": 0.00792843909588421,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ORCL",
+   "score": 0.17567706604204716,
+   "attention": 0.007842094621809842,
+   "reasons": [
+    "in the last note's theme \"Nvidia's own notice: weak controls, past conclusions withdrawn\""
+   ]
+  },
+  {
+   "t": "MSTR",
+   "score": 0.1742217776416423,
+   "attention": 0.0077475647369177475,
+   "reasons": [
+    "10 stocks moved closely with it over the year",
+    "in the last note's theme \"Bitcoin's evening fall, and the crypto stocks after it\""
+   ]
+  },
+  {
+   "t": "AVGO",
+   "score": 0.169646502015073,
+   "attention": 0.007457731426193408,
+   "reasons": [
+    "in the last note's theme \"Nvidia's own notice: weak controls, past conclusions withdrawn\""
+   ]
+  }
+ ]
+}

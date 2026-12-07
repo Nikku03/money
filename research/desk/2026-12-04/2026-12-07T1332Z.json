@@ -1,0 +1,308 @@
+{
+ "asof": "2026-12-04",
+ "at": "2026-12-07T13:32:04Z",
+ "calls": [],
+ "case_sha": "3430617a2dd0a87f",
+ "check": "2026-12-07T1332Z",
+ "claims_noted": 0,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +2.9% since the close (its usual day: 2.9%)"
+  },
+  "d:gold": {
+   "text": "gold +0.1% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +0.1% since the close (its usual day: 3.7%)"
+  },
+  "f:BHF:1": {
+   "text": "BHF 8-K 1.02, 7.01 at 2026-12-07T11:05Z: PUBLIC RELATIONS -- PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aq",
+   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm"
+  },
+  "f:BKV:1": {
+   "text": "BKV results report (8-K 2.02) at 2026-12-07T12:07Z: BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT -- Exhibit 99.1 BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT TO ACQUIRE EAGLE FORD SHALE UPSTREAM ASSETS Transaction expected to establish a scaled position in a third upstream basin and bring 2027E pro forma net production to approximately 1.3 Bcfe/d Expected to significantly increase cash flow generation, providing additional funding for power growth Adds approximately 95,000 net acres ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm"
+  },
+  "f:BKV:2": {
+   "text": "BKV share-sale filing (424B2) at 2026-12-07T12:32Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not offers to sell the securities described herein, nor are they soliciting offers to buy such securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT T",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135018/tm2630122-1_424b2.htm"
+  },
+  "f:SITM:1": {
+   "text": "SITM 8-K 5.03 at 2026-12-04T22:16Z: SITIME Corp false 0001451809 --12-31 0001451809 2026-12-04 2026-12-04 -- Item 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Amendment to Certificate of Incorporation On November 4, 2026, SiTime Corporation (the \u201cCompany\u201d) announced a three-for-one forward stock split (the \u201cStock Split\u201d) of the Company\u2019s issued common stock to be effected through the filing of an amendment to the Company\u2019s Amended and Restated Certificate of Inc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526488538/d271157d8k.htm"
+  },
+  "f:TSLA:1": {
+   "text": "TSLA 8-K 8.01 at 2026-12-07T11:45Z: FALSE000131860500013186052026-12-072026-12-07 -- Item 8.01 Other Events. As previously disclosed, the Board of Directors of Tesla, Inc. (\u201cTesla\u201d) had formed a special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination. The special committees of both companies have been negotiating the terms of a potential business combin",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.3%, Nasdaq 100 (QQQ) -1.0%, Russell 2000 (IWM) -0.2%, S&P 500 futures -0.4%, VIX +4.2% (before the open)"
+  },
+  "m:BHF": {
+   "text": "BHF (Brighthouse Financial, Inc.; Life Insurance) -16.6% since the close (before the open), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:BKV": {
+   "text": "BKV (BKV Corp; Crude Petroleum & Natural Gas) -7.4% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +48.0% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:SITM": {
+   "text": "SITM (SITIME Corp; Semiconductors & Related Devices) -68.0% since the close (before the open), OUTSIDE its 9-in-10 range (-10%..+12%)"
+  },
+  "m:TSLA": {
+   "text": "TSLA (Tesla, Inc.; Motor Vehicles & Passenger Car Bodies) -8.9% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "n:BHF": {
+   "text": "BHF accounts: market value $2.5 bn; long-term debt $3.2 bn (2026-09-30); revenue $5.7 bn over the four quarters to 2026-09-30; net income $680.0 m over the four quarters to 2026-09-30"
+  },
+  "n:BKV": {
+   "text": "BKV accounts: market value $1.9 bn; cash and equivalents $619.6 m (2026-09-30; investments not counted); long-term debt $2.0 bn (2026-09-30); revenue $1.6 bn over the four quarters to 2026-09-30; net income $225.7 m over the four quarters to 2026-09-30"
+  },
+  "n:MOD": {
+   "text": "MOD accounts: market value $7.7 bn; cash and equivalents $150.6 m (2026-09-30; investments not counted); revenue $3.6 bn over the four quarters to 2026-09-30; net income $129.8 m over the four quarters to 2026-09-30"
+  },
+  "n:TSLA": {
+   "text": "TSLA accounts: market value $1,454.1 bn; cash and equivalents $17.9 bn (2026-09-30; investments not counted); long-term debt $8.0 bn (2026-09-30); revenue $103.6 bn over the four quarters to 2026-09-30; net income $3.2 bn over the four quarters to 2026-09-30"
+  },
+  "s1": {
+   "text": "2026-12-07T08:03Z finance.yahoo.com: Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal -- Investing.com -- Modexus Solutions shares jumped more than 52% in overnight trading on Monday, extending a sharp rally after Bloomberg reported that Samsung Electronics was in advanced discussions to acquire the U.S. data-centre cooling systems maker for $15 billion.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html?.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-07T12:42Z finance.yahoo.com: Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger -- Tesla stock tanked more than 8% on the news, while SpaceX inched up about 1%, according to MarketSurge.",
+   "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-07T12:41Z finance.yahoo.com: Tesla tumbles as Musk\u2019s SpaceX merger plan falls apart -- Investing.com -- Tesla (NASDAQ:TSLA) shares fell 8% premarket Monday after the company disclosed that discussions with SpaceX over a potential business combination had ended without an agreement, while SpaceX (NASDAQ:SPCX) shares rose 3%, reversing some of the divergent performance that had accompanied speculation about a deal.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tumbles-musk-spacex-merger-124132201.html?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-07T12:05Z finance.yahoo.com: BKV Corporation Announces Launch of Public Offering of Common Stock -- DENVER, December 07, 2026--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that it has launched an underwritten public offering of $475,000,000 in shares of its common stock (the \"Offering\"). BKV expects to grant the underwriters a 30-day option to purchase up to an additional $71,250,000 in shares of its common stock at the public offering price on the same terms and conditions.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-corporation-announces-launch-public-120500144.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-07T12:00Z finance.yahoo.com: BKV Corporation Announces Transformative Agreement to Acquire Eagle Ford Shale Upstream Assets -- DENVER, December 07, 2026--BKV Corporation (\"BKV\" or \"the Company\") (NYSE: BKV) today announced that a wholly owned subsidiary has signed a definitive purchase and sale agreement to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments (the \"Transaction\"). The Transaction is expected to",
+   "url": "https://finance.yahoo.com/energy/articles/bkv-corporation-announces-transformative-agreement-120000282.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-07T13:25Z finance.yahoo.com: Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) -- Futures for the Dow Jones Industrial Average were flat while the Nasdaq fell early Monday. Tesla (TSLA) plunged after terminating merger talks with sister company SpaceX (SPCX). Nvidia (NVDA) continued to tumble on accounting concerns, weighing on artificial intelligence hardware makers. Meanwhile, CrowdStrike (CRWD), Palo Alto Networks (PANW) and c",
+   "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-07T13:04Z finance.yahoo.com: Premarket movers: Tesla drops; Nvidia, Anthropic slides -- Investing.com - U.S. stock index futures extended losses on Monday as renewed calls for tighter controls on artificial intelligence development weighed on technology shares, adding to concerns about the sector\u2019s cybersecurity risks. Investors were also positioning ahead of a closely watched Federal Reserve interest rate decision, while fresh legal scrutiny surrounding Nvidia added to pressure on t",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-07T11:59Z finance.yahoo.com: Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today\u2019s Market -- Nvidia, Coherent, Marvell, and Sandisk slide as investors continue to fret about the AI slowdown in the run-up to the Fed decision on interest rates.",
+   "url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/nvidia%2C-sandisk%2C-palo-alto%2C.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-07T07:51Z finance.yahoo.com: Modexus shares surge on report of Samsung in talks to buy it -- Investing.com -- Shares of U.S. data-center cooling company Modexus Solutions jumped more than 50% in overnight trading after Bloomberg News reported that Samsung Electronics is in advanced talks to buy it in a deal that would value it at about $15 billion including debt, roughly double its pre-report market value.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-07T06:55Z finance.yahoo.com: Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline -- Investing.com -- Brighthouse Financial said on Monday it terminated its agreement to be acquired by Aquarian Capital after the buyer failed to deliver binding financing commitments by a Dec. 6 deadline, and said it will keep exploring a sale of the annuity and life insurer.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-4-1-bln-065500349.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-07T06:02Z finance.yahoo.com: Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian -- CHARLOTTE, N.C., December 07, 2026--Brighthouse Financial, Inc. (\"Brighthouse Financial\" or the \"company\") (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aquarian Capital LLC (\"Aquarian\"). The Board determined that there was not a clear path to closing the proposed acquisition because, among other factors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-announces-decision-terminate-060200805.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-07T13:18Z www.cbsnews.com: Tesla, SpaceX call off merger discussions, regulatory filing says -- The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
+   "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss"
+  },
+  "x:SITM": {
+   "text": "SITM: the market carried -1.2% (beta 3.60); 10-year yield carried +0.0% (+19.51% per point, t 3.1); its industry (Semiconductors & Related Devices, 58 stocks) moved -2.5%; left over after the market and its drivers -66.8%"
+  }
+ },
+ "note": {
+  "backdrop": "Before the open on Monday Dec 7. The market is lower but narrowly so: the S&P 500 -0.3%, the Nasdaq 100 -1.0%, the Russell 2000 -0.2%, the VIX +4.2% (k). The engine flags neither a market-wide move nor rising fear. The fall sits in the AI hardware stocks (Nvidia -5.7%, chips, memory, optics and data-centre gear -3% to -10%) while Alphabet, Meta and Microsoft are up 0.6% to 1.5%. Three things are stacked on that group this morning: Nvidia's late quarterly report (due by Wednesday), a new press report of a Justice Department inquiry near it, and renewed talk of slowing AI development (s15). On Wednesday at 2 pm in Washington the Fed decides; the press says traders price a quarter-point rise as near certain. Oil, gold, the dollar and the 10-year yield have barely moved since Friday. Only 6 stocks are outside their 9-in-10 range and 9 outside their 2-in-3; one of the six (SiTime) is a share split, not a move, and two are single prints left from Friday evening.",
+  "backdrop_evidence": [
+   "k",
+   "s14",
+   "s15",
+   "s16",
+   "d:oil",
+   "d:gold",
+   "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-rates-december-132958300.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-07T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-04T13:29:58Z",
+    "quote": "traders are pricing in a 93.5% probability of a 25-basis-point hike",
+    "says": "Stocktwits on Yahoo (Dec 4): the OECD expects the Fed to raise rates by a quarter point in December and again in early 2027; the decision is due on December 9; CME FedWatch showed traders pricing a 93.5% chance of a quarter-point rise and 6.5% of a half point; PCE inflation was 3.8% in October",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-rates-december-132958300.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "In proportion (inferred): 8.9% of a market value of about $1,454 billion (n:TSLA) is about $129 billion. The press says Tesla had risen nearly 14% since the talks became public (s11), so the fall gives back roughly 10 of those 14 points: the price is taking out the deal, not more. The filing does not say whether talks could resume. SpaceX rose 1% to 3% in the press's quotes (s10, s11); it is not in the scan.",
+    "cause": "First-hand (case 0a98d9bd; Tesla's 8-K of 11:45Z, f:TSLA:1): the special committees of Tesla and SpaceX negotiated a combination, could not agree on terms, valuation among them, and ended the talks; Tesla's committee is dissolved and its advisers' work has ended. -8.9% before the open, outside its 9-in-10 range (m:TSLA).",
+    "evidence": [
+     "f:TSLA:1",
+     "m:TSLA",
+     "n:TSLA",
+     "s11",
+     "s10",
+     "s8"
+    ],
+    "kind": "verified",
+    "t": "TSLA"
+   },
+   {
+    "beneath": "In proportion (inferred): the offer was $70 a share in cash (s5). On Friday the stock closed about 37% under it, so the market had already priced heavy doubt; the fall this morning leaves it about 48% under the offer and about 29% under the price the press calls unaffected (January 2025). The release restates its capital: a risk-based capital ratio of 415% to 435% against a target of 400% to 450%, and about $1.0 billion of liquid assets at the holding company. The buyer's money failed, not, on this evidence, the insurer's.",
+    "cause": "First-hand (case cc4d5284; Brighthouse's release filed at 11:05Z, f:BHF:1): Brighthouse terminated its merger agreement with an affiliate of Aquarian Capital because Aquarian could not deliver binding commitment letters for a fully funded deal past the outside date of December 6; the board says it will keep pursuing a sale of the company. -16.6% before the open, outside its 9-in-10 range (m:BHF).",
+    "evidence": [
+     "f:BHF:1",
+     "m:BHF",
+     "s5",
+     "s7",
+     "n:BHF"
+    ],
+    "kind": "verified",
+    "t": "BHF"
+   },
+   {
+    "beneath": "In proportion (inferred): $15 billion is about 95% above its market value of $7.7 billion (n:MOD); the stock has gone about half of that way, and it stood at +63.8% on Friday evening, so about a quarter of the first jump has been given back. The market is pricing a deal as likely, not as done. No filing from the company since the report.",
+    "cause": "Press only still (case 65792270): Investing.com repeats Bloomberg's Friday report that Samsung Electronics is in advanced talks to buy Modexus for about $15 billion in cash, with an announcement possible this week, and says no final decision has been made and neither company has announced an agreement (s1, s2). +48.0% before the open against Friday's close, outside its 9-in-10 range (m:MOD).",
+    "evidence": [
+     "m:MOD",
+     "n:MOD",
+     "s1",
+     "s2"
+    ],
+    "kind": "reported",
+    "t": "MOD"
+   },
+   {
+    "beneath": "My arithmetic: three new shares at 32% of the old price are worth 96% of it, so the real move is about -4%, in line with its partners this morning (-3% to -5%; the chip group, theme 1). Its range and its chance in the scan are wrong until the next scan reads the split-adjusted prices.",
+    "cause": "Not a fall: a share split. SiTime's 8-K of Friday evening (f:SITM:1) is the charter amendment for the three-for-one split it announced on November 4. The engine's -68.0% compares today's split price with Friday's unsplit close (m:SITM).",
+    "evidence": [
+     "f:SITM:1",
+     "m:SITM",
+     "x:SITM"
+    ],
+    "kind": "verified",
+    "t": "SITM"
+   },
+   {
+    "beneath": "In proportion (the detective's card and my arithmetic): the purchase is about as large as BKV's whole market value ($1.95 billion). The new shares are about a quarter of that value, and the release on the offering says the rest comes from cash, its credit line and $1.0 to $1.3 billion of other debt, on top of $2.0 billion of long-term debt (n:BKV). A fall of this size on the morning of a share sale is the usual discount for new shares plus the added debt. For SM Energy the sum is 28% of its market value; it is +1.2% before the open.",
+    "cause": "First-hand (case 2967a022; BKV's release filed at 12:07Z, f:BKV:1, and its prospectus supplement, f:BKV:2): a BKV subsidiary agreed to buy Eagle Ford assets from SM Energy for $2 billion, closing expected in the first quarter of 2027; the same morning BKV launched a sale of $475 million of new shares (s12). -7.4% before the open, outside its 2-in-3 range (m:BKV).",
+    "evidence": [
+     "f:BKV:1",
+     "f:BKV:2",
+     "s12",
+     "s13",
+     "m:BKV",
+     "n:BKV"
+    ],
+    "kind": "verified",
+    "t": "BKV"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion: the Nasdaq 100 is -1.0% against -0.3% for the S&P 500 and -0.2% for small companies, so this is one group, not the market. The group has now fallen on four different stories since Friday morning (the OpenAI report, Nvidia's late report, its notice on controls, this inquiry), which is how a crowded holding unwinds: each new story finds the same sellers. Higher rates press on the same stocks: the press reports traders pricing a quarter-point Fed rise on Wednesday as near certain. What is on record is only Nvidia's own notice; the inquiry is press only, and the page itself says no one at Nvidia is charged.",
+    "cause": "Reported (Investing.com on Yahoo, s15): Nvidia fell before the open after CBS News reported that the Justice Department is investigating a former executive of a company called Megaspeed under the law on unregistered foreign agents; the report says this is separate from the existing export-control inquiry, and that the Attorney General said prosecutors have no evidence to charge Nvidia's chief executive or anyone else at the company. The same piece says technology shares were also weighed down after Anthropic's chief executive renewed his call for stronger international safeguards on AI, with slower development through regulation and chip export controls. Barron's (s16) names Nvidia, Coherent, Marvell and Sandisk sliding on worries about an AI slowdown ahead of the Fed. Since Friday's close: Nvidia -5.7% (that includes Friday evening's -3.6% after its own late-filing notice), CoreWeave -10.0%, Sandisk -7.7%, Coherent -6.3%, Micron -5.7%, AMD -5.2%, Lumentum -5.0%, Dell -4.9%, Western Digital -4.9%, Marvell -4.7%, Vertiv -4.5%, Intel -4.1%, Super Micro -3.6%, Oracle -3.0%, Broadcom -2.2%.",
+    "evidence": [
+     "k",
+     "s15",
+     "s16",
+     "s14"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred. Most of Nvidia's fall was already there on Friday evening after its own notice (first-hand, case a61c6bbc); this morning's report adds about two points. The split inside technology says what is being priced: the sellers of chips, memory, optics and cooling fall, while their largest buyers (Alphabet +1.2%, Meta +1.5%, Microsoft +0.6%) rise. That is a fear about spending on AI equipment and about rules on chips, not about technology as a whole. A call to slow AI through export controls reaches chip sellers first.",
+    "members": [
+     "NVDA",
+     "CRWV",
+     "SNDK",
+     "COHR",
+     "MU",
+     "AMD",
+     "LITE",
+     "DELL",
+     "WDC",
+     "MRVL",
+     "VRT",
+     "INTC",
+     "SMCI",
+     "ORCL",
+     "AVGO"
+    ],
+    "name": "AI hardware slides again: a new inquiry near Nvidia, and calls to slow AI",
+    "watch": "Nvidia's 10-Q on EDGAR by Wednesday December 9, and whether it changes any reported number; the Fed at 2 pm on Wednesday; whether the buyers of AI equipment keep rising while its sellers fall."
+   },
+   {
+    "beneath": "This continues last week's thread (the joint statement of December 2 from the National Cyber Director, the NSA and CISA, on record in case 3a33a750, which said the threat is not immediate). Bitcoin did not recover over the weekend: by the quote line on the pages read this morning it is about 3% under Friday evening's low as AFP reported it (my arithmetic). The engine's +2.9% for bitcoin compares with its last daily close, not with Friday evening.",
+    "cause": "Reported (s15): OpenAI and Anthropic said they are speeding up their move to new encryption methods after AI testing found weaknesses in cryptography that protects internet data; both said the weaknesses pose no immediate threat to the public. Quantum-computing stocks rose before the open (IonQ +4.1%, D-Wave +3.3%, Rigetti +2.4%). Crypto-linked stocks are lower since Friday's close: Strategy -1.5%, Coinbase -1.5%, BitMine -2.0%, SharpLink -1.8%; the miners that also host AI computers fell more (Applied Digital -5.2%, TeraWulf -4.8%, Cipher -4.8%), which is the AI hardware theme reaching them too.",
+    "evidence": [
+     "s15",
+     "d:bitcoin",
+     "k"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred. The same news is read two ways: money for new encryption is good for companies selling it or seen as near it (the quantum names), and a doubt about today's encryption is bad for assets that rest on it (bitcoin). The link from the news to quantum-computing companies' sales is the market's guess, stated by no filing.",
+    "members": [
+     "IONQ",
+     "QBTS",
+     "RGTI",
+     "MSTR",
+     "COIN",
+     "BMNR",
+     "SBET",
+     "APLD",
+     "WULF",
+     "CIFR"
+    ],
+    "name": "Encryption worry, second leg: quantum stocks up, crypto stocks down",
+    "watch": "Bitcoin through the US session; any statement from a standards body or regulator on a timetable for new encryption."
+   }
+  ],
+  "threads": [
+   "Nvidia: the 10-Q within the extension (by Wednesday December 9); any restatement, finding or charge. The inquiry reported today is press only.",
+   "The Fed decides on Wednesday December 9 at 2 pm in Washington; the press reports a quarter-point rise priced as near certain.",
+   "Modexus: an announcement by Samsung or the company this week (press only so far).",
+   "Brighthouse: a new buyer or none; where the stock settles without the $70 offer.",
+   "Tesla and SpaceX: whether talks resume (the filing is silent).",
+   "BKV: the price of its share sale; Magnolia (+9.8%) and Evolv (-9.1%) at the open: a reason, or stray prints.",
+   "SiTime: its scan range is wrong until the split-adjusted prices are read at the next close.",
+   "Bitcoin through the US session, and the crypto-linked stocks.",
+   "Reports this week: Toll Brothers, AutoZone and Core & Main early; Broadcom, Adobe and Lululemon later. Exelixis's FDA date fix still waits for the person's OK; Vanda's date is December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "MGY",
+    "tried": "+9.8% before the open, outside its 9-in-10 range. No filing since the close, no story in its feed, nothing in a web search; its eight partners are flat to +0.9% and oil is +0.1%. Likely a thin pre-market print; the open will say."
+   },
+   {
+    "t": "SAFT",
+    "tried": "+4.8%: the same single after-hours print the last check flagged on Friday evening. No filing, no story, partners flat."
+   },
+   {
+    "t": "RICK",
+    "tried": "+7.0%: also the same print as Friday evening's check. No filing, no story."
+   },
+   {
+    "t": "EVLV",
+    "tried": "-9.1% before the open, outside its 2-in-3 range. No filing since the close, no story in its feed, nothing dated today in a web search; it rose 5.2% on Friday."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-07T13:41:31Z",
+ "sourced": {
+  "AI hardware slides again: a new inquiry near Nvidia, and calls to slow AI": "press only",
+  "BHF": "the company's own filing or release",
+  "BKV": "the company's own filing or release",
+  "Encryption worry, second leg: quantum stocks up, crypto stocks down": "press only",
+  "MOD": "press only",
+  "SITM": "the company's own filing or release",
+  "TSLA": "the company's own filing or release"
+ }
+}
