@@ -1,0 +1,484 @@
+{
+ "asof": "2026-12-04",
+ "at": "2026-12-07T17:35:47Z",
+ "calls": [],
+ "case_sha": "34a3cfed27d24fd3",
+ "check": "2026-12-07T1735Z",
+ "claims_noted": 0,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ZS, OKTA, CRWD, RBRK (CRWD~ZS by s22; OKTA~ZS by p:OKTA~ZS; OKTA~RBRK by p:OKTA~RBRK; CRWD~OKTA by p:CRWD~OKTA; CRWD~RBRK by p:CRWD~RBRK; CRWD~ZS by p:CRWD~ZS; RBRK~ZS by p:RBRK~ZS)"
+  },
+  "c2": {
+   "text": "movers tied together: VERA, VKTX (VERA~VKTX by p:VERA~VKTX)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +4.2% since the close (its usual day: 2.9%)"
+  },
+  "d:gold": {
+   "text": "gold -0.1% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -1.2% since the close (its usual day: 3.7%)"
+  },
+  "f:AD:1": {
+   "text": "AD 8-K 1.01, 8.01 at 2026-12-07T14:01Z: Array announces sale of C-band spectrum to Verizon for $1.5 billion -- Exhibit 99.1 Array announces sale of C-band spectrum to Verizon for $1.5 billion CHICAGO (December 7, 2026) - Array Digital Infrastructure, Inc. (NYSE: AD) has entered into an agreement with Verizon Communications Inc. (NYSE: VZ) to sell all its C-band spectrum licenses for total consideration of $1.5 billion. \u201cWe are pleased to reach this important milestone in our spectrum monetizatio",
+   "url": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000054/array20268-kcxbandex991.htm"
+  },
+  "f:BHF:1": {
+   "text": "BHF 8-K 1.02, 7.01 at 2026-12-07T11:05Z: PUBLIC RELATIONS -- PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aq",
+   "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm"
+  },
+  "f:BKV:1": {
+   "text": "BKV results report (8-K 2.02) at 2026-12-07T12:07Z: BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT -- Exhibit 99.1 BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT TO ACQUIRE EAGLE FORD SHALE UPSTREAM ASSETS Transaction expected to establish a scaled position in a third upstream basin and bring 2027E pro forma net production to approximately 1.3 Bcfe/d Expected to significantly increase cash flow generation, providing additional funding for power growth Adds approximately 95,000 net acres ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm"
+  },
+  "f:BKV:2": {
+   "text": "BKV share-sale filing (424B2) at 2026-12-07T12:32Z: Table of Contents -- Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not offers to sell the securities described herein, nor are they soliciting offers to buy such securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT T",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135018/tm2630122-1_424b2.htm"
+  },
+  "f:MMSI:1": {
+   "text": "MMSI 8-K 1.01, 7.01 at 2026-12-07T12:06Z: Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific -- Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific \u25cf Proposed acquisition would fill a gap in Merit\u2019s peripheral embolization portfolio, adding detachable and pushable coil technologies \u25cf Proposed acquisition would create a comprehensive p",
+   "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-ex99d1.htm"
+  },
+  "f:SITM:1": {
+   "text": "SITM 8-K 5.03 at 2026-12-04T22:16Z: SITIME Corp false 0001451809 --12-31 0001451809 2026-12-04 2026-12-04 -- Item 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. Amendment to Certificate of Incorporation On November 4, 2026, SiTime Corporation (the \u201cCompany\u201d) announced a three-for-one forward stock split (the \u201cStock Split\u201d) of the Company\u2019s issued common stock to be effected through the filing of an amendment to the Company\u2019s Amended and Restated Certificate of Inc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526488538/d271157d8k.htm"
+  },
+  "f:TSLA:1": {
+   "text": "TSLA 8-K 8.01 at 2026-12-07T11:45Z: FALSE000131860500013186052026-12-072026-12-07 -- Item 8.01 Other Events. As previously disclosed, the Board of Directors of Tesla, Inc. (\u201cTesla\u201d) had formed a special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination. The special committees of both companies have been negotiating the terms of a potential business combin",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+  },
+  "g:3663": {
+   "text": "Radio & Tv Broadcasting & Communications Equipment: the median of its 11 checked stocks moved -3.7%"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved -3.3%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved -4.1%"
+  },
+  "g:3690": {
+   "text": "Miscellaneous Electrical Machinery, Equipment & Supplies: the median of its 9 checked stocks moved -3.1%"
+  },
+  "h:AD": {
+   "text": "AD against the market, last sessions: 11-30 -0.5%, 12-01 -1.4%, 12-02 +7.0%, 12-03 +1.6%, 12-04 +4.9%"
+  },
+  "h:MOD": {
+   "text": "MOD against the market, last sessions: 11-30 +0.1%, 12-01 -0.6%, 12-02 -1.5%, 12-03 +3.4%, 12-04 +0.1%; flagged before: 12-05 04:18Z +63.8%; 12-07 13:32Z +48.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.8%, Nasdaq 100 (QQQ) -1.5%, Russell 2000 (IWM) -1.1%, S&P 500 futures -1.0%, VIX +8.2% (in session)"
+  },
+  "m:AD": {
+   "text": "AD (ARRAY DIGITAL INFRASTRUCTURE, INC.; Radiotelephone Communications) +9.4% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "m:BHF": {
+   "text": "BHF (Brighthouse Financial, Inc.; Life Insurance) -20.1% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:BKV": {
+   "text": "BKV (BKV Corp; Crude Petroleum & Natural Gas) -30.0% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:CRWD": {
+   "text": "CRWD (CrowdStrike Holdings, Inc.; Services-Prepackaged Software) -7.6% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:JCI": {
+   "text": "JCI (Johnson Controls International plc; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) -5.1% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:LNC": {
+   "text": "LNC (LINCOLN NATIONAL CORP; Life Insurance) -4.4% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:MMSI": {
+   "text": "MMSI (MERIT MEDICAL SYSTEMS INC; Surgical & Medical Instruments & Apparatus) +7.8% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +36.0% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:OKTA": {
+   "text": "OKTA (Okta, Inc.; Services-Prepackaged Software) -7.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:RBRK": {
+   "text": "RBRK (Rubrik, Inc.; Services-Prepackaged Software) -9.5% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:SITM": {
+   "text": "SITM (SITIME Corp; Semiconductors & Related Devices) -69.5% since the close (in session), OUTSIDE its 9-in-10 range (-10%..+12%)"
+  },
+  "m:TSLA": {
+   "text": "TSLA (Tesla, Inc.; Motor Vehicles & Passenger Car Bodies) -11.0% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:VKTX": {
+   "text": "VKTX (Viking Therapeutics, Inc.; Pharmaceutical Preparations) -7.4% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:VRT": {
+   "text": "VRT (Vertiv Holdings Co; Electronic Components, NEC) -9.3% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:ZS": {
+   "text": "ZS (Zscaler, Inc.; Services-Computer Programming Services) -8.1% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "n:BKV": {
+   "text": "BKV accounts: market value $1.9 bn; cash and equivalents $619.6 m (2026-09-30; investments not counted); long-term debt $2.0 bn (2026-09-30); revenue $1.6 bn over the four quarters to 2026-09-30; net income $225.7 m over the four quarters to 2026-09-30"
+  },
+  "n:MMSI": {
+   "text": "MMSI accounts: market value $5.0 bn; cash and equivalents $503.6 m (2026-09-30; investments not counted); long-term debt $737.4 m (2026-09-30); revenue $1.6 bn over the four quarters to 2026-09-30; net income $160.1 m over the four quarters to 2026-09-30"
+  },
+  "n:MOD": {
+   "text": "MOD accounts: market value $7.7 bn; cash and equivalents $150.6 m (2026-09-30; investments not counted); revenue $3.6 bn over the four quarters to 2026-09-30; net income $129.8 m over the four quarters to 2026-09-30"
+  },
+  "n:TSLA": {
+   "text": "TSLA accounts: market value $1,454.1 bn; cash and equivalents $17.9 bn (2026-09-30; investments not counted); long-term debt $8.0 bn (2026-09-30); revenue $103.6 bn over the four quarters to 2026-09-30; net income $3.2 bn over the four quarters to 2026-09-30"
+  },
+  "p:BKV~EQT": {
+   "text": "BKV and EQT: market-adjusted daily returns correlated 0.60 over the last 250 sessions; EQT +0.9% since the close"
+  },
+  "p:MOD~FIX": {
+   "text": "MOD and FIX: market-adjusted daily returns correlated 0.54 over the last 250 sessions; FIX -4.2% since the close"
+  },
+  "p:MOD~JCI": {
+   "text": "MOD and JCI: market-adjusted daily returns correlated 0.53 over the last 250 sessions; JCI -5.1% since the close"
+  },
+  "s1": {
+   "text": "2026-12-07T14:28Z finance.yahoo.com: BKV shares drop after launching $475 million stock offering for SM Energy deal -- Investing.com -- BKV Corp (NYSE:BKV) shares fell 6.8% in premarket trading Monday after the energy producer launched a $475 million underwritten public offering of common stock to help finance a newly announced $2 billion acquisition. Meanwhile, SM Energy Co (F:MARY) shares rose 2% following news that it agreed to divest the South Texas Eagle Ford assets to BKV in a deal expecte",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-shares-drop-launching-475-142829061.html?.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-07T15:29Z finance.yahoo.com: Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company -- AI chips made data center cooling hot. Now Samsung may pay $15 billion for Modexus.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-07T17:03Z finance.yahoo.com: Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger -- Tesla stock tanked more than 11% on the news, while SpaceX inched up about 1%, according to MarketSurge.",
+   "url": "https://finance.yahoo.com/m/0bb3bc3d-2203-3f1f-bdad-6b63484bcd0f/tesla%2C-spacex-call-off.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-07T12:00Z finance.yahoo.com: Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific -- Proposed acquisition would fill a gap in Merit\u2019s peripheral embolization portfolio, adding detachable and pushable coil technologiesProposed acquisition would create a comprehensive peripheral embolization portfolio and leverage Merit's established global sales organizationProposed acquisition is subject to regulatory approvalsMerit man",
+   "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-announces-definitive-agreement-120000772.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-07T10:08Z www.tikr.com: CrowdStrike Is Up 16.5% Since Its $43.9 Billion Zscaler Bet. Is the Rally Getting Ahead of Itself? -- Key TakeawaysCrowdStrike stock is up about 16. 5% since its last close before agreeing to buy Zscaler in an all-stock deal valued at roughly $43.",
+   "url": "https://www.tikr.com/blog/crowdstrike-is-up-16-5-since-its-43-9-billion-zscaler-bet-is-the-rally-getting-ahead-of-itself?ref=yahoofinance&tlnk=yf-261207-r9p33rv3&.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-07T15:58Z finance.yahoo.com: Verizon strikes $8 billion in deals for Fidium fiber and Array spectrum -- Investing.com -- Verizon Communications Inc (NYSE:VZ) unveiled $8 billion in combined acquisitions on Monday, agreeing to buy fiber broadband provider Fidium Holdings for approximately $6.5 billion and purchase mid-band spectrum licenses from Array Digital Infrastructure Inc (NYSE:AD) for $1.5 billion. Shares of Verizon rose 1.1% following the dual announcements, while Array Digital In",
+   "url": "https://finance.yahoo.com/technology/articles/verizon-strikes-8-billion-deals-155806073.html?.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-07T14:00Z finance.yahoo.com: Array announces sale of C-band spectrum to Verizon for $1.5 billion -- Array Digital Infrastructure, Inc. (NYSE: AD) has entered into an agreement with Verizon Communications Inc. (NYSE: VZ) to sell all its C-band spectrum licenses for total consideration of $1.5 billion.",
+   "url": "https://finance.yahoo.com/technology/articles/array-announces-sale-c-band-140000484.html?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-07T16:04Z finance.yahoo.com: Okta Q3 Earnings Call Details Spending Plans After Record Deals -- OKTA plans to boost sales and research spending after two record enterprise deals in Q3, while newer products gain traction and AI agent security demand builds.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/okta-q3-earnings-call-details-160400012.html?.tsrc=rss"
+  },
+  "s38": {
+   "text": "2026-12-07T07:59Z stocktwits.com: BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week \u2014 Morningstar Sees 52% Downside But Retail Says \u2018Buy\u2019 The Dip -- Bloom Energy stock jumped more than 32% for the week ending Dec. 4, racing ahead of technology names.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss"
+  },
+  "s39": {
+   "text": "2026-12-07T15:51Z finance.yahoo.com: Vera Therapeutics Shares Likely to Remain Range-Bound, BofA Says -- Vera Therapeutics (VERA) shares are likely to remain range-bound as a more measured launch of Trutak",
+   "url": "https://finance.yahoo.com/healthcare/articles/vera-therapeutics-shares-likely-remain-155102945.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-07T06:55Z finance.yahoo.com: Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline -- Investing.com -- Brighthouse Financial said on Monday it terminated its agreement to be acquired by Aquarian Capital after the buyer failed to deliver binding financing commitments by a Dec. 6 deadline, and said it will keep exploring a sale of the annuity and life insurer.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-4-1-bln-065500349.html?.tsrc=rss"
+  },
+  "s41": {
+   "text": "2026-12-07T12:40Z www.trefis.com: Owning Viking Stock Means Owning Its Trial Risk -- If you're weighing Viking Therapeutics at about $34 a share, start with what you would actually own. The stock trades on Viking's own obesity drug and on the mood around biotech stocks, and much less on the two big weight-loss sellers, Eli Lilly and Novo Nordisk. Over the past three years, Lilly's daily moves lined up with only about 3% of Viking's daily swings. So whether Viking is worth buying c",
+   "url": "https://www.trefis.com/stock/vktx/articles/631892/owning-viking-stock-means-owning-its-trial-risk/2026-12-07?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-07T06:45Z finance.yahoo.com: Brighthouse Ends Talks on $4.1 Billion\u00a0Sale to Aquarian -- Life insurer Brighthouse Financial Inc. said it's ending talks to sell itself to Aquarian Holdings, walking away from a $4.1 billion deal that was first unveiled more than a year ago.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-talks-4-1-064503944.html?.tsrc=rss"
+  },
+  "s52": {
+   "text": "2026-12-07T15:58Z finance.yahoo.com: Eli Lilly Rises on Drug Trial; Modexus Solutions, Samsung Deal News | Stock Movers -- On this episode of Stock Movers: - Eli Lilly (LLY) is higher after the big pharma firm reported that retatrutide, its experimental next generation obesity shot, met the primary and all key secondary endpoints in TRIUMPH-5, a head-to-head Phase 3 trial versus Zepbound (tirzepatide) in adults with obesity. - Brighthouse Financial (BHF) is falling on news the firm terminated it",
+   "url": "https://finance.yahoo.com/video/eli-lilly-rises-drug-trial-155832498.html?.tsrc=rss"
+  },
+  "s53": {
+   "text": "2026-12-07T15:27Z finance.yahoo.com: Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally -- Mizuho hikes it price target for 10 cybersecurity stocks, citing recent developments regarding postquantum cryptography.",
+   "url": "https://finance.yahoo.com/m/bfef1c5a-9de7-3709-9d50-ccacf75f73f5/cloudflare-and-more.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-07T16:33Z www.fool.com: Why Modexus Solutions Stock Is Soaring Today -- Samsung's potential $15 billion deal suggests at least one tech giant still sees long-term value in beaten-down AI infrastructure stocks.",
+   "url": "https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring-today/?.tsrc=rss"
+  },
+  "x:AD": {
+   "text": "AD: the market carried -0.3% (beta 0.30); 10-year yield carried +0.0% (-8.31% per point, t -3.2); its industry (Communications, group 481, 11 stocks) moved +1.1%; left over after the market and its drivers +9.6%"
+  },
+  "x:BHF": {
+   "text": "BHF: the market carried -0.3% (beta 0.38); its industry (Life Insurance, 11 stocks) moved -0.9%; left over after the market and its drivers -19.8%"
+  },
+  "x:BKV": {
+   "text": "BKV: the market carried -0.3% (beta 0.40); 10-year yield carried -0.1% (+15.69% per point, t 4.5); its industry (Crude Petroleum & Natural Gas, 46 stocks) moved +0.4%; left over after the market and its drivers -29.6%"
+  },
+  "x:MMSI": {
+   "text": "MMSI: the market carried -0.4% (beta 0.45); its industry (Surgical & Medical Instruments & Apparatus, 43 stocks) moved -0.5%; left over after the market and its drivers +8.2%"
+  },
+  "x:MOD": {
+   "text": "MOD: the market carried -2.6% (beta 3.05); its industry (Machinery and computer equipment, group 358, 9 stocks) moved -1.6%; left over after the market and its drivers +38.6%"
+  },
+  "x:SITM": {
+   "text": "SITM: the market carried -3.0% (beta 3.60); 10-year yield carried -0.1% (+19.51% per point, t 3.1); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.1%; left over after the market and its drivers -66.3%"
+  },
+  "x:TSLA": {
+   "text": "TSLA: the market carried -1.7% (beta 1.98); its industry (Transportation equipment, group 371, 34 stocks) moved -1.6%; left over after the market and its drivers -9.3%"
+  },
+  "x:VRT": {
+   "text": "VRT: the market carried -2.5% (beta 2.93); 10-year yield carried -0.1% (+16.63% per point, t 3.4); its industry (Electronic equipment, group 367, 80 stocks) moved -4.1%; left over after the market and its drivers -6.7%"
+  }
+ },
+ "note": {
+  "backdrop": "Midday on Monday Dec 7. The fall has widened since this morning: the S&P 500 -0.8% (it was -0.3% before the open), the Nasdaq 100 -1.5% (-1.0%), the Russell 2000 -1.1% (-0.2%), the VIX +8.2% (+4.2%) (k). The engine still flags neither a market-wide move nor rising fear, though a page read a few minutes after the check showed the indexes a little lower again. It is still led by one group: the median chip stock is -4.1% (g:3674), and the makers of circuit boards, communications gear and electrical equipment are -3% to -4% (g:3672, g:3663, g:3690). Oil is -1.2%; the 10-year yield, the dollar and gold are flat; bitcoin is +4.2% against its last daily close. 9 stocks are outside their 9-in-10 range and 68 outside their 2-in-3, against 6 and 9 before the open; the engine puts 34 of the 68 down to their own news, 28 to their own move with no news found and 6 to their industry. The four stocks left unexplained this morning (Magnolia, Evolv, Safety Insurance, RCI) were stray prints: all are within 0.6% of Friday's close now. The Fed decides on Wednesday; the press says a quarter-point rise is overwhelmingly priced.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3672",
+   "g:3663",
+   "g:3690",
+   "d:oil",
+   "d:bitcoin",
+   "d:gold",
+   "https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvidia-extend-losses-ahead-of-fed-decision"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-07T1735Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-07T14:44:23Z",
+    "quote": "Markets are overwhelmingly pricing in a 25-basis-point rate increase",
+    "says": "Invezz on finwire (Dec 7): US stocks opened lower, led by technology; Tesla fell after its talks with SpaceX ended; Nvidia extended its losses after disclosing weaknesses in its financial controls and the delay of its quarterly report; AMD, Broadcom and Micron fell while Alphabet and Meta rose; CoreWeave filed a shelf registration; markets price a quarter-point Fed rise on Wednesday to 4.00%-4.25%",
+    "tier": "reported",
+    "url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvidia-extend-losses-ahead-of-fed-decision"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "In proportion (my arithmetic, inferred): 30% of BKV's market value of about $1.95 billion is about $585 million, more than the $475 million it is raising, so this is more than the discount for new shares. BKV is buying something as large as itself: it already has $2.0 billion of long-term debt (n:BKV) and plans $1.0 to $1.3 billion more (s1), and at today's price the $475 million buys about a third more shares than exist. The seller is up 8.7%, about $615 million of its $7.07 billion value: the market has moved about as much value to SM Energy as it has taken from BKV, which is how a price reads when it thinks the buyer paid too much. Other gas producers are flat (its partners -0.9% to +1.2%, p:BKV~EQT), so it is BKV's own. The offering's price is not on record yet.",
+    "cause": "First-hand for the facts (case 2967a022; f:BKV:1, f:BKV:2): BKV agreed to buy SM Energy's Eagle Ford assets for $2 billion and the same morning launched a sale of $475 million of new shares. The fall has grown from -7.4% before the open to -30.0%, far outside its 9-in-10 range (m:BKV). The press only says the stock fell after the offering was launched (s1). Why it is this large is my inference.",
+    "evidence": [
+     "f:BKV:1",
+     "f:BKV:2",
+     "s1",
+     "m:BKV",
+     "x:BKV",
+     "n:BKV",
+     "p:BKV~EQT"
+    ],
+    "kind": "verified",
+    "t": "BKV"
+   },
+   {
+    "beneath": "In proportion (inferred): 11% of about $1,454 billion (n:TSLA) is about $160 billion. The engine puts 1.7 points of the fall down to the market (x:TSLA), leaving 9.3 of its own. The press said Tesla had risen nearly 14% since the talks became public, so most of that rise is now gone: the price has taken the deal out.",
+    "cause": "First-hand (case 0a98d9bd; Tesla's 8-K, f:TSLA:1): the talks on a combination with SpaceX ended without agreement, valuation among the open terms. -11.0% at midday (it was -8.9% before the open), outside its 9-in-10 range (m:TSLA).",
+    "evidence": [
+     "f:TSLA:1",
+     "m:TSLA",
+     "x:TSLA",
+     "n:TSLA",
+     "s14"
+    ],
+    "kind": "verified",
+    "t": "TSLA"
+   },
+   {
+    "beneath": "In proportion (my arithmetic): the stock is now about half of the $70 a share it had been offered (s4, s5). Other life insurers fell with it, less: Lincoln -4.4% (outside its 2-in-3 range), Corebridge -2.7%, Equitable -2.6%, Jackson -2.4%. Untested read-through: a buyer of a life insurer failing to raise its money makes other hoped-for sales in the industry look less likely.",
+    "cause": "First-hand (case cc4d5284; Brighthouse's release, f:BHF:1): it terminated the merger agreement with an affiliate of Aquarian after the buyer could not deliver binding commitments for a fully funded deal. -20.1% at midday (it was -16.6% before the open), outside its 9-in-10 range (m:BHF).",
+    "evidence": [
+     "f:BHF:1",
+     "m:BHF",
+     "x:BHF",
+     "s4",
+     "s5",
+     "m:LNC"
+    ],
+    "kind": "verified",
+    "t": "BHF"
+   },
+   {
+    "beneath": "In proportion (inferred): the jump has shrunk at each check: +63.8% on Friday evening, +48.0% before the open, +36.0% now (h:MOD). At +36% its market value is about $10.5 billion against a reported $15 billion that includes its debt. Two things pull on it: Samsung's own words that nothing is decided, and the fall of everything else that sells to data centres (theme 1). The market prices a deal as possible, less so than this morning.",
+    "cause": "Press only (case 65792270): the press repeats Bloomberg's Friday report that Samsung Electronics is in advanced talks to buy Modexus for about $15 billion in cash, debt included (s8, s10). New today, still from the press: Samsung answered a Korea Exchange inquiry by saying nothing has been decided and that it will say more once details are set or by January 6, 2027 (s8). No filing from Modexus. +36.0% at midday, outside its 9-in-10 range (m:MOD).",
+    "evidence": [
+     "m:MOD",
+     "h:MOD",
+     "n:MOD",
+     "s8",
+     "s10",
+     "x:MOD"
+    ],
+    "kind": "reported",
+    "t": "MOD"
+   },
+   {
+    "beneath": "My arithmetic: three new shares at 30.5% of the old price are worth 91.5% of it, so the real move is about -8.5%, about twice the median chip stock (-4.1%, g:3674) and in line with a stock that moves 3.6 times the market (x:SITM). Its range in the scan is wrong until the next scan reads split-adjusted prices.",
+    "cause": "Not a collapse: a three-for-one share split (SiTime's 8-K, f:SITM:1). The engine's -69.5% compares today's split price with Friday's unsplit close (m:SITM).",
+    "evidence": [
+     "f:SITM:1",
+     "m:SITM",
+     "x:SITM",
+     "g:3674"
+    ],
+    "kind": "verified",
+    "t": "SITM"
+   },
+   {
+    "beneath": "In proportion (the detective's card): $750 million is 15% of Merit's market value of $5.0 billion and 47% of a year of its revenue; it holds $503.6 million of cash (n:MMSI), so part will be borrowed. The release says the coils serve a market of more than $800 million a year that Merit did not sell into. The seller is selling because of its own larger deal, which is when a buyer tends to get a fair price; the stock's rise says the market agrees. Medical-device peers are flat (x:MMSI).",
+    "cause": "First-hand (case 5e549dd4; Merit Medical's release on its 8-K, f:MMSI:1): Merit agreed to buy Boston Scientific's peripheral embolization coils for $750 million in cash, closing expected in early 2027 together with Boston Scientific's purchase of Penumbra. +7.8%, outside its 9-in-10 range (m:MMSI).",
+    "evidence": [
+     "f:MMSI:1",
+     "m:MMSI",
+     "n:MMSI",
+     "x:MMSI",
+     "s17"
+    ],
+    "kind": "verified",
+    "t": "MMSI"
+   },
+   {
+    "beneath": "In proportion (the detective's card): $1.5 billion is 54% of Array's market value of $2.76 billion. The stock had already risen 7.0%, 1.6% and 4.9% in the three sessions before (h:AD). Its parent, Telephone and Data Systems, which owns about 82% of it, is +2.5%; for Verizon the sum is 1% of its value (+0.9%).",
+    "cause": "First-hand (case 6046211b; Array's release on its 8-K, f:AD:1): Array agreed to sell all its C-band spectrum licences to Verizon for $1.5 billion in cash, subject to regulators. +9.4%, outside its 2-in-3 range (m:AD).",
+    "evidence": [
+     "f:AD:1",
+     "m:AD",
+     "h:AD",
+     "x:AD",
+     "s25",
+     "s27"
+    ],
+    "kind": "verified",
+    "t": "AD"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion: these stocks move two to three times the market (Vertiv's beta is 2.9, x:VRT), so a market down 0.8% carries two to three points of their fall; the rest is the group's own. The telling detail is Modexus: a cooling maker reported to be bought at about twice its value (below), on a day its closest partners fell 4% to 9% (p:MOD~FIX, p:MOD~JCI). The market reads that report as one company's luck, not as a floor under the group. This is the fifth session of the same unwinding, each on a different story; what is on record is still only Nvidia's own late-filing notice. Read-through, untested: if the fear is about spending on AI equipment, the next evidence is Broadcom's report later this week (what it says about orders), not anything in today's prices.",
+    "cause": "Reported (Invezz on finwire, read): Nvidia extended its losses after disclosing weaknesses in its financial controls and the delay of its quarterly report, and chip stocks fell with it, while Alphabet and Meta rose. No new record today: Nvidia's filings list, refreshed at about 18:00Z, holds no quarterly report for the October quarter yet. Since Friday's close, at the check: Nvidia -6.0%, Sandisk -11.8%, Micron -7.3%, Western Digital -6.3%, Intel -6.3%, Super Micro -5.6%, Lumentum -5.5%, Dell -5.4%, Teradyne -5.3%, AMD -5.0%, Oracle -4.7%, Qualcomm -4.5%, Marvell -4.0%, CoreWeave -3.7%, Broadcom -2.1%. New since the morning is the power and cooling side of data centres: Vertiv -9.3% (it was -4.5% before the open), Bloom Energy -9.1%, GE Vernova -7.7%, Johnson Controls -5.1%, Quanta -4.6%, Comfort Systems -4.2%, Trane -4.0%, Eaton -3.5%.",
+    "evidence": [
+     "k",
+     "g:3674",
+     "m:VRT",
+     "x:VRT",
+     "m:JCI",
+     "s38",
+     "p:MOD~FIX",
+     "p:MOD~JCI",
+     "https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvidia-extend-losses-ahead-of-fed-decision"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred. The split inside technology is the same as this morning and wider: the sellers of AI equipment fall while its largest buyers rise (Meta +4.4%, Alphabet +1.1%, Amazon +0.6%, Microsoft +0.4%). That is a fear about how much will be spent on AI equipment, and it now runs down the supply chain to memory (the worst of the chips) and to the companies that power and cool data centres. Those had last week's best run (Bloom Energy rose 32% in the week, s38), so they had the most to give back. I found no cause for Meta's rise in what I read.",
+    "members": [
+     "NVDA",
+     "SNDK",
+     "MU",
+     "WDC",
+     "INTC",
+     "SMCI",
+     "LITE",
+     "DELL",
+     "TER",
+     "AMD",
+     "ORCL",
+     "QCOM",
+     "MRVL",
+     "CRWV",
+     "AVGO",
+     "VRT",
+     "BE",
+     "GEV",
+     "JCI",
+     "PWR",
+     "FIX",
+     "TT",
+     "ETN"
+    ],
+    "name": "AI hardware: the fall deepens and reaches the power and cooling makers",
+    "watch": "Nvidia's quarterly report on EDGAR (the extension runs to Wednesday December 9); Broadcom's report later this week; whether the buyers of AI equipment keep rising while its sellers fall."
+   },
+   {
+    "beneath": "The morning's encryption theme has faded on all three sides: the quantum stocks that were up 2% to 4% before the open are flat (IonQ +0.4%, Rigetti +0.1%, D-Wave +2.2%), bitcoin is up, not down, and the security stocks that gained most are falling. So today is not a new worry about encryption; it is last week's trade being closed. The crypto miners that host AI computers still fall with the hardware group (Marathon -7.3%, IREN -7.3%, TeraWulf -6.4%), while Coinbase is +6.7%, for which I found no cause.",
+    "cause": "Inferred: no company news explains it. Zscaler -8.1%, Okta -7.8%, CrowdStrike -7.6% and Rubrik -9.5% are all outside their 2-in-3 ranges (c1), with Cloudflare -4.8%, Fortinet -4.5% and Palo Alto -3.3% behind them. The only stories today are favourable: Mizuho raised its price targets on ten security stocks, citing the move to new encryption, in a piece that calls last week's rise a stunning rally (s53); Okta's coverage is of record deals and a raised margin outlook (s32). CrowdStrike had risen 16.5% since November 20 (s22).",
+    "evidence": [
+     "c1",
+     "m:ZS",
+     "m:OKTA",
+     "m:CRWD",
+     "m:RBRK",
+     "s53",
+     "s32",
+     "s22",
+     "d:bitcoin"
+    ],
+    "kind": "inferred",
+    "mechanism": "Inferred. These were last week's winners from the encryption worry, and they are being sold with the rest of expensive technology on a down day: a rally built on a story is given back first when money leaves. Zscaler's fall is partly arithmetic: under the agreed all-share deal each Zscaler share becomes 1.135 CrowdStrike shares (s22), so Zscaler follows CrowdStrike's price nearly one for one.",
+    "members": [
+     "ZS",
+     "OKTA",
+     "CRWD",
+     "RBRK",
+     "NET",
+     "FTNT",
+     "PANW"
+    ],
+    "name": "Security software gives back part of last week's rally",
+    "watch": "Whether the security stocks steady once the hardware selling stops; CrowdStrike and Zscaler should keep moving together until their deal closes."
+   },
+   {
+    "beneath": "The engine ties Viking to Vera Therapeutics (-8.9%) only because they moved together over the year (c2); Vera is a kidney-drug company with its own story today, an analyst's view that its shares will stay range-bound on a measured launch (s39, an opinion). Small drug developers were weak broadly (Verastem -11.2%, Omeros -6.6%), so part of this is the day. Read-through, untested: other developers of obesity drugs with no approved product would face the same higher bar.",
+    "cause": "Reported (Bloomberg's Stock Movers on Yahoo, s52): Eli Lilly said its next obesity shot, retatrutide, met its main and key secondary goals in a head-to-head trial against its own Zepbound; on the programme's telling, patients on the top dose lost about a quarter of their weight over 18 months against about 20% on Zepbound, with more side effects, and Lilly plans to seek US approval in the first quarter of 2027. Inferred: Viking Therapeutics -7.4% (outside its 2-in-3 range) and Structure Therapeutics -5.5% fell on it; no story I read says so, and Lilly itself is -0.2%.",
+    "evidence": [
+     "s52",
+     "s41",
+     "m:VKTX",
+     "c2",
+     "s39"
+    ],
+    "kind": "inferred",
+    "mechanism": "Inferred. Viking's value rests on one obesity drug still in trials (s41). When the market leader shows a stronger drug of its own, the bar a smaller rival must clear to matter goes up.",
+    "members": [
+     "VKTX",
+     "GPCR"
+    ],
+    "name": "A stronger Lilly obesity drug, and smaller developers fall",
+    "watch": "Lilly's own release and the trial's full data; whether Viking's fall holds to the close."
+   }
+  ],
+  "threads": [
+   "Nvidia: the quarterly report within the extension (by Wednesday December 9); not in its filings list as of about 18:00Z today. The inquiry reported this morning is press only.",
+   "The Fed decides on Wednesday December 9 at 2 pm in Washington; the press reports a quarter-point rise as overwhelmingly priced.",
+   "BKV: the price of its share sale, and whether the fall holds once the new shares are placed.",
+   "Modexus: an announcement by Samsung or the company; Samsung told the Korea Exchange it will say more by January 6, 2027 (press only).",
+   "Brighthouse: a new buyer or none; whether other life insurers keep falling with it.",
+   "Tesla and SpaceX: whether talks resume (the filing is silent).",
+   "Security software after last week's rally; CrowdStrike and Zscaler move together until their deal closes.",
+   "Perimeter, Dillard's and IDT: a reason, or none. Shops fell as a group with no cause found.",
+   "SiTime: its scan range is wrong until the split-adjusted prices are read at the next close.",
+   "Reports this week: Toll Brothers, AutoZone and Core & Main early; Broadcom, Adobe and Lululemon later. Exelixis's FDA date fix still waits for the person's OK; Vanda's date is December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "PRM",
+    "tried": "-8.8%, outside its 9-in-10 range. No filing since the close; the only story in its feed is a weekend valuation piece (s15); a web search found nothing dated today. Its industry is -2.7% and the market carried about a point (x:PRM), which leaves most of it without a cause."
+   },
+   {
+    "t": "DDS",
+    "tried": "-9.3%, outside its 9-in-10 range. No filing and no story in its feed; a web search found nothing dated today. Its partners fell too (Kohl's -6.1%, Academy -4.5%, Boot Barn -4.2%, Gap -4.0%, Macy's -2.8%) and Five Below is -6.2%, so shops as a group are weak today, but I found no page that says why."
+   },
+   {
+    "t": "IDT",
+    "tried": "+7.5%, outside its 9-in-10 range. No filing since the close; one weekend article in its feed (s16); a web search found nothing dated today. Its partners are flat."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-07T17:46:45Z",
+ "sourced": {
+  "A stronger Lilly obesity drug, and smaller developers fall": "press only",
+  "AD": "the company's own filing or release",
+  "AI hardware: the fall deepens and reaches the power and cooling makers": "press only",
+  "BHF": "the company's own filing or release",
+  "BKV": "the company's own filing or release",
+  "MMSI": "the company's own filing or release",
+  "MOD": "press only",
+  "SITM": "the company's own filing or release",
+  "Security software gives back part of last week's rally": "press only",
+  "TSLA": "the company's own filing or release"
+ }
+}

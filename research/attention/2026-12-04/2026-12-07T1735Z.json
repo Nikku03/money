@@ -1,0 +1,855 @@
+{
+ "check": "2026-12-07T1735Z",
+ "asof": "2026-12-04",
+ "built_at": "2026-12-07T17:52:28Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 71,
+ "focus": [
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": -0.3003929961957341,
+   "z": -11.632440203920861,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7868614173231478,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.986,
+    "news": 1.0,
+    "reach": 0.897,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "filed share-sale filing (424B2) at 2026-12-07T12:32Z",
+    "3 stories name it",
+    "27 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.36490363539157367,
+   "bars": 27,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-07T12:07:25Z",
+     "title": "BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+     "key": [
+      "By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV\u2019s capacity to fund power growth and support growing demand for reliable energy.",
+      "The Company\u2019s previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million.",
+      "Combined with BKV\u2019s existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d.",
+      "The transaction is expected to more than double BKV\u2019s Upstream/Midstream Adjusted EBITDAX on an LQA basis, providing additional capacity to fund growth in its power business and advance its closed-loop strategy. \u00b7 Adds Production and Development Inventory.",
+      "The assets include approximately 278 MMcfe/d of net production, with a product mix of approximately 37% oil, 32% NGLs and 31% natural gas, as well as 560 Bcfe of proved developed producing reserves and approximately 500 gross development locations.",
+      "The transaction is expected to bring BKV\u2019s pro forma 2027E net production to approximately 1.3 Bcfe/d with an expected maintenance capital profile of roughly $475-500 million in 2027E. \u00b7 Creates an Opportunity to Apply BKV\u2019s Operating Playbook."
+     ],
+     "text": "EX-99.1 7 tm2630122d2_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT TO ACQUIRE EAGLE FORD SHALE UPSTREAM ASSETS Transaction expected to establish a scaled position in a third upstream basin and bring 2027E pro forma net production to approximately 1.3 Bcfe/d Expected to significantly increase cash flow generation, providing additional funding for power growth Adds approximately 95,000 net acres and approximately 500 gross development locations, providing more than 20 years of liquids-weighted inventory at a one-rig pace DENVER, CO - December 7, 2026 - BKV Corporation (\"BKV\" or \"the Company\") (NYSE: BKV) today announced that a wholly owned subsidiary has signed a definitive purchase and sale agreement to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments (the \"Transaction\"). The Transaction is expected to close in the first quarter of 2027, subject to customary closing conditions. The Transaction represents a significant expansion of BKV\u2019s upstream business, establishing the Company\u2019s presence at scale in a third basin and strengthening the foundation of its closed-loop energy platform. By adding a substantial new source of production and cash flow, the acquisition is expected to enhance BKV\u2019s capacity to fund power growth and support growing demand for reliable energy. BKV continues to advance its commercial discussions toward a long-term power purchase agreement. The Company\u2019s previously announced cost reimbursement agreement has been expanded and extended through December 21, 2026, with a termination cap of $260 million and a purchase cap of $462 million. The assets include approximately 278 MMcfe/d of net production and approximately 500 gross development locations, representing more than 20 years of development inventory at a one-rig pace. Combined with BKV\u2019s existing operations in the Barnett and the Marcellus, the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d. The assets generated approximately $555 million of Adjusted EBITDAX on an annualized last quarter basis, which brings combined annualized last quarter Adjusted EBITDAX to roughly ~$1.1 billion. \u201cThis acquisition is a significant step in scaling our closed-loop strategy,\u201d said Chris Kalnin, Chief Executive Officer of BKV. \u201cWe\u2019ve been disciplined in looking for the right opportunity to enter a third upstream basin at scale, and our technical evaluation led us to the Eagle Ford. These assets expand our Texas footprint, roughly double our liquids production and provide exposure to premium Gulf Coast markets, LNG demand and potential power customers. The acquisition gives us a strong position in the basin and is expected to increase cash flow, providing additional capacity to fund growth in our power business. At the same time, we continue to make meaningful progress in our commercial discussions and remain focused on executing a long-term power purchase agreement on our previously stated timelines.\u201d Transaction Highlights \u00b7 Establishes a Scaled Position in the Eagle Ford. The acquisition adds approximately 95,000 net acres primarily in Webb, Dimmit and Maverick Counties, providing BKV with a meaningful position in a third upstream basin. The assets provide additional exposure to Gulf Coast markets and complement BKV\u2019s existing and developing CCUS opportunities in the region. \u00b7 Increases Cash Flow Generation to Fund Power Growth. The transaction is expected to more than double BKV\u2019s Upstream/Midstream Adjusted EBITDAX on an LQA basis, providing additional capacity to fund growth in its power business and advance its closed-loop strategy. \u00b7 Adds Production and Development Inventory. The assets include approximately 278 MMcfe/d of net production, with a product mix of approximately 37% oil, 32% NGLs and 31% natural gas, as well as 560 Bcfe of proved developed producing reserves and approximately 500 gross development locations. The transaction is expected to bring BKV\u2019s pro forma 2027E net production to approximately 1.3 Bcfe/d with an expected maintenance capital profile of roughly $475-500 million in 2027E. \u00b7 Creates an Opportunity to Apply BKV\u2019s Operating Playbook. BKV expects to bring its disciplined approach to production optimization, cost management and capital efficiency to the Eagle Ford assets, with opportunities to create additional value over time. To support the price of the Transaction, BKV has entered into a commitment letter (the \u201cCommitment Letter\u201d) among BKV, its direct subsidiary BKV Upstream/Midstream LLC (together with BKV, the \u201cBKV Parties\u201d), and Citigroup Global Markets Inc. (\u201cCiti\u201d), pursuant to which Citi has committed to provide an aggregate principal amount of up to $1.475 billion in senior unsecured loans under a senior 364-day unsecured bridge term loan facility (the \u201cBridge Facility\u201d) subject to certain conditions. In the event that certain financing arrangements cannot be obtained at all or on terms satisfactory to the BKV Parties, the BKV Parties may borrow under the Bridge Facility, subject to the satisfaction of customary conditions, including the execution and delivery of definitive documentation with respect to the Bridge Facility in accordance with the terms set forth in the Commitment Letter and the consummation of the Transaction. Advisors Citi acted as financial advisor to BKV Corporation on the transaction and sole lender in the Bridge Facility. Sidley Austin LLP and Fox Rothschild LLP acted as legal advisors to BKV Corporation. Conference Call Details BKV plans to host a conference call and webcast at 7:00 a.m. Central Time / 8:00 a.m. Eastern Time on Monday, December 7, 2026. Complete details are below. Date: Monday, December 7, 2026 Time: 7:00 a.m. CT (8:00 a.m. ET) Conference Dial-In: 877-407-0830 / 201-389-0917 (Domestic / International) Meeting ID: 13764094 Webcast Link: https://ir.bkv.com An investor presentation regard"
+    },
+    {
+     "what": "share-sale filing (424B2)",
+     "at": "2026-12-07T12:32:39Z",
+     "title": "Table of Contents",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135018/tm2630122-1_424b2.htm",
+     "key": [
+      "Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (TO PROSPECTUS DATED DECEMBER 1, 2025) BKV CORPORATION Common Stock We are offering to sell $475,000,000 of shares of our common stock, par value $0.01 per share (the \u201ccommon stock\u201d).",
+      "Our shares are listed on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cBKV.\u201d On December 4, 2026, the last reported sale price of our common stock on the NYSE was $17.81 per share.",
+      "We have granted the underwriters an option for a period of 30 days to purchase up to an additional $71,250,000 of shares of our common stock at the public offering price, less underwriting discounts and commissions.",
+      "Banpu North America Corporation (\u201cBNAC\u201d) has indicated an interest in purchasing approximately $250 million in shares of common stock being offered hereby at the public offering price per share.",
+      "Because this indication of interest is not a binding agreement or commitment to purchase, we can provide no assurances with respect to whether BNAC will purchase shares in this offering or, if it elects to purchase shares, the number of shares it ultimately will acquire.",
+      "The underwriters expect to deliver the shares of our common stock on or about December , 2026."
+     ],
+     "text": "424B2 1 tm2630122-1_424b2.htm 424B2 Table of Contents The information in this preliminary prospectus supplement is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not offers to sell the securities described herein, nor are they soliciting offers to buy such securities in any jurisdiction where the offer or sale is not permitted. Filed Pursuant to Rule 424(b)(2)\u200b Registration No. 333-290676\u200b SUBJECT TO COMPLETION, DATED DECEMBER 7, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (TO PROSPECTUS DATED DECEMBER 1, 2025) BKV CORPORATION Common Stock We are offering to sell $475,000,000 of shares of our common stock, par value $0.01 per share (the \u201ccommon stock\u201d). Our shares are listed on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cBKV.\u201d On December 4, 2026, the last reported sale price of our common stock on the NYSE was $17.81 per share. We have granted the underwriters an option for a period of 30 days to purchase up to an additional $71,250,000 of shares of our common stock at the public offering price, less underwriting discounts and commissions. Banpu North America Corporation (\u201cBNAC\u201d) has indicated an interest in purchasing approximately $250 million in shares of common stock being offered hereby at the public offering price per share. Because this indication of interest is not a binding agreement or commitment to purchase, we can provide no assurances with respect to whether BNAC will purchase shares in this offering or, if it elects to purchase shares, the number of shares it ultimately will acquire. In addition, the underwriters may elect to sell fewer shares or not to sell any shares in this offering to BNAC. However, assuming BNAC purchases the full amount of such shares represented by its indication of interest and assuming a public offering price of $17.81 per share, immediately following this offering, BNAC will beneficially own 77,914,672 shares, or approximately 58.7%, of our outstanding common stock (or approximately 57.0%, if the underwriters fully exercise their option to purchase additional shares). \u200b \u200b \u200b Per Share \u200b \u200b Total \u200b Price to the public \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b Underwriting discounts and commissions \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b Proceeds, before expenses, to us(1) \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b $ \u200b \u200b \u200b \u200b (1) The proceeds, before expenses, to us presented in this table do not give effect to any exercise by the underwriters of the option we have granted to the underwriters to purchase additional shares of our common stock from us as described below. \u200b Investing in our common stock involves risks. You should carefully review and consider the risks and uncertainties described under the heading \u201cRisk Factors\u201d contained on page S-17 herein and page 3 of the accompanying prospectus and in the documents incorporated or deemed incorporated by reference in this prospectus supplement before investing in our common stock. NEITHER THE SECURITIES AND EXCHANGE COMMISSION NOR ANY STATE SECURITIES COMMISSION HAS APPROVED OR DISAPPROVED OF THESE SECURITIES OR DETERMINED THAT THIS PROSPECTUS SUPPLEMENT OR THE ACCOMPANYING PROSPECTUS IS ACCURATE OR COMPLETE. ANY REPRESENTATION TO THE CONTRARY IS A CRIMINAL OFFENSE. The underwriters expect to deliver the shares of our common stock on or about December , 2026. Book-Running Manager Citigroup The date of this prospectus supplement is , 2026. Table of Contents\u200b\u200b TABLE OF CONTENTS PROSPECTUS SUPPLEMENT \u200b \u200b \u200b Page \u200b ABOUT THIS PROSPECTUS SUPPLEMENT AND THE ACCOMPANYING PROSPECTUS \u200b \u200b \u200b \u200b S-ii \u200b \u200b INDUSTRY AND MARKET DATA AND FORECASTS \u200b \u200b \u200b \u200b S-ii \u200b \u200b WHERE YOU CAN FIND MORE INFORMATION \u200b \u200b \u200b \u200b S-iii \u200b \u200b DOCUMENTS INCORPORATED BY REFERENCE INTO THIS PROSPECTUS \u200b \u200b \u200b \u200b S-iv \u200b \u200b FORWARD-LOOKING STATEMENTS \u200b \u200b \u200b \u200b S-v \u200b \u200b SUMMARY \u200b \u200b \u200b \u200b S-1 \u200b \u200b THE OFFERING \u200b \u200b \u200b \u200b S-4 \u200b \u200b SUMMARY HISTORICAL AND PRO FORMA FINANCIAL INFORMATION \u200b \u200b \u200b \u200b S-6 \u200b \u200b SUMMARY HISTORICAL AND PRO FORMA RESERVE, PRODUCTION AND OPERATING DATA \u200b \u200b \u200b \u200b S-14 \u200b \u200b RISK FACTORS \u200b \u200b \u200b \u200b S-17 \u200b \u200b INDICATIONS OF INTEREST \u200b \u200b \u200b \u200b S-22 \u200b \u200b USE OF PROCEEDS \u200b \u200b \u200b \u200b S-23 \u200b \u200b MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS OF OUR COMMON STOCK \u200b \u200b \u200b \u200b S-24 \u200b \u200b UNDERWRITING \u200b \u200b \u200b \u200b S-28 \u200b \u200b LEGAL MATTERS \u200b \u200b \u200b \u200b S-35 \u200b \u200b EXPERTS \u200b \u200b \u200b \u200b S-35 \u200b \u200b PROSPECTUS \u200b \u200b \u200b Page \u200b ABOUT THIS PROSPECTUS \u200b \u200b \u200b \u200b 1 \u200b \u200b WHERE YOU CAN FIND MORE INFORMATION \u200b \u200b \u200b \u200b 1 \u200b \u200b DOCUMENTS INCORPORATED BY REFERENCE INTO THIS PROSPECTUS \u200b \u200b \u200b \u200b 1 \u200b \u200b OUR COMPANY \u200b \u200b \u200b \u200b 3 \u200b \u200b OUR SUBSIDARY GUARANTORS \u200b \u200b \u200b \u200b 3 \u200b \u200b RISK FACTORS \u200b \u200b \u200b \u200b 3 \u200b \u200b FORWARD-LOOKING STATEMENTS \u200b \u200b \u200b \u200b 3 \u200b \u200b USE OF PROCEEDS \u200b \u200b \u200b \u200b 5 \u200b \u200b SELLING STOCKHOLDER \u200b \u200b \u200b \u200b 6 \u200b \u200b DESCRIPTION OF CAPITAL STOCK \u200b \u200b \u200b \u200b 8 \u200b \u200b DESCRIPTION OF RIGHTS \u200b \u200b \u200b \u200b 14 \u200b \u200b DESCRIPTION OF DEBT SECURITIES AND GUARANTEES \u200b \u200b \u200b \u200b 14 \u200b \u200b DESCRIPTION OF WARRANTS \u200b \u200b \u200b \u200b 24 \u200b \u200b DESCRIPTION OF UNITS \u200b \u200b \u200b \u200b 25 \u200b \u200b PLAN OF DISTRIBUTION \u200b \u200b \u200b \u200b 26 \u200b \u200b LEGAL MATTERS \u200b \u200b \u200b \u200b 28 \u200b \u200b EXPERTS \u200b \u200b \u200b \u200b 28 \u200b \u200b S-i Table of Contents\u200b\u200b ABOUT THIS PROSPECTUS SUPPLEMENT AND THE ACCOMPANYING PROSPECTUS This document consists of two parts. The first part is the prospectus supplement, which describes the specific terms of this offering and also supplements and updates the information contained or incorporated by reference in the accompanying prospectus. The second part is the accompanying prospectus, which provides more general information regarding our securities, some of which does not apply to this offering. Generally, when we refer to this \u201cprospectus,\u201d we are referring to both documents combined. If the information varies between this prospectus supplement and the accompanying prospectus or in any document incorporated by reference that was filed with the Securities and Exchange Commission (\u201cSEC\u201d) before the date of this prospectus supplement, you should rely on the information in this prospectus supplement. Any statement made in this prospectus, any free writing prospectus authorized by us or in a document incorporated by reference"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-shares-drop-launching-475-142829061.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T14:28:29Z",
+     "key": [
+      "Meanwhile, SM Energy Co (F:MARY) shares rose 2% following news that it agreed to divest the South Texas Eagle Ford assets to BKV in a deal expected to close in the first quarter of 2027.",
+      "Subscribe today! \u00bb The equity raise, which includes a 30-day underwriter option for an additional $71.25 million in shares, will combine with cash on hand, credit facility borrowings, and $1.0 billion to $1.3 billion in planned debt financings to fund the transaction.",
+      "Join today! \u00bb Pro forma for the acquisition, BKV anticipates 2027 net production reaching roughly 1.3 billion cubic feet equivalent per day, supported by an estimated maintenance capital profile of $475 million to $500 million.",
+      "The assets generated approximately $555 million in annualized last-quarter Adjusted EBITDAX, a contribution projected to roughly double BKV's combined upstream and midstream metric to $1.1 billion.",
+      "Management noted that expanded cash flow generation and increased exposure to Gulf Coast markets will directly bolster its broader power growth and carbon capture initiatives. \"This acquisition is a significant step in scaling our closed-loop strategy,\" Chief Executive Officer Chris Kalnin said, adding that the added liquidity strengthens BKV's capacity to fund its power business.",
+      "Original Article BKV shares drop after launching $475 million stock offering for SM Energy deal Tesla tumbles as Musk's SpaceX merger plan falls apart Shopify rises 5% as Meta's Muse expansion fuels"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 14m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 14m S&P 500 7,207.25 -89.82 -1.23% Dow 30 50,374.28 -386.51 -0.76% Nasdaq 23,756.61 -430.17 -1.78% Russell 2000 2,733.55 -39.35 -1.42% 10-Yr Bond 5.01 -0.01 -0.16% VIX 24.02 +2.35 +10.84% Gold 3,772.70 -10.60 -0.28% Bitcoin USD 47,488.36 +1,064.20 +2.29% Crude Oil Jan 27 82.08 -1.07 -1.29% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT BKV shares drop after launching $475 million stock offering for SM Energy deal Luke Juricic Mon, December 7, 2026 at 6:28 AM PST 3 min read BKV -28.63% SM +8.14% Investing.com -- BKV Corp (NYSE:BKV) shares fell 6.8% in premarket trading Monday after the energy producer launched a $475 million underwritten public offering of common stock to help finance a newly announced $2 billion acquisition. Meanwhile, SM Energy Co (F:MARY) shares rose 2% following news that it agreed to divest the South Texas Eagle Ford assets to BKV in a deal expected to close in the first quarter of 2027. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The equity raise, which includes a 30-day underwriter option for an additional $71.25 million in shares, will combine with cash on hand, credit facility borrowings, and $1.0 billion to $1.3 billion in planned debt financings to fund the transaction. While Citigroup is serving as book-running manager and providing up to $1.475 billion in committed bridge financing, the stock offering is not contingent upon the deal's completion and proceeds would shift to general corporate purposes if the purchase falls through. Strategically, the transaction establishes a scaled presence for BKV in a third upstream basin alongside its existing Barnett and Marcellus operations, adding roughly 95,000 net acres primarily across Webb and Dimmit Counties. The acquired properties bring approximately 278 million cubic feet equivalent per day of liquids-weighted production and 500 gross development locations, providing more than 20 years of drilling inventory at a one-rig pace. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Pro forma for the acquisition, BKV anticipates 2027 net production reaching roughly 1.3 billion cubic feet equivalent per day, supported by an estimated maintenance capital profile of $475 million to $500 million. The assets generated approximately $555 million in annualized last-quarter Adjusted EBITDAX, a contribution projected to roughly double BKV's combined upstream and midstream metric to $1.1 billion. Management noted that expanded cash flow generation and increased exposure to Gulf Coast markets will directly bolster its broader power growth and carbon capture initiatives. \"This acquisition is a significant step in scaling our closed-loop strategy,\" Chief Executive Officer Chris Kalnin said, adding that the added liquidity strengthens BKV's capacity to fund its power business. Alongside the upstream expansion, BKV continues to advance commercial negotiations toward a long-term power purchase agreement on its previously stated timeline. To support those discussions, the company extended and expanded its existing cost reimbursement agreement through December 21, 2026, raising the termination cap to $260 million and the purchase cap to $462 million. Original Article BKV shares drop after launching $475 million stock offering for SM Energy deal Tesla tumbles as Musk's SpaceX merger plan falls apart Shopify rises 5% as Meta's Muse expansion fuels"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-corporation-announces-launch-public-120500144.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:05:00Z",
+     "key": [
+      "BKV Corporation Announces Launch of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 4:05 AM PST 5 min read BKV -28.85% SM +7.99% DENVER, December 07, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that it has launched an underwritten public offering of $475,000,000 in shares of its common stock (the \"Offering\").",
+      "BKV expects to grant the underwriters a 30-day option to purchase up to an additional $71,250,000 in shares of its common stock at the public offering price on the same terms and conditions.",
+      "About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders.",
+      "BKV's core business is to produce natural gas from its owned and operated upstream assets.",
+      "BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration.",
+      "BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 14m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 14m S&P 500 7,207.25 -89.82 -1.23% Dow 30 50,374.28 -386.51 -0.76% Nasdaq 23,756.61 -430.17 -1.78% Russell 2000 2,733.55 -39.35 -1.42% 10-Yr Bond 5.01 -0.01 -0.16% VIX 24.02 +2.35 +10.84% Gold 3,772.70 -10.60 -0.28% Bitcoin USD 47,488.36 +1,064.20 +2.29% Crude Oil Jan 27 82.08 -1.07 -1.29% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. BKV Corporation Announces Launch of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 4:05 AM PST 5 min read BKV -28.85% SM +7.99% DENVER, December 07, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that it has launched an underwritten public offering of $475,000,000 in shares of its common stock (the \"Offering\"). BKV expects to grant the underwriters a 30-day option to purchase up to an additional $71,250,000 in shares of its common stock at the public offering price on the same terms and conditions. BKV intends to use the net proceeds from the Offering, together with cash on hand, borrowings under our credit agreement and, opportunistically to the extent market conditions warrant, other capital markets offerings or other debt financings, as appropriate, of approximately $1.0 to $1.3 billion aggregate principal amount, to fund the purchase price of BKV's previously announced acquisition of certain assets from SM Energy Company (\"SM Energy Eagle Ford Acquisition\"), and to pay fees and expenses related to this offering. The completion of this offering is not contingent on the consummation of the SM Energy Eagle Ford Acquisition, and the SM Energy Eagle Ford Acquisition is not contingent on the completion of this offering. In the event the SM Energy Eagle Ford Acquisition is not consummated, we intend to use the net proceeds from this offering for general corporate purposes. Citigroup is acting as book-running manager for the offering. A shelf registration statement (including a prospectus) relating to the offering has been filed with the Securities and Exchange Commission (the \"SEC\") and has become effective. When available, copies of the preliminary prospectus supplement, prospectus supplement and accompanying base prospectus relating to the Offering may be obtained free of charge on the SEC's website at www.sec.gov or by sending a request to Citigroup, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 (Tel: 800-831-9146). This press release shall not constitute an offer to sell or the solicitation of an offer to buy, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction. The offering is being made only by means of a prospectus and related prospectus supplement meeting the requirements of Section 10 of the Securities Act of 1933, as amended. About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders. BKV's core business is to produce natural gas from its owned and operated upstream assets. BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration. BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company. BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnett Shale. "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "Facts are checked (Tesla, Brighthouse and BKV are first-hand from their own filings). One more page for the Fed expectation, then I write and record the note...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Not yet understood (to look into or list as unexplained): why BKV fell 30% (far beyond a share-sale discount; SM Energy +8.7% suggests the market thinks BKV overpaid; BKV's release also said its cost reimbursement agreement was extended to Dec 21 and a power purchase agreement is still under discussion); why security sof..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "Reading the filings behind the big movers (Tesla, Brighthouse, SiTime, BKV) with the engine's reader...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -11.632440203920861,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GPOR",
+      0.64,
+      -0.00898
+     ],
+     [
+      "AR",
+      0.64,
+      -0.00027
+     ],
+     [
+      "CRK",
+      0.62,
+      -0.0494
+     ],
+     [
+      "EQT",
+      0.6,
+      0.00867
+     ],
+     [
+      "EXE",
+      0.6,
+      -0.00643
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MOD",
+   "company": "MODEXUS SOLUTIONS, INC.",
+   "move": 0.3604741632306663,
+   "z": 8.526130328217906,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6355326797544959,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.933,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.472
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "5 stories name it",
+    "31 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ],
+   "attention": 0.10339540200275134,
+   "bars": 98,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/7395f2ac-5353-30b6-9bbb-4fbad3bdd48a/samsung-nears-%2415-billion.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring-today/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T16:13:35Z",
+     "key": [
+      "A deal isn't guaranteed, but the sell-off in AI infrastructure stocks may have created long-term opportunities for investors. 10 stocks we like better than Modexus Solutions \u203a Shares of Modexus Solutions (MOD +35.49%), formerly known as Modine Manufacturing, jumped about 37% in Monday morning trading amid reports that the company could soon have a new owner.",
+      "Modexus had a market cap of $7.6 billion at Friday's close.",
+      "In the quarter that ended Sept. 30, Modexus grew its data center sales by 95% to about $440 million.",
+      "Management expects data center sales to grow 80% to 90% in fiscal 2027, which ends in March.",
+      "Higher material and tariff costs cut the segment's gross margin to 19.7%, down from 24.4% a year ago.",
+      "That includes AAON (AAON +4.32%), which makes cooling equipment; Forgent Power Solutions (FPS -7.44%), which makes electrical distribution equipment; and Sterling Infrastructure (STRL -6.78%), which prepares sites for data center construction."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,215.60 -1.1% -81.47 DJI 50,460.72 -0.6% -300.07 NASDAQ 23,780.03 -1.7% -406.75 Bitcoin $47,258.00 +1.6% +$761.58 ANT $116.19 -7.8% -$9.82 SPCX $128.08 -3.0% -$3.93 AAPL $346.54 +0.2% +$0.67 AMZN $255.14 +0.2% +$0.62 GOOG $285.17 +1.3% +$3.64 META $652.85 +4.3% +$27.15 MSFT $451.84 +0.4% +$1.84 NVDA $130.54 -6.0% -$8.27 TSLA $366.03 -10.9% -$44.63 Free ArticleExplore Premium Services Why Modexus Solutions Stock Is Soaring Today Samsung's potential $15 billion deal suggests at least one tech giant still sees long-term value in beaten-down AI infrastructure stocks. By David Kretzmann \u2013 Dec 7, 2026 at 11:13AM EST Key Points Samsung's reported all-cash offer values the cooling maker at roughly twice its pre-report market value. Data center sales nearly doubled last quarter, though higher material and tariff costs squeezed margins. A deal isn't guaranteed, but the sell-off in AI infrastructure stocks may have created long-term opportunities for investors. 10 stocks we like better than Modexus Solutions \u203a Shares of Modexus Solutions (MOD +35.49%), formerly known as Modine Manufacturing, jumped about 37% in Monday morning trading amid reports that the company could soon have a new owner. Bloomberg reported late Friday that Samsung Electronics (SSNLF +0.00%) is in advanced talks to buy the Wisconsin-based cooling systems maker in an all-cash deal worth about $15 billion, including debt. Modexus had a market cap of $7.6 billion at Friday's close. On Monday, Samsung answered an inquiry from the Korea Exchange about reports that it may buy a U.S. data center cooling company. Samsung said nothing has been decided yet. It plans to give another update once details are set or by Jan. 6, 2027. Why Samsung might want to buy Modexus Modexus has become one of the big winners of the artificial intelligence (AI) boom. On Oct. 1, it spun off its Performance Technologies business, which made cooling parts for vehicles. That left it focused on data center cooling and commercial heating, ventilation, and air conditioning (HVAC). The company's results show why that shift makes sense. In the quarter that ended Sept. 30, Modexus grew its data center sales by 95% to about $440 million. The segment's operating profit jumped 70% to $61 million. Management expects data center sales to grow 80% to 90% in fiscal 2027, which ends in March. To keep up with demand, Modexus began making chillers at a new 682,000-square-foot factory in Texas last month. That growth has come at a cost. Higher material and tariff costs cut the segment's gross margin to 19.7%, down from 24.4% a year ago. The company also burned about $141 million in free cash flow in the quarter as it spent heavily on new capacity and inventory. Buying Modexus could give Samsung a bigger piece of the AI market beyond its chip business. As AI chips draw more power, demand for advanced cooling systems is growing. What this could mean for other AI infrastructure stocks Many companies tied to the data center boom have seen their stocks fall sharply in recent months. That includes AAON (AAON +4.32%), which makes cooling equipment; Forgent Power Solutions (FPS -7.44%), which makes electrical distribution equipment; and Sterling Infrastructure (STRL -6.78%), which prepares sites for data center construction. If Samsung is willing to pay about twice Modexus' market value for a cooling business, it's a sign that at least one tech giant still sees plenty of long-term value in AI infrastructure. If Samsung is willing to spend $15 billion on a cooling business, it would be a sign that at least one tech giant still sees plenty of long-term value in AI infrastructure. That doesn't mean investors should buy these stocks in hopes of a takeover. There's also no guarantee that Samsung and Modexus will reach a deal. But the recent sell-off may h"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Outside 9-in-10: SITM \u221269.5% (split), BKV \u221230.0% (was \u22127.4% pre-open), BHF \u221220.1%, MOD +36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreement to acquire peripheral embolization coils fr..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...30.0%; BHF \u221220.1%; TSLA \u221211.0%; the security-software cluster; this morning's stray prints (MGY, EVLV, SAFT, RICK) vanished; every stock outside its 9-in-10 range (SITM, BKV, BHF, MOD, TSLA, PRM, DDS, IDT, MMSI) explained or listed as unexplained; calls only if the reasoning says something the scan's range does not (a note with no calls is fine)...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 8.526130328217906,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NVT",
+      0.58,
+      -0.02489
+     ],
+     [
+      "CAT",
+      0.56,
+      -0.03908
+     ],
+     [
+      "BHE",
+      0.56,
+      -0.03265
+     ],
+     [
+      "STRL",
+      0.54,
+      -0.06848
+     ],
+     [
+      "FIX",
+      0.54,
+      -0.04227
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BHF",
+   "company": "Brighthouse Financial, Inc.",
+   "move": -0.2007765537302365,
+   "z": -14.826823958531453,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5668349318222655,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.984,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 1.02, 7.01 at 2026-12-07T11:05Z",
+    "3 stories name it"
+   ],
+   "attention": 0.05832782546855872,
+   "bars": 40,
+   "filings": [
+    {
+     "what": "8-K 1.02, 7.01",
+     "at": "2026-12-07T11:05:07Z",
+     "title": "PUBLIC RELATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm",
+     "key": [
+      "EX-99.1 2 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N.",
+      "Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aquarian Capital LLC (\u201cAquarian\u201d).",
+      "As of September 30, 2026, Brighthouse Financial\u2019s estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions.",
+      "Statutory combined total adjusted capital was $4.8 billion, and the company had liquid assets at the holding company of approximately $1.0 billion.",
+      "About Brighthouse Financial, Inc.",
+      "Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d \u201cbelieve\u201d and similar expressions or the negative of those expressions or verbs, identify forward-looking statements."
+     ],
+     "text": "EX-99.1 2 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces Decision to Terminate Merger Agreement with Aquarian CHARLOTTE, N.C., December 7, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that it has terminated its previously announced merger agreement with an affiliate of Aquarian Capital LLC (\u201cAquarian\u201d). The Board determined that there was not a clear path to closing the proposed acquisition because, among other factors, Aquarian was unable to deliver binding commitment letters to support a fully funded transaction beyond the outside date of December 6. \u201cAfter careful consideration, the board decided that terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities, which include various strategic initiatives,\u201d said C. Edward (\u201cChuck\u201d) Chaplin, Chairman of the Board of Brighthouse Financial. \u201cFor over a decade, we have built a strong business, underpinned by our robust distribution franchise, strong capital and liquidity positions, and disciplined financial and risk management strategies,\u201d said Eric Steigerwalt, President and Chief Executive Officer of Brighthouse Financial. \u201cEven as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" The company has continued to generate strong sales, while maintaining robust capital and liquidity positions. As of September 30, 2026, Brighthouse Financial\u2019s estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions. Statutory combined total adjusted capital was $4.8 billion, and the company had liquid assets at the holding company of approximately $1.0 billion. About Brighthouse Financial, Inc. Brighthouse Financial, Inc. (Brighthouse Financial) (Nasdaq: BHF) is on a mission to help people achieve financial security. As one of the largest providers of annuities and life insurance in the U.S.,(1) we specialize in products designed to help people protect what they\u2019ve earned and ensure it lasts. Learn more at brighthousefinancial.com. Forward-Looking Statements This news release, and any related oral statements, contain various forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the \u201csafe harbor\u201d created by those sections. Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d \u201cbelieve\u201d and similar expressions or the negative of those expressions or verbs, identify forward-looking statements. Readers are cautioned that these statements are not guarantees of future performance. Forward-looking statements are not historical facts but instead represent only Brighthouse Financial\u2019s beliefs regarding future events, which may by their nature be inherently uncertain, and some of which may be outside Brighthouse Financial\u2019s control. Such forward-looking statements are subject to risks, uncertainties and other important factors that could cause actual results and the timing of certain events to differ materially from future results expressed or implied by such forward-looking statements. Factors include, among others, the timing, progress and outcome of our review of strategic alternatives, including whether any transaction to sell the company or other strategic alternative will be identified, pursued or consummated; differences between actual experience and actuarial assumptions and the effectiveness of Brighthouse 1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Financial\u2019s actuarial models; higher risk management costs and exposure to increased market risk due to guarantees within certain of Brighthouse Financial's products; the effectiveness of Brighthouse Financial\u2019s risk management strategy and the impacts of such strategy on volatility in Brighthouse Financial\u2019s profitability measures and the negative effects on Brighthouse Financial\u2019s statutory capital; material differences between actual outcomes and the sensitivities calculated under certain scenarios that Brighthouse Financial may utilize in connection with its risk management strategies; the impact of interest rates on Brighthouse Financial's future universal life with secondary guarantees policyholder obligations and net income volatility; the potential material adverse effect of changes in accounting standards, practices or policies applicable to Brighthouse Financial; loss of business and other negative impacts resulting from a downgrade or a potential downgrade in Brighthouse Financial\u2019s financial strength or credit ratings; the availability of reinsurance and the ability of the counterparties to Brighthouse Financial's reinsurance or indemnification arrangements to perform their obligations thereunder; heightened competition, including with respect to service, product features, product mix, scale, price, actual or perceived financial strength, claims-paying ratings, credit ratings, e-business capabilities and name recognition; Brighthouse Financial\u2019s ability to market and distribute its products through distribution channels and maintain relationships with key distribution partners; any failure of third parties to provide services Brighthouse Financial needs, any failure of the practices and procedures of such third parties and any inability to obtain information or assistance it needs from third parties; the ability of Brighthouse Financial's subsidiaries to pay dividends to it, and its ability to pay d"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-4-1-bln-065500349.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T06:55:00Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Aquarian, a diversified global holding company, agreed on Nov. 6, 2025 to buy Brighthouse for $70 per share in cash, in a deal valued at about $4.1 billion, the companies said at the time.",
+      "The price was a 37% premium to the unaffected share price of $51.09 at the close on Jan. 27, 2025, and 37.7% above Brighthouse's 90-day volume-weighted average price as of Nov. 5, 2025, the last full trading day before the announcement.",
+      "They had expected it to close in 2026, subject to approval by Brighthouse stockholders, antitrust clearance and insurance regulators.",
+      "Chief Executive Eric Steigerwalt said, \"Even as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" Brighthouse said it has continued to generate strong sales while maintaining its capital and liquidity positions.",
+      "As of Sept. 30, 2026, its estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 12m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 12m S&P 500 7,205.59 -91.48 -1.25% Dow 30 50,368.38 -392.41 -0.77% Nasdaq 23,747.44 -439.34 -1.82% Russell 2000 2,732.61 -40.29 -1.45% 10-Yr Bond 5.01 -0.01 -0.20% VIX 24.12 +2.45 +11.31% Gold 3,773.20 -10.10 -0.27% Bitcoin USD 47,467.49 +1,043.33 +2.25% Crude Oil Jan 27 82.04 -1.11 -1.33% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline Navamya Acharya Sun, December 6, 2026 at 10:55 PM PST 2 min read BHF -20.04% Investing.com -- Brighthouse Financial said on Monday it terminated its agreement to be acquired by Aquarian Capital after the buyer failed to deliver binding financing commitments by a Dec. 6 deadline, and said it will keep exploring a sale of the annuity and life insurer. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The board said there was not a clear path to closing because, among other factors, Aquarian could not deliver binding commitment letters supporting a fully funded deal beyond the Dec. 6 outside date. Aquarian, a diversified global holding company, agreed on Nov. 6, 2025 to buy Brighthouse for $70 per share in cash, in a deal valued at about $4.1 billion, the companies said at the time. The price was a 37% premium to the unaffected share price of $51.09 at the close on Jan. 27, 2025, and 37.7% above Brighthouse's 90-day volume-weighted average price as of Nov. 5, 2025, the last full trading day before the announcement. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb At announcement, the companies said the merger consideration would be funded with committed financing and that Aquarian receiving financing was not a condition to completing the deal. They had expected it to close in 2026, subject to approval by Brighthouse stockholders, antitrust clearance and insurance regulators. Chairman C. Edward \"Chuck\" Chaplin said terminating the agreement was \"the best course of action\" to let the company continue pursuing a sale. Chief Executive Eric Steigerwalt said, \"Even as we pursue the potential sale of the company, we remain focused on executing our priorities in service of all our stakeholders.\" Brighthouse said it has continued to generate strong sales while maintaining its capital and liquidity positions. As of Sept. 30, 2026, its estimated combined risk-based capital ratio was between 415% and 435%, within its target range of 400% to 450% in normal market conditions. Statutory combined total adjusted capital was $4.8 billion, and the holding company had about $1.0 billion in liquid assets, the company said. The company said it is uncertain whether any transaction to sell the company or another strategic alternative will be identified, pursued or completed. Original Article Brighthouse ends $4.1 bln Aquarian deal as buyer misses funding deadline Modexus shares surge on report of Samsung in talks to buy it Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-ends-talks-4-1-064503944.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T06:45:03Z",
+     "key": [
+      "Brighthouse decided there wasn't a clear path to completing the proposed deal as the Dec. 6 deadline passed, according to the statement. \"Terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities,\" Brighthouse Chairman C.",
+      "After several Wall Street heavy hitters passed on the deal, Aquarian has spent months trying to pull off its ambitious acquisition of Brighthouse, which is many times its size.",
+      "Delaware's insurance regulator has questioned Aquarian's founder, ex-Guggenheim Partners executive Rudy Sahay, about the firm's sources of capital for the acquisition and how it plans to use those funds, Bloomberg News has reported. (BHF ) Go deeper with AlphaSpace 35.01 -8.77 (-20.04%) As of 12:48:35 PM EST.",
+      "Mubadala Capital, the alternative asset management arm of Abu Dhabi wealth fund Mubadala Investment Co., was backstopping Aquarian's deal for Brighthouse and had been looking to syndicate some of the financing to pare its exposure to the transaction, people with knowledge of the matter said earlier.",
+      "Brighthouse shares closed at $43.78 Friday.",
+      "They've traded well below the $70 deal price in recent weeks, in a sign that investors doubted the transaction will proceed."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 12m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 12m S&P 500 7,205.59 -91.48 -1.25% Dow 30 50,368.38 -392.41 -0.77% Nasdaq 23,747.44 -439.34 -1.82% Russell 2000 2,732.61 -40.29 -1.45% 10-Yr Bond 5.01 -0.01 -0.20% VIX 24.12 +2.45 +11.31% Gold 3,773.20 -10.10 -0.27% Bitcoin USD 47,467.49 +1,043.33 +2.25% Crude Oil Jan 27 82.04 -1.11 -1.33% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian 1 / 1 Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian Adveith Nair Updated Mon, December 7, 2026 at 2:34 AM PST 2 min read BHF -20.04% (Bloomberg) -- Life insurer Brighthouse Financial Inc. (BHF) said it's ending talks to sell itself to Aquarian Holdings, walking away from a $4.1 billion deal that was first unveiled more than a year ago. Most Read from Bloomberg Mercedes Workers Agree to Work Longer to Keep Plants Open Lawyers Suing Nvidia Seize 'Gold Mine' in Huang Senate Testimony Ocasio-Cortez Gets Warren, Van Hollen Backing for Schumer's Seat Why Ghost Cities Are on the Rise Wall Street's New 23-Hour Trading Day Gets Underway in Asia Aquarian wasn't able to deliver binding commitment letters to show the financing needed to close the transaction, Brighthouse said in a statement Monday. Brighthouse decided there wasn't a clear path to completing the proposed deal as the Dec. 6 deadline passed, according to the statement. \"Terminating the merger agreement was the best course of action to enable Brighthouse Financial to continue to pursue the potential sale of the company and to execute its focused priorities,\" Brighthouse Chairman C. Edward Chaplin said in the statement. After several Wall Street heavy hitters passed on the deal, Aquarian has spent months trying to pull off its ambitious acquisition of Brighthouse, which is many times its size. Delaware's insurance regulator has questioned Aquarian's founder, ex-Guggenheim Partners executive Rudy Sahay, about the firm's sources of capital for the acquisition and how it plans to use those funds, Bloomberg News has reported. (BHF ) Go deeper with AlphaSpace 35.01 -8.77 (-20.04%) As of 12:48:35 PM EST. Market Open. Mubadala Capital, the alternative asset management arm of Abu Dhabi wealth fund Mubadala Investment Co., was backstopping Aquarian's deal for Brighthouse and had been looking to syndicate some of the financing to pare its exposure to the transaction, people with knowledge of the matter said earlier. Brighthouse shares closed at $43.78 Friday. They've traded well below the $70 deal price in recent weeks, in a sign that investors doubted the transaction will proceed. Most Read from Bloomberg Businessweek How a Tech Star Went From CEO to Indonesian Prison How Claude Became an Accomplice in a Plot to Steal a Startup's Entire Codebase Mexico's Border Towns Are Booming as Migrants Choose to Stay The Best Way to Teach With AI? Make Students Argue With It Ukrainians Powering Poland's Economy Are Starting to Leave \u00a92026 Bloomberg L.P. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...ves/edgar/data/821130/000082113026000054/array20268-kcxbandex991.htm ; earlier filings: TSLA https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm ; BHF https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm ; BKV https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm ; BKV 424B2 https://www.sec.gov/Archives/edgar/data/1838406/00..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -14.826823958531453,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "MMSI",
+   "company": "MERIT MEDICAL SYSTEMS INC",
+   "move": 0.07846101237424397,
+   "z": 4.313201359840201,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5144179447245787,
+   "parts": {
+    "surprise": 0.352,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.763,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "2 stories name it",
+    "16 stocks moved closely with it over the year"
+   ],
+   "attention": 0.037685335290552416,
+   "bars": 26,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01",
+     "at": "2026-12-07T12:06:38Z",
+     "title": "Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific",
+     "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-ex99d1.htm",
+     "key": [
+      "The transaction was approved by Merit\u2019s Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific\u2019s planned acquisition of Penumbra.",
+      "Interventional radiologists are the primary users of embolization products, including coils, and represent a key call point for Merit\u2019s Vascular & Interventional platform.",
+      "The global embolization coil market exceeds $1.6 billion , of which, Merit believes Boston Scientific\u2019s peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit.",
+      "The addition of detachable and pushable coils represents an opportunity for Merit to offer a comprehensive product portfolio for peripheral embolization procedures including access, delivery, embolics, closure and hemostasis. \u201cAdding these high-performance coil products represents a uniquely valuable fit within our existing peripheral embolization portfolio,\u201d said Martha G.",
+      "Aronson, Merit\u2019s President and Chief Executive Officer. \u201cCoils play a vital role in patient treatment.",
+      "We plan to deliver total revenue growth on a constant currency* basis in the range of 6% to 8% over the three-year period ending December 31, 2029, driven by strong organic growth from the FGS program and the projected contributions from the addition of Boston Scientific\u2019s peripheral embolization coil portfolio."
+     ],
+     "text": "EX-99.1 2 mmsi-ex99d1.htm EX-99.1 Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific \u25cf Proposed acquisition would fill a gap in Merit\u2019s peripheral embolization portfolio, adding detachable and pushable coil technologies \u25cf Proposed acquisition would create a comprehensive peripheral embolization portfolio and leverage Merit's established global sales organization \u25cf Proposed acquisition is subject to regulatory approvals \u25cf Merit management to host an investor conference call to discuss the proposed acquisition today, December 7, 2026, at 8:00 am Eastern Time. SOUTH JORDAN, Utah, December 7, 2026 (GLOBE NEWSWIRE) -- Merit Medical Systems, Inc. (NASDAQ: MMSI), a global leader in healthcare technology, today announced that it has entered into an asset purchase agreement to acquire the peripheral embolization coils portfolio from Boston Scientific Corporation (NYSE: BSX), including the EMBOLD\u2122, IDC\u2122, INTERLOCK\u2122 and VortX\u2122 product families and certain related assets, for cash consideration of $750 million. The transaction was approved by Merit\u2019s Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific\u2019s planned acquisition of Penumbra. Embolization is a minimally invasive procedure in which physicians intentionally block blood flow to a targeted vessel. Coils are used to control bleeding, treat certain aneurysms or close blood vessels. Interventional radiologists are the primary users of embolization products, including coils, and represent a key call point for Merit\u2019s Vascular & Interventional platform. The global embolization coil market exceeds $1.6 billion , of which, Merit believes Boston Scientific\u2019s peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit. The addition of detachable and pushable coils represents an opportunity for Merit to offer a comprehensive product portfolio for peripheral embolization procedures including access, delivery, embolics, closure and hemostasis. \u201cAdding these high-performance coil products represents a uniquely valuable fit within our existing peripheral embolization portfolio,\u201d said Martha G. Aronson, Merit\u2019s President and Chief Executive Officer. \u201cCoils play a vital role in patient treatment. Offering them alongside our existing embolization solutions, including Embosphere\u00ae, EmboCube\u00ae and the Siege\u00ae Vascular Plug, and with our embolic delivery systems and accessories, improves our ability to meet physicians\u2019 clinical needs. This enhanced portfolio, combined with Merit\u2019s world-class global commercial organization focused on embolic procedures, represents a powerful tailwind for growth in Merit\u2019s Vascular & Interventional platform.\u201d Aronson continued: \u201cBuilding on the impressive results delivered by the Merit team in our Continued Growth Initiatives program, and the Foundations for Growth program before it, we will embark on our next phase of the company\u2019s development and growth with the Focused Growth Strategy (\u201cFGS\u201d) program. We plan to deliver total revenue growth on a constant currency* basis in the range of 6% to 8% over the three-year period ending December 31, 2029, driven by strong organic growth from the FGS program and the projected contributions from the addition of Boston Scientific\u2019s peripheral embolization coil portfolio. We look forward to discussing the FGS program and related financial targets at our investor event on February 11, 2027. In the interim, our team remains focused on disciplined execution through year-end 2026 to deliver a strong finish to the Continued Growth Initiatives program.\u201d Transaction & Financial Summary: The assets Merit proposes to acquire from Boston Scientific are estimated to generate revenue of approximately $240 million for the twelve-month period ending December 31, 2026, with estimated sales to customers in the United States, China and rest of the world regions representing approximately 41%, 25% and 34%, respectively. If the proposed transaction is consummated, the assets Merit proposes to acquire from Boston Scientific are projected to: \u25cf Contribute total revenue in the range of $245 to $265 million for the twelve months ending December 31, 2029, representing a three-year compound annual growth rate (CAGR) of 1% to 3% and, excluding China, a three-year CAGR of 5% to 7%; and \u25cf Contribute meaningful accretion to Merit\u2019s non-GAAP operating margin* and non-GAAP EPS* throughout the FGS program ending December 31, 2029, and increasingly thereafter. \u25cf Generate a high single-digit return on invested capital (ROIC)* beginning in 2030 and a double-digit ROIC by the end of 2031. *Constant currency growth, non-GAAP operating income and margin, non-GAAP EPS and ROIC are non-GAAP financial measures. A non-quantitative reconciliation of these non-GAAP financial measures to their most directly comparable GAAP financial measures is included under the heading \u201cNon-GAAP Financial Measures\u201d below. Merit intends to finance the proposed transaction through a combination of cash on hand and available borrowings under Merit\u2019s existing credit facility. Merit projects its net leverage ratio to be approximately 2.1x after closing the proposed transaction, compared to 1.5x as of September 30, 2026. Merit reaffirms its previously issued financial guidance for the twelve months ending December 31, 2026, and intends to provide expected financial impacts from the proposed transaction for the twelve months ending December 31, 2027, including expected financial impact to Merit from the transition agreements pursuant to which Boston Scientific would provide manufacturing and other services to Merit during a transition"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-announces-definitive-agreement-120000772.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T12:00:00Z",
+     "key": [
+      "Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific Merit Medical Systems, Inc.",
+      "Mon, December 7, 2026 at 4:00 AM PST 17 min read MMSI +8.00% BSX -2.56% Merit Medical Systems, Inc.",
+      "The transaction was approved by Merit's Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific's planned acquisition of Penumbra.",
+      "Interventional radiologists are the primary users of embolization products, including coils, and represent a key call point for Merit's Vascular & Interventional platform.",
+      "The global embolization coil market exceeds $1.6 billion1, of which, Merit believes Boston Scientific's peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit.",
+      "Aronson, Merit's President and Chief Executive Officer. \"Coils play a vital role in patient treatment."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 11m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 11m S&P 500 7,205.72 -91.35 -1.25% Dow 30 50,369.00 -391.79 -0.77% Nasdaq 23,750.41 -436.37 -1.80% Russell 2000 2,731.85 -41.05 -1.48% 10-Yr Bond 5.01 -0.01 -0.28% VIX 24.38 +2.71 +12.55% Gold 3,774.70 -8.60 -0.23% Bitcoin USD 47,511.31 +1,087.15 +2.34% Crude Oil Jan 27 81.97 -1.18 -1.42% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Merit Medical announces definitive agreement to acquire portfolio of peripheral embolization coils from Boston Scientific Merit Medical Systems, Inc. Mon, December 7, 2026 at 4:00 AM PST 17 min read MMSI +8.00% BSX -2.56% Merit Medical Systems, Inc. Proposed acquisition would fill a gap in Merit's peripheral embolization portfolio, adding detachable and pushable coil technologies Proposed acquisition would create a comprehensive peripheral embolization portfolio and leverage Merit's established global sales organization Proposed acquisition is subject to regulatory approvals Merit management to host an investor conference call to discuss the proposed acquisition today, December 7, 2026, at 8:00 am Eastern Time. SOUTH JORDAN, Utah, Dec. 07, 2026 (GLOBE NEWSWIRE) -- Merit Medical Systems, Inc. (NASDAQ: MMSI), a global leader in healthcare technology, today announced that it has entered into an asset purchase agreement to acquire the peripheral embolization coils portfolio from Boston Scientific Corporation (NYSE: BSX), including the EMBOLD\u2122, IDC\u2122, INTERLOCK\u2122 and VortX\u2122 product families and certain related assets, for cash consideration of $750 million. The transaction was approved by Merit's Board of Directors and is expected to close in early 2027, concurrent with the close of the Boston Scientific acquisition of Penumbra, Inc., subject to customary regulatory approvals and other closing conditions, including those related to the divestment processes in connection with Boston Scientific's planned acquisition of Penumbra. Embolization is a minimally invasive procedure in which physicians intentionally block blood flow to a targeted vessel. Coils are used to control bleeding, treat certain aneurysms or close blood vessels. Interventional radiologists are the primary users of embolization products, including coils, and represent a key call point for Merit's Vascular & Interventional platform. The global embolization coil market exceeds $1.6 billion1, of which, Merit believes Boston Scientific's peripheral embolization coil portfolio serves an annual addressable opportunity of more than $800 million, a segment previously unaddressed by Merit. The addition of detachable and pushable coils represents an opportunity for Merit to offer a comprehensive product portfolio for peripheral embolization procedures including access, delivery, embolics, closure and hemostasis. \"Adding these high-performance coil products represents a uniquely valuable fit within our existing peripheral embolization portfolio,\" said Martha G. Aronson, Merit's President and Chief Executive Officer. \"Coils play a vital role in patient treatment. Offering them alongside our existing embolization solutions, including Embosphere\u00ae, EmboCube\u00ae and the Siege\u00ae Vascular Plug, and with our embolic delivery systems and accessories, improves our ability to meet physicians' clinical needs. This enhanced portfolio, combined with Merit's world-class global commercial organization focused on embolic procedures, represents a powerful tailwind for growth in Merit's Vascular & Interventional platform.\" Aronson continued: \"Building on the impressive results delivered by the Merit team in our Continued Growth Initiatives program, and the Foundations for Growth program before it, we will embark on our next phase of the comp"
+    },
+    {
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/06/merit-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-06T19:04:10Z",
+     "key": [
+      "By The Motley Fool Team \u2013 Dec 6, 2026 at 2:04PM EST Key Points Merit acquired Solo Pace for approximately $45 million in October 2026.",
+      "Third-quarter revenue reached $416 million, up 8% year over year.",
+      "Third-quarter non-GAAP operating margin expanded to 21.3%. 10 stocks we like better than Merit Medical Systems \u203a On its third-quarter 2026 earnings call, held on Oct. 29, 2026, Merit (MMSI +8.37%) announced total revenue of $416 million, representing 8% year-over-year growth on a constant currency basis.",
+      "Solo Pace Acquisition Expands Structural Heart Portfolio Merit bought the remaining equity of Solo Pace for approximately $45 million to strengthen its cardiac therapies unit.",
+      "Adding this technology to our cardiac therapies platform builds on this existing commercial relationship and supports Merit's strategy to expand its structural heart portfolio, with a focus on technologies designed to simplify procedural workflows and support physicians performing transcatheter heart valve procedures. -- Martha Aronson, President and Chief Executive Officer 2.",
+      "Specifically, for the 3-year period ending December 31, 2026, we are targeting an organic constant currency revenue CAGR of 5% to 7%, and non-GAAP operating margin in the range of 20% to 22% and cumulative free cash flow generation of more than $400 million. -- Martha Aronson, President and Chief Executive Officer 3."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,215.60 -1.1% -81.47 DJI 50,460.72 -0.6% -300.07 NASDAQ 23,780.03 -1.7% -406.75 Bitcoin $47,258.00 +1.6% +$761.58 ANT $116.19 -7.8% -$9.82 SPCX $128.08 -3.0% -$3.93 AAPL $346.54 +0.2% +$0.67 AMZN $255.14 +0.2% +$0.62 GOOG $285.17 +1.3% +$3.64 META $652.85 +4.3% +$27.15 MSFT $451.84 +0.4% +$1.84 NVDA $130.54 -6.0% -$8.27 TSLA $366.03 -10.9% -$44.63 Free ArticleExplore Premium Services Merit: 3 Key Takeaways for Long-Term Investors Structural heart and oncology expansions could potentially position Merit to sustain mid-single-digit growth while hitting 20%+ operating margins. By The Motley Fool Team \u2013 Dec 6, 2026 at 2:04PM EST Key Points Merit acquired Solo Pace for approximately $45 million in October 2026. Third-quarter revenue reached $416 million, up 8% year over year. Third-quarter non-GAAP operating margin expanded to 21.3%. 10 stocks we like better than Merit Medical Systems \u203a On its third-quarter 2026 earnings call, held on Oct. 29, 2026, Merit (MMSI +8.37%) announced total revenue of $416 million, representing 8% year-over-year growth on a constant currency basis. Broad-based product demand across hospital care lines points to sustainable operational momentum for long-term shareholders. Three things management said stand out. 1. Solo Pace Acquisition Expands Structural Heart Portfolio Merit bought the remaining equity of Solo Pace for approximately $45 million to strengthen its cardiac therapies unit. The deal adds single-use temporary pacing devices for transcatheter aortic valve replacement (TAVR), a minimally invasive procedure to treat heart valve narrowing. Adding this technology to our cardiac therapies platform builds on this existing commercial relationship and supports Merit's strategy to expand its structural heart portfolio, with a focus on technologies designed to simplify procedural workflows and support physicians performing transcatheter heart valve procedures. -- Martha Aronson, President and Chief Executive Officer 2. Multiyear Efficiency Program Delivers High Margin Targets Management tracks toward the upper end of its Continued Growth Initiatives (CGI) program, a multiyear operational efficiency plan. It targets an organic compound annual growth rate (CAGR) of 5% to 7% alongside non-GAAP (non-Generally Accepted Accounting Principles) operating margin expansion. Specifically, for the 3-year period ending December 31, 2026, we are targeting an organic constant currency revenue CAGR of 5% to 7%, and non-GAAP operating margin in the range of 20% to 22% and cumulative free cash flow generation of more than $400 million. -- Martha Aronson, President and Chief Executive Officer 3. Integrated Breast Care Portfolio Drives Oncology Adoption The integration of View Point Medical combines diagnosis, tissue localization, and surgery under one roof. Pairing OneMark with the next-generation SCOUT MD device creates a comprehensive breast cancer portfolio that opens new hospital accounts. Together with our next-generation product, SCOUT MD, which we launched in late May, the OneMark gives us a comprehensive breast care offering spanning diagnosis, localization and surgery. -- Martha Aronson, President and Chief Executive Officer Looking Ahead Revenue momentum builds across core product lines, and management isn't hiding its satisfaction with full-year guidance increases. Higher non-GAAP earnings per share (EPS) expectations reflect disciplined cost control. We've raised the guidance on the low end. We brought EPS up. We brought operating margin up. -- Raul Parra, Chief Financial Officer and Treasurer Disciplined spending hedges localized headwinds while management prepares to outline its 2027 to 2029 multiyear strategic roadmap. We are nearing completion of our planning work and look forward to sharing the key highlights of this strategic plan"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreement to acquire peripheral embolization coils from Boston Scientific)...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": ".../healthcare/articles/vera-therapeutics-shares-likely-remain-155102945.html ; s32 https://finance.yahoo.com/markets/stocks/articles/okta-q3-earnings-call-details-160400012.html ; f:MMSI:1 https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-ex99d1.htm ; f:AD:1..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.313201359840201,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SYK",
+      0.55,
+      -0.00523
+     ],
+     [
+      "STE",
+      0.54,
+      0.00215
+     ],
+     [
+      "ICUI",
+      0.54,
+      -0.00841
+     ],
+     [
+      "BDX",
+      0.54,
+      -0.00255
+     ],
+     [
+      "COO",
+      0.52,
+      0.01163
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RBRK",
+   "company": "Rubrik, Inc.",
+   "move": -0.09482270825347072,
+   "z": -2.0133766905050914,
+   "wave": 0.2511327564716339,
+   "mover": true,
+   "score": 0.4598440572503225,
+   "parts": {
+    "surprise": 0.126,
+    "unexplained": 0.862,
+    "news": 0.3,
+    "reach": 0.95,
+    "against": 0.755,
+    "memory": 0.0,
+    "fragile": 0.406
+   },
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "33 stocks moved closely with it over the year",
+    "moved against its wave (-2.0 usual days against a wave of +0.3)",
+    "chance of a sale of new shares 3.2% against 0.9% usually"
+   ],
+   "attention": 0.02391458774945074,
+   "bars": 18,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/raised-revenue-outlook-require-action-070615879.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-06T07:06:15Z",
+     "key": [
+      "Al Bentley Sat, December 5, 2026 at 11:06 PM PST 4 min read RBRK -8.70% Rubrik raised its full year fiscal 2027 revenue outlook to US$1.732b to US$1.734b after reporting third quarter revenue of US$461.51 million and a smaller net loss compared with a year earlier.",
+      "Scan how Rubrik's raised guidance compares with peers leaning into cloud security by reviewing the hand picked 53 AI infrastructure stocks.",
+      "Rubrik Investment Narrative Recap To stay invested in Rubrik, you need to believe the shift toward cloud subscriptions and AI driven security features can eventually support stronger cash generation, even while the business is still reporting losses.",
+      "The raised full year fiscal 2027 revenue outlook signals management sees demand holding up.",
+      "The most relevant new data point is Rubrik's fiscal 2027 revenue outlook of US$1.732b to US$1.734b, paired with guidance for fourth quarter 2027 revenue of US$456 million to US$458 million.",
+      "In DanielOliveira's narrative, the fair value of US$105.75 comes from applying a 57.1% yearly revenue growth assumption and a future profit margin of 12.1%."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 11m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 11m S&P 500 7,206.82 -90.25 -1.24% Dow 30 50,367.19 -393.60 -0.78% Nasdaq 23,756.52 -430.26 -1.78% Russell 2000 2,731.61 -41.29 -1.49% 10-Yr Bond 5.01 -0.01 -0.28% VIX 24.37 +2.70 +12.41% Gold 3,774.70 -8.60 -0.23% Bitcoin USD 47,467.20 +1,043.04 +2.25% Crude Oil Jan 27 81.96 -1.19 -1.43% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors? Al Bentley Sat, December 5, 2026 at 11:06 PM PST 4 min read RBRK -8.70% Rubrik raised its full year fiscal 2027 revenue outlook to US$1.732b to US$1.734b after reporting third quarter revenue of US$461.51 million and a smaller net loss compared with a year earlier. The shift away from hardware toward cloud subscriptions, combined with sector attention after the NSA pushed for faster new encryption standards, is reshaping how investors assess Rubrik's revenue mix and demand profile. We will now look at how Rubrik's tighter full year revenue guidance range could influence the investment narrative around its cash flow profile. Scan how Rubrik's raised guidance compares with peers leaning into cloud security by reviewing the hand picked 53 AI infrastructure stocks. Rubrik Investment Narrative Recap To stay invested in Rubrik, you need to believe the shift toward cloud subscriptions and AI driven security features can eventually support stronger cash generation, even while the business is still reporting losses. The raised full year fiscal 2027 revenue outlook signals management sees demand holding up. That supports the long term thesis. The near term catalyst remains how fast subscription and cloud based ARR convert into healthier free cash flow and a clearer path toward sustainable profitability. The biggest current risk is that Rubrik keeps growing top line while losses and negative shareholder equity remain a concern. If that happens, the latest guidance change would be less meaningful for you. The most relevant new data point is Rubrik's fiscal 2027 revenue outlook of US$1.732b to US$1.734b, paired with guidance for fourth quarter 2027 revenue of US$456 million to US$458 million. According to DanielOliveira, an investor in the Simply Wall St Community, the key number to watch has been net new subscription ARR, because it influences the cash flow story. That lens still applies. The updated guidance keeps attention on whether subscription ARR and cloud mix can support Rubrik's spending on AI security products while the company is unprofitable and carries negative shareholder equity. If future quarters show ARR and cash flow aligning with this higher revenue range, that would matter more for the longer term thesis than the quarterly volatility. In DanielOliveira's narrative, the fair value of US$105.75 comes from applying a 57.1% yearly revenue growth assumption and a future profit margin of 12.1%. Together, these figures frame what Rubrik's earnings power could look like once the subscription driven model matures. Uncover why Rubrik's fair value indicates a 14% potential downside to its current price, a level that leaves little room for error. NYSE:RBRK 1-Year Stock Price Chart Exploring Other Perspectives For Rubrik, the sharpest alternate view is about how much cash generation is already priced in. The lowest analysts were pencilling in roughly US$2.7b of revenue and US$327.6 million of earnings by 2029, yet still saw only a small upside. That is a much tougher bar. Use this raised guidance as a moment to compare several narratives before you decide which one you trust most. Explore 4 other Rubrik fair value estimates, including one that indicates as much as 10% downside from the current price. Decide For Yourself Don't just follow the ticker. Dig into the data and build a conviction th"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-could-16-overvalued-060731612.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-06T06:07:31Z",
+     "key": [
+      "Rubrik's recent guidance update and third quarter release come after a strong run, with a 30 day share price return of 15.98% and year to date share price gain of 62.51%.",
+      "Most Popular Narrative: 16% Overvalued Rubrik last closed at $122.65, while the most followed narrative on Simply Wall St pegs fair value at $105.75.",
+      "The last three guides sat at 92.4%, 94.2% and 96.7% of the starting run rate, while actual subscription revenue excluding material rights came in at 103.0%, 100.1% and 102.9%.",
+      "Rubrik beat the guide midpoint by 5.8% to 10.4% in each of the last four quarters because the guides left that gap.",
+      "Result: Fair Value of $105.75 (OVERVALUED) Still, the narrative depends heavily on Rubrik meeting its revenue and net new subscription ARR targets, while ongoing net losses leave little cushion if execution slips.",
+      "Another View: Rubrik Through a Cash Flow Lens Rubrik looks expensive on community fair value at $105.75 versus the $122.65 market price, yet our DCF model points the other way."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 11m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 11m S&P 500 7,206.82 -90.25 -1.24% Dow 30 50,367.19 -393.60 -0.78% Nasdaq 23,756.52 -430.26 -1.78% Russell 2000 2,731.61 -41.29 -1.49% 10-Yr Bond 5.01 -0.01 -0.28% VIX 24.37 +2.70 +12.41% Gold 3,774.70 -8.60 -0.23% Bitcoin USD 47,467.20 +1,043.04 +2.25% Crude Oil Jan 27 81.96 -1.19 -1.43% US Private Equity 10,646.00 0.00 0.00% ADVERTISEMENT Rubrik (RBRK) Could Be 16% Overvalued As Guidance And Earnings Lift Sentiment Mitch Lawler Sat, December 5, 2026 at 10:07 PM PST 4 min read RBRK -8.70% Why Rubrik stock is back in focus Rubrik (RBRK) landed back on investor radars after issuing fresh fourth quarter 2027 guidance, lifting its full year revenue outlook and reporting third quarter results that showed higher sales and a smaller loss. Rubrik's recent guidance update and third quarter release come after a strong run, with a 30 day share price return of 15.98% and year to date share price gain of 62.51%. The 1 year total shareholder return of 42.17% suggests momentum is still firmly positive. Scan Rubrik's move alongside a curated set of cybersecurity and data-infrastructure plays by checking out 53 AI infrastructure stocks positioned for similar momentum shifts. Rubrik has surged on stronger guidance and shrinking losses, which leaves you weighing a hot entry price against the risk of waiting on the sidelines. How does that recent move compare with what you are paying today? Most Popular Narrative: 16% Overvalued Rubrik last closed at $122.65, while the most followed narrative on Simply Wall St pegs fair value at $105.75. This implies the stock trades at a premium to that reference point and places additional focus on how future quarters play out. According to DanielOliveira, an investor in the Simply Wall St Community who wrote the narrative, the key swing factor is how closely upcoming revenue and net new subscription ARR line up with management's guidance. That is what changed. The last three guides sat at 92.4%, 94.2% and 96.7% of the starting run rate, while actual subscription revenue excluding material rights came in at 103.0%, 100.1% and 102.9%. Rubrik beat the guide midpoint by 5.8% to 10.4% in each of the last four quarters because the guides left that gap. This one leaves about two points. See why 1 investors see Rubrik as 16% overvalued. Result: Fair Value of $105.75 (OVERVALUED) Still, the narrative depends heavily on Rubrik meeting its revenue and net new subscription ARR targets, while ongoing net losses leave little cushion if execution slips. Find out about the key risks to this Rubrik narrative. Another View: Rubrik Through a Cash Flow Lens Rubrik looks expensive on community fair value at $105.75 versus the $122.65 market price, yet our DCF model points the other way. On that framework, the shares trade about 10.7% below an estimated future cash flow value of $137.36. Which reference point do you treat as the anchor? Look into how the SWS DCF model arrives at its fair value. RBRK Discounted Cash Flow as at Dec 2026 Simply Wall St performs a discounted cash flow (DCF) on every stock in the world every day (check out Rubrik for example). We show the entire calculation in full. You can track the result in your watchlist or portfolio and be alerted when this changes, or use our stock screener to discover 31 high quality undervalued stocks. If you save a screener we even alert you when new companies match - so you never miss a potential opportunity. Next Steps Plenty of optimism runs through this Rubrik story; however, the risk side still matters just as much, so move quickly, pull up the numbers, and weigh the 2 key rewards and 2 important warning signs. Looking for more Rubrik sized investment ideas? If Rubrik has you thinking harder about where to put fresh capital, do not stop with"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-03",
+     "kind": "summary",
+     "text": "... 8d514406 BE/SPCX 4.3 GW (NOT VERIFIED: 3 of 4 press only; no filing by either through Dec 3; Bloom 10-K: factory 1 GW \u2192 2 GW by end 2026); b9d89515 PCVX (PARTLY 4 of 5); 1be9f6e1 RBRK (PARTLY 3 of 4; press misquoted EPS guide $0.7\u20130.9 vs filing $0.07\u20130.09); 98121219 RSA rumour (NOT VERIFIED); c32732ca BRK-B (now FIRST-HAND via berkshirehathaway.com news page); 8e8af3fc CMS star-ratings warning (press only; timing mismatch; memo not yet..."
+    }
+   ],
+   "pond": {
+    "wave": 0.2511327564716339,
+    "own": -2.0133766905050914,
+    "how": "against its wave",
+    "from": [
+     [
+      "ATEN",
+      0.23
+     ],
+     [
+      "MOD",
+      -0.07
+     ],
+     [
+      "SITM",
+      0.07
+     ],
+     [
+      "AD",
+      -0.03
+     ]
+    ],
+    "reaches": [
+     [
+      "CRWD",
+      0.73,
+      -0.07553
+     ],
+     [
+      "OKTA",
+      0.73,
+      -0.07815
+     ],
+     [
+      "ZS",
+      0.69,
+      -0.08143
+     ],
+     [
+      "NTSK",
+      0.66,
+      -0.05744
+     ],
+     [
+      "PANW",
+      0.65,
+      -0.03304
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TSLA",
+   "company": "Tesla, Inc.",
+   "move": -0.10952150703557839,
+   "z": -4.157245013011817,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.44287041043685316,
+   "parts": {
+    "surprise": 0.613,
+    "unexplained": 0.848,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-07T11:45Z",
+    "5 stories name it"
+   ],
+   "attention": 0.020760280754928775,
+   "bars": 33,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-07T11:45:20Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1318605/000162828026077532 Parent Directory Name Size Last Modified 0001628280-26-077532-index-headers.html 2026-12-07 06:45:20 0001628280-26-077532-index.html 2026-12-07 06:45:20 0001628280-26-077532.txt 2026-12-07 06:45:20 0001628280-26-077532-xbrl.zip 8477 2026-12-07 06:45:20 FilingSummary.xml 1694 2026-12-07 06:45:20 MetaLinks.json 17454 2026-12-07 06:45:20 R1.htm 38047 2026-12-07 06:45:20 report.css 2766 2026-12-07 06:45:20 Show.js 1084 2026-12-07 06:45:20 tsla-20261207.htm 22755 2026-12-07 06:45:20 tsla-20261207.xsd 1848 2026-12-07 06:45:20 tsla-20261207_htm.xml 2667 2026-12-07 06:45:20 tsla-20261207_lab.xml 21885 2026-12-07 06:45:20 tsla-20261207_pre.xml 12573 2026-12-07 06:45:20 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "http://videos.coindesk.com/previews/yPeVXzVf?.tsrc=rss",
+     "title": null,
+     "published": null,
+     "key": [
+      "Tesla ends SpaceX merger talks Tesla has terminated discussions on a potential business combination with SpaceX after the two sides could not agree on terms, including valuation."
+     ],
+     "text": "Tesla ends SpaceX merger talks Tesla has terminated discussions on a potential business combination with SpaceX after the two sides could not agree on terms, including valuation. CoinDesk's Uyen Truong hosts \"CoinDesk Daily.\""
+    },
+    {
+     "url": "https://firstformoney.com/elon-musks-tesla-and-spacex-end-merger-talks-as-the-two-companies-fail-to-agree-on-key-terms/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T17:06:03Z",
+     "key": [
+      "Tesla and SpaceX confirmed on Monday, December 7, that they had both failed to settle on a price, valuation and other crucial terms, reported Daily Mail.",
+      "Tesla is reportedly valued at around $1.62 trillion and SpaceX at $1.79 trillion, which would have meant a combined total of more than $3.4 trillion, claimed the newspaper.",
+      "As a result, electric carmaker Tesla saw its shares down more than 11% on Wall Street while SpaceX instead saw its value climb, reported Sky News.",
+      "Xavier Collin/Image Press Agency / MEGA Musk had previously supported the merger, which would have been one of the largest ever, calling it \u201ca good idea,\u201d reported The Independent.",
+      "Economy5 hours ago Americans Could Face More Interest Rate Hikes in 2027 as Economists Signal Tougher Outlook Economists are predicting interest rate hikes in 2027 which could cause volatility in the US stock market."
+     ],
+     "text": "Connect with us Technology Elon Musk\u2019s Tesla and SpaceX End Merger Talks as the Two Companies Fail to Agree on Key Terms Published 1 minute ago on December 7, 2026 By Olivia Wheeler Add First for Money on Google JOE MARINO/UPI/Newscom/The Mega Agency; AMN/ZOJ/WENN/Newscom/The Mega Agency; Dylan Stewart/Image of Sport/Newscom/The Mega Agency Elon Musk\u2018s Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions of all time. Musk, who became the world\u2019s first-ever trillionaire back in June 2026, had to step away from the discussions due to conflict of interest grounds. Musk leads both companies, however, he only has a controlling interest in SpaceX. Tesla and SpaceX confirmed on Monday, December 7, that they had both failed to settle on a price, valuation and other crucial terms, reported Daily Mail. Tesla is reportedly valued at around $1.62 trillion and SpaceX at $1.79 trillion, which would have meant a combined total of more than $3.4 trillion, claimed the newspaper. As a result, electric carmaker Tesla saw its shares down more than 11% on Wall Street while SpaceX instead saw its value climb, reported Sky News. Xavier Collin/Image Press Agency / MEGA Musk had previously supported the merger, which would have been one of the largest ever, calling it \u201ca good idea,\u201d reported The Independent. It comes after the chair of the electric vehicle maker, Robyn Denholm, spoke about the merger on Thursday, December 3, at Tesla\u2019s annual shareholder meeting. \u201cWe continue working with our advisers and our counterparts at SpaceX as we work through a number of complex issues,\u201d the outlet reported Denholm telling shareholders at the time. \u201cWhile we are making progress, we have not yet reached agreement and we cannot guarantee that we will.\u201d Despite the merger not going to plan, earlier this month Musk\u2019s SpaceX was given permission to deploy data centers in space. The Federal Communications Commission announced on Wednesday, November 25, that it had authorized the deployment of 1 million satellites. SpaceX must begin deployment no later than November 2033, reported The Guardian. The aerospace manufacturer must \u201cdeploy 10 percent of \u2060the maximum number\u201d no later than November 2035 and \u201cdeploy 50 percent by November 2038,\u201d as per the newspaper. Read More From First for Money Gifts That Could Help Recipients Save Money Long After the Holidays Americans Could Face More Interest Rate Hikes in 2027 as Economists Signal Tougher Outlook Snoop Dogg and Barack Obama Have Dined There \u2014 Now Roscoe\u2019s Shuts Down All Restaurants After 51 Years Tap Here To Add First For Money As A Trusted Source Add as a preferred source on Google Technology1 minute ago Elon Musk\u2019s Tesla and SpaceX End Merger Talks as the Two Companies Fail to Agree on Key Terms Elon Musk\u2018s Tesla and SpaceX have ended merger talks in what would have been one of the biggest business fusions... Economy5 hours ago Americans Could Face More Interest Rate Hikes in 2027 as Economists Signal Tougher Outlook Economists are predicting interest rate hikes in 2027 which could cause volatility in the US stock market. The Federal Reserve... Restaurants5 hours ago Snoop Dogg and Barack Obama Have Dined There \u2014 Now Roscoe\u2019s Shuts Down All Restaurants After 51 Years A chicken-and-waffles chain loved by celebrities including Snoop Dogg has suddenly suspended trading after 51 years. Roscoe\u2019s House of Chicken... Trending News Retirement7 days ago President Trump Signs New Social Security Law, Here\u2019s What It Means for Your Retirement Income Personal Finance1 week ago How Americans Can Save More Than $1,300 in 2027 With a Weekly Challenge That Starts at Just $1 Technology6 days ago Restricted Nvidia Chips Located at Chinese Data Centers Connected to Woman Jensen Huang Had Affair With Shopping3 days ago Boston Residents Slam $250 Cost of Christmas Tree as \u2018Ridiculous,\u2019 Even After Vendor Cut Prices Economy3 days ago Families Headed by Undocumented Immigrants Received $47.9 Bi"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-13",
+     "kind": "me",
+     "text": "TSLA, MSFT, AMZN, GOOGL, AAPL, META \u2014 real mega caps. Let me price their weekly options across those exact earnings...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "... former executive of Megaspeed (individual not named), calls by Anthropic's chief executive to slow AI; (t2) encryption worry second leg (quantum up, crypto stocks down). Singles: TSLA \u22128.9% (verified: talks with SpaceX terminated, 8-K), BHF \u221216.6% (verified: merger agreement with Aquarian terminated; $70 offer; Friday close $43.78), MOD +48.0% (press only: Samsung ~$15bn; case 65792270), SITM \u221268.0% (verified: 3-for-1 split, real move ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.157245013011817,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "AD",
+   "score": 0.42972542035259603,
+   "attention": 0.018606295626847652,
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "ZS",
+   "score": 0.41702516482818774,
+   "attention": 0.016737714647939803,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "58 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "VRT",
+   "score": 0.4163503311240847,
+   "attention": 0.01664385236814688,
+   "reasons": [
+    "most of the move is its own",
+    "7 stories name it",
+    "84 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware slides again: a new inquiry near Nvidia, and calls to slow AI'"
+   ]
+  },
+  {
+   "t": "SEI",
+   "score": 0.4125390417772952,
+   "attention": 0.01612353775243479,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "63 stocks moved closely with it over the year",
+    "chance of a sale of new shares 5.6% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "OKTA",
+   "score": 0.4028578231178085,
+   "attention": 0.014873830914919506,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "33 stocks moved closely with it over the year",
+    "moved against its wave (-1.5 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "AI",
+   "score": 0.39445907774490335,
+   "attention": 0.013868413020028478,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 2.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "SM",
+   "score": 0.3919939827569197,
+   "attention": 0.013586427974048784,
+   "reasons": [
+    "77 stocks moved closely with it over the year",
+    "moved against its wave (+2.4 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "VKTX",
+   "score": 0.35564645826670344,
+   "attention": 0.010035966735311461,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of a sale of new shares 7.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "NWBO",
+   "score": 0.3545612186457791,
+   "attention": 0.009945614004840618,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 1.4% against 0.4% usually",
+    "chance of a sale of new shares 22.6% against 0.9% usually",
+    "cash covers about 0.1 quarters of losses"
+   ]
+  },
+  {
+   "t": "COIN",
+   "score": 0.3544594628325003,
+   "attention": 0.009937184045821145,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme 'Encryption worry, second leg: quantum stocks up, crypto stocks down'"
+   ]
+  },
+  {
+   "t": "IDT",
+   "score": 0.3518753340903244,
+   "attention": 0.009725480326251406,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "VSTM",
+   "score": 0.3443070388380888,
+   "attention": 0.009131045056326068,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 14.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "CRWD",
+   "score": 0.3408305009728691,
+   "attention": 0.008870303420026334,
+   "reasons": [
+    "most of the move is its own",
+    "5 stories name it",
+    "25 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "VERA",
+   "score": 0.3315228809190974,
+   "attention": 0.0082082972523871,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of a sale of new shares 8.0% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "SITM",
+   "score": 0.32698088452199375,
+   "attention": 0.007903419648850794,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 5.03 at 2026-12-04T22:16Z",
+    "64 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.0% against 0.3% usually",
+    "chance of a sale of new shares 2.9% against 0.9% usually",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "DDS",
+   "score": 0.32400863048477074,
+   "attention": 0.007710066009736567,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "PRM",
+   "score": 0.3230914251229715,
+   "attention": 0.007651359703755427,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "LNC",
+   "score": 0.31546219265031367,
+   "attention": 0.007180050624674373,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "24 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "TITN",
+   "score": 0.3150832675546657,
+   "attention": 0.007157413872209569,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "JCI",
+   "score": 0.3119228772872057,
+   "attention": 0.006971372628233911,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "79 stocks moved closely with it over the year"
+   ]
+  }
+ ]
+}
