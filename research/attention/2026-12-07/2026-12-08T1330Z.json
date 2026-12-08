@@ -1,0 +1,833 @@
+{
+ "check": "2026-12-08T1330Z",
+ "asof": "2026-12-07",
+ "built_at": "2026-12-08T13:34:15Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 47,
+ "focus": [
+  {
+   "t": "COGT",
+   "company": "Cogent Biosciences, Inc.",
+   "move": -0.30075385233288665,
+   "z": -10.363955275363075,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6207885241843581,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.775
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "5 stories name it",
+    "chance of a sale of new shares 9.7% against 0.9% usually",
+    "cash covers about 2.1 quarters of losses"
+   ],
+   "attention": 0.1929708863494486,
+   "bars": 34,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/08/cogent-biosciences-stock-crashes-31-after-the-fda-flags-liver-injury-risk/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T12:57:15Z",
+     "key": [
+      "The FDA cited severe liver-injury potential in patients with near-normal life expectancy, though Cogent says no Hy's law case has appeared in any systemic mastocytosis patient.",
+      "ET on Monday, December 7, 2026, Cogent Biosciences (NASDAQ:COGT) said the FDA will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as a condition of any approval of bezuclastinib in nonadvanced systemic mastocytosis (NonAdvSM).",
+      "ET, down 31.19% from the regular-session close of $38.47.",
+      "The regular session had already slipped 3.8% from Friday\u2019s $39.99.",
+      "The FDA\u2019s view reaches the public only through Cogent\u2019s release, and no agency document has been published.",
+      "Cogent expects the December 30, 2026 PDUFA target action date (the FDA\u2019s decision deadline) to be extended and has not provided a new date."
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% S&P 5007,252.40+0.38% Dow Jones50,518.90+0.15% Nasdaq 10026,633.70+0.60% Russell 20002,732.23+0.22% Investing Cogent Biosciences Stock Crashes 31% After the FDA Flags Liver-Injury Risk By Omor Ibne Ehsan Published December 8, 2026, 7:57am ET \u00b7 3 min read \ud835\udd4f f Quick Read Cogent Biosciences (COGT) plunged 31% after hours to about $26 after the FDA said it will require a REMS for bezuclastinib in nonadvanced systemic mastocytosis. The FDA cited severe liver-injury potential in patients with near-normal life expectancy, though Cogent says no Hy's law case has appeared in any systemic mastocytosis patient. Symptom scores fell 24 points on bezuclastinib versus 15 on placebo, but every treatment-related discontinuation stemmed from resolved AST/ALT liver-enzyme elevations. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Read more here. In Google Search Add us as a preferred source This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. \u00a9 FG Trade / Getty Images At 4:30 p.m. ET on Monday, December 7, 2026, Cogent Biosciences (NASDAQ:COGT) said the FDA will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as a condition of any approval of bezuclastinib in nonadvanced systemic mastocytosis (NonAdvSM). A REMS is a controlled-use program the agency attaches to drugs it considers risky. The stock fell to $26.47 in after-hours trading as of 7:59 p.m. ET, down 31.19% from the regular-session close of $38.47. The regular session had already slipped 3.8% from Friday\u2019s $39.99. Investors now have to weigh strong efficacy data and a mild liver signal against a regulator worried about broad use in a disease that rarely kills. Why the FDA Wants Tighter Controls The agency cited potential for severe liver injury in NonAdvSM patients, who have near-normal life expectancy, and it also flagged gaps in safe use, such as whether prescribers will stick to early liver-enzyme (transaminase) monitoring. Regulators accept less risk when a disease is not life-threatening, so a liver signal that is tolerable in cancer draws more scrutiny here. The FDA\u2019s view reaches the public only through Cogent\u2019s release, and no agency document has been published. Cogent says no case of Hy\u2019s law, the standard marker of drug-induced liver injury severe enough to threaten liver failure, or other severe liver injury has appeared in any systemic mastocytosis patient treated with bezuclastinib. What a REMS Means for Sales ETASU can require prescriber certification, mandatory lab monitoring, or restricted dispensing. Each step adds friction for doctors and patients in a chronic, symptom-driven disease where convenience shapes whether patients start and stay on a drug. The FDA has issued no decision and no complete response letter. Cogent expects the December 30, 2026 PDUFA target action date (the FDA\u2019s decision deadline) to be extended and has not provided a new date. SUMMIT Efficacy Data Still Holds Up At week 24, mean total symptom score fell 24.3 points on bezuclastinib versus 15.4 on placebo, with p=0.0002. Serum tryptase, a mast cell marker, dropped more than 50% in 87.4% of bezucla"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-falls-fda-asks-121414572.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T12:14:14Z",
+     "key": [
+      "Deirdre Hipwell Updated Tue, December 8, 2026 at 5:25 AM PST 2 min read COGT -30.44% (Bloomberg) -- Cogent Biosciences Inc.'s (COGT) shares plunged after the US Food and Drug Administration required additional safety controls on its experimental rare blood disorder drug, citing the potential risk of severe liver injury to patients.",
+      "Shares of Cogent Biosciences fell as much as 32% in premarket trading Tuesday.",
+      "Cogent Biosciences said it will work with the FDA as ensuring patient access to bezuclastinib remains a clear goal for the company.",
+      "Patients living with the rare blood disorder and with moderate-to-severe symptoms \"do not feel they are leading near-normal lives and remain a patient population with significant unmet medical need,\" said Andrew Robbins, president and chief executive officer of Cogent Biosciences. --With assistance from Subrat Patnaik."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 1h US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 1h S&P Futures 7,256.25 +25.00 +0.35% Dow Futures 50,546.00 +65.00 +0.13% Nasdaq Futures 26,650.25 +159.50 +0.60% Russell 2000 Futures 2,733.20 +4.10 +0.15% 10-Yr Bond 5.00 -0.02 -0.36% VIX 22.26 -1.00 -4.30% Gold 3,792.10 +7.30 +0.19% Bitcoin USD 47,440.76 +849.96 +1.82% Crude Oil Jan 27 82.54 +0.95 +1.16% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Cogent Biosciences Falls After FDA Asks for More Safety Controls 1 / 1 Cogent Biosciences Falls After FDA Asks for More Safety Controls The US Food and Drug Administration headquarters in Silver Spring, Maryland, US. Deirdre Hipwell Updated Tue, December 8, 2026 at 5:25 AM PST 2 min read COGT -30.44% (Bloomberg) -- Cogent Biosciences Inc.'s (COGT) shares plunged after the US Food and Drug Administration required additional safety controls on its experimental rare blood disorder drug, citing the potential risk of severe liver injury to patients. Most Read from Bloomberg Accenture Terminates Americas CEO Over Personal Relationship SpaceX and Tesla Call Off Talks Toward a Blockbuster Merger Nvidia Lawyer Contradicts Huang by Praising His 'Amazing' Memory Ocasio-Cortez Gets Warren, Van Hollen Backing for Schumer's Seat Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap The US biotech said late Monday that the FDA's Risk Evaluation and Mitigation Strategy requirement meant the agency's review of bezuclastinib is now likely to be extended past a target date of Dec. 30. Shares of Cogent Biosciences fell as much as 32% in premarket trading Tuesday. Bezuclastinib targets abnormal cell growth, including a blood disorder that can cause severe allergic reactions. The FDA's move came late in the review cycle, the company said, adding that it has seen no cases of severe liver injury in patients treated with the drug. (COGT ) Go deeper with AlphaSpace 38.47 -1.52 (-3.80%) At close: December 7 at 4:00:01 PM EST 26.76 -11.71 (-30.44%) Pre-Market: 8:29:04 AM EST The drug already has FDA approval in combination with another treatment, sunitinib, for patients with a rare form of cancer in the digestive tract. Cogent Biosciences said it will work with the FDA as ensuring patient access to bezuclastinib remains a clear goal for the company. Patients living with the rare blood disorder and with moderate-to-severe symptoms \"do not feel they are leading near-normal lives and remain a patient population with significant unmet medical need,\" said Andrew Robbins, president and chief executive officer of Cogent Biosciences. --With assistance from Subrat Patnaik. Most Read from Bloomberg Businessweek How a Tech Star Went From CEO to Indonesian Prison Harry Potter and the Mostly Unstoppable Money Machine How Claude Became an Accomplice in a Plot to Steal a Startup's Entire Codebase Mexico's Border Towns Are Booming as Migrants Choose to Stay The Best Way to Teach With AI? Make Students Argue With It \u00a92026 Bloomberg L.P. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "...O)** | Welgemda (BBP-418), a muscle-wasting disease | **Approved Monday**, 4 days early. The first approved treatment for any form of limb-girdle muscular dystrophy. | | **Cogent (COGT)** | Ekitna, a gut cancer drug | **Approved Tuesday**, 6 days early. The stock rose 20% (Tuesday's midday check). | | **Savara (SVRA)** | MOLBREEVI, a rare lung disease | **Overdue.** The Nov 22 date passed, the FDA is still reviewing, no new date. The st..."
+    },
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "| Nov 30 (today) | COGT, ZLAB, VRTX* | | Dec 3 | EXEL | | Dec 12 | VNDA | | Dec 17 | CORT | | Dec 22 | MLYS | | Dec 27 | PRAX, VTRS | | Dec 30 | COGT (second drug) | | Jan 6 | IBRX | *Vertex moved its date to Feb 28 in a press release it never filed with the SEC, so the calendar..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| Nov 22 (Sun) | SVRA | Molbreevi, autoimmune PAP | BLA | | $5.07 \u00b7 $7.1M | \u22125% | | Nov 27 | BBIO | BBP-418, LGMD2I | NDA | | $66.60 | | | Nov 30 | COGT | bezuclastinib + sunitinib, GIST | NDA \u2014 MarketBeat gives a conflicting date for another indication | | $31.50 | | | Dec | VNDA (12), CORT (17), CAMX (18), MLYS (22), PRAX relutrigine (27) | | | | | | **One more correction:** last turn I listed AGIO and ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -10.363955275363075,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CELC",
+      0.49,
+      0.00085
+     ],
+     [
+      "ORIC",
+      0.48,
+      0.0
+     ],
+     [
+      "ROIV",
+      0.46,
+      -0.01372
+     ],
+     [
+      "IMVT",
+      0.46,
+      -0.0
+     ],
+     [
+      "EWTX",
+      0.45,
+      -0.00043
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": 0.15122377622377625,
+   "z": 4.411849765703648,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.575142306151759,
+   "parts": {
+    "surprise": 0.054,
+    "unexplained": 0.987,
+    "news": 0.8,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.611
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-08T02:35Z",
+    "4 stories name it",
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions",
+    "chance of a sale of new shares 5.9% against 0.9% usually"
+   ],
+   "attention": 0.13191452557512529,
+   "bars": 30,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-08T02:35:45Z",
+     "title": "Corporation Announces Withdrawal of Public Offering of Common Stock",
+     "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135363/tm2631459d1_ex99-1.htm",
+     "key": [
+      "EX-99.1 2 tm2631459d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 BKV Corporation Announces Withdrawal of Public Offering of Common Stock DENVER, CO \u2013 December 7, 2026 - BKV Corporation (\u201cBKV\u201d) (NYSE: BKV) today announced that due to adverse market conditions it has withdrawn its proposed $475,000,000 public offering of common stock.",
+      "About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders.",
+      "BKV's core business is to produce natural gas from its owned and operated upstream assets.",
+      "BKV\u2019s overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration.",
+      "BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company.",
+      "BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnett Shale."
+     ],
+     "text": "EX-99.1 2 tm2631459d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 BKV Corporation Announces Withdrawal of Public Offering of Common Stock DENVER, CO \u2013 December 7, 2026 - BKV Corporation (\u201cBKV\u201d) (NYSE: BKV) today announced that due to adverse market conditions it has withdrawn its proposed $475,000,000 public offering of common stock. About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders. BKV's core business is to produce natural gas from its owned and operated upstream assets. BKV\u2019s overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration. BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company. BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnett Shale. BKV Corporation is the parent company for the BKV family of companies. For more information, visit the BKV website at www.bkv.com. Investor Contacts Michael Hall BKV Corporation Vice President, Investor Relations investorrelations@bkvcorp.com Patrick Freeman BKV Corporation Senior Director, Investor Relations InvestorRelations@bkvcorp.com SOURCE: BKV Corporation"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-corp-bkv-shares-sink-021439153.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T02:14:39Z",
+     "key": [
+      "Angelica Ballesteros Mon, December 7, 2026 at 6:14 PM PST 2 min read BKV +13.03% SM +2.96% BKV Corp. (NYSE:BKV) is one of the 10 Stocks Investors Are Rushing to Dump.",
+      "Shares in BKV Corp. (NYSE:BKV) fell to an all-time low on Monday as investors digested the dilution impact of a plan supporting its $2 billion acquisition of assets from SM Energy.",
+      "In intraday trading, the power producer dropped to its lowest price on record of $11.43 before trimming losses to finish the session down by 34 percent at $11.76 apiece.",
+      "Photo by Tima Miroshnichenko on Pexels In separate announcements, BKV Corp. (NYSE:BKV) said that it inked a definitive agreement with SM Energy for the acquisition of certain assets from the Eagle Ford shale, including approximately 278 MMcfe/d of net production and approximately 500 gross development locations, which represent more than 20 years of development inventory at a one-rig pace.",
+      "To help fund the transaction, BKV Corp. (NYSE:BKV) is planning to tap the equities market to raise to $546.25 million in fresh funds, dampening investor sentiment amid its dilution potential on existing shares.",
+      "BKV Corp. (NYSE:BKV) expects to finalize the acquisition of Eagle Ford assets in the first quarter of 2027, subject to regulatory closing conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,254.75 +23.50 +0.32% Dow Futures 50,533.00 +52.00 +0.10% Nasdaq Futures 26,641.25 +150.50 +0.57% Russell 2000 Futures 2,732.60 +3.50 +0.13% 10-Yr Bond 5.00 0.00 0.00% VIX 22.31 -0.95 -4.08% Gold 3,788.10 +3.30 +0.09% Bitcoin USD 47,421.89 +831.09 +1.78% Crude Oil Jan 27 82.54 +0.95 +1.16% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT BKV Corp. (BKV) Shares Sink to an All-Time Low. What\u2019s Going On? Angelica Ballesteros Mon, December 7, 2026 at 6:14 PM PST 2 min read BKV +13.03% SM +2.96% BKV Corp. (NYSE:BKV) is one of the 10 Stocks Investors Are Rushing to Dump. Shares in BKV Corp. (NYSE:BKV) fell to an all-time low on Monday as investors digested the dilution impact of a plan supporting its $2 billion acquisition of assets from SM Energy. In intraday trading, the power producer dropped to its lowest price on record of $11.43 before trimming losses to finish the session down by 34 percent at $11.76 apiece. Photo by Tima Miroshnichenko on Pexels In separate announcements, BKV Corp. (NYSE:BKV) said that it inked a definitive agreement with SM Energy for the acquisition of certain assets from the Eagle Ford shale, including approximately 278 MMcfe/d of net production and approximately 500 gross development locations, which represent more than 20 years of development inventory at a one-rig pace. The transaction marks SM Energy's exit from operations in South Texas. To help fund the transaction, BKV Corp. (NYSE:BKV) is planning to tap the equities market to raise to $546.25 million in fresh funds, dampening investor sentiment amid its dilution potential on existing shares. The company would initially sell $475 million in common shares with a 30-day overallotment option of up to $71.25 million for its underwriters. The remaining $1.45 billion is expected to be financed through a combination of cash, borrowings, and warrants, among others. BKV Corp. (NYSE:BKV) expects to finalize the acquisition of Eagle Ford assets in the first quarter of 2027, subject to regulatory closing conditions. While we acknowledge the risk and potential of BKV as an investment, we believe certain AI infrastructure stocks offer far stronger long-term potential at a much more attractive entry point. If you are looking for an AI stock more promising than BKV that operates as a critical AI tollbooth and stands as the most important company in the world, check out our report about this must-own AI stock. Wait up! Insider Monkey is now on YouTube. Subscribe to our channel and watch our latest video about the oversold dividend stocks and whether it's time to buy. READ NEXT: 10 Oversold Dividend Stocks To Buy for 2027 This article was originally published at Insider Monkey. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/bkv-corporation-announces-withdrawal-public-020500867.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T02:05:00Z",
+     "key": [
+      "BKV Corporation Announces Withdrawal of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 6:05 PM PST 1 min read BKV +13.03% NG=F +2.44% DENVER, December 08, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that due to adverse market conditions it has withdrawn its proposed $475,000,000 public offering of common stock.",
+      "About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders.",
+      "BKV's core business is to produce natural gas from its owned and operated upstream assets.",
+      "BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration.",
+      "BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company.",
+      "BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnett Shale."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,254.75 +23.50 +0.32% Dow Futures 50,533.00 +52.00 +0.10% Nasdaq Futures 26,640.50 +149.75 +0.57% Russell 2000 Futures 2,732.60 +3.50 +0.13% 10-Yr Bond 5.00 0.00 0.00% VIX 22.31 -0.95 -4.08% Gold 3,788.10 +3.30 +0.09% Bitcoin USD 47,421.89 +831.09 +1.78% Crude Oil Jan 27 82.54 +0.95 +1.16% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. BKV Corporation Announces Withdrawal of Public Offering of Common Stock Business Wire Mon, December 7, 2026 at 6:05 PM PST 1 min read BKV +13.03% NG=F +2.44% DENVER, December 08, 2026--(BUSINESS WIRE)--BKV Corporation (\"BKV\") (NYSE: BKV) today announced that due to adverse market conditions it has withdrawn its proposed $475,000,000 public offering of common stock. About BKV Corporation Headquartered in Denver, Colorado, BKV Corporation is a forward-thinking, growth-driven energy company focused on creating value for its stockholders. BKV's core business is to produce natural gas from its owned and operated upstream assets. BKV's overall business is organized into four business lines: natural gas production; natural gas gathering, processing and transportation; power generation; and carbon capture, utilization and sequestration. BKV (and its predecessor entity) was founded in 2015, and BKV and its employees are committed to building a different kind of energy company. BKV is one of the top 15 gas-weighted natural gas producers in the United States and the largest natural gas producer by gross operated volume in the Barnett Shale. BKV Corporation is the parent company for the BKV family of companies. For more information, visit the BKV website at www.bkv.com. View source version on businesswire.com: https://www.businesswire.com/news/home/20261207334665/en/ Contacts Investor Contacts Michael Hall BKV Corporation Vice President, Investor Relations investorrelations@bkvcorp.com Patrick Freeman BKV Corporation Senior Director, Investor Relations InvestorRelations@bkvcorp.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "**To watch:** Nvidia's report and the Fed, both Wednesday; the price of BKV's share sale; any word from Samsung on Modexus. Everything is committed and pushed. Sources: - [Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision (finwire)](https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvi..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "The note is recorded. Checking the attention read-out on BKV, then committing...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Outside 9-in-10: SITM \u221269.5% (split), BKV \u221230.0% (was \u22127.4% pre-open), BHF \u221220.1%, MOD +36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreemen..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.411849765703648,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GPOR",
+      0.63,
+      0.0
+     ],
+     [
+      "AR",
+      0.62,
+      0.02128
+     ],
+     [
+      "CRK",
+      0.62,
+      0.00085
+     ],
+     [
+      "EXE",
+      0.58,
+      -0.0
+     ],
+     [
+      "EQT",
+      0.57,
+      0.00737
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TOL",
+   "company": "Toll Brothers, Inc.",
+   "move": -0.06664822363556566,
+   "z": -3.4591018560823628,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5690027156430124,
+   "parts": {
+    "surprise": 0.076,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing: Toll Brothers says buyers pulled back as mortgage rates rose'"
+   ],
+   "attention": 0.12533509683122016,
+   "bars": 30,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-07T21:39:50Z",
+     "title": "FOR IMMEDIATE RELEASE",
+     "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+     "key": [
+      "Mistry, chief executive officer, stated: \u201cDespite a challenging housing market, Toll Brothers delivered solid fiscal 2026 results, generating $10.6 billion of home sales revenues, an adjusted gross margin of 25.8% and net income of $1.1 billion.",
+      "We also grew community count by 9%, generated $1.2 billion of operating cash flow, and returned $806 million to stockholders through share repurchases and dividends.",
+      "In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share.",
+      "Our well-located land portfolio, with a balanced mix of owned and optioned lots, supports our planned 8% to 10% community count growth in fiscal 2027, and allows us to be highly selective in pursuing new land opportunities that meet our rigorous return thresholds. \u201cOur balance sheet remains very strong."
+     ],
+     "text": "EX-99.1 2 tol-10312026x8kexh991.htm EX-99.1 EXHIBIT 99.1 FOR IMMEDIATE RELEASE CONTACT: Gregg Ziegler (215) 478-3820 December 7, 2026 gziegler@tollbrothers.com Toll Brothers Reports FY 2026 Fourth Quarter Results FORT WASHINGTON, Pa., December 7, 2026 -- Toll Brothers, Inc. (NYSE:TOL) (TollBrothers.com), the nation\u2019s leading builder of luxury homes, today announced results for its fourth quarter ended October 31, 2026. FY 2026's Fourth Quarter Financial Highlights (Compared to FY 2025's Fourth Quarter): \u2022Net income and earnings per diluted share were $381.4 million and $4.11, respectively, compared to net income of $446.7 million and $4.58 per diluted share in FY 2025's fourth quarter. \u2022Pre-tax income was $515.2 million, compared to $593.0 million in FY 2025's fourth quarter. \u2022Home sales revenues were $3.55 billion compared to $3.41 billion in FY 2025's fourth quarter; delivered homes were 3,432 compared to 3,443 in FY 2025's fourth quarter. \u2022Net signed contract value was $2.11 billion compared to $2.53 billion in FY 2025's fourth quarter; contracted homes were 2,217 compared to 2,598. \u2022Backlog value was $4.81 billion at fourth quarter end compared to $5.49 billion at FY 2025\u2019s fourth quarter end; homes in backlog were 4,097 compared to 4,647. \u2022Home sales gross margin was 23.0%, compared to FY 2025\u2019s fourth quarter home sales gross margin of 25.5%. \u2022Adjusted home sales gross margin, which excludes interest and inventory write-downs, was 25.3%, compared to FY 2025\u2019s fourth quarter adjusted home sales gross margin of 27.1%. \u2022SG&A, as a percentage of home sales revenues, was 8.4% compared to 8.3% in FY 2025's fourth quarter. \u2022Income from operations was $463.7 million compared to $564.1 million in FY 2025's fourth quarter. \u2022Other income, income from unconsolidated entities, and gross margin from land sales and other was a loss of $1.1 million compared to income of $6.0 million in FY 2025's fourth quarter. \u2022The Company repurchased approximately 2.0 million shares at an average price of $138.95 per share for a total purchase price of $276.2 million. Full FY 2026 Financial Highlights (Compared to Full FY 2025): \u25e6Net income and earnings per diluted share were $1.13 billion and $11.94, respectively, compared to net income of $1.35 billion and $13.49 per diluted share in FY 2025. \u25e6Pre-tax income was $1.51 billion, compared to $1.79 billion in FY 2025. \u25e6Home sales revenues were $10.57 billion compared to $10.84 billion in FY 2025; delivered homes were 10,484 compared to 11,292. \u25e6Net signed contract value was $9.81 billion compared to $9.85 billion in FY 2025; contracted homes were 9,862 compared to 9,943. \u25e6Home sales gross margin was 23.7%, compared to FY 2025\u2019s home sales gross margin of 25.6%. \u25e6Adjusted home sales gross margin, which excludes interest and inventory write-downs, was 25.8%, compared to FY 2025 adjusted home sales gross margin of 27.3%. \u25e6SG&A, as a percentage of home sales revenues, was 10.2% compared to 9.5% in FY 2025. \u25e6Income from operations was $1.39 billion compared to $1.72 billion in FY 2025. \u25e6Other income, income from unconsolidated entities, and gross margin from land sales and other was $86.1 million compared to $52.5 million in FY 2025. \u25e6The Company repurchased approximately 4.9 million shares at an average price of $143.39 per share for a total purchase price of $708.8 million. Karl K. Mistry, chief executive officer, stated: \u201cDespite a challenging housing market, Toll Brothers delivered solid fiscal 2026 results, generating $10.6 billion of home sales revenues, an adjusted gross margin of 25.8% and net income of $1.1 billion. We also grew community count by 9%, generated $1.2 billion of operating cash flow, and returned $806 million to stockholders through share repurchases and dividends. In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share. These results reflect disciplined execution, improved operating efficiency, and the advantages of our differentiated luxury market position. \u201cDuring the fourth quarter, we experienced a meaningful slowdown in buyer demand as mortgage rates rapidly increased and economic uncertainty, stock market volatility, geopolitical tensions, and weakening consumer sentiment further weighed on an already soft housing market. In this environment, we remain focused on what we can control. We are balancing price and pace, actively managing production and inventory, and maintaining a disciplined approach to land acquisition and capital deployment. Our well-located land portfolio, with a balanced mix of owned and optioned lots, supports our planned 8% to 10% community count growth in fiscal 2027, and allows us to be highly selective in pursuing new land opportunities that meet our rigorous return thresholds. \u201cOur balance sheet remains very strong. With ample liquidity, low net leverage, and a business diversified across geographies, product offerings and price points, we are well positioned to navigate the current environment. Combined with our ability to generate substantial operating cash flow, these strengths provide the flexibility to continue returning capital to stockholders, investing in attractive growth opportunities, and creating long-term value throughout the housing cycle.\u201d First Quarter and FY 2027 Financial Guidance: First Quarter Full Fiscal Year Deliveries 1,600 -1,700 units 8,500 - 9,500 units Average Delivered Price per Home $1,000,000 - $1,010,000 $1,000,000 - $1,010,000 Adjusted Home Sales Gross Margin 25.00 % 25.00 % SG&A, as a Percentage of Home Sales Revenues 14.70 % 11.00 % Period-End Community Count 480 - 490 525 - 535 Other Income, Income from Unconsolidated Entities, and Gross Margin from Land Sales and Other $\u2014 million $50 million Tax Rate 22.5 % 25.5 % 2 Financial Highlights for the three months ended October 31, 2026 and 2025 (unaudited): 2026 2025 Net Incom"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/real-estate/articles/toll-brothers-valuation-multiple-could-115842107.html?.tsrc=rss",
+     "refused": "the page marks itself as paywalled; not reading behind it"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/4a1a09a4-cd2e-36f9-9a41-655b246c1c70/trump-says-the-housing-market.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "...barely moved\"). Themes: (1) \"AI hardware: the day closed where midday left it\" (reported); (2) \"Housing: Toll Brothers says buyers pulled back as mortgage rates rose\" (verified, f:TOL:1; members TOL, KBH, DHI, PHM, LEN); (3) \"Security software: the fall held to the close\" (inferred). Singles: COGT (reported; company release on Yahoo s2, no 8-K yet), USNA (verified, case 371a85da), AGCO (verified, case 7e4521f5). Unexplained: GBDC, AVPT ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.4591018560823628,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "PHM",
+      0.9,
+      -0.0149
+     ],
+     [
+      "DHI",
+      0.87,
+      -0.01081
+     ],
+     [
+      "MTH",
+      0.85,
+      -0.00305
+     ],
+     [
+      "KBH",
+      0.83,
+      -0.00651
+     ],
+     [
+      "MHO",
+      0.81,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "THO",
+   "company": "THOR INDUSTRIES INC",
+   "move": -0.10008176166249039,
+   "z": -4.410952566082689,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5401353883744942,
+   "parts": {
+    "surprise": 0.361,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "96 stocks moved closely with it over the year"
+   ],
+   "attention": 0.09853677852364434,
+   "bars": 7,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T11:32:38Z",
+     "title": "2900 Independence Court, Elkhart, Indiana 46514",
+     "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm",
+     "key": [
+      "While the market outlook remains difficult to predict, we are confident in our market share growth strategy.",
+      "Despite the challenged North American RV market, our Supply segment also realized growth with a 16.0% increase in CPU for the twelve months ended October 31, 2026 compared to the prior-year twelve-month period. \u201cThe key market share challenge in front of us centers on rebuilding aspects of our North American Towable market share.",
+      "The moderate market share losses that we expect to experience in our fiscal 2027 are intentional.",
+      "For the fiscal 2027 first quarter, we improved our selling, general and administrative costs as a percentage of net sales, as the $40.5 million, or 15.9%, decline"
+     ],
+     "text": "EX-99.1 2 thoq1fy27-earningsrelease.htm PRESS RELEASE 2900 Independence Court, Elkhart, Indiana 46514 THOR INDUSTRIES ANNOUNCES FISCAL 2027 FIRST QUARTER RESULTS Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,669 (93.4) % Diluted Earnings Per Share $ 0.03 $ 0.41 (92.7) % EBITDA (1) $ 86,739 $ 111,052 (21.9) % Adjusted EBITDA (1) $ 85,967 $ 134,517 (36.1) % (1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included at the end of this release Fiscal 2027 First Quarter \u2022Net sales of $2.13 billion, Net income attributable to THOR of $1.4 million and EBITDA of $86.7 million for the quarter \u2022Resilient North American Towable segment gross profit margin percentage despite volume declines as extensive North American RV initiatives progress \u2022Supply segment content per unit (\u201cCPU\u201d) for the twelve months ended October 31, 2026 increased 16.0% compared to the prior-year period Elkhart, Indiana, December 8, 2026 \u2013 THOR Industries, Inc. (NYSE: THO) today announced financial results for its fiscal 2027 first quarter ended October 31, 2026. \u201cAs has been widely reported, the retail RV market remained pressured during the first quarter of our fiscal 2027, with macroeconomic uncertainty, rising interest rates and sustained inflationary pressures still impacting purchasing decisions and consumer confidence,\u201d stated Bob Martin, President and Chief Executive Officer. \u201cA difficult quarter was expected given the challenges facing our industry, and we anticipate sustained headwinds in the coming periods. However, we are not simply weathering this cycle; we are actively shaping our position within it. Our key strategic initiatives in both North America and Europe are strengthening THOR to deliver resilient margins and earnings within this environment, simultaneously positioning the Company to outperform the market upon an anticipated, eventual industry inflection. \u201cOur consolidated net sales and gross profit margin were pressured in our fiscal 2027 first quarter due to continued difficulties in the retail market alongside rising material costs. However, we are beginning to see resilience in some of our segments as key initiatives take hold, such as enterprise procurement and owned-supplier CPU growth. We view our owned-suppliers as key contributors to our long-term strategy and are reporting them as a separate segment beginning this quarter. We look forward to further communicating the successes and growth of our Supply segment as we implement numerous strategic initiatives to strengthen THOR and its earnings profile,\u201d stated Martin. \u201cWe continue to manage production closely against global independent dealer inventory levels as dealers remain cautious entering the winter months,\u201d added Todd Woelfer, Senior Vice President and Chief Operating Officer. \u201cGlobal independent dealer inventories have declined 8.8% as of October 31, 2026 compared to October 31, 2025. We have aligned our production footprint with current market conditions, but still retain our ability to ramp up production when the retail market stabilizes and dealer ordering patterns improve. During the quarter, we chose to price our units in a manner that supported our independent dealer partners in a difficult retail environment. The consequence of that choice is visible in our gross profit margin percentage. While the market outlook remains difficult to predict, we are confident in our market share growth strategy. Both the North American Motorized and European segments gained market share in otherwise declining markets. For the nine months ended September 30, 2026, the North American Motorized segment increased its market share by 140 basis points compared to the prior-year period while the European segment increased its market share by 57 basis points compared to the prior-year period. Despite the challenged North American RV market, our Supply segment also realized growth with a 16.0% increase in CPU for the twelve months ended October 31, 2026 compared to the prior-year twelve-month period. \u201cThe key market share challenge in front of us centers on rebuilding aspects of our North American Towable market share. This is a focus of our strategic initiatives and the unified North American RV operations. While some market share loss was due to new industry entrants and necessary product refreshes, we also willingly ceded less profitable market share due to planned brand rationalization. Over the course of our fiscal 2027, we anticipate that our decision to rationalize brands that underperformed on gross profit margins will result in a final phase of moderate market share loss before we begin the process of regaining market share. The moderate market share losses that we expect to experience in our fiscal 2027 are intentional. As we work to strengthen our earnings profile in this prolonged down cycle, we are choosing to be disciplined with the gross profit margins we pursue. Our focus is on strong brands that benefit our independent dealers and resonate with consumers while driving profitable contributions to our earnings,\u201d concluded Woelfer. \u201cOur financial performance in the fiscal 2027 first quarter was not unexpected and reflects a continuation of a difficult market and the implementation phase of our extensive North American RV operational changes,\u201d commented Colleen Zuhl, Senior Vice President and Chief Financial Officer. \u201cOur ongoing restructuring efforts are driving the Company forward as we navigate the seasonally lower periods of our fiscal year and expected headwinds in our fiscal 2027 second quarter. For the fiscal 2027 first quarter, we improved our selling, general and administrative costs as a percentage of net sales, as the $40.5 million, or 15.9%, decline "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/thor-industries-tho-lags-q1-114002047.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T11:40:02Z",
+     "key": [
+      "A quarter ago, it was expected that this recreational vehicle maker would post earnings of $0.93 per share when it actually produced earnings of $0.78, delivering a surprise of -16.13%.",
+      "Thor Industries, which belongs to the Zacks Building Products - Mobile Homes and RV Builders industry, posted revenues of $2.13 billion for the quarter ended October 2026, missing the Zacks Consensus Estimate by 6.75%.",
+      "Thor Industries shares have lost about 28.6% since the beginning of the year versus the S&P 500's gain of 5.5%.",
+      "What's Next for Thor Industries?",
+      "While Thor Industries has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock?",
+      "The current consensus EPS estimate is $0.22 on $2.14 billion in revenues for the coming quarter and $4.11 on $9.63 billion in revenues for the current fiscal year."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,256.75 +25.50 +0.35% Dow Futures 50,547.00 +66.00 +0.13% Nasdaq Futures 26,647.25 +156.50 +0.59% Russell 2000 Futures 2,733.40 +4.30 +0.16% 10-Yr Bond 5.00 0.00 0.00% VIX 22.32 -0.94 -4.04% Gold 3,789.80 +5.00 +0.13% Bitcoin USD 47,420.52 +829.72 +1.78% Crude Oil Jan 27 82.53 +0.94 +1.15% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Thor Industries (THO) Lags Q1 Earnings and Revenue Estimates Zacks Equity Research Tue, December 8, 2026 at 3:40 AM PST 3 min read THO -9.98% WGO -3.30% Thor Industries (THO) came out with quarterly earnings of $0.03 per share, missing the Zacks Consensus Estimate of $0.17 per share. This compares to earnings of $0.41 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of -82.35%. A quarter ago, it was expected that this recreational vehicle maker would post earnings of $0.93 per share when it actually produced earnings of $0.78, delivering a surprise of -16.13%. Over the last four quarters, the company has surpassed consensus EPS estimates just once. Thor Industries, which belongs to the Zacks Building Products - Mobile Homes and RV Builders industry, posted revenues of $2.13 billion for the quarter ended October 2026, missing the Zacks Consensus Estimate by 6.75%. This compares to year-ago revenues of $2.39 billion. The company has topped consensus revenue estimates three times over the last four quarters. The sustainability of the stock's immediate price movement based on the recently-released numbers and future earnings expectations will mostly depend on management's commentary on the earnings call. Thor Industries shares have lost about 28.6% since the beginning of the year versus the S&P 500's gain of 5.5%. What's Next for Thor Industries? While Thor Industries has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock? There are no easy answers to this key question, but one reliable measure that can help investors address this is the company's earnings outlook. Not only does this include current consensus earnings expectations for the coming quarter(s), but also how these expectations have changed lately. Empirical research shows a strong correlation between near-term stock movements and trends in earnings estimate revisions. Investors can track such revisions by themselves or rely on a tried-and-tested rating tool like the Zacks Rank, which has an impressive track record of harnessing the power of earnings estimate revisions. Ahead of this earnings release, the estimate revisions trend for Thor Industries was mixed. While the magnitude and direction of estimate revisions could change following the company's just-released earnings report, the current status translates into a Zacks Rank #3 (Hold) for the stock. So, the shares are expected to perform in line with the market in the near future. You can see the complete list of today's Zacks #1 Rank (Strong Buy) stocks here. It will be interesting to see how estimates for the coming quarters and the current fiscal year change in the days ahead. The current consensus EPS estimate is $0.22 on $2.14 billion in revenues for the coming quarter and $4.11 on $9.63 billion in revenues for the current fiscal year. Investors should be mindful of the fact that the outlook for the industry can have a material impact on the performance of the stock as well. In terms of the Zacks Industry Rank, Building Products - Mobile Homes and RV Builders is currently in the bottom 26% of the 250 plus Zacks industries. Our research shows that the top 50% of the Zacks-ranked industries outperform the bottom 50% by a factor of more than 2 to 1. One other stock from the same industry, Winne"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/thor-industries-fiscal-q1-earnings-113732262.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T11:37:32Z",
+     "key": [
+      "The results did not meet Wall Street expectations.",
+      "The recreational vehicle maker posted revenue of $2.13 billion in the period, which also did not meet Street forecasts.",
+      "Five analysts surveyed by Zacks expected $2.28 billion.",
+      "Thor Industries expects full-year earnings to be $2 to $3 per share, with revenue in the range of $8.5 billion to $9 billion. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research.",
+      "Access a Zacks stock report on THO at https://www.zacks.com/ap/THO Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,257.00 +25.75 +0.36% Dow Futures 50,547.00 +66.00 +0.13% Nasdaq Futures 26,648.00 +157.25 +0.59% Russell 2000 Futures 2,733.40 +4.30 +0.16% 10-Yr Bond 5.00 0.00 0.00% VIX 22.32 -0.94 -4.04% Gold 3,789.40 +4.60 +0.12% Bitcoin USD 47,420.52 +829.72 +1.78% Crude Oil Jan 27 82.53 +0.94 +1.15% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Thor Industries: Fiscal Q1 Earnings Snapshot Associated Press Tue, December 8, 2026 at 3:37 AM PST 1 min read THO -9.98% ELKHART, Ind. (AP) \u2014 ELKHART, Ind. (AP) \u2014 Thor Industries Inc. (THO) on Tuesday reported fiscal first-quarter earnings of $1.4 million. The Elkhart, Indiana-based company said it had profit of 3 cents per share. The results did not meet Wall Street expectations. The average estimate of six analysts surveyed by Zacks Investment Research was for earnings of 17 cents per share. The recreational vehicle maker posted revenue of $2.13 billion in the period, which also did not meet Street forecasts. Five analysts surveyed by Zacks expected $2.28 billion. Thor Industries expects full-year earnings to be $2 to $3 per share, with revenue in the range of $8.5 billion to $9 billion. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research. Access a Zacks stock report on THO at https://www.zacks.com/ap/THO Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-21",
+     "kind": "me",
+     "text": "Everything else \u2014 AZO, COST, CTAS, PAYX, GIS, DRI, SNX, THO, KBH, FUL \u2014 is too cheap on price-to-sales. Not a judgment about the companies; they're simply outside the only pocket where the effect showed up. ## Why it's this quiet You've picked the trough of the calendar: ``` week of 2026-09-21 73 scheduled week of ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.410952566082689,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "WGO",
+      0.75,
+      -0.033
+     ],
+     [
+      "BC",
+      0.65,
+      -0.0
+     ],
+     [
+      "PATK",
+      0.64,
+      0.0
+     ],
+     [
+      "PHM",
+      0.64,
+      -0.0149
+     ],
+     [
+      "LOW",
+      0.63,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "USNA",
+   "company": "USANA HEALTH SCIENCES INC",
+   "move": 0.2646864686468646,
+   "z": 7.575211783860005,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5328008015781023,
+   "parts": {
+    "surprise": 0.74,
+    "unexplained": 0.991,
+    "news": 0.8,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-07T21:31Z",
+    "2 stories name it"
+   ],
+   "attention": 0.09269442290057205,
+   "bars": 46,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-07T21:31:28Z",
+     "title": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+     "url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/builtbrandssale.htm",
+     "key": [
+      "Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions.",
+      "Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement.",
+      "These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management.",
+      "Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits.",
+      "USANA also owns a 78.8% controlling ownership stake in Hiya Health Products, a children's health and wellness company, and a 100% interest in Rise Wellness."
+     ],
+     "text": "EX-99.1 2 builtbrandssale.htm EX-99.1 USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands SALT LAKE CITY, December 7, 2026 (BUSINESS WIRE)\u2014USANA Health Sciences, Inc. (NYSE: USNA) today announced that it expects to receive pre-tax proceeds of approximately $180 million in respect of its minority equity interest in Built Brands, LLC at the closing of the previously announced agreement by The Hershey Company (NYSE: HSY) to acquire Built Brands. Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions. Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement. USANA invested $20 million in Built Brands in December 2020 for a minority equity interest in connection with a strategic collaboration between the two companies. \u201cBuilt Brands has been a remarkable story, and we have been proud to be an early investor,\u201d said Kevin Guest, Chairman and Chief Executive Officer of USANA. \u201cNick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\u201d Important Information Regarding Forward-Looking Statements This report contains forward-looking statements within the meaning of Section 27A of the Securities Act and Section 21E of the Securities Exchange Act. These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management. Words such as \u201cexpect,\u201d \u201cenhance,\u201d \u201cdrive,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cimprove,\u201d \u201cpromote,\u201d \u201cshould,\u201d \u201cbelieve,\u201d \u201ccontinue,\u201d \u201cplan,\u201d \u201cgoal,\u201d \u201copportunity,\u201d \u201cestimate,\u201d \u201cpredict,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d and \u201cwould,\u201d and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements. Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits. Our actual results could differ materially from those projected in these forward-looking statements, which involve a number of risks and uncertainties, many of which involve factors or circumstances that are beyond our control, including: the ability for Hershey and Built to timely satisfy the conditions to the closing of the transactions contemplated by the definitive agreement; our ability to realize the benefits of the transaction including the closing and contingent consideration on the terms specified in the definitive agreement; and other risks related to the transactions contemplated by the definitive agreement. The contents of this report should be considered in conjunction with the risk factors, warnings, and cautionary statements that are contained in our most recent filings with the Securities and Exchange Commission. The forward-looking statements in this press release set forth our beliefs as of the date hereof. We do not undertake any obligation to update any forward-looking statement after the date hereof or to conform such statements to actual results or changes in the Company\u2019s expectations, except as required by law. About USANA USANA develops and manufactures high-quality nutritional supplements, functional foods and personal care products that are sold directly to Brand Partners and Preferred Customers across 25 global markets. More information on USANA can be found at www.usana.com. USANA also owns a 78.8% controlling ownership stake in Hiya Health Products, a children's health and wellness company, and a 100% interest in Rise Wellness. Hiya and Rise Wellness offer a variety of clean-label health products. More information on Hiya can be found at www.hiyahealth.com. More information on Rise Wellness can be found at www.risebar.com and www.proteinpop.com. Investor contact: Andrew Masuda Investor Relations (801) 954-7210 investor.relations@usanainc.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/usana-stock-surges-180m-windfall-222609677.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T22:26:09Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "The transaction is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions.",
+      "USANA may also receive additional proceeds over the two years following the closing if Built Brands achieves certain milestones under the definitive merger agreement.",
+      "Join today! \u00bb USANA originally invested $20 million in Built Brands in December 2020 for a minority equity interest as part of a strategic collaboration between the two companies.",
+      "Kevin Guest, Chairman and Chief Executive Officer of USANA, commented: \"Built Brands has been a remarkable story, and we have been proud to be an early investor."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,257.00 +25.75 +0.36% Dow Futures 50,547.00 +66.00 +0.13% Nasdaq Futures 26,648.00 +157.25 +0.59% Russell 2000 Futures 2,733.40 +4.30 +0.16% 10-Yr Bond 5.00 0.00 0.00% VIX 22.32 -0.94 -4.04% Gold 3,789.40 +4.60 +0.12% Bitcoin USD 47,420.52 +829.72 +1.78% Crude Oil Jan 27 82.53 +0.94 +1.15% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT USANA stock surges on $180M windfall from Built Brands sale Luke Juricic Mon, December 7, 2026 at 2:26 PM PST 2 min read USNA +26.40% HSY 0.00% Investing.com -- USANA Health Sciences Inc (NYSE:USNA) stock rose nearly 23% in after-hours trading Monday after the company announced it expects to receive approximately $180 million in pre-tax proceeds from the sale of its minority equity stake in Built Brands, LLC to The Hershey Company (NYSE:HSY). Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. The transaction is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions. USANA may also receive additional proceeds over the two years following the closing if Built Brands achieves certain milestones under the definitive merger agreement. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb USANA originally invested $20 million in Built Brands in December 2020 for a minority equity interest as part of a strategic collaboration between the two companies. Kevin Guest, Chairman and Chief Executive Officer of USANA, commented: \"Built Brands has been a remarkable story, and we have been proud to be an early investor. Nick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\" Original Article USANA stock surges on $180M windfall from Built Brands sale Amazon favored to build UK's biggest data center in Teesside- ITV Life Time stock drops 3% after announcing share offering Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/usana-health-sciences-expects-receive-213000457.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T21:30:00Z",
+     "key": [
+      "Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions.",
+      "Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement.",
+      "These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management.",
+      "Words such as \"expect,\" \"enhance,\" \"drive,\" \"anticipate,\" \"intend,\" \"improve,\" \"promote,\" \"should,\" \"believe,\" \"continue,\" \"plan,\" \"goal,\" \"opportunity,\" \"estimate,\" \"predict,\" \"may,\" \"will,\" \"could,\" and \"would,\" and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements.",
+      "Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,257.00 +25.75 +0.36% Dow Futures 50,547.00 +66.00 +0.13% Nasdaq Futures 26,648.00 +157.25 +0.59% Russell 2000 Futures 2,733.40 +4.30 +0.16% 10-Yr Bond 5.00 0.00 0.00% VIX 22.32 -0.94 -4.04% Gold 3,789.40 +4.60 +0.12% Bitcoin USD 47,420.52 +829.72 +1.78% Crude Oil Jan 27 82.53 +0.94 +1.15% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands Business Wire Mon, December 7, 2026 at 1:30 PM PST 3 min read USNA +25.94% SALT LAKE CITY, December 07, 2026--(BUSINESS WIRE)--USANA Health Sciences, Inc. (NYSE: USNA) today announced that it expects to receive pre-tax proceeds of approximately $180 million in respect of its minority equity interest in Built Brands, LLC at the closing of the previously announced agreement by The Hershey Company (NYSE: HSY) to acquire Built Brands. Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions. Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement. USANA invested $20 million in Built Brands in December 2020 for a minority equity interest in connection with a strategic collaboration between the two companies. \"Built Brands has been a remarkable story, and we have been proud to be an early investor,\" said Kevin Guest, Chairman and Chief Executive Officer of USANA. \"Nick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\" Important Information Regarding Forward-Looking Statements This report contains forward-looking statements within the meaning of Section 27A of the Securities Act and Section 21E of the Securities Exchange Act. These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management. Words such as \"expect,\" \"enhance,\" \"drive,\" \"anticipate,\" \"intend,\" \"improve,\" \"promote,\" \"should,\" \"believe,\" \"continue,\" \"plan,\" \"goal,\" \"opportunity,\" \"estimate,\" \"predict,\" \"may,\" \"will,\" \"could,\" and \"would,\" and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements. Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits. Our actual results could differ materially from those projected in these forward-looking statements, which involve a number of risks and uncertainties, many of which involve factors or circumstances that are beyond our control, including: the ability for Hershey and Built to timely satisfy the conditions to the closing of the transactions contemplated by the definitive agreement; our ability to realize the benefits of the transaction including the closing and contingent consideration on the terms specified in the definitive agreement; and other risks related to the transactions contemplated by the definitive agreement. The contents of this report should be considered in conjunction with the risk factors, warnings, and cautionary statements that are contained in our most recent filings with th"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.575211783860005,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HLF",
+      0.49,
+      -0.03043
+     ],
+     [
+      "NUS",
+      0.46,
+      0.0
+     ],
+     [
+      "IPAR",
+      0.43,
+      0.0
+     ],
+     [
+      "PG",
+      0.38,
+      -0.00249
+     ],
+     [
+      "NATR",
+      0.38,
+      0.00984
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ASO",
+   "company": "Academy Sports & Outdoors, Inc.",
+   "move": -0.149605016114864,
+   "z": -5.306554265477256,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4834537593270537,
+   "parts": {
+    "surprise": 0.36,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "1 story names it"
+   ],
+   "attention": 0.06144134351982614,
+   "bars": 5,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T13:03:03Z",
+     "title": "Academy Sports + Outdoors Reports Third Quarter Fiscal 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm",
+     "key": [
+      "Thirty-Nine Weeks Ended Change Balance Sheet ($ in millions) October 31, 2026 November 1, 2025 % Cash and cash equivalents $ 200.0 $ 289.5 (30.9)% Merchandise inventories, net(1) $ 1,863.8 $ 1,701.2 9.6% Long-term debt, net $ 494.7 $ 481.3 2.8% (1) As of October 31, 2026 inventory per store was down 4.4% in units and up 1.5% in dollars.",
+      "Thirty-Nine Weeks Ended Change Capital Allocation ($ in millions) October 31, 2026 November 1, 2025 % Share repurchases (1) $ 252.8 $ 99.9 153.1 % Dividends paid $ 28.2 $ 26.0 8.5 % (1) Includes excise tax fees of $2.3 million for the thirty-nine weeks ended October 31, 2026 and $0.9 million for the thirty-nine weeks ended November 1, 2025.",
+      "Subsequent to the end of the third quarter, Academy announced that its Board of Directors on December 3, 2026 declared a quarterly cash dividend with respect to the quarter ended October 31, 2026, of $0.15 per share of common stock.",
+      "New $1 Billion Share Repurchase Program In conjunction with its approval of the dividend, Academy's Board of Directors has approved a new $1 billion dollar share repurchase program.",
+      "The new program replaces the preceding share repurchase program, of which $186 million remained as of the end of the third quarter, and is effective December 3, 2026, for a period of four years.",
+      "It also reflects the Board's confidence in Academy's long-term strategy, balance sheet, and cash-generation potential.\" New Store Openings Academy opened fifteen new stores during the third quarter, and an additional three stores subsequent to quarter end, bringing its total to 345 locations."
+     ],
+     "text": "EX-99.1 2 exhibit991pressreleaseq320.htm EX-99.1 Exhibit 99.1 Academy Sports + Outdoors Reports Third Quarter Fiscal 2026 Results Third Quarter Sales Growth of 4.4%; Comparable Sales Growth of 0.5% eCommerce Sales Growth of 12.6% Third Quarter GAAP EPS of $1.18; up 12.4%; Adjusted EPS of $1.29; up 13.2% Authorized New $1 Billion Share Repurchase Program Raised Sales & Profit Guidance, Including Adjusted EPS Range of $6.55 - $6.95 New Stores Continue to Comp Positive Mid Single Digits Opened Fifteen New Stores Across 8 States KATY, TEXAS (Globe Newswire \u2014 December 8, 2026) \u2013 Academy Sports and Outdoors, Inc. (Nasdaq: ASO) (\u201cAcademy\u201d or the \u201cCompany\u201d ) today announced its financial results for the third quarter ended October 31, 2026. \u201cWe delivered another quarter of solid growth, with sales increasing 4.4%, which translated into a 0.5% positive comp, reflecting continued progress against our long-term growth strategy,\u201d said Steve Lawrence, Chief Executive Officer. \u201cOur investments in new stores, digital commerce, loyalty and compelling new brands are gaining traction and helping us capture market share. Consumers remain focused on value, and our differentiated assortment and strong value proposition are resonating with positive momentum across the business. We have healthy inventory levels, and a strong holiday strategy in place, and we remain confident in our ability to achieve our objectives and deliver sustainable long-term growth while generating meaningful returns for shareholders.\u201d Third Quarter Operating Results ($ in millions, except per share data) Thirteen Weeks Ended Change October 31, 2026 November 1, 2025 % Net sales $ 1,444.7 $ 1,383.7 4.4% Comparable sales 0.5 % (0.9) % Income before income tax $ 87.9 $ 94.0 (6.5)% Net income $ 74.3 $ 71.6 3.8% Adjusted net income (1) $ 80.8 $ 77.3 4.5% Earnings per common share, diluted $ 1.18 $ 1.05 12.4% Adjusted earnings per common share, diluted(1) $ 1.29 $ 1.14 13.2% (1) Adjusted net income and adjusted earnings per common share (EPS), diluted are non-GAAP measures. See \"Non-GAAP Measures\" and \"Reconciliations of GAAP to Non-GAAP Financial Measures\" below for reconciliations of non-GAAP financial measures to their most directly comparable GAAP financial measures. 1 Year-to-Date Operating Results ($ in millions, except per share data) Thirty-Nine Weeks Ended Change October 31, 2026 November 1, 2025 % Net sales $ 4,534.0 $ 4,334.9 4.6% Comparable sales 0.9 % (1.4) % Income before income tax $ 335.2 $ 321.9 4.1% Net Income $ 264.9 $ 243.1 9.0% Adjusted net income (1) $ 288.5 $ 260.2 10.9% Earnings per common share, diluted $ 4.12 $ 3.57 15.4% Adjusted earnings per common share, diluted (1) $ 4.49 $ 3.82 17.5% (1) Adjusted net income and Adjusted earnings per common share, diluted, are non-GAAP measures. See \"Non-GAAP Measures\" and \"Reconciliations of GAAP to Non-GAAP Financial Measures\" below for reconciliations of non-GAAP financial measures to their most directly comparable GAAP financial measures. Thirty-Nine Weeks Ended Change Balance Sheet ($ in millions) October 31, 2026 November 1, 2025 % Cash and cash equivalents $ 200.0 $ 289.5 (30.9)% Merchandise inventories, net(1) $ 1,863.8 $ 1,701.2 9.6% Long-term debt, net $ 494.7 $ 481.3 2.8% (1) As of October 31, 2026 inventory per store was down 4.4% in units and up 1.5% in dollars. Thirty-Nine Weeks Ended Change Capital Allocation ($ in millions) October 31, 2026 November 1, 2025 % Share repurchases (1) $ 252.8 $ 99.9 153.1 % Dividends paid $ 28.2 $ 26.0 8.5 % (1) Includes excise tax fees of $2.3 million for the thirty-nine weeks ended October 31, 2026 and $0.9 million for the thirty-nine weeks ended November 1, 2025. Subsequent to the end of the third quarter, Academy announced that its Board of Directors on December 3, 2026 declared a quarterly cash dividend with respect to the quarter ended October 31, 2026, of $0.15 per share of common stock. The dividend is payable on January 14, 2027, to stockholders of record as of the close of business on December 17, 2026. New $1 Billion Share Repurchase Program In conjunction with its approval of the dividend, Academy's Board of Directors has approved a new $1 billion dollar share repurchase program. The new program replaces the preceding share repurchase program, of which $186 million remained as of the end of the third quarter, and is effective December 3, 2026, for a period of four years. Mr. Lawrence added, \"Our new share repurchase program provides additional capacity to return capital to shareholders as we continue to fund our growth priorities from internally generated cash flow. It also reflects the Board's confidence in Academy's long-term strategy, balance sheet, and cash-generation potential.\" New Store Openings Academy opened fifteen new stores during the third quarter, and an additional three stores subsequent to quarter end, bringing its total to 345 locations. Academy Store Footprint Update Time Frame Total stores open at beginning of the period Number of stores opened during the period Number of stores closed during the period Total stores open at end of period 3rd Quarter 2025 306 11 \u2014 317 FY 2025 298 24 \u2014 322 3rd Quarter 2026 327 15 \u2014 342 2 Time Frame Total gross square feet open at beginning of the period(1) Gross square feet for stores opened during the period(1) Gross square feet for stores closed during the period Total gross square feet at the end of the period(1) 3rd Quarter 2025 21,070 598 21,668 FY 2025 20,604 1,321 \u2014 21,925 3rd Quarter 2026 22,191 776 \u2014 22,967 (1) Figures in thousands 2026 Outlook \u201cWe continue to make solid progress against our financial and strategic objectives, delivering positive sales growth while investing in initiatives that support the long-term health of our business,\u201d said Carl Ford, Executive Vice President and Chief Financial Officer. \u201cOur disciplined approach to expense management, inventory management and capital allocation remains a priority as we navigate a value-focused and increasing"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-reports-third-130000697.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T13:00:00Z",
+     "key": [
+      "Academy Sports + Outdoors Reports Third Quarter Fiscal 2026 Results Academy Sports and Outdoors, Inc.",
+      "Tue, December 8, 2026 at 5:00 AM PST 20 min read ASO -10.59% Academy Sports and Outdoors, Inc.",
+      "Thirty-Nine Weeks Ended Change Balance Sheet ($ in millions) October 31, 2026 November 1, 2025 % Cash and cash equivalents $ 200.0 $ 289.5 (30.9)% Merchandise inventories, net(1) $ 1,863.8 $ 1,701.2 9.6% Long-term debt, net $ 494.7 $ 481.3 2.8% (1) As"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,257.00 +25.75 +0.36% Dow Futures 50,547.00 +66.00 +0.13% Nasdaq Futures 26,648.00 +157.25 +0.59% Russell 2000 Futures 2,733.40 +4.30 +0.16% 10-Yr Bond 5.00 0.00 0.00% VIX 22.32 -0.94 -4.04% Gold 3,789.40 +4.60 +0.12% Bitcoin USD 47,420.52 +829.72 +1.78% Crude Oil Jan 27 82.53 +0.94 +1.15% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Academy Sports + Outdoors Reports Third Quarter Fiscal 2026 Results Academy Sports and Outdoors, Inc. Tue, December 8, 2026 at 5:00 AM PST 20 min read ASO -10.59% Academy Sports and Outdoors, Inc. Third Quarter Sales Growth of 4.4%; Comparable Sales Growth of 0.5% eCommerce Sales Growth of 12.6% Third Quarter GAAP EPS of $1.18; up 12.4%; Adjusted EPS of $1.29; up 13.2% Authorized New $1 Billion Share Repurchase Program Raised Sales & Profit Guidance, Including Adjusted EPS Range of $6.55 - $6.95 New Stores Continue to Comp Positive Mid Single Digits Opened Fifteen New Stores Across 8 States KATY, Texas, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Academy Sports and Outdoors, Inc. (Nasdaq: ASO) (\"Academy\" or the \"Company\" ) today announced its financial results for the third quarter ended October 31, 2026. \"We delivered another quarter of solid growth, with sales increasing 4.4%, which translated into a 0.5% positive comp, reflecting continued progress against our long-term growth strategy,\" said Steve Lawrence, Chief Executive Officer. \"Our investments in new stores, digital commerce, loyalty and compelling new brands are gaining traction and helping us capture market share. Consumers remain focused on value, and our differentiated assortment and strong value proposition are resonating with positive momentum across the business. We have healthy inventory levels, and a strong holiday strategy in place, and we remain confident in our ability to achieve our objectives and deliver sustainable long-term growth while generating meaningful returns for shareholders.\" Third Quarter Operating Results ($ in millions, except per share data) Thirteen Weeks Ended Change October 31, 2026 November 1, 2025 % Net sales $ 1,444.7 $ 1,383.7 4.4% Comparable sales 0.5 % (0.9) % Income before income tax $ 87.9 $ 94.0 (6.5)% Net income $ 74.3 $ 71.6 3.8% Adjusted net income(1) $ 80.8 $ 77.3 4.5% Earnings per common share, diluted $ 1.18 $ 1.05 12.4% Adjusted earnings per common share, diluted(1) $ 1.29 $ 1.14 13.2% (1) Adjusted net income and adjusted earnings per common share (EPS), diluted are non-GAAP measures. See \"Non-GAAP Measures\" and \"Reconciliations of GAAP to Non-GAAP Financial Measures\" below for reconciliations of non-GAAP financial measures to their most directly comparable GAAP financial measures. Year-to-Date Operating Results($ in millions, except per share data) Thirty-Nine Weeks Ended Change October 31, 2026 November 1, 2025 % Net sales $ 4,534.0 $ 4,334.9 4.6% Comparable sales 0.9 % (1.4) % Income before income tax $ 335.2 $ 321.9 4.1% Net Income $ 264.9 $ 243.1 9.0% Adjusted net income(1) $ 288.5 $ 260.2 10.9% Earnings per common share, diluted $ 4.12 $ 3.57 15.4% Adjusted earnings per common share, diluted(1) $ 4.49 $ 3.82 17.5% (1) Adjusted net income and Adjusted earnings per common share, diluted, are non-GAAP measures. See \"Non-GAAP Measures\" and \"Reconciliations of GAAP to Non-GAAP Financial Measures\" below for reconciliations of non-GAAP financial measures to their most directly comparable GAAP financial measures. Thirty-Nine Weeks Ended Change Balance Sheet ($ in millions) October 31, 2026 November 1, 2025 % Cash and cash equivalents $ 200.0 $ 289.5 (30.9)% Merchandise inventories, net(1) $ 1,863.8 $ 1,701.2 9.6% Long-term debt, net $ 494.7 $ 481.3 2.8% (1) As "
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.306554265477256,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DKS",
+      0.53,
+      0.00014
+     ],
+     [
+      "GIII",
+      0.5,
+      0.00138
+     ],
+     [
+      "WSM",
+      0.47,
+      0.00381
+     ],
+     [
+      "KSS",
+      0.46,
+      0.01428
+     ],
+     [
+      "M",
+      0.44,
+      0.00263
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "OLLI",
+   "score": 0.3916110077780072,
+   "attention": 0.028580557897750138,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "LTH",
+   "score": 0.3329219205658783,
+   "attention": 0.017525394898566887,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-07T22:24Z",
+    "3 stories name it"
+   ]
+  },
+  {
+   "t": "AVPT",
+   "score": 0.317267937494123,
+   "attention": 0.015382047877201486,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "89 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "GBDC",
+   "score": 0.316060710413982,
+   "attention": 0.015228076794832488,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "24 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "KNF",
+   "score": 0.3119807466986264,
+   "attention": 0.014719029550939011,
+   "reasons": [
+    "30 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "PHM",
+   "score": 0.2689416508106579,
+   "attention": 0.010282897224341532,
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing: Toll Brothers says buyers pulled back as mortgage rates rose'"
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.2488291766921276,
+   "attention": 0.008696130012042065,
+   "reasons": [
+    "129 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing: Toll Brothers says buyers pulled back as mortgage rates rose'"
+   ]
+  },
+  {
+   "t": "PWR",
+   "score": 0.2335848196894309,
+   "attention": 0.007658696443164422,
+   "reasons": [
+    "85 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.23354999501256082,
+   "attention": 0.007656474168730978,
+   "reasons": [
+    "108 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing: Toll Brothers says buyers pulled back as mortgage rates rose'"
+   ]
+  },
+  {
+   "t": "KBH",
+   "score": 0.23031743913137745,
+   "attention": 0.007452977528653654,
+   "reasons": [
+    "121 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing: Toll Brothers says buyers pulled back as mortgage rates rose'"
+   ]
+  },
+  {
+   "t": "FTNT",
+   "score": 0.2258888382994037,
+   "attention": 0.007182938878642369,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software: the fall held to the close'"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.22453431583219097,
+   "attention": 0.007102315990209554,
+   "reasons": [
+    "54 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "JCI",
+   "score": 0.2227452379951403,
+   "attention": 0.0069972131243227435,
+   "reasons": [
+    "76 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "RBRK",
+   "score": 0.22206535949564526,
+   "attention": 0.00695768142686847,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software: the fall held to the close'"
+   ]
+  },
+  {
+   "t": "LITE",
+   "score": 0.2142999018767265,
+   "attention": 0.006521693905799226,
+   "reasons": [
+    "55 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "ETN",
+   "score": 0.21199645132495964,
+   "attention": 0.006397701098224568,
+   "reasons": [
+    "139 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "ZS",
+   "score": 0.2117619658079152,
+   "attention": 0.006385211902347382,
+   "reasons": [
+    "56 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software: the fall held to the close'"
+   ]
+  },
+  {
+   "t": "VRT",
+   "score": 0.21065544822670157,
+   "attention": 0.006326604615667909,
+   "reasons": [
+    "82 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.21056424879628308,
+   "attention": 0.006321798252827126,
+   "reasons": [
+    "170 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.2097523452407558,
+   "attention": 0.0062791702025586146,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the day closed where midday left it'"
+   ]
+  }
+ ]
+}
