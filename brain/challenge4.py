@@ -103,9 +103,12 @@ def tickets() -> tuple[Ticket, ...]:
 
 TICKETS = tickets()
 
-# Declared from the study of windows that ended by 2026-09-30 (research/challenge/study4-2026-10.json), before
-# October was run.
-DECLARED: str | None = None
+# Declared from the study of windows that ended by 2026-09-30 (research/challenge/study4-2026-10.json): S1h
+# again, the one likeliest 20%+ day by S1, kept while in the top five ($1,000 or more at the end in 2.1% of 668
+# earlier windows). The best option ticket by the same order (QQQ calls a month out, all the money) ended there
+# in 0.7% and lost nearly everything in 97%. S1h is one of the twenty rules already run on October with nothing
+# borrowed, so there is no second run: its result stands (research/challenge/run3-2026-10.json).
+DECLARED: str | None = "S1h"
 
 
 def label(key: str) -> str:
@@ -323,13 +326,16 @@ def cmd(a) -> int:
         (out / "study4-2026-10.json").write_text(json.dumps({"known": KNOWN, "chosen": best["key"], "rows": rows},
                                                             indent=1))
         return 0
-    p = out / "run4-2026-10.json"
+    if DECLARED is None:
+        raise SystemExit("no rule declared: read the study, set challenge4.DECLARED, commit, then run")
+    option = any(t.key == DECLARED for t in TICKETS)
+    p = out / ("run4-2026-10.json" if option else "run3-2026-10.json")
     if a.what == "run":
-        if DECLARED is None:
-            raise SystemExit("no rule declared: read the study, set challenge4.DECLARED, commit, then run")
-        if not any(t.key == DECLARED for t in TICKETS):
-            raise SystemExit(f"the declared rule {DECLARED} is one of the twenty already run with nothing "
-                             f"borrowed: python -m brain challenge3 show")
+        if not option:
+            print(f"The declared rule is {DECLARED}, one of the twenty already run on October with nothing "
+                  f"borrowed: there is no second run. Its result stands:")
+            challenge3.show_run(json.loads(p.read_text()))
+            return 0
         if p.exists() and not a.again:
             raise SystemExit(f"already run once: {p} (python -m brain challenge4 show)")
         res = {"rule": DECLARED, "label": label(DECLARED), **run_ticket(bank.view(), DECLARED)}
@@ -356,13 +362,20 @@ def cmd(a) -> int:
               f"at $200 or more, {int((fin > 100).sum())} above $100, {int((fin < 10).sum())} under $10; the "
               f"middle one ended at ${float(np.median(fin)):,.2f}.")
         return 0
-    show_run(json.loads(p.read_text()))
+    if a.what == "ticket":                       # one ticket rule over the month, in full (after the fact)
+        key = a.key or challenge3.order([r for r in json.loads((out / "study4-2026-10.json").read_text())["rows"]
+                                         if any(t.key == r["key"] for t in TICKETS)])[0]["key"]
+        print("After the fact, not part of the run:")
+        show_run({"rule": key, "label": label(key), **run_ticket(bank.view(), key)})
+        return 0
+    (show_run if option else challenge3.show_run)(json.loads(p.read_text()))
     return 0
 
 
 def add_cli(sub) -> None:
     p = sub.add_parser("challenge4", help="the $100 challenge with options allowed and nothing borrowed, "
                                           "October 2026 (docs/CHALLENGE.md)")
-    p.add_argument("what", choices=("study", "run", "show", "after"))
+    p.add_argument("what", choices=("study", "run", "show", "after", "ticket"))
+    p.add_argument("--key", help="with ticket: the option rule to show (default: the best by the declared order)")
     p.add_argument("--again", action="store_true", help="run again over a saved run (say why in the write-up)")
     p.set_defaults(fn=cmd)
