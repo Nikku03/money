@@ -412,3 +412,18 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The explorer page had been carrying prices and dollar volumes inside its "why" text since it was built; scrubbed
   for version 40 and noted in MEMORY.md. The permanent fix is a code change and waits for the person's OK.
 
+## 2026-12-08 the challenge with options allowed: the same rule, the same $79.40
+- Before the open: Thor (-10%) after Toll, both saying on the record that higher rates cut demand; Academy
+  (-15%) and Ollie's (-7.5%) on results whose profit growth came from tax, buybacks and refunds; BKV withdrew its
+  $475 million share sale; a small bounce in AI hardware with Nvidia's quarterly report still unfiled. Cases
+  614c3161, fa4a5899, 5b709e17. Explorer Version 41, prices scrubbed by hand again.
+- The person: any market, options too, but no leverage. Read as October again with options allowed.
+- Alpha Vantage's option history is a paid plan (refused), so option prices are estimated from the volatility
+  indexes; said so everywhere. Built `brain/challenge4.py` (72 tickets on SPY and QQQ), committed the grid and
+  the order before any study, then studied windows to 2026-09-30.
+- By the declared order the rule is S1h again; the best option ticket reached $1,000 in 0.7% of windows and
+  lost nearly everything in 97%. No second run: $79.40 stands. After the fact no option ticket made money in
+  October.
+- Left out and said: options on single stocks, bitcoin funds and currencies; a live month needs its rule
+  declared before it starts.
+

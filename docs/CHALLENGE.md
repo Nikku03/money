@@ -464,3 +464,71 @@ What they show together: without borrowing the same rule made 15% one month and 
 what the study said of it (it loses money in more than half of months, and its usual end is about $91). The
 $1,000 came only with twenty times the money on a market that then fell 40%. None of the four is an edge, and
 the two unleveraged months are the fairer picture of what $100 does in a month.
+
+## October again, options allowed, nothing borrowed (2026-12-08)
+
+The person, after the run with nothing borrowed had left options out: "ok, heres the thing for test you can
+trade in anything, options, crypto, stocks, forex, but you can't use leverage." Read as: the same test (the
+$100, October 1 to November 1), with options now allowed. Buying a call or a put borrows nothing; the most it
+can lose is what was paid. Margin, short sales, selling options and futures stay out.
+
+`brain/challenge4.py` (`python -m brain challenge4 study|run|show|after|ticket`), tests in
+`tests/test_challenge4.py`.
+
+**The candidates: 92 rules.** The twenty of the run with nothing borrowed (sixteen stock rules; bitcoin, ether,
+euros, yen held) and 72 option tickets: calls, puts, or whichever side the 20-session trend points to; on the
+S&P 500 fund (SPY) or the Nasdaq 100 fund (QQQ); a week (5 sessions) or the month (21) to expiry; the strike at
+the price, or one or two usual moves away; all the money each time, or half. Calls and puts stand side by side:
+the agent had seen October (SPY -1.1%), so the grid is the mirror-image one.
+
+**What a ticket costs is estimated, not quoted.** The bank holds no past option quotes and the data service's
+option history is a paid plan (the request was refused on 2026-12-08). So the price is the standard formula
+(Black-Scholes on the forward) fed with the market's own published volatility indexes at the entry close (VIX
+and VIX9D for SPY; VXN for QQQ), a surcharge for puts below the price, then 5% and a cent on top for the spread
+and the estimate's error, and $0.65 a contract. What a ticket pays at expiry is not estimated: the fund's real
+close against the strike, less 2% and the fee. A contract covers 100 shares, so with $100 the strike moves away
+from the price until one whole contract is affordable: on a fund priced near $700 that is a ticket far from the
+price. The clock: the first ticket is bought at the close of October 1, the next at each expiry close, the book
+closed at the close of October 30; the trend reads closes before the entry session.
+
+**The order of choice is the one already declared** (`challenge3.order`): the highest share of earlier windows
+that ended at $1,000 or more, then $500, $200, the mean end. The engine, the grid, the estimate and the order
+were committed (7f27f85) before any option study was run.
+
+**The study (windows that ended by 2026-09-30; `research/challenge/study4-2026-10.json`).** Over 668 windows:
+
+| rule | $1,000+ at the end | lost money | mean end | median end |
+|---|---|---|---|---|
+| S1h: the one likeliest 20%+ day, kept | 2.1% | 58% | $142 | $91 |
+| S2h: the two likeliest, kept | 1.2% | 50% | $133 | $100 |
+| OQCM0F: QQQ calls a month out, all the money (the best option ticket) | 0.7% | 97% | $31 | $3 |
+| OQCW0F: QQQ calls a week out, all the money | 0.6% | 98% | $67 | $2 |
+
+No option ticket of the 72 had a mean end above $100; the average of their mean ends was $22. The best single
+window of any rule was a weekly QQQ call ticket that turned $100 into $23,980, once.
+
+**Declared: S1h again** (c9335be), the first by the order. It is one of the twenty rules already run on October
+with nothing borrowed, so there is no second run: **the result stands at $79.40; $1,000 was never reached.**
+
+**After the fact, not part of the run** (`challenge4 after`, `challenge4 ticket`). Over October no option
+ticket ended above $100: 46 of the 72 ended under $10 and the best kept $65.13 (half the money never staked).
+The best option ticket by the declared order, QQQ calls a month out, bought one call 12% above the price for
+$99.57; QQQ ended the month 6.9% below the entry and the ticket expired worthless: $0.43. Of all 92 rules, 6
+ended above $100, none at $200 or more.
+
+**What this does and does not show.** With the rule fixed in advance, allowing options changed nothing: fairly
+priced index options lose on average (the buyer pays for the chance), and $100 only buys the far-off ones. It
+does not cover options on single stocks, bitcoin funds or currencies: there is no published volatility index
+to estimate their prices from, and those are where ten-fold tickets mostly happen (and where the seller charges
+most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
+or a run in a month not yet lived.
+
+**The five answers, side by side.**
+
+| run | rule fixed before | end |
+|---|---|---|
+| November, stocks only | S1h | $114.58 |
+| November, any market, 20x borrowed, closed at $1,000 | BTCTp20 | $1,000.00 on November 14 |
+| November, any market, 20x borrowed, no upper limit | BTCTp20, the same | $1,645.59, by way of $2,830 and $87.55 |
+| October, nothing borrowed | S1h, chosen again on earlier months | $79.40 |
+| October, nothing borrowed, options allowed | S1h, chosen among 92 rules | $79.40 (the same run) |

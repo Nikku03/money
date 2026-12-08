@@ -430,7 +430,7 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Old-years rows are kept outside git: `var/moon_train.npz` (features, outcomes) and `var/moon_train_fwd.npz`.
 - Not built, offered: dated events (FDA decisions, trial results); option prices and short interest (paid data).
 
-## The $100 challenge (2026-12-06; `docs/CHALLENGE.md`, `brain/challenge.py`, `brain/challenge2.py`, `brain/challenge3.py`)
+## The $100 challenge (2026-12-06, 12-08; `docs/CHALLENGE.md`, `brain/challenge.py`, `brain/challenge2.py`, `brain/challenge3.py`, `brain/challenge4.py`)
 
 - The person: "imagine you are living in 5 november 2026. its 9 am today. and i have just given you 100 dollars and
   told you to trade. target by end of month is 1000 dollars ... no cheating or peeking in future ... you have 30 days."
@@ -486,6 +486,20 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   day early, so the study read them only to 2026-09-29.
 - Quote the four runs together: November stocks $114.58; any market closed at $1,000; no limit $1,645.59; October
   nothing borrowed $79.40. Without borrowing the rule made 15% one month and lost 21% the next. None is an edge.
+- **October again, options allowed, nothing borrowed (2026-12-08).** The person: "ok, heres the thing for test you
+  can trade in anything, options, crypto, stocks, forex, but you can't use leverage." Read as the same October
+  test with options now allowed (bought outright; no margin, short or option selling). `brain/challenge4.py`
+  (`python -m brain challenge4 study|run|show|after|ticket`): 72 option tickets on SPY and QQQ (calls, puts or
+  the trend's side; a week or the month; at the price or 1-2 usual moves away; all or half the money) beside the
+  twenty rules. No past option quotes exist here: Alpha Vantage's option history answered "premium endpoint" on
+  2026-12-08, so ticket prices are estimated (Black-Scholes on VIX, VIX9D, VXN, a surcharge for low puts, +5% and
+  a cent, $0.65 a contract); the payoff is the fund's real close. Whole contracts: $100 buys only far-off strikes.
+  Engine, grid and order committed before any option study (7f27f85). Study to 2026-09-30: S1h first again (2.1%
+  at $1,000+); best option ticket OQCM0F 0.7%, lost nearly all in 97%; no ticket's mean end above $100 (average
+  $22). Declared S1h (c9335be): already run, so no second run; **$79.40 stands**. After the fact: no option
+  ticket ended October above $100, 46 of 72 under $10, OQCM0F $0.43 (one QQQ call 12% above the price; QQQ fell
+  6.9%). Not covered: options on single stocks, bitcoin funds, currencies (no volatility index to price from).
+  If the person meant a live month instead of October, the rule has to be declared before that month starts.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.

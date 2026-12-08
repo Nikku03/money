@@ -1,0 +1,648 @@
+{
+ "rows": [
+  {
+   "key": "OSCW0F",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike at the price, all the money each time",
+   "final": 1.3032253090659438,
+   "low": 1.3032253090659438,
+   "high": 100.0
+  },
+  {
+   "key": "OSCW0H",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike at the price, half the money each time",
+   "final": 8.812293470708283,
+   "low": 8.812293470708283,
+   "high": 100.0
+  },
+  {
+   "key": "OSCW1F",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 1.3032253090659438,
+   "low": 1.3032253090659438,
+   "high": 100.0
+  },
+  {
+   "key": "OSCW1H",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 8.812293470708283,
+   "low": 8.812293470708283,
+   "high": 100.0
+  },
+  {
+   "key": "OSCW2F",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 5.617428959074175,
+   "low": 5.617428959074175,
+   "high": 100.0
+  },
+  {
+   "key": "OSCW2H",
+   "label": "calls on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 11.641298506034682,
+   "low": 11.641298506034682,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM0F",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike at the price, all the money each time",
+   "final": 1.326032585177657,
+   "low": 1.326032585177657,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM0H",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike at the price, half the money each time",
+   "final": 52.212379500118374,
+   "low": 52.212379500118374,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM1F",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 1.326032585177657,
+   "low": 1.326032585177657,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM1H",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 52.212379500118374,
+   "low": 52.212379500118374,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM2F",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 30.258018905584876,
+   "low": 30.258018905584876,
+   "high": 100.0
+  },
+  {
+   "key": "OSCM2H",
+   "label": "calls on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 65.12900945279245,
+   "low": 65.12900945279245,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW0F",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike at the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW0H",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike at the price, half the money each time",
+   "final": 7.954417381529715,
+   "low": 7.954417381529715,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW1F",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW1H",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 7.954417381529715,
+   "low": 7.954417381529715,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW2F",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSPW2H",
+   "label": "puts on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 7.954417381529715,
+   "low": 7.954417381529715,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM0F",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike at the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM0H",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike at the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM1F",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM1H",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM2F",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSPM2H",
+   "label": "puts on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW0F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike at the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW0H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike at the price, half the money each time",
+   "final": 7.617737056681287,
+   "low": 7.617737056681287,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW1F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW1H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 7.617737056681287,
+   "low": 7.617737056681287,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW2F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 4.241391472221238,
+   "low": 4.241391472221238,
+   "high": 100.0
+  },
+  {
+   "key": "OSTW2H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 10.767393579422961,
+   "low": 10.767393579422961,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM0F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike at the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM0H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike at the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM1F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM1H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM2F",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 0.7253130563855024,
+   "low": 0.7253130563855024,
+   "high": 100.0
+  },
+  {
+   "key": "OSTM2H",
+   "label": "calls when it is above its 20-session average, else puts on the S&P 500 fund (SPY), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 51.30136144100101,
+   "low": 51.30136144100101,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW0F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, all the money each time",
+   "final": 0.4428946023782867,
+   "low": 0.4428946023782867,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW0H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, half the money each time",
+   "final": 7.934639505928319,
+   "low": 7.934639505928319,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW1F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.4428946023782867,
+   "low": 0.4428946023782867,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW1H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 7.934639505928319,
+   "low": 7.934639505928319,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW2F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 1.3475407020459045,
+   "low": 1.3475407020459045,
+   "high": 100.0
+  },
+  {
+   "key": "OQCW2H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 11.503379760686773,
+   "low": 11.503379760686773,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM0F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, all the money each time",
+   "final": 0.4263767257160538,
+   "low": 0.4263767257160538,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM0H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM1F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.4263767257160538,
+   "low": 0.4263767257160538,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM1H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM2F",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 3.2716514665429344,
+   "low": 3.2716514665429344,
+   "high": 100.0
+  },
+  {
+   "key": "OQCM2H",
+   "label": "calls on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW0F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, all the money each time",
+   "final": 1.8229485378080597,
+   "low": 1.8229485378080597,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW0H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, half the money each time",
+   "final": 12.937328387777482,
+   "low": 12.937328387777482,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW1F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 1.8229485378080597,
+   "low": 1.8229485378080597,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW1H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 12.937328387777482,
+   "low": 12.937328387777482,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW2F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 1.8229485378080597,
+   "low": 1.8229485378080597,
+   "high": 100.0
+  },
+  {
+   "key": "OQPW2H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 12.937328387777482,
+   "low": 12.937328387777482,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM0F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, all the money each time",
+   "final": 1.8040161595486808,
+   "low": 1.8040161595486808,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM0H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, half the money each time",
+   "final": 51.8221056627496,
+   "low": 51.8221056627496,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM1F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 1.8040161595486808,
+   "low": 1.8040161595486808,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM1H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 51.8221056627496,
+   "low": 51.8221056627496,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM2F",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 1.8040161595486808,
+   "low": 1.8040161595486808,
+   "high": 100.0
+  },
+  {
+   "key": "OQPM2H",
+   "label": "puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 51.8221056627496,
+   "low": 51.8221056627496,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW0F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, all the money each time",
+   "final": 0.4428946023782867,
+   "low": 0.4428946023782867,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW0H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike at the price, half the money each time",
+   "final": 7.520321610760195,
+   "low": 7.520321610760195,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW1F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.4428946023782867,
+   "low": 0.4428946023782867,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW1H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike one usual move from the price, half the money each time",
+   "final": 7.520321610760195,
+   "low": 7.520321610760195,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW2F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 1.3475407020459045,
+   "low": 1.3475407020459045,
+   "high": 100.0
+  },
+  {
+   "key": "OQTW2H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), a week to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 11.186611798847473,
+   "low": 11.186611798847473,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM0F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, all the money each time",
+   "final": 0.4263767257160538,
+   "low": 0.4263767257160538,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM0H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike at the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM1F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, all the money each time",
+   "final": 0.4263767257160538,
+   "low": 0.4263767257160538,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM1H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike one usual move from the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM2F",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, all the money each time",
+   "final": 3.2716514665429344,
+   "low": 3.2716514665429344,
+   "high": 100.0
+  },
+  {
+   "key": "OQTM2H",
+   "label": "calls when it is above its 20-session average, else puts on the Nasdaq 100 fund (QQQ), the month to expiry, the strike two usual moves from the price, half the money each time",
+   "final": 51.63582573327147,
+   "low": 51.63582573327147,
+   "high": 100.0
+  },
+  {
+   "key": "S1d",
+   "label": "the 1 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 106.96618912635465,
+   "low": 104.74224151625474,
+   "high": 174.99814011368136
+  },
+  {
+   "key": "S1h",
+   "label": "the 1 likeliest 20%+ days (S1), kept while in the top 5",
+   "final": 79.40184156568071,
+   "low": 71.7867035392433,
+   "high": 119.93766242161477
+  },
+  {
+   "key": "S2d",
+   "label": "the 2 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 92.75781904062137,
+   "low": 92.80798078646086,
+   "high": 154.209553428501
+  },
+  {
+   "key": "S2h",
+   "label": "the 2 likeliest 20%+ days (S1), kept while in the top 6",
+   "final": 103.40082264097212,
+   "low": 95.77804126932867,
+   "high": 147.86122534028817
+  },
+  {
+   "key": "S3d",
+   "label": "the 3 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 91.90344183183939,
+   "low": 92.05195722338034,
+   "high": 143.4864248427217
+  },
+  {
+   "key": "S3h",
+   "label": "the 3 likeliest 20%+ days (S1), kept while in the top 9",
+   "final": 132.86223093559977,
+   "low": 108.29832248145794,
+   "high": 141.66285237438447
+  },
+  {
+   "key": "S5d",
+   "label": "the 5 likeliest 20%+ days (S1), re-picked every morning",
+   "final": 89.46154446541618,
+   "low": 89.61248299693354,
+   "high": 125.75305037901671
+  },
+  {
+   "key": "S5h",
+   "label": "the 5 likeliest 20%+ days (S1), kept while in the top 15",
+   "final": 113.34294370341736,
+   "low": 101.68065121244977,
+   "high": 127.07850262694777
+  },
+  {
+   "key": "W1d",
+   "label": "the 1 widest ranges (W1), re-picked every morning",
+   "final": 99.38298711176652,
+   "low": 92.94953239646618,
+   "high": 129.266106442577
+  },
+  {
+   "key": "W1h",
+   "label": "the 1 widest ranges (W1), kept while in the top 5",
+   "final": 122.00741064763982,
+   "low": 107.8767507002801,
+   "high": 142.73094754448124
+  },
+  {
+   "key": "W2d",
+   "label": "the 2 widest ranges (W1), re-picked every morning",
+   "final": 81.57250120189546,
+   "low": 81.61729600356362,
+   "high": 114.387212963405
+  },
+  {
+   "key": "W2h",
+   "label": "the 2 widest ranges (W1), kept while in the top 6",
+   "final": 93.90929753478339,
+   "low": 93.98566717365718,
+   "high": 114.22664724379524
+  },
+  {
+   "key": "W3d",
+   "label": "the 3 widest ranges (W1), re-picked every morning",
+   "final": 92.81148452766942,
+   "low": 90.78785255706026,
+   "high": 109.63166838230171
+  },
+  {
+   "key": "W3h",
+   "label": "the 3 widest ranges (W1), kept while in the top 9",
+   "final": 99.02434653043531,
+   "low": 95.98660947113477,
+   "high": 115.82904554823119
+  },
+  {
+   "key": "W5d",
+   "label": "the 5 widest ranges (W1), re-picked every morning",
+   "final": 82.65410855546024,
+   "low": 79.46871625595207,
+   "high": 106.16697092713665
+  },
+  {
+   "key": "W5h",
+   "label": "the 5 widest ranges (W1), kept while in the top 15",
+   "final": 95.26914711987307,
+   "low": 88.96849915573542,
+   "high": 108.48895701423852
+  },
+  {
+   "key": "HBTC",
+   "label": "buy bitcoin with the $100 and hold it to the end",
+   "final": 91.07226137245867,
+   "low": 90.88494890638974,
+   "high": 101.8123476686548
+  },
+  {
+   "key": "HETH",
+   "label": "buy ether with the $100 and hold it to the end",
+   "final": 83.09211295390409,
+   "low": 82.74354946196677,
+   "high": 100.67270566110544
+  },
+  {
+   "key": "HEUR",
+   "label": "buy euros with the $100 and hold it to the end",
+   "final": 99.17559843800102,
+   "low": 98.94650079785934,
+   "high": 100.04558041933177
+  },
+  {
+   "key": "HJPY",
+   "label": "buy yen with the $100 and hold it to the end",
+   "final": 100.15425286852768,
+   "low": 99.62344943083912,
+   "high": 100.89386892777625
+  }
+ ]
+}
