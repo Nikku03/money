@@ -1,0 +1,314 @@
+{
+ "asof": "2026-12-07",
+ "at": "2026-12-08T04:22:39Z",
+ "calls": [],
+ "case_sha": "c8e7601bfa0050e7",
+ "check": "2026-12-08T0422Z",
+ "claims_noted": 0,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +1.4% since the close (its usual day: 2.9%)"
+  },
+  "d:gold": {
+   "text": "gold +0.6% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -2.3% since the close (its usual day: 3.7%)"
+  },
+  "e:TOL": {
+   "text": "TOL expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (-0.4 over 5, +0.7 over 63); 12% below its 52-week high; its usual report move 2.7%, last 1.1%; at its last eight reports it rose 50% of the time, mean -0.49 of its usual move; VIX 23.3, the market -1.6% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean -0.06%; their kinds: surprise up 43, surpris"
+  },
+  "f:AGCO:1": {
+   "text": "AGCO 8-K 1.05 at 2026-12-07T21:45Z: AGCO CORP /DE0000880266false00008802662026-12-062026-12-06 -- Item 1.05.Material Cybersecurity Incidents. \u200b On November 15, 2026, AGCO Corporation (\u201cAGCO\u201d or the \u201cCompany\u201d) detected unauthorized access by a third party to certain business and manufacturing systems of PTx, the Company\u2019s precision agriculture technology business. \u200b The Company promptly activated its incident response and business continuity protocols and has since been diligently investigating t",
+   "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+  },
+  "f:TOL:1": {
+   "text": "TOL results report (8-K 2.02) at 2026-12-07T21:39Z: FOR IMMEDIATE RELEASE -- EXHIBIT 99.1 FOR IMMEDIATE RELEASE CONTACT: Gregg Ziegler (215) 478-3820 December 7, 2026 gziegler@tollbrothers.com Toll Brothers Reports FY 2026 Fourth Quarter Results FORT WASHINGTON, Pa., December 7, 2026 -- Toll Brothers, Inc. (NYSE:TOL) (TollBrothers.com), the nation\u2019s leading builder of luxury homes, today announced results for its fourth quarter ended October 31, 2026. FY 2026's Fourth Quarter Financial Highlight",
+   "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm"
+  },
+  "f:USNA:1": {
+   "text": "USNA 8-K 8.01 at 2026-12-07T21:31Z: USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands -- USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands SALT LAKE CITY, December 7, 2026 (BUSINESS WIRE)\u2014USANA Health Sciences, Inc. (NYSE: USNA) today announced that it expects to receive pre-tax proceeds of approximately $180 million in respect of its",
+   "url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/builtbrandssale.htm"
+  },
+  "h:USNA": {
+   "text": "USNA against the market, last sessions: 12-01 +0.3%, 12-02 -7.0%, 12-03 +5.9%, 12-04 +7.2%, 12-07 +11.2%; flagged before: 12-07 17:35Z +8.6%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.1%, Russell 2000 (IWM) -0.2%, S&P 500 futures -0.8%, VIX +0.0% (after the close)"
+  },
+  "m:AGCO": {
+   "text": "AGCO (AGCO CORP /DE; Farm Machinery & Equipment) -6.0% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:COGT": {
+   "text": "COGT (Cogent Biosciences, Inc.; Pharmaceutical Preparations) -31.2% since the close (after the close), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:TOL": {
+   "text": "TOL (Toll Brothers, Inc.; Operative Builders) -9.8% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:USNA": {
+   "text": "USNA (USANA HEALTH SCIENCES INC; Medicinal Chemicals & Botanical Products) +24.7% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "n:AGCO": {
+   "text": "AGCO accounts: market value $7.1 bn; cash and equivalents $415.1 m (2026-09-30; investments not counted); long-term debt $2.6 bn (2026-09-30); revenue $10.1 bn over the four quarters to 2026-09-30; net income $279.4 m over the four quarters to 2026-09-30"
+  },
+  "n:COGT": {
+   "text": "COGT accounts: market value $6.7 bn; cash and equivalents $217.5 m (2026-09-30; investments not counted); long-term debt $223.7 m (2026-09-30); net income $-407.7 m over the four quarters to 2026-09-30; that cash alone covers about 2.1 quarters of such losses"
+  },
+  "n:TOL": {
+   "text": "TOL accounts: market value $13.7 bn; cash and equivalents $1.1 bn (2026-07-31; investments not counted); net income $1.2 bn over the four quarters to 2026-07-31"
+  },
+  "n:USNA": {
+   "text": "USNA accounts: market value $280.2 m; cash and equivalents $178.9 m (2026-10-03; investments not counted); revenue $905.6 m over the four quarters to 2026-10-03; net income $-21.2 m over the four quarters to 2026-10-03; that cash alone covers about 33.8 quarters of such losses"
+  },
+  "p:AGCO~CNH": {
+   "text": "AGCO and CNH: market-adjusted daily returns correlated 0.79 over the last 250 sessions; CNH +1.8% since the close"
+  },
+  "p:AVPT~OKTA": {
+   "text": "AVPT and OKTA: market-adjusted daily returns correlated 0.61 over the last 250 sessions; OKTA +0.2% since the close"
+  },
+  "p:TOL~DHI": {
+   "text": "TOL and DHI: market-adjusted daily returns correlated 0.87 over the last 250 sessions; DHI -1.7% since the close"
+  },
+  "p:TOL~KBH": {
+   "text": "TOL and KBH: market-adjusted daily returns correlated 0.83 over the last 250 sessions; KBH -2.0% since the close"
+  },
+  "p:TOL~LEN": {
+   "text": "TOL and LEN: market-adjusted daily returns correlated 0.79 over the last 250 sessions; LEN -0.9% since the close"
+  },
+  "p:TOL~PHM": {
+   "text": "TOL and PHM: market-adjusted daily returns correlated 0.90 over the last 250 sessions; PHM -1.5% since the close"
+  },
+  "s1": {
+   "text": "2026-12-07T22:07Z finance.yahoo.com: Cogent Biosciences stock falls 20% after FDA requires REMS for bezuclastinib -- Investing.com -- Cogent Biosciences (NASDAQ:COGT) shares plunged 20% in after-hours trading after the FDA informed the company that approval of bezuclastinib for patients with Non-Advanced Systemic Mastocytosis (NonAdvSM) would require a Risk Evaluation and Mitigation Strategy (REMS) that includes Elements to Assure Safe Use (ETASU).",
+   "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-stock-falls-20-220716984.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-07T21:30Z finance.yahoo.com: Cogent Biosciences Announces FDA Update on Ongoing Review of Bezuclastinib NDA for NonAdvanced Systemic Mastocytosis Patients -- WALTHAM, Mass. and BOULDER, Colo., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Cogent Biosciences, Inc. (Nasdaq: COGT), a biotechnology company focused on developing precision therapies for genetically defined diseases, today provided an update on the status of its New Drug Application (NDA) for bezuclastinib in patients with NonAdvanced Syst",
+   "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-announces-fda-ongoing-213000388.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-07T22:26Z finance.yahoo.com: USANA stock surges on $180M windfall from Built Brands sale -- Investing.com -- USANA Health Sciences Inc (NYSE:USNA) stock rose nearly 23% in after-hours trading Monday after the company announced it expects to receive approximately $180 million in pre-tax proceeds from the sale of its minority equity stake in Built Brands, LLC to The Hershey Company (NYSE:HSY).",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/usana-stock-surges-180m-windfall-222609677.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-07T22:53Z finance.yahoo.com: Toll Brothers stock sinks 9% on EPS miss despite revenue beat -- Investing.com -- Toll Brothers Inc (NYSE:TOL) reported fourth-quarter fiscal 2026 earnings that missed analyst expectations on profit but beat on revenue, sending shares down nearly 9% in after-hours trading Monday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-stock-sinks-9-225321802.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-07T23:18Z finance.yahoo.com: AGCO Says Cyberattack Will Affect Upcoming Earnings -- The farm equipment company has had a tough year, lowering guidance due to the effects of U.S. tariff policies.",
+   "url": "https://finance.yahoo.com/m/135b55b7-dd77-3b6c-9730-8814b26f7e03/agco-says-cyberattack-will.html?.tsrc=rss"
+  },
+  "x:COGT": {
+   "text": "COGT: the market carried -0.2% (beta 1.14); its industry (Pharmaceutical Preparations, 146 stocks) moved +0.0%; left over after the market and its drivers -31.0%"
+  },
+  "x:TOL": {
+   "text": "TOL: the market carried -0.1% (beta 0.87); 10-year yield carried -0.0% (-26.51% per point, t -11.6); its industry (Operative Builders, 12 stocks) moved -0.0%; left over after the market and its drivers -9.7%"
+  },
+  "z:COGT": {
+   "text": "COGT mosaic: at the close of 2026-12-07, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.3% (the usual stock: 0.3%); a sale of new shares 9.7% (the usual stock: 0.9%; raised most by 4 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "After the close on Monday Dec 7. The day ended as it stood at midday, a little worse: AP has the S&P 500 -1.0%, the Nasdaq composite -1.5%, the Dow -0.7% and the Russell 2000 -1.7%, with Nvidia the heaviest weight on the index and Tesla next. Treasury yields barely moved, so this was not a rates shock. After the close the index funds are flat (S&P 500 -0.1%, Nasdaq 100 -0.1%, k). The engine's futures line reads -0.8%, but I checked it: the futures' daily row for Monday is not posted yet, so that figure still compares with Friday's close; against Monday's close the futures are about flat. Oil is -2.3% since the close, gold +0.6%, bitcoin +1.4%. Only 2 stocks are outside their 9-in-10 range after hours (Cogent, USANA) and 6 outside their 2-in-3. How the day settled the morning's open questions: Nvidia has not filed its quarterly report (its only new filing is a routine notice of a proposed share sale); no price for BKV's share sale is on record and it closed -35.8%, worse than at midday; Modexus closed +32.6% with no announcement; Brighthouse closed -18.3% and Tesla -10.4%; Merit Medical closed +10.0%. Dillard's (-12.5%), IDT (+9.0%) and Perimeter (-7.7%) closed further out, still with no cause found.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+   "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-08T0422Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-07T21:26:55Z",
+    "quote": "Nvidia was the heaviest weight on the S&P 500 after it delayed the filing of its quarterly report",
+    "says": "AP (Dec 7, after the close): the S&P 500 fell 1%, the Dow 0.7%, the Nasdaq composite 1.5% and the Russell 2000 1.7%; Nvidia was the heaviest weight on the S&P 500 after it delayed its quarterly report, Tesla next after ending talks with SpaceX; oil fell and bitcoin steadied",
+    "tier": "reported",
+    "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-07T21:00:00Z",
+    "quote": "Treasury yields barely moved",
+    "says": "24/7 Wall St. (Dec 7, at the close): technology took the heaviest hit; Treasury yields barely moved, so the selling was investors cutting positions before the Fed, not a rates shock; by sector, communication services +1.7%, technology, industrials and consumer discretionary each -2.2%; the 10-year yield 5.01%",
+    "tier": "reported",
+    "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "In proportion (my arithmetic): 31% of a $6.7 billion company (n:COGT) is about $2.1 billion. The release says no case of severe liver injury has been seen in these patients; the FDA's concern is what could happen in wider use. This is not a rejection: it is a delay plus a rule that makes the drug harder to prescribe, for the use that was due a decision this month, which is why the fall is this large (inferred). The engine's FDA calendar held the December 30 date (named in three of Cogent's 8-Ks); it stays there, wrongly, until a filing names a new one. Before tonight the mosaic gave Cogent a 9.7% chance of a share sale in 20 sessions against 0.9% for the usual stock (z:COGT): a chance that a filing comes, not a direction.",
+    "cause": "The company's own release, as carried by Yahoo (s2; no 8-K is filed yet): late in its review the FDA told Cogent it will require a safety programme with restricted use (a REMS with elements to assure safe use) as part of any approval of bezuclastinib in non-advanced systemic mastocytosis, citing the potential for severe liver injury; Cogent expects its decision date of December 30, 2026 to be extended. -31.2% after hours, outside its 9-in-10 range (m:COGT).",
+    "evidence": [
+     "s2",
+     "s1",
+     "m:COGT",
+     "n:COGT",
+     "z:COGT",
+     "x:COGT"
+    ],
+    "kind": "reported",
+    "t": "COGT"
+   },
+   {
+    "beneath": "In proportion (the detective's card and my arithmetic): $159 million after tax is 57% of USANA's whole market value of $280 million (n:USNA). The stock had already risen about a quarter over the three sessions before, Hershey's purchase having been announced earlier (h:USNA); with tonight's jump its value is up roughly $125 million from last Wednesday, so the market has priced most, not all, of the cash. The cash is not received until the deal closes, and it is a one-off: USANA's own business lost $21 million over the last four quarters.",
+    "cause": "First-hand (case 371a85da; USANA's release on its 8-K, f:USNA:1): USANA expects about $180 million before tax, about $159 million after, for its minority stake in Built Brands when Hershey completes its purchase of that company, expected in the first quarter of 2027; it paid $20 million for the stake in December 2020. +24.7% after hours, outside its 9-in-10 range (m:USNA).",
+    "evidence": [
+     "f:USNA:1",
+     "m:USNA",
+     "n:USNA",
+     "h:USNA",
+     "s3"
+    ],
+    "kind": "verified",
+    "t": "USNA"
+   },
+   {
+    "beneath": "In proportion (my arithmetic): 6% of $7.1 billion (n:AGCO) is about $430 million. The filing gives no figure for the loss, and the incident was detected three weeks before it was disclosed; the filing is dated December 6, when AGCO determined the effect was likely to be material. Its closest partner, CNH, is +1.8% after hours (p:AGCO~CNH); read-through, untested: orders AGCO cannot fill may go to rivals.",
+    "cause": "First-hand (case 7e4521f5; AGCO's 8-K under the cyber-incident item, f:AGCO:1): on November 15 AGCO detected unauthorized access to systems of PTx, its precision-farming technology business; some PTx plants are temporarily down and some orders cannot be filled; AGCO says the incident is reasonably likely to have a material impact on its fourth-quarter and full-year 2026 results, that it expects to recover a meaningful part of the lost revenue, and that it has found no sign of a wider breach. -6.0% after hours, outside its 2-in-3 range (m:AGCO).",
+    "evidence": [
+     "f:AGCO:1",
+     "m:AGCO",
+     "n:AGCO",
+     "p:AGCO~CNH",
+     "s9"
+    ],
+    "kind": "verified",
+    "t": "AGCO"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Treasury yields barely moved, so the day was investors cutting what they hold most of before Wednesday's Fed decision, not a new shock (reported). AP notes it is the S&P 500's first back-to-back loss of this size since AI stocks steadied two weeks ago. Nothing new is on record: Nvidia's quarterly report is still not filed. Nvidia is -0.4% after hours. Read-through, untested: Broadcom's report later this week is the next first-hand evidence on orders.",
+    "cause": "Reported (AP, read): Nvidia was the heaviest weight on the S&P 500 after it delayed its quarterly report. At the close, against Friday: Nvidia -5.7%, Sandisk -11.4%, Micron -6.7%, Super Micro -5.9%, Dell -5.9%, Teradyne -5.9%, CoreWeave -5.7%, Western Digital -5.3%, AMD -5.0%, Intel -4.9%, Lumentum -4.4%, Qualcomm -3.7%, Marvell -3.4%, Oracle -2.8%, Broadcom -2.2%. The power and cooling makers closed near their lows: Bloom Energy -9.4%, Vertiv -8.8%, GE Vernova -6.8%, Johnson Controls -5.0%, Quanta -4.9%, Eaton -4.3%. The buyers of the equipment closed up: Meta +4.0%, Microsoft +1.9%, Apple +1.0%, Alphabet +0.9%, Amazon +0.3%.",
+    "evidence": [
+     "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+     "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr",
+     "k"
+    ],
+    "kind": "reported",
+    "mechanism": "Inferred, unchanged from midday and confirmed by the close: the sellers of AI equipment fell and its buyers rose, which is a fear about spending on the equipment, not about technology as a whole. The sector figures say the same from another side (reported, 24/7 Wall St.): communication services, where Meta and Alphabet sit, +1.7%; technology and industrials, where the chips and the power and cooling makers sit, each -2.2%.",
+    "members": [
+     "NVDA",
+     "SNDK",
+     "MU",
+     "SMCI",
+     "DELL",
+     "TER",
+     "CRWV",
+     "WDC",
+     "AMD",
+     "INTC",
+     "LITE",
+     "QCOM",
+     "MRVL",
+     "ORCL",
+     "AVGO",
+     "BE",
+     "VRT",
+     "GEV",
+     "JCI",
+     "PWR",
+     "ETN"
+    ],
+    "name": "AI hardware: the day closed where midday left it",
+    "watch": "Nvidia's quarterly report on EDGAR by Wednesday December 9; the Fed the same day; Broadcom's report later in the week."
+   },
+   {
+    "beneath": "In proportion: 9.8% is about $1.3 billion of a $13.7 billion company (n:TOL), and about 3.6 times its usual move on a report (2.7%, e:TOL), so this is a real surprise, not noise. Toll sells the most expensive homes, to buyers who depend least on a mortgage; my inference is that if its buyers pulled back, builders selling to first-time buyers face at least as much, which the smaller after-hours falls of the others only begin to price. The engine's card before the report gave no lean (49% of similar setups rose): it did not see this coming, and nothing tested here would have. Read-through, untested: other homebuilders, and the suppliers and lenders that depend on new homes.",
+    "cause": "First-hand (Toll Brothers' results release on its 8-K, f:TOL:1): in the quarter to October 31 the value of home contracts signed fell to $2.11 billion from $2.53 billion a year earlier (2,217 homes against 2,598), the backlog fell to $4.81 billion from $5.49 billion, the gross margin on homes fell to 23.0% from 25.5%, and earnings were $4.11 a share against $4.58. Its chief executive said the company saw a meaningful slowdown in buyer demand as mortgage rates rapidly increased. The press adds that earnings missed the analysts' $4.85 and that the company guides to 8,500 to 9,500 homes delivered in fiscal 2027 (s6); it delivered 10,484 in fiscal 2026 (f:TOL:1). Toll is -9.8% after hours, outside its 2-in-3 range (m:TOL); other builders are lower with it: KB Home -2.0%, D.R. Horton -1.7%, PulteGroup -1.5%, Lennar -0.9%.",
+    "evidence": [
+     "f:TOL:1",
+     "m:TOL",
+     "x:TOL",
+     "n:TOL",
+     "e:TOL",
+     "s6",
+     "p:TOL~KBH",
+     "p:TOL~DHI",
+     "p:TOL~PHM",
+     "p:TOL~LEN",
+     "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+    ],
+    "kind": "verified",
+    "mechanism": "My arithmetic on the release: contracts signed are down 17% by value and 15% by homes, the backlog is down 12%, and the delivery guide is 9% to 19% below last year's. The quarter itself was not the problem (revenue rose); what the price is taking in is that fewer homes were sold for next year and each earns less. Of all the movers tonight Toll is the one most tied to the 10-year yield (x:TOL), and the 10-year stands near 5% with a Fed rise expected on Wednesday.",
+    "members": [
+     "TOL",
+     "KBH",
+     "DHI",
+     "PHM",
+     "LEN"
+    ],
+    "name": "Housing: Toll Brothers says buyers pulled back as mortgage rates rose",
+    "watch": "The other builders at Tuesday's open; mortgage rates after Wednesday's Fed decision; Toll's call for what it says about November."
+   },
+   {
+    "beneath": "After hours they are flat (Okta +0.2%, Tenable +0.1%, in the partner lines of p:AVPT~OKTA), so the selling stopped with the session. The other midday theme also held: Viking -6.9% and Structure -6.3% on the day of Lilly's trial result, with Lilly +0.3%.",
+    "cause": "Inferred, as at midday: no company news. At the close Rubrik -9.9%, Okta -8.6%, CrowdStrike -8.2%, Zscaler -7.8%, Cloudflare -5.7%, Fortinet -5.5%, Palo Alto -2.5%. The closing report names CrowdStrike among the day's biggest movers without a company cause.",
+    "evidence": [
+     "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr",
+     "p:AVPT~OKTA"
+    ],
+    "kind": "inferred",
+    "mechanism": "Inferred. Last week's winners from the encryption worry were sold with the rest of expensive technology. Zscaler follows CrowdStrike through the agreed share-exchange ratio of their deal.",
+    "members": [
+     "RBRK",
+     "OKTA",
+     "CRWD",
+     "ZS",
+     "NET",
+     "FTNT",
+     "PANW"
+    ],
+    "name": "Security software: the fall held to the close",
+    "watch": "Whether they steady on Tuesday if the hardware selling stops."
+   }
+  ],
+  "threads": [
+   "Nvidia: the quarterly report within the extension (by Wednesday December 9); not filed as of the scan's reading. Press only: AP reports testimony, released Monday, that Nvidia accepted undisclosed conditions from China's regulator for its 2020 Mellanox purchase; I could read the headline, not the story.",
+   "The Fed decides on Wednesday December 9 at 2 pm in Washington; the press reports a quarter-point rise as overwhelmingly priced.",
+   "Housing after Toll Brothers: the other builders at the open, and what Toll says on its call.",
+   "Cogent: an 8-K with the FDA's new timing; the engine's FDA calendar still shows December 30.",
+   "BKV: the price of its share sale; it closed -35.8% with none on record.",
+   "Modexus: an announcement by Samsung or the company (press only; Samsung told the Korea Exchange it will say more by January 6, 2027).",
+   "Brighthouse: a new buyer or none. Tesla and SpaceX: whether talks resume.",
+   "Dillard's: its $35 special dividend (record date December 11) will look like a fall in the prices when it goes ex; Dillard's, IDT and Perimeter: a reason for Monday's moves, or none.",
+   "Reports: AutoZone, Core & Main, Academy and others before Tuesday's open; Lululemon, Synopsys and others after Tuesday's close; Broadcom and Adobe later. Exelixis's FDA date fix still waits for the person's OK; Vanda's date is December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "GBDC",
+    "tried": "+3.8% after hours, outside its 2-in-3 range. No filing since the close and no story; its partners are flat. Likely a thin after-hours print."
+   },
+   {
+    "t": "AVPT",
+    "tried": "+6.0% after hours, outside its 2-in-3 range. No filing since the close and no story; its partners are flat. Likely a thin after-hours print."
+   },
+   {
+    "t": "DDS",
+    "tried": "-12.5% at Monday's close, with no filing that day and no story. I read the quarterly report it filed on Friday evening: nothing in it is new against its November results (comparable sales +1%, transactions -4%). It does restate a special dividend of $35.00 a share for holders of record on December 11: when the stock starts trading without that dividend its price will drop by about that much, and that will not be a fall. Shops fell as a group on Monday (Five Below -8.7%, Kohl's -5.8%, Macy's -4.1%) with no cause found."
+   },
+   {
+    "t": "IDT",
+    "tried": "+9.0% at Monday's close. Its last filings are its results of Thursday evening, December 3; nothing since, and no story dated Monday. Possibly a late reaction to those results; I found no page saying so."
+   },
+   {
+    "t": "PRM",
+    "tried": "-7.7% at Monday's close. No filing since November 5 and no story dated Monday."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-08T04:29:25Z",
+ "sourced": {
+  "AGCO": "the company's own filing or release",
+  "AI hardware: the day closed where midday left it": "press only",
+  "COGT": "press only",
+  "Housing: Toll Brothers says buyers pulled back as mortgage rates rose": "the company's own filing or release",
+  "Security software: the fall held to the close": "press only",
+  "USNA": "the company's own filing or release"
+ }
+}

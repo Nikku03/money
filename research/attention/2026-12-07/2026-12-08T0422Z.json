@@ -1,0 +1,802 @@
+{
+ "check": "2026-12-08T0422Z",
+ "asof": "2026-12-07",
+ "built_at": "2026-12-08T04:33:56Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 40,
+ "focus": [
+  {
+   "t": "COGT",
+   "company": "Cogent Biosciences, Inc.",
+   "move": -0.3116714501775033,
+   "z": -10.513195449194031,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6197358426345643,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.995,
+    "news": 0.3,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.775
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of a sale of new shares 9.7% against 0.9% usually",
+    "cash covers about 2.1 quarters of losses"
+   ],
+   "attention": 0.3516938436120562,
+   "bars": 25,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-stock-falls-20-220716984.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T22:07:16Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The FDA communicated the requirement late in the review process, citing the potential for severe liver injury in NonAdvSM patients, who generally have near-normal life expectancy, as well as concerns about prescriber awareness and adherence to liver enzyme monitoring requirements early in treatment.",
+      "Cogent said it now expects the December 30, 2026, Prescription Drug User Fee Act (PDUFA) target action date to be extended.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb Cogent submitted its new drug application for bezuclastinib in December 2025, following positive results from the SUMMIT trial."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,244.25 +13.00 +0.18% Dow Futures 50,478.00 -3.00 -0.01% Nasdaq Futures 26,620.00 +129.25 +0.49% Russell 2000 Futures 2,729.80 +0.70 +0.03% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,801.60 +16.80 +0.44% Bitcoin USD 47,104.15 -385.48 -0.81% Crude Oil Jan 27 81.20 -0.39 -0.48% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT Cogent Biosciences stock falls 20% after FDA requires REMS for bezuclastinib Louis Juricic Mon, December 7, 2026 at 2:07 PM PST 2 min read COGT -31.43% Investing.com -- Cogent Biosciences (NASDAQ:COGT) shares plunged 20% in after-hours trading after the FDA informed the company that approval of bezuclastinib for patients with Non-Advanced Systemic Mastocytosis (NonAdvSM) would require a Risk Evaluation and Mitigation Strategy (REMS) that includes Elements to Assure Safe Use (ETASU). Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The FDA communicated the requirement late in the review process, citing the potential for severe liver injury in NonAdvSM patients, who generally have near-normal life expectancy, as well as concerns about prescriber awareness and adherence to liver enzyme monitoring requirements early in treatment. Cogent said it now expects the December 30, 2026, Prescription Drug User Fee Act (PDUFA) target action date to be extended. The FDA's concerns about hepatotoxicity stem from safety data in the SUMMIT clinical trial. While no cases of severe liver injury have been reported among systemic mastocytosis patients treated with bezuclastinib to date, the agency said such events could potentially emerge with broader use after approval without a REMS in place. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Cogent submitted its new drug application for bezuclastinib in December 2025, following positive results from the SUMMIT trial. The study met its primary endpoint, demonstrating a statistically significant reduction in total symptom scores at 24 weeks compared with placebo (p=0.0002). The application received Breakthrough Therapy Designation. Cogent said it intends to work with the FDA to address the requirement and advance the therapy toward approval. \"We know that NonAdvSM patients with moderate-to-severe symptoms do not feel they are leading near-normal lives and remain a patient population with significant unmet medical need,\" said Andrew Robbins, president and CEO of Cogent Biosciences. \"It is important for us to bring this medicine to the market, and we look forward to sharing additional clinical data starting this weekend at the 2026 ASH annual meeting that demonstrates the transformational potential bezuclastinib can offer to this underserved patient population.\" Original Article Cogent Biosciences stock falls 20% after FDA requires REMS for bezuclastinib Alliance Laundry stock falls after major shareholder announces share sale Nasdaq falls 1.5% as AI anxiety grips Wall Street ahead of Fed decision Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-announces-fda-ongoing-213000388.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T21:30:00Z",
+     "key": [
+      "Cogent Biosciences Announces FDA Update on Ongoing Review of Bezuclastinib NDA for NonAdvanced Systemic Mastocytosis Patients Cogent Biosciences, Inc.",
+      "Mon, December 7, 2026 at 1:30 PM PST 6 min read COGT -31.43% Cogent Biosciences, Inc.",
+      "WALTHAM, Mass. and BOULDER, Colo., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Cogent Biosciences, Inc. (Nasdaq: COGT), a biotechnology company focused on developing precision therapies for genetically defined diseases, today provided an update on the status of its New Drug Application (NDA) for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM) that is under review with the U.S.",
+      "Late in the review cycle, the FDA notified the company that it will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as part of a potential bezuclastinib approval in NonAdvSM patients.",
+      "Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended.",
+      "The FDA has communicated the rationale for this decision is based on the potential for severe liver injury in NonAdvSM patients with near normal life-expectancy, and concerns about safe-use gaps including NonAdvSM prescriber knowledge and adherence to transaminase laboratory monitoring early in the treatment course."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,244.25 +13.00 +0.18% Dow Futures 50,478.00 -3.00 -0.01% Nasdaq Futures 26,620.00 +129.25 +0.49% Russell 2000 Futures 2,729.80 +0.70 +0.03% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,801.60 +16.80 +0.44% Bitcoin USD 47,104.15 -385.48 -0.81% Crude Oil Jan 27 81.20 -0.39 -0.48% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Cogent Biosciences Announces FDA Update on Ongoing Review of Bezuclastinib NDA for NonAdvanced Systemic Mastocytosis Patients Cogent Biosciences, Inc. Mon, December 7, 2026 at 1:30 PM PST 6 min read COGT -31.43% Cogent Biosciences, Inc. WALTHAM, Mass. and BOULDER, Colo., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Cogent Biosciences, Inc. (Nasdaq: COGT), a biotechnology company focused on developing precision therapies for genetically defined diseases, today provided an update on the status of its New Drug Application (NDA) for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (NonAdvSM) that is under review with the U.S. Food and Drug Administration (FDA). Late in the review cycle, the FDA notified the company that it will require a Risk Evaluation and Mitigation Strategy (REMS) with Elements to Assure Safe Use (ETASU) as part of a potential bezuclastinib approval in NonAdvSM patients. Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended. The FDA has communicated the rationale for this decision is based on the potential for severe liver injury in NonAdvSM patients with near normal life-expectancy, and concerns about safe-use gaps including NonAdvSM prescriber knowledge and adherence to transaminase laboratory monitoring early in the treatment course. The FDA cited a risk of hepatotoxicity based on the previously reported safety data from SUMMIT, and while no cases of Hy's law or other severe liver injury have been observed in any systemic mastocytosis patient treated with bezuclastinib to date, the FDA believes such outcomes could potentially occur with expanded use in a post-market population if a REMS with ETASU is not implemented. Ensuring patient access to this important new medication remains a clear goal for Cogent, and the company intends to work with FDA to achieve this goal. \"We know that NonAdvSM patients with moderate-to-severe symptoms do not feel they are leading near-normal lives and remain a patient population with significant unmet medical need,\" said Andrew Robbins, President and CEO of Cogent Biosciences. \"It is important for us to bring this medicine to the market, and we look forward to sharing additional clinical data starting this weekend at the 2026 ASH annual meeting that demonstrates the transformational potential bezuclastinib can offer to this underserved patient population.\" This NDA was submitted in December 2025 based on the successful outcome from the SUMMIT clinical trial of bezuclastinib versus placebo in patients with NonAdvSM, and is being reviewed under Breakthrough Therapy Designation, which was awarded based on the SUMMIT clinical results for two distinct patient subgroups enrolled in the study \u2013 Smoldering Systemic Mastocytosis (SSM) and NonAdvSM patients who had received prior avapritinib treatment. The SUMMIT trial achieved its primary endpoint with a highly statistically significant difference in mean change in total symptom score (TSS) at 24 weeks (p=0.0002). TSS was assessed by the Mastocytosis Symptom Severity Daily Diary (MS2D2). The bezuclastinib arm had a mean reduction of 24.3 points in TSS at 24 weeks, versus the placebo arm which had a mean reduction of 15.4 points in TSS, resulting in a placebo-adjusted TSS improvem"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "...O)** | Welgemda (BBP-418), a muscle-wasting disease | **Approved Monday**, 4 days early. The first approved treatment for any form of limb-girdle muscular dystrophy. | | **Cogent (COGT)** | Ekitna, a gut cancer drug | **Approved Tuesday**, 6 days early. The stock rose 20% (Tuesday's midday check). | | **Savara (SVRA)** | MOLBREEVI, a rare lung disease | **Overdue.** The Nov 22 date passed, the FDA is still reviewing, no new date. The st..."
+    },
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "| Nov 30 (today) | COGT, ZLAB, VRTX* | | Dec 3 | EXEL | | Dec 12 | VNDA | | Dec 17 | CORT | | Dec 22 | MLYS | | Dec 27 | PRAX, VTRS | | Dec 30 | COGT (second drug) | | Jan 6 | IBRX | *Vertex moved its date to Feb 28 in a press release it never filed with the SEC, so the calendar..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| Nov 22 (Sun) | SVRA | Molbreevi, autoimmune PAP | BLA | | $5.07 \u00b7 $7.1M | \u22125% | | Nov 27 | BBIO | BBP-418, LGMD2I | NDA | | $66.60 | | | Nov 30 | COGT | bezuclastinib + sunitinib, GIST | NDA \u2014 MarketBeat gives a conflicting date for another indication | | $31.50 | | | Dec | VNDA (12), CORT (17), CAMX (18), MLYS (22), PRAX relutrigine (27) | | | | | | **One more correction:** last turn I listed AGIO and ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -10.513195449194031,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CELC",
+      0.49,
+      0.00085
+     ],
+     [
+      "ORIC",
+      0.48,
+      0.0
+     ],
+     [
+      "ROIV",
+      0.46,
+      -0.01372
+     ],
+     [
+      "IMVT",
+      0.46,
+      -0.0
+     ],
+     [
+      "EWTX",
+      0.45,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "USNA",
+   "company": "USANA HEALTH SCIENCES INC",
+   "move": 0.24685808580858093,
+   "z": 7.153707930439315,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5165225347455076,
+   "parts": {
+    "surprise": 0.668,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-07T21:31Z",
+    "2 stories name it"
+   ],
+   "attention": 0.1488069957278673,
+   "bars": 28,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-07T21:31:28Z",
+     "title": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+     "url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/builtbrandssale.htm",
+     "key": [
+      "Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions.",
+      "Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement.",
+      "These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management.",
+      "Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits.",
+      "USANA also owns a 78.8% controlling ownership stake in Hiya Health Products, a children's health and wellness company, and a 100% interest in Rise Wellness."
+     ],
+     "text": "EX-99.1 2 builtbrandssale.htm EX-99.1 USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands SALT LAKE CITY, December 7, 2026 (BUSINESS WIRE)\u2014USANA Health Sciences, Inc. (NYSE: USNA) today announced that it expects to receive pre-tax proceeds of approximately $180 million in respect of its minority equity interest in Built Brands, LLC at the closing of the previously announced agreement by The Hershey Company (NYSE: HSY) to acquire Built Brands. Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions. Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement. USANA invested $20 million in Built Brands in December 2020 for a minority equity interest in connection with a strategic collaboration between the two companies. \u201cBuilt Brands has been a remarkable story, and we have been proud to be an early investor,\u201d said Kevin Guest, Chairman and Chief Executive Officer of USANA. \u201cNick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\u201d Important Information Regarding Forward-Looking Statements This report contains forward-looking statements within the meaning of Section 27A of the Securities Act and Section 21E of the Securities Exchange Act. These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management. Words such as \u201cexpect,\u201d \u201cenhance,\u201d \u201cdrive,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cimprove,\u201d \u201cpromote,\u201d \u201cshould,\u201d \u201cbelieve,\u201d \u201ccontinue,\u201d \u201cplan,\u201d \u201cgoal,\u201d \u201copportunity,\u201d \u201cestimate,\u201d \u201cpredict,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d and \u201cwould,\u201d and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements. Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits. Our actual results could differ materially from those projected in these forward-looking statements, which involve a number of risks and uncertainties, many of which involve factors or circumstances that are beyond our control, including: the ability for Hershey and Built to timely satisfy the conditions to the closing of the transactions contemplated by the definitive agreement; our ability to realize the benefits of the transaction including the closing and contingent consideration on the terms specified in the definitive agreement; and other risks related to the transactions contemplated by the definitive agreement. The contents of this report should be considered in conjunction with the risk factors, warnings, and cautionary statements that are contained in our most recent filings with the Securities and Exchange Commission. The forward-looking statements in this press release set forth our beliefs as of the date hereof. We do not undertake any obligation to update any forward-looking statement after the date hereof or to conform such statements to actual results or changes in the Company\u2019s expectations, except as required by law. About USANA USANA develops and manufactures high-quality nutritional supplements, functional foods and personal care products that are sold directly to Brand Partners and Preferred Customers across 25 global markets. More information on USANA can be found at www.usana.com. USANA also owns a 78.8% controlling ownership stake in Hiya Health Products, a children's health and wellness company, and a 100% interest in Rise Wellness. Hiya and Rise Wellness offer a variety of clean-label health products. More information on Hiya can be found at www.hiyahealth.com. More information on Rise Wellness can be found at www.risebar.com and www.proteinpop.com. Investor contact: Andrew Masuda Investor Relations (801) 954-7210 investor.relations@usanainc.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/usana-stock-surges-180m-windfall-222609677.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T22:26:09Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "The transaction is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions.",
+      "USANA may also receive additional proceeds over the two years following the closing if Built Brands achieves certain milestones under the definitive merger agreement.",
+      "Join today! \u00bb USANA originally invested $20 million in Built Brands in December 2020 for a minority equity interest as part of a strategic collaboration between the two companies.",
+      "Kevin Guest, Chairman and Chief Executive Officer of USANA, commented: \"Built Brands has been a remarkable story, and we have been proud to be an early investor."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,244.75 +13.50 +0.19% Dow Futures 50,478.00 -3.00 -0.01% Nasdaq Futures 26,628.50 +137.75 +0.52% Russell 2000 Futures 2,730.20 +1.10 +0.04% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,802.00 +17.20 +0.45% Bitcoin USD 47,102.13 -387.50 -0.82% Crude Oil Jan 27 81.18 -0.41 -0.50% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT USANA stock surges on $180M windfall from Built Brands sale Luke Juricic Mon, December 7, 2026 at 2:26 PM PST 2 min read USNA +32.99% HSY +2.02% Investing.com -- USANA Health Sciences Inc (NYSE:USNA) stock rose nearly 23% in after-hours trading Monday after the company announced it expects to receive approximately $180 million in pre-tax proceeds from the sale of its minority equity stake in Built Brands, LLC to The Hershey Company (NYSE:HSY). Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. The transaction is expected to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions. USANA may also receive additional proceeds over the two years following the closing if Built Brands achieves certain milestones under the definitive merger agreement. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb USANA originally invested $20 million in Built Brands in December 2020 for a minority equity interest as part of a strategic collaboration between the two companies. Kevin Guest, Chairman and Chief Executive Officer of USANA, commented: \"Built Brands has been a remarkable story, and we have been proud to be an early investor. Nick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\" Original Article USANA stock surges on $180M windfall from Built Brands sale Amazon favored to build UK's biggest data center in Teesside- ITV Life Time stock drops 3% after announcing share offering Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/usana-health-sciences-expects-receive-213000457.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T21:30:00Z",
+     "key": [
+      "Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions.",
+      "Net of estimated income taxes, USANA expects to receive approximately $159 million at closing.",
+      "USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement.",
+      "These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management.",
+      "Words such as \"expect,\" \"enhance,\" \"drive,\" \"anticipate,\" \"intend,\" \"improve,\" \"promote,\" \"should,\" \"believe,\" \"continue,\" \"plan,\" \"goal,\" \"opportunity,\" \"estimate,\" \"predict,\" \"may,\" \"will,\" \"could,\" and \"would,\" and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements.",
+      "Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,245.75 +14.50 +0.20% Dow Futures 50,490.00 +9.00 +0.02% Nasdaq Futures 26,632.25 +141.50 +0.53% Russell 2000 Futures 2,730.50 +1.40 +0.05% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,802.00 +17.20 +0.45% Bitcoin USD 47,102.13 -387.50 -0.82% Crude Oil Jan 27 81.18 -0.41 -0.50% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands Business Wire Mon, December 7, 2026 at 1:30 PM PST 3 min read USNA +32.99% SALT LAKE CITY, December 07, 2026--(BUSINESS WIRE)--USANA Health Sciences, Inc. (NYSE: USNA) today announced that it expects to receive pre-tax proceeds of approximately $180 million in respect of its minority equity interest in Built Brands, LLC at the closing of the previously announced agreement by The Hershey Company (NYSE: HSY) to acquire Built Brands. Per the announced agreement, the transaction is expected to close in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions. Net of estimated income taxes, USANA expects to receive approximately $159 million at closing. USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement. USANA invested $20 million in Built Brands in December 2020 for a minority equity interest in connection with a strategic collaboration between the two companies. \"Built Brands has been a remarkable story, and we have been proud to be an early investor,\" said Kevin Guest, Chairman and Chief Executive Officer of USANA. \"Nick Greer and his team built a differentiated brand with real innovation behind it, and they have earned this outcome. We congratulate them and wish them continued success.\" Important Information Regarding Forward-Looking Statements This report contains forward-looking statements within the meaning of Section 27A of the Securities Act and Section 21E of the Securities Exchange Act. These forward-looking statements are based on current plans, expectations, estimates, forecasts, and projections as well as the beliefs and assumptions of management. Words such as \"expect,\" \"enhance,\" \"drive,\" \"anticipate,\" \"intend,\" \"improve,\" \"promote,\" \"should,\" \"believe,\" \"continue,\" \"plan,\" \"goal,\" \"opportunity,\" \"estimate,\" \"predict,\" \"may,\" \"will,\" \"could,\" and \"would,\" and variations of these terms or the negative of these terms and similar expressions are intended to identify these forward-looking statements. Such forward-looking statements include, but are not limited to, statements regarding the proposed acquisition of Built by Hershey, including its expected timing, financial impact on USANA including potential consideration to be received, and other anticipated benefits. Our actual results could differ materially from those projected in these forward-looking statements, which involve a number of risks and uncertainties, many of which involve factors or circumstances that are beyond our control, including: the ability for Hershey and Built to timely satisfy the conditions to the closing of the transactions contemplated by the definitive agreement; our ability to realize the benefits of the transaction including the closing and contingent consideration on the terms specified in the definitive agreement; and other risks related to the transactions contemplated by the definitive agreement. The contents of this report should be considered in conjunction with the risk factors, warnings, and cautionary statements that are contained in our most recent filings with the Sec"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.153707930439315,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HLF",
+      0.49,
+      -0.00427
+     ],
+     [
+      "NUS",
+      0.46,
+      0.0
+     ],
+     [
+      "IPAR",
+      0.43,
+      0.0
+     ],
+     [
+      "PG",
+      0.38,
+      -0.00153
+     ],
+     [
+      "NATR",
+      0.38,
+      0.00984
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TOL",
+   "company": "Toll Brothers, Inc.",
+   "move": -0.09789822385161939,
+   "z": -4.738707885642734,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5144171008647059,
+   "parts": {
+    "surprise": 0.268,
+    "unexplained": 0.987,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "141 stocks moved closely with it over the year"
+   ],
+   "attention": 0.14621890575047267,
+   "bars": 17,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-07T21:39:50Z",
+     "title": "FOR IMMEDIATE RELEASE",
+     "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+     "key": [
+      "Mistry, chief executive officer, stated: \u201cDespite a challenging housing market, Toll Brothers delivered solid fiscal 2026 results, generating $10.6 billion of home sales revenues, an adjusted gross margin of 25.8% and net income of $1.1 billion.",
+      "We also grew community count by 9%, generated $1.2 billion of operating cash flow, and returned $806 million to stockholders through share repurchases and dividends.",
+      "In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share.",
+      "Our well-located land portfolio, with a balanced mix of owned and optioned lots, supports our planned 8% to 10% community count growth in fiscal 2027, and allows us to be highly selective in pursuing new land opportunities that meet our rigorous return thresholds. \u201cOur balance sheet remains very strong."
+     ],
+     "text": "EX-99.1 2 tol-10312026x8kexh991.htm EX-99.1 EXHIBIT 99.1 FOR IMMEDIATE RELEASE CONTACT: Gregg Ziegler (215) 478-3820 December 7, 2026 gziegler@tollbrothers.com Toll Brothers Reports FY 2026 Fourth Quarter Results FORT WASHINGTON, Pa., December 7, 2026 -- Toll Brothers, Inc. (NYSE:TOL) (TollBrothers.com), the nation\u2019s leading builder of luxury homes, today announced results for its fourth quarter ended October 31, 2026. FY 2026's Fourth Quarter Financial Highlights (Compared to FY 2025's Fourth Quarter): \u2022Net income and earnings per diluted share were $381.4 million and $4.11, respectively, compared to net income of $446.7 million and $4.58 per diluted share in FY 2025's fourth quarter. \u2022Pre-tax income was $515.2 million, compared to $593.0 million in FY 2025's fourth quarter. \u2022Home sales revenues were $3.55 billion compared to $3.41 billion in FY 2025's fourth quarter; delivered homes were 3,432 compared to 3,443 in FY 2025's fourth quarter. \u2022Net signed contract value was $2.11 billion compared to $2.53 billion in FY 2025's fourth quarter; contracted homes were 2,217 compared to 2,598. \u2022Backlog value was $4.81 billion at fourth quarter end compared to $5.49 billion at FY 2025\u2019s fourth quarter end; homes in backlog were 4,097 compared to 4,647. \u2022Home sales gross margin was 23.0%, compared to FY 2025\u2019s fourth quarter home sales gross margin of 25.5%. \u2022Adjusted home sales gross margin, which excludes interest and inventory write-downs, was 25.3%, compared to FY 2025\u2019s fourth quarter adjusted home sales gross margin of 27.1%. \u2022SG&A, as a percentage of home sales revenues, was 8.4% compared to 8.3% in FY 2025's fourth quarter. \u2022Income from operations was $463.7 million compared to $564.1 million in FY 2025's fourth quarter. \u2022Other income, income from unconsolidated entities, and gross margin from land sales and other was a loss of $1.1 million compared to income of $6.0 million in FY 2025's fourth quarter. \u2022The Company repurchased approximately 2.0 million shares at an average price of $138.95 per share for a total purchase price of $276.2 million. Full FY 2026 Financial Highlights (Compared to Full FY 2025): \u25e6Net income and earnings per diluted share were $1.13 billion and $11.94, respectively, compared to net income of $1.35 billion and $13.49 per diluted share in FY 2025. \u25e6Pre-tax income was $1.51 billion, compared to $1.79 billion in FY 2025. \u25e6Home sales revenues were $10.57 billion compared to $10.84 billion in FY 2025; delivered homes were 10,484 compared to 11,292. \u25e6Net signed contract value was $9.81 billion compared to $9.85 billion in FY 2025; contracted homes were 9,862 compared to 9,943. \u25e6Home sales gross margin was 23.7%, compared to FY 2025\u2019s home sales gross margin of 25.6%. \u25e6Adjusted home sales gross margin, which excludes interest and inventory write-downs, was 25.8%, compared to FY 2025 adjusted home sales gross margin of 27.3%. \u25e6SG&A, as a percentage of home sales revenues, was 10.2% compared to 9.5% in FY 2025. \u25e6Income from operations was $1.39 billion compared to $1.72 billion in FY 2025. \u25e6Other income, income from unconsolidated entities, and gross margin from land sales and other was $86.1 million compared to $52.5 million in FY 2025. \u25e6The Company repurchased approximately 4.9 million shares at an average price of $143.39 per share for a total purchase price of $708.8 million. Karl K. Mistry, chief executive officer, stated: \u201cDespite a challenging housing market, Toll Brothers delivered solid fiscal 2026 results, generating $10.6 billion of home sales revenues, an adjusted gross margin of 25.8% and net income of $1.1 billion. We also grew community count by 9%, generated $1.2 billion of operating cash flow, and returned $806 million to stockholders through share repurchases and dividends. In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share. These results reflect disciplined execution, improved operating efficiency, and the advantages of our differentiated luxury market position. \u201cDuring the fourth quarter, we experienced a meaningful slowdown in buyer demand as mortgage rates rapidly increased and economic uncertainty, stock market volatility, geopolitical tensions, and weakening consumer sentiment further weighed on an already soft housing market. In this environment, we remain focused on what we can control. We are balancing price and pace, actively managing production and inventory, and maintaining a disciplined approach to land acquisition and capital deployment. Our well-located land portfolio, with a balanced mix of owned and optioned lots, supports our planned 8% to 10% community count growth in fiscal 2027, and allows us to be highly selective in pursuing new land opportunities that meet our rigorous return thresholds. \u201cOur balance sheet remains very strong. With ample liquidity, low net leverage, and a business diversified across geographies, product offerings and price points, we are well positioned to navigate the current environment. Combined with our ability to generate substantial operating cash flow, these strengths provide the flexibility to continue returning capital to stockholders, investing in attractive growth opportunities, and creating long-term value throughout the housing cycle.\u201d First Quarter and FY 2027 Financial Guidance: First Quarter Full Fiscal Year Deliveries 1,600 -1,700 units 8,500 - 9,500 units Average Delivered Price per Home $1,000,000 - $1,010,000 $1,000,000 - $1,010,000 Adjusted Home Sales Gross Margin 25.00 % 25.00 % SG&A, as a Percentage of Home Sales Revenues 14.70 % 11.00 % Period-End Community Count 480 - 490 525 - 535 Other Income, Income from Unconsolidated Entities, and Gross Margin from Land Sales and Other $\u2014 million $50 million Tax Rate 22.5 % 25.5 % 2 Financial Highlights for the three months ended October 31, 2026 and 2025 (unaudited): 2026 2025 Net Incom"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-tol-reports-q4-230002885.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T23:00:02Z",
+     "key": [
+      "EPS of $4.11 for the same period compares to $4.58 a year ago.",
+      "The reported revenue compares to the Zacks Consensus Estimate of $3.5 billion, representing a surprise of +3.72%.",
+      "The company delivered an EPS surprise of -15.78%, with the consensus EPS estimate being $4.88.",
+      "Here is how Toll Brothers performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Closed/Delivered - Units: 3,432 compared to the 3,479 average estimate based on four analysts.",
+      "Average delivered price (Total Average Price Per Unit): $1,033.60 versus the four-analyst average estimate of $999.14.",
+      "View all Key Company Metrics for Toll Brothers here>>> Shares of Toll Brothers have returned -4.6% over the past month versus the Zacks S&P 500 composite's -5% change."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,246.50 +15.25 +0.21% Dow Futures 50,492.00 +11.00 +0.02% Nasdaq Futures 26,636.75 +146.00 +0.55% Russell 2000 Futures 2,730.60 +1.50 +0.05% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,802.30 +17.50 +0.46% Bitcoin USD 47,176.06 -313.57 -0.66% Crude Oil Jan 27 81.19 -0.40 -0.49% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT Toll Brothers (TOL) Reports Q4 Earnings: What Key Metrics Have to Say Zacks Equity Research Mon, December 7, 2026 at 3:00 PM PST 2 min read TOL -10.35% Toll Brothers (TOL) reported $3.63 billion in revenue for the quarter ended October 2026, representing a year-over-year increase of 6.2%. EPS of $4.11 for the same period compares to $4.58 a year ago. The reported revenue compares to the Zacks Consensus Estimate of $3.5 billion, representing a surprise of +3.72%. The company delivered an EPS surprise of -15.78%, with the consensus EPS estimate being $4.88. While investors closely watch year-over-year changes in headline numbers -- revenue and earnings -- and how they compare to Wall Street expectations to determine their next course of action, some key metrics always provide a better insight into a company's underlying performance. As these metrics influence top- and bottom-line performance, comparing them to the year-ago numbers and what analysts estimated helps investors project a stock's price performance more accurately. Here is how Toll Brothers performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Closed/Delivered - Units: 3,432 compared to the 3,479 average estimate based on four analysts. Backlog - Units: 4,097 versus the four-analyst average estimate of 4,471. Average delivered price (Total Average Price Per Unit): $1,033.60 versus the four-analyst average estimate of $999.14. Net contracts - Units: 2,217 versus the four-analyst average estimate of 2,655. Average Backlog Price: $1,173.50 versus $1,186.12 estimated by two analysts on average. Backlog - Value: $4.81 billion versus $5.35 billion estimated by two analysts on average. Number of Selling Communities: 488 versus 485 estimated by two analysts on average. Revenues- Home Sales: $3.55 billion versus $3.48 billion estimated by five analysts on average. Compared to the year-ago quarter, this number represents a +3.9% change. Gross Margin- Home sales: $814.19 million compared to the $854.52 million average estimate based on three analysts. View all Key Company Metrics for Toll Brothers here>>> Shares of Toll Brothers have returned -4.6% over the past month versus the Zacks S&P 500 composite's -5% change. The stock currently has a Zacks Rank #3 (Hold), indicating that it could perform in line with the broader market in the near term. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report Toll Brothers Inc. (TOL) : Free Stock Analysis Report This article originally published on Zacks Investment Research (zacks.com). Zacks Investment Research Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/toll-brothers-stock-sinks-9-225321802.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T22:53:21Z",
+     "key": [
+      "Subscribe today! \u00bb The luxury homebuilder posted adjusted earnings per diluted share of $4.11 for the quarter ended October 31, 2026, falling short of the analyst consensus estimate of $4.85 by $0.74.",
+      "Home sales revenue came in at $3.55 billion, above the consensus estimate of $3.51 billion and up from $3.41 billion in the same quarter a year ago, a roughly 4% increase YoY.",
+      "Home sales gross margin contracted to 23.0% from 25.5% in the prior-year quarter, while the adjusted home sales gross margin declined to 25.3% from 27.1%.",
+      "Join today! \u00bb For the first quarter of fiscal 2027, Toll Brothers guided for deliveries of 1,600 to 1,700 homes at an average price of $1,000,000 to $1,010,000, implying revenue of approximately $1.61 billion to $1.72 billion at the midpoint.",
+      "For full fiscal year 2027, the company guided for 8,500 to 9,500 home deliveries at an average price of $1,000,000 to $1,010,000, implying revenue of roughly $8.5 billion to $9.6 billion, with an adjusted home sales gross margin of 25.0% and SG&A at 11.0% of home sales revenues.",
+      "Net signed contract value fell to $2.11 billion from $2.53 billion in the year-ago quarter, and backlog value declined to $4.81 billion from $5.49 billion."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,246.50 +15.25 +0.21% Dow Futures 50,492.00 +11.00 +0.02% Nasdaq Futures 26,636.75 +146.00 +0.55% Russell 2000 Futures 2,730.60 +1.50 +0.05% 10-Yr Bond 5.00 -0.02 -0.36% VIX 23.26 +1.59 +7.34% Gold 3,802.30 +17.50 +0.46% Bitcoin USD 47,176.06 -313.57 -0.66% Crude Oil Jan 27 81.19 -0.40 -0.49% US Private Equity 10,614.41 -31.59 -0.30% ADVERTISEMENT Toll Brothers stock sinks 9% on EPS miss despite revenue beat Luke Juricic Mon, December 7, 2026 at 2:53 PM PST 2 min read TOL -10.35% Investing.com -- Toll Brothers Inc (NYSE:TOL) reported fourth-quarter fiscal 2026 earnings that missed analyst expectations on profit but beat on revenue, sending shares down nearly 9% in after-hours trading Monday. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The luxury homebuilder posted adjusted earnings per diluted share of $4.11 for the quarter ended October 31, 2026, falling short of the analyst consensus estimate of $4.85 by $0.74. Home sales revenue came in at $3.55 billion, above the consensus estimate of $3.51 billion and up from $3.41 billion in the same quarter a year ago, a roughly 4% increase YoY. Home sales gross margin contracted to 23.0% from 25.5% in the prior-year quarter, while the adjusted home sales gross margin declined to 25.3% from 27.1%. CEO Karl Mistry noted that buyer demand slowed meaningfully during the quarter as mortgage rates rose rapidly and economic uncertainty, stock market volatility, geopolitical tensions, and weakening consumer sentiment weighed on the housing market. \"In this environment, we remain focused on what we can control,\" Mistry said. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb For the first quarter of fiscal 2027, Toll Brothers guided for deliveries of 1,600 to 1,700 homes at an average price of $1,000,000 to $1,010,000, implying revenue of approximately $1.61 billion to $1.72 billion at the midpoint. The company also guided for an adjusted home sales gross margin of 25.0%. No analyst consensus was provided for first-quarter guidance. For full fiscal year 2027, the company guided for 8,500 to 9,500 home deliveries at an average price of $1,000,000 to $1,010,000, implying revenue of roughly $8.5 billion to $9.6 billion, with an adjusted home sales gross margin of 25.0% and SG&A at 11.0% of home sales revenues. Net signed contract value fell to $2.11 billion from $2.53 billion in the year-ago quarter, and backlog value declined to $4.81 billion from $5.49 billion. The company ended the quarter with $1.66 billion in cash and repurchased approximately 2.0 million shares for $276.2 million during the period. Original Article Toll Brothers stock sinks 9% on EPS miss despite revenue beat DocuSign shares rise on third-quarter earnings beat, raised guidance SentinelOne climbs on earnings beat and raised outlook Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-25",
+     "kind": "summary",
+     "text": "- Constants: ATTR \"release.earnings\", TOL 0.005, Q_BAND (0.5, 2.0), Y_BAND (0.6, 1.8), Q_AHEAD 125, RECORD 8, MIN_RECORD 4, MISMATCH (\u22120.30, 0.50), PRELIM_AFTER 25, PRELIM_BEFORE 40; regexes `_REV`, `_FWD`, `_PAST`, `_SENTENCE_END`, `_PM`, `_RANGE`, `_POINT`, `_QTR`, `_YEAR`, `_NOT_REVENUE`, `_GRO..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.738707885642734,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "PHM",
+      0.9,
+      -0.0149
+     ],
+     [
+      "DHI",
+      0.87,
+      -0.01678
+     ],
+     [
+      "MTH",
+      0.85,
+      -0.00305
+     ],
+     [
+      "KBH",
+      0.83,
+      -0.01993
+     ],
+     [
+      "MHO",
+      0.81,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": 0.04895,
+   "z": 1.465369528153849,
+   "wave": 0.06412965804338455,
+   "mover": false,
+   "score": 0.3053504937835377,
+   "parts": {
+    "surprise": 0.488,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.025607444950312197,
+   "bars": 8,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "**To watch:** Nvidia's report and the Fed, both Wednesday; the price of BKV's share sale; any word from Samsung on Modexus. Everything is committed and pushed. Sources: - [Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision (finwire)](https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvi..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "The note is recorded. Checking the attention read-out on BKV, then committing...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Not yet understood (to look into or list as unexplained): why BKV fell 30% (far beyond a share-sale discount; SM Energy +8.7% suggests the market thinks BKV overpaid; BKV's release also said its cost reimbursement agreement was extended to Dec 21 and a power purchase agreement is still under discussion); why security sof..."
+    }
+   ],
+   "pond": {
+    "wave": 0.06412965804338455,
+    "own": 1.465369528153849,
+    "how": "with the water",
+    "from": [
+     [
+      "TOL",
+      0.11
+     ],
+     [
+      "USNA",
+      -0.05
+     ],
+     [
+      "COGT",
+      0.01
+     ],
+     [
+      "GBDC",
+      0.0
+     ]
+    ],
+    "reaches": [
+     [
+      "GPOR",
+      0.63,
+      0.0
+     ],
+     [
+      "AR",
+      0.62,
+      0.00387
+     ],
+     [
+      "CRK",
+      0.62,
+      0.01616
+     ],
+     [
+      "EXE",
+      0.58,
+      -0.0
+     ],
+     [
+      "EQT",
+      0.57,
+      0.00239
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AGCO",
+   "company": "AGCO CORP /DE",
+   "move": -0.05973367431256349,
+   "z": -2.5999621792456753,
+   "wave": -0.15695224702358246,
+   "mover": true,
+   "score": 0.22995621143601522,
+   "parts": {
+    "surprise": 0.071,
+    "unexplained": 0.98,
+    "news": 0.8,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.428
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 1.05 at 2026-12-07T21:45Z",
+    "1 story names it",
+    "21 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ],
+   "attention": 0.013661715628957084,
+   "bars": 1,
+   "filings": [
+    {
+     "what": "8-K 1.05",
+     "at": "2026-12-07T21:45:43Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/880266/000110465926135257 Parent Directory Name Size Last Modified 0001104659-26-135257-index-headers.html 2026-12-07 16:45:43 0001104659-26-135257-index.html 2026-12-07 16:45:43 0001104659-26-135257.txt 2026-12-07 16:45:43 0001104659-26-135257-xbrl.zip 11773 2026-12-07 16:45:43 agco-20261206.xsd 3872 2026-12-07 16:45:43 agco-20261206x8k.htm 41698 2026-12-07 16:45:43 agco-20261206x8k_htm.xml 14415 2026-12-07 16:45:43 agco-20261206_def.xml 2858 2026-12-07 16:45:43 agco-20261206_lab.xml 16533 2026-12-07 16:45:43 agco-20261206_pre.xml 10230 2026-12-07 16:45:43 FilingSummary.xml 2374 2026-12-07 16:45:43 MetaLinks.json 24718 2026-12-07 16:45:43 R1.htm 38038 2026-12-07 16:45:43 R2.htm 17944 2026-12-07 16:45:43 report.css 2766 2026-12-07 16:45:43 Show.js 1085 2026-12-07 16:45:43 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/135b55b7-dd77-3b6c-9730-8814b26f7e03/agco-says-cyberattack-will.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": -0.15695224702358246,
+    "own": -2.5999621792456753,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "TOL",
+      -0.22
+     ],
+     [
+      "USNA",
+      0.03
+     ],
+     [
+      "GBDC",
+      0.02
+     ],
+     [
+      "COGT",
+      0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "CNH",
+      0.79,
+      0.01763
+     ],
+     [
+      "DE",
+      0.75,
+      -0.00033
+     ],
+     [
+      "LNN",
+      0.59,
+      0.0
+     ],
+     [
+      "TITN",
+      0.55,
+      0.0
+     ],
+     [
+      "OSK",
+      0.54,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "GEV",
+   "company": "GE Vernova Inc.",
+   "move": 0.00351,
+   "z": 0.20967609497233167,
+   "wave": -0.18048691749572754,
+   "mover": false,
+   "score": 0.21747300791436097,
+   "parts": {
+    "surprise": 0.07,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "56 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ],
+   "attention": 0.01231195504648186,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...I \u22125.1, OKTA \u22127.8, CRWD \u22127.6, VERA \u22128.9 (s39 BofA: range-bound), VKTX \u22127.4, RBRK \u22129.5, OMER \u22126.6, LNC \u22124.4, AI \u221211.1, VRT \u22129.3, NBIX \u22124.8. Beyond the case file (flags): JBLU \u22128.8, GEV \u22127.7, KSS \u22126.1, LCID \u221210.9, SM +8.7, SHOP +6.0, LEU \u221210.7, SNDK \u221211.8, HOV \u22129.4, ATRC \u22127.5, USAR \u221211.6, BE \u22129.1, CD +17.4, FWDI \u22128.5, AXTI \u22128.6 and others...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...+2.6; MSTR \u22121.9, COIN +6.7, BMNR \u22122.5, MARA \u22127.3, RIOT \u22125.2, IREN \u22127.3, WULF \u22126.4, APLD \u22125.7, CIFR \u22123.8; IONQ +0.4, QBTS +2.2, RGTI +0.1; LLY \u22120.2, GPCR \u22125.5; AI power/electrical: GEV \u22127.7, BE \u22129.1, VRT \u22129.3, TT \u22124.0, ETN \u22123.5, PWR \u22124.6, FIX \u22124.2, CARR \u22123.4, VST \u22123.3, CEG \u22122.3, AAON +5.4; insurers LNC \u22124.4, CRBG \u22122.7, JXN \u22122.4, EQH \u22122.6, PRU \u22120.9, MET \u22120.3; retail DDS \u22129.3, KSS \u22126.1, M \u22122.8, WHR \u22127.1; SM +8.7, VZ +0.9. **This morning's ..."
+    }
+   ],
+   "pond": {
+    "wave": -0.18048691749572754,
+    "own": 0.20967609497233167,
+    "how": "with the water",
+    "from": [
+     [
+      "GBDC",
+      -0.1
+     ],
+     [
+      "USNA",
+      -0.08
+     ],
+     [
+      "TOL",
+      0.04
+     ],
+     [
+      "COGT",
+      -0.03
+     ]
+    ],
+    "reaches": [
+     [
+      "FIX",
+      0.66,
+      0.00905
+     ],
+     [
+      "ETN",
+      0.64,
+      -0.00399
+     ],
+     [
+      "NVT",
+      0.62,
+      0.0
+     ],
+     [
+      "PWR",
+      0.61,
+      0.01871
+     ],
+     [
+      "EME",
+      0.6,
+      -0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "WDC",
+   "score": 0.21066250054312266,
+   "attention": 0.011632658348532433,
+   "reasons": [
+    "33 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.20964122306784974,
+   "attention": 0.011534077006089195,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "ZS",
+   "score": 0.20921592086767873,
+   "attention": 0.011493270459050004,
+   "reasons": [
+    "56 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "JCI",
+   "score": 0.2082137155937525,
+   "attention": 0.01139768171054432,
+   "reasons": [
+    "76 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "LITE",
+   "score": 0.2052001910679891,
+   "attention": 0.01111501916448348,
+   "reasons": [
+    "55 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.20516273045841188,
+   "attention": 0.011111549911068401,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "ETN",
+   "score": 0.20511968283626766,
+   "attention": 0.011107564577590781,
+   "reasons": [
+    "139 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "TT",
+   "score": 0.2030136246251464,
+   "attention": 0.010914322140489836,
+   "reasons": [
+    "29 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.2021838964327752,
+   "attention": 0.01083911643483607,
+   "reasons": [
+    "170 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.20104842845909013,
+   "attention": 0.01073703789546974,
+   "reasons": [
+    "54 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "INTC",
+   "score": 0.20091301702475617,
+   "attention": 0.010724928748059562,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "FTNT",
+   "score": 0.20071427667928166,
+   "attention": 0.010707181148261868,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "OKTA",
+   "score": 0.2006523618755414,
+   "attention": 0.010701658131374784,
+   "reasons": [
+    "30 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "VRT",
+   "score": 0.20004522226878355,
+   "attention": 0.010647649869651079,
+   "reasons": [
+    "82 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "score": 0.19915762015016944,
+   "attention": 0.010569183119435744,
+   "reasons": [
+    "34 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "RBRK",
+   "score": 0.19592278148424888,
+   "attention": 0.010288075695146738,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "PANW",
+   "score": 0.19380536149598068,
+   "attention": 0.010108133113014247,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "CRWD",
+   "score": 0.18990416123060586,
+   "attention": 0.009784801909133778,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  },
+  {
+   "t": "BE",
+   "score": 0.17844017104435755,
+   "attention": 0.008893290399730238,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the fall deepens and reaches the power and cooling makers'"
+   ]
+  },
+  {
+   "t": "NET",
+   "score": 0.17699885126566592,
+   "attention": 0.008787112035681697,
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software gives back part of last week's rally\""
+   ]
+  }
+ ]
+}
