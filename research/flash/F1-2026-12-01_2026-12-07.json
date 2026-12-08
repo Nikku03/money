@@ -1,0 +1,76 @@
+{
+ "id": "F1-2026-12-01_2026-12-07",
+ "days": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07"
+ ],
+ "chain": "Ethereum mainnet",
+ "source": "https://eth.drpc.org",
+ "survey": {
+  "loans": 51625,
+  "transactions": 45719,
+  "by_day": {
+   "2026-12-01": 4314,
+   "2026-12-02": 4304,
+   "2026-12-03": 6514,
+   "2026-12-04": 9121,
+   "2026-12-05": 9951,
+   "2026-12-06": 5433,
+   "2026-12-07": 6082
+  },
+  "by_lender": {
+   "Morpho": {
+    "loans": 39368,
+    "borrowed": 147148429463,
+    "unpriced": 388
+   },
+   "Aave V3": {
+    "loans": 4798,
+    "borrowed": 317912105,
+    "unpriced": 0
+   },
+   "Balancer V2": {
+    "loans": 4072,
+    "borrowed": 279484896,
+    "unpriced": 349
+   },
+   "a Morpho copy": {
+    "loans": 2963,
+    "borrowed": 6633,
+    "unpriced": 2962
+   },
+   "another Aave V3 market": {
+    "loans": 209,
+    "borrowed": 211466431,
+    "unpriced": 0
+   },
+   "a Balancer V2 copy or Maker": {
+    "loans": 176,
+    "borrowed": 10658528904,
+    "unpriced": 0
+   },
+   "a Uniswap V3 pool": {
+    "loans": 29,
+    "borrowed": 97235,
+    "unpriced": 12
+   },
+   "Aave V2 or a copy": {
+    "loans": 10,
+    "borrowed": 3322,
+    "unpriced": 0
+   }
+  },
+  "borrowed": 158615928989,
+  "borrowers": 1640,
+  "top1_share": 0.0865067039961504,
+  "top5_share": 0.20851287211006364,
+  "top20_share": 0.4104201754194099,
+  "one_time_borrowers": 684
+ },
+ "collected_at": "2026-12-08T17:28Z"
+}
