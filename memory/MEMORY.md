@@ -35,6 +35,9 @@ Updated 2026-11-16 (three sessions in the memory bank; the diagnosis; step 2 tes
 ## The person
 
 - Not technical. Wants plain, short answers; says "in simple" when an answer is too dense.
+  Said it again on 2026-12-08 after the Dec 7 midday report (themes, a table of seven stocks, eleven sources):
+  a scheduled report should open with a handful of plain lines (what the market did, why, the big movers, what is
+  unexplained) and keep the quoted lines and sources short below.
 - Asks big, open goals ("make an all around mosaic") and expects them built, tested and running.
 - Wants the honest result, including when an idea fails. Wants things to run by themselves (scheduled checks).
 - The aim they stated (2026-11-13): use public information to find what only insiders know. Legal "mosaic"
@@ -619,6 +622,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   without it, after a summary, made a separate broken page (https://claude.ai/artifact/8vgPd7A27CAQwfknCor3d4, no
   Perspective files; the person was told and asked whether to delete it). The tool may ask to read the published
   data.json first. Do this after every check: the person accepted "refreshed after each check".
+- Found 2026-12-08 (after-close check of Dec 7): the scan's "why the range is wide" text carries a price for
+  low-priced stocks ("a $2.55 stock", about 160 rows) and a dollar volume for thin ones ("thinly traded ($1.9M a
+  day)", about 50 rows), and `explorer build` copies that text into data.json. Every version up to 39 was published
+  with them, against the page's own rule (no price, volume or other Yahoo data). Version 40 was scrubbed by hand
+  before publishing: in every string of data.json's rows, `a \$[0-9.,]+ stock` became "a low-priced stock" and
+  `thinly traded \(\$[0-9.,]+[MK]? a day\)` became "thinly traded". Until `brain/explorer.py` does this itself
+  (a code change: ask the person, the scheduled checks say no code changes), repeat the scrub after every
+  `explorer build` and before every publish, and check that no "$" is left in the rows except inside a headline.
 - The before-the-open task's prompt now includes the refresh (step 6). Updating the midday and after-close tasks'
   prompts was refused by the permission check (2026-11-18); until the person allows it, refresh the page by hand
   at the end of those checks.

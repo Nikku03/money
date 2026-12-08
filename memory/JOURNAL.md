@@ -388,3 +388,27 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   than half of months. The leveraged $1,000 and this $79.40 came from the same honest procedure; the difference
   was the size of the bet, not any skill. Say the four numbers together.
 
+## 2026-12-07 three checks: the AI hardware fall spreads; first-hand deals; a housing warning
+
+- Before the open, midday and after the close, each with a desk note and no calls. The S&P 500 closed -1.0% and
+  the Nasdaq -1.5%; sellers of AI equipment fell (Nvidia -5.7%, memory and the power and cooling makers most)
+  while its buyers rose (Meta +4.0%). Nvidia's late quarterly report was still not filed (due by December 9, the
+  day of the Fed's decision).
+- First-hand, with detective cases: Tesla and SpaceX ended their talks (-10.4%); Brighthouse ended its sale
+  (-18.3%); BKV buys SM Energy's Eagle Ford assets for $2 billion and sells $475 million of shares (-35.8%; no
+  price for the sale on record by the scan's reading); Merit Medical buys Boston Scientific's coils for $750
+  million; Array sells spectrum to Verizon for $1.5 billion; USANA expects $180 million for its Built Brands stake;
+  AGCO disclosed a cyber incident at PTx. Press only: Samsung and Modexus (+32.6%).
+- After the close: Toll Brothers -9.8% (contracts signed down 17% by value, a delivery guide 9% to 19% below last
+  year, "a meaningful slowdown in buyer demand" as mortgage rates rose); Cogent -31.2% (the FDA will require a
+  restricted-use safety programme; its December 30 date is expected to move, and the engine's FDA calendar still
+  shows it).
+- Unexplained and said so: Dillard's -12.5%, IDT +9.0%, Perimeter -7.7%. Dillard's $35 special dividend (record
+  date December 11) will look like a fall when it goes ex.
+- Checked, not assumed: the watch's futures line after the close (-0.8%) compared with Friday's close, because
+  the futures' daily row for Monday was not posted yet; against Monday's close they were about flat.
+- The person answered the midday report with "In simple". Gave a short plain version. Lesson kept: lead every
+  scheduled report with a few plain lines; the detail goes below, shorter than it was.
+- The explorer page had been carrying prices and dollar volumes inside its "why" text since it was built; scrubbed
+  for version 40 and noted in MEMORY.md. The permanent fix is a code change and waits for the person's OK.
+
