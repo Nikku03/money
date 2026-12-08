@@ -1,0 +1,573 @@
+{
+ "asof": "2026-12-07",
+ "at": "2026-12-08T17:34:44Z",
+ "calls": [],
+ "case_sha": "bfd41d8aafc7cb28",
+ "check": "2026-12-08T1734Z",
+ "claims_noted": 3,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ATEN, FFIV, CSCO, IBM, FTNT (CSCO~IBM by s33; ATEN~FFIV by p:ATEN~FFIV; ATEN~FTNT by p:ATEN~FTNT; FFIV~FTNT by p:FFIV~FTNT; CSCO~FFIV by p:CSCO~FFIV)"
+  },
+  "c2": {
+   "text": "movers tied together: THO, FOXF (FOXF~THO by p:FOXF~THO)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.0% since the close (its usual day: 0.3%)"
+  },
+  "d:oil": {
+   "text": "oil -0.1% since the close (its usual day: 3.7%)"
+  },
+  "e:YEXT": {
+   "text": "YEXT expected: before the report: into the report it kept close to the market: +0.2 of its usual months against the market over 21 sessions (+0.4 over 5, +1.2 over 63); 13% below its 52-week high; its usual report move 5.9%, last 4.7%; at its last eight reports it rose 25% of the time, mean +0.16 of its usual move; VIX 23.3, the market -1.6% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean +0.33%; their kinds: surprise down 41, surp"
+  },
+  "f:AVTR:1": {
+   "text": "AVTR 8-K 7.01 at 2026-12-08T11:49Z: AVTR:CommonStock0.01ParValueMember -- Item 7.01. Regulation FD Disclosure. As previously announced, Avantor, Inc. (the \u201cCompany\u201d) will host its Investor Day Conference on December 8, 2026, beginning at 9:00 a.m. Eastern Time. At the event, members of the Company\u2019s leadership team will provide various updates on the Company\u2019s strategy and priorities. In addition, the Company is reaffirming its previously announced financial guidance for the year ending December",
+   "url": "https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/ss7143323_8k.htm"
+  },
+  "f:CYTK:1": {
+   "text": "CYTK 8-K 1.01 at 2026-12-08T11:06Z: CYTOKINETICS INC false 0001061983 0001061983 2026-12-02 2026-12-02 -- Item 1.01 Entry into a Material Definitive Agreement. On December 2, 2026, Cytokinetics, Incorporated (\u201cCytokinetics\u201d) entered into a Commercialization, License and Distribution Agreement (the \u201cAgreement\u201d or \u201cCollaboration Agreement\u201d) with Medison Pharma Trading AG, a Swiss company (\u201cMedison\u201d), pursuant to which Cytokinetics appointed Medison as its exclusive distributor of, and granted to M",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/d130110d8k.htm"
+  },
+  "f:NNBR:1": {
+   "text": "NNBR 8-K 7.01 at 2026-12-08T02:13Z: NN, Inc. Oppenheimer Investor Conference December 8 \u2013 9, 2026 -- NN, Inc. Oppenheimer Investor Conference December 8 \u2013 9, 2026 2 Forward Looking Statements This presentation may contain forward-looking statements regarding our business, operations, and financial performance. Such statements are based on current expectations and assumptions that are subject to a number of risks and uncertainties. Actual results could differ materially. Please refer to our most ",
+   "url": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/nnincoppenheimerdecember.htm"
+  },
+  "f:THO:1": {
+   "text": "THO results report (8-K 2.02) at 2026-12-08T11:32Z: 2900 Independence Court, Elkhart, Indiana 46514 -- 2900 Independence Court, Elkhart, Indiana 46514 THOR INDUSTRIES ANNOUNCES FISCAL 2027 FIRST QUARTER RESULTS Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,66",
+   "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm"
+  },
+  "f:UNFI:1": {
+   "text": "UNFI results report (8-K 2.02) at 2026-12-08T12:02Z: UNITED NATURAL FOODS, INC. REPORTS -- Exhibit 99.1 UNITED NATURAL FOODS, INC. REPORTS FIRST QUARTER FISCAL 2027 RESULTS Providence, RI - December 8, 2026 -- United Natural Foods, Inc. (NYSE: UNFI) (the \u201cCompany\u201d or \u201cUNFI\u201d) today reported financial results for the first quarter of fiscal 2027 (13 weeks) ended October 31, 2026. First Quarter Fiscal 2027 Performance (comparisons to first quarter fiscal 2026) \u2022Net sales decreased 0.8% to $7.8 bill",
+   "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi1q27-earningsrelease.htm"
+  },
+  "f:WLY:1": {
+   "text": "WLY results report (8-K 2.02) at 2026-12-08T14:23Z: Strong Research Growth and AI Momentum Drive Wiley\u2019s Second Quarter 2027 Results -- Strong Research Growth and AI Momentum Drive Wiley\u2019s Second Quarter 2027 Results December 8, 2026 - Hoboken, NJ \u2013 Wiley (NYSE: WLY), a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation, and learning, today reported results for the second quarter ended October 31, 2026. Second Quarter Summary ",
+   "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm"
+  },
+  "f:YEXT:1": {
+   "text": "YEXT results report (8-K 2.02) at 2026-12-08T13:02Z: Yext Announces Third Quarter Fiscal 2027 Results -- EXHIBIT 99.1 Yext Announces Third Quarter Fiscal 2027 Results \u2013Revenue of $111.8 million \u2013Net Income Per Share, basic, of $0.12; non-GAAP Net Income Per Share of $0.22. \u2013Adjusted EBITDA of $35.4 million; Adjusted EBITDA margin of 32% \u2013ARR of $442.4 million \u2013Completed acquisition of Flamel.ai in November, adding paid media into the Yext platform NEW YORK -- (BUSINESS WIRE) \u2014 December 8, 2026 \u2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex991q3fy27earningsrelease.htm"
+  },
+  "g:3576": {
+   "text": "Computer Communications Equipment: the median of its 8 checked stocks moved +3.5%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.2%, Nasdaq 100 (QQQ) +0.4%, Russell 2000 (IWM) -0.7%, S&P 500 futures +0.1%, VIX -3.1% (in session)"
+  },
+  "m:ATEN": {
+   "text": "ATEN (A10 Networks, Inc.; Computer Communications Equipment) +10.3% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:AVTR": {
+   "text": "AVTR (Avantor, Inc.; Laboratory Analytical Instruments) -5.8% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:CHTR": {
+   "text": "CHTR (CHARTER COMMUNICATIONS, INC. /MO/; Cable & Other Pay Television Services) +12.7% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:COGT": {
+   "text": "COGT (Cogent Biosciences, Inc.; Pharmaceutical Preparations) -28.7% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:CYTK": {
+   "text": "CYTK (CYTOKINETICS INC; Pharmaceutical Preparations) -10.5% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:FRHC": {
+   "text": "FRHC (Freedom Holding Corp.; Security Brokers, Dealers & Flotation Companies) +11.9% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:LYFT": {
+   "text": "LYFT (Lyft, Inc.; Services-Business Services, NEC) -8.3% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:NNBR": {
+   "text": "NNBR (NN INC; Metalworkg Machinery & Equipment) -12.4% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:THO": {
+   "text": "THO (THOR INDUSTRIES INC; Motor Homes) -10.6% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:UNFI": {
+   "text": "UNFI (UNITED NATURAL FOODS INC; Wholesale-Groceries, General Line) +12.0% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:WLY": {
+   "text": "WLY (JOHN WILEY & SONS, INC.; Books: Publishing or  Publishing & Printing) +10.2% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:YEXT": {
+   "text": "YEXT (Yext, Inc.; Services-Computer Processing & Data Preparation) +19.9% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "p:ATEN~FFIV": {
+   "text": "ATEN and FFIV: market-adjusted daily returns correlated 0.43 over the last 250 sessions; FFIV +8.0% since the close"
+  },
+  "p:ATEN~FTNT": {
+   "text": "ATEN and FTNT: market-adjusted daily returns correlated 0.42 over the last 250 sessions; FTNT +8.8% since the close"
+  },
+  "p:CSCO~FFIV": {
+   "text": "CSCO and FFIV: market-adjusted daily returns correlated 0.44 over the last 250 sessions; FFIV +8.0% since the close"
+  },
+  "p:FFIV~FTNT": {
+   "text": "FFIV and FTNT: market-adjusted daily returns correlated 0.47 over the last 250 sessions; FTNT +8.8% since the close"
+  },
+  "p:FOXF~THO": {
+   "text": "FOXF and THO: market-adjusted daily returns correlated 0.49 over the last 250 sessions; THO -10.6% since the close"
+  },
+  "s1": {
+   "text": "2026-12-08T15:54Z finance.yahoo.com: Cogent Biosciences Stock Sinks After FDA Requires Drug Safety Measures -- The biotech expects the FDA\u2019s decision on its rare blood disorder treatment to be delayed. Analysts differ on how much the setback matters for the stock.",
+   "url": "https://finance.yahoo.com/m/209b035f-ed53-36e9-a7df-95fc8c0f4904/cogent-biosciences-stock.html?.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-08T12:45Z finance.yahoo.com: John Wiley & Sons (WLY) Q2 Earnings Miss Estimates -- John Wiley & Sons (WLY) delivered earnings and revenue surprises of -4.03% and +2.12%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/john-wiley-sons-wly-q2-124501474.html?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-08T14:52Z finance.yahoo.com: THOR Industries sinks 11% as earnings miss estimates, guidance disappoints -- Investing.com -- Thor Industries Inc (NYSE:THO) reported first quarter fiscal 2027 results that missed analyst expectations on both earnings and revenue, sending shares down 11.4% in premarket trading Tuesday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/thor-industries-sinks-11-earnings-145238516.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-08T16:35Z stocktwits.com: UNFI Stock Jumps As Q1 Earnings Beat Estimates, Company Reaffirms FY27 Outlook -- CEO Sandy Douglas said UNFI expects to return to positive sales growth in Q2 FY2027, supported by disciplined execution and a strong new business pipeline.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/unfi-stock-jumps-as-q1-earnings-beat-estimates-company-reaffirms-fy-27-outlook/cN50uqNR9Hn?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-08T15:10Z www.proactiveinvestors.com: Cogent Biosciences shares fall about 33% after FDA demands extra safety controls on bezuclastinib -- Shares in Cogent Biosciences (Nasdaq: COGT), the Massachusetts biotech company, fell about 33% to $25.46 in trading on Tuesday morning, from Monday's close of $38.47, after the United States Food and Drug Administration (FDA) required extra safety controls on its experimental drug bezuclastinib....",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103163/cogent-biosciences-shares-fall-about-33-after-fda-demands-extra-safety-controls-on-bezuclastinib-1103163.html?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-08T16:02Z finance.yahoo.com: Cytokinetics Inks $585 Million Deal; Why Shares Crumbled, Erasing 28% Run -- Cytokinetics stock tumbled precipitously Tuesday after the company signed a commercialization deal with Medison for its heart drug, Myqorzo.",
+   "url": "https://finance.yahoo.com/m/56f9e558-cae4-382d-836e-f23f9d0c411f/cytokinetics-inks-%24585.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-08T07:30Z finance.yahoo.com: Cytokinetics and Medison Announce Transformative Commercialization Collaboration to Bring MYQORZO\u00ae (aficamten) to Patients Across Global Markets -- Cytokinetics to Receive an Upfront Payment of $100 Million, up to $485 Million in Additional Milestone Payments, and Royalties on Net Sales Medison\u2019s Centralized Commercial Platform Provides Cytokinetics an Accelerated Path to Global Commercialization SOUTH SAN FRANCISCO, Calif. and ZUG, Switzerland, Dec. 08, 2026",
+   "url": "https://finance.yahoo.com/healthcare/articles/cytokinetics-medison-announce-transformative-commercialization-073000777.html?.tsrc=rss"
+  },
+  "s23": {
+   "text": "2026-12-08T16:50Z finance.yahoo.com: Lyft Downgraded to Sell Ahead of Two Strong Quarters -- MoffettNathanson cut Lyft to sell on slowing US trip growth",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lyft-downgraded-sell-ahead-two-165030852.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-08T15:14Z stocktwits.com: Lyft Stock Draws Mixed Analyst Reactions \u2014 Morgan Stanley Raises Price Target, MoffettNathanson Downgrades Shares To \u2018Sell\u2019 -- Morgan Stanley raised its price target on Lyft to $20 from $18 and maintained an \u2018Equal Weight\u2019 rating, according to The Fly.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/lyft-stock-draws-mixed-analyst-reactions-morgan-stanley-raises-price-target-moffett-nathanson-downgrades-shares-to-sell/cN50sZnR9H1?.tsrc=rss"
+  },
+  "s26": {
+   "text": "2026-12-08T17:05Z www.tikr.com: Charter Soars 13%, Comcast Up 7% as AT&T CEO Calls Q4 \u201cTypically Just Not a Great Broadband Quarter\u201d -- Key TakeawaysCharter jumped 13% today after AT&T\u2019s CEO said its fourth-quarter broadband additions would be lighter, and Comcast rose too. Slower fiber growth at AT&T gives Charter\u2019s $2 billion cost-cut plan a better shot at paying off.",
+   "url": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter?ref=yahoofinance&tlnk=yf-261208-42xwph35&.tsrc=rss"
+  },
+  "s28": {
+   "text": "2026-12-08T09:12Z www.marketbeat.com: Charter Communications Targets $2 Billion in Cuts to Revive Internet Growth -- Charter Communications (NASDAQ:CHTR) is overhauling its operations to return to internet subscriber and revenue growth, with plans to cut $2 billion in costs as it integrates Cox and prepares for lower capital spending. President and CEO Christopher Winfrey said he was dissatisfied with the company",
+   "url": "https://www.marketbeat.com/instant-alerts/event-charter-communications-targets-2-billion-in-cuts-to-revive-internet-growth-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s29": {
+   "text": "2026-12-08T04:22Z stocktwits.com: CHTR Stock Jumps 6% At Close: Charter CEO Sees No \u2018Material Impact\u2019 From SpaceX\u2019s Starlink Yet, Touts $3B In Cox Merger Savings -- At the UBS Global Media and Communications Conference, President and CEO Chris Winfrey said that Charter was not seeing any immediate threats from SpaceX\u2019s Starlink.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/chtr-stock-jumps-6-at-close-charter-ceo-sees-no-material-impact-from-space-x-s-starlink-yet-touts-3-b-in-cox-merger-savings/cN50f4iR9ui?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-07T21:55Z finance.yahoo.com: This billionaire became president of world chess 10 weeks ago. The SEC just charged him with a $4 billion stock fraud -- Timur Turlov agreed to sell $300 million of his stock weeks before the SEC sued. Its \u201cmarket maker\u201d was a Brooklyn apartment.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-became-president-world-chess-215527101.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-08T13:32Z www.biopharmadive.com: FDA demands safeguards before approving Cogent drug for rare disease -- The surprise requirement of monitoring for liver toxicity gave a rival Sanofi drug a potential competitive advantage and sent shares plunging by around 30%.",
+   "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/?.tsrc=rss"
+  },
+  "s43": {
+   "text": "2026-12-08T15:51Z finance.yahoo.com: NSA, ONCD and CISA Urge Faster Post-Quantum Migration as Deadlines Take Hold - Global Post-Quantum Cryptography Market Report 2027-2037 Profiles Cloudflare, Google, IBM & 59 Other Key Players -- NIST IR 8547 deprecates RSA and ECC after 2030 and disallows them after 2035, while Google and Cloudflare target 2029 to complete their own migrations; this just released December 2026 306-page report forecasts the PQC market to 2037 across eight end-use industries.Du",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nsa-oncd-cisa-urge-faster-155100354.html?.tsrc=rss"
+  },
+  "s47": {
+   "text": "2026-12-08T17:05Z finance.yahoo.com: Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage) -- The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading.",
+   "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-edges.html?.tsrc=rss"
+  },
+  "s48": {
+   "text": "2026-12-08T16:14Z finance.yahoo.com: AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers -- On this episode of Stock Movers: - Toll Brothers (TOL) is falling in overnight trading after the US homebuilder forecast fewer deliveries in fiscal 2027 than analysts expected, reflecting weaker demand for new homes. - AT&T (T) is slipping after the company reported fourth-quarter wireless postpaid subscriber additions slightly below the average analyst estimate, while f",
+   "url": "https://finance.yahoo.com/video/t-slips-q4-subscriber-numbers-161421461.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-08T13:10Z finance.yahoo.com: Yext (YEXT) Surpasses Q3 Earnings Estimates -- Yext (YEXT) delivered earnings and revenue surprises of +10.53% and -0.02%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/yext-yext-surpasses-q3-earnings-131029198.html?.tsrc=rss"
+  },
+  "s51": {
+   "text": "2026-12-08T12:52Z finance.yahoo.com: United Natural Foods shares up in premarket trade after Q1 profit beat -- Investing.com -- Shares of United Natural Foods (NYSE:UNFI) rose in premarket trading on Tuesday after the U.S. grocery wholesaler beat quarterly adjusted profit estimates but only reaffirmed its annual forecast, whose profit midpoint sits below Wall Street\u2019s expectations.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/united-natural-foods-shares-premarket-125208441.html?.tsrc=rss"
+  },
+  "s53": {
+   "text": "2026-12-08T11:30Z stocktwits.com: COGT Stock Crashes Over 30% Pre-Market: Stifel Sees $500M Hit To Peak Drug Sales Potential As FDA Raises Safety Concerns For Bezuclastinib -- Stifel downgraded COGT to \u2018Hold\u2019 from \u2018Buy\u2019 and slashed its price target to $30 from $45",
+   "url": "https://stocktwits.com/news-articles/markets/equity/cogt-stock-crashes-pre-market-stifel-sees-500-m-hit-to-peak-drug-sales-potential-fda-concerns-for-bezuclastinib/cN50VN4R9H3?.tsrc=rss"
+  },
+  "s54": {
+   "text": "2026-12-07T22:42Z www.fool.com: Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference -- Management laid out a mid-2027 split of NBCUniversal and Sky, with investors now watching restructuring progress, today, Dec. 7.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-08T16:20Z finance.yahoo.com: John Wiley & Sons Inc (WLY) (Q2 2027) Earnings Call Highlights: Research and AI Momentum ... -- AI-generated: John Wiley & Sons Inc (WLY) raised its full-year AI revenue outlook to $60 million and posted 16% Research growth, even as its Learning segment declined 6%.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/john-wiley-sons-inc-wly-162022262.html?.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "A split market, not a moving one: the S&P 500 is +0.2% and the Nasdaq 100 +0.4% while the Russell 2000 is -0.7%, and the fear gauge is lower (k). Reuters (read, as updated mid-morning) has the large technology companies that buy AI equipment leading (Microsoft +2.4%, Meta +1.3%) with Nvidia flat and Tesla -3.3%; the Fed's two-day meeting began today, a quarter-point rise is expected on Wednesday and an inflation report follows on Thursday. The 10-year yield is slightly lower (-0.03 point), oil and the dollar are flat (d:10-year yield, d:oil, d:dollar): none of the day's drivers explains a mover. No market-wide move and no rising fear were flagged. What changed since this morning's note: (1) the morning's bounce in AI hardware faded while security and networking stocks rose much further; (2) the fall in homebuilders and motorhome makers widened from 1-2% to 3-5% with no new news; (3) the retailers that fell hard on their reports before the open came most of the way back; (4) two new things appeared: cable stocks jumped on a competitor's remark, and Cogent's fall held at the open. This morning's unexplained premarket prints were mostly not real moves: Artesian is flat, Golub Capital BDC -1.2%, Zenas +4.3% and AvePoint +4.0% in my readings at about 17:40Z.",
+  "backdrop_evidence": [
+   "k",
+   "d:10-year yield",
+   "d:oil",
+   "d:dollar",
+   "s47",
+   "https://wifc.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-08T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-08T11:02:11Z",
+    "quote": "hyperscalers leading the advance",
+    "says": "Reuters (Dec 8, as updated mid-morning): the S&P 500 +0.18% and the Nasdaq +0.37% at 10:07 am ET with hyperscalers leading the advance; Microsoft +2.4%, Meta +1.3%, Nvidia flat, Tesla -3.3%; the PHLX Housing Index at two-week lows, -1.9%, after Toll Brothers' forecast (Toll -4.7%, D.R. Horton -2.5%, Lennar -3.4%); AT&T -3.2%; the Fed's two-day meeting begins with a quarter-point rise expected on Wednesday and an inflation report due Thursday",
+    "tier": "reported",
+    "url": "https://wifc.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T15:16:31Z",
+    "quote": "traded at more than 67 times expected earnings",
+    "says": "Yahoo Finance (Dec 8): SailPoint's third-quarter results matched estimates (revenue $328.6 million, up 17%); its stock rebounded after falling 10% on Monday and other security stocks rose over 4% in sympathy; the article cites fears of AI-powered attacks and the NSA's warning, and a caution that the median of 13 security stocks traded at more than 67 times expected earnings (Visible Alpha)",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-08T17:05:00Z",
+    "quote": "typically just not a great broadband quarter",
+    "says": "TIKR (Dec 8): Charter rose 13% and Comcast 7% after AT&T's chief executive told a UBS conference that the fourth quarter is typically just not a great broadband quarter; Charter lost 233,000 internet customers in the third quarter and Comcast 144,000; Charter trades at 3.9 times forward earnings",
+    "ticker": "CHTR",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T16:32:00Z",
+    "quote": "stronger customer retention by cable competitors",
+    "says": "Stocktwits (Dec 8): AT&T's chief executive said at a UBS conference that fourth-quarter fibre additions would be probably a little bit lighter, citing pricing changes, the season and stronger customer retention by cable competitors, and expects better volumes after the pricing changes; AT&T's stock fell",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/at-and-t-ceo-acknowledges-weaker-q4-fiber-growth-expects-better-volumes-after-pricing-changes-t-stock-slides/cN50u8bR9HV"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T17:20:19Z",
+    "quote": "authorized a new $1 billion share repurchase program",
+    "says": "GuruFocus on Yahoo (Dec 8), a summary of Academy Sports + Outdoors' results call: the board authorized a new $1 billion share repurchase program; e-commerce sales rose 12.6%; 24 to 28 new stores planned for 2027; against that the gross margin fell 40 basis points, promotions rose, lower-income shoppers came less often and tariffs weigh on costs",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-inc-aso-172019027.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T14:53:00Z",
+    "says": "Zacks on Yahoo (Dec 8): International Paper completed the spin-off of its packaging business in Europe, the Middle East and Africa as DS Smith plc, keeping a 19.9% stake, to concentrate on North America",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ip-sharpens-north-america-focus-145300435.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-08T16:50:30Z",
+    "says": "Yahoo Finance (Dec 8): MoffettNathanson cut Lyft to sell on slowing US trip growth and lowered its price target by about a third",
+    "ticker": "LYFT",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lyft-downgraded-sell-ahead-two-165030852.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-08T15:10:00Z",
+    "quote": "target date for a decision to be extended",
+    "says": "Proactive (Dec 8): the FDA told Cogent late in its review that any approval of bezuclastinib for systemic mastocytosis would require a risk programme (REMS) with liver-enzyme monitoring; Cogent now expects the December 30 target date to be extended; no case of severe liver injury was seen in these patients; 5.9% of treated patients in the SUMMIT trial stopped treatment over raised liver enzymes",
+    "ticker": "COGT",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103163/cogent-biosciences-shares-fall-about-33-after-fda-demands-extra-safety-controls-on-bezuclastinib-1103163.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The press has revenue exactly in line with estimates (-0.02%) and earnings ahead (s5). So the rise is not about sales this quarter: it is about the margin and about recurring revenue from large customers growing faster. Into the report the stock had kept close to the market (e:YEXT), so little was priced in.",
+    "cause": "First-hand (Yext's results release on its 8-K, f:YEXT:1): revenue of $111.8 million, annual recurring revenue of $442.4 million and a record adjusted EBITDA margin of 31.6%; the release says enterprise ARR growth accelerated. The stock is +19.9%, outside its 9-in-10 range (m:YEXT).",
+    "evidence": [
+     "f:YEXT:1",
+     "m:YEXT",
+     "e:YEXT",
+     "s5"
+    ],
+    "kind": "verified",
+    "t": "YEXT"
+   },
+   {
+    "beneath": "The press counts the earnings as a miss of about 4% and the revenue as a beat of about 2% (s10): the stock rose on the AI licensing line and the raised outlook, not on profit. That line is lumpy: the same release says the Learning segment's AI licensing was $2 million in the year to date against $14 million a year earlier, so it moves between segments and quarters.",
+    "cause": "First-hand (John Wiley's results release on its 8-K, f:WLY:1): revenue of $457 million, up 8%; revenue from AI licensing of $26 million against $6 million a year earlier; adjusted earnings of $1.19 a share, up 10%. Reported (a summary of its call, s9, read): the company raised the year's AI revenue outlook to $60 million. The stock is +10.2%, outside its 9-in-10 range (m:WLY).",
+    "evidence": [
+     "f:WLY:1",
+     "m:WLY",
+     "s9",
+     "s10"
+    ],
+    "kind": "verified",
+    "t": "WLY"
+   },
+   {
+    "beneath": "Profit rising on falling sales is cost work, not demand; the outlook was only reaffirmed (s51). What moved the stock is the promise of a return to sales growth, which is a statement about a quarter not yet reported.",
+    "cause": "First-hand (United Natural Foods' results release on its 8-K, f:UNFI:1): net sales fell 0.8% to $7.8 billion, adjusted EBITDA rose 7.8% to $180 million and adjusted earnings rose 44.6% to $0.81 a share; the year's outlook was reaffirmed. Reported (s17): the chief executive expects sales to grow again from the second quarter. The stock is +12.0%, outside its 9-in-10 range (m:UNFI).",
+    "evidence": [
+     "f:UNFI:1",
+     "m:UNFI",
+     "s17",
+     "s51"
+    ],
+    "kind": "verified",
+    "t": "UNFI"
+   },
+   {
+    "beneath": "The premarket fall held through the open. The attention card adds what is on file: cash covers about 2.1 quarters of losses and the mosaic's chance of a sale of new shares is 9.7% against 0.9% usually (the case file's cash leaves out investments, so the quarters are a low reading). The engine's FDA calendar still shows December 30, which the company itself no longer expects.",
+    "cause": "Reported (Proactive, read; also s1, s4): the FDA told Cogent late in its review that approving bezuclastinib for systemic mastocytosis would require a risk programme with liver-enzyme monitoring, and the company now expects the December 30 decision date to be extended. A broker cut its rating (s53). The stock is -28.7%, outside its 9-in-10 range (m:COGT). There is still no 8-K from Cogent on EDGAR, so this stays reported.",
+    "evidence": [
+     "m:COGT",
+     "s1",
+     "s2",
+     "s4",
+     "s53",
+     "https://www.proactiveinvestors.com/companies/news/1103163/cogent-biosciences-shares-fall-about-33-after-fda-demands-extra-safety-controls-on-bezuclastinib-1103163.html"
+    ],
+    "kind": "reported",
+    "t": "COGT"
+   },
+   {
+    "beneath": "Why a deal sent it down is my inference, with the press saying the same in a headline I could not read (s20: the fall erased a 28% run): the stock had run up, and a company that hands smaller markets to a distributor is building to sell the drug itself, not to be bought. The case file's market value for Cytokinetics is wrong, so I give no proportion.",
+    "cause": "First-hand (Cytokinetics' 8-K, f:CYTK:1): an agreement with Medison to sell MYQORZO in about 50 countries outside the United States, Japan, China and the five large European markets: $100 million up front, up to $100 million on regulatory milestones and up to $385 million on sales milestones, and a royalty in the low thirties percent. The stock is -10.5%, outside its 2-in-3 range (m:CYTK).",
+    "evidence": [
+     "f:CYTK:1",
+     "m:CYTK",
+     "s20",
+     "s22"
+    ],
+    "kind": "verified",
+    "t": "CYTK"
+   },
+   {
+    "beneath": "A broker's view, not a fact about the business. No filing.",
+    "cause": "Reported, an opinion (Yahoo Finance, read; s23, s25): MoffettNathanson cut Lyft to sell on slowing US trip growth and lowered its target by about a third; another broker raised its target the same morning. Lyft is -8.3%, outside its 2-in-3 range (m:LYFT); Uber -2.6% and DoorDash -4.6% in my readings.",
+    "evidence": [
+     "m:LYFT",
+     "s23",
+     "s25",
+     "https://finance.yahoo.com/markets/stocks/articles/lyft-downgraded-sell-ahead-two-165030852.html"
+    ],
+    "kind": "reported",
+    "t": "LYFT"
+   },
+   {
+    "beneath": "This morning's theme said the retailers' profit came from elsewhere than sales; that reading of the reports stands, but the price did not follow it. The same call lists what still weighs: gross margin down 40 basis points, more promotions, fewer visits from lower-income shoppers, tariffs. I have no source for why Ollie's recovered.",
+    "cause": "Reported (a summary of Academy's results call, read): the board authorized a new $1 billion share repurchase program, e-commerce sales rose 12.6% and 24 to 28 new stores are planned for 2027. Academy was -15% before the open on its report and is -2.7% in my reading at about 17:40Z; Ollie's, -7.5% before the open, is +1.6%.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/academy-sports-outdoors-inc-aso-172019027.html",
+     "k"
+    ],
+    "kind": "reported",
+    "t": "ASO"
+   },
+   {
+    "beneath": "A fall on an investor day usually means the longer-term targets disappointed; not checked.",
+    "cause": "First-hand (Avantor's 8-K, f:AVTR:1): it holds its investor day today and reaffirmed its 2026 guidance. The stock is -5.8%, outside its 2-in-3 range (m:AVTR). That the fall answers the day's presentation is my inference: I did not read the presentation.",
+    "evidence": [
+     "f:AVTR:1",
+     "m:AVTR"
+    ],
+    "kind": "inferred",
+    "t": "AVTR"
+   },
+   {
+    "beneath": "A rebound inside a large fall says nothing about the charges. The SEC's record is the thing to read.",
+    "cause": "Freedom Holding is +11.9%, outside its 2-in-3 range (m:FRHC), after -24.2% on December 4: my inference is a partial rebound. A press story in its feed reports SEC charges against its chief executive (s36): press only; I have not checked the SEC's own record.",
+    "evidence": [
+     "m:FRHC",
+     "s36"
+    ],
+    "kind": "inferred",
+    "t": "FRHC"
+   },
+   {
+    "beneath": "If so, the scan's range for it is not comparable today. Not checked against the company's own filing.",
+    "cause": "Reported (Zacks on Yahoo, read): International Paper completed the spin-off of its packaging business in Europe, the Middle East and Africa as DS Smith plc, keeping 19.9%. The stock is -6.5% in my reading. My inference: most of that is the spun-off business leaving the share, not a fall in what holders own.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/ip-sharpens-north-america-focus-145300435.html"
+    ],
+    "kind": "inferred",
+    "t": "IP"
+   },
+   {
+    "beneath": "No news of its own; a guess, not a cause.",
+    "cause": "NN Inc is -12.4%, outside its 2-in-3 range (m:NNBR), after three rising sessions (+11.9%, +7.5%, +3.7%). Its only filing is a conference presentation (f:NNBR:1). My inference: it gives back part of a run.",
+    "evidence": [
+     "m:NNBR",
+     "f:NNBR:1"
+    ],
+    "kind": "inferred",
+    "t": "NNBR"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "What changed since this morning: before the open AI hardware and security bounced together; by midday they had separated. My readings at about 17:40Z: Nvidia -0.4%, AMD -1.8%, Micron -1.9%, Intel -2.0%, against Microsoft +2.8% and Meta +2.1% (Reuters: 'hyperscalers leading the advance', Nvidia flat). Nvidia's quarterly report, due within its extension by Wednesday, is still not on EDGAR. The weak point is the price: the same article says the median of 13 security stocks 'traded at more than 67 times expected earnings'. Nothing in today's rise is an order, a contract or a number from the companies that rose; it is a fear (attacks, old encryption) priced as future sales. This is the second leg of the same move, and the engine's own flag says these stocks' ranges are likely too narrow until the next scan.",
+    "cause": "Reported (Yahoo Finance, read): SailPoint's quarter matched estimates (revenue $328.6 million, up 17%), its stock rebounded after falling 10% on Monday, and other security stocks 'rose over 4% in sympathy'. The engine found no results filing from SailPoint on EDGAR yet, so its figures stand as reported, not verified. In the case file the engine ties five movers together (c1): A10 Networks +10.3% (outside its 9-in-10 range, m:ATEN), Fortinet +8.8%, F5 +8.0%, Cisco +6.8%, IBM +5.9%; their partners rose with them without leaving their ranges (Okta +10.0%, Tenable +6.7%, CrowdStrike +6.2%, Extreme +5.4%, Palo Alto +4.7%), and the industry's median is +3.5% (g:3576). None of the five filed anything today, and the case file holds no story of their own that explains the day (Cisco's and IBM's are market-forecast releases, s30-s33, s44, s45).",
+    "evidence": [
+     "c1",
+     "g:3576",
+     "m:ATEN",
+     "p:ATEN~FFIV",
+     "p:ATEN~FTNT",
+     "p:FFIV~FTNT",
+     "p:CSCO~FFIV",
+     "s43",
+     "https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html",
+     "https://wifc.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+    ],
+    "kind": "reported",
+    "mechanism": "SailPoint fell 10% on Monday ahead of its report and took the group's mood with it. A report that is merely in line removes that fear, and the stocks priced on the same story come back together. The story itself is a week old: the joint statement of the national cyber director, the NSA and CISA on December 2 urging a faster move to post-quantum encryption (on record: detective case 3a33a750), which started this run on December 3. A story today repeats that statement inside a market-report release (s43, not read): nothing new on record. Cisco and IBM sell networks and the migration work, which is why they travel with the security names (p:CSCO~FFIV, p:ATEN~FFIV, p:ATEN~FTNT, p:FFIV~FTNT).",
+    "members": [
+     "ATEN",
+     "FFIV",
+     "CSCO",
+     "IBM",
+     "FTNT",
+     "OKTA",
+     "CRWD",
+     "PANW"
+    ],
+    "name": "Security and networking rise again on a peer's in-line report; the chip makers slip",
+    "watch": "An order, a contract or guidance from one of them that names the encryption migration (that would make it a fact instead of a fear); SailPoint's results on EDGAR; Nvidia's 10-Q on Wednesday; whether the rise holds to the close."
+   },
+   {
+    "beneath": "In proportion: TIKR puts Charter at 3.9 times forward earnings. A stock priced for steady decline moves a great deal on a hint that the decline slows; that is the whole of today's move. It rests on a competitor's remark about one quarter, not on a number from Charter or Comcast, whose own fourth-quarter customer counts come with their results. Two sessions, +6.5% then +12.7%: the scan's range was drawn before either.",
+    "cause": "Reported (TIKR and Stocktwits, both read): at a UBS conference AT&T's chief executive said fourth-quarter fibre additions would be 'probably a little bit lighter', called the fourth quarter 'typically just not a great broadband quarter', and named pricing changes, the season and 'stronger customer retention by cable competitors'. Charter is +12.7%, outside its 2-in-3 range (m:CHTR); Comcast is about +6.4% in my reading (TIKR: +7%); AT&T is -2.0% and T-Mobile -1.9% in my readings (Reuters had AT&T -3.2% earlier).",
+    "evidence": [
+     "m:CHTR",
+     "s26",
+     "s28",
+     "s29",
+     "s54",
+     "s48",
+     "https://www.tikr.com/blog/charter-soars-13-comcast-up-7-as-att-ceo-calls-q4-typically-just-not-a-great-broadband-quarter",
+     "https://stocktwits.com/news-articles/markets/equity/at-and-t-ceo-acknowledges-weaker-q4-fiber-growth-expects-better-volumes-after-pricing-changes-t-stock-slides/cN50u8bR9HV",
+     "https://wifc.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+    ],
+    "kind": "reported",
+    "mechanism": "Cable companies have been losing internet customers to the phone companies' fibre and wireless home internet: TIKR gives 233,000 lost at Charter and 144,000 at Comcast in the third quarter. When the main rival says its own additions slowed and that cable is holding its customers better, investors read the losses as easing. It lands a day after Charter laid out $2 billion of cost cuts and rose 6.5% (s28, s29) and after Comcast's presentation at the same conference (s54).",
+    "members": [
+     "CHTR",
+     "CMCSA"
+    ],
+    "name": "Cable jumps after AT&T says its own fibre additions slowed",
+    "watch": "Charter's and Comcast's own fourth-quarter internet customer counts; what Verizon and T-Mobile say at the same conference; whether AT&T files the remarks."
+   },
+   {
+    "beneath": "What changed since this morning: before the open the builders were down 1 to 2%; by midday 3 to 5%, with no new statement from any of them. A fall that grows through the session without news is a read-through spreading, and whether such a read-through lasts has not been tested here. Three stocks with no news that the engine's split ties to the yield or to builders are lower too (Wayfair -5.9%, O-I Glass -11.9%, Clearwater Paper -8.2%); I list them as unexplained rather than force them into this theme. The Fed decides tomorrow: this theme has a date.",
+    "cause": "First-hand and unchanged from this morning: Thor Industries' results release (f:THO:1; detective case fa4a5899) and Toll Brothers' release last night both describe a buyer held back by higher rates. What is new is the width. Thor is -10.6%, outside its 9-in-10 range (m:THO); Fox Factory, which makes suspension parts and moved with Thor over the year, is -6.3% (c2, p:FOXF~THO); Thor's partners Winnebago -4.7% and PulteGroup -4.0% (c2); in my readings Toll Brothers -5.2%, Lennar -3.6%, D.R. Horton -3.0%. Reuters (read): 'The PHLX Housing Index was at two-week lows, down 1.9%' (Toll -4.7%, D.R. Horton -2.5%, Lennar -3.4% at its time).",
+    "evidence": [
+     "f:THO:1",
+     "m:THO",
+     "c2",
+     "p:FOXF~THO",
+     "d:10-year yield",
+     "k",
+     "s12",
+     "s48",
+     "https://wifc.com/2026/12/08/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus/"
+    ],
+    "kind": "verified",
+    "mechanism": "A house, a motorhome and the parts bolted to them are bought with loans. The 10-year yield is slightly lower today (-0.03 point, d:10-year yield), so this is not a new move in rates: it is investors marking down the neighbours after two companies described the same weak buyer. Small companies, which carry more of this kind of business, are lower with them: the Russell 2000 is -0.7% against +0.2% for the S&P 500 (k).",
+    "members": [
+     "THO",
+     "FOXF",
+     "WGO",
+     "PHM",
+     "TOL",
+     "DHI",
+     "LEN"
+    ],
+    "name": "Rates and the big purchases: the fall spreads from the two reporters to their neighbours",
+    "watch": "The Fed's decision on Wednesday and the 10-year yield after it; whether the builders' fall holds to the close; the next builder or RV maker to report."
+   }
+  ],
+  "threads": [
+   "Nvidia: the quarterly report within its extension (by Wednesday Dec 9), not on EDGAR as of 17:44Z on Tuesday; the House intelligence committee hearing on Thursday Dec 10 (Reuters).",
+   "The Fed decides on Wednesday Dec 9 (Reuters: a quarter-point rise expected); an inflation report on Thursday Dec 10. The housing and RV theme has that date.",
+   "Security and networking: does the second leg hold to the close; SailPoint's results on EDGAR; any order or guidance that names the encryption migration.",
+   "Cable: Charter's and Comcast's own customer counts; other carriers at the UBS conference.",
+   "Annexon: -23% with no cause found; look again after the close for a filing or a release.",
+   "Cogent: an 8-K with the FDA's new timing; the engine's FDA calendar still shows December 30.",
+   "Freedom Holding: read the SEC's own record on the reported charges before saying anything more.",
+   "International Paper: check the spin-off against the company's filing; its range is not comparable until the next scan.",
+   "Reports after Tuesday's close: Lululemon, Synopsys and others; Broadcom and Adobe later in the week.",
+   "Still open with nothing new: BKV's funding of its $2 billion purchase; Modexus and Samsung (press only); Brighthouse; Tesla and SpaceX; Dillard's, IDT and Perimeter; Dillard's special dividend goes ex around December 11."
+  ],
+  "unexplained": [
+   {
+    "t": "ANNX",
+    "tried": "-23.2%, outside its 9-in-10 range: no filing on EDGAR since Monday, no story in its feed, and a web search found nothing dated today. The largest move with no cause found."
+   },
+   {
+    "t": "JKHY",
+    "tried": "-7.8%: no filing since Monday, no story in the case file."
+   },
+   {
+    "t": "OI",
+    "tried": "-11.9%: no filing, no story. Glass and paper packaging are lower together (Graphic Packaging -4.0%, Silgan -2.2% in my readings) and the engine ties it to the yield, but I found no cause."
+   },
+   {
+    "t": "CLW",
+    "tried": "-8.2%: no filing, no story; lower with packaging and paper, no cause found."
+   },
+   {
+    "t": "W",
+    "tried": "-5.9%: no news; it moves with housing and rates, which may be all of it."
+   },
+   {
+    "t": "BALY",
+    "tried": "-10.9%: no filing since Monday, no story."
+   },
+   {
+    "t": "MFIC",
+    "tried": "-3.9%, and GSBD -4.7%: two lenders to mid-sized companies; peers are lower by 1 to 2% (Blackstone Secured Lending -1.7%, Blue Owl Capital -1.4%, Ares Capital -1.2%). An ex-dividend date would explain it and is only a guess; the stories in GSBD's feed are about Goldman Sachs itself (s37-s40)."
+   },
+   {
+    "t": "GSBD",
+    "tried": "See MFIC."
+   },
+   {
+    "t": "SMMT",
+    "tried": "-9.8% after +13.0% and +17.6% last week: no filing, no story; possibly giving back a run."
+   },
+   {
+    "t": "SEZL",
+    "tried": "-8.8% after +6.7% on Monday; its stories are promotional (s34, s35)."
+   },
+   {
+    "t": "VOR",
+    "tried": "-8.2%: no filing, no story."
+   },
+   {
+    "t": "KRSA",
+    "tried": "-7.7%: no filing, no story."
+   },
+   {
+    "t": "ZM",
+    "tried": "+6.5%: a story on its conference remarks about contact-centre software (s41, not read); it may simply be rising with software."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-08T17:47:27Z",
+ "sourced": {
+  "ASO": "press only",
+  "AVTR": "the company's own filing or release",
+  "COGT": "press only",
+  "CYTK": "the company's own filing or release",
+  "Cable jumps after AT&T says its own fibre additions slowed": "press only",
+  "FRHC": "press only",
+  "IP": "press only",
+  "LYFT": "press only",
+  "NNBR": "the company's own filing or release",
+  "Rates and the big purchases: the fall spreads from the two reporters to their neighbours": "the company's own filing or release",
+  "Security and networking rise again on a peer's in-line report; the chip makers slip": "press only",
+  "UNFI": "the company's own filing or release",
+  "WLY": "the company's own filing or release",
+  "YEXT": "the company's own filing or release"
+ }
+}

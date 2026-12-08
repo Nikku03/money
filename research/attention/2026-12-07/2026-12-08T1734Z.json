@@ -1,0 +1,831 @@
+{
+ "check": "2026-12-08T1734Z",
+ "asof": "2026-12-07",
+ "built_at": "2026-12-08T17:39:58Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 58,
+ "focus": [
+  {
+   "t": "THO",
+   "company": "THOR INDUSTRIES INC",
+   "move": -0.10580848912161533,
+   "z": -4.577564134101131,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6500613536592942,
+   "parts": {
+    "surprise": 0.4,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme 'Higher rates reach the big purchases: homes last night, motorhomes this morning'"
+   ],
+   "attention": 0.1406926063148296,
+   "bars": 27,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T11:32:38Z",
+     "title": "2900 Independence Court, Elkhart, Indiana 46514",
+     "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm",
+     "key": [
+      "While the market outlook remains difficult to predict, we are confident in our market share growth strategy.",
+      "Despite the challenged North American RV market, our Supply segment also realized growth with a 16.0% increase in CPU for the twelve months ended October 31, 2026 compared to the prior-year twelve-month period. \u201cThe key market share challenge in front of us centers on rebuilding aspects of our North American Towable market share.",
+      "The moderate market share losses that we expect to experience in our fiscal 2027 are intentional.",
+      "For the fiscal 2027 first quarter, we improved our selling, general and administrative costs as a percentage of net sales, as the $40.5 million, or 15.9%, decline"
+     ],
+     "text": "EX-99.1 2 thoq1fy27-earningsrelease.htm PRESS RELEASE 2900 Independence Court, Elkhart, Indiana 46514 THOR INDUSTRIES ANNOUNCES FISCAL 2027 FIRST QUARTER RESULTS Financial Highlights ($ in thousands, except for per share data) Three Months Ended October 31, Change 2026 2025 Net Sales $ 2,125,905 $ 2,389,123 (11.0) % Gross Profit $ 249,300 $ 320,974 (22.3) % Gross Profit Margin % 11.7% 13.4% (170) bps Net Income Attributable to THOR $ 1,440 $ 21,669 (93.4) % Diluted Earnings Per Share $ 0.03 $ 0.41 (92.7) % EBITDA (1) $ 86,739 $ 111,052 (21.9) % Adjusted EBITDA (1) $ 85,967 $ 134,517 (36.1) % (1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included at the end of this release Fiscal 2027 First Quarter \u2022Net sales of $2.13 billion, Net income attributable to THOR of $1.4 million and EBITDA of $86.7 million for the quarter \u2022Resilient North American Towable segment gross profit margin percentage despite volume declines as extensive North American RV initiatives progress \u2022Supply segment content per unit (\u201cCPU\u201d) for the twelve months ended October 31, 2026 increased 16.0% compared to the prior-year period Elkhart, Indiana, December 8, 2026 \u2013 THOR Industries, Inc. (NYSE: THO) today announced financial results for its fiscal 2027 first quarter ended October 31, 2026. \u201cAs has been widely reported, the retail RV market remained pressured during the first quarter of our fiscal 2027, with macroeconomic uncertainty, rising interest rates and sustained inflationary pressures still impacting purchasing decisions and consumer confidence,\u201d stated Bob Martin, President and Chief Executive Officer. \u201cA difficult quarter was expected given the challenges facing our industry, and we anticipate sustained headwinds in the coming periods. However, we are not simply weathering this cycle; we are actively shaping our position within it. Our key strategic initiatives in both North America and Europe are strengthening THOR to deliver resilient margins and earnings within this environment, simultaneously positioning the Company to outperform the market upon an anticipated, eventual industry inflection. \u201cOur consolidated net sales and gross profit margin were pressured in our fiscal 2027 first quarter due to continued difficulties in the retail market alongside rising material costs. However, we are beginning to see resilience in some of our segments as key initiatives take hold, such as enterprise procurement and owned-supplier CPU growth. We view our owned-suppliers as key contributors to our long-term strategy and are reporting them as a separate segment beginning this quarter. We look forward to further communicating the successes and growth of our Supply segment as we implement numerous strategic initiatives to strengthen THOR and its earnings profile,\u201d stated Martin. \u201cWe continue to manage production closely against global independent dealer inventory levels as dealers remain cautious entering the winter months,\u201d added Todd Woelfer, Senior Vice President and Chief Operating Officer. \u201cGlobal independent dealer inventories have declined 8.8% as of October 31, 2026 compared to October 31, 2025. We have aligned our production footprint with current market conditions, but still retain our ability to ramp up production when the retail market stabilizes and dealer ordering patterns improve. During the quarter, we chose to price our units in a manner that supported our independent dealer partners in a difficult retail environment. The consequence of that choice is visible in our gross profit margin percentage. While the market outlook remains difficult to predict, we are confident in our market share growth strategy. Both the North American Motorized and European segments gained market share in otherwise declining markets. For the nine months ended September 30, 2026, the North American Motorized segment increased its market share by 140 basis points compared to the prior-year period while the European segment increased its market share by 57 basis points compared to the prior-year period. Despite the challenged North American RV market, our Supply segment also realized growth with a 16.0% increase in CPU for the twelve months ended October 31, 2026 compared to the prior-year twelve-month period. \u201cThe key market share challenge in front of us centers on rebuilding aspects of our North American Towable market share. This is a focus of our strategic initiatives and the unified North American RV operations. While some market share loss was due to new industry entrants and necessary product refreshes, we also willingly ceded less profitable market share due to planned brand rationalization. Over the course of our fiscal 2027, we anticipate that our decision to rationalize brands that underperformed on gross profit margins will result in a final phase of moderate market share loss before we begin the process of regaining market share. The moderate market share losses that we expect to experience in our fiscal 2027 are intentional. As we work to strengthen our earnings profile in this prolonged down cycle, we are choosing to be disciplined with the gross profit margins we pursue. Our focus is on strong brands that benefit our independent dealers and resonate with consumers while driving profitable contributions to our earnings,\u201d concluded Woelfer. \u201cOur financial performance in the fiscal 2027 first quarter was not unexpected and reflects a continuation of a difficult market and the implementation phase of our extensive North American RV operational changes,\u201d commented Colleen Zuhl, Senior Vice President and Chief Financial Officer. \u201cOur ongoing restructuring efforts are driving the Company forward as we navigate the seasonally lower periods of our fiscal year and expected headwinds in our fiscal 2027 second quarter. For the fiscal 2027 first quarter, we improved our selling, general and administrative costs as a percentage of net sales, as the $40.5 million, or 15.9%, decline "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/thor-industries-sinks-11-earnings-145238516.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T14:52:38Z",
+     "key": [
+      "Revenue came in at $2.13 billion, below the consensus estimate of $2.25 billion and down 11.0% YoY from $2.39 billion in the same quarter last year.",
+      "THOR guided for revenue in the range of $8.5 billion to $9.0 billion, with a midpoint of $8.75 billion, compared to the analyst consensus of $9.64 billion.",
+      "The company guided for diluted EPS in the range of $2.00 to $3.00, with a midpoint of $2.50, versus the analyst consensus of $3.59.",
+      "Net income attributable to THOR fell 93.4% YoY to $1.4 million.",
+      "North American Towable net sales fell 12.7%, North American Motorized declined 14.0%, European RVs dropped 6.7%, and the Supply segment decreased 7.1%.",
+      "THOR's full-year guidance assumes current retail conditions, adjusted for seasonality, will persist throughout fiscal 2027, with the majority of forecasted earnings expected in the second half of the fiscal year."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 26m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 26m S&P 500 7,232.46 +9.92 +0.14% Dow 30 50,474.98 +54.37 +0.11% Nasdaq 23,954.89 +128.85 +0.54% Russell 2000 2,707.06 -18.19 -0.67% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.36 -0.90 -3.87% Gold 3,801.40 +16.60 +0.44% Bitcoin USD 46,850.80 -453.13 -0.96% Crude Oil Jan 27 81.52 -0.07 -0.09% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT THOR Industries sinks 11% as earnings miss estimates, guidance disappoints Luke Juricic Tue, December 8, 2026 at 6:52 AM PST 2 min read THO -10.42% Investing.com -- Thor Industries Inc (NYSE:THO) reported first quarter fiscal 2027 results that missed analyst expectations on both earnings and revenue, sending shares down 11.4% in premarket trading Tuesday. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The recreational vehicle maker reported adjusted diluted earnings per share of $0.03 for the quarter ended October 31, 2026, falling short of the analyst consensus estimate of $0.11 by $0.08. Revenue came in at $2.13 billion, below the consensus estimate of $2.25 billion and down 11.0% YoY from $2.39 billion in the same quarter last year. Full-year fiscal 2027 guidance also came in below analyst expectations. THOR guided for revenue in the range of $8.5 billion to $9.0 billion, with a midpoint of $8.75 billion, compared to the analyst consensus of $9.64 billion. The company guided for diluted EPS in the range of $2.00 to $3.00, with a midpoint of $2.50, versus the analyst consensus of $3.59. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb \"As has been widely reported, the retail RV market remained pressured during the first quarter of our fiscal 2027, with macroeconomic uncertainty, rising interest rates and sustained inflationary pressures still impacting purchasing decisions and consumer confidence,\" said Bob Martin, President and Chief Executive Officer. Gross profit declined 22.3% YoY to $249.3 million, with gross profit margin contracting 170 basis points to 11.7%. Net income attributable to THOR fell 93.4% YoY to $1.4 million. The company ended the quarter with approximately $408.1 million in cash and approximately $1.29 billion in total liquidity. All four segments reported lower net sales YoY. North American Towable net sales fell 12.7%, North American Motorized declined 14.0%, European RVs dropped 6.7%, and the Supply segment decreased 7.1%. Global independent dealer inventories declined 8.8% compared to October 31, 2025. THOR's full-year guidance assumes current retail conditions, adjusted for seasonality, will persist throughout fiscal 2027, with the majority of forecasted earnings expected in the second half of the fiscal year. Original Article THOR Industries sinks 11% as earnings miss estimates, guidance disappoints Wiley stock rises 2% on revenue beat, solid FY2027 outlook AutoZone stock rises premarket after Q1 beat Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/thor-industries-tho-q1-earnings-133003274.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T13:30:03Z",
+     "key": [
+      "EPS of $0.03 for the same period compares to $0.41 a year ago.",
+      "The reported revenue represents a surprise of -6.75% over the Zacks Consensus Estimate of $2.28 billion.",
+      "With the consensus EPS estimate being $0.17, the EPS surprise was -82.35%.",
+      "Here is how Thor Industries performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Unit Shipments - Recreational vehicles - European: 8,438 versus the three-analyst average estimate of 9,049.",
+      "Net Sales- Recreational vehicles- European: $611.34 million compared to the $684.02 million average estimate based on four analysts.",
+      "View all Key Company Metrics for Thor Industries here>>> Shares of Thor Industries have returned -10.6% over the past month versus the Zacks S&P 500 composite's -1.9% change."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 26m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 26m S&P 500 7,232.46 +9.92 +0.14% Dow 30 50,474.98 +54.37 +0.11% Nasdaq 23,954.89 +128.85 +0.54% Russell 2000 2,707.06 -18.19 -0.67% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.36 -0.90 -3.87% Gold 3,801.40 +16.60 +0.44% Bitcoin USD 46,850.80 -453.13 -0.96% Crude Oil Jan 27 81.52 -0.07 -0.09% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Thor Industries (THO) Q1 Earnings: Taking a Look at Key Metrics Versus Estimates Zacks Equity Research Tue, December 8, 2026 at 5:30 AM PST 3 min read THO -10.42% Thor Industries (THO) reported $2.13 billion in revenue for the quarter ended October 2026, representing a year-over-year decline of 11%. EPS of $0.03 for the same period compares to $0.41 a year ago. The reported revenue represents a surprise of -6.75% over the Zacks Consensus Estimate of $2.28 billion. With the consensus EPS estimate being $0.17, the EPS surprise was -82.35%. While investors scrutinize revenue and earnings changes year-over-year and how they compare with Wall Street expectations to determine their next move, some key metrics always offer a more accurate picture of a company's financial health. As these metrics influence top- and bottom-line performance, comparing them to the year-ago numbers and what analysts estimated helps investors project a stock's price performance more accurately. Here is how Thor Industries performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Unit Shipments - Recreational vehicles - European: 8,438 versus the three-analyst average estimate of 9,049. Unit Shipments - Recreational vehicles - North American Towable: 24,246 versus the three-analyst average estimate of 22,002. Unit Shipments - Total: 36,782 versus 35,824 estimated by three analysts on average. Unit Shipments - Recreational vehicles - Total North America: 28,344 compared to the 26,775 average estimate based on three analysts. Unit Shipments - Recreational vehicles - North American Motorized: 4,098 versus 4,774 estimated by three analysts on average. Net Sales- Recreational vehicles- European: $611.34 million compared to the $684.02 million average estimate based on four analysts. The reported number represents a change of -6.7% year over year. Net Sales- Recreational vehicles- Total North America: $1.35 billion versus $1.4 billion estimated by four analysts on average. Compared to the year-ago quarter, this number represents a -13.2% change. Net Sales- Recreational vehicles- North American Motorized: $568.82 million compared to the $644.27 million average estimate based on four analysts. The reported number represents a change of -14% year over year. Net Sales- Recreational vehicles- North American Towable: $783.07 million versus the four-analyst average estimate of $758.47 million. The reported number represents a year-over-year change of -12.7%. Net Sales- Recreational vehicles- Total: $1.96 billion versus the three-analyst average estimate of $2.08 billion. The reported number represents a year-over-year change of -11.3%. Gross Profit- Recreational vehicles- North American Motorized: $51.41 million compared to the $54.09 million average estimate based on three analysts. Gross Profit- Recreational vehicles- Total: $211.65 million versus the three-analyst average estimate of $223.53 million. View all Key Company Metrics for Thor Industries here>>> Shares of Thor Industries have returned -10.6% over the past month versus the Zacks S&P 500 composite's -1.9% change. The stock currently has a Zacks Rank #3 (Hold), indicating that it could perform in line with the broader market in the near term. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get "
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.577564134101131,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "WGO",
+      0.75,
+      -0.04733
+     ],
+     [
+      "BC",
+      0.65,
+      -0.00494
+     ],
+     [
+      "PATK",
+      0.64,
+      -0.02569
+     ],
+     [
+      "PHM",
+      0.64,
+      -0.04025
+     ],
+     [
+      "LOW",
+      0.63,
+      -0.01208
+     ]
+    ]
+   }
+  },
+  {
+   "t": "COGT",
+   "company": "Cogent Biosciences, Inc.",
+   "move": -0.28749677320226463,
+   "z": -9.821420526807067,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6207885241843581,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.775
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "5 stories name it",
+    "chance of a sale of new shares 9.7% against 0.9% usually",
+    "cash covers about 2.1 quarters of losses"
+   ],
+   "attention": 0.11023750425630696,
+   "bars": 55,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/209b035f-ed53-36e9-a7df-95fc8c0f4904/cogent-biosciences-stock.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103163/cogent-biosciences-shares-fall-about-33-after-fda-demands-extra-safety-controls-on-bezuclastinib-1103163.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T15:10:00Z",
+     "key": [
+      "Shares were down about 29% in premarket trade earlier in the day.",
+      "The FDA told the company late in the review that any approval would require a Risk Evaluation and Mitigation Strategy (REMS) with additional measures to ensure safe use, including improved prescriber knowledge and adherence to liver enzyme monitoring.",
+      "Cogent now expects the FDA's 30 December target date for a decision to be extended.",
+      "Cogent said no cases of Hy's law or other severe liver injury had been observed in systemic mastocytosis patients treated with the drug, although the FDA believes such cases could occur with wider use after approval without the required safety programme.",
+      "In the company's SUMMIT trial, 5.9% of patients treated with bezuclastinib discontinued treatment because of treatment-related adverse events involving raised liver enzymes, all of which resolved, the company said.",
+      "The setback follows the FDA's approval on 24 November of bezuclastinib, sold as Ekitna, in combination with sunitinib for adults with advanced gastrointestinal stromal tumours (GIST) who"
+     ],
+     "text": "What are you searching for? Health Written by: Sorab Ghaswalla Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Sorab Ghaswalla With over four decades of experience in global journalism, communications, digital strategy, and emerging technologies, Sorab Ghaswalla brings a rare combination of editorial depth, storytelling expertise, and AI-driven organisation innovation. Over the last 15 years, he expanded his role from newsroom professional to content strategist and digital marketer. For the past four years, he has been deeply engaged in the field of artificial intelligence, positioning himself as an AI... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Cogent Biosciences shares fall about 33% after FDA demands extra safety controls on bezuclastinib Published: 10:10 08 Dec 2026 EST Shares in Cogent Biosciences (Nasdaq: COGT), the Massachusetts biotech company, fell about 33% to $25.46 in trading on Tuesday morning, from Monday's close of $38.47, after the United States Food and Drug Administration (FDA) required extra safety controls on its experimental drug bezuclastinib. Shares were down about 29% in premarket trade earlier in the day. The drug is under review for nonadvanced systemic mastocytosis, a rare disorder caused by an abnormal build-up of mast cells, which can trigger severe allergic reactions. The FDA told the company late in the review that any approval would require a Risk Evaluation and Mitigation Strategy (REMS) with additional measures to ensure safe use, including improved prescriber knowledge and adherence to liver enzyme monitoring. Cogent now expects the FDA's 30 December target date for a decision to be extended. The agency cited the potential risk of severe liver injury in patients with near-normal life expectancy, as well as concerns about prescribers' knowledge and adherence to liver enzyme monitoring early in treatment. Cogent said no cases of Hy's law or other severe liver injury had been observed in systemic mastocytosis patients treated with the drug, although the FDA believes such cases could occur with wider use after approval without the required safety programme. In the company's SUMMIT trial, 5.9% of patients treated with bezuclastinib discontinued treatment because of treatment-related adverse events involving raised liver enzymes, all of which resolved, the company said. The setback follows the FDA's approval on 24 November of bezuclastinib, sold as Ekitna, in combination with sunitinib for adults with advanced gastrointestinal stromal tumours (GIST) who "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "...O)** | Welgemda (BBP-418), a muscle-wasting disease | **Approved Monday**, 4 days early. The first approved treatment for any form of limb-girdle muscular dystrophy. | | **Cogent (COGT)** | Ekitna, a gut cancer drug | **Approved Tuesday**, 6 days early. The stock rose 20% (Tuesday's midday check). | | **Savara (SVRA)** | MOLBREEVI, a rare lung disease | **Overdue.** The Nov 22 date passed, the FDA is still reviewing, no new date. The st..."
+    },
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "| Nov 30 (today) | COGT, ZLAB, VRTX* | | Dec 3 | EXEL | | Dec 12 | VNDA | | Dec 17 | CORT | | Dec 22 | MLYS | | Dec 27 | PRAX, VTRS | | Dec 30 | COGT (second drug) | | Jan 6 | IBRX | *Vertex moved its date to Feb 28 in a press release it never filed with the SEC, so the calendar..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -9.821420526807067,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CELC",
+      0.49,
+      -0.02607
+     ],
+     [
+      "ORIC",
+      0.48,
+      -0.04091
+     ],
+     [
+      "ROIV",
+      0.46,
+      0.0061
+     ],
+     [
+      "IMVT",
+      0.46,
+      -0.00587
+     ],
+     [
+      "EWTX",
+      0.45,
+      -0.01369
+     ]
+    ]
+   }
+  },
+  {
+   "t": "YEXT",
+   "company": "Yext, Inc.",
+   "move": 0.19922386258262237,
+   "z": 5.883996681335619,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5932187040735724,
+   "parts": {
+    "surprise": 0.576,
+    "unexplained": 0.996,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "48 stocks moved closely with it over the year"
+   ],
+   "attention": 0.08760943230858921,
+   "bars": 25,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T13:02:43Z",
+     "title": "Yext Announces Third Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/ex991q3fy27earningsrelease.htm",
+     "key": [
+      "We believe this combination gives Yext a durable role in customers\u2019 marketing workflows, reflected in the customer win-backs, expansions within our installed base, and new logo wins we saw this quarter.\u201d Readers are encouraged to review the tables labeled \"Reconciliation of GAAP to Non-GAAP Financial Measures\" at the end of this release.",
+      "About Yext Yext is the enterprise agentic marketing platform.",
+      "Built on the world's most comprehensive structured data platform for local businesses, Yext gives brands and their partners the visibility intelligence to win every moment of discovery \u2014 across AI and traditional search.",
+      "Yext's API-first architecture connects structured data to APIs, MCP servers, and generative interfaces, so partners and developers can build purpose-built experiences on the same infrastructure powering Yext's own products.",
+      "Thousands of brands and digital marketing partners in financial services, healthcare, retail, hospitality, and food rely on Yext to manage, measure, and optimize visibility at scale.",
+      "For more information, visit yext.com."
+     ],
+     "text": "EX-99.1 2 ex991q3fy27earningsrelease.htm EX-99.1 EXHIBIT 99.1 Yext Announces Third Quarter Fiscal 2027 Results \u2013Revenue of $111.8 million \u2013Net Income Per Share, basic, of $0.12; non-GAAP Net Income Per Share of $0.22. \u2013Adjusted EBITDA of $35.4 million; Adjusted EBITDA margin of 32% \u2013ARR of $442.4 million \u2013Completed acquisition of Flamel.ai in November, adding paid media into the Yext platform NEW YORK -- (BUSINESS WIRE) \u2014 December 8, 2026 \u2014 Yext, Inc. (NYSE: YEXT), the enterprise agentic marketing platform, today announced its results for the three months ended October 31, 2026, or Yext's third quarter of fiscal year 2027. For more detailed information on Yext's operating and financial results for the three months ended October 31, 2026, please refer to the Letter to Shareholders, which can be found on the Yext Investor Relations website at https://investors.yext.com. \u201cEnterprise ARR growth accelerated in the fiscal third quarter, and we delivered a record Adjusted EBITDA margin of 31.6%,\u201d said Michael Walrath, Yext Chairman and CEO. \u201cWe believe we can sustain an Adjusted EBITDA margin of around 30% while continuing to invest in growth, although this may fluctuate depending on our level of investment. Our platform helps brands keep their location information accurate across discovery surfaces, identify where competitors are more visible, and update their content to close those gaps. We combine verified data, publisher reach, and local intelligence with tools that let marketing teams direct, approve, and oversee the work of AI agents. Our multiplayer harness brings those capabilities into one workspace, and Flamel.ai extends our opportunity into paid marketing. We believe this combination gives Yext a durable role in customers\u2019 marketing workflows, reflected in the customer win-backs, expansions within our installed base, and new logo wins we saw this quarter.\u201d Readers are encouraged to review the tables labeled \"Reconciliation of GAAP to Non-GAAP Financial Measures\" at the end of this release. About Yext Yext is the enterprise agentic marketing platform. Built on the world's most comprehensive structured data platform for local businesses, Yext gives brands and their partners the visibility intelligence to win every moment of discovery \u2014 across AI and traditional search. Yext's API-first architecture connects structured data to APIs, MCP servers, and generative interfaces, so partners and developers can build purpose-built experiences on the same infrastructure powering Yext's own products. Thousands of brands and digital marketing partners in financial services, healthcare, retail, hospitality, and food rely on Yext to manage, measure, and optimize visibility at scale. For more information, visit yext.com. Statement Regarding Forward-Looking Statements This release and the related shareholder letter includes \"forward-looking statements\" including, without limitation, statements regarding Yext's expectations, beliefs, intentions, or strategies regarding the future, Yext's expectations regarding its capital allocation strategy, Yext's expected financial performance, and statements regarding expectations regarding the growth of the company, Yext's market opportunity (including new expansions), product roadmap, cost saving and efficiency actions, and Yext's industry, including search fragmentation and AI trends. You can identify forward-looking statements by the use of terminology such as \"believe\", \"expect\", \"will\", \"should\", \"could\", \"estimate\", \"anticipate\" or similar forward-looking terms. These statements are based upon current beliefs and are subject to many risks and uncertainties that could cause actual results to differ materially from these statements. The following factors, among others, could cause or contribute to such differences: Yext's ability to renew and expand subscriptions with existing customers, especially enterprise customers, and attract new customers generally; Yext's ability to successfully expand and compete in new geographies and industry verticals; the quality of Yext's sales pipeline and ability to convert leads; Yext's ability to expand its service and application provider network; Yext's ability to develop or acquire new product and platform offerings to expand its market opportunity; Yext's approach to managing dilution, stock-based compensation, and free cash flow; Yext's ability to release new products and updates that are adopted by its customers; weakened or changing global 1 EXHIBIT 99.1 economic conditions, downturns, or uncertainty, including higher inflation, higher interest rates, and fluctuations or volatility in capital markets or foreign currency exchange rates; and the accuracy of the assumptions and estimates underlying Yext's financial projections. Moreover, Yext operates in a very competitive and rapidly changing environment. New risks and uncertainties emerge from time to time, and it is not possible for Yext to predict all risks and uncertainties that could have an impact on the forward-looking statements contained in this release. Yext cannot assure you that the results, events and circumstances reflected in the forward-looking statements will be achieved or occur, and actual results, events or circumstances could differ materially from those described in the forward-looking statements. All written and oral forward-looking statements attributable to Yext, or persons acting on Yext's behalf, are expressly qualified in their entirety by these cautionary statements as well as other cautionary statements that are made from time to time in Yext's SEC filings and public communications, including, without limitation, in the sections titled, \u201cSpecial Note Regarding Forward Looking Statements\u201d and \u201cRisk Factors\u201d in Yext's most recent Annual Report on Form 10-K and Quarterly Report on Form 10-Q, which are available at http://investors.yext.com and on the SEC's website at https://www.sec.gov. All forward-looking statements are based on information av"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/yext-yext-surpasses-q3-earnings-131029198.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T13:10:29Z",
+     "key": [
+      "A quarter ago, it was expected that this software developer would post earnings of $0.17 per share when it actually produced earnings of $0.21, delivering a surprise of +23.53%.",
+      "Yext, which belongs to the Zacks Technology Services industry, posted revenues of $111.78 million for the quarter ended October 2026, missing the Zacks Consensus Estimate by 0.02%.",
+      "Yext shares have lost about 4.1% since the beginning of the year versus the S&P 500's gain of 5.5%.",
+      "While Yext has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock?",
+      "Not only does this include current consensus earnings expectations for the coming quarter(s), but also how these expectations have changed lately.",
+      "The current consensus EPS estimate is $0.20 on $112.3 million in revenues for the coming quarter and $0.74 on $443.1 million in revenues for the current fiscal year."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,231.37 +8.83 +0.12% Dow 30 50,464.33 +43.72 +0.09% Nasdaq 23,952.77 +126.74 +0.53% Russell 2000 2,706.86 -18.39 -0.67% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.39 -0.87 -3.74% Gold 3,801.00 +16.20 +0.43% Bitcoin USD 46,847.47 -456.46 -0.96% Crude Oil Jan 27 81.51 -0.08 -0.10% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Yext (YEXT) Surpasses Q3 Earnings Estimates Zacks Equity Research Tue, December 8, 2026 at 5:10 AM PST 3 min read YEXT AYI Yext (YEXT) came out with quarterly earnings of $0.21 per share, beating the Zacks Consensus Estimate of $0.19 per share. This compares to earnings of $0.14 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +10.53%. A quarter ago, it was expected that this software developer would post earnings of $0.17 per share when it actually produced earnings of $0.21, delivering a surprise of +23.53%. Over the last four quarters, the company has surpassed consensus EPS estimates four times. Yext, which belongs to the Zacks Technology Services industry, posted revenues of $111.78 million for the quarter ended October 2026, missing the Zacks Consensus Estimate by 0.02%. This compares to year-ago revenues of $112 million. The company has not been able to beat consensus revenue estimates over the last four quarters. The sustainability of the stock's immediate price movement based on the recently-released numbers and future earnings expectations will mostly depend on management's commentary on the earnings call. Yext shares have lost about 4.1% since the beginning of the year versus the S&P 500's gain of 5.5%. What's Next for Yext? While Yext has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock? There are no easy answers to this key question, but one reliable measure that can help investors address this is the company's earnings outlook. Not only does this include current consensus earnings expectations for the coming quarter(s), but also how these expectations have changed lately. Empirical research shows a strong correlation between near-term stock movements and trends in earnings estimate revisions. Investors can track such revisions by themselves or rely on a tried-and-tested rating tool like the Zacks Rank, which has an impressive track record of harnessing the power of earnings estimate revisions. Ahead of this earnings release, the estimate revisions trend for Yext was mixed. While the magnitude and direction of estimate revisions could change following the company's just-released earnings report, the current status translates into a Zacks Rank #3 (Hold) for the stock. So, the shares are expected to perform in line with the market in the near future. You can see the complete list of today's Zacks #1 Rank (Strong Buy) stocks here. It will be interesting to see how estimates for the coming quarters and the current fiscal year change in the days ahead. The current consensus EPS estimate is $0.20 on $112.3 million in revenues for the coming quarter and $0.74 on $443.1 million in revenues for the current fiscal year. Investors should be mindful of the fact that the outlook for the industry can have a material impact on the performance of the stock as well. In terms of the Zacks Industry Rank, Technology Services is currently in the top 38% of the 250 plus Zacks industries. Our research shows that the top 50% of the Zacks-ranked industries outperform the bottom 50% by a factor of more than 2 to 1. One other stock from the same industry, Acuity (AYI), is yet to report results for the quarter ended November 2026. The results are expected to be released on January 7. This lighting maker is expected to post qua"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/yext-fiscal-q3-earnings-snapshot-130722995.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T13:07:22Z",
+     "key": [
+      "The software developer posted revenue of $111.8 million in the period. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research.",
+      "Access a Zacks stock report on YEXT at https://www.zacks.com/ap/YEXT Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,231.37 +8.83 +0.12% Dow 30 50,464.33 +43.72 +0.09% Nasdaq 23,952.77 +126.74 +0.53% Russell 2000 2,706.86 -18.39 -0.67% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.39 -0.87 -3.74% Gold 3,801.00 +16.20 +0.43% Bitcoin USD 46,847.47 -456.46 -0.96% Crude Oil Jan 27 81.51 -0.08 -0.10% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT Yext: Fiscal Q3 Earnings Snapshot Associated Press Tue, December 8, 2026 at 5:07 AM PST YEXT +20.44% NEW YORK (AP) \u2014 NEW YORK (AP) \u2014 Yext Inc. (YEXT) on Tuesday reported earnings of $11.6 million in its fiscal third quarter. On a per-share basis, the New York-based company said it had profit of 11 cents. Earnings, adjusted for one-time gains and costs, were 21 cents per share. The software developer posted revenue of $111.8 million in the period. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research. Access a Zacks stock report on YEXT at https://www.zacks.com/ap/YEXT Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.883996681335619,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "PD",
+      0.58,
+      0.00948
+     ],
+     [
+      "QTWO",
+      0.55,
+      -0.03268
+     ],
+     [
+      "BLKB",
+      0.55,
+      0.02887
+     ],
+     [
+      "SPSC",
+      0.55,
+      0.00956
+     ],
+     [
+      "HUBS",
+      0.53,
+      -0.00485
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WLY",
+   "company": "JOHN WILEY & SONS, INC.",
+   "move": 0.10212541220747595,
+   "z": 4.642201986997008,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5764602835120545,
+   "parts": {
+    "surprise": 0.604,
+    "unexplained": 0.974,
+    "news": 1.0,
+    "reach": 0.807,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "19 stocks moved closely with it over the year"
+   ],
+   "attention": 0.07619037651188652,
+   "bars": 18,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T14:23:37Z",
+     "title": "Strong Research Growth and AI Momentum Drive Wiley\u2019s Second Quarter 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/ex991earningsrelease.htm",
+     "key": [
+      "Research \u2022Q2 Research revenue of $323 million was up 16% as reported and at constant currency or 8% organic excluding Emerald.",
+      "Year-to-date, Research revenue was up 10% as reported and at constant currency, including $37 million of revenue contribution from Emerald. \u2022Q2 Adjusted EBITDA of $104 million was up 12% as reported and 13% at constant currency driven by revenue growth.",
+      "Year-to-date, Research Adjusted EBITDA was up 11% as reported and at constant currency, with margin rising from 30.9% to 31.0%.",
+      "Year-to-date, Learning revenue was down 12% as reported and at constant currency partly due to a challenging prior year comparable, with AI licensing revenue of $2 million year-to-date vs. $14 million in the prior year period. \u2022Q2 Adjusted EBITDA of $53 million for the quarter was down 8% as reported and at constant currency due to lower revenue offsetting restructuring savings.",
+      "Wiley intends to use borrowings under the new credit facilities to refinance its existing $1.6 billion credit agreement maturing in November 2027. \u2022Cash from Operations and Free Cash Flow (YTD) were a use of $85 million and $117 million, respectively, compared to a use of $77 million and $108 million in the prior-year six-month period.",
+      "Capex was $32 million compared to $31 million in the prior year period. \u2022Returns to Shareholders: Wiley returned $33 million in Q2, including $15 million repurchases and $18 million dividends, and $66 million in the six months, including $36 million in dividends and $30 million in share repurchases."
+     ],
+     "text": "EX-99.1 2 ex991earningsrelease.htm EX-99.1 Strong Research Growth and AI Momentum Drive Wiley\u2019s Second Quarter 2027 Results December 8, 2026 - Hoboken, NJ \u2013 Wiley (NYSE: WLY), a global leader in authoritative content and research intelligence for the advancement of scientific discovery, innovation, and learning, today reported results for the second quarter ended October 31, 2026. Second Quarter Summary \u2022GAAP performance vs. prior year: Revenue of $457 million vs. $422 million up 8%; Operating Income of $77 million up 5% and margin of 16.8%; and Diluted Earnings Per Share (EPS) of $0.80 down 5% mainly due to the impact of Emerald acquisition-related costs and interest expense. \u2022Adjusted Results at constant currency: Adjusted Revenue of $457 million up 9% at constant currency; Adjusted Operating Income of $86 million up 9% and margin of 18.8%; Adjusted EBITDA of $124 million up 8% and margin of 27%; and Adjusted EPS of $1.19 up 10%. \u2022Delivered 16% revenue growth (+8% organic) in Research driven by global demand to publish and license. \u2022Realized $26 million of AI revenue vs. $6 million in prior year period, with demand materializing across verticals, customers, and applications; $40 million realized year-to-date; over $150 million since 2024. \u2022Reduced Corporate Expenses (Adjusted EBITDA) by 6% at constant currency as part of cost savings initiatives. Management Commentary \u201cDemand for trusted science has never been greater,\u201d said Matthew Kissner, President and CEO. \u201cResearch continues to grow on multiple fronts, with more researchers choosing Wiley and more institutions renewing a portfolio they consider essential. AI is only as good as the data that fuels it, and the most trusted data in science runs through Wiley\u2014from drug discovery and clinical trials with the world\u2019s leading pharma companies to point-of-care and lab analytics with a growing number of AI innovators. We signed our first model training agreement in financial services, and, in healthcare and life sciences, our largest Clinical Outcome Assessment deal to date. We are investing in our compounding growth engines, including new intelligent platforms for corporate and academic audiences launching in 2027, while maintaining a capital-light model, driving multi-year margin expansion, and allocating capital with discipline.\u201d Financial Summary Please see accompanying financial tables for more detail. Research \u2022Q2 Research revenue of $323 million was up 16% as reported and at constant currency or 8% organic excluding Emerald. Article submissions and output rose by 28% and 10%, respectively, with robust growth across all key geographies. Year-to-date, Research revenue was up 10% as reported and at constant currency, including $37 million of revenue contribution from Emerald. \u2022Q2 Adjusted EBITDA of $104 million was up 12% as reported and 13% at constant currency driven by revenue growth. Adjusted EBITDA margin for the quarter was 32.3% vs. 33.5% in the prior year period due to revenue mix and investments in growth and platform development. Year-to-date, Research Adjusted EBITDA was up 11% as reported and at constant currency, with margin rising from 30.9% to 31.0%. Learning \u2022Q2 Learning revenue of $135 million was down 6% as reported and at constant currency due to market-related softness in both Academic and Professional. Academic was down 6% mainly due to print declines. Professional was down 8% due to lower consumer spending on books and lower corporate spending on learning and development programs. Year-to-date, Learning revenue was down 12% as reported and at constant currency partly due to a challenging prior year comparable, with AI licensing revenue of $2 million year-to-date vs. $14 million in the prior year period. \u2022Q2 Adjusted EBITDA of $53 million for the quarter was down 8% as reported and at constant currency due to lower revenue offsetting restructuring savings. Adjusted EBITDA margin was 39.2% down from 40.1%. Year-to-date, Learning Adjusted EBITDA was down 25% as reported and at constant currency partly due to the prior year comparable. Corporate Expenses \u201cCorporate Expenses\u201d are the portion of shared services costs not allocated to segments. \u2022Q2 Corporate Expenses on an Adjusted EBITDA basis were lower by 6% as reported and at constant currency primarily due to restructuring initiatives. Year-to-date, Corporate Expenses on an Adjusted EBITDA basis were lower by 13% as reported and at constant currency. Balance Sheet, Cash Flow, and Capital Allocation \u2022Net Debt-to-EBITDA ratio (TTM) at quarter end was 2.8x compared to 2.0x in the year-ago period, reflecting higher net debt of $1,262 million vs. $804 million due to the June 1 acquisition of Emerald. \u2022Refinancing: The Company has received lender commitments for a new $1.6 billion credit agreement to be closed in mid-December. The credit commitments consist of a five-year $1.1 billion revolving credit facility maturing in 2031, and a $500 million three-year Term Loan A maturing in 2029. Wiley intends to use borrowings under the new credit facilities to refinance its existing $1.6 billion credit agreement maturing in November 2027. \u2022Cash from Operations and Free Cash Flow (YTD) were a use of $85 million and $117 million, respectively, compared to a use of $77 million and $108 million in the prior-year six-month period. Note, Wiley\u2019s regular use of cash in the first half of the fiscal year is driven by the timing of cash collections for annual journal renewals, which are concentrated in Q3 and Q4. Capex was $32 million compared to $31 million in the prior year period. \u2022Returns to Shareholders: Wiley returned $33 million in Q2, including $15 million repurchases and $18 million dividends, and $66 million in the six months, including $36 million in dividends and $30 million in share repurchases. This compared to $73 million in the prior-year 6 month period. In June 2026, Wiley raised its dividend for the 33rd consecutive year. Fiscal 2027 Outlook Wiley is reaffirming its full "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-what-john-wiley-sons-wly-said-on-its-q2-earnings-call-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/john-wiley-sons-inc-wly-162022262.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T16:20:22Z",
+     "key": [
+      "Research Revenue: Q2 up 16% (8% organic); first half up 10% to $616 million; Research Publishing up 6% organically, Research Solutions up 20%; Emerald contributed $24 million in Q2.",
+      "Learning Revenue: Q2 down 6%; first half $228 million, down 12%; Academic down 6% and Professional down 8% in Q2.",
+      "AI Revenue: $26 million in Q2 and $40 million in first half; full-year projection raised to $60 million; recurring AI revenue $4 million in first half, tracking to 2x3x last year's $8 million.",
+      "Adjusted EBITDA: Q2 up 8% to $124 million; first half $191 million, up 3%; Research adjusted EBITDA up 11% to $191 million for the half.",
+      "Margins: Q2 Research adjusted EBITDA margin 32.3% vs. 33.5% a year ago; first half Research margin 31%; Q2 Learning margin 39.2%; first half Learning margin 29.4%.",
+      "Full-Year Outlook: Organic revenue growth of low to mid-single digits; adjusted EBITDA margin of 26.5%27.5%; adjusted EPS of $4.60$5.05; free cash flow of $205 million."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,233.65 +11.11 +0.15% Dow 30 50,478.77 +58.16 +0.12% Nasdaq 23,963.01 +136.97 +0.57% Russell 2000 2,706.72 -18.54 -0.68% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.37 -0.89 -3.83% Gold 3,801.40 +16.60 +0.44% Bitcoin USD 46,869.06 -434.87 -0.92% Crude Oil Jan 27 81.50 -0.09 -0.11% US Private Equity 10,614.41 0.00 0.00% ADVERTISEMENT John Wiley & Sons Inc (WLY) (Q2 2027) Earnings Call Highlights: Research and AI Momentum ... GuruFocus News Tue, December 8, 2026 at 8:20 AM PST 9 min read RSSS 0.00% WLY +10.21% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Revenue: Q2 up 9% at constant currency; first half $844 million, up 3% at constant currency; organic revenue up 3% excluding Emerald. Research Revenue: Q2 up 16% (8% organic); first half up 10% to $616 million; Research Publishing up 6% organically, Research Solutions up 20%; Emerald contributed $24 million in Q2. Learning Revenue: Q2 down 6%; first half $228 million, down 12%; Academic down 6% and Professional down 8% in Q2. AI Revenue: $26 million in Q2 and $40 million in first half; full-year projection raised to $60 million; recurring AI revenue $4 million in first half, tracking to 2x3x last year's $8 million. Clinical Outcome Assessments Revenue: Up more than 150% in Q2; business reached $11 million in fiscal 2026. Database Revenue: Grew 16%. Adjusted EBITDA: Q2 up 8% to $124 million; first half $191 million, up 3%; Research adjusted EBITDA up 11% to $191 million for the half. Margins: Q2 Research adjusted EBITDA margin 32.3% vs. 33.5% a year ago; first half Research margin 31%; Q2 Learning margin 39.2%; first half Learning margin 29.4%. Adjusted EPS: Q2 $1.19, up 10%; first half $1.63, up 3%. GAAP EPS: $0.57, down from $1.05, largely due to Emerald-related costs and interest expense. Corporate Expenses: Q2 down 6% on an adjusted EBITDA basis; year to date lower by 13%, or around $9 million. Free Cash Flow: Use of $117 million in first half vs. $108 million last year; full-year projection of $205 million. CapEx: $32 million in first six months, essentially flat with prior year; full-year expectation of $80 million, up from $65 million. Net Debt to Adjusted EBITDA: 2.8x, up from 2.0x a year ago, reflecting the Emerald acquisition. Shareholder Returns: $33 million returned in Q2 and $66 million through the half, including $30 million of buybacks at an average price of around $47. Full-Year Outlook: Organic revenue growth of low to mid-single digits; adjusted EBITDA margin of 26.5%27.5%; adjusted EPS of $4.60$5.05; free cash flow of $205 million. Warning! GuruFocus has detected 4 Warning Sign with WLY. Is WLY fairly valued? Test your thesis with our free DCF calculator. Release Date: December 08, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Research segment grew 16% (8% organic) with strong global demand and market share gains. AI revenue reached $40 million in the first half, prompting an increase in full-year AI revenue projection to $60 million. Signed largest clinical outcome assessment project to date with a top pharma company, with COA revenue up over 150% in the quarter. Emerald integration ahead of schedule, contributing $24 million in revenue and early AI licensing synergy. Adjusted EBITDA rose 8% to $124 million, and adjusted EPS increased 10% to $1.19, with continued shareholder returns via dividends and buybacks. Negative Points Learning segment revenue declined 6% in the quarter and 12% for the half, with continued softness in higher ed enrollment and consumer spending. Adjusted EBITDA margin for Research decreased to 3"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.642201986997008,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "PAYX",
+      0.51,
+      0.00233
+     ],
+     [
+      "ADP",
+      0.51,
+      0.00546
+     ],
+     [
+      "TYL",
+      0.51,
+      0.003
+     ],
+     [
+      "ROP",
+      0.49,
+      0.00742
+     ],
+     [
+      "EXLS",
+      0.49,
+      0.00891
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CYTK",
+   "company": "CYTOKINETICS INC",
+   "move": -0.10476509764327879,
+   "z": -3.920001162481517,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5313215410242529,
+   "parts": {
+    "surprise": 0.325,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "3 stories name it",
+    "chance of a sale of new shares 3.4% against 0.9% usually",
+    "cash covers about 1.0 quarters of losses"
+   ],
+   "attention": 0.052304320354711956,
+   "bars": 23,
+   "filings": [
+    {
+     "what": "8-K 1.01",
+     "at": "2026-12-08T11:06:21Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1061983/000119312526490196 Parent Directory Name Size Last Modified 0001193125-26-490196-index-headers.html 2026-12-08 06:06:21 0001193125-26-490196-index.html 2026-12-08 06:06:21 0001193125-26-490196.txt 2026-12-08 06:06:21 0001193125-26-490196-xbrl.zip 9576 2026-12-08 06:06:21 cytk-20261202.xsd 3181 2026-12-08 06:06:21 cytk-20261202_lab.xml 17234 2026-12-08 06:06:21 cytk-20261202_pre.xml 10813 2026-12-08 06:06:21 d130110d8k.htm 30497 2026-12-08 06:06:21 d130110d8k_htm.xml 3538 2026-12-08 06:06:21 FilingSummary.xml 1714 2026-12-08 06:06:21 MetaLinks.json 18771 2026-12-08 06:06:21 R1.htm 38090 2026-12-08 06:06:21 report.css 2766 2026-12-08 06:06:21 Show.js 1084 2026-12-08 06:06:21 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/56f9e558-cae4-382d-836e-f23f9d0c411f/cytokinetics-inks-%24585.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/41405/cytokinetics-signs-medison-commercialisation-agreement-worth-up-to-585-million-plus-royalties-for-myqorzo?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T11:58:36Z",
+     "key": [
+      "Under the agreement, Cytokinetics will receive an upfront payment of $100 million and will be eligible for additional regulatory and commercial milestone payments of up to $485 million, alongside royalties on net sales.",
+      "Cytokinetics will retain commercialisation rights in the United States and certain European countries while maintaining its existing partnerships in China and Japan.",
+      "Agreement Includes Potential Future Therapeutic Indications The collaboration also grants Medison commercialisation rights for potential future indications of MYQORZO within the designated territories, subject to regulatory approval.",
+      "Blum, Cytokinetics\u2019 President and Chief Executive Officer.",
+      "The agreement\u2019s potential financial value of $585 million, excluding royalties, comprises the $100 million upfront payment and up to $485 million in milestone payments contingent on regulatory and commercial achievements."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,232.38 0.14% US Tech 100 25,876.80 0.43% Dow Jones 50,528.25 0.21% Brent Oil 88.78 0.27% Bitcoin 46,912.72 -1.24% Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started Cytokinetics Signs Medison Commercialisation Agreement Worth Up to $585 Million Plus Royalties for MYQORZO Fiona Craig NASDAQ:CYTK Latest News December 08 2026 6:58AM Add as preferred source \u00a9 Adobe Stock Images Cytokinetics, Incorporated (NASDAQ:CYTK) announced a global collaboration agreement with Medison to expand the commercial availability of MYQORZO (aficamten), a cardiac myosin inhibitor approved for the treatment of symptomatic obstructive hypertrophic cardiomyopathy (oHCM) in adults. Under the agreement, Cytokinetics will receive an upfront payment of $100 million and will be eligible for additional regulatory and commercial milestone payments of up to $485 million, alongside royalties on net sales. Medison Secures Exclusive Commercialisation Rights Across Multiple International Markets Medison will receive exclusive commercialisation rights for MYQORZO across a group of international markets designated by the companies as the Fourth Territory. The agreement covers selected European countries, Latin America, Canada, the Middle East, the Commonwealth of Independent States (CIS), Eurasia and Asia-Pacific markets, excluding Greater China and Japan. Medison will oversee local regulatory activities, market access, medical affairs and commercial operations across the designated territories. Cytokinetics will retain commercialisation rights in the United States and certain European countries while maintaining its existing partnerships in China and Japan. MYQORZO is currently approved in the United States, the European Union, the United Kingdom, Canada and China for the treatment of adults with symptomatic obstructive hypertrophic cardiomyopathy. Agreement Includes Potential Future Therapeutic Indications The collaboration also grants Medison commercialisation rights for potential future indications of MYQORZO within the designated territories, subject to regulatory approval. These include non-obstructive hypertrophic cardiomyopathy (nHCM). Cytokinetics previously announced plans to submit a Supplemental New Drug Application for aficamten in non-obstructive hypertrophic cardiomyopathy during the fourth quarter of 2026, following positive results from its Phase 3 ACACIA-HCM clinical trial. \u201cBy working with a single, experienced partner across dozens of countries and regions, we look forward to bringing MYQORZO to more patients with HCM while remaining focused on our core markets,\u201d said Robert I. Blum, Cytokinetics\u2019 President and Chief Executive Officer. MYQORZO Remains Subject to Safety and Distribution Requirements According to the announcement, MYQORZO carries a boxed warning concerning the risk of heart failure resulting from systolic dysfunction. In the United States, the treatment is available exclusively through a restricted Risk Evaluation and Mitigation Strategy (REMS) programme. The agreement\u2019s potential financial value of $585 million, excluding royalties, comprises the $100 million upfront payment and up to $485 million in milestone payments contingent on regulatory and commercial achievements. Cytokinetics "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...te for another indication | | $31.50 | | | Dec | VNDA (12), CORT (17), CAMX (18), MLYS (22), PRAX relutrigine (27) | | | | | | **One more correction:** last turn I listed AGIO and CYTK as if they were headline binaries. Both are **supplemental** applications \u2014 label expansions for drugs already on the market. A rejection hurts, but these aren't make-or-break the way SMMT, CAPR or INO are. ## A pattern to watch \u2014 not a signal - **Ran up ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...un) | AGIO | mitapivat, sickle cell | **sNDA** | | $33.42 | | | Nov 14 | **SMMT** | ivonescimab, EGFR-mutant lung cancer | first US BLA | | $16.35 \u00b7 5\u00d7 volume today | | | Nov 14 | CYTK | aficamten | **sNDA** \u2014 label extension | | $66.16 | | | **Nov 22** (Sun) | **CAPR** | deramiocel, Duchenne | BLA \u2014 already extended once | \u2713 | $8.70 | |..."
+    },
+    {
+     "at": "2026-08-03",
+     "kind": "me",
+     "text": "The screen discriminates sharply: **INO priced takedowns on 07-29 *and* 07-30** with an Oct 30 PDUFA \u2014 dead. CYTK, MLYS selling; BBIO shelf live. The near-term CLEAR names are RARE, ZYME, IONS, PRAX, BFRI, SRRK (PFE is too big to re-rate; CAPR has its 3-9 vote)...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.920001162481517,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "AXSM",
+      0.44,
+      0.02077
+     ],
+     [
+      "AMLX",
+      0.42,
+      -0.02212
+     ],
+     [
+      "ROIV",
+      0.41,
+      0.0061
+     ],
+     [
+      "NAMS",
+      0.41,
+      -0.03073
+     ],
+     [
+      "XENE",
+      0.4,
+      -0.02465
+     ]
+    ]
+   }
+  },
+  {
+   "t": "FTNT",
+   "company": "Fortinet, Inc.",
+   "move": 0.08768335332846511,
+   "z": 2.746190041699746,
+   "wave": 0.27274325489997864,
+   "mover": true,
+   "score": 0.4603588759500173,
+   "parts": {
+    "surprise": 0.147,
+    "unexplained": 0.977,
+    "news": 0.3,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware and security software: a small bounce, nothing new on record'"
+   ],
+   "attention": 0.02895443630551386,
+   "bars": 22,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.trefis.com/stock/ftnt/articles/631828/management-raised-the-bar-for-fortinet-stock-does-the-chart-agree/2026-12-07?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-07T21:02:46Z",
+     "key": [
+      "December 7th, 2026 \u00b7 by Trefis Team FTNTYTD+112.1%SPYYTD+6.6%QQQYTD+5.2% Analyze FTNT \u2192 For questions about this article or underlying research, email help@trefis.com.",
+      "On October 28, Fortinet (FTNT) raised its 2026 forecasts for earnings and revenue.",
+      "Fortinet Raised Its Profit Forecast More Than Its Sales Management now expects adjusted earnings per share, its own measure, of $3.56 for 2026 at the midpoint, up from $3.44 in its July forecast.",
+      "The revenue forecast barely moved, rising to $8.17 billion at the midpoint from $8.1 billion.",
+      "The forecast for service revenue, what customers pay for security subscriptions and support, fell to $5.16 billion from $5.2 billion.",
+      "Fortinet\u2019s sales of products such as firewalls rose 37% to $765 million, while service revenue grew 13%."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines Management Raised the Bar For Fortinet Stock; Does The Chart Agree? December 7th, 2026 \u00b7 by Trefis Team FTNTYTD+112.1%SPYYTD+6.6%QQQYTD+5.2% Analyze FTNT \u2192 For questions about this article or underlying research, email help@trefis.com. On October 28, Fortinet (FTNT) raised its 2026 forecasts for earnings and revenue. Yet its shares lost a fifth of their value the next day, while the S&P 500 barely moved. The drop reflected the quarter\u2019s results and the new forecasts together. Since then, the stock has won back all of it. Has the climb back lifted the shares above their recent averages, the usual sign of an uptrend? Image from Pixabay Where Does Fortinet Stock Sit Against Its Averages? Fortinet\u2019s shares are above both of their key averages now. They closed at $178.25 on December 4, well above their 50-day average of about $157, the mean close over the past 50 trading days. That average sits above the 200-day average of about $135, which covers roughly ten months. With the price above both and the shorter average on top, the uptrend is intact. The rebound has erased the drop. The shares are about 2% above their last close before the release, while the S&P 500 fell 5.8% over the same weeks. So Fortinet has done better than the market over those weeks, and the trend favors management\u2019s view. Fortinet gives its shareholders no regular cash payout, so whatever you earn from it comes from a share price that can swing this hard. If some of your money has to produce steady income, a stock this jumpy is a hard place to keep it. The Trefis Income Solution owns 50 companies that have each paid dividends for at least 10 years in a row, and together they yield about 3 times what the S&P 500 pays. See the Income Solution. Fortinet Raised Its Profit Forecast More Than Its Sales Management now expects adjusted earnings per share, its own measure, of $3.56 for 2026 at the midpoint, up from $3.44 in its July forecast. It lifted its operating margin forecast too. The revenue forecast barely moved, rising to $8.17 billion at the midpoint from $8.1 billion. One line went the other way. The forecast for service revenue, what customers pay for security subscriptions and support, fell to $5.16 billion from $5.2 billion. Management credited the raise to strong momentum, and in the quarter that ended in September the momentum was in hardware. Fortinet\u2019s sales of products such as firewalls rose 37% to $765 million, while service revenue grew 13%. The company put the slower service growth down to new large customers whose services switch on in stages. What Does Fortinet Still Have To Deliver? For the quarter ending in December, Fortinet has guided revenue to $2.155 billion to $2.245 billion, which it puts at 15% growth at the midpoint. Revenue grew 20% in the quarter that ended in September. Management says demand is still very strong. The catch is that hardware sales got a lift in the first half of the year from inventory Fortinet already had on hand. That edge is fading, and as component costs creep up, they weigh on the hardware profit margin. Services are where Fortinet sees room to grow. It expects service revenue to grow faster in 2027 than in 2026. As evidence, it points to the rising amount customers have already been billed for services it has yet to deliver. Tha"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-03",
+     "kind": "summary",
+     "text": "to fight). Others: CRCL -12.0%, GLXY -15.3%, COIN -12.3%, ASST -16.9%, SBET, FWDI, XXI -11.2%, HOOD -8.1%; security up: PANW +9.5%, NET +9.6%, NTSK +12.1%, ZS +7.6%, CRWD +8.8%, FTNT +7.0%, FFIV +7.7%, OKTA +7.4%; CNM +13.0% (8-K 1.01: acquiring Harrington Process Solutions); CRM -8.2%; AEO -7.9%; JCAP -5.3% (offering priced); LSCC +9.2% (tied to the \"lattice\" story, probably a name confusion \u2014 inference); partners BMNR -9.9%, MARA -9..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Clusters: [c1] ZS, OKTA, CRWD, RBRK (ties s22 \"CrowdStrike Is Up 16.5% Since Its $43.9 Billion Zscaler Bet\", partner links; partners FTNT \u22124.5, PANW \u22123.3, S +2.6, TENB \u22122.4, NTSK \u22125.7, SAIL \u22124.5); [c2] VERA, VKTX (partners GPCR \u22125.5, FDMT \u22128.2, KYMR \u22125.0, KURA \u22124.8). Market-wide stories: s51 (Dow dips; \"Rate Hike Seen Despite This Trump Call\"), s52 (Eli Lilly's retatrutide met its endpoints..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...7.3, SNDK \u221211.8, COHR \u22122.4, MRVL \u22124.0, LITE \u22125.5, DELL \u22125.4, WDC \u22126.3, INTC \u22126.3, TER \u22125.3, QCOM \u22124.5; MSFT +0.4, GOOGL +1.1, META +4.4, AMZN +0.6, AAPL +0.2; NET \u22124.8, PANW \u22123.3, FTNT \u22124.5, S +2.6; MSTR \u22121.9, COIN +6.7, BMNR \u22122.5, MARA \u22127.3, RIOT \u22125.2, IREN \u22127.3, WULF \u22126.4, APLD \u22125.7, CIFR \u22123.8; IONQ +0.4, QBTS +2.2, RGTI +0.1; LLY \u22120.2, GPCR \u22125.5; AI power/electrical: GEV \u22127.7, BE \u22129.1, VRT \u22129.3, TT \u22124.0, ETN \u22123.5, PWR \u22124.6, FIX \u22124.2,..."
+    }
+   ],
+   "pond": {
+    "wave": 0.27274325489997864,
+    "own": 2.746190041699746,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "ATEN",
+      0.19
+     ],
+     [
+      "CSCO",
+      0.14
+     ],
+     [
+      "YEXT",
+      0.09
+     ],
+     [
+      "FRHC",
+      -0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "PANW",
+      0.76,
+      0.0473
+     ],
+     [
+      "CRWD",
+      0.73,
+      0.06217
+     ],
+     [
+      "OKTA",
+      0.69,
+      0.10003
+     ],
+     [
+      "ZS",
+      0.65,
+      0.0669
+     ],
+     [
+      "S",
+      0.63,
+      0.03926
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "UNFI",
+   "score": 0.4528406497566809,
+   "attention": 0.027196044708351,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it"
+   ]
+  },
+  {
+   "t": "OI",
+   "score": 0.4479987949478646,
+   "attention": 0.026120560361303787,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "25 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 6.0% against 0.3% usually",
+    "cash covers about 1.3 quarters of losses"
+   ]
+  },
+  {
+   "t": "ANNX",
+   "score": 0.4370235299278736,
+   "attention": 0.023837553509543866,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 7.0% against 0.9% usually",
+    "cash covers about 2.1 quarters of losses"
+   ]
+  },
+  {
+   "t": "NNBR",
+   "score": 0.4330663901103827,
+   "attention": 0.023064301914473527,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-08T02:13Z",
+    "cash covers about 1.9 quarters of losses"
+   ]
+  },
+  {
+   "t": "TOL",
+   "score": 0.4080619744915134,
+   "attention": 0.0187260559508916,
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme 'Higher rates reach the big purchases: homes last night, motorhomes this morning'"
+   ]
+  },
+  {
+   "t": "CSCO",
+   "score": 0.39949920904834735,
+   "attention": 0.01743639244196187,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 4.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "LYFT",
+   "score": 0.39293862705477217,
+   "attention": 0.016508708426103674,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "CNM",
+   "score": 0.38117769605847296,
+   "attention": 0.014967486274183478,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "moved against its wave (+2.3 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "OKTA",
+   "score": 0.37721492188134087,
+   "attention": 0.014481285326100681,
+   "reasons": [
+    "30 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware and security software: a small bounce, nothing new on record'"
+   ]
+  },
+  {
+   "t": "JKHY",
+   "score": 0.3756969109608101,
+   "attention": 0.014299249560875875,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "118 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "IBM",
+   "score": 0.375476178649924,
+   "attention": 0.014272971183651636,
+   "reasons": [
+    "most of the move is its own",
+    "6 stories name it",
+    "35 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "AVTR",
+   "score": 0.3752967788648989,
+   "attention": 0.014251649059541452,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-08T11:49Z",
+    "12 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ZM",
+   "score": 0.3650580649924975,
+   "attention": 0.013086092275533506,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "24 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "PHM",
+   "score": 0.36413162894407364,
+   "attention": 0.01298545269582021,
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme 'Higher rates reach the big purchases: homes last night, motorhomes this morning'"
+   ]
+  },
+  {
+   "t": "RBRK",
+   "score": 0.3584374968892142,
+   "attention": 0.012383669230061,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware and security software: a small bounce, nothing new on record'"
+   ]
+  },
+  {
+   "t": "SMMT",
+   "score": 0.3460149806711142,
+   "attention": 0.011165823485464436,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 23.0% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "WGO",
+   "score": 0.34391747039070697,
+   "attention": 0.010972349059275214,
+   "reasons": [
+    "45 stocks moved closely with it over the year",
+    "in the last note's theme 'Higher rates reach the big purchases: homes last night, motorhomes this morning'"
+   ]
+  },
+  {
+   "t": "NET",
+   "score": 0.33602391921542485,
+   "attention": 0.010273818778907293,
+   "reasons": [
+    "1 story names it",
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware and security software: a small bounce, nothing new on record'"
+   ]
+  },
+  {
+   "t": "BALY",
+   "score": 0.3293822006866851,
+   "attention": 0.009720636877256652,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 15.9% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.32554969285836544,
+   "attention": 0.009415088608110063,
+   "reasons": [
+    "108 stocks moved closely with it over the year",
+    "in the last note's theme 'Higher rates reach the big purchases: homes last night, motorhomes this morning'"
+   ]
+  }
+ ]
+}
