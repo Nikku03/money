@@ -186,6 +186,35 @@ class DrawAndSummary(unittest.TestCase):
         self.assertEqual(tr["occasional"], {"traders": 3, "trades": 4, "net": 36.0, "ahead": 2})
         self.assertAlmostEqual(tr["lost"], 0.1)
 
+    def test_after_sets_the_two_largest_apart(self):
+        recs = self.recs()
+        for i, r in enumerate(recs):
+            r["day"] = "2026-12-01" if i < 5 else "2026-12-02"
+        recs[0].update(gain=5000.0, trader_net=4990.0, builder=0.5, direct=0.0)     # one transaction far above the rest
+        a = flash.after(recs, {"2026-12-01": 2000.0, "2026-12-02": 1800.0})
+        total = 5000 + 5 * 140 + 2 * 60 + 35 + 41
+        self.assertEqual([b["gain"] for b in a["largest_two"]], [5000, 140])
+        self.assertAlmostEqual(a["largest_two_share"], 5140 / total)
+        self.assertEqual((a["without_them"]["n"], a["without_them"]["gain"]), (8, total - 5140))
+        self.assertAlmostEqual(sum(a["without_them"]["shares"].values()), 1.0)
+        self.assertEqual(a["occasional_without_them"], {"traders": 3, "trades": 4, "net": 36.0, "ahead": 2, "median": 1.0})
+        self.assertEqual(a["regular_without_them"], {"traders": 1, "trades": 4, "net": 400.0, "ahead": 1, "median": 400.0})
+        self.assertEqual((a["over_100"], a["over_1000"], a["trades"]), (0.1, 1, 10))
+        self.assertAlmostEqual(a["paid_builder_directly"]["builder_share"], 8 * 34 / 756)
+        self.assertEqual(a["days"]["2026-12-01"]["transactions"], 5)
+        self.assertEqual(a["days"]["2026-12-01"]["trades_gain"], 5000 + 4 * 140)
+        self.assertEqual(a["days"]["2026-12-02"]["transactions"], 6)
+        self.assertAlmostEqual(a["largest_fall_in_ether_within_a_day"], 0.1)
+        # the declared summary is not touched by the later look
+        before = flash.summary(recs, 13)
+        doc = {"days": list(flash.DAYS), "measure": before, "after": a, "survey": {
+            "loans": 1, "transactions": 1, "borrowed": 1.0, "by_lender": {}, "borrowers": 1, "top1_share": 1.0,
+            "top5_share": 1.0, "top20_share": 1.0, "one_time_borrowers": 1}}
+        text = flash.card(flash.publishable(doc))
+        self.assertIn("After the fact", text)
+        self.assertIn("not declared", text)
+        self.assertEqual(flash.summary(recs, 13), before)
+
     def test_survey_counts_the_week(self):
         loans = [{"kind": "morpho", "lender": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb", "borrower": B, "token": TOKEN,
                   "amount": 2_000_000, "fee": 0, "tx": f"0x{i}", "day": "2026-12-01"} for i in range(3)]

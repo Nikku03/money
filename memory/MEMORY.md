@@ -506,6 +506,29 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Yahoo's currency rows: `close` equals `open` (a snapshot at the row's start); the high and low cover the 24 hours
   after; summer rows are dated a day early (Sunday to Thursday). Use the next row's open as the day's end.
 
+## Flash loans on paper (2026-12-08; `docs/FLASH.md`, `brain/flash.py`, `research/flash/`)
+
+- The person, after the challenge with no borrowing: "what about flash loan, and can we do that?", "but can we use
+  that?", then "yes, build the paper study". Answered first: a flash loan is borrowed and repaid inside one
+  blockchain transaction, so it cannot hold a bet, has no paper version (doing one is a real trade) and this repo
+  places no orders; warned about flash-loan "bot" scams. Then built a study of what others did.
+- `python -m brain flash plan|collect|measure|show|after`. Reads Ethereum's public events for 2026-12-01 to 12-07
+  from dRPC's keyless endpoint (read-only; no key, no wallet; about one request a second; 100-block log queries;
+  batches of three). Rules committed (68109a0) before any gain was looked at. No address or hash is published or
+  committed: raw rows under `var/flash/` only; the engine refuses a summary with one in it.
+- The week: 51,625 flash loans in 45,719 transactions, $158.62 billion borrowed (Morpho, free, $147 billion).
+  The 1-in-12 draw (3,747 transactions, none unread): 76% trading, 16% own loans, 4% liquidations, 4% other.
+- Trades (declared): about $2.6 million a week; the trader 60%, the builder 32%, burnt 8%, the lender 0%; the
+  middle trade borrowed $3,773, gained $1.19, left its trader $0.06; 81% left under $1, 18% lost; the best five
+  traders took 91%. Liquidations: about $10.3 million, 93% to the builder, the trader 5%.
+- After the fact (`flash after`, on the card under its own heading): two transactions that paid the builder under
+  $1 are 56% of the trades' gain and are probably people moving their own money; without them about $1.1 million,
+  the trader 10%, the builder 73%, burnt 17%; occasional traders lost $3,077 between them; regulars (153
+  contracts) made $12,813 in the draw; 2 cents gained per $1,000 borrowed. Nearly all the gain came on Dec 3-5,
+  when ether fell from $1,618 to $1,327; the calm days were about zero.
+- Say it as: the winners' side only, one stormy week, a 1-in-12 draw, kept valued at the day's opening price.
+  Not a forecast, never an edge, never a reason to try a flash loan. A new week is a new study with its own id.
+
 ## The company file (2026-11-26; `docs/FILE.md`)
 
 - `python -m brain file TICKER` (`brain/file.py`, about 20 s a company): eight sections on one page: what it is;

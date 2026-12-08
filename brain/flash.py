@@ -447,6 +447,61 @@ def summary(recs: list[dict], k: int, failed: int = 0) -> dict:
     return out
 
 
+def after(recs: list[dict], ether: dict[str, float] | None = None) -> dict:
+    """What was looked at once the result was in (not declared, so it changes no figure above it): how much of
+    the trades' gain rests on its two largest transactions, the split without them, the traders by how often they
+    trade, and the days. ``ether`` is ether's price at the start of each day."""
+    T = sorted([r for r in recs if r["class"] == "trading" and r["clean"]], key=lambda r: -r["gain"])
+    L = [r for r in recs if r["class"] == "liquidation" and r["clean"]]
+
+    def parts(rs: list[dict]) -> dict:
+        g = sum(r["gain"] for r in rs)
+        p = {"trader": sum(r["trader_net"] for r in rs), "builder": sum(r["builder"] for r in rs),
+             "burn": sum(r["burnt"] for r in rs), "lender": sum(r["fee"] for r in rs)}
+        return {"n": len(rs), "gain": round(g), "shares": {k: (v / g if g > 0 else 0.0) for k, v in p.items()}}
+
+    def groups(rs: list[dict]) -> tuple[dict, dict]:
+        by: dict[str, float] = defaultdict(float)
+        n_by: Counter = Counter()
+        for r in rs:
+            by[r["trader"]] += r["trader_net"]
+            n_by[r["trader"]] += 1
+
+        def one(ts: list[str]) -> dict:
+            return {"traders": len(ts), "trades": sum(n_by[t] for t in ts), "net": round(sum(by[t] for t in ts), 2),
+                    "ahead": sum(1 for t in ts if by[t] > 0), "median": round(_q([by[t] for t in ts], 0.5), 2)}
+        return one([t for t, n in n_by.items() if n <= 2]), one([t for t, n in n_by.items() if n > 2])
+
+    total = sum(r["gain"] for r in T)
+    rest = T[2:]
+    few, regular = groups(rest)
+    paid = [r for r in rest if r["direct"] > 0]
+    days = {}
+    for d in sorted({r["day"] for r in recs}):
+        days[d] = {"transactions": sum(1 for r in recs if r["day"] == d),
+                   "trades_gain": round(sum(r["gain"] for r in T if r["day"] == d)),
+                   "traders_net": round(sum(r["trader_net"] for r in T if r["day"] == d)),
+                   "liquidations": sum(1 for r in L if r["day"] == d),
+                   "liquidations_gain": round(sum(r["gain"] for r in L if r["day"] == d)),
+                   "ether": round((ether or {}).get(d, 0.0))}
+    falls = [1 - days[b]["ether"] / days[a]["ether"] for a, b in zip(list(days), list(days)[1:])
+             if days[a]["ether"] and days[b]["ether"]]
+    return {"largest_two": [{"gain": round(r["gain"]), "borrowed": round(r["borrowed"]),
+                             "to_builder": round(r["builder"], 2)} for r in T[:2]],
+            "largest_two_share": (sum(r["gain"] for r in T[:2]) / total if total > 0 else 0.0),
+            "without_them": parts(rest),
+            "occasional_without_them": few, "regular_without_them": regular,
+            "borrowed": round(sum(r["borrowed"] for r in T)),
+            "gain_per_1000_borrowed": (1000 * total / sum(r["borrowed"] for r in T)
+                                       if sum(r["borrowed"] for r in T) > 0 else 0.0),
+            "over_100": (sum(1 for r in T if r["trader_net"] > 100) / len(T) if T else 0.0),
+            "over_1000": sum(1 for r in T if r["trader_net"] > 1000), "trades": len(T),
+            "paid_builder_directly": {"n": len(paid), "builder_share": (
+                sum(r["builder"] for r in paid) / sum(r["gain"] for r in paid)
+                if paid and sum(r["gain"] for r in paid) > 0 else 0.0)},
+            "days": days, "largest_fall_in_ether_within_a_day": round(max(falls), 3) if falls else 0.0}
+
+
 def _usd(x: float) -> str:
     a = abs(x)
     s = f"${a / 1e9:.2f} billion" if a >= 1e9 else f"${a / 1e6:.1f} million" if a >= 1e6 else f"${a:,.0f}" if a >= 100 \
@@ -490,6 +545,31 @@ def card(doc: dict) -> str:
               f"    Occasional traders (one or two trades in the draw): {t['occasional']['traders']:,} contracts, "
               f"{t['occasional']['trades']:,} trades, {_usd(t['occasional']['net'])} between them; "
               f"{t['occasional']['ahead']:,} ahead."]
+    a = doc.get("after")
+    if a:
+        w, big, k = a["without_them"], a["largest_two"], m["k"]
+        o, g = a["occasional_without_them"], a["regular_without_them"]
+        L += ["  After the fact (looked at once the result was in; not declared, so no figure above changes):",
+              f"    Two transactions carry {a['largest_two_share']:.0%} of the trades' gain ("
+              + " and ".join(_usd(b["gain"]) for b in big) + "); they paid the block's builder "
+              + " and ".join(_usd(b["to_builder"]) for b in big) + ", which is not how a contested trade looks. They "
+              "may be people taking their own money out through a contract the rules do not recognise.",
+              f"    Without them: {_usd(w['gain'])} in the draw, about {_usd(w['gain'] * k)} for the week: the trader "
+              f"{w['shares']['trader']:.0%}, the block's builder {w['shares']['builder']:.0%}, burnt as gas "
+              f"{w['shares']['burn']:.0%}.",
+              f"    Occasional traders without them: {o['traders']:,} contracts, {o['trades']:,} trades, "
+              f"{_usd(o['net'])} between them; {o['ahead']:,} ahead; the middle one {_usd(o['median'])}.",
+              f"    Regular traders (three or more trades in the draw): {g['traders']:,} contracts, {g['trades']:,} "
+              f"trades, {_usd(g['net'])} between them; {g['ahead']:,} ahead; the middle one {_usd(g['median'])}.",
+              f"    A trade left its trader over $100 in {a['over_100']:.1%} of cases and over $1,000 in "
+              f"{a['over_1000']} of {a['trades']:,}. The clean trades borrowed {_usd(a['borrowed'])} between them: "
+              f"{_usd(a['gain_per_1000_borrowed'])} gained for each $1,000 borrowed.",
+              "    By day (ether at the start of the day; the trades' gain; the liquidations' gain): " + "; ".join(
+                  f"{d[5:]} {_usd(v['ether'])}, {_usd(v['trades_gain'])}, {_usd(v['liquidations_gain'])}"
+                  for d, v in a["days"].items()) + ".",
+              f"    Kept is valued at each day's opening price, and ether fell as much as "
+              f"{a['largest_fall_in_ether_within_a_day']:.0%} from one day's start to the next: gains held in ether on "
+              "the falling days are valued up to that much too high."]
     L += ["  Not seen: attempts that failed and never reached the chain; a gain sent to a third address in the same",
           "  transaction (counted as not kept); loans taken inside a pool with no event (Uniswap V2 and V4, Balancer V3).",
           "  This counts what the winners won. It is not a forecast, and nothing here was or can be traded."]
@@ -776,6 +856,17 @@ def cmd(a) -> int:
             return 1
         print(card(json.loads(path.read_text())))
         return 0
+    if a.what == "after":
+        rp = home() / "records.jsonl"
+        if not path.exists() or not rp.exists():
+            print("Nothing measured here yet: flash collect, then flash measure.")
+            return 1
+        doc = json.loads(path.read_text())
+        doc["after"] = after(_lines(rp), {d: p.get(WETH, 0.0)
+                                          for d, p in _load(home() / "prices.json", {}).get("price", {}).items()})
+        path.write_text(json.dumps(publishable(doc), indent=1) + "\n")
+        print(card(doc))
+        return 0
     chain = Chain()
     OUT.mkdir(parents=True, exist_ok=True)
     doc = _load(path, {"id": NAME, "days": list(DAYS), "chain": "Ethereum mainnet", "source": ENDPOINT})
@@ -805,6 +896,6 @@ def cmd(a) -> int:
 def add_cli(sub) -> None:
     p = sub.add_parser("flash", help="flash loans on paper: what a week of them was for and who collected the "
                                      "gain (public records, read-only; docs/FLASH.md)")
-    p.add_argument("what", choices=("plan", "collect", "measure", "show"))
+    p.add_argument("what", choices=("plan", "collect", "measure", "show", "after"))
     p.add_argument("--again", action="store_true", help="measure again over a saved study (say why in the write-up)")
     p.set_defaults(fn=cmd)

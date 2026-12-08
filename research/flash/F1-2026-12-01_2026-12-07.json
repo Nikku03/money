@@ -72,5 +72,232 @@
   "top20_share": 0.4104201754194099,
   "one_time_borrowers": 684
  },
- "collected_at": "2026-12-08T17:28Z"
+ "collected_at": "2026-12-08T17:28Z",
+ "measure": {
+  "k": 12,
+  "measured": 3747,
+  "not_measured": 0,
+  "classes": {
+   "liquidation": {
+    "n": 154,
+    "share": 0.041099546303709635,
+    "priced": 135,
+    "borrowed": 1682961907,
+    "median_borrowed": 38919,
+    "median_cost": 699.18
+   },
+   "own loans": {
+    "n": 597,
+    "share": 0.15932746196957567,
+    "priced": 479,
+    "borrowed": 117699413,
+    "median_borrowed": 8553,
+    "median_cost": 12.17
+   },
+   "trading": {
+    "n": 2833,
+    "share": 0.7560715238857753,
+    "priced": 2422,
+    "borrowed": 10667575905,
+    "median_borrowed": 3369,
+    "median_cost": 1.18
+   },
+   "other": {
+    "n": 163,
+    "share": 0.04350146784093942,
+    "priced": 143,
+    "borrowed": 2505883184,
+    "median_borrowed": 6923,
+    "median_cost": 0.65
+   }
+  },
+  "trading": {
+   "n": 2833,
+   "clean": 2325,
+   "unpriced": 411,
+   "moved_own_money": 97,
+   "gain": 215738,
+   "gain_week": 2588861,
+   "parts": {
+    "trader": 130130,
+    "builder": 69244,
+    "burn": 16361,
+    "lender": 4
+   },
+   "shares": {
+    "trader": 0.6031837672258133,
+    "builder": 0.32096181374842314,
+    "burn": 0.07583547145755277,
+    "lender": 1.8947568210752867e-05
+   },
+   "median_gain": 1.19,
+   "median_trader_net": 0.06,
+   "q10_trader_net": -0.39,
+   "q90_trader_net": 4.21,
+   "lost": 0.17978494623655913,
+   "under_1": 0.8051612903225807,
+   "median_gas": 0.31,
+   "median_borrowed": 3773,
+   "traders": 429,
+   "traders_ahead": 335,
+   "top1": 0.6867965698535761,
+   "top5": 0.908379433200711,
+   "top10": 0.942634746291358,
+   "top5_trades": 0.17204301075268819,
+   "occasional": {
+    "traders": 276,
+    "trades": 321,
+    "net": 117316.47,
+    "ahead": 210
+   }
+  },
+  "liquidation": {
+   "n": 154,
+   "clean": 127,
+   "unpriced": 19,
+   "moved_own_money": 8,
+   "gain": 859075,
+   "gain_week": 10308898,
+   "parts": {
+    "trader": 41885,
+    "builder": 802744,
+    "burn": 14408,
+    "lender": 38
+   },
+   "shares": {
+    "trader": 0.04875580150305282,
+    "builder": 0.9344281348402514,
+    "burn": 0.01677135430337693,
+    "lender": 4.470935331876383e-05
+   },
+   "median_gain": 620.25,
+   "median_trader_net": 1.29,
+   "q10_trader_net": -274.96,
+   "q90_trader_net": 258.84,
+   "lost": 0.3700787401574803,
+   "under_1": 0.4881889763779528,
+   "median_gas": 54.26,
+   "median_borrowed": 42945,
+   "traders": 57,
+   "traders_ahead": 42,
+   "top1": 0.5231661134211103,
+   "top5": 0.8950471110693071,
+   "top10": 0.9516134670979051,
+   "top5_trades": 0.2992125984251969,
+   "occasional": {
+    "traders": 39,
+    "trades": 45,
+    "net": 44327.49,
+    "ahead": 27
+   }
+  }
+ },
+ "measured_at": "2026-12-08T18:36Z",
+ "after": {
+  "largest_two": [
+   {
+    "gain": 100434,
+    "borrowed": 1424034,
+    "to_builder": 0.41
+   },
+   {
+    "gain": 19986,
+    "borrowed": 9199879,
+    "to_builder": 0.8
+   }
+  ],
+  "largest_two_share": 0.5581742085598937,
+  "without_them": {
+   "n": 2323,
+   "gain": 95319,
+   "shares": {
+    "trader": 0.10214381973973895,
+    "builder": 0.726431487394142,
+    "burn": 0.17138180816228815,
+    "lender": 4.288470383087945e-05
+   }
+  },
+  "occasional_without_them": {
+   "traders": 274,
+   "trades": 319,
+   "net": -3077.24,
+   "ahead": 208,
+   "median": 0.15
+  },
+  "regular_without_them": {
+   "traders": 153,
+   "trades": 2004,
+   "net": 12813.46,
+   "ahead": 125,
+   "median": 3.23
+  },
+  "borrowed": 8891590857,
+  "gain_per_1000_borrowed": 0.024263200481828402,
+  "over_100": 0.01806451612903226,
+  "over_1000": 7,
+  "trades": 2325,
+  "paid_builder_directly": {
+   "n": 2141,
+   "builder_share": 0.7831680772904213
+  },
+  "days": {
+   "2026-12-01": {
+    "transactions": 325,
+    "trades_gain": -83,
+    "traders_net": -872,
+    "liquidations": 2,
+    "liquidations_gain": 0,
+    "ether": 1664
+   },
+   "2026-12-02": {
+    "transactions": 349,
+    "trades_gain": -665,
+    "traders_net": -1340,
+    "liquidations": 1,
+    "liquidations_gain": 0,
+    "ether": 1664
+   },
+   "2026-12-03": {
+    "transactions": 591,
+    "trades_gain": 33068,
+    "traders_net": 21989,
+    "liquidations": 27,
+    "liquidations_gain": 44798,
+    "ether": 1646
+   },
+   "2026-12-04": {
+    "transactions": 766,
+    "trades_gain": 133465,
+    "traders_net": 99866,
+    "liquidations": 51,
+    "liquidations_gain": 413272,
+    "ether": 1618
+   },
+   "2026-12-05": {
+    "transactions": 782,
+    "trades_gain": 48745,
+    "traders_net": 12117,
+    "liquidations": 45,
+    "liquidations_gain": 400997,
+    "ether": 1416
+   },
+   "2026-12-06": {
+    "transactions": 436,
+    "trades_gain": 2149,
+    "traders_net": 1357,
+    "liquidations": 0,
+    "liquidations_gain": 0,
+    "ether": 1327
+   },
+   "2026-12-07": {
+    "transactions": 498,
+    "trades_gain": -940,
+    "traders_net": -2986,
+    "liquidations": 1,
+    "liquidations_gain": 8,
+    "ether": 1433
+   }
+  },
+  "largest_fall_in_ether_within_a_day": 0.125
+ }
 }

@@ -427,3 +427,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Left out and said: options on single stocks, bitcoin funds and currencies; a live month needs its rule
   declared before it starts.
 
+## 2026-12-08 flash loans on paper; the midday check
+- The person asked about flash loans ("can we do that?", "can we use that?"). Said no for this project (no
+  orders; no paper version exists) and warned against doing it alone; offered a study of the public record. The
+  person: "yes, build the paper study".
+- Built `brain/flash.py` (plain-Python keccak, five loan events, a sort of what each transaction was for, kept
+  from token and ether moves, the gain split four ways), 24 unit tests, `docs/FLASH.md`. Rules committed
+  (68109a0) before any data on gains; the mechanics were checked only on transactions outside the week.
+- Collected the week from dRPC's public endpoint (about 15 minutes), measured the 1-in-12 draw (about 70
+  minutes, no unread transaction). The card is in `docs/FLASH.md`. The plain result: three in four flash loans
+  are trades; the middle one leaves its trader 6 cents; the block's builder takes most of what the trades gain
+  and nearly all of what liquidations gain; a handful of traders take nearly everything that is left.
+- Checked the result before reporting it: two transactions carried over half of the trades' gain and paid the
+  builder almost nothing. Did not change the declared figures; added `flash after`, which sets them apart on the
+  card under "After the fact".
+- Midday check (Tuesday): security and networking rose again after SailPoint's in-line report while the chip
+  makers slipped; cable jumped after AT&T's chief executive said its fibre additions slowed; the builders' and
+  Thor's fall widened with no new news; this morning's retailer falls did not hold. Annexon -23% unexplained.
+  No calls. Explorer Version 42.
+
