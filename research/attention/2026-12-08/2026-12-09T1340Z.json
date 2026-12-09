@@ -1,0 +1,899 @@
+{
+ "check": "2026-12-09T1340Z",
+ "asof": "2026-12-08",
+ "built_at": "2026-12-09T13:45:29Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 26,
+ "focus": [
+  {
+   "t": "MBX",
+   "company": "MBX Biosciences, Inc.",
+   "move": 0.3676259902990002,
+   "z": 7.848918175773527,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6457464270082716,
+   "parts": {
+    "surprise": 0.679,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.56
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-09T12:03Z",
+    "3 stories name it",
+    "in the last note's open questions",
+    "chance of a sale of new shares 5.1% against 0.9% usually"
+   ],
+   "attention": 0.2072973331902641,
+   "bars": 26,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-09T12:03:52Z",
+     "title": "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_1.htm",
+     "key": [
+      "MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing.",
+      "MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo.",
+      "Together with the generally favorable overall safety profile, these results suggest that MBX 4291 has the potential to become a significant once-monthly treatment option for patients with obesity.",
+      "Weight Loss Results MBX 4291 demonstrated robust weight loss across all three regimens, achieving mean weight reductions of up to 10.6% at 12 weeks.",
+      "Mean percentage change in body weight from baseline at Week 12 was as follows: Cohort C1 Cohort C2a Cohort C2b Pooled placebo Mean change in body weight from baseline1 -10.1% -7.4% -10.6% -0.3% Cohorts C1 and C2b (180 mg, last dose administered) demonstrated greater than 10% mean weight loss.",
+      "Safety and Tolerability Results MBX 4291 was generally well tolerated across all three cohorts."
+     ],
+     "text": "EX-99.1 2 mbx-ex99_1.htm EX-99.1 EXHIBIT 99.1 MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations due to nausea, vomiting, diarrhea or constipation Overall tolerability profile optimized with 15 mg QWx4 starting dose titration regimen, with only one case of vomiting (5%) and no adverse event discontinuations Differentiated PK profile showing T1/2Cmax of 26-28 days, enabling rapid titration to once-monthly dosing by Month 2 Initiation of Phase 2b trial of MBX 4291 expected in the second half of 2027 Company to host investor conference call today at 8:00 a.m. Eastern Time CARMEL, Ind., and BURLINGTON, Mass., Dec. 9, 2026 \u2013 MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2) in its ongoing Phase 1 clinical trial of MBX 4291 in adults with obesity. MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing. MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo. Treatment-emergent adverse events (TEAEs) were all mild or moderate, generally dose-related and consistent with the incretin class. There were no serious adverse events (SAEs) and no discontinuations due to nausea, vomiting, diarrhea or constipation. The overall tolerability profile was optimized with the 15 mg QWx4 starting dose titration regimen. Only one participant with treatment-related vomiting (5%, n=20) and no discontinuations due to adverse events (AEs) were observed at the 15 mg QWx4 starting dose titration regimen. Pharmacokinetic (PK) findings demonstrated a gradual accumulation and sustained exposure to active peptide (T1/2Cmax of 26-28 days), enabling rapid titration and true once-monthly dosing by Month 2. \u201cThese results from our 12-week MAD trial exceeded the ambitious target profile we set for MBX 4291, which was designed to deliver competitive weight loss and improved tolerability with true once-monthly dosing,\u201d said Steve Hoerter, Chairman and Chief Executive Officer of MBX Biosciences. \u201cThis represents a significant step forward for the program and strengthens our confidence in the potential for MBX 4291 to be fundamentally differentiated, even as treatment options for obesity continue to expand. These findings strongly support advancing MBX 4291 into a Phase 2b trial, while demonstrating the potential of the PEP platform that underpins our broader portfolio of obesity drug candidates.\u201d \u201cWe believe these positive 12-week results provide compelling clinical evidence to inform selection of the optimal dose and titration regimens for the next stage of MBX 4291 development,\u201d said Sam Azoulay, M.D., Chief Medical Officer of MBX Biosciences. \u201cIn particular, the findings from cohort C2 suggest that starting at 15 mg can improve the tolerability of MBX 4291 while allowing rapid and meaningful weight loss at the 180 mg monthly dose. Together with the generally favorable overall safety profile, these results suggest that MBX 4291 has the potential to become a significant once-monthly treatment option for patients with obesity. We look forward to initiating a Phase 2b trial next year to further evaluate the efficacy, safety and tolerability of MBX 4291 over a longer treatment period.\u201d MBX 4291 Phase 1 Trial: 12-Week MAD Part C Results The ongoing Phase 1 trial is a randomized, double-blind, placebo-controlled study evaluating the safety, tolerability, pharmacokinetics and pharmacodynamic activity of MBX 4291 in adults with obesity. The study includes three parts: single ascending dose (SAD, Part A), 8-week multiple ascending dose (MAD, Part B) and 12-week multiple ascending dose (MAD, Part C). Part C includes cohorts C1 and C2, and C2 includes four subcohorts, two of which (C2a and C2b) are included in the current dataset2. The data reported from the C1 and C2 cohorts included a total of 54 adult participants with obesity (body mass index \u226530 kg/m\u00b2 to < 50 kg/m\u00b2), randomized to MBX 4291 (n=41) or matching placebo (n=13) across the following regimens: \u2022 Cohort C1 (n=30; 21 active, 9 placebo): Four once-weekly doses of 30 mg, followed by once-monthly doses of 120 mg and 180 mg. \u2022 Cohort C2a (n=12; 10 active, 2 placebo): Four once-weekly doses of 15 mg, followed by once-monthly doses of 60 mg and 120 mg. \u2022 Cohort C2b (n=12; 10 active, 2 placebo): Four once-weekly doses of 15 mg, followed by once-monthly doses of 120 mg and 180 mg. Weight Loss Results MBX 4291 demonstrated robust weight loss across all three regimens, achieving mean weight reductions of up to 10.6% at 12 weeks. Mean percentage change in body weight from baseline at Week 12 was as follows: Cohort C1 Cohort C2a Cohort C2b Pooled placebo Mean change in body weight from baseline1 -10.1% -7.4% -10.6% -0.3% Cohorts C1 and C2b (180 mg, last dose administered) demonstrated greater than 10% mean weight loss. The findings demonstrated that the 15 mg starting dose-enabled rapid titration to once-monthly administration, achieving meaningful weight loss with mean weight reduction of 10.6% at 12 weeks. Notably, all three cohorts demonstrated early separation from placebo by Day 15 (nominal p<0.05). Safety and Tolerability Results MBX 4291 was generally well tolerated across all three cohorts. TEAEs were all mild or moderate, generally dose-related and consistent with the incretin class. Other key safety and tolerability findings through Day 85 included: \u2022 No serious advers"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-stock-jumps-30-124249351.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:42:49Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The trial showed mean weight reductions of up to 10.6% after 12 weeks with a 180 mg monthly dose, compared with 0.3% for pooled placebo.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "MBX Biosciences also highlighted the tolerability of the 15 mg weekly starting-dose regimen.",
+      "The company expects to initiate a Phase 2b trial of MBX 4291 in the second half of 2027."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 47m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 47m S&P Futures 7,240.50 -21.00 -0.29% Dow Futures 50,594.00 -185.00 -0.36% Nasdaq Futures 26,564.00 -149.00 -0.56% Russell 2000 Futures 2,715.70 -3.60 -0.13% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.01 +0.18 +0.82% Gold 3,800.20 +3.10 +0.08% Bitcoin USD 49,797.66 +2,180.98 +4.58% Crude Oil Jan 27 82.54 +0.25 +0.30% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT MBX Biosciences stock jumps 30% on positive obesity drug trial data Louis Juricic Wed, December 9, 2026 at 4:42 AM PST 2 min read MBX +36.25% Investing.com -- MBX Biosciences (NASDAQ:MBX) stock surged 30% Wednesday after the company reported positive 12-week topline results from its ongoing Phase 1 trial of MBX 4291, an investigational GLP-1/GIP receptor co-agonist, highlighting its potential for once-monthly dosing. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The trial showed mean weight reductions of up to 10.6% after 12 weeks with a 180 mg monthly dose, compared with 0.3% for pooled placebo. The company reported no serious adverse events and no treatment discontinuations due to nausea, vomiting, diarrhea, or constipation across the trial cohorts. The Phase 1 study enrolled 54 adults with obesity across three cohorts. Cohort C1 received four once-weekly 30 mg doses followed by monthly doses of 120 mg and 180 mg, achieving mean weight loss of 10.1%. Cohort C2a received a 15 mg starting dose followed by monthly doses of 60 mg and 120 mg, resulting in mean weight loss of 7.4%. Cohort C2b received a 15 mg starting dose followed by monthly doses of 120 mg and 180 mg, achieving the highest mean weight reduction of 10.6%. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Pharmacokinetic data showed a half-life of 26 to 28 days, which the company said could enable patients to transition to once-monthly dosing by the second month of treatment. MBX Biosciences also highlighted the tolerability of the 15 mg weekly starting-dose regimen. Among 20 participants, only one case of treatment-related vomiting was reported, with no discontinuations due to adverse events. The company expects to initiate a Phase 2b trial of MBX 4291 in the second half of 2027. Original Article MBX Biosciences stock jumps 30% on positive obesity drug trial data Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump Analyst sees semiconductor 'juggling act' as Broadcom earnings approach Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-reports-positive-topline-120000223.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:00:00Z",
+     "key": [
+      "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing MBX Biosciences, Inc.",
+      "Wed, December 9, 2026 at 4:00 AM PST 11 min read MBX +36.25% MBX Biosciences, Inc.",
+      "MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing.",
+      "MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo.",
+      "Only one participant with treatment-related vomiting (5%, n=20) and no discontinuations due to adverse events (AEs) were observed at the 15 mg QWx4 starting dose titration regimen."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 47m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 47m S&P Futures 7,240.50 -21.00 -0.29% Dow Futures 50,594.00 -185.00 -0.36% Nasdaq Futures 26,564.00 -149.00 -0.56% Russell 2000 Futures 2,715.70 -3.60 -0.13% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.01 +0.18 +0.82% Gold 3,800.20 +3.10 +0.08% Bitcoin USD 49,797.66 +2,180.98 +4.58% Crude Oil Jan 27 82.54 +0.25 +0.30% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing MBX Biosciences, Inc. Wed, December 9, 2026 at 4:00 AM PST 11 min read MBX +36.25% MBX Biosciences, Inc. Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations due to nausea, vomiting, diarrhea or constipation Overall tolerability profile optimized with 15 mg QWx4 starting dose titration regimen, with only one case of vomiting (5%) and no adverse event discontinuations Differentiated PK profile showing T1/2Cmax of 26-28 days, enabling rapid titration to once-monthly dosing by Month 2 Initiation of Phase 2b trial of MBX 4291 expected in the second half of 2027 Company to host investor conference call today at 8:00 a.m. Eastern Time CARMEL, Ind., and BURLINGTON, Mass., Dec. 09, 2026 (GLOBE NEWSWIRE) -- MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2) in its ongoing Phase 1 clinical trial of MBX 4291 in adults with obesity. MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing. MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo. Treatment-emergent adverse events (TEAEs) were all mild or moderate, generally dose-related and consistent with the incretin class. There were no serious adverse events (SAEs) and no discontinuations due to nausea, vomiting, diarrhea or constipation. The overall tolerability profile was optimized with the 15 mg QWx4 starting dose titration regimen. Only one participant with treatment-related vomiting (5%, n=20) and no discontinuations due to adverse events (AEs) were observed at the 15 mg QWx4 starting dose titration regimen. Pharmacokinetic (PK) findings demonstrated a gradual accumulation and sustained exposure to active peptide (T1/2Cmax of 26-28 days), enabling rapid titration and true once-monthly dosing by Month 2. \"These results from our 12-week MAD trial exceeded the ambitious target profile we set for MBX 4291, which was designed to deliver competitive weight loss and improved tolerability with true once-monthly dosing,\" said Steve Hoerter, Chairman and Chief Executive Officer of MBX Biosciences. \"This represents a significant step forward for the program and strengthens our confidence in the potential for MBX 4291 to be fundamentally differentiated, even as treatment options for obesity continue to expand. These findings strongly support advancing MBX 4291 into a Phase 2b trial, while demonstrating the potential of the PEP platform that underpins our broader portfolio of obesity drug candidates.\" \"We believe these positive 12-week results provide compelling clinical evidence to inform selection of the optimal dose and titration regimens for the next stage of MBX 4291 development,\" said Sam Azoulay, M.D."
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire release on Yahoo), s7\u2013..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "...s in your Drive folder `money-brain memory`, and the repo is committed and pushed. Nothing else changed since the report above. The next check is before Wednesday's open, when the MBX trial result, Chewy's and Campbell's reports and any Modexus filing should be in...."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "...dgar/data/1549595/000154959526000058/nrix-20261202.htm) - [Ormat prospectus (SEC)](https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm) - [MBX notice](https://finance.yahoo.com/healthcare/articles/mbx-biosciences-report-topline-12-210100761.html)..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.848918175773527,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMVT",
+      0.42,
+      -0.0
+     ],
+     [
+      "AMLX",
+      0.41,
+      0.0
+     ],
+     [
+      "SVRA",
+      0.4,
+      0.02978
+     ],
+     [
+      "NAMS",
+      0.4,
+      0.0
+     ],
+     [
+      "CYTK",
+      0.39,
+      0.00881
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WOOF",
+   "company": "Petco Health & Wellness Company, Inc.",
+   "move": -0.18565400843881863,
+   "z": -4.848626448711156,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.626874415512952,
+   "parts": {
+    "surprise": 0.707,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "in the last note's theme \"Sellers to the household report a weaker autumn: Petco cuts its year, Lululemon's Americas sales fall 19%\""
+   ],
+   "attention": 0.17713061395823992,
+   "bars": 21,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T21:10:17Z",
+     "title": "Petco Reports Third Quarter 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+     "key": [
+      "Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures.",
+      "The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr.",
+      "Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments.",
+      "While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management.",
+      "A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations.",
+      "About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it."
+     ],
+     "text": "EX-99.1 2 woof-ex99_1.htm EX-99.1 Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today reported its third quarter 2026 financial results. Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures. The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr. Anderson continued: \"That said, while sales were positive through September, industry headwinds impacted us in October, particularly in discretionary categories. As a result, we are taking a more measured view for the balance of the year as we navigate a volatile backdrop. Our underlying conviction in our strategic path remains unchanged as we continue to advance the initiatives that we believe will drive our long-term growth.\" Q3 2026 Overview For the third quarter of 2026 compared to the third quarter of 2025: \u2022 Net sales of $1.5 billion decreased 0.3%; comparable sales increased 0.2%. \u2022 Gross profit was $564.2 million; gross margin rate decreased 22 basis points to 38.6% of net sales, compared to $569.0 million or 38.9% of net sales. \u2022 Operating income was $28.7 million compared to $29.2 million; operating margin was flat at 2.0%. \u2022 Net loss was $1.0 million versus net income of $9.3 million. \u2022 Adjusted EBITDA2 was $100.9 million versus $98.6 million. \u2022 The Company closed 2 net stores, ending the quarter with 1,375 stores. Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments. While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management. This discipline, together with our strengthened balance sheet, positions us to navigate this period of volatility from a place of financial strength as we continue executing on our long-term economic model.\" Q3 2026 Balance Sheet and Cash Flow \u2022 Ending cash balance was $207.9 million compared to $237.4 million last year. \u2022 Inventory increased 2.8% year-over-year and was down 7.7% on a 2-year basis. \u2022 Cash provided by operating activities year-to-date was $162.7 million compared to $160.5 million last year. \u2022 Free cash flow2 was $51.5 million year-to-date versus $70.6 million year-to-date last year. \u2022 Total debt was $1.41 billion, down from $1.59 billion last year. \u2022 As announced on September 2, 2026, the Company prepaid $75.0 million in debt early in the third quarter, underscoring its commitment to lowering its leverage ratio1 to 2x. 2026 Outlook The Company is providing its outlook for the fourth quarter of 2026 and updating its fiscal 2026 outlook as set forth below. Assumptions in the outlook include that economic conditions, currency rates and the tax and regulatory landscape remain generally consistent, and that current tariffs on imports into the U.S. from China and other countries as of December 8, 2026, will remain at current levels. Additionally, the outlook assumes no additional IEEPA tariff refunds are received for the balance of the year. Fourth Quarter 2026 Outlook Q4 2026 Outlook* Net Sales Down 2.0% to 1.0% year-over-year Adjusted EBITDA2 $94 million to $98 million 2 Full Year 2026 Outlook FY 2026 Prior Outlook FY 2026 Current Outlook Net Sales Flat to up 1.5% year-over-year Down 0.5% to 0.3% year-over-year Adjusted EBITDA* $415 million to $430 million $415 million to $419 million Net Interest Expense ~$122 million ~$115 million Capital Expenditures ~$140 million ~$145 million Depreciation & Amortization ~$200 million ~$200 million Net Store Closures 15-20 15-20 (1) Leverage ratio is defined as net debt2 divided by Adjusted EBITDA2. (2) Adjusted EBITDA, Net Debt and Free Cash Flow are non-GAAP financial measures. See \u201cNon-GAAP Financial Measures\u201d for additional information on non-GAAP financial measures and a reconciliation to the most comparable GAAP measures. * Adjusted EBITDA is a non-GAAP financial measure and has not been reconciled to the most comparable GAAP outlook because it is not possible to do so without unreasonable efforts due to the uncertainty and potential variability of reconciling items, which are dependent on future events and often outside of management\u2019s control and which could be significant. Because such items cannot be reasonably predicted with the level of precision required, we are unable to provide outlook for the comparable GAAP measures. Forward-looking estimates of Adjusted EBITDA are made in a manner consistent with the relevant definitions and assumptions noted herein and in our filings with the Securities and Exchange Commission. Earnings Conference Call Webcast Information: Management will host an earnings conference call on December 8, 2026, at approximately 4:15 PM Eastern Time to discuss the Company\u2019s financial results. A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations. A replay of the webcast will be available through the same link approximately two hours after the conference call. About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it. We believe in the universal truths of pet parenthood \u2014 th"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-petco-health-and-wellness-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/petco-health-wellness-co-inc-232019411.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T23:20:19Z",
+     "key": [
+      "GuruFocus News Tue, December 8, 2026 at 3:20 PM PST 8 min read WOOF -18.99% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "SG&A: $535 million, or 36.7% of net sales, leveraging 90 basis points year-over-year; expenses down $4 million versus prior year.",
+      "Adjusted EBITDA: $101 million, or 6.9% of net sales, up 18 basis points year-over-year; year-to-date adjusted EBITDA growth of nearly $20 million, or 6%.",
+      "Total Debt: $1.4 billion, a reduction of $187 million versus Q3 last year; $75 million voluntarily repaid early in Q3.",
+      "Q4 Outlook: Net sales expected down 2% to 1% year-over-year; adjusted EBITDA of $94 million to $98 million.",
+      "Full Year Outlook: Net sales down 0.5% to 0.3%; flat to slightly positive comps; adjusted EBITDA narrowed to $415 million to $419 million; interest expense about $115 million; D&A about $200 million; capex about $145 million; net store closures of 15 to 20."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,242.00 -19.50 -0.27% Dow Futures 50,599.00 -180.00 -0.35% Nasdaq Futures 26,570.75 -142.25 -0.53% Russell 2000 Futures 2,716.50 -2.80 -0.10% 10-Yr Bond 4.9770 -0.0270 -0.54% VIX 22.02 +0.19 +0.87% Gold 3,800.50 +3.40 +0.09% Bitcoin USD 49,723.35 +2,106.67 +4.42% Crude Oil Jan 27 82.51 +0.22 +0.27% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Petco Health and Wellness Co Inc (WOOF) (Q3 2026) Earnings Call Highlights: Third Consecutive ... GuruFocus News Tue, December 8, 2026 at 3:20 PM PST 8 min read WOOF -18.99% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Net Sales: $1.5 billion in Q3, slightly below last year. Comparable Sales: Positive 0.2% in Q3, third consecutive quarter of positive comps, led by accelerating consumables. Gross Profit: $564 million in Q3. Gross Margin Rate: 38.6%, down 22 basis points year-over-year on supply chain inflation and services margin deleverage. SG&A: $535 million, or 36.7% of net sales, leveraging 90 basis points year-over-year; expenses down $4 million versus prior year. Operating Profit: Approximately flat year-over-year at $29 million, or 2% of net sales. Adjusted EBITDA: $101 million, or 6.9% of net sales, up 18 basis points year-over-year; year-to-date adjusted EBITDA growth of nearly $20 million, or 6%. Inventory: Up 2.8% year-over-year, but down 7.7% on a two-year basis. Free Cash Flow: $52 million year-to-date. Cash Balance: $208 million at quarter end. Total Debt: $1.4 billion, a reduction of $187 million versus Q3 last year; $75 million voluntarily repaid early in Q3. Store Count: 1,375 US stores at quarter end, with two net store closures in Q3. Digital/Autoship: Autoship accounted for over half of total digital sales in the quarter. Q4 Outlook: Net sales expected down 2% to 1% year-over-year; adjusted EBITDA of $94 million to $98 million. Full Year Outlook: Net sales down 0.5% to 0.3%; flat to slightly positive comps; adjusted EBITDA narrowed to $415 million to $419 million; interest expense about $115 million; D&A about $200 million; capex about $145 million; net store closures of 15 to 20. Warning! GuruFocus has detected 4 Warning Signs with WOOF. Is WOOF fairly valued? Test your thesis with our free DCF calculator. Release Date: December 08, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Petco Health and Wellness Co Inc (NASDAQ:WOOF) delivered positive comparable sales for the third consecutive quarter, with consumables accelerating sequentially. Adjusted EBITDA came in within outlook at $101 million, up 18 basis points year-over-year, despite industry headwinds. The company gained market share in the pet specialty channel year-to-date through Q3, per Nielsen data. Active customer count grew year-over-year for the first time since CEO Joel Anderson joined, driven by Autoship sign-ups in stores and omni-channel initiatives. New store format tests are performing well, with 12 stores approaching double-digit comp increases versus the control group, and the company plans to open new vet hospitals in 2027. Negative Points Net sales came in below outlook at $1.5 billion, with a 0.2% comp increase, as industry headwinds became more pronounced in October. Gross margin rate declined 22 basis points year-over-year to 38.6%, pressured by higher supply chain inflation and services margin deleverage. Services business growth decelerated in Q3, with pet parents stretching time between visits, skipping non-essential tests, and trading down on services. The company updated its full-year net sales outlook to down 0.5% to 0.3% and narrowed adjust"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire ..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- **Petco** (f:WOOF:1, https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm): \"Net sales of $1.5 billion decreased 0.3%; comparable sales increased 0.2%\"; gross margin \u221222 bp to 38.6%; adjusted EBITDA $100.9 million vs $98.6 million; chief execu..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.848626448711156,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.4,
+      0.0
+     ],
+     [
+      "NKE",
+      0.4,
+      -0.00756
+     ],
+     [
+      "MBC",
+      0.4,
+      0.0
+     ],
+     [
+      "CHWY",
+      0.39,
+      0.16189
+     ],
+     [
+      "TGT",
+      0.39,
+      0.00012
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NAVN",
+   "company": "Navan, Inc.",
+   "move": 0.13412521739130434,
+   "z": 2.720661335764984,
+   "wave": 0.014933290891349316,
+   "mover": true,
+   "score": 0.5735031032660399,
+   "parts": {
+    "surprise": 0.282,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.529
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "in the last note's theme 'The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment'",
+    "chance of a sale of new shares 4.6% against 0.9% usually"
+   ],
+   "attention": 0.11353673682439196,
+   "bars": 29,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T21:24:26Z",
+     "title": "Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+     "key": [
+      "New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again.",
+      "Gross Profit \u2022GAAP gross profit reached $208 million, representing 76% gross margin, compared to $138 million, or 71% gross margin in the third quarter of fiscal year 2026. \u2022Non-GAAP gross profit was $212 million, representing 78% non-GAAP gross margin, compared to $144 million, or 74% non-GAAP gross margin in the third quarter of fiscal year 2026.",
+      "Net Income (Loss) \u2022GAAP net loss was $(9) million, compared to a GAAP net loss of $(225) million in the third quarter of fiscal year 2026. \u2022Non-GAAP net income was $44 million, compared to non-GAAP net income of $9 million in the third quarter of fiscal year 2026.",
+      "Financial Outlook: For the fourth quarter of fiscal year 2027 (ending January 31, 2027), Navan currently expects: \u2022Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint. \u2022Non-GAAP income from operations of $7.5 - $8.5 million and non-GAAP operating margin of 3% at the midpoint.",
+      "For the fiscal year 2027 (ending January 31, 2027), Navan increased its total revenue and non-GAAP operating outlook as follows: \u2022Total revenue in the range of $963 - $965 million, representing year-over-year growth of 37% at the midpoint. \u2022Non-GAAP income from operat"
+     ],
+     "text": "EX-99.1 2 exhibit991-q327earningspre.htm EX-99.1 Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook Revenue grew 40% and Gross Booking Volume (GBV) grew 46% Year-Over-Year New Signed GBV in SLG Reached a Record $4.4 Billion Over the TTM, Up 72% Year-Over-Year Raises Fiscal Year 2027 Outlook; Expects Mid-30s% Revenue Growth with Margin Expansion in Fiscal Year 2028 PALO ALTO, CA, December 8, 2026 \u2014 Navan, Inc. (NASDAQ: NAVN), the global AI-powered business travel and expense platform, today reported financial results for its third quarter ended October 31, 2026. Management Commentary \u201cWe had a really, really good quarter. Enterprise momentum is building, and customers are trusting Navan with more of their business,\u201d said Ariel Cohen, Navan co-founder and CEO. \u201cWhen the FAA ground stop disrupted travel, our people and AI delivered when it mattered most, with even better resolution and customer satisfaction than during earlier disruptions this year. That\u2019s the power of the relationships, infrastructure and technology we\u2019ve spent a decade building. New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again. We\u2019re winning more business, delivering more value, and we\u2019re having a great time doing it.\u201d \u201cQ3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan\u2019s history,\u201d said Aur\u00e9lien Nolf, Navan CFO. \u201cThese results and the revenue contribution we expect from signed customers support our increased FY27 outlook and our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion.\u201d Third Quarter Fiscal Year 2027 Financial Highlights Revenue \u2022Total Revenue was $273 million, an increase of 40% year-over-year. \u25e6Usage revenue was $251 million, an increase of 40% year-over-year. \u25e6Subscription revenue was $22 million, an increase of 48% year-over-year. \u25e6Gross Booking Volume grew 46% year-over-year, to $3.8 billion in the quarter. \u25e6Payment Volume grew 43% year-over-year, to $1.6 billion in the quarter. Gross Profit \u2022GAAP gross profit reached $208 million, representing 76% gross margin, compared to $138 million, or 71% gross margin in the third quarter of fiscal year 2026. \u2022Non-GAAP gross profit was $212 million, representing 78% non-GAAP gross margin, compared to $144 million, or 74% non-GAAP gross margin in the third quarter of fiscal year 2026. Income (Loss) from Operations \u2022GAAP income from operations was $2 million, compared to a GAAP loss from operations of $(79) million in the third quarter of fiscal year 2026; GAAP operating margin was 1%, compared to (41)% in the third quarter of fiscal year 2026. \u2022Non-GAAP income from operations was $52 million, compared to non-GAAP income from operations of $25 million in the third quarter of fiscal year 2026; non-GAAP operating margin was 19%, compared to 13% in the third quarter of fiscal year 2026. Net Income (Loss) \u2022GAAP net loss was $(9) million, compared to a GAAP net loss of $(225) million in the third quarter of fiscal year 2026. \u2022Non-GAAP net income was $44 million, compared to non-GAAP net income of $9 million in the third quarter of fiscal year 2026. Recent Business Highlights: \u2022United Airlines selects Navan for corporate travel: United Airlines selected Navan as their new corporate travel management partner. Navan will support United employees\u2019 hotel and lodging needs during travel. The collaboration brings together Navan\u2019s extensive inventory, modern booking experience, and integrated payment capabilities to support United\u2019s employee travel needs. \u2022Expanded Multi-Product Adoption: Netflix broadened its longstanding relationship with Navan to include expense management, building on its existing use of Navan for travel and travel payments. Approximately half of sales-led growth customers now use three or more Navan products. \u2022Continued Enterprise Momentum: Continued to gain traction in the enterprise market, with global leaders including a Fortune 50 consumer goods company, Dentsu International, Investec, and Wise selecting Navan for their travel programs. Navan won six new S&P 500 customers during the quarter. \u2022Strong Customer Experience at Scale: Navan achieved a customer satisfaction score (CSAT) of 96% and a Net Promoter Score (NPS) of 45 in Q3, reflecting the strength of its people and technology in supporting travelers as the business scales. \u2022Advanced AI Models and Customer Support: Ava most recently resolved approximately 64% of customer interactions and over 80% of AI calls ran on Navan\u2019s own proprietary models, up from over 50% reported last quarter, driving greater accuracy, speed, reliability, and cost efficiency at scale. \u2022Launched Agentic Travel Management in Slack: Brought Navan into employees\u2019 everyday workflows so travelers can search, book, and manage business travel through Slack, while administrators gain conversational access to travel and expense insights. \u2022Expanded Global Payments and Expense Capabilities: Expanded local card issuing to support five additional currencies\u2014Australian dollars, Canadian dollars, Danish kroner, Swedish kronor, and Polish zloty\u2014and announced Guest Expenses to simplify travel and reimbursement for non-employees through one connected workflow. Financial Outlook: For the fourth quarter of fiscal year 2027 (ending January 31, 2027), Navan currently expects: \u2022Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint. \u2022Non-GAAP income from operations of $7.5 - $8.5 million and non-GAAP operating margin of 3% at the midpoint. For the fiscal year 2027 (ending January 31, 2027), Navan increased its total revenue and non-GAAP operating outlook as follows: \u2022Total revenue in the range of $963 - $965 million, representing year-over-year growth of 37% at the midpoint. \u2022Non-GAAP income from operat"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-navan-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/navan-inc-navn-q3-2027-002023174.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T00:20:23Z",
+     "key": [
+      "GuruFocus News Tue, December 8, 2026 at 4:20 PM PST 7 min read NAVN +14.43% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Revenue grew 40% year over year to $273 million, with gross bookings volume up 46% to $3.8 billion.",
+      "Non-GAAP operating margin expanded to 19% from 13% a year ago, and GAAP operating income turned positive for the first time.",
+      "Raised fiscal 2027 revenue outlook to $963-965 million (37% growth) and non-GAAP operating income to $100-101 million (10% margin), and provided initial fiscal 2028 revenue growth outlook of mid-30s with further margin expansion.",
+      "Negative Points Q3 non-GAAP operating margin of 19% included a $4.6 million one-time item; excluding it, margin would have been 17%.",
+      "Q4 revenue guidance of $237-239 million implies a deceleration to 34% growth from 40% in Q3."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Navan Inc (NAVN) Q3 2027 Earnings Call Highlights: Revenue Surges 40% as First GAAP Profit ... GuruFocus News Tue, December 8, 2026 at 4:20 PM PST 7 min read NAVN +14.43% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 08, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Revenue grew 40% year over year to $273 million, with gross bookings volume up 46% to $3.8 billion. Non-GAAP operating margin expanded to 19% from 13% a year ago, and GAAP operating income turned positive for the first time. Signed $4.4 billion in new sales-led GTV over the last 12 months, up 72% year over year, indicating strong future revenue visibility. Added six S&P 500 customers in Q3, the strongest enterprise quarter yet, with approximately half of sales customers now using three or more products. Raised fiscal 2027 revenue outlook to $963-965 million (37% growth) and non-GAAP operating income to $100-101 million (10% margin), and provided initial fiscal 2028 revenue growth outlook of mid-30s with further margin expansion. Negative Points Q3 non-GAAP operating margin of 19% included a $4.6 million one-time item; excluding it, margin would have been 17%. Q4 revenue guidance of $237-239 million implies a deceleration to 34% growth from 40% in Q3. Usage yield (revenue as a percentage of gross bookings) remains under pressure due to the mix shift toward larger enterprise customers and the migration of recent customers, and management does not view it as a key metric. The company still relies on ramping recently signed customers to realize revenue, and the largest customer win (a global food and beverage company) is not yet contributing to financial statements. Sales and marketing investments will continue to increase to fuel future growth, which could limit margin expansion despite overall operating leverage. Q & A Highlights Warning! GuruFocus has detected 5 Warning Sign with NAVN. Is NAVN fairly valued? Test your thesis with our free DCF calculator. Q: Can you discuss the largest customer win in the quarter and whether it marks an inflection point for further penetration into mega-enterprise accounts? A: President Michael Sindicich said Navan has spent 11 years building global infrastructure and operations and is now ready to move further upmarket. The company has deliberately focused on customers that want to innovate while scaling lower enterprise, mid-market and commercial segments. He called the new mega-enterprise win a potential landmark, highly referenceable customer. CFO Aurelien Nolf added that Q3's 40% revenue growth came mostly from customers signed in fiscal 2026, and the new mega customer is not yet in financials, so its ramp is future upside along with the $4.4 billion of new signed GTV over the last 12 months. Q: What gives you confidence in the mid-thirties revenue growth outlook for fiscal 2028, and how does visibility work? A: Nolf cited a strong existing customer base that keeps extending and growing, a 98% gross revenue retention rate last year that continues to trend positively, and $4.4 billion in new signed GTV that is only partially reflected in results as customers ramp. He said the work needed to achieve next year's growth is"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- **Navan** (f:NAVN:1, https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm): \"Total Revenue was $273 million, an increase of 40% year-over-year\"; GAAP income from operations $2 million vs a loss of $(79) million; non-GAAP operati..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire release on Yahoo..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...th members among scan stocks (e.g. WOOF, LULU); singles MOD (first-hand: the parties' release with a quote; the Monday press-only thread resolved; the remaining gap to the offer), NAVN (verified f:NAVN:1, g:NAVN), NRIX (verified f:NRIX:1; why it rose is inference), ORA (verified f:ORA:1/f:ORA:2 share sale), MBX (reported s11; results due Wednesday), plus SNPS, AVAV, GME from their releases; unexplained FNF, ROP, SW, MDGL (after hours) a..."
+    }
+   ],
+   "pond": {
+    "wave": 0.014933290891349316,
+    "own": 2.720661335764984,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "MOD",
+      -0.11
+     ],
+     [
+      "CHWY",
+      0.1
+     ],
+     [
+      "ATEN",
+      -0.09
+     ],
+     [
+      "PLAB",
+      0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "PATH",
+      0.43,
+      -0.00019
+     ],
+     [
+      "KVYO",
+      0.43,
+      -0.0042
+     ],
+     [
+      "OTEX",
+      0.43,
+      -0.00022
+     ],
+     [
+      "WK",
+      0.42,
+      -0.0
+     ],
+     [
+      "PCTY",
+      0.42,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DNTH",
+   "company": "Dianthus Therapeutics, Inc. /DE/",
+   "move": 0.17462084965449987,
+   "z": 4.783138805268931,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5594545553073829,
+   "parts": {
+    "surprise": 0.384,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-09T12:00Z",
+    "3 stories name it",
+    "chance of a sale of new shares 10.0% against 0.9% usually",
+    "cash covers about 1.1 quarters of losses"
+   ],
+   "attention": 0.10099340564070299,
+   "bars": 13,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-09T12:00:22Z",
+     "title": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm",
+     "key": [
+      "EX-99.1 2 dnth-ex99_1.htm EX-99.1 Exhibit 99.1 DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION Claseprubart 300mg and 600mg S.C.",
+      "Following an initial loading dose, claseprubart was administered every two weeks (Q2W) via subcutaneous (S.C.) injection at a dose of 300mg/2mL or 600mg/4mL.",
+      "Rescue with IVIg was permitted only for clinical deterioration, defined as a \u22652-point reduction in MRC-10 sum score or a >30% reduction in grip strength."
+     ],
+     "text": "EX-99.1 2 dnth-ex99_1.htm EX-99.1 Exhibit 99.1 DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION Claseprubart 300mg and 600mg S.C. Q2W doses both achieved statistically significant and clinically meaningful improvements in grip strength and prevention of clinical deterioration; statistically significant improvements were also seen in MRC-10, MRC-14, MMN-RODS, and aINCAT at Week 17 Claseprubart 300mg Q2W improved mean grip strength on the most affected hand by 20.7 kPa over placebo (P-value <0.0001), with ~67% of participants improving by a clinically meaningful 8 kPa or more; claseprubart 600mg Q2W improved mean grip strength on the most affected hand by 27.1 kPa over placebo (P-value <0.0001), with 75% of participants improving by 8 kPa or more The 300mg and 600mg doses of claseprubart were comparable across key efficacy endpoints, supporting its target product profile of a single, convenient, 300mg/2mL, self-administered, subcutaneous autoinjector dosed once every two weeks in MMN Only 1 out of 31 participants treated with claseprubart (0 of 15 in the 300mg Q2W arm, 1 of 16 in the 600mg Q2W arm) had a clinical deterioration, while 9 of 15 placebo participants had a clinical deterioration Claseprubart had a favorable safety profile consistent with prior clinical results in generalized Myasthenia Gravis (gMG) and Chronic Inflammatory Demyelinating Polyneuropathy (CIDP), with no serious adverse events or discontinuations and fewer infections than the placebo arm, supporting its target product profile of no Boxed Warning or REMS MoMeNtum results are the third positive neuromuscular readout for claseprubart in 15 months, supporting best-in-disease franchise potential in gMG, CIDP and MMN to address >150,000 U.S. patients Phase 3 MMN trial evaluating claseprubart 300mg/2mL S.C. Q2W vs. IVIg planned to initiate in 2027 Investor conference call and webcast to be held today, December 9, 2026 at 8:00 a.m. ET WALTHAM, Mass. and NEW YORK, December 9, 2026 \u2013 Dianthus Therapeutics, Inc. (Nasdaq: DNTH), a clinical-stage biotechnology company dedicated to developing next-generation therapeutics for severe autoimmune diseases, today announced positive top-line data from the Phase 2 MoMeNtum trial evaluating claseprubart in adults with Multifocal Motor Neuropathy (MMN), with statistically significant and clinically meaningful improvements across key efficacy endpoints, including grip strength, prevention of clinical deterioration, MRC-10, MRC-14, MMN-RODS, and aINCAT. Claseprubart had a favorable safety profile consistent with prior clinical results, with no serious adverse events or discontinuations and fewer infections than the placebo arm, supporting its product profile targeting no Boxed Warning or REMS. \u201cToday\u2019s transformative results reflect continued excellence in execution by the Dianthus team, which has successfully delivered three positive, high-quality readouts for claseprubart in three neuromuscular diseases over the past 15 months. The results from the MoMeNtum study, combined with evidence from the CIDP and gMG studies, reinforce our conviction that being a highly potent upstream classical pathway inhibitor could result in improved outcomes with the potential to be a best-in-disease therapy across gMG, CIDP and MMN,\u201d said Marino Garcia, CEO of Dianthus Therapeutics. \u201cIf achieved, our differentiated target product profile of rapid, continuous and effective symptom control with no Boxed Warning or REMS and convenient, infrequent, subcutaneous self-administration via autoinjector could position claseprubart to change the future MMN treatment landscape as a potential first-line standard of care biologic.\u201d About the Phase 2 MoMeNtum Trial The Phase 2 MoMeNtum trial is a randomized, placebo-controlled trial in 46 participants with MMN, exceeding its original enrollment target of 36 participants. Following an initial loading dose, claseprubart was administered every two weeks (Q2W) via subcutaneous (S.C.) injection at a dose of 300mg/2mL or 600mg/4mL. The randomized treatment duration was 17 weeks, followed by a 52-week open-label extension. The primary endpoint of the study was safety. Secondary efficacy endpoints included grip strength, muscle strength and motor function measurements, and number of clinical deteriorations. Rescue with IVIg was permitted only for clinical deterioration, defined as a \u22652-point reduction in MRC-10 sum score or a >30% reduction in grip strength. Summary Efficacy Results from the Phase 2 MoMeNtum Trial The 300mg and 600mg Q2W doses of claseprubart were comparable across key efficacy endpoints. Both claseprubart doses demonstrated rapid, sustained, statistically significant and clinically meaningful improvements over placebo as measured by grip strength, including at Week 3 and Week 17. Statistically significant improvements in MRC-10, MRC-14, MMN-RODS, aINCAT and 9-HPT were also observed for the 300mg claseprubart dose. \u2022 Grip strength (most affected hand, 3-day moving average): At Week 17, claseprubart 300mg and 600mg Q2W demonstrated mean placebo-adjusted differences of 20.7 kPa and 27.1 kPa vs. placebo (both P<0.0001)*. Statistically significant improvements in grip strength were observed as early as Week 3 for both claseprubart treatment arms. At Week 17, 10 of 15 participants (66.7%) on claseprubart 300mg Q2W and 12 of 16 participants (75.0%) on claseprubart 600mg Q2W improved by 8 kPa or more, compared to 0 of 15 on placebo. 45% of all claseprubart-treated participants improved by 16 kPa or more. \u2022 Prevention of clinical deterioration: 0 of 15 participants (0%) on claseprubart 300mg Q2W, 1 of 16 participants (6%) on claseprubart 600mg Q2W, and 9 of 15 participants (60%) on placebo experienced clinical deterioration. 2 Additional Secondary Efficacy Measures Claseprubart 300mg Q2W N=15 C"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T13:16:19Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The trial met its key endpoints, with both the 300mg and 600mg subcutaneous doses, administered every two weeks, demonstrating statistically significant and clinically meaningful improvements in grip strength and prevention of clinical deterioration at Week 17.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Dianthus said the results mark the third positive neuromuscular disease readout for claseprubart in 15 months, following earlier results in generalized myasthenia gravis and chronic inflammatory demyelinating polyneuropathy.",
+      "Claseprubart remains investigational and has not been approved for any indication."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Dianthus Therapeutics stock jumps 21% on positive MMN trial data Louis Juricic Wed, December 9, 2026 at 5:16 AM PST 2 min read DNTH +17.04% Investing.com -- Dianthus Therapeutics (NASDAQ: DNTH) stock rose 21% Wednesday after the company reported positive topline results from its Phase 2 MoMeNtum trial evaluating claseprubart in adults with multifocal motor neuropathy (MMN). Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The trial met its key endpoints, with both the 300mg and 600mg subcutaneous doses, administered every two weeks, demonstrating statistically significant and clinically meaningful improvements in grip strength and prevention of clinical deterioration at Week 17. The 300mg dose improved mean grip strength in the most affected hand by 20.7 kPa versus placebo, while the 600mg dose delivered a 27.1 kPa improvement. Clinical deterioration was observed in none of the 15 participants receiving the 300mg dose and one of 16 receiving the 600mg dose, compared with nine of 15 participants in the placebo group. Statistically significant improvements were also reported across secondary endpoints, including MRC-10, MRC-14, MMN-RODS, and aINCAT. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Claseprubart also demonstrated a favorable safety profile, with no serious adverse events or treatment discontinuations and fewer infections than in the placebo group. Dianthus said the results mark the third positive neuromuscular disease readout for claseprubart in 15 months, following earlier results in generalized myasthenia gravis and chronic inflammatory demyelinating polyneuropathy. The company plans to initiate a Phase 3 trial in MMN in 2027, comparing claseprubart 300mg with intravenous immunoglobulin (IVIG). Claseprubart remains investigational and has not been approved for any indication. Original Article Dianthus Therapeutics stock jumps 21% on positive MMN trial data Barclays backs 3 European construction names as it starts sector coverage U.S. futures edge down with Nvidia filing, Fed decision in focus Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-announces-positive-data-120000767.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:00:00Z",
+     "key": [
+      "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration Dianthus Therapeutics, Inc.",
+      "Wed, December 9, 2026 at 4:00 AM PST 11 min read DNTH +17.04% Dianthus Therapeutics, Inc."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration Dianthus Therapeutics, Inc. Wed, December 9, 2026 at 4:00 AM PST 11 min read DNTH +17.04% Dianthus Therapeutics, Inc. Claseprubart 300mg and 600mg S.C. Q2W doses both achieved statistically significant and clinically meaningful improvements in grip strength and prevention of clinical deterioration; statistically significant improvements were also seen in MRC-10, MRC-14, MMN-RODS, and aINCAT at Week 17 Claseprubart 300mg Q2W improved mean grip strength on the most affected hand by 20.7 kPa over placebo (P-value <0.0001), with ~67% of participants improving by a clinically meaningful 8 kPa or more; claseprubart 600mg Q2W improved mean grip strength on the most affected hand by 27.1 kPa over placebo (P-value <0.0001), with 75% of participants improving by 8 kPa or more The 300mg and 600mg doses of claseprubart were comparable across key efficacy endpoints, supporting its target product profile of a single, convenient, 300mg/2mL, self-administered, subcutaneous autoinjector dosed once every two weeks in MMN Only 1 out of 31 participants treated with claseprubart (0 of 15 in the 300mg Q2W arm, 1 of 16 in the 600mg Q2W arm) had a clinical deterioration, while 9 of 15 placebo participants had a clinical deterioration Claseprubart had a favorable safety profile consistent with prior clinical results in generalized Myasthenia Gravis (gMG) and Chronic Inflammatory Demyelinating Polyneuropathy (CIDP), with no serious adverse events or discontinuations and fewer infections than the placebo arm, supporting its target product profile of no Boxed Warning or REMS MoMeNtum results are the third positive neuromuscular readout for claseprubart in 15 months, supporting best-in-disease franchise potential in gMG, CIDP and MMN to address >150,000 U.S. patients Phase 3 MMN trial evaluating claseprubart 300mg/2mL S.C. Q2W vs. IVIg planned to initiate in 2027 Investor conference call and webcast to be held today, December 9, 2026 at 8:00 a.m. ET WALTHAM, Mass. and NEW YORK, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Dianthus Therapeutics, Inc. (Nasdaq: DNTH), a clinical-stage biotechnology company dedicated to developing next-generation therapeutics for severe autoimmune diseases, today announced positive top-line data from the Phase 2 MoMeNtum trial evaluating claseprubart in adults with Multifocal Motor Neuropathy (MMN), with statistically significant and clinically meaningful improvements across key efficacy endpoints, including grip strength, prevention of clinical deterioration, MRC-10, MRC-14, MMN-RODS, and aINCAT. Claseprubart had a favorable safety profile consistent with prior clinical results, with no serious adverse events or discontinuations and fewer infections than the placebo arm, supporting its product profile targeting no Boxed Warning or REMS. \"Today's transformative results reflect continued excellence in execution by the Dianthus team, which has successfully delivered three positive, high-quality readouts for claseprubart in three neuromuscular diseases over the past 15 months. The results from the MoMeNtum study, combined with evidenc"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "...nt visit done | | Mid-Dec | RZLT | upLIFT | Phase 3, open-label \u2014 mostly telegraphed | | **December** | **KOD** | **KSI-101, PEAK Pivotal Analysis 1** | **Phase 3** | | December | DNTH | claseprubart in MMN | Phase 2 | | December | EPRX | RESOLVE in EoE | Phase 2b interim | ## Q4 2026 / by year-end \u2014 no exact day **Pivotal / Phase 3:** | ticker | trial | disease | |---|---|---| | **RGNX** | **ATMOSPHERE / ASCENT** | **wet AMD \u2014 same dis..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.783138805268931,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.49,
+      0.00342
+     ],
+     [
+      "RCUS",
+      0.46,
+      0.01311
+     ],
+     [
+      "XENE",
+      0.46,
+      -0.01984
+     ],
+     [
+      "CLDX",
+      0.45,
+      -0.0
+     ],
+     [
+      "ORKA",
+      0.44,
+      -0.02699
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PLAB",
+   "company": "PHOTRONICS INC",
+   "move": -0.15742684416706898,
+   "z": -3.1940601313235066,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5223880704472453,
+   "parts": {
+    "surprise": 0.32,
+    "unexplained": 0.962,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "48 stocks moved closely with it over the year"
+   ],
+   "attention": 0.07415576773033435,
+   "bars": 17,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T12:01:02Z",
+     "title": "Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm",
+     "key": [
+      "EX-99.1 2 ef20087395_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn.",
+      "December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026.",
+      "First Quarter Fiscal 2027 Guidance For the first quarter of fiscal 2027, Photronics expects: \u2022 Revenue to be between $203 million and $223 million, \u2022 Operating margin to be between 14% and 18%, and \u2022 Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share.",
+      "Estimated Non-GAAP diluted earnings per share attributable to Photronics, Inc. shareholders is a Non-GAAP financial measure.",
+      "The call will be broadcast live and on-demand on the Events and Presentations link on the Photronics website.",
+      "About Photronics Photronics is a leading worldwide manufacturer of integrated circuit (IC) and flat panel display (FPD) photomasks, which are high precision photographic quartz or glass plates that contain microscopic images of electronic circuits."
+     ],
+     "text": "EX-99.1 2 ef20087395_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn. December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026. Commenting on the fourth quarter performance, Chairman and CEO George Macricostas said, \u201cHigh end IC achieved record levels driving Q4 revenue above the mid-point of our guidance range. Looking ahead, electronics for emerging markets continue to be disrupted by tight memory conditions weighing on near term visibility. As 2027 progresses, we expect the U.S. to increase as a percentage of total revenue following initial shipments out of the Allen expansion and the positioning of our Boise facility.\u201d Full Year Fiscal 2026 Results \u2022 Revenue was $871.4 million, an increase of 2.6% year-over-year. \u2022 Operating margin was 21.6%, compared with 24.5% in 2025. \u2022 GAAP net income attributable to Photronics, Inc. shareholders was $122.7 million, or $2.09 per diluted share, compared with $136.4 million, or $2.28 per diluted share in 2025. \u2022 Non-GAAP net income attributable to Photronics, Inc. shareholders was $122.5 million, or $2.09 per diluted share, compared with $120.6 million, or $2.01 per diluted share in 2025. \u2022 IC revenue was $625.7 million, up 1.7% year-over-year. \u2022 FPD revenue was $245.7 million, up 4.9% year-over-year. \u2022 Cash generated from operating activities was $302.2 million, and cash invested in organic growth through capital expenditures was $257.6 million. Fourth Quarter Fiscal 2026 Results \u2022 Revenue was $220.3 million, an increase of 2.1% year-over-year and 2.0% sequentially. \u2022 Operating margin was 20.6%, compared with 24.1% in the fourth quarter of 2025 and 21.1% in the third quarter of 2026. \u2022 GAAP Net income attributable to Photronics, Inc. shareholders was $19.4 million, or $0.33 per diluted share, compared with $61.8 million, or $1.07 per diluted share, in the fourth quarter of 2025 and $28.9 million, or $0.49 per diluted share, in the third quarter of 2026. \u2022 Non-GAAP Net income attributable to Photronics, Inc. shareholders was $32.5 million, or $0.55 per diluted share, compared with $34.6 million, or $0.60 per diluted share in the fourth quarter of 2025 and $29.4 million, or $0.50 per diluted share, in the third quarter of 2026. \u2022 IC revenue was $158.2 million, an increase of 0.5% year-over-year and 2.3% sequentially. \u2022 FPD revenue was $62.1 million, an increase of 6.5% year-over-year and 1.1% sequentially. \u2022 Cash, cash equivalents and short-term investments at the end of the quarter were $639.9 million, of which $528.8 million was associated with our Joint Ventures, of which we own 50.01%. \u2022 Cash generated from operating activities was $81.6 million, and cash invested in organic growth through capital expenditures was $127.2 million. First Quarter Fiscal 2027 Guidance For the first quarter of fiscal 2027, Photronics expects: \u2022 Revenue to be between $203 million and $223 million, \u2022 Operating margin to be between 14% and 18%, and \u2022 Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share. Estimated Non-GAAP diluted earnings per share attributable to Photronics, Inc. shareholders is a Non-GAAP financial measure. Please refer to \u201cNon-GAAP Financial Measures\u201d below for details regarding this measure, as well as the tables providing a reconciliation of historical non-GAAP financial measures to the most comparable U.S. GAAP measures. Earnings Conference Call and Webcast An earnings conference call and webcast to discuss these results is scheduled for 8:30 a.m. Eastern time on December 9, 2026. The call will be broadcast live and on-demand on the Events and Presentations link on the Photronics website. Analysts and investors who wish to participate in the Q&A portion of the call should click Conference Registration. It is suggested that participants register fifteen minutes prior to the call's scheduled start time. About Photronics Photronics is a leading worldwide manufacturer of integrated circuit (IC) and flat panel display (FPD) photomasks, which are high precision photographic quartz or glass plates that contain microscopic images of electronic circuits. Photomasks are a key element in the manufacture of ICs and FPDs and are used as masters to transfer circuit patterns onto semiconductor wafers and FPD substrates. Founded in 1969, Photronics has been a trusted photomask supplier for over 57 years. The company operates 11 strategically located manufacturing facilities in Asia, Europe, and North America. Additional information on the company can be accessed at www.photronics.com. Forward-Looking Statements Certain statements in this press release constitute \u201cforward-looking statements\u201d regarding our industry, our strategic position, and our financial and operating results. These forward-looking statements are subject to a number of risks and uncertainties that could cause actual results, performance or achievements to differ materially. Please refer to Item 1A \u201cRisk Factors\u201d in our Annual Report on Form 10-K for the fiscal year ended October 31, 2025 and other subsequent filings with the Securities and Exchange Commission. These documents contain and identify important factors that could cause our actual results to differ materially from those contained in these forward-looking statements. Although we believe that the expectations reflected in the forward-looking statements are reasonable, we cannot guarantee future results, levels of activity, performance, or achievements. We are under no duty to update any of the forward-looking statements after the date of this release to conform these statements to actual results. Non-GAAP Financial Measures Non-GAAP Net Income attributable to Photronics, Inc. shareholders and non-GAAP diluted earnings per share at"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/photronics-fiscal-q4-earnings-snapshot-121657022.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:16:57Z",
+     "key": [
+      "On a per-share basis, the Brookfield, Connecticut-based company said it had net income of 33 cents.",
+      "The electronics imaging company posted revenue of $220.3 million in the period.",
+      "For the year, the company reported profit of $122.7 million, or $2.09 per share.",
+      "For the current quarter ending in January, Photronics expects its per-share earnings to range from 26 cents to 39 cents.",
+      "The company said it expects revenue in the range of $203 million to $223 million for the fiscal first quarter. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research.",
+      "Access a Zacks stock report on PLAB at https://www.zacks.com/ap/PLAB Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Photronics: Fiscal Q4 Earnings Snapshot Associated Press Wed, December 9, 2026 at 4:16 AM PST 1 min read PLAB -17.35% BROOKFIELD, Conn. (AP) \u2014 BROOKFIELD, Conn. (AP) \u2014 Photronics Inc. (PLAB) on Wednesday reported net income of $19.4 million in its fiscal fourth quarter. On a per-share basis, the Brookfield, Connecticut-based company said it had net income of 33 cents. Earnings, adjusted for non-recurring costs, were 55 cents per share. The electronics imaging company posted revenue of $220.3 million in the period. For the year, the company reported profit of $122.7 million, or $2.09 per share. Revenue was reported as $871.4 million. For the current quarter ending in January, Photronics expects its per-share earnings to range from 26 cents to 39 cents. The company said it expects revenue in the range of $203 million to $223 million for the fiscal first quarter. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research. Access a Zacks stock report on PLAB at https://www.zacks.com/ap/PLAB Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/photronics-plab-q4-earnings-revenues-121002065.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:10:02Z",
+     "key": [
+      "A quarter ago, it was expected that this electronics imaging company would post earnings of $0.4 per share when it actually produced earnings of $0.5, delivering a surprise of +25%.",
+      "Photronics, which belongs to the Zacks Semiconductor Equipment - Photomasks industry, posted revenues of $220.33 million for the quarter ended October 2026, surpassing the Zacks Consensus Estimate by 1.12%.",
+      "Photronics shares have lost about 20.9% since the beginning of the year versus the S&P 500's gain of 6%.",
+      "While Photronics has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock?",
+      "Not only does this include current consensus earnings expectations for the coming quarter(s), but also how these expectations have changed lately.",
+      "The current consensus EPS estimate is $0.51 on $231.07 million in revenues for the coming quarter and $2.14 on $911.43 million in revenues for the current fiscal year."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Photronics (PLAB) Q4 Earnings and Revenues Top Estimates Zacks Equity Research Wed, December 9, 2026 at 4:10 AM PST PLAB -17.35% PAYX 0.00% Photronics (PLAB) came out with quarterly earnings of $0.55 per share, beating the Zacks Consensus Estimate of $0.47 per share. This compares to earnings of $0.6 per share a year ago. These figures are adjusted for non-recurring items. This quarterly report represents an earnings surprise of +17.02%. A quarter ago, it was expected that this electronics imaging company would post earnings of $0.4 per share when it actually produced earnings of $0.5, delivering a surprise of +25%. Over the last four quarters, the company has surpassed consensus EPS estimates three times. Photronics, which belongs to the Zacks Semiconductor Equipment - Photomasks industry, posted revenues of $220.33 million for the quarter ended October 2026, surpassing the Zacks Consensus Estimate by 1.12%. This compares to year-ago revenues of $215.77 million. The company has topped consensus revenue estimates three times over the last four quarters. The sustainability of the stock's immediate price movement based on the recently-released numbers and future earnings expectations will mostly depend on management's commentary on the earnings call. Photronics shares have lost about 20.9% since the beginning of the year versus the S&P 500's gain of 6%. What's Next for Photronics? While Photronics has underperformed the market so far this year, the question that comes to investors' minds is: what's next for the stock? There are no easy answers to this key question, but one reliable measure that can help investors address this is the company's earnings outlook. Not only does this include current consensus earnings expectations for the coming quarter(s), but also how these expectations have changed lately. Empirical research shows a strong correlation between near-term stock movements and trends in earnings estimate revisions. Investors can track such revisions by themselves or rely on a tried-and-tested rating tool like the Zacks Rank, which has an impressive track record of harnessing the power of earnings estimate revisions. Ahead of this earnings release, the estimate revisions trend for Photronics was mixed. While the magnitude and direction of estimate revisions could change following the company's just-released earnings report, the current status translates into a Zacks Rank #3 (Hold) for the stock. So, the shares are expected to perform in line with the market in the near future. You can see the complete list of today's Zacks #1 Rank (Strong Buy) stocks here. It will be interesting to see how estimates for the coming quarters and the current fiscal year change in the days ahead. The current consensus EPS estimate is $0.51 on $231.07 million in revenues for the coming quarter and $2.14 on $911.43 million in revenues for the current fiscal year. Investors should be mindful of the fact that the outlook for the industry can have a material impact on the performance of the stock as well. In terms of the Zacks Industry Rank, Semiconductor Equipment - Photomasks is currently in the bottom 13% of the 250 plus Zacks industries. Our research shows that the top 50% of the Zacks-ranked industries outperform the bottom 50% by a factor of more than 2 to 1. One other stock from the broader Zacks Computer and Technology sector, Paychex (PAYX), is yet to"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-30",
+     "kind": "summary",
+     "text": "...nst-analyst readouts (send_later, human_request):** `trig_01KqTfqo9a7BV2DbiGyYn4K1` Dec 4 21:47Z (reports Nov 30\u2013Dec 3), `trig_017xyVhRi6R3VesPZshHrHwM` Dec 11 21:47Z (LULU, AVGO, PLAB, ADBE, PL), `trig_01XPfpqjAH9qnMberV6vTmEM` Dec 18 21:47Z (JBL, MU + full record). Procedure: `brain ingest T --skip filings news prices` per ticker, `promises build` with NO tickers, `against score`, judge per line; release revenue by hand if accounts no..."
+    },
+    {
+     "at": "2026-12-06",
+     "kind": "summary",
+     "text": "- Against-analyst readouts: Dec 11 21:47Z (`trig_017xyVhRi6R3VesPZshHrHwM`: LULU, AVGO, PLAB, ADBE, PL), Dec 18 21:47Z (`trig_01XPfpqjAH9qnMberV6vTmEM`: JBL, MU). Procedure: `brain ingest T --skip filings news prices` per ticker, `promises build` with NO tickers, `against score`, judge per line via `against.judge(promises.load(), against.read_cal..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.1940601313235066,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MKSI",
+      0.58,
+      -0.01087
+     ],
+     [
+      "AMKR",
+      0.58,
+      -0.00824
+     ],
+     [
+      "FORM",
+      0.57,
+      -0.00888
+     ],
+     [
+      "BHE",
+      0.56,
+      0.0
+     ],
+     [
+      "AEIS",
+      0.56,
+      -0.01633
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MOD",
+   "company": "MODEXUS SOLUTIONS, INC.",
+   "move": 0.2385491094987351,
+   "z": 4.878075774873825,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4769687255685824,
+   "parts": {
+    "surprise": 0.617,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.778,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "17 stocks moved closely with it over the year"
+   ],
+   "attention": 0.050788670574951435,
+   "bars": 14,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T12:38:00Z",
+     "key": [
+      "In Google Search Add us as a preferred source This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. \u00a9 dennism2 / Flickr Samsung Electronics signed a definitive agreement on December 8, 2026, to buy Modexus Solutions (NYSE:MOD | MOD Price Prediction) for $267.35 per share in cash.",
+      "That puts the equity value at about $14.5 billion, and the price is about 87% above the $142.59 close on Friday, December 4.",
+      "Modexus is the Racine, Wisconsin, cooling maker formerly called Modine, and it announced the deal at 5:56 p.m.",
+      "After hours, the stock traded at $252.30, up 23.33%.",
+      "The stock rose 32.59% on Monday, December 7, and 8.20% on Tuesday to close at $204.57.",
+      "Against the $106.10 close on November 12, the offer is about 152% higher."
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% S&P 5007,238.80\u22120.10% Dow Jones50,581.90\u22120.18% Nasdaq 10026,563.40\u22120.37% Russell 20002,715.75\u22120.02% Investing Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium By Omor Ibne Ehsan Published December 9, 2026, 7:38am ET \u00b7 4 min read \ud835\udd4f f Quick Read Samsung's $14.5 billion cash bid for Modexus (NYSE:MOD) leaves little upside, since the stock already surged and trades below the $267 offer. Vertiv (NYSE:VRT) sells into the same data center buildout, and its share price has no ceiling set by an offer price. CFIUS review poses the biggest hurdle, because a Korean buyer would own a key cooling supplier to American hyperscalers. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Read more here. In Google Search Add us as a preferred source This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. \u00a9 dennism2 / Flickr Samsung Electronics signed a definitive agreement on December 8, 2026, to buy Modexus Solutions (NYSE:MOD | MOD Price Prediction) for $267.35 per share in cash. That puts the equity value at about $14.5 billion, and the price is about 87% above the $142.59 close on Friday, December 4. That was the last close before a report of talks. Modexus is the Racine, Wisconsin, cooling maker formerly called Modine, and it announced the deal at 5:56 p.m. ET. After hours, the stock traded at $252.30, up 23.33%. That still left it $15.05 below the offer. For current owners, that gap matters more than the headline premium because shareholders had already collected most of the premium. The stock rose 32.59% on Monday, December 7, and 8.20% on Tuesday to close at $204.57. That leaves the offer only 30.7% above Tuesday\u2019s close. The December 4 close also makes the premium look smaller than the full move. An earlier report of talks lifted the stock 27.86% on November 13. Against the $106.10 close on November 12, the offer is about 152% higher. What Samsung Signed and What Still Has to Happen Both boards approved the deal unanimously. Samsung expects to pay with cash on hand, so the deal has no financing condition. Several conditions remain. Holders of at least two-thirds of outstanding shares must approve it. The Hart-Scott-Rodino antitrust waiting period has to expire, and CFIUS, the U.S. committee that reviews foreign purchases of American companies, has to clear the deal. Closing is expected in mid-calendar 2027. After the deal closes, Modexus will run as a standalone Samsung subsidiary under its current management. As of about 8 p.m. ET, no 8-K had been filed, so the merger agreement and any termination fees are not public. Samsung President and CEO TM Roh said: \u201cHVAC is an important strategic priority for Samsung.\u201d Modexus CEO Neil D. Brinker said the deal \u201cdelivers substantial and certain value to our shareholders.\u201d What $14.5 Billion Actually Buys This is reportedly Samsung Electronics\u2019 largest acquisition, ahead of its $8 billion Harman purchase in 2017. Samsung gets air and liquid cooling technology, North American hyperscaler customers, 29 manufacturing sites in 10 countries and more than 9,000 employees. Sales are growing fast. In the quarter ended September 30, net sales rose 35% "
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/samsung-buy-modexus-solutions-14-082927034.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T08:29:27Z",
+     "key": [
+      "Samsung is set to \"acquire 100 percent in Modexus, a leading data center cooling systems company, for USD 14.5 billion\", the chipmaker said in a statement.",
+      "The decision is expected to \"expand Samsung's global presence in AI data center cooling and heating, ventilation, and air conditioning solutions by leveraging Modexus's broad air and liquid cooling portfolio, including its chiller technology\".",
+      "In its own statement, Modexus said Samsung had agreed to pay $267.35 per share in cash, representing an equity value of around $14.5 billion."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,241.75 -19.75 -0.27% Dow Futures 50,596.00 -183.00 -0.36% Nasdaq Futures 26,569.25 -143.75 -0.54% Russell 2000 Futures 2,716.20 -3.10 -0.11% 10-Yr Bond 4.9750 -0.0290 -0.58% VIX 22.01 +0.18 +0.82% Gold 3,804.20 +7.10 +0.19% Bitcoin USD 49,681.83 +2,065.15 +4.34% Crude Oil Jan 27 82.55 +0.26 +0.32% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push AFP Wed, December 9, 2026 at 12:29 AM PST 2 min read 005930.KS -2.46% MOD +23.71% SKHY +0.63% People walk past an electronic screen showing the Samsung logo in a subway station on October 29, 2026. (Philip FONG) South Korean chip giant Samsung Electronics said on Wednesday it would buy US cooling systems maker Modexus Solutions for about $14.5 billion, reportedly the largest overseas acquisition by a South Korean company. Samsung and its domestic rival SK hynix are major global suppliers of advanced memory chips used in AI computing. AI data centres are known to require advanced cooling systems to dissipate the vast amounts of heat generated by high-performance chips, prevent equipment failures and curb energy consumption. Samsung is set to \"acquire 100 percent in Modexus, a leading data center cooling systems company, for USD 14.5 billion\", the chipmaker said in a statement. The decision is expected to \"expand Samsung's global presence in AI data center cooling and heating, ventilation, and air conditioning solutions by leveraging Modexus's broad air and liquid cooling portfolio, including its chiller technology\". Samsung said it aims to complete the acquisition by mid-2027. In its own statement, Modexus said Samsung had agreed to pay $267.35 per share in cash, representing an equity value of around $14.5 billion. That makes it the largest overseas takeover by a South Korean company, according to financial outlet Bloomberg News. The announcement came weeks after South Korea's central bank lifted the country's economic growth forecasts thanks to an AI-fuelled surge in exports to record highs. \"Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition,\" Modexus said. \"The agreement has been unanimously approved by the boards of directors of both companies,\" it added. South Korean chipmakers have seen profits and their share prices skyrocket this year as frenzied demand for AI infrastructure squeezes the global supply of memory chips. cdl/mjw Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...t two-thirds of outstanding shares, HSR, \"clearance by the Committee on Foreign Investment in the United States\"; \"The transaction is expected to close in mid-calendar year 2027.\" MOD history: 12-07 +34.7% (on the press report; Monday's thread \"Modexus and Samsung (press only)\"), 12-08 +7.0%, after hours +23.4%. Case file: market value $11.0bn at the close (n:MOD) \u2192 my arithmetic: after the jump about $13.6bn against $14.5bn, a gap of r..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire releas..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Outside 9-in-10: SITM \u221269.5% (split), BKV \u221230.0% (was \u22127.4% pre-open), BHF \u221220.1%, MOD +36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreement to acquire peripheral embolization coils fr..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.878075774873825,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NVT",
+      0.56,
+      -0.00979
+     ],
+     [
+      "AAON",
+      0.55,
+      0.03769
+     ],
+     [
+      "BHE",
+      0.52,
+      0.0
+     ],
+     [
+      "CAT",
+      0.52,
+      -0.00603
+     ],
+     [
+      "STRL",
+      0.51,
+      -0.00486
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "CHWY",
+   "score": 0.46398111103518963,
+   "attention": 0.0455788224378833,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it"
+   ]
+  },
+  {
+   "t": "NRIX",
+   "score": 0.43111700666746267,
+   "attention": 0.03465963148771744,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-08T21:03Z",
+    "1 story names it",
+    "chance of a sale of new shares 3.9% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "ORA",
+   "score": 0.3704259405285054,
+   "attention": 0.02090141306671735,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (S-3ASR) at 2026-12-08T21:26Z",
+    "filed share-sale filing (424B5) at 2026-12-08T22:08Z",
+    "3 stories name it"
+   ]
+  },
+  {
+   "t": "FNF",
+   "score": 0.36861805118601887,
+   "attention": 0.020588877916190886,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "32 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "SNPS",
+   "score": 0.346075634958064,
+   "attention": 0.017062747092396274,
+   "reasons": [
+    "moved against its wave (+1.9 usual days against a wave of -0.3)",
+    "in the last note's theme 'The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment'"
+   ]
+  },
+  {
+   "t": "ROP",
+   "score": 0.3279422227210105,
+   "attention": 0.014669724113424465,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "148 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "INSW",
+   "score": 0.3256504516623686,
+   "attention": 0.0143922187168898,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 6.3% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "SW",
+   "score": 0.3251913730150183,
+   "attention": 0.014337264233198452,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "78 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "HLF",
+   "score": 0.3022056005525437,
+   "attention": 0.011837990981003276,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "BLCO",
+   "score": 0.2942114916870991,
+   "attention": 0.011075066944037202,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "ATEN",
+   "score": 0.28685635192912134,
+   "attention": 0.010416629601008382,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "HELE",
+   "score": 0.2858785756991905,
+   "attention": 0.010332098347901266,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "LULU",
+   "score": 0.2844798699823699,
+   "attention": 0.010212367777532297,
+   "reasons": [
+    "in the last note's theme \"Sellers to the household report a weaker autumn: Petco cuts its year, Lululemon's Americas sales fall 19%\""
+   ]
+  },
+  {
+   "t": "MDGL",
+   "score": 0.27587391806544376,
+   "attention": 0.009505620421740066,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 3.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "PPIH",
+   "score": 0.2433083840236155,
+   "attention": 0.007246392774176712,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "but only 2 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "O",
+   "score": 0.22502032167258132,
+   "attention": 0.006222073909035256,
+   "reasons": [
+    "129 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "BKV",
+   "score": 0.19745430225577934,
+   "attention": 0.004945046896223407,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ACTG",
+   "score": 0.1898322743201452,
+   "attention": 0.0046407201044905005,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-09T12:36Z",
+    "1 story names it",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "DMC",
+   "score": 0.17389409720045373,
+   "attention": 0.004063527368799867,
+   "reasons": [
+    "moved against its wave (+1.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "HAS",
+   "score": 0.15282658128874665,
+   "attention": 0.0034092378907490894,
+   "reasons": [
+    "moved against its wave (+1.2 usual days against a wave of -0.4)"
+   ]
+  }
+ ]
+}

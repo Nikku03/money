@@ -1,0 +1,433 @@
+{
+ "asof": "2026-12-08",
+ "at": "2026-12-09T13:40:38Z",
+ "calls": [],
+ "case_sha": "2b7422b4a82e7320",
+ "check": "2026-12-09T1340Z",
+ "claims_noted": 2,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield -0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +5.2% since the close (its usual day: 2.9%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:oil": {
+   "text": "oil +0.2% since the close (its usual day: 3.7%)"
+  },
+  "e:CHWY": {
+   "text": "CHWY expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (+1.2 over 5, +0.2 over 63); 42% below its 52-week high; its usual report move 8.7%, last 9.3%; at its last eight reports it rose 12% of the time, mean -0.57 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 43% rose on the report session (all reports 51%), mean +1.07%; their kinds: surprise down 35, surp"
+  },
+  "e:PLAB": {
+   "text": "PLAB expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (-1.1 over 5, -0.3 over 63); 54% below its 52-week high; its usual report move 4.6%, last 1.5%; at its last eight reports it rose 62% of the time, mean +0.34 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean -0.12%; their kinds: surprise up 38, surpri"
+  },
+  "e:PPIH": {
+   "text": "PPIH expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (-0.8 over 5, -0.4 over 63); 25% below its 52-week high; its usual report move 15.2%, last 5.1%; at its last eight reports it rose 62% of the time, mean +0.26 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 47% rose on the report session (all reports 51%), mean -0.04%; their kinds: surprise down 34, no "
+  },
+  "f:ACTG:1": {
+   "text": "ACTG 8-K 8.01 at 2026-12-09T12:36Z: Acacia Research Corporation Announces $10 Million Stock Repurchase Program -- Acacia Research Corporation Announces $10 Million Stock Repurchase Program NEW YORK \u2013 Dec 9, 2026 \u2013 Acacia Research Corporation (Nasdaq: ACTG) (\u201cAcacia\u201d), which acquires and operates businesses across the industrial, energy and technology sectors, today announced that its Board of Directors approved a stock repurchase program authorizing Acacia to repurchase from time to time up to a",
+   "url": "https://www.sec.gov/Archives/edgar/data/934549/000093454926000053/acaciapressrelease-stockre.htm"
+  },
+  "f:CHWY:1": {
+   "text": "CHWY results report (8-K 2.02) at 2026-12-09T12:05Z: Chewy Announces Third Quarter 2026 Financial Results -- Chewy Announces Third Quarter 2026 Financial Results PLANTATION, Fla., December 9, 2026 (BUSINESS WIRE) \u2014 Chewy, Inc. (NYSE: CHWY) (\u201cChewy\u201d), a trusted destination for pet parents and partners everywhere, has released its financial results for the third quarter of fiscal year 2026 ended November 1, 2026. Fiscal Q3 2026 Highlights: \u2022Net sales of $3.38 billion increased 8.3 percent year ove",
+   "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm"
+  },
+  "f:DNTH:1": {
+   "text": "DNTH 8-K 7.01, 8.01 at 2026-12-09T12:00Z: DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION -- Exhibit 99.1 DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  "f:MBX:1": {
+   "text": "MBX 8-K 7.01, 8.01 at 2026-12-09T12:03Z: MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing -- EXHIBIT 99.1 MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_1.htm"
+  },
+  "f:ORA:1": {
+   "text": "ORA share-sale filing (S-3ASR) at 2026-12-08T21:26Z: ORMAT TECHNOLOGIES, INC. -- S-3 S-3ASR EX-FILING FEES 0001296445 ORMAT TECHNOLOGIES, INC. N/A N/A 0001296445 2026-12-08 2026-12-08 0001296445 1 2026-12-08 2026-12-08 0001296445 2 2026-12-08 2026-12-08 0001296445 3 2026-12-08 2026-12-08 0001296445 4 2026-12-08 2026-12-08 0001296445 5 2026-12-08 2026-12-08 0001296445 6 2026-12-08 2026-12-08 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 ORMAT TECHNOLOGIES, INC. Table 1:",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127681/ea031463701ex-fee.htm"
+  },
+  "f:ORA:2": {
+   "text": "ORA share-sale filing (424B5) at 2026-12-08T22:08Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration Statement No.: 333-300482 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not a solicitation of an offer to buy these securities in any jurisdiction where th",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm"
+  },
+  "f:PLAB:1": {
+   "text": "PLAB results report (8-K 2.02) at 2026-12-09T12:01Z: Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results -- Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn. December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026. Commenting on the fourth quarter pe",
+   "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm"
+  },
+  "f:PPIH:1": {
+   "text": "PPIH results report (8-K 2.02) at 2026-12-09T13:24Z: Perma-Pipe International Holdings, Inc. Announces Third Quarter 2026 Financial Results -- Exhibit 99.1 Perma-Pipe International Holdings, Inc. Announces Third Quarter 2026 Financial Results \u25cf Net Sales Increased 17% Year-over-Year to $71.3 Million \u25cf Backlog of $141.7 Million at October 31, 2026; India Joint Venture Secures First Award of Approximately $21 Million Subsequent to Quarter End \u25cf Net Income Attributable to Common Stock Increased 19%",
+   "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm"
+  },
+  "f:WOOF:1": {
+   "text": "WOOF results report (8-K 2.02) at 2026-12-08T21:10Z: Petco Reports Third Quarter 2026 Results -- Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today re",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm"
+  },
+  "g:PLAB": {
+   "text": "PLAB promised: for the quarter it has just reported it had promised revenue of $207.0 million to $227.0 million (on 2026-08-26); its record over its last 8 quarterly promises: kept 88%, beat 38%; its habit (+2.1% against the midpoint over its last 4 deliveries on file) put the delivery near $221.6 million. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessi"
+  },
+  "h:ATEN": {
+   "text": "ATEN against the market, last sessions: 12-02 +0.4%, 12-03 -0.3%, 12-04 +3.9%, 12-07 +4.9%, 12-08 +8.9%; flagged before: 12-08 17:34Z +10.3%"
+  },
+  "h:DNTH": {
+   "text": "DNTH against the market, last sessions: 12-02 -9.8%, 12-03 -2.1%, 12-04 -0.1%, 12-07 -1.2%, 12-08 -5.1%"
+  },
+  "h:MBX": {
+   "text": "MBX against the market, last sessions: 12-02 +5.3%, 12-03 -5.7%, 12-04 +1.6%, 12-07 -3.4%, 12-08 -16.5%; flagged before: 12-09 04:24Z +21.2%"
+  },
+  "h:MOD": {
+   "text": "MOD against the market, last sessions: 12-02 -1.7%, 12-03 +3.2%, 12-04 -0.3%, 12-07 +34.7%, 12-08 +7.0%; flagged before: 12-09 04:24Z +23.4%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.2%, Nasdaq 100 (QQQ) -0.4%, Russell 2000 (IWM) -0.1%, S&P 500 futures -0.3%, VIX +1.9% (before the open)"
+  },
+  "m:ATEN": {
+   "text": "ATEN (A10 Networks, Inc.; Computer Communications Equipment) -8.8% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:CHWY": {
+   "text": "CHWY (Chewy, Inc.; Retail-Catalog & Mail-Order Houses) +16.2% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:DNTH": {
+   "text": "DNTH (Dianthus Therapeutics, Inc. /DE/; Pharmaceutical Preparations) +17.5% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:MBX": {
+   "text": "MBX (MBX Biosciences, Inc.; Pharmaceutical Preparations) +36.8% since the close (before the open), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +23.9% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:ORA": {
+   "text": "ORA (ORMAT TECHNOLOGIES, INC.; Electric Services) -6.5% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:PLAB": {
+   "text": "PLAB (PHOTRONICS INC; Semiconductors & Related Devices) -15.7% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:PPIH": {
+   "text": "PPIH (Perma-Pipe International Holdings, Inc.; Industrial & Commercial Fans & Blowers & Air Purifing Equip) +22.3% since the close (before the open), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "m:WOOF": {
+   "text": "WOOF (Petco Health & Wellness Company, Inc.; Retail-Retail Stores, NEC) -18.6% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "n:ATEN": {
+   "text": "ATEN accounts: market value $3.0 bn; cash and equivalents $75.8 m (2026-09-30; investments not counted); long-term debt $219.9 m (2026-09-30); revenue $327.0 m over the four quarters to 2026-09-30; net income $47.9 m over the four quarters to 2026-09-30"
+  },
+  "n:DNTH": {
+   "text": "DNTH accounts: market value $4.6 bn; cash and equivalents $55.7 m (2026-09-30; investments not counted); net income $-202.1 m over the four quarters to 2026-09-30; that cash alone covers about 1.1 quarters of such losses"
+  },
+  "n:MBX": {
+   "text": "MBX accounts: market value $2.4 bn; cash and equivalents $161.7 m (2026-09-30; investments not counted); net income $-145.1 m over the four quarters to 2026-09-30; that cash alone covers about 4.5 quarters of such losses"
+  },
+  "n:PPIH": {
+   "text": "PPIH accounts: market value $217.3 m; cash and equivalents $31.8 m (2026-07-31; investments not counted); long-term debt $30.0 m (2026-07-31); net income $15.6 m over the four quarters to 2026-07-31"
+  },
+  "p:ATEN~FTNT": {
+   "text": "ATEN and FTNT: market-adjusted daily returns correlated 0.44 over the last 250 sessions; FTNT -2.0% since the close"
+  },
+  "p:ATEN~NET": {
+   "text": "ATEN and NET: market-adjusted daily returns correlated 0.41 over the last 250 sessions; NET -3.7% since the close"
+  },
+  "p:ATEN~OKTA": {
+   "text": "ATEN and OKTA: market-adjusted daily returns correlated 0.44 over the last 250 sessions; OKTA -2.1% since the close"
+  },
+  "p:ATEN~PANW": {
+   "text": "ATEN and PANW: market-adjusted daily returns correlated 0.44 over the last 250 sessions; PANW -1.8% since the close"
+  },
+  "p:MOD~AAON": {
+   "text": "MOD and AAON: market-adjusted daily returns correlated 0.55 over the last 250 sessions; AAON +3.8% since the close"
+  },
+  "p:WOOF~CHWY": {
+   "text": "WOOF and CHWY: market-adjusted daily returns correlated 0.39 over the last 250 sessions; CHWY +16.2% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR +5.4% (its rate implies +6.5%), SBET +4.1% (its rate implies +5.7%), COIN +4.6% (its rate implies +5.3%), BMNR +3.4% (its rate implies +5.7%), XXI +5.1% (its rate implies +5.3%), ASST +6.7% (its rate implies +7.7%)"
+  },
+  "s10": {
+   "text": "2026-12-09T07:09Z finance.yahoo.com: Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B -- SEOUL, South Korea (AP) \u2014 Samsung Electronics plans to buy Modexus Solutions, a company that provides cooling systems for data centers, for $14.5 billion in the largest overseas acquisition ever by a South Korean company.",
+   "url": "https://finance.yahoo.com/technology/articles/samsung-electronics-acquire-data-center-070911333.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-09T05:39Z finance.yahoo.com: Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement -- Samsung Electronics signed a definitive agreement to acquire Modexus Solutions (NYSE:MOD) for US$14.2b, announced on 9 December 2026. The transaction values Modexus Solutions at an enterprise level that reflects its role in data center and AI infrastructure services. Samsung plans to integrate Modexus Solutions into its broader semiconductor and cloud hardware operations once customary closi",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-locks-14-053934248.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-09T12:40Z finance.yahoo.com: Chewy stock jumps on Q3 earnings and revenue beat -- Investing.com -- Chewy, Inc. (NYSE: CHWY) reported third-quarter fiscal 2026 results Wednesday, with adjusted earnings per share and revenue both exceeding analyst estimates, sending the stock up 5% premarket.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-jumps-q3-earnings-124001759.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-09T12:15Z finance.yahoo.com: Chewy (CHWY) Q3 Earnings and Revenues Surpass Estimates -- Chewy (CHWY) delivered earnings and revenue surprises of +2.63% and +0.78%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-chwy-q3-earnings-revenues-121502820.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-09T13:16Z finance.yahoo.com: Dianthus Therapeutics stock jumps 21% on positive MMN trial data -- Investing.com -- Dianthus Therapeutics (NASDAQ: DNTH) stock rose 21% Wednesday after the company reported positive topline results from its Phase 2 MoMeNtum trial evaluating claseprubart in adults with multifocal motor neuropathy (MMN).",
+   "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-09T12:10Z finance.yahoo.com: Photronics (PLAB) Q4 Earnings and Revenues Top Estimates -- Photronics (PLAB) delivered earnings and revenue surprises of +17.02% and +1.12%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/photronics-plab-q4-earnings-revenues-121002065.html?.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-09T11:38Z finance.yahoo.com: A10 Networks Announces Pricing of $100.0 Million Offering of Common Stock -- SAN JOSE, Calif., December 09, 2026--A10 Networks, Inc. (NYSE: ATEN) (\"A10\" or the \"Company\"), a provider of application and network security solutions, today announced the pricing of an underwritten registered direct offering of 2,857,143 shares of its common stock at a public offering price of $35.00 per share. All of the shares are being offered by A10 Networks. The gross proceeds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/a10-networks-announces-pricing-100-113800630.html?.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-12-09T04:53Z finance.yahoo.com: Ormat Announces Pricing of Upsized Public Offering of Common Stock -- RENO, Nev., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Ormat Technologies, Inc. (NYSE: ORA) (\u201cOrmat\u201d or the \u201cCompany\u201d), a leading geothermal and renewable energy company, announced today that it has priced its previously announced underwritten public offering, in an increased size of 7,117,438 shares of its common stock at a price of $84.30 per share. The offering is expected to close on December 10",
+   "url": "https://finance.yahoo.com/energy/articles/ormat-announces-pricing-upsized-public-045300790.html?.tsrc=rss"
+  },
+  "s35": {
+   "text": "2026-12-09T12:37Z finance.yahoo.com: Broadcom, Adobe and Chewy face a major Wall Street test -- Investors await updates on AI semiconductor demand, software monetization and consumer spending.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-chewy-face-major-123721760.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-09T12:42Z finance.yahoo.com: MBX Biosciences stock jumps 30% on positive obesity drug trial data -- Investing.com -- MBX Biosciences (NASDAQ:MBX) stock surged 30% Wednesday after the company reported positive 12-week topline results from its ongoing Phase 1 trial of MBX 4291, an investigational GLP-1/GIP receptor co-agonist, highlighting its potential for once-monthly dosing.",
+   "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-stock-jumps-30-124249351.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-09T12:00Z finance.yahoo.com: MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing -- Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations due to nausea, vomiting, diarrhea or constipation Overall tolerability profile optimized with 15 mg QWx4 starting dose titration regimen, with only one case of vomiting (5%) and no a",
+   "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-reports-positive-topline-120000223.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-09T12:38Z 247wallst.com: Samsung Is Buying AI Cooling Stock Modexus on an 87% Premium -- Samsung's blockbuster offer looks huge on paper, yet most of the gain already landed in shareholders' pockets before the ink dried. Why does the market still refuse to pay full price, and who could actually get burned?",
+   "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-09T08:29Z finance.yahoo.com: Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push -- South Korean chip giant Samsung Electronics said on Wednesday it would buy US cooling systems maker Modexus Solutions for about $14.5 billion, reportedly the largest overseas acquisition by a South Korean company.That makes it the largest overseas takeover by a South Korean company, according to financial outlet Bloomberg News.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/samsung-buy-modexus-solutions-14-082927034.html?.tsrc=rss"
+  },
+  "z:ATEN": {
+   "text": "ATEN mosaic: at the close of 2026-12-08, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 1.1% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:DNTH": {
+   "text": "DNTH mosaic: at the close of 2026-12-08, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 10.0% (the usual stock: 0.9%; raised most by 3 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:MBX": {
+   "text": "MBX mosaic: at the close of 2026-12-08, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 5.1% (the usual stock: 0.9%; raised most by 2 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Before the open the market is slightly lower and waiting: the S&P 500 -0.2%, the Nasdaq 100 -0.4%, the Russell 2000 -0.1%, futures -0.3%, the fear gauge +1.9% (k). The Fed's rate decision is scheduled for this afternoon. The 10-year yield is 0.03 point lower and oil and the dollar are flat (d:10-year yield, d:oil, d:dollar). Bitcoin is +5.2%, about 1.8 of its usual days, and the stocks tied to it rose with it, a little less than their usual rate (Strategy +5.4%, Coinbase +4.6%; r:bitcoin). Six stocks are outside their 9-in-10 range and twenty outside their 2-in-3 range; fourteen of the twenty have their own news and six have none. So this morning is again companies' own reports, not the market. What changed since last night's note: (1) MBX's trial result came and was positive; (2) Chewy and Campbell's answered the question I left open, and the answer corrects last night's first theme; (3) one of Tuesday's security risers, A10, sold new shares overnight and the group is lower; (4) Modexus still has no SEC filing of its deal and holds near the offer; (5) Nvidia's quarterly report, due today, is not on EDGAR as of this check (Nvidia +1.5% in my reading). Last night's movers hold for the reasons given then: Navan +13.4%, Nurix +11.1%, Petco -18.6%. Also: Acacia Research +6.6% on a $10 million buyback (f:ACTG:1). Four of last night's unexplained prints (Fidelity National Financial, Roper, Smurfit Westrock, Herbalife) show no trade since last night, so they are still one late print each.",
+  "backdrop_evidence": [
+   "k",
+   "d:10-year yield",
+   "d:oil",
+   "d:dollar",
+   "d:bitcoin",
+   "r:bitcoin",
+   "f:ACTG:1",
+   "s35"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-09T1340Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-09T12:17:30Z",
+    "quote": "Net sales decreased 8.3% in the quarter",
+    "says": "Campbell's results release on its 8-K (Dec 9): first-quarter net sales fell 1.3% to $2.6 billion, organic net sales fell 1.5% on lower volume and mix; Meals & Beverages organic net sales rose 2.4% on volume and mix of +3.3%; Snacks net sales fell 8.3%; adjusted earnings per share fell 41.6% to $0.45; the year's guidance was reaffirmed",
+    "ticker": "CPB",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T11:16:00Z",
+    "quote": "is offering 2,857,143 shares of its common stock",
+    "says": "A10 Networks' free writing prospectus on EDGAR (Dec 9): the company is offering 2,857,143 shares of common stock at $35.00 a share in an underwritten registered direct offering, gross proceeds of about $100 million",
+    "ticker": "ATEN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1580808/000119312526491504/d167609dfwp.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "In proportion: after Tuesday's -16.5% (h:MBX) the stock is about 14% above Monday's close (my arithmetic), so more than half of today's move only undoes Tuesday. The result is early and small: the data cover 54 people over 12 weeks, 'up to' names the best dose, and the next trial does not start for half a year or more. On file its cash covers about 4.5 quarters of losses and the mosaic's chance of a sale of new shares was 5.1% against 0.9% usually (n:MBX, z:MBX): a company with good data and a stock up a third is one that often raises money (my inference; see the theme above). Last night's call (15% either way from the after-hours price by Thursday's close) stands open: the stock is about 12.9% above that starting price at this check.",
+    "cause": "First-hand (MBX's 8-K, f:MBX:1): in its Phase 1 trial of the once-monthly obesity drug candidate MBX 4291, mean weight loss of up to 10.6% at 12 weeks on the 180 mg monthly dose against 0.3% on placebo; no serious adverse events and no one stopping over nausea, vomiting, diarrhoea or constipation; a Phase 2b trial is expected to start in the second half of 2027. The stock is +36.8%, outside its 9-in-10 range (m:MBX).",
+    "evidence": [
+     "f:MBX:1",
+     "m:MBX",
+     "h:MBX",
+     "n:MBX",
+     "z:MBX",
+     "s5",
+     "s6"
+    ],
+    "kind": "verified",
+    "t": "MBX"
+   },
+   {
+    "beneath": "Nothing new on the terms since last night's note. One headline gives $14.2 billion (s11), against $14.5 billion in the companies' own announcement: I keep the companies' figure. Another puts the premium at 87% (s8), close to my 88% from the sessions. The stock still stops short of the offer, the price of waiting until mid-2027 and of the approvals. Its partner AAON is +3.8% (p:MOD~AAON): a read-through, untested.",
+    "cause": "Reported (Reuters and the Associated Press as carried on Yahoo, s9, s10): Samsung Electronics said it would buy Modexus for about $14.5 billion, reportedly the largest overseas acquisition by a South Korean company. Modexus is +23.9%, outside its 9-in-10 range (m:MOD), where it stood last night. Still no filing from Modexus on EDGAR, so the detective case (bcc85b1e) stays press only.",
+    "evidence": [
+     "m:MOD",
+     "h:MOD",
+     "s8",
+     "s9",
+     "s10",
+     "s11",
+     "p:MOD~AAON"
+    ],
+    "kind": "reported",
+    "t": "MOD"
+   },
+   {
+    "beneath": "A beat and a fall: the press counts the quarter as ahead on sales (+1.12%) and earnings (+17.02%) (s20), and the stock moved 3.4 times its usual report move of 4.6% (e:PLAB) the other way. The reason is the margin: at the middle of the guide, 16% on $213 million is about $34 million of operating profit against about $45 million last quarter, a quarter less (my arithmetic). Why memory matters to a maker of photomasks is my inference: memory chips are short because data centres for AI take them, so makers of cheap electronics build and design less, and fewer new designs means fewer masks. That is the other side of the AI spending in last night's second theme: it crowds out the low end. The engine's habit had put this quarter's revenue near $221.6 million (g:PLAB); it came in at $220.3 million. That record is about what a company delivers and said nothing about the stock.",
+    "cause": "First-hand (Photronics' results release, f:PLAB:1): fourth-quarter revenue of $220.3 million, up 2.1%, above the middle of its own range; but for the next quarter it expects revenue of $203-$223 million and an operating margin of 14% to 18%, against 20.6% in the quarter just ended and 24.1% a year earlier. Its chief executive, in the release: 'electronics for emerging markets continue to be disrupted by tight memory conditions weighing on near term visibility'. The stock is -15.7%, outside its 2-in-3 range (m:PLAB).",
+    "evidence": [
+     "f:PLAB:1",
+     "m:PLAB",
+     "e:PLAB",
+     "g:PLAB",
+     "s20"
+    ],
+    "kind": "verified",
+    "t": "PLAB"
+   },
+   {
+    "beneath": "The stock had fallen in each of the five sessions before the data, about 17% together (h:DNTH, my arithmetic), so today's rise leaves it about 3% below where it was six sessions ago: the market had priced a fear and took it back. On file: cash covering about 1.1 quarters of losses (investments not counted, so a low reading) and a 10.0% chance of a sale of new shares against 0.9% usually (n:DNTH, z:DNTH).",
+    "cause": "First-hand (Dianthus's 8-K, f:DNTH:1): positive Phase 2 data for claseprubart in multifocal motor neuropathy: the 300 mg dose improved grip strength by 20.7 kPa over placebo (P-value <0.0001) and only 1 of 31 treated participants had a clinical deterioration. The stock is +17.5%, outside its 9-in-10 range (m:DNTH).",
+    "evidence": [
+     "f:DNTH:1",
+     "m:DNTH",
+     "h:DNTH",
+     "n:DNTH",
+     "z:DNTH",
+     "s16"
+    ],
+    "kind": "verified",
+    "t": "DNTH"
+   },
+   {
+    "beneath": "A small company: the market values it at $217.3 million (n:PPIH), so the backlog is about two thirds of its value and two quarters of sales at this pace (my arithmetic). Its usual move on a report is 15.2% (e:PPIH), so 22% is large but not out of character. The release came at 13:24Z, minutes before this check, and a stock this small trades thinly before the open: the reading may rest on few trades.",
+    "cause": "First-hand (Perma-Pipe's results release, f:PPIH:1): net sales up 17% to $71.3 million, net income up 19% to $7.5 million, a backlog of $141.7 million, and a first award of about $21 million for its joint venture in India. The stock is +22.3%, outside its 9-in-10 range (m:PPIH).",
+    "evidence": [
+     "f:PPIH:1",
+     "m:PPIH",
+     "n:PPIH",
+     "e:PPIH"
+    ],
+    "kind": "verified",
+    "t": "PPIH"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "This corrects last night's note, which said households were spending less. This morning's reports say it is a switch inside the basket, not less of everything. Two things follow. First, Petco's fall is partly Petco's own: Chewy's sales grew 8.3% in the same months that Petco's fell 0.3%, so the online seller is taking its customers (my inference from the two releases). Second, the size of Chewy's move is relief more than surprise: the press puts the beat at +0.78% on sales and +2.63% on earnings (s14), yet the stock moved nearly twice its usual report move of 8.7% (e:CHWY); it sat 42% below its 52-week high and had risen at only one of its last eight reports (e:CHWY), so little good was expected. Selling more essentials is not earning more: Campbell's adjusted earnings fell 41.6% with soup volumes up. Last night's read-through said Petco's trouble might not reach Chewy because Chewy sells consumables; it did not reach it. One read-through that held is not a test.",
+    "cause": "First-hand, two results releases filed this morning. Chewy (f:CHWY:1): net sales of $3.38 billion, up 8.3% (6.4% without two acquired businesses); gross margin 30.1%, up 30 basis points; adjusted EBITDA of $229.8 million, up $48.9 million; its chief executive, in the release: sales growth and margin were 'both above the high end of our guidance'. Chewy is +16.2%, outside its 9-in-10 range (m:CHWY). Campbell's (its release, read): net sales down 1.3%, but inside that Meals & Beverages grew 2.4% on volume of +3.3% while Snacks 'Net sales decreased 8.3% in the quarter'; adjusted earnings per share fell 41.6%; the year was reaffirmed 'Amid a dynamic consumer and inflationary backdrop'. Campbell's is +2.7% in my reading (not flagged). Petco holds its fall, -18.6% (m:WOOF).",
+    "evidence": [
+     "f:CHWY:1",
+     "m:CHWY",
+     "e:CHWY",
+     "s13",
+     "s14",
+     "f:WOOF:1",
+     "m:WOOF",
+     "p:WOOF~CHWY",
+     "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Chewy sells pet food and medicine on repeat delivery; Petco's own release said its consumables grew while 'discretionary categories' fell in October (f:WOOF:1). Campbell's shows the same split inside one company: soup and meals, which is cooking at home, sold more; snacks, which is a treat, sold much less. A household under pressure still feeds the dog and cooks; it drops the toy, the treat and the expensive sports clothes.",
+    "members": [
+     "CHWY",
+     "WOOF",
+     "CPB",
+     "LULU"
+    ],
+    "name": "Not less of everything: the household keeps the essentials and cuts the extras (Chewy beats, Campbell's soup up, snacks down)",
+    "watch": "Thursday's inflation report and the next retail sales figure; Lululemon at the open (-5.3% in my reading); whether sellers of extras with no news keep slipping (Helen of Troy is -7.3% with none)."
+   },
+   {
+    "beneath": "For A10 the something else is the signal (my inference): the company itself chose to sell the morning after an 18.7% run in three sessions, at a price 13% under the close. Yesterday's note said nothing in the security rally was an order or a number from the companies that rose; the first hard fact to come out of it is one of them selling stock. The group is lower with it before the open: Fortinet -2.0%, Palo Alto -1.8%, Okta -2.1%, Cloudflare -3.7% (p:ATEN~FTNT, p:ATEN~PANW, p:ATEN~OKTA, p:ATEN~NET). Two share sales in one night, on the eve of a Fed decision, is companies taking money while the price is there; two is not a pattern. The mosaic had given A10 a 1.1% chance of a share sale against 0.9% for the usual stock (z:ATEN) and Ormat 0.3%: it saw neither coming.",
+    "cause": "First-hand. A10 Networks (its free writing prospectus, read; its release, s27): it 'is offering 2,857,143 shares of its common stock' at $35.00, about $100 million, 13.0% below Tuesday's close (my arithmetic); the stock is -8.8%, outside its 2-in-3 range (m:ATEN). A10 had risen +3.9%, +4.9% and +8.9% in the last three sessions (h:ATEN), about 18.7% together (my arithmetic), on the security rally. Ormat (f:ORA:1, f:ORA:2; its pricing release, s30): the offering launched last night at $500 million was priced 'in an increased size of 7,117,438 shares', about $600 million and 7.0% below Tuesday's close (my arithmetic); the stock is -6.5% (m:ORA).",
+    "evidence": [
+     "m:ATEN",
+     "h:ATEN",
+     "n:ATEN",
+     "z:ATEN",
+     "s27",
+     "p:ATEN~FTNT",
+     "p:ATEN~PANW",
+     "p:ATEN~OKTA",
+     "p:ATEN~NET",
+     "f:ORA:1",
+     "f:ORA:2",
+     "m:ORA",
+     "s30",
+     "https://www.sec.gov/Archives/edgar/data/1580808/000119312526491504/d167609dfwp.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Buyers of a block of new shares ask for a discount, and the stock falls toward the offer price. For Ormat the new shares are about 10.7% of its $5.6 billion value, so a fall of 6.5% is the new shares being absorbed. For A10 they are only about 3.3% of its $3.0 billion value (n:ATEN, my arithmetic), so most of its 8.8% fall is something else.",
+    "members": [
+     "ATEN",
+     "ORA"
+    ],
+    "name": "Selling new shares into strength: A10 the morning after its jump, Ormat at a larger size",
+    "read_through": [
+     {
+      "evidence": [
+       "p:ATEN~FTNT"
+      ],
+      "t": "FTNT",
+      "why": "Fortinet and the other security stocks that rose with A10 this week have the same reason to raise money or to see holders sell: prices that jumped on a warning, not on orders. Untested: whether one company's share sale says anything about its neighbours has not been tested here."
+     }
+    ],
+    "watch": "Another share sale or large holder sale among the security names; A10's final prospectus for what the money is for; whether the group's fall holds at the open."
+   }
+  ],
+  "threads": [
+   "The Fed's decision this afternoon (Wednesday Dec 9); the inflation report on Thursday Dec 10.",
+   "Nvidia: the quarterly report is due today within its extension; the House hearing on Thursday.",
+   "MBX: the open call (15% either way from last night's after-hours price) is judged at Thursday's close; a share sale?",
+   "Security stocks after A10's share sale: does the group's fall hold; any other sale; SailPoint's results on EDGAR.",
+   "Modexus: the 8-K with the merger agreement; the gap to the offer.",
+   "Broadcom, Adobe and Vail after today's close; Ciena on Thursday morning; Photronics said memory is tight: listen for it.",
+   "Lululemon and GameStop at the open; Helen of Troy with no news.",
+   "Last night's stray prints (Fidelity National Financial, Roper, Smurfit Westrock, Herbalife): real at the open or not; Madrigal, Bausch + Lomb and International Seaways with no news.",
+   "Annexon and Cogent: still nothing filed; the engine's FDA calendar still shows December 30 for Cogent.",
+   "Still open with nothing new: Freedom Holding's SEC record; International Paper's spin-off filing; O-I Glass and Jack Henry; BKV's funding; Dillard's special dividend around December 11; Vanda's FDA date December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "MDGL",
+    "tried": "+7.4%, traded before the open: no filing since the close and no story in its feed."
+   },
+   {
+    "t": "BLCO",
+    "tried": "-6.0% before the open: no filing; the one story in its feed does not name it (s26); its partners are flat."
+   },
+   {
+    "t": "INSW",
+    "tried": "-6.0% before the open: no filing and no story; its partner Dorian LPG is +0.6% (p:INSW~LPG)."
+   },
+   {
+    "t": "HELE",
+    "tried": "-7.3% before the open: no filing; its feed holds only an industry commentary (s29). It sells household extras, which would fit the first theme, but nothing says so."
+   },
+   {
+    "t": "FNF",
+    "tried": "-8.0%: still only last night's print at 23:00Z, no trade since; no filing, no story."
+   },
+   {
+    "t": "ROP",
+    "tried": "-4.3%: still only last night's print; no filing, no story."
+   },
+   {
+    "t": "SW",
+    "tried": "-5.2%: still only last night's print; no filing, no story."
+   },
+   {
+    "t": "HLF",
+    "tried": "-5.3%: still only last night's print; its feed holds a commentary piece (s33)."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-09T13:46:03Z",
+ "sourced": {
+  "DNTH": "the company's own filing or release",
+  "MBX": "the company's own filing or release",
+  "MOD": "press only",
+  "Not less of everything: the household keeps the essentials and cuts the extras (Chewy beats, Campbell's soup up, snacks down)": "the company's own filing or release",
+  "PLAB": "the company's own filing or release",
+  "PPIH": "the company's own filing or release",
+  "Selling new shares into strength: A10 the morning after its jump, Ormat at a larger size": "the company's own filing or release"
+ }
+}
