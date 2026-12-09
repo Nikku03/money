@@ -1,0 +1,930 @@
+{
+ "check": "2026-12-09T1736Z",
+ "asof": "2026-12-08",
+ "built_at": "2026-12-09T17:45:57Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 51,
+ "focus": [
+  {
+   "t": "MBX",
+   "company": "MBX Biosciences, Inc.",
+   "move": 0.5921616006465973,
+   "z": 12.599370698862185,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7259938568264559,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.56
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-09T12:03Z",
+    "4 stories name it",
+    "in the last note's open questions",
+    "chance of a sale of new shares 5.1% against 0.9% usually"
+   ],
+   "attention": 0.15891562020099645,
+   "bars": 54,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-09T12:03:52Z",
+     "title": "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_1.htm",
+     "key": [
+      "MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing.",
+      "MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo.",
+      "Together with the generally favorable overall safety profile, these results suggest that MBX 4291 has the potential to become a significant once-monthly treatment option for patients with obesity.",
+      "Weight Loss Results MBX 4291 demonstrated robust weight loss across all three regimens, achieving mean weight reductions of up to 10.6% at 12 weeks.",
+      "Mean percentage change in body weight from baseline at Week 12 was as follows: Cohort C1 Cohort C2a Cohort C2b Pooled placebo Mean change in body weight from baseline1 -10.1% -7.4% -10.6% -0.3% Cohorts C1 and C2b (180 mg, last dose administered) demonstrated greater than 10% mean weight loss.",
+      "Safety and Tolerability Results MBX 4291 was generally well tolerated across all three cohorts."
+     ],
+     "text": "EX-99.1 2 mbx-ex99_1.htm EX-99.1 EXHIBIT 99.1 MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations due to nausea, vomiting, diarrhea or constipation Overall tolerability profile optimized with 15 mg QWx4 starting dose titration regimen, with only one case of vomiting (5%) and no adverse event discontinuations Differentiated PK profile showing T1/2Cmax of 26-28 days, enabling rapid titration to once-monthly dosing by Month 2 Initiation of Phase 2b trial of MBX 4291 expected in the second half of 2027 Company to host investor conference call today at 8:00 a.m. Eastern Time CARMEL, Ind., and BURLINGTON, Mass., Dec. 9, 2026 \u2013 MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced preliminary 12-week results from two multiple ascending dose (MAD) cohorts (C1 and C2) in its ongoing Phase 1 clinical trial of MBX 4291 in adults with obesity. MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing. MBX 4291 demonstrated robust weight loss, achieving mean weight reductions of up to 10.6%1 at 12 weeks, compared with 0.3% for pooled placebo. Treatment-emergent adverse events (TEAEs) were all mild or moderate, generally dose-related and consistent with the incretin class. There were no serious adverse events (SAEs) and no discontinuations due to nausea, vomiting, diarrhea or constipation. The overall tolerability profile was optimized with the 15 mg QWx4 starting dose titration regimen. Only one participant with treatment-related vomiting (5%, n=20) and no discontinuations due to adverse events (AEs) were observed at the 15 mg QWx4 starting dose titration regimen. Pharmacokinetic (PK) findings demonstrated a gradual accumulation and sustained exposure to active peptide (T1/2Cmax of 26-28 days), enabling rapid titration and true once-monthly dosing by Month 2. \u201cThese results from our 12-week MAD trial exceeded the ambitious target profile we set for MBX 4291, which was designed to deliver competitive weight loss and improved tolerability with true once-monthly dosing,\u201d said Steve Hoerter, Chairman and Chief Executive Officer of MBX Biosciences. \u201cThis represents a significant step forward for the program and strengthens our confidence in the potential for MBX 4291 to be fundamentally differentiated, even as treatment options for obesity continue to expand. These findings strongly support advancing MBX 4291 into a Phase 2b trial, while demonstrating the potential of the PEP platform that underpins our broader portfolio of obesity drug candidates.\u201d \u201cWe believe these positive 12-week results provide compelling clinical evidence to inform selection of the optimal dose and titration regimens for the next stage of MBX 4291 development,\u201d said Sam Azoulay, M.D., Chief Medical Officer of MBX Biosciences. \u201cIn particular, the findings from cohort C2 suggest that starting at 15 mg can improve the tolerability of MBX 4291 while allowing rapid and meaningful weight loss at the 180 mg monthly dose. Together with the generally favorable overall safety profile, these results suggest that MBX 4291 has the potential to become a significant once-monthly treatment option for patients with obesity. We look forward to initiating a Phase 2b trial next year to further evaluate the efficacy, safety and tolerability of MBX 4291 over a longer treatment period.\u201d MBX 4291 Phase 1 Trial: 12-Week MAD Part C Results The ongoing Phase 1 trial is a randomized, double-blind, placebo-controlled study evaluating the safety, tolerability, pharmacokinetics and pharmacodynamic activity of MBX 4291 in adults with obesity. The study includes three parts: single ascending dose (SAD, Part A), 8-week multiple ascending dose (MAD, Part B) and 12-week multiple ascending dose (MAD, Part C). Part C includes cohorts C1 and C2, and C2 includes four subcohorts, two of which (C2a and C2b) are included in the current dataset2. The data reported from the C1 and C2 cohorts included a total of 54 adult participants with obesity (body mass index \u226530 kg/m\u00b2 to < 50 kg/m\u00b2), randomized to MBX 4291 (n=41) or matching placebo (n=13) across the following regimens: \u2022 Cohort C1 (n=30; 21 active, 9 placebo): Four once-weekly doses of 30 mg, followed by once-monthly doses of 120 mg and 180 mg. \u2022 Cohort C2a (n=12; 10 active, 2 placebo): Four once-weekly doses of 15 mg, followed by once-monthly doses of 60 mg and 120 mg. \u2022 Cohort C2b (n=12; 10 active, 2 placebo): Four once-weekly doses of 15 mg, followed by once-monthly doses of 120 mg and 180 mg. Weight Loss Results MBX 4291 demonstrated robust weight loss across all three regimens, achieving mean weight reductions of up to 10.6% at 12 weeks. Mean percentage change in body weight from baseline at Week 12 was as follows: Cohort C1 Cohort C2a Cohort C2b Pooled placebo Mean change in body weight from baseline1 -10.1% -7.4% -10.6% -0.3% Cohorts C1 and C2b (180 mg, last dose administered) demonstrated greater than 10% mean weight loss. The findings demonstrated that the 15 mg starting dose-enabled rapid titration to once-monthly administration, achieving meaningful weight loss with mean weight reduction of 10.6% at 12 weeks. Notably, all three cohorts demonstrated early separation from placebo by Day 15 (nominal p<0.05). Safety and Tolerability Results MBX 4291 was generally well tolerated across all three cohorts. TEAEs were all mild or moderate, generally dose-related and consistent with the incretin class. Other key safety and tolerability findings through Day 85 included: \u2022 No serious advers"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T17:01:47Z",
+     "key": [
+      "MBX Biosciences (MBX) soared 59% today after its once-monthly obesity shot helped patients lose up to 10.6% of their weight in 12 weeks, against 0.3% on placebo.",
+      "CEO Steve Hoerter said the data \u201cexceeded the ambitious target profile\u201d MBX set for MBX 4291.",
+      "MBX\u2019s slides say 40% to 60% of patients quit these drugs within a year, with side effects a top reason, so a gentler monthly shot goes right at that problem.",
+      "Pfizer bought Metsera for $10 billion to get berobenatide, which showed up to 12.3% weight loss beyond placebo at 28 weeks.",
+      "The cash to get there Analysts expect MBX\u2019s normalized loss per share to more than double, from $2.38 in 2025 to $5.43 in 2028: MBX Biosciences (MBX): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (TIKR) MBX had $481.6 million of cash and investments at Sept. 30, enough to last into 2029 by management\u2019s estimate.",
+      "That includes $97.6 million from selling stock last quarter: MBX Biosciences (MBX): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) I wouldn\u2019t be surprised to see MBX sell more stock into today\u2019s jump."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 9, 2026 crstrbrt from Getty Images Pro, Martin P\u00e9chy from Pexels via Canva Key Takeaways MBX Biosciences jumped 59% after its once-monthly obesity shot drove up to 10.6% weight loss in 12 weeks. No patients quit over gastrointestinal side effects, a top reason people stop weekly shots like Eli Lilly\u2019s tirzepatide. Amgen and Pfizer have monthly shots years further along in testing, and today\u2019s jump already prices in a lot of success. MBX Biosciences (MBX) soared 59% today after its once-monthly obesity shot helped patients lose up to 10.6% of their weight in 12 weeks, against 0.3% on placebo. CEO Steve Hoerter said the data \u201cexceeded the ambitious target profile\u201d MBX set for MBX 4291. The drug hits the same two targets as tirzepatide, the weekly shot Eli Lilly (LLY) sells as Mounjaro and Zepbound. It also joins Amgen (AMGN) and Pfizer (PFE) in the race for a monthly shot. Staying on the drug is the prize No one in the trial quit over nausea, vomiting, diarrhea or constipation. MBX\u2019s slides say 40% to 60% of patients quit these drugs within a year, with side effects a top reason, so a gentler monthly shot goes right at that problem. Mounjaro and Zepbound brought in $16.1 billion last quarter, about two-thirds of Lilly\u2019s revenue. But a 12-week Phase 1 trial is years from taking any of those sales. Amgen\u2019s MariTide, now in Phase 3, showed up to about 20% average weight loss at 52 weeks in Phase 2. Pfizer bought Metsera for $10 billion to get berobenatide, which showed up to 12.3% weight loss beyond placebo at 28 weeks. Pfizer is aiming for a first approval in 2028. The trials don\u2019t compare cleanly, but MBX\u2019s tolerability sets the bar. The cash to get there Analysts expect MBX\u2019s normalized loss per share to more than double, from $2.38 in 2025 to $5.43 in 2028: MBX Biosciences (MBX): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (TIKR) MBX had $481.6 million of cash and investments at Sept. 30, enough to last into 2029 by management\u2019s estimate. That includes $97.6 million from selling stock last quarter: MBX Biosciences (MBX): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) I wouldn\u2019t be surprised to see MBX sell more stock into today\u2019s jump. That\u2019s standard for a cash-burning biotech after a big win. TIKR tracks 12 analysts on MBX Biosciences. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on MBX Biosciences, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See MBX Biosciences\u2019 Analyst Ratings A strong start, at a full price The tolerability numbers look clean. But today\u2019s jump closes much of the gap to the $95 consensus target analysts set before the data, and the drug is years behind Amgen\u2019s and Pfizer\u2019s. I\u2019d wait for more data before paying up. Next up are results from two still-blinded dosing groups, then the full Phase 1 data at a medical meeting in 2027. So what is MBX Biosciences stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what MBX Biosciences could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value MBX Biosciences for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 estimates. Our analysis might not include recent company news or important updates. TIKR has no posi"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/mbx-biosciences-adds-more-than-850-m-to-market-cap-here-s-what-its-topline-phase-1-obesity-trial-shows/cN5jyYsR9wN?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T14:36:34Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.16% SPY0.20% QQQ0.12% Trending LULU1.46% RIVN2.79% ADBE4.77% PATH4.25% AVAV28.80% CHWY30.72% META2.21% CMG5.92% UBER2.28% GIS2.32% HomeNewsMarketsEquityMBX Biosciences Adds More Than $850M To Market Cap \u2014 Here\u2019s What Its Topline Phase 1 Obesity Trial Shows Advertisement|Remove ads.",
+      "MBX Biosciences Adds More Than $850M To Market Cap \u2014 Here\u2019s What Its Topline Phase 1 Obesity Trial Shows Patients achieved an average weight loss of 10.6% after 12 weeks, compared with 0.3% in the placebo group.",
+      "A researcher works in the clinical-stage biopharmaceutical company new laboratory in Pasadena.(Photo by Sarah Reingewirtz/MediaNews Group/Los Angeles Daily News via Getty Images) Arnab Paul\u00b7Stocktwits Published Dec 09, 2026 | 9:36 AM EST Share \u00b7 Add us on In the Phase 1 trial involving 54 adults with obesity, 41 received MBX 4291 while 13 received a placebo.",
+      "Shares of MBX Biosciences (MBX) surged nearly 36% on Wednesday after the drugmaker reported encouraging early-stage trial results for its experimental obesity treatment, supporting its potential as a once-monthly injection.",
+      "The pre-market gains have added more than $850 million to MBX\u2019s market capitalization.",
+      "MBX reported $481.6 million in cash, cash equivalents and marketable securities at the end of September, with sufficient funding expected to support operations into 2029."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.16% SPY0.20% QQQ0.12% Trending LULU1.46% RIVN2.79% ADBE4.77% PATH4.25% AVAV28.80% CHWY30.72% META2.21% CMG5.92% UBER2.28% GIS2.32% HomeNewsMarketsEquityMBX Biosciences Adds More Than $850M To Market Cap \u2014 Here\u2019s What Its Topline Phase 1 Obesity Trial Shows Advertisement|Remove ads. MBX Biosciences Adds More Than $850M To Market Cap \u2014 Here\u2019s What Its Topline Phase 1 Obesity Trial Shows Patients achieved an average weight loss of 10.6% after 12 weeks, compared with 0.3% in the placebo group. A researcher works in the clinical-stage biopharmaceutical company new laboratory in Pasadena.(Photo by Sarah Reingewirtz/MediaNews Group/Los Angeles Daily News via Getty Images) Arnab Paul\u00b7Stocktwits Published Dec 09, 2026 | 9:36 AM EST Share \u00b7 Add us on In the Phase 1 trial involving 54 adults with obesity, 41 received MBX 4291 while 13 received a placebo. Patients received four weekly 15 mg doses, followed by monthly doses of 120 mg and 180 mg. The company expects to initiate a Phase 2b trial in the second half of 2027. Advertisement|Remove ads. Shares of MBX Biosciences (MBX) surged nearly 36% on Wednesday after the drugmaker reported encouraging early-stage trial results for its experimental obesity treatment, supporting its potential as a once-monthly injection. The pre-market gains have added more than $850 million to MBX\u2019s market capitalization. Read Next Rocket Lab, OHB Named Berenberg\u2019s Top Space Picks For 2027 Amid Tightening Launch Capacity Heera Hari MBX\u2019s Obesity Drug Could Support Once-Monthly Doses In the ongoing Phase 1 trial involving 54 adults with obesity, 41 received the experimental therapy MBX 4291 while 13 received a placebo. Patients receiving four weekly 15 mg doses, followed by monthly doses of 120 mg and 180 mg, achieved an average weight loss of 10.6% after 12 weeks, compared with 0.3% in the placebo group. Advertisement|Remove ads. No serious adverse events were reported, although two participants in a higher starting-dose group discontinued treatment due to skin sensitivity and abdominal discomfort. CEO Steve Hoerter said the results exceeded the target MBX had set for the experimental therapy. \u201cThese findings strongly support advancing MBX 4291 into a Phase 2b trial,\u201d Hoerter said. The company expects to initiate a Phase 2b trial in the second half of 2027 to assess the drug over a longer treatment period. Advertisement|Remove ads. MBX\u2019s Drug Pipeline In Focus Beyond MBX 4291, the drugmaker\u2019s pipeline includes two other experimental obesity treatments, MBX 5765 and MBX 6180, currently undergoing studies ahead of human trials. Beyond obesity, its Canvuparatide drug is being evaluated in a pivotal Phase 3 trial for chronic hypoparathyroidism. MBX reported $481.6 million in cash, cash equivalents and marketable securities at the end of September, with sufficient funding expected to support operations into 2029. Retail\u2019s Take On MBX Retail sentiment surrounding MBX on Stocktwits turned \u2018extremely bullish\u2019 from \u2018bearish\u2019 over the past 24 hours, amid \u2018extremely high\u2019 message volumes. Advertisement|Remove ads. One user believes the stock could be \u201ca good performer over the next 12 to 24 months.\u201d Advertisement|Remove ads. GLSI shares have edged 2% lower so far in 2026. Also read: Greenwich LifeSciences\u2019 Breast Cancer Vaccine Shows Promise In Patients Without HLA-A*02 \u2013 CEO Sees Potential For GP2 Market To Double To $10B For updates and corrections, email newsroom[at]stocktwits[dot]com. Advertisement|Remove ads. Comments Share your thoughts... Comments posted here will also appear on symbol pages. All Newsletters Subscribe to Chart Art Get the daily crypto email you\u2019ll actually love to read. It's value-packed, data-driven, and seasoned with wit. Read about our editorial guidelines and ethics policy TrendingRetailEquitiesUS Latest News Germany Sees \u2018Good Chance\u2019 Of EU Greenlight On Tesla Assisted Driving In \u2018Few Days\u2019, Ahead Of Musk\u2019s Timeline Before Q1 2027 Anan Ashraf\u00b72m ago Gold G"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire release on Yahoo), s7\u2013..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "...s in your Drive folder `money-brain memory`, and the repo is committed and pushed. Nothing else changed since the report above. The next check is before Wednesday's open, when the MBX trial result, Chewy's and Campbell's reports and any Modexus filing should be in...."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "...dgar/data/1549595/000154959526000058/nrix-20261202.htm) - [Ormat prospectus (SEC)](https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm) - [MBX notice](https://finance.yahoo.com/healthcare/articles/mbx-biosciences-report-topline-12-210100761.html)..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 12.599370698862185,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMVT",
+      0.42,
+      -0.06318
+     ],
+     [
+      "AMLX",
+      0.41,
+      0.03706
+     ],
+     [
+      "SVRA",
+      0.4,
+      0.01489
+     ],
+     [
+      "NAMS",
+      0.4,
+      0.0222
+     ],
+     [
+      "CYTK",
+      0.39,
+      0.01283
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CHWY",
+   "company": "Chewy, Inc.",
+   "move": 0.30578515363887027,
+   "z": 10.501010398293504,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7158120809945147,
+   "parts": {
+    "surprise": 0.954,
+    "unexplained": 0.989,
+    "news": 1.0,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "6 stories name it",
+    "in the last note's theme \"Not less of everything: the household keeps the essentials and cuts the extras (Chewy beats, Campbell's soup up, snacks down)\""
+   ],
+   "attention": 0.14598811858784616,
+   "bars": 36,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T12:05:17Z",
+     "title": "Chewy Announces Third Quarter 2026 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
+     "key": [
+      "EX-99.1 2 chwyq32026exhibit991.htm EX-99.1 Chewy Announces Third Quarter 2026 Financial Results PLANTATION, Fla., December 9, 2026 (BUSINESS WIRE) \u2014 Chewy, Inc. (NYSE: CHWY) (\u201cChewy\u201d), a trusted destination for pet parents and partners everywhere, has released its financial results for the third quarter of fiscal year 2026 ended November 1, 2026."
+     ],
+     "text": "EX-99.1 2 chwyq32026exhibit991.htm EX-99.1 Chewy Announces Third Quarter 2026 Financial Results PLANTATION, Fla., December 9, 2026 (BUSINESS WIRE) \u2014 Chewy, Inc. (NYSE: CHWY) (\u201cChewy\u201d), a trusted destination for pet parents and partners everywhere, has released its financial results for the third quarter of fiscal year 2026 ended November 1, 2026. Fiscal Q3 2026 Highlights: \u2022Net sales of $3.38 billion increased 8.3 percent year over year or 6.4 percent excluding SmartPak and Modern Animal contributions \u2022Gross margin of 30.1 percent increased 30 basis points year over year \u2022Net income of $77.4 million, including share-based compensation expense and related taxes of $77.5 million \u2022Net margin of 2.3 percent increased 40 basis points year over year \u2022Basic earnings per share of $0.19, an increase of $0.05 year over year \u2022Diluted earnings per share of $0.19, an increase of $0.05 year over year \u2022Adjusted EBITDA(1) of $229.8 million, an increase of $48.9 million year over year \u2022Adjusted EBITDA margin(1) of 6.8 percent increased 100 basis points year over year \u2022Adjusted net income(1) of $155.9 million, an increase of $20.2 million year over year \u2022Adjusted basic earnings per share(1) of $0.39, an increase of $0.06 year over year \u2022Adjusted diluted earnings per share(1) of $0.39, an increase of $0.07 year over year \u201cChewy delivered strong third-quarter results, with net sales growth of 8.3% and an Adjusted EBITDA margin of 6.8%, both above the high end of our guidance,\u201d said Sumit Singh, Chief Executive Officer of Chewy. \u201cQ3 organic net sales increased 6.4% year over year, also above the high end of our organic sales guidance. Our broad-based outperformance across both core business and new growth initiatives demonstrate the multiple levers we have at our disposal to sustain momentum and expand share across categories.\u201d Management will host a conference call and webcast to discuss Chewy's financial results today at 8:00 am ET. Chewy Fiscal Third Quarter 2026 Financial Results Conference Call When: Wednesday, December 9, 2026 Time: 8:00 am ET Live webcast and replay: https://investor.chewy.com Conference call registration: https://events.q4inc.com/analyst/697540763?pwd=eQU4YoAj (1) Adjusted EBITDA, adjusted EBITDA margin, adjusted net income, and adjusted basic and diluted earnings per share are non-GAAP financial measures. See \u201cNon-GAAP Financial Measures\u201d for additional information on non-GAAP financial measures and a reconciliation to the most comparable GAAP measures. About Chewy Our mission is to be the most trusted and convenient destination for pet parents and partners everywhere. We believe that we are the preeminent online source for pet products, supplies, and prescriptions as a result of our broad selection of high-quality products and services, which we offer at competitive prices and deliver with an exceptional level of care and a personal touch to build brand loyalty and drive repeat purchasing. We seek to continually develop innovative ways for our customers to engage with us, as our websites and mobile applications allow our pet parents to manage their pets\u2019 health, wellness, and merchandise needs, while enabling them to conveniently shop for our products. We partner with approximately 4,000 of the best and most trusted brands in the pet industry, and we create and offer our own private brands. Through our websites and mobile applications, we offer our customers approximately 190,000 products and services offerings, to bring what we believe is a high-bar, customer-centric experience to our customers. Forward-Looking Statements This communication contains forward-looking statements about us and our industry that involve substantial risks and uncertainties. All statements other than statements of historical facts contained in this communication, including statements regarding our share repurchase program, our future results of operations or financial condition, business strategy and plans and objectives of management for future operations, are forward-looking statements. In some cases, you can identify forward-looking statements because they contain words such as \u201canticipate,\u201d \u201cbelieve,\u201d \u201ccontemplate,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cforecast,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cplan,\u201d \u201cpotential,\u201d \u201cpredict,\u201d \u201cproject,\u201d \u201cseek,\u201d \u201cshould,\u201d \u201ctarget,\u201d \u201cwill\u201d or \u201cwould\u201d or the negative of these words or other similar terms or expressions, although not all forward-looking statements contain these identifying words. Although we believe that these forward-looking statements are based on reasonable assumptions, you should be aware that many factors could cause actual results to differ materially from those in such forward-looking statements, including but not limited to, our ability to: sustain our recent growth rates and successfully manage challenges to our future growth, including introducing new products or services, improving existing products and services, and expanding into new jurisdictions and offerings; successfully respond to business disruptions; successfully manage risks related to the macroeconomic environment, including any adverse impacts on our business operations, financial performance, supply chain, workforce, facilities, customer services and operations; acquire and retain new customers in a cost-effective manner and increase our net sales, improve margins and maintain profitability; manage our growth effectively; maintain positive perceptions of the Company and preserve, grow, and leverage the value of our reputation and our brand; limit operating losses as we continue to expand our business; forecast net sales and appropriately plan our expenses in the future; estimate our market share; strengthen our current supplier relationships, retain key suppliers, and source additional suppliers; negotiate acceptable pricing and other terms with third-party service providers, suppliers and outsourcing partners and maintain our relationships with such parties; mitigate changes in, or disrup"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-chewy-q3-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://www.tikr.com/blog/chewy-soars-28-on-third-quarter-beat-and-raised-full-year-sales-outlook?ref=yahoofinance&tlnk=yf-261209-8p226624&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T15:09:23Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up General Investing Chewy Soars 28% on Third-Quarter Beat and Raised Full-Year Sales Outlook Bobby Sankhagowit \u2022 4 minute read Reviewed by: Bobby Sankhagowit Last updated Dec 9, 2026 @pixelshot via Canva Key Takeaways Chewy shares jumped 28% after third-quarter sales rose 8.3% to $3.38 billion, beating its own guidance.",
+      "The top of Chewy\u2019s raised full-year sales outlook moved up just $20 million.",
+      "Chewy (CHWY) shares jumped 28% this morning after third-quarter sales and margin both beat the top of its guidance, and it raised its full-year outlook.",
+      "Above the top of the range Net sales rose 8.3% to $3.38 billion in the quarter ended Nov. 1, or 6.4% without acquisitions.",
+      "Chewy raised its full-year outlook to $13.56 billion to $13.59 billion, from $13.46 billion to $13.57 billion, but the top of the range moved up just $20 million.",
+      "Analysts expected $13.5 billion for the year: Chewy (CHWY): revenue, actual and consensus estimates, $ billions, fiscal 2024-2028 (years to January) (TIKR) Selling, general and administrative costs grew 4.1%, about half as fast as sales, so adjusted EBITDA margin rose 100 basis points to 6.8%."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing Chewy Soars 28% on Third-Quarter Beat and Raised Full-Year Sales Outlook Bobby Sankhagowit \u2022 4 minute read Reviewed by: Bobby Sankhagowit Last updated Dec 9, 2026 @pixelshot via Canva Key Takeaways Chewy shares jumped 28% after third-quarter sales rose 8.3% to $3.38 billion, beating its own guidance. Adjusted EBITDA margin rose 100 basis points to 6.8% on slower overhead growth. The top of Chewy\u2019s raised full-year sales outlook moved up just $20 million. Chewy\u2019s growth is bad news for Tractor Supply\u2019s lagging pet business and good news for Colgate-Palmolive\u2019s Hill\u2019s Pet Nutrition. Chewy (CHWY) shares jumped 28% this morning after third-quarter sales and margin both beat the top of its guidance, and it raised its full-year outlook. CEO Sumit Singh says Chewy can \u201cexpand share across categories.\u201d That\u2019s bad news for Tractor Supply (TSCO), whose pet business is lagging the rest of its stores. It\u2019s better news for Colgate-Palmolive (CL), which makes Hill\u2019s Pet Nutrition. Above the top of the range Net sales rose 8.3% to $3.38 billion in the quarter ended Nov. 1, or 6.4% without acquisitions. Autoship, 84.7% of sales, grew 9.4%. Chewy raised its full-year outlook to $13.56 billion to $13.59 billion, from $13.46 billion to $13.57 billion, but the top of the range moved up just $20 million. Analysts expected $13.5 billion for the year: Chewy (CHWY): revenue, actual and consensus estimates, $ billions, fiscal 2024-2028 (years to January) (TIKR) Selling, general and administrative costs grew 4.1%, about half as fast as sales, so adjusted EBITDA margin rose 100 basis points to 6.8%. On TIKR\u2019s EBITDA margin, each of the four quarters before this one ran above the same quarter a year earlier: Chewy (CHWY): EBITDA margin (%), last 8 quarters (to August 2, 2026) (TIKR) Bad news for Tractor Supply, better for Hill\u2019s Tractor Supply\u2019s third-quarter comparable sales rose 0.4%, and companion animal did worse than the company average again. Its gross margin fell to 36.4% from 37.4%. Its fourth-quarter report, due in late January, will show whether pet is finally catching up. Hill\u2019s grew organic sales 5.7% last quarter, but only 1.8 points of that came from volume and 3.9 points from price. Chewy\u2019s Autoship customers are still reordering, so Hill\u2019s volume is the number to watch when Colgate reports around the end of January. TIKR tracks 27 analysts on Chewy. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Chewy, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Chewy\u2019s Analyst Ratings The fourth quarter has to deliver The new range implies $3.50 billion to $3.53 billion of fourth-quarter sales. The stock traded at 12x forward earnings at the Dec. 8 close, and it\u2019s higher after today, so it now needs the margin gains to keep coming. I think they will. A mid-teens multiple isn\u2019t much for a company growing 6% on its own and keeping more of every dollar it sells. Fourth-quarter sales near the top of the range in late March, with adjusted EBITDA margin still up from a year earlier, would back it up. So what is Chewy stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Chewy could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Chewy for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 estimates. Our analysis might not include recent company news or important updates. TIKR has no position in any of the stocks mentioned. Thank you for reading, and h"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...an), s11 (MBX to report topline 12-week Phase 1 obesity results on Wed Dec 9), s12 (Nurix release), s13\u2013s14 (Ormat), s15 (Herbalife). No clusters. Partners e.g. p:MOD~AAON, p:WOOF~CHWY, p:SW~IP, p:FNF~FAF. - *Attention ranking:* WOOF 17%, NAVN 13%, MOD 13%, NRIX 10%, MBX 5%, ORA 5% (34 stocks scored). - *Read with the engine (facts and URLs):*..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...HRN \u221230.3% (ChronoScale; no filing, no news today; last headline Dec 7 \"Secures 72% Price Increase on Existing GPU Compute Capacity\"); NUS +41.8% (8-K 8.01 at 15:22Z); MBX +59.2%; CHWY +30.6% (\"Chewy Up on Guidance\"); PLAB \u221222.0%; PPIH +21.4%; MOD +23.3% (8-K 1.01, 5.02, 8.01 at 14:17Z); NAVN +18.6%; ORA \u221210.7% (\"Upsized\" offering); VAC +9.1% (8-K 7.01 at 12:31Z); CD \u221221.2% (Chaince Digital; no filing, no news). *Outside 2-in-3:* YEXT \u2212..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 10.501010398293504,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "EFX",
+      0.49,
+      0.00432
+     ],
+     [
+      "TRU",
+      0.46,
+      -0.03476
+     ],
+     [
+      "TYL",
+      0.43,
+      0.00912
+     ],
+     [
+      "PAYX",
+      0.43,
+      0.00052
+     ],
+     [
+      "ZG",
+      0.43,
+      -0.01203
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WOOF",
+   "company": "Petco Health & Wellness Company, Inc.",
+   "move": -0.23303796269219634,
+   "z": -6.100498020057913,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6932865127867363,
+   "parts": {
+    "surprise": 0.973,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "in the last note's theme \"Not less of everything: the household keeps the essentials and cuts the extras (Chewy beats, Campbell's soup up, snacks down)\""
+   ],
+   "attention": 0.1210026166371565,
+   "bars": 39,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T21:10:17Z",
+     "title": "Petco Reports Third Quarter 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+     "key": [
+      "Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures.",
+      "The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr.",
+      "Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments.",
+      "While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management.",
+      "A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations.",
+      "About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it."
+     ],
+     "text": "EX-99.1 2 woof-ex99_1.htm EX-99.1 Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today reported its third quarter 2026 financial results. Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures. The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr. Anderson continued: \"That said, while sales were positive through September, industry headwinds impacted us in October, particularly in discretionary categories. As a result, we are taking a more measured view for the balance of the year as we navigate a volatile backdrop. Our underlying conviction in our strategic path remains unchanged as we continue to advance the initiatives that we believe will drive our long-term growth.\" Q3 2026 Overview For the third quarter of 2026 compared to the third quarter of 2025: \u2022 Net sales of $1.5 billion decreased 0.3%; comparable sales increased 0.2%. \u2022 Gross profit was $564.2 million; gross margin rate decreased 22 basis points to 38.6% of net sales, compared to $569.0 million or 38.9% of net sales. \u2022 Operating income was $28.7 million compared to $29.2 million; operating margin was flat at 2.0%. \u2022 Net loss was $1.0 million versus net income of $9.3 million. \u2022 Adjusted EBITDA2 was $100.9 million versus $98.6 million. \u2022 The Company closed 2 net stores, ending the quarter with 1,375 stores. Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments. While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management. This discipline, together with our strengthened balance sheet, positions us to navigate this period of volatility from a place of financial strength as we continue executing on our long-term economic model.\" Q3 2026 Balance Sheet and Cash Flow \u2022 Ending cash balance was $207.9 million compared to $237.4 million last year. \u2022 Inventory increased 2.8% year-over-year and was down 7.7% on a 2-year basis. \u2022 Cash provided by operating activities year-to-date was $162.7 million compared to $160.5 million last year. \u2022 Free cash flow2 was $51.5 million year-to-date versus $70.6 million year-to-date last year. \u2022 Total debt was $1.41 billion, down from $1.59 billion last year. \u2022 As announced on September 2, 2026, the Company prepaid $75.0 million in debt early in the third quarter, underscoring its commitment to lowering its leverage ratio1 to 2x. 2026 Outlook The Company is providing its outlook for the fourth quarter of 2026 and updating its fiscal 2026 outlook as set forth below. Assumptions in the outlook include that economic conditions, currency rates and the tax and regulatory landscape remain generally consistent, and that current tariffs on imports into the U.S. from China and other countries as of December 8, 2026, will remain at current levels. Additionally, the outlook assumes no additional IEEPA tariff refunds are received for the balance of the year. Fourth Quarter 2026 Outlook Q4 2026 Outlook* Net Sales Down 2.0% to 1.0% year-over-year Adjusted EBITDA2 $94 million to $98 million 2 Full Year 2026 Outlook FY 2026 Prior Outlook FY 2026 Current Outlook Net Sales Flat to up 1.5% year-over-year Down 0.5% to 0.3% year-over-year Adjusted EBITDA* $415 million to $430 million $415 million to $419 million Net Interest Expense ~$122 million ~$115 million Capital Expenditures ~$140 million ~$145 million Depreciation & Amortization ~$200 million ~$200 million Net Store Closures 15-20 15-20 (1) Leverage ratio is defined as net debt2 divided by Adjusted EBITDA2. (2) Adjusted EBITDA, Net Debt and Free Cash Flow are non-GAAP financial measures. See \u201cNon-GAAP Financial Measures\u201d for additional information on non-GAAP financial measures and a reconciliation to the most comparable GAAP measures. * Adjusted EBITDA is a non-GAAP financial measure and has not been reconciled to the most comparable GAAP outlook because it is not possible to do so without unreasonable efforts due to the uncertainty and potential variability of reconciling items, which are dependent on future events and often outside of management\u2019s control and which could be significant. Because such items cannot be reasonably predicted with the level of precision required, we are unable to provide outlook for the comparable GAAP measures. Forward-looking estimates of Adjusted EBITDA are made in a manner consistent with the relevant definitions and assumptions noted herein and in our filings with the Securities and Exchange Commission. Earnings Conference Call Webcast Information: Management will host an earnings conference call on December 8, 2026, at approximately 4:15 PM Eastern Time to discuss the Company\u2019s financial results. A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations. A replay of the webcast will be available through the same link approximately two hours after the conference call. About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it. We believe in the universal truths of pet parenthood \u2014 th"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/petco-woof-q3-2026-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T15:08:27Z",
+     "key": [
+      "Total Debt -- $1.41 billion, a reduction of $187 million year over year supported by a voluntary $75 million early debt repayment during the quarter.",
+      "Fourth Quarter Net Sales Outlook -- Expected to decline 2% to 1% year over year, reflecting a more measured view following volatility in October.",
+      "Fourth Quarter Adjusted EBITDA Outlook -- Projected between $94 million to $98 million, incorporating anticipated supply chain pressures and services labor deleverage.",
+      "Fiscal 2026 Adjusted EBITDA Outlook -- Narrowed to a range of $415 million to $419 million, compared to the previous range of $415 million to $430 million.",
+      "Fiscal 2026 Net Sales Outlook -- Updated to a range of a 0.5% to 0.3% decline versus the prior year, with assumptions for flat to slightly positive full-year comparable sales.",
+      "Net Interest Expense -- Expected to be approximately $115 million for the year, lowered from the prior guidance of $122 million due to nonrecurring interest income."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,246.65 -0.1% -10.43 DJI 50,671.94 -0.1% -66.86 NASDAQ 24,006.47 -0.1% -19.63 Bitcoin $50,552.00 +7.9% +$3,682.32 ANT $119.93 +2.7% +$3.13 SPCX $136.68 +1.2% +$1.56 AAPL $351.81 -0.6% -$2.24 AMZN $258.48 -0.4% -$0.95 GOOG $277.93 -0.8% -$2.13 META $646.39 -2.2% -$14.23 MSFT $458.04 -4.0% -$18.85 NVDA $132.87 +2.3% +$3.01 TSLA $356.19 -2.3% -$8.51 Free ArticleExplore Premium Services Earnings Call Transcript Petco (WOOF) Q3 2026 Earnings Call Transcript Comparable sales grew again, yet October's slowdown and cost pressures clouded results. By Motley Fool Transcribing \u2013 Dec 9, 2026 at 10:08AM EST Image source: The Motley Fool. DATE Tuesday, Dec. 8, 2026 CALL PARTICIPANTS Vice President, Investor Relations and Treasurer - Roxanne Felice Meyer Chief Executive Officer - Joel D. Anderson Chief Financial Officer - Sabrina Louise Simmons TAKEAWAYS Net Sales -- $1.46 billion, representing a decrease of 0.3% year over year as growth in consumables was offset by declines in discretionary categories. Comparable Sales -- Increased 0.2%, marking the third consecutive quarter of positive growth despite a significant industry-wide deceleration in October. Adjusted EBITDA -- $100.9 million, compared to $98.6 million in the prior year, as disciplined expense management offset margin pressures. Gross Margin Rate -- 38.6%, a decrease of 22 basis points year over year driven by higher-than-expected supply chain inflation and deleverage in the services segment. Net Loss -- $1.0 million, compared to net income of $9.3 million in the third quarter of the prior year. Total Debt -- $1.41 billion, a reduction of $187 million year over year supported by a voluntary $75 million early debt repayment during the quarter. AutoShip Sales -- Accounted for over 50% of total digital sales, with management noting that AutoShip customers spend two to three times more than non-AutoShip customers. Multichannel Customer Value -- Management reported that customers shopping across multiple channels generate approximately fivefold higher net sales per active customer than single-channel shoppers. Store Format Remodels -- Approaching double-digit comparable sales increases versus control groups across the 12 locations currently utilizing the new format. Consumables Sales -- Accelerated for the second consecutive quarter, led by momentum in cat nutrition, veterinary diets, and fresh frozen offerings. Active Customer Count -- Increased year over year for the first time in several quarters, supported by thousands of new weekly AutoShip sign-ups at the point of sale. Fourth Quarter Net Sales Outlook -- Expected to decline 2% to 1% year over year, reflecting a more measured view following volatility in October. Fourth Quarter Adjusted EBITDA Outlook -- Projected between $94 million to $98 million, incorporating anticipated supply chain pressures and services labor deleverage. Fiscal 2026 Adjusted EBITDA Outlook -- Narrowed to a range of $415 million to $419 million, compared to the previous range of $415 million to $430 million. Fiscal 2026 Net Sales Outlook -- Updated to a range of a 0.5% to 0.3% decline versus the prior year, with assumptions for flat to slightly positive full-year comparable sales. Capital Expenditures -- Projected at approximately $145 million for the full year, primarily focused on the company's store remodel program. Net Interest Expense -- Expected to be approximately $115 million for the year, lowered from the prior guidance of $122 million due to nonrecurring interest income. Inventory -- $634.9 million, an increase of 2.8% year over year to support new assortments, though inventory remains down 7.7% on a two-year basis. Free Cash Flow -- $51.5 million year-to-date, reflecting disciplined inventory management and operational control. Operating Income -- $28.7 million, or 2% of"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103249/petco-shares-fall-19-as-third-quarter-sales-and-earnings-miss-and-full-year-outlook-is-cut-1103249.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T14:30:00Z",
+     "key": [
+      "Net sales fell 0.3% to $1.46 billion, missing analysts' expectations by about $10 million, while diluted earnings per share were zero, compared with the $0.03 expected.",
+      "Comparable sales rose 0.2%, marking a third consecutive quarter of growth, while consumables growth accelerated for a second consecutive quarter.",
+      "Gross margin fell 0.3 percentage points to 38.6% from 38.9%, while operating income declined to $28.7 million from $29.2 million and operating margin remained unchanged at 2.0%.",
+      "Petco reported a net loss of $1 million, compared with net income of $9.3 million a year earlier, as an income tax expense of $11.3 million replaced a tax benefit of $6.3 million.",
+      "For the full year, Petco now expects adjusted EBITDA of $415 million to $419 million, having previously guided to $415 million to $430 million.",
+      "It forecasts fourth-quarter net sales to decline by 1% to 2% year on year, with adjusted EBITDA of $94 million to $98 million."
+     ],
+     "text": "What are you searching for? Retail & Consumer Written by: Sorab Ghaswalla Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Sorab Ghaswalla With over four decades of experience in global journalism, communications, digital strategy, and emerging technologies, Sorab Ghaswalla brings a rare combination of editorial depth, storytelling expertise, and AI-driven organisation innovation. Over the last 15 years, he expanded his role from newsroom professional to content strategist and digital marketer. For the past four years, he has been deeply engaged in the field of artificial intelligence, positioning himself as an AI... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Petco Health and Wellness Company Inc. ( NASDAQ:WOOF ) View Price & Profile Petco shares fall 19% as third-quarter sales and earnings miss Published: 09:30 09 Dec 2026 EST Petco Health and Wellness Company Inc. (NASDAQ:WOOF), the US pet supplies and services retailer, saw its shares fall about 19% in premarket trading on Wednesday after third-quarter earnings and revenue missed analysts' forecasts and it lowered the upper end of its full-year adjusted EBITDA guidance. Net sales fell 0.3% to $1.46 billion, missing analysts' expectations by about $10 million, while diluted earnings per share were zero, compared with the $0.03 expected. Chief executive Joel Anderson said sales were positive through September but industry headwinds affected the business in October, particularly in discretionary categories, prompting the company to take a more measured view for the rest of the year. Comparable sales rose 0.2%, marking a third consecutive quarter of growth, while consumables growth accelerated for a second consecutive quarter. Gross margin fell 0.3 percentage points to 38.6% from 38.9%, while operating income declined to $28.7 million from $29.2 million and operating margin remained unchanged at 2.0%. Petco reported a net loss of $1 million, compared with net income of $9.3 million a year earlier, as an income tax expense of $11.3 million replaced a tax benefit of $6.3 million. Adjusted EBITDA, a measure of earnings before interest, tax, depreciation, amortisation and certain other items, rose to $100.9 million from $98.6 million, in line with the company's outlook. For the full year, Petco now expects adjusted EBITDA of $415 million to $419 million, having previously guided to $415 million to $430 million. It forecasts fourth-quarter net sales to decline by 1% to 2% year on year, with adjusted EBITDA of $94 million to $98 million. Tota"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire ..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- **Petco** (f:WOOF:1, https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm): \"Net sales of $1.5 billion decreased 0.3%; comparable sales increased 0.2%\"; gross margin \u221222 bp to 38.6%; adjusted EBITDA $100.9 million vs $98.6 million; chief execu..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...-close note for Tuesday's close, committed 2430689). Themes: \"Sellers to the household report a weaker autumn: Petco cuts its year, Lululemon's Americas sales fall 19%\" (verified; WOOF, LULU; read_through CHWY) and \"The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment\" (inferred; SNPS, NAVN). Singles MOD (reported), NRIX, ORA (verified), MBX (reported). Unexplained FNF, ROP, SW, MDGL, HLF. ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.100498020057913,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.4,
+      0.00032
+     ],
+     [
+      "NKE",
+      0.4,
+      0.01687
+     ],
+     [
+      "MBC",
+      0.4,
+      0.00553
+     ],
+     [
+      "CHWY",
+      0.39,
+      0.30579
+     ],
+     [
+      "TGT",
+      0.39,
+      -0.00766
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NUS",
+   "company": "NU SKIN ENTERPRISES, INC.",
+   "move": 0.418282516775369,
+   "z": 14.99025559018612,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6271756728174139,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.994,
+    "news": 0.5,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.6
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-09T15:22Z",
+    "cash covers about 2.8 quarters of losses"
+   ],
+   "attention": 0.06974798309288613,
+   "bars": 18,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-09T15:22:09Z",
+     "title": "Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises",
+     "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047473/ef20087430_ex99-1.htm",
+     "key": [
+      "All outstanding shares of Nu Skin common stock will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million.",
+      "The purchase price represents a premium of 46.8% to Nu Skin\u2019s closing stock price on Dec. 8.",
+      "The transaction has been approved by Nu Skin\u2019s Board of Directors.",
+      "The firm was founded with a long-term investment philosophy and is committed to partnering with empowering businesses and their leadership teams to help build stronger businesses over time. \u201cToday is a landmark moment for Nu Skin.",
+      "Lund, co-founder of Nu Skin Enterprises and executive chairman of the company\u2019s board of directors. \u201cWhen we founded Nu Skin, we believed that everyone should have the opportunity to improve their own lives and the lives of others through entrepreneurship, personal development and leadership.",
+      "I believe our best work is still ahead of us.\u201d Sandlot Partners to Acquire Nu Skin Enterprises page 3 Transaction Details The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including approval by Nu Skin stockholders and receipt of required regulatory approvals."
+     ],
+     "text": "EX-99.1 2 ef20087430_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises All-cash transaction delivers significant and certain value for Company stockholders; $5.30 per share purchase price represents a 46.8% premium to latest closing stock price Transaction to deliver compelling value for stockholders while renewing Nu Skin\u2019s founding commitment to empowering people around the world to look, feel and live better PROVO, Utah \u2014 Dec. 9, 2026 \u2014 Nu Skin Enterprises, Inc. (NYSE: NUS) today announced that it has entered into a definitive agreement to be acquired by an investment group led by Sandlot Partners and including Nu Skin founders and other investors. All outstanding shares of Nu Skin common stock will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million. The purchase price represents a premium of 46.8% to Nu Skin\u2019s closing stock price on Dec. 8. The transaction has been approved by Nu Skin\u2019s Board of Directors. Sandlot Partners is a private investment firm founded by Utah entrepreneur Casey Baugh. Its mission \u2013 \u201cAmplify Dreamers\u201d \u2013 reflects a belief that extraordinary things happen when people have the opportunity and support to succeed. The firm was founded with a long-term investment philosophy and is committed to partnering with empowering businesses and their leadership teams to help build stronger businesses over time. \u201cToday is a landmark moment for Nu Skin. This transaction delivers compelling and certain value to our stockholders and brings us a partner who shares our belief in what makes Nu Skin special,\u201d said Steven J. Lund, co-founder of Nu Skin Enterprises and executive chairman of the company\u2019s board of directors. \u201cWhen we founded Nu Skin, we believed that everyone should have the opportunity to improve their own lives and the lives of others through entrepreneurship, personal development and leadership. With Sandlot, we have a partner who will build on what our people have achieved and carry forward the values and entrepreneurial spirit that have defined Nu Skin from the start.\u201d Sandlot Partners to Acquire Nu Skin Enterprises page 2 \u201cI built my career in sales, so I understand the ambition, dedication and relationships behind every successful sales leader,\u201d said Casey Baugh, managing partner of Sandlot Partners. \u201cNu Skin has spent more than 40 years creating opportunities for people to build a better future for themselves and their families. We are honored to partner with its founders, management and employees to carry that legacy forward. At Sandlot, our mission is to amplify dreamers. Our focus here is simple: help Nu Skin\u2019s sales leaders succeed and invest in the company\u2019s future for the long term.\u201d \u201cI\u2019m pleased with the value this transaction delivers to stockholders who have invested in our success as we continue to build for the future,\u201d said Ryan Napierski, president and CEO of Nu Skin Enterprises. \u201cWhen we went public in 1996, we set out to bring entrepreneurial opportunity around the globe. Today we operate in nearly 50 markets on six continents. With our founders and Sandlot, we\u2019ll build on that global reach and empower our leaders with the greatest opportunities, products and culture to grow enduring businesses for years to come.\u201d Founders\u2019 Vision for the Future \u201cWe founded Nu Skin more than 40 years ago on the belief that improving other people\u2019s lives could be a rocket ship of opportunity,\u201d said Blake Roney, co-founder of Nu Skin Enterprises and an investor in the transaction. \u201cWe have proven that thesis with more than $22 billion paid in cumulative sales compensation. The Nu Skin family has purchased and donated nearly 1 billion meals for malnourished children, and that is just a fraction of the good that has occurred. We are excited to add more fuel to the rocket ship and partner with Casey and his team at Sandlot, who are fully committed to our amazing sales leaders and their extraordinary accomplishments.\u201d \u201cWe built Nu Skin by sharing products and an opportunity we believed in \u2013 one demo at a time. Along the way, it became a family to me and a powerful vehicle for changing lives,\u201d said Sandie Tillotson, co-founder of Nu Skin Enterprises and chairwoman of the Nu Skin Force for Good Foundation. \u201cOver four decades, we turned that simple act of sharing into a global business that set a new standard for our industry. I believe in our people and our founding mission as deeply today as I did in the beginning. Together with Sandlot and our sales leaders, I look forward to renewing that founding spirit, creating new opportunities for growth and building on our legacy as a force for good. I believe our best work is still ahead of us.\u201d Sandlot Partners to Acquire Nu Skin Enterprises page 3 Transaction Details The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including approval by Nu Skin stockholders and receipt of required regulatory approvals. Upon completion of the transaction, Nu Skin will become a private company and its common stock will no longer be listed and traded on the NYSE. BofA Securities acted as exclusive financial advisor and Simpson Thacher & Bartlett LLP acted as legal counsel to Nu Skin Enterprises. McGuireWoods acted as legal counsel to Sandlot Partners. About Nu Skin Enterprises, Inc. The Nu Skin Enterprises, Inc. (NYSE: NUS) family of companies includes Nu Skin and Rhyz Inc. Nu Skin is an intelligent beauty and wellness company, powered by a dynamic affiliate opportunity platform, which operates in nearly 50 markets worldwide. Backed by more than 40 years of scientific research, the company\u2019s products help people look, feel and live their best with brands including Nu Skin\u00ae personal care, Pharmanex\u00ae nutrition and ageLOC\u00ae anti-aging, which includes an award-winning line of beauty and wellness device systems. Formed in 2018, Rhyz is a synergistic ecosy"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nu-skin-stock-surges-42-172521321.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T17:25:21Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Under the terms of the agreement, Nu Skin stockholders will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million.",
+      "The purchase price represents a 46.8% premium to Nu Skin's closing stock price on December 8 and has been approved by the company's Board of Directors.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including approval by Nu Skin stockholders and receipt of required regulatory approvals.",
+      "The acquiring group includes Nu Skin founders and other investors alongside Sandlot Partners."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 18m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 18m S&P 500 7,241.02 -16.06 -0.22% Dow 30 50,661.79 -77.01 -0.15% Nasdaq 23,975.59 -50.51 -0.21% Russell 2000 2,724.99 +8.49 +0.31% 10-Yr Bond 4.9730 -0.0310 -0.62% VIX 21.53 -0.30 -1.38% Gold 3,807.80 +10.70 +0.28% Bitcoin USD 50,765.82 +3,881.88 +8.28% Crude Oil Jan 27 82.21 -0.08 -0.10% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT Nu Skin stock surges 42% on Sandlot Partners acquisition deal Luke Juricic Wed, December 9, 2026 at 9:25 AM PST 2 min read NUS +41.69% Investing.com -- Nu Skin Enterprises Inc (NYSE:NUS) stock rose 42.2% on Wednesday after the company announced it had entered into a definitive agreement to be acquired by an investment group led by Sandlot Partners, a private investment firm founded by Utah entrepreneur Casey Baugh, in an all-cash transaction. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Under the terms of the agreement, Nu Skin stockholders will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million. The purchase price represents a 46.8% premium to Nu Skin's closing stock price on December 8 and has been approved by the company's Board of Directors. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The transaction is expected to close in the first half of 2027, subject to customary closing conditions, including approval by Nu Skin stockholders and receipt of required regulatory approvals. Upon completion, Nu Skin will become a private company and its common stock will no longer be listed on the NYSE. The acquiring group includes Nu Skin founders and other investors alongside Sandlot Partners. BofA Securities acted as exclusive financial advisor to Nu Skin Enterprises, with Simpson Thacher & Bartlett LLP serving as legal counsel. McGuireWoods acted as legal counsel to Sandlot Partners. Original Article Nu Skin stock surges 42% on Sandlot Partners acquisition deal Nurix stock rises as Sanofi returns STAT6 program rights BMO names its top self storage REIT pick for 2027 Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investment-group-led-sandlot-partners-142300122.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T14:23:00Z",
+     "key": [
+      "All outstanding shares of Nu Skin common stock will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million.",
+      "The purchase price represents a premium of 46.8% to Nu Skin's closing stock price on Dec. 8.",
+      "The transaction has been approved by Nu Skin's Board of Directors.",
+      "The firm was founded with a long-term investment philosophy and is committed to partnering with empowering businesses and their leadership teams to help build stronger businesses over time. \"Today is a landmark moment for Nu Skin.",
+      "This transaction delivers compelling and certain value to our stockholders and brings us a partner who shares our belief in what makes Nu Skin special,\" said Steven J.",
+      "Lund, co-founder of Nu Skin Enterprises and executive chairman of the company's board of directors. \"When we founded Nu Skin, we believed that everyone should have the opportunity to improve their own lives and the lives of others through entrepreneurship, personal development and leadership."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 18m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 18m S&P 500 7,241.02 -16.06 -0.22% Dow 30 50,661.79 -77.01 -0.15% Nasdaq 23,975.59 -50.51 -0.21% Russell 2000 2,724.99 +8.49 +0.31% 10-Yr Bond 4.9730 -0.0310 -0.62% VIX 21.53 -0.30 -1.38% Gold 3,807.80 +10.70 +0.28% Bitcoin USD 50,765.82 +3,881.88 +8.28% Crude Oil Jan 27 82.21 -0.08 -0.10% US Private Equity 10,636.83 0.00 0.00% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises Business Wire Wed, December 9, 2026 at 6:23 AM PST 11 min read NUS +41.55% All-cash transaction delivers significant and certain value for Company stockholders; $5.30 per share purchase price represents a 46.8% premium to latest closing stock price Transaction to deliver compelling value for stockholders while renewing Nu Skin's founding commitment to empowering people around the world to look, feel and live better PROVO, Utah, December 09, 2026--(BUSINESS WIRE)--Nu Skin Enterprises, Inc. (NYSE: NUS) today announced that it has entered into a definitive agreement to be acquired by an investment group led by Sandlot Partners and including Nu Skin founders and other investors. All outstanding shares of Nu Skin common stock will receive $5.30 per share in cash, representing an aggregate enterprise value of approximately $320 million. The purchase price represents a premium of 46.8% to Nu Skin's closing stock price on Dec. 8. The transaction has been approved by Nu Skin's Board of Directors. Sandlot Partners is a private investment firm founded by Utah entrepreneur Casey Baugh. Its mission \u2013 \"Amplify Dreamers\" \u2013 reflects a belief that extraordinary things happen when people have the opportunity and support to succeed. The firm was founded with a long-term investment philosophy and is committed to partnering with empowering businesses and their leadership teams to help build stronger businesses over time. \"Today is a landmark moment for Nu Skin. This transaction delivers compelling and certain value to our stockholders and brings us a partner who shares our belief in what makes Nu Skin special,\" said Steven J. Lund, co-founder of Nu Skin Enterprises and executive chairman of the company's board of directors. \"When we founded Nu Skin, we believed that everyone should have the opportunity to improve their own lives and the lives of others through entrepreneurship, personal development and leadership. With Sandlot, we have a partner who will build on what our people have achieved and carry forward the values and entrepreneurial spirit that have defined Nu Skin from the start.\" \"I built my career in sales, so I understand the ambition, dedication and relationships behind every successful sales leader,\" said Casey Baugh, managing partner of Sandlot Partners. \"Nu Skin has spent more than 40 years creating opportunities for people to build a better future for themselves and their families. We are honored to partner with its founders, management and employees to carry that legacy forward. At Sandlot, our mission is to amplify dreamers. Our focus here is simple: help Nu Skin's sales leaders succeed and invest in the company's future for the long term.\" \"I'm pleased with the value this transaction delivers to stockholders who have invested in our success as we continue to build for the future,\" said Ryan Napierski, president and CEO of Nu Skin Enterprises. \"When we went public in 1996, we set out to bring entrepreneurial opportunity around the globe. Today we operate in nearly 50 markets on six continents. With our founders and Sandlot, we'll build on that global reach and empower our leaders with the greatest opportunities, products and culture to grow enduring businesses for "
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 14.99025559018612,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HLF",
+      0.51,
+      -0.02447
+     ],
+     [
+      "EPC",
+      0.5,
+      -0.00464
+     ],
+     [
+      "HVT",
+      0.46,
+      0.00569
+     ],
+     [
+      "CSV",
+      0.45,
+      0.00618
+     ],
+     [
+      "SPB",
+      0.45,
+      -0.02975
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PLAB",
+   "company": "PHOTRONICS INC",
+   "move": -0.22019367377517918,
+   "z": -4.531805401474042,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5902327898028353,
+   "parts": {
+    "surprise": 0.58,
+    "unexplained": 0.976,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "48 stocks moved closely with it over the year"
+   ],
+   "attention": 0.0512661733398585,
+   "bars": 46,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T12:01:02Z",
+     "title": "Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm",
+     "key": [
+      "EX-99.1 2 ef20087395_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn.",
+      "December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026.",
+      "First Quarter Fiscal 2027 Guidance For the first quarter of fiscal 2027, Photronics expects: \u2022 Revenue to be between $203 million and $223 million, \u2022 Operating margin to be between 14% and 18%, and \u2022 Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share.",
+      "Estimated Non-GAAP diluted earnings per share attributable to Photronics, Inc. shareholders is a Non-GAAP financial measure.",
+      "The call will be broadcast live and on-demand on the Events and Presentations link on the Photronics website.",
+      "About Photronics Photronics is a leading worldwide manufacturer of integrated circuit (IC) and flat panel display (FPD) photomasks, which are high precision photographic quartz or glass plates that contain microscopic images of electronic circuits."
+     ],
+     "text": "EX-99.1 2 ef20087395_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn. December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026. Commenting on the fourth quarter performance, Chairman and CEO George Macricostas said, \u201cHigh end IC achieved record levels driving Q4 revenue above the mid-point of our guidance range. Looking ahead, electronics for emerging markets continue to be disrupted by tight memory conditions weighing on near term visibility. As 2027 progresses, we expect the U.S. to increase as a percentage of total revenue following initial shipments out of the Allen expansion and the positioning of our Boise facility.\u201d Full Year Fiscal 2026 Results \u2022 Revenue was $871.4 million, an increase of 2.6% year-over-year. \u2022 Operating margin was 21.6%, compared with 24.5% in 2025. \u2022 GAAP net income attributable to Photronics, Inc. shareholders was $122.7 million, or $2.09 per diluted share, compared with $136.4 million, or $2.28 per diluted share in 2025. \u2022 Non-GAAP net income attributable to Photronics, Inc. shareholders was $122.5 million, or $2.09 per diluted share, compared with $120.6 million, or $2.01 per diluted share in 2025. \u2022 IC revenue was $625.7 million, up 1.7% year-over-year. \u2022 FPD revenue was $245.7 million, up 4.9% year-over-year. \u2022 Cash generated from operating activities was $302.2 million, and cash invested in organic growth through capital expenditures was $257.6 million. Fourth Quarter Fiscal 2026 Results \u2022 Revenue was $220.3 million, an increase of 2.1% year-over-year and 2.0% sequentially. \u2022 Operating margin was 20.6%, compared with 24.1% in the fourth quarter of 2025 and 21.1% in the third quarter of 2026. \u2022 GAAP Net income attributable to Photronics, Inc. shareholders was $19.4 million, or $0.33 per diluted share, compared with $61.8 million, or $1.07 per diluted share, in the fourth quarter of 2025 and $28.9 million, or $0.49 per diluted share, in the third quarter of 2026. \u2022 Non-GAAP Net income attributable to Photronics, Inc. shareholders was $32.5 million, or $0.55 per diluted share, compared with $34.6 million, or $0.60 per diluted share in the fourth quarter of 2025 and $29.4 million, or $0.50 per diluted share, in the third quarter of 2026. \u2022 IC revenue was $158.2 million, an increase of 0.5% year-over-year and 2.3% sequentially. \u2022 FPD revenue was $62.1 million, an increase of 6.5% year-over-year and 1.1% sequentially. \u2022 Cash, cash equivalents and short-term investments at the end of the quarter were $639.9 million, of which $528.8 million was associated with our Joint Ventures, of which we own 50.01%. \u2022 Cash generated from operating activities was $81.6 million, and cash invested in organic growth through capital expenditures was $127.2 million. First Quarter Fiscal 2027 Guidance For the first quarter of fiscal 2027, Photronics expects: \u2022 Revenue to be between $203 million and $223 million, \u2022 Operating margin to be between 14% and 18%, and \u2022 Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share. Estimated Non-GAAP diluted earnings per share attributable to Photronics, Inc. shareholders is a Non-GAAP financial measure. Please refer to \u201cNon-GAAP Financial Measures\u201d below for details regarding this measure, as well as the tables providing a reconciliation of historical non-GAAP financial measures to the most comparable U.S. GAAP measures. Earnings Conference Call and Webcast An earnings conference call and webcast to discuss these results is scheduled for 8:30 a.m. Eastern time on December 9, 2026. The call will be broadcast live and on-demand on the Events and Presentations link on the Photronics website. Analysts and investors who wish to participate in the Q&A portion of the call should click Conference Registration. It is suggested that participants register fifteen minutes prior to the call's scheduled start time. About Photronics Photronics is a leading worldwide manufacturer of integrated circuit (IC) and flat panel display (FPD) photomasks, which are high precision photographic quartz or glass plates that contain microscopic images of electronic circuits. Photomasks are a key element in the manufacture of ICs and FPDs and are used as masters to transfer circuit patterns onto semiconductor wafers and FPD substrates. Founded in 1969, Photronics has been a trusted photomask supplier for over 57 years. The company operates 11 strategically located manufacturing facilities in Asia, Europe, and North America. Additional information on the company can be accessed at www.photronics.com. Forward-Looking Statements Certain statements in this press release constitute \u201cforward-looking statements\u201d regarding our industry, our strategic position, and our financial and operating results. These forward-looking statements are subject to a number of risks and uncertainties that could cause actual results, performance or achievements to differ materially. Please refer to Item 1A \u201cRisk Factors\u201d in our Annual Report on Form 10-K for the fiscal year ended October 31, 2025 and other subsequent filings with the Securities and Exchange Commission. These documents contain and identify important factors that could cause our actual results to differ materially from those contained in these forward-looking statements. Although we believe that the expectations reflected in the forward-looking statements are reasonable, we cannot guarantee future results, levels of activity, performance, or achievements. We are under no duty to update any of the forward-looking statements after the date of this release to conform these statements to actual results. Non-GAAP Financial Measures Non-GAAP Net Income attributable to Photronics, Inc. shareholders and non-GAAP diluted earnings per share at"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions?ref=yahoofinance&tlnk=yf-261209-8x9jj7cm&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T17:08:23Z",
+     "key": [
+      "Capex rises to $300 million to $350 million in fiscal 2027 as operating margin is guided down to 14% to 18%.",
+      "Photronics (PLAB) beat on its fiscal fourth quarter, then guided the next one well below expectations, and the stock sank 22% today.",
+      "A record quarter, then a big miss Fourth-quarter revenue rose 2.1% to $220.3 million, and non-GAAP EPS of $0.55 topped the $0.48 analysts expected, on record high-end IC sales.",
+      "But for the quarter ending Jan. 31, Photronics guided revenue of $203 million to $223 million against a $228.65 million consensus, and EPS of $0.26 to $0.39 against $0.53.",
+      "Going into the report, analysts expected EPS to grow in fiscal 2027: Photronics (PLAB): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (years to October) (TIKR) To hit that $2.08, Photronics would now need about $0.56 to $0.61 a quarter for the rest of the year, more than the $0.55 it just earned.",
+      "See Photronics\u2019 Analyst Ratings Spending into the slowdown Photronics expects $300 million to $350 million of capex in fiscal 2027, more than the $302.2 million of operating cash it generated in fiscal 2026."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing Photronics Sinks 22% on Weak Outlook as CEO Blames \u201cTight Memory Conditions\u201d David Hanson \u2022 4 minute read Reviewed by: David Hanson Last updated Dec 9, 2026 @kentoh from Getty Images via Canva, @Aleksandr Grechanyuk from Getty Images via Canva Key Takeaways Photronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm\u2019s handset business. Capex rises to $300 million to $350 million in fiscal 2027 as operating margin is guided down to 14% to 18%. The stock looks cheaper after the drop, but its estimates predate this guide. Photronics (PLAB) beat on its fiscal fourth quarter, then guided the next one well below expectations, and the stock sank 22% today. Chairman and CEO George Macricostas said \u201celectronics for emerging markets continue to be disrupted by tight memory conditions,\u201d the same squeeze Qualcomm (QCOM) has been fighting in phones. A record quarter, then a big miss Fourth-quarter revenue rose 2.1% to $220.3 million, and non-GAAP EPS of $0.55 topped the $0.48 analysts expected, on record high-end IC sales. But for the quarter ending Jan. 31, Photronics guided revenue of $203 million to $223 million against a $228.65 million consensus, and EPS of $0.26 to $0.39 against $0.53. Operating margin is guided to 14% to 18%, from 20.6%. Going into the report, analysts expected EPS to grow in fiscal 2027: Photronics (PLAB): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (years to October) (TIKR) To hit that $2.08, Photronics would now need about $0.56 to $0.61 a quarter for the rest of the year, more than the $0.55 it just earned. The memory squeeze moves downstream New chip designs drive mask orders. On the call, management said pricier memory is making cheaper electronics for emerging markets more expensive, slowing design releases. So mainstream IC revenue fell 6% to $86.0 million while the high end set a record. Qualcomm feels it too: its handset chip revenue fell 26% to $5.14 billion in its quarter ended Sept. 27, and it plans for global handset units to be flat to down in calendar 2027. Analysts expect its normalized EPS to fall about 9% in fiscal 2027. Photronics\u2019 guide suggests the squeeze on cheaper electronics isn\u2019t easing yet, which puts more weight on Qualcomm\u2019s push into data centers and cars. See analyst ratings on Photronics (it\u2019s free): See the full breakdown of Buy, Hold, and Sell ratings on Photronics, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Photronics\u2019 Analyst Ratings Spending into the slowdown Photronics expects $300 million to $350 million of capex in fiscal 2027, more than the $302.2 million of operating cash it generated in fiscal 2026. Macricostas expects the U.S. to grow as a share of revenue \u201cfollowing initial shipments out of the Allen expansion and the positioning of our Boise facility,\u201d but the company sees Allen\u2019s revenue growing only gradually. Before today, the stock traded at 12x forward earnings, right at its five-year average: Photronics (PLAB): forward (NTM) P/E, last 5 years (TIKR) The drop takes it to about 10x, on estimates that look too high now. The way I see it, the selloff is fair: spending is climbing just as the mainstream business softens. Of course, if memory supply loosens, this could be a one-quarter air pocket. The next report, likely in early March, should show whether operating margin can get back toward 20%. So what is Photronics stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Photronics could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. V"
+    },
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/photronics-plab-q4-2026-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T16:37:34Z",
+     "key": [
+      "Macricostas President and Chief Financial Officer - Eric Rivera Senior Executive, Asia - Frank Lee TAKEAWAYS Revenue -- $220.3 million, up 2.1% versus the fourth quarter of fiscal 2025 and exceeding the midpoint of management's guidance.",
+      "Non-GAAP Diluted EPS -- $0.55, compared with $0.60 in the prior year period and $0.50 in the previous quarter.",
+      "Q1 Revenue Guidance -- $203 million to $223 million, reflecting an uneven recovery and a cautious outlook due to variable demand.",
+      "Q1 Operating Margin Guidance -- 14% to 18%, driven by lower sequential sales volume and increased manufacturing capacity costs.",
+      "Q1 Non-GAAP Diluted EPS Guidance -- $0.26 to $0.39, influenced by unfavorable product mix coming out of joint ventures in Asia.",
+      "SUMMARY Photronics (PLAB -21.96%) reported fourth quarter results that reached the high end of its earnings guidance, suppo"
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,246.65 -0.1% -10.43 DJI 50,671.94 -0.1% -66.86 NASDAQ 24,006.47 -0.1% -19.63 Bitcoin $50,552.00 +7.9% +$3,682.32 ANT $119.93 +2.7% +$3.13 SPCX $136.68 +1.2% +$1.56 AAPL $351.81 -0.6% -$2.24 AMZN $258.48 -0.4% -$0.95 GOOG $277.93 -0.8% -$2.13 META $646.39 -2.2% -$14.23 MSFT $458.04 -4.0% -$18.85 NVDA $132.87 +2.3% +$3.01 TSLA $356.19 -2.3% -$8.51 Free ArticleExplore Premium Services Earnings Call Transcript Photronics (PLAB) Q4 2026 Earnings Call Transcript Record high-end chip sales met a cautious outlook on weakening demand. By Motley Fool Transcribing \u2013 Dec 9, 2026 at 11:37AM EST Image source: The Motley Fool. DATE Wednesday, Dec. 9, 2026 CALL PARTICIPANTS Vice President of Investor Relations - Ted Moreau Chairman and Chief Executive Officer - George C. Macricostas President and Chief Financial Officer - Eric Rivera Senior Executive, Asia - Frank Lee TAKEAWAYS Revenue -- $220.3 million, up 2.1% versus the fourth quarter of fiscal 2025 and exceeding the midpoint of management's guidance. Non-GAAP Diluted EPS -- $0.55, compared with $0.60 in the prior year period and $0.50 in the previous quarter. High-End IC Revenue -- $72 million, reaching a record level and representing 46% of total integrated circuits revenue. FPD Revenue -- $62.1 million, increasing 6.5% versus the prior year period on the strength of high-end electronics and G8.6 orders. Operating Margin -- 20.6%, compared with 24.1% in the prior year fourth quarter, reflecting a shift in product mix and increased enterprise infrastructure spending. Full Year Revenue -- $871.4 million, representing a 2.6% increase over fiscal 2025. Q1 Revenue Guidance -- $203 million to $223 million, reflecting an uneven recovery and a cautious outlook due to variable demand. Q1 Operating Margin Guidance -- 14% to 18%, driven by lower sequential sales volume and increased manufacturing capacity costs. Q1 Non-GAAP Diluted EPS Guidance -- $0.26 to $0.39, influenced by unfavorable product mix coming out of joint ventures in Asia. Fiscal 2027 Capital Expenditures -- $300 million to $350 million, covering delayed orders from the prior year and expansions in Korea, Taiwan, and Boise. Operating Cash Flow -- $81.6 million, representing 37% of quarterly revenue. Cash and Short-term Investments -- $639.9 million, with $528.8 million associated with joint ventures in which the company holds a 50.01% interest. IC Segment Revenue -- $158.2 million, a 0.5% increase versus the prior year fourth quarter. Mainstream IC Revenue -- $86 million, a decline from the prior year fourth quarter due to node migration trends and the macro environment. Fiscal 2026 Capital Expenditures -- $257.6 million, representing a $69 million increase over the prior fiscal year. Inventory -- $67.1 million, reflecting an increase from $61.8 million at the end of fiscal 2025. Government Incentives -- $13.5 million recognized for the full year, with management maximizing U.S. incentives set to expire at the end of the calendar year. Credit Agreement -- $100 million facility entered into earlier in the week, with potential expansion to $200 million to support the capital investment cycle. Need a quote from a Motley Fool analyst? Email [email protected] RISKS Rivera stated, \"the market is certainly weakening,\" noting that management expects lower demand in the first quarter of fiscal 2027. Rivera stated, \"continued memory shortages and elevated memory prices are weighing on the middle and low end of consumer electronics for emerging markets,\" which impacts both IC and FPD design releases. Rivera noted, \"fab utilization rates remain elevated, slowing the rate of design releases,\" which contributes to a cautious outlook for the industry. SUMMARY Photronics (PLAB -21.96%) reported fourth quarter results that reached the high end of its earnings guidance, suppo"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-30",
+     "kind": "summary",
+     "text": "...nst-analyst readouts (send_later, human_request):** `trig_01KqTfqo9a7BV2DbiGyYn4K1` Dec 4 21:47Z (reports Nov 30\u2013Dec 3), `trig_017xyVhRi6R3VesPZshHrHwM` Dec 11 21:47Z (LULU, AVGO, PLAB, ADBE, PL), `trig_01XPfpqjAH9qnMberV6vTmEM` Dec 18 21:47Z (JBL, MU + full record). Procedure: `brain ingest T --skip filings news prices` per ticker, `promises build` with NO tickers, `against score`, judge per line; release revenue by hand if accounts no..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...Selling new shares into strength: A10 the morning after its jump, Ormat at a larger size\" (verified; ATEN, ORA; read_through FTNT). Singles MBX (verified f:MBX:1), MOD (reported), PLAB, DNTH, PPIH (verified). Unexplained MDGL, BLCO, INSW, HELE, FNF, ROP, SW, HLF. No calls. Threads: the Fed's decision this afternoon and Thursday's inflation report; Nvidia's 10-Q due today and Thursday's House hearing; MBX call judged Thursday's close, a ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.531805401474042,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MKSI",
+      0.58,
+      -0.00244
+     ],
+     [
+      "AMKR",
+      0.58,
+      -0.01457
+     ],
+     [
+      "FORM",
+      0.57,
+      -0.00953
+     ],
+     [
+      "BHE",
+      0.56,
+      0.00301
+     ],
+     [
+      "AEIS",
+      0.56,
+      -0.00905
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MOD",
+   "company": "MODEXUS SOLUTIONS, INC.",
+   "move": 0.23268313799757223,
+   "z": 4.74886003630813,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5761293042646246,
+   "parts": {
+    "surprise": 0.593,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.778,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal, an officer or director change",
+    "4 stories name it",
+    "17 stocks moved closely with it over the year"
+   ],
+   "attention": 0.04558150761206827,
+   "bars": 16,
+   "filings": [
+    {
+     "what": "8-K 1.01, 5.02, 8.01",
+     "at": "2026-12-09T14:17:00Z",
+     "title": "Modexus Solutions and Samsung Announce Definitive",
+     "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_ex99-1.htm",
+     "key": [
+      "TM Roh, President and CEO of Samsung Electronics, said, \u201cModexus Solutions has built a strong business with leading technologies, deep customer relationships and an experienced management team.",
+      "By combining Modexus\u2019s innovation and deep thermal-management expertise with Samsung\u2019s technology, scale and global reach, Samsung expects to deliver greater value to customers and accelerate the business\u2019s growth.",
+      "We look forward to welcoming the Modexus team to Samsung.\u201d Neil D.",
+      "Brinker, Modexus Solutions President and Chief Executive Officer, said, \u201cThis transaction delivers substantial and certain value to our shareholders and marks an exciting next chapter for Modexus.",
+      "We have transformed the Company through the consistent execution of our 80/20 operating model and strengthened our focus on data center cooling and commercial HVAC solutions.",
+      "Terms of the Transaction Under the terms of the definitive agreement, Modexus shareholders will receive $267.35 per share in cash for each share of Modexus common stock they own, representing an equity value of approximately $14.5 billion."
+     ],
+     "text": "EX-99.1 3 tm2631533d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash Combination Will Significantly Expand Samsung\u2019s Global HVAC Platform and Position Samsung to Capture Growing Demand for Mission-Critical Thermal Solutions Brings Together Modexus\u2019s Leading Data Center and Commercial HVAC Capabilities with Samsung\u2019s Global Scale, Technology Leadership and Customer Reach Modexus to Maintain Its Existing Management Team and Headquarters Following Transaction Close RACINE, Wis., December 8, 2026 \u2013 Modexus Solutions (NYSE: MOD) (\u201cModexus\u201d or the \u201cCompany\u201d), a global leader in thermal management technology and solutions, today announced a definitive agreement under which Samsung Electronics Co., Ltd. (KRX: 005930) (\u201cSamsung\u201d), a global technology company with businesses spanning consumer electronics, semiconductors and heating and cooling solutions, will acquire Modexus for $267.35 per share in cash, representing an equity value of approximately $14.5 billion. TM Roh, President and CEO of Samsung Electronics, said, \u201cModexus Solutions has built a strong business with leading technologies, deep customer relationships and an experienced management team. The Company has a differentiated position in key areas of the global HVAC market where we see continued growth and opportunity. HVAC is an important strategic priority for Samsung, and this transaction is a significant step toward Samsung\u2019s ambition to build a leading global platform in commercial HVAC and mission-critical cooling. By combining Modexus\u2019s innovation and deep thermal-management expertise with Samsung\u2019s technology, scale and global reach, Samsung expects to deliver greater value to customers and accelerate the business\u2019s growth. We look forward to welcoming the Modexus team to Samsung.\u201d Neil D. Brinker, Modexus Solutions President and Chief Executive Officer, said, \u201cThis transaction delivers substantial and certain value to our shareholders and marks an exciting next chapter for Modexus. We have transformed the Company through the consistent execution of our 80/20 operating model and strengthened our focus on data center cooling and commercial HVAC solutions. With Samsung\u2019s resources and global reach, Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees. I am proud of our team and energized to join forces with Samsung as we continue to pursue our purpose of Engineering a Cleaner, Healthier World.\u201d The combination will significantly advance Samsung\u2019s strategy to build a scaled, global HVAC and mission-critical cooling platform. Modexus has developed a differentiated portfolio of highly engineered thermal management technologies and established strong positions in commercial HVAC and the rapidly growing data center cooling market. The combination is expected to: \u00b7 Establish a global leader in mission-critical cooling, combining Modexus\u2019s differentiated data center cooling capabilities with Samsung\u2019s global technology, manufacturing and commercial platform. 1 \u00b7 Create a broader end-to-end HVAC portfolio, bringing together complementary commercial HVAC, air-handling and thermal-management technologies. \u00b7 Broaden global footprint and ability to serve customers around the world. \u00b7 Enhance customer solutions and support through investment in innovation and capacity and leveraging technical expertise to address growing customer demand for increasingly sophisticated and energy-efficient cooling solutions. \u00b7 Create new opportunities for employees through increased resources. Operating Structure and Leadership Upon closing, Modexus will operate as a standalone subsidiary of Samsung and continue to be led by Modexus\u2019s current management team. Modexus will retain its headquarters in Southeast Wisconsin, as well as its facilities in its current U.S. and global locations. Terms of the Transaction Under the terms of the definitive agreement, Modexus shareholders will receive $267.35 per share in cash for each share of Modexus common stock they own, representing an equity value of approximately $14.5 billion. Samsung expects to use cash on hand to fund the transaction, and the transaction is not subject to a financing condition. The agreement has been unanimously approved by the boards of directors of both companies. The transaction is subject to approval by the holders of at least two-thirds of the outstanding shares of Modexus common stock entitled to vote on the transaction, regulatory approvals, including the expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, clearance by the Committee on Foreign Investment in the United States and other customary closing conditions. The transaction is expected to close in mid-calendar year 2027. Advisors Barclays is acting as exclusive financial advisor, Gibson, Dunn & Crutcher LLP is acting as legal counsel and Joele Frank, Wilkinson Brimmer Katcher is acting as strategic communications advisor to Modexus Solutions. J.P. Morgan is acting as exclusive financial advisor to Samsung Electronics and Skadden, Arps, Slate, Meagher & Flom LLP is acting as legal counsel. About Modexus Solutions Modexus Solutions develops thermal innovations that lead the pace of progress. Since 1916, we have been the go-to partner in thermal management, enabling customers to reach new frontiers through engineering excellence, proprietary technologies, and collaborative systems design. Driven by the dedication of more than 9,000 employees worldwide, our portfolio of advanced commercial HVAC and data center cooling solutions delivers breakthroughs that accelerate societal progress and advance our purpose of Engineering a Cleaner, Healthier World\u2122. Modexus Solutions is a global company headquartered in Wisconsin (U.S.), with manufacturing and technology centers across North Ameri"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.the-independent.com/tech/samsung-modexus-solutions-cooling-data-center-b3099708.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T15:21:32Z",
+     "key": [
+      "Log in Samsung Electronics has agreed to buy data center cooling specialist Modexus Solutions for $14.5 billion, marking the largest overseas corporate acquisition ever undertaken by a South Korean firm.",
+      "The South Korean technology giant confirmed on Wednesday its plan to acquire Modexus, headquartered in Racine, Wisconsin, as part of a broader push into data center cooling infrastructure.",
+      "Driven by soaring profits and sales fueled by booming artificial intelligence investment, Samsung said the transaction is expected to close by mid-2027, subject to regulatory approval and standard closing conditions.",
+      "Modexus currently operates more than two dozen manufacturing facilities spanning 10 countries. (AFP/Getty) Shares in Samsung slipped by 2.8% following the public disclosure of the acquisition.",
+      "The purchase of Modexus, established in 1916, comes after Samsung bought German climate control and air technology vendor Fl\u00e4ktGroup in 2025.",
+      "Total revenue for the quarter reached a record $146 billion, securing a fourth consecutive quarter of peak revenue and profits."
+     ],
+     "text": "Thank you for registering Please refresh the page or navigate to another page on the site to be automatically logged inPlease refresh your browser to be logged in Skip to content US Edition UK EditionEdici\u00f3n en Espa\u00f1ol Log in Log in Swipe for next article Samsung buys AI cooling tech company Modexus in record $14 billion deal Modexus currently operates more than two dozen manufacturing facilities spanning 10 countries Bookmark Bookmark popover Removed from bookmarks Protesters break into Microsoft data centre site in Amsterdam Become an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Join today Already a member? Log in Samsung Electronics has agreed to buy data center cooling specialist Modexus Solutions for $14.5 billion, marking the largest overseas corporate acquisition ever undertaken by a South Korean firm. The South Korean technology giant confirmed on Wednesday its plan to acquire Modexus, headquartered in Racine, Wisconsin, as part of a broader push into data center cooling infrastructure. Driven by soaring profits and sales fueled by booming artificial intelligence investment, Samsung said the transaction is expected to close by mid-2027, subject to regulatory approval and standard closing conditions. Modexus currently operates more than two dozen manufacturing facilities spanning 10 countries. (AFP/Getty) Shares in Samsung slipped by 2.8% following the public disclosure of the acquisition. The purchase of Modexus, established in 1916, comes after Samsung bought German climate control and air technology vendor Fl\u00e4ktGroup in 2025. Samsung recorded a record quarterly operating profit of $80.5 billion during the July-September quarter, propelled by high demand for specialized memory chips used in AI applications. Total revenue for the quarter reached a record $146 billion, securing a fourth consecutive quarter of peak revenue and profits. South Korean technology companies are directing substantial investments into semiconductor production sites and data centers to further the country's AI objectives. In June, Samsung and SK Hynix disclosed plans to invest a total of 800 trillion won ($599 billion) into a new southwestern semiconductor cluster to meet growing demand. However, some market analysts doubt whether such heavy expenditure will yield proportionate returns. Furthermore, South Korea's central bank warned that the export-dependent economy is becoming excessively reliant on microchips, raising the risk of severe fallout should the artificial intelligence boom face a downturn. Most popular Popular videos Bulletin Read next Thank you for registering Please refresh the page or navigate to another page on the site to be automatically logged inPlease refresh your browser to be logged in"
+    },
+    {
+     "url": "https://www.trefis.com/stock/mod/articles/632573/what-triggered-the-move-in-modexus-stock/2026-12-09?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T14:23:05Z",
+     "key": [
+      "December 9th, 2026 \u00b7 by Trefis Team MODYTD+65.5%SPYYTD+7.1%XLIYTD+8.4% Analyze MOD \u2192 Modexus Solutions stock rose 8.2% on Tuesday, December 8, 2026.",
+      "After the close that day, Modexus and Samsung Electronics announced a definitive agreement for Samsung to buy the company for $267.35 a share in cash, about 31% above Tuesday\u2019s close.",
+      "Modexus shares rose 32.6% on Monday, December 7, 2026, as talks for Samsung to buy the company became public.",
+      "Modexus rose on its own while its industry slipped Modexus belongs to the building products sub-industry, where the 21 other companies with a market value of $2 billion or more fell 0.5% at the median on Tuesday.",
+      "Among the companies on Trefis\u2019s peer list for Modexus, Vertiv rose 2.3% and Carrier Global fell 0.5%.",
+      "While the deal is pending, Modexus is expected to report results for the quarter that ended in December in February 2027."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines What Triggered The Move In Modexus Stock? December 9th, 2026 \u00b7 by Trefis Team MODYTD+65.5%SPYYTD+7.1%XLIYTD+8.4% Analyze MOD \u2192 Modexus Solutions stock rose 8.2% on Tuesday, December 8, 2026. The S&P 500 gained 0.5% that day. After the close that day, Modexus and Samsung Electronics announced a definitive agreement for Samsung to buy the company for $267.35 a share in cash, about 31% above Tuesday\u2019s close. Samsung agreed to buy Modexus for cash The bigger jump came a day earlier. Modexus shares rose 32.6% on Monday, December 7, 2026, as talks for Samsung to buy the company became public. On Tuesday the two companies announced the signed agreement. The companies said Modexus will keep its management team and headquarters. Modexus is now mainly a cooling business, after it spun off its Performance Technologies unit on October 1. It sells the equipment that keeps data centers cool. It said in November that one large data center customer had awarded it more than $400 million of air handling units through 2027. Its sales grew about 35% from a year earlier in the quarter that ended in September. Modexus pays no dividend. If the deal closes, the cash you receive will need a new place to keep earning for you. The Trefis Income Solution owns 50 companies that have each paid dividends for at least 10 years in a row, and together they yield about 3 times what the S&P 500 pays. See the Income Solution. Modexus rose on its own while its industry slipped Modexus belongs to the building products sub-industry, where the 21 other companies with a market value of $2 billion or more fell 0.5% at the median on Tuesday. Twelve of them fell, eight rose and one was unchanged. The Industrials sector fund slipped 0.1% the same day. Among the companies on Trefis\u2019s peer list for Modexus, Vertiv rose 2.3% and Carrier Global fell 0.5%. The shares sit below Samsung\u2019s price and their June high Big gains are not new for Modexus. It had 10 sessions in the prior year with a rise at least as large as Tuesday\u2019s, the latest being Monday\u2019s. Over the past year the stock\u2019s total return was about 36%, against about 7% for the S&P 500. The path was rough. The shares closed as low as about $91 on November 5, the day after the company\u2019s earnings call. Samsung\u2019s price of $267.35 a share is also below the stock\u2019s highest close of the past 12 months, about $284 on June 2 once adjusted for the October spin-off. While the deal is pending, Modexus is expected to report results for the quarter that ended in December in February 2027. The figure to watch is its gross margin, the share of each sales dollar left after making what it sells. It slipped to about 21% in the September quarter from about 22% a year earlier. Management said on its November 4 call that it has contracts in place to recover higher material costs. After gains like Monday\u2019s and Tuesday\u2019s, it is also worth checking how large a share of your savings Modexus has become. Too Much Riding On One Stock? If Modexus Solutions is a big part of your wealth, so are its risk and its tax bill. What\u2019s your exit plan? Our partner advisory firm offers a free 30-minute strategy review covering a floor under losses and a lower-tax way out. Map My Exit Options For questions about this article or underlying research, email help@trefis.com. Follow"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...t two-thirds of outstanding shares, HSR, \"clearance by the Committee on Foreign Investment in the United States\"; \"The transaction is expected to close in mid-calendar year 2027.\" MOD history: 12-07 +34.7% (on the press report; Monday's thread \"Modexus and Samsung (press only)\"), 12-08 +7.0%, after hours +23.4%. Case file: market value $11.0bn at the close (n:MOD) \u2192 my arithmetic: after the jump about $13.6bn against $14.5bn, a gap of r..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *Case file ids (check 2026-12-09T0424Z):* k, d:oil, d:10-year yield, d:dollar, d:gold, d:bitcoin; m:/x:/h:/n:/z: for WOOF, MOD, FNF, NAVN, MBX, NRIX, ORA, ROP, HLF, SW, MDGL; e:WOOF, e:NAVN, g:NAVN; f:WOOF:1, f:NAVN:1, f:NRIX:1, f:ORA:1, f:ORA:2; s1\u2013s4 (Petco), s5 (Investing.com on Yahoo: Samsung to acquire Modexus in $14.5 billion cash deal), s6 (the companies' PR Newswire releas..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Outside 9-in-10: SITM \u221269.5% (split), BKV \u221230.0% (was \u22127.4% pre-open), BHF \u221220.1%, MOD +36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreement to acquire peripheral embolization coils fr..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.74886003630813,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NVT",
+      0.56,
+      0.03955
+     ],
+     [
+      "AAON",
+      0.55,
+      0.02139
+     ],
+     [
+      "BHE",
+      0.52,
+      0.00301
+     ],
+     [
+      "CAT",
+      0.52,
+      0.01021
+     ],
+     [
+      "STRL",
+      0.51,
+      0.03993
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "VAC",
+   "score": 0.5710668732114046,
+   "attention": 0.04369856106575347,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-09T12:31Z",
+    "3 stories name it",
+    "cash covers about 3.7 quarters of losses"
+   ]
+  },
+  {
+   "t": "IMVT",
+   "score": 0.5506207714161341,
+   "attention": 0.0368527776269864,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-09T13:20Z",
+    "1 story names it",
+    "10 stocks moved closely with it over the year",
+    "moved against its wave (-1.8 usual days against a wave of +0.6)",
+    "chance of a sale of new shares 5.8% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "ORA",
+   "score": 0.5503519474837784,
+   "attention": 0.036770312459019384,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed share-sale filing (S-3ASR) at 2026-12-08T21:26Z",
+    "filed share-sale filing (424B5) at 2026-12-08T22:08Z",
+    "4 stories name it",
+    "in the last note's theme 'Selling new shares into strength: A10 the morning after its jump, Ormat at a larger size'"
+   ]
+  },
+  {
+   "t": "NAVN",
+   "score": 0.5331371730850777,
+   "attention": 0.031856273717306136,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of a sale of new shares 4.6% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "PPIH",
+   "score": 0.5208889845732763,
+   "attention": 0.02876519363807797,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "CHRN",
+   "score": 0.5160052703245598,
+   "attention": 0.027618020691839378,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 4.2% against 0.3% usually",
+    "chance of a sale of new shares 9.1% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "DNTH",
+   "score": 0.5046130524437046,
+   "attention": 0.025116709311463946,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-09T12:00Z",
+    "4 stories name it",
+    "chance of a sale of new shares 10.0% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "YEXT",
+   "score": 0.5035598429246766,
+   "attention": 0.02489723089572761,
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "44 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "TBBK",
+   "score": 0.41445351308904044,
+   "attention": 0.011848530360147262,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "165 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.9% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "GTE",
+   "score": 0.4021036491842085,
+   "attention": 0.010689781734578343,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "31 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ACTG",
+   "score": 0.3584796469315889,
+   "attention": 0.007431702380314055,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-09T12:36Z",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "WLY",
+   "score": 0.3483724553484954,
+   "attention": 0.006831391309524798,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "17 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "CMG",
+   "score": 0.3466905014408985,
+   "attention": 0.006736308508958326,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "CD",
+   "score": 0.3365469485393619,
+   "attention": 0.006190293299705083,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 3.3% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "TDG",
+   "score": 0.33606769744713716,
+   "attention": 0.006165620061775468,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "RPD",
+   "score": 0.3297413385368679,
+   "attention": 0.005848990321396297,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "55 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MDGL",
+   "score": 0.3206559784235699,
+   "attention": 0.005422504087037993,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a sale of new shares 3.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "BDN",
+   "score": 0.31528634794214216,
+   "attention": 0.00518521235642248,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "11 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "KRSA",
+   "score": 0.30123081603795104,
+   "attention": 0.004612091142399184,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 6.7% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "CPB",
+   "score": 0.29965797365875235,
+   "attention": 0.0045520348118846185,
+   "reasons": [
+    "18 stocks moved closely with it over the year",
+    "in the last note's theme \"Not less of everything: the household keeps the essentials and cuts the extras (Chewy beats, Campbell's soup up, snacks down)\""
+   ]
+  }
+ ]
+}

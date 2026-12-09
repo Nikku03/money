@@ -1,0 +1,868 @@
+{
+ "asof": "2026-12-08",
+ "at": "2026-12-09T17:36:28Z",
+ "calls": [
+  "6a037d48",
+  "35101ae7"
+ ],
+ "case_sha": "47ea5ce5f4ddf34d",
+ "check": "2026-12-09T1736Z",
+ "claims_noted": 12,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: WOOF, CHWY (CHWY~WOOF by s13)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +6.6% since the close (its usual day: 2.9%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.0% since the close (its usual day: 0.3%)"
+  },
+  "d:oil": {
+   "text": "oil +0.0% since the close (its usual day: 3.7%)"
+  },
+  "e:CHWY": {
+   "text": "CHWY expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (+1.2 over 5, +0.2 over 63); 42% below its 52-week high; its usual report move 8.7%, last 9.3%; at its last eight reports it rose 12% of the time, mean -0.57 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 43% rose on the report session (all reports 51%), mean +1.07%; their kinds: surprise down 35, surp"
+  },
+  "e:NAVN": {
+   "text": "NAVN expected: before the report: into the report it kept close to the market: +1.0 of its usual months against the market over 21 sessions (-0.0 over 5, +0.6 over 63); 6% below its 52-week high; its usual report move 15.3%, last 20.9%; at its last eight reports it rose 25% of the time, mean +0.19 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 59% rose on the report session (all reports 51%), mean +1.84%; their kinds: no reaction 33, surpr"
+  },
+  "e:PLAB": {
+   "text": "PLAB expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (-1.1 over 5, -0.3 over 63); 54% below its 52-week high; its usual report move 4.6%, last 1.5%; at its last eight reports it rose 62% of the time, mean +0.34 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean -0.12%; their kinds: surprise up 38, surpri"
+  },
+  "e:PPIH": {
+   "text": "PPIH expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (-0.8 over 5, -0.4 over 63); 25% below its 52-week high; its usual report move 15.2%, last 5.1%; at its last eight reports it rose 62% of the time, mean +0.26 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 47% rose on the report session (all reports 51%), mean -0.04%; their kinds: surprise down 34, no "
+  },
+  "e:WOOF": {
+   "text": "WOOF expected: before the report: into the report it sold off: -1.3 of its usual months against the market over 21 sessions (+0.7 over 5, +0.0 over 63); 35% below its 52-week high; its usual report move 13.3%, last 3.5%; at its last eight reports it rose 62% of the time, mean +0.72 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 44% rose on the report session (all reports 51%), mean -0.33%; their kinds: surprise down 27, no reaction 24, sur"
+  },
+  "f:CHWY:1": {
+   "text": "CHWY results report (8-K 2.02) at 2026-12-09T12:05Z: Chewy Announces Third Quarter 2026 Financial Results -- Chewy Announces Third Quarter 2026 Financial Results PLANTATION, Fla., December 9, 2026 (BUSINESS WIRE) \u2014 Chewy, Inc. (NYSE: CHWY) (\u201cChewy\u201d), a trusted destination for pet parents and partners everywhere, has released its financial results for the third quarter of fiscal year 2026 ended November 1, 2026. Fiscal Q3 2026 Highlights: \u2022Net sales of $3.38 billion increased 8.3 percent year ove",
+   "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm"
+  },
+  "f:DNTH:1": {
+   "text": "DNTH 8-K 7.01, 8.01 at 2026-12-09T12:00Z: DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION -- Exhibit 99.1 DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm"
+  },
+  "f:MBX:1": {
+   "text": "MBX 8-K 7.01, 8.01 at 2026-12-09T12:03Z: MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing -- EXHIBIT 99.1 MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing Up to 10.6% mean weight loss at 12 weeks with 180 mg monthly dose No serious adverse events; no discontinuations ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_1.htm"
+  },
+  "f:MOD:1": {
+   "text": "MOD 8-K 1.01, 5.02, 8.01 at 2026-12-09T14:17Z: Modexus Solutions and Samsung Announce Definitive -- Exhibit 99.1 Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash Combination Will Significantly Expand Samsung\u2019s Global HVAC Platform and Position Samsung to Capture Growing Demand for Mission-Critical Thermal Solutions Brings Together Modexus\u2019s Leading Data Center and Commercial HVAC Capabilities with Samsung\u2019s Global Scale, Tec",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_ex99-1.htm"
+  },
+  "f:NAVN:1": {
+   "text": "NAVN results report (8-K 2.02) at 2026-12-08T21:24Z: Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook -- Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook Revenue grew 40% and Gross Booking Volume (GBV) grew 46% Year-Over-Year New Signed GBV in SLG Reached a Record $4.4 Billion Over the TTM, Up 72% Year-Over-Year Raises Fiscal Year 2027 Outlook; Expects Mid-30s% Revenue Growth with Margin Expansi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm"
+  },
+  "f:NUS:1": {
+   "text": "NUS 8-K 8.01 at 2026-12-09T15:22Z: Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises -- Exhibit 99.1 Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises All-cash transaction delivers significant and certain value for Company stockholders; $5.30 per share purchase price represents a 46.8% premium to latest closing stock price Transaction to deliver compelling value for stockholders while renewi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047473/ef20087430_ex99-1.htm"
+  },
+  "f:ORA:1": {
+   "text": "ORA share-sale filing (S-3ASR) at 2026-12-08T21:26Z: ORMAT TECHNOLOGIES, INC. -- S-3 S-3ASR EX-FILING FEES 0001296445 ORMAT TECHNOLOGIES, INC. N/A N/A 0001296445 2026-12-08 2026-12-08 0001296445 1 2026-12-08 2026-12-08 0001296445 2 2026-12-08 2026-12-08 0001296445 3 2026-12-08 2026-12-08 0001296445 4 2026-12-08 2026-12-08 0001296445 5 2026-12-08 2026-12-08 0001296445 6 2026-12-08 2026-12-08 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 ORMAT TECHNOLOGIES, INC. Table 1:",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127681/ea031463701ex-fee.htm"
+  },
+  "f:ORA:2": {
+   "text": "ORA share-sale filing (424B5) at 2026-12-08T22:08Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration Statement No.: 333-300482 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not a solicitation of an offer to buy these securities in any jurisdiction where th",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm"
+  },
+  "f:PLAB:1": {
+   "text": "PLAB results report (8-K 2.02) at 2026-12-09T12:01Z: Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results -- Exhibit 99.1 Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results BROOKFIELD, Conn. December 9, 2026 (GLOBE NEWSWIRE) \u2014 Photronics, Inc. (NASDAQ:PLAB), a worldwide leader in photomask technologies and solutions, today reported financial results for its full year and fourth quarter of fiscal year 2026 ended October 31, 2026. Commenting on the fourth quarter pe",
+   "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm"
+  },
+  "f:PPIH:1": {
+   "text": "PPIH results report (8-K 2.02) at 2026-12-09T13:24Z: Perma-Pipe International Holdings, Inc. Announces Third Quarter 2026 Financial Results -- Exhibit 99.1 Perma-Pipe International Holdings, Inc. Announces Third Quarter 2026 Financial Results \u25cf Net Sales Increased 17% Year-over-Year to $71.3 Million \u25cf Backlog of $141.7 Million at October 31, 2026; India Joint Venture Secures First Award of Approximately $21 Million Subsequent to Quarter End \u25cf Net Income Attributable to Common Stock Increased 19%",
+   "url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm"
+  },
+  "f:VAC:1": {
+   "text": "VAC 8-K 7.01 at 2026-12-09T12:31Z: Investor Relations -- Exhibit 99.1 Aaron Broholm Investor Relations Investor@mvwc.com Cameron Klaus Communications media@mvwc.com Marriott Vacations Worldwide Raises 2026 Guidance and Unveils Next Chapter of Growth and Long-Term Financial Outlook at Investor Day \u2022Raises full-year 2026 guidance, reflecting continued strong contract sales growth \u2022Introduces 2027 guidance and financial outlook through 2029 \u2022Highlights commercial initiatives, including initiatives ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/pressrelease-investordayde.htm"
+  },
+  "f:WOOF:1": {
+   "text": "WOOF results report (8-K 2.02) at 2026-12-08T21:10Z: Petco Reports Third Quarter 2026 Results -- Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today re",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm"
+  },
+  "f:YEXT:1": {
+   "text": "YEXT 8-K 1.01 at 2026-12-08T21:05Z: false000161417800016141782026-12-082026-12-08 -- Item 1.01. Entry into a Material Definitive Agreement. On December 8, 2026, subsequent to announcing its financial results for the third fiscal quarter ended October 31, 2026, Yext, Inc. (the \u201cCompany\u201d), as subtenant under a Sublease, dated as of April 23, 2019 (the \u201cSublease\u201d), by and between the Company and Aetna Life Insurance Company (the \u201cTenant\u201d), entered into a Surrender Agreement (the \u201cSurrender Agreemen",
+   "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077922/yext-20261208.htm"
+  },
+  "h:BRC": {
+   "text": "BRC against the market, last sessions: 12-02 -0.2%, 12-03 -0.3%, 12-04 +3.0%, 12-07 +1.0%, 12-08 +1.7%; flagged before: 12-08 17:34Z +4.9%"
+  },
+  "h:DNTH": {
+   "text": "DNTH against the market, last sessions: 12-02 -9.8%, 12-03 -2.1%, 12-04 -0.1%, 12-07 -1.2%, 12-08 -5.1%; flagged before: 12-09 13:40Z +17.5%"
+  },
+  "h:MBX": {
+   "text": "MBX against the market, last sessions: 12-02 +5.3%, 12-03 -5.7%, 12-04 +1.6%, 12-07 -3.4%, 12-08 -16.5%; flagged before: 12-09 04:24Z +21.2%; 12-09 13:40Z +36.8%"
+  },
+  "h:MOD": {
+   "text": "MOD against the market, last sessions: 12-02 -1.7%, 12-03 +3.2%, 12-04 -0.3%, 12-07 +34.7%, 12-08 +7.0%; flagged before: 12-09 04:24Z +23.4%; 12-09 13:40Z +23.9%"
+  },
+  "h:PRGO": {
+   "text": "PRGO against the market, last sessions: 12-02 +4.7%, 12-03 +0.1%, 12-04 +4.5%, 12-07 +1.8%, 12-08 -1.8%"
+  },
+  "h:RPD": {
+   "text": "RPD against the market, last sessions: 12-02 +2.4%, 12-03 +2.7%, 12-04 +3.6%, 12-07 -5.5%, 12-08 +10.2%; flagged before: 12-08 17:34Z +11.6%"
+  },
+  "h:WLY": {
+   "text": "WLY against the market, last sessions: 12-02 +0.9%, 12-03 -1.2%, 12-04 +0.9%, 12-07 -0.3%, 12-08 +13.0%; flagged before: 12-08 17:34Z +10.2%"
+  },
+  "h:YEXT": {
+   "text": "YEXT against the market, last sessions: 12-02 -0.0%, 12-03 -4.2%, 12-04 +4.6%, 12-07 +0.8%, 12-08 +13.5%; flagged before: 12-08 17:34Z +19.9%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.2%, Nasdaq 100 (QQQ) +0.1%, Russell 2000 (IWM) +0.3%, S&P 500 futures -0.2%, VIX -0.9% (in session)"
+  },
+  "m:ACTG": {
+   "text": "ACTG (ACACIA RESEARCH CORP; Patent Owners & Lessors) +5.6% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:BRC": {
+   "text": "BRC (BRADY CORP; Miscellaneous Manufacturing Industries) -4.1% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:CHWY": {
+   "text": "CHWY (Chewy, Inc.; Retail-Catalog & Mail-Order Houses) +30.6% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:CMG": {
+   "text": "CMG (CHIPOTLE MEXICAN GRILL INC; Retail-Eating  Places) +5.9% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:DNTH": {
+   "text": "DNTH (Dianthus Therapeutics, Inc. /DE/; Pharmaceutical Preparations) +14.2% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:GTE": {
+   "text": "GTE (GRAN TIERRA ENERGY INC.; Crude Petroleum & Natural Gas) +8.9% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:IMVT": {
+   "text": "IMVT (Immunovant, Inc.; Biological Products, (No Diagnostic Substances)) -6.3% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:MBX": {
+   "text": "MBX (MBX Biosciences, Inc.; Pharmaceutical Preparations) +59.2% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:MDGL": {
+   "text": "MDGL (MADRIGAL PHARMACEUTICALS, INC.; Pharmaceutical Preparations) +7.4% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +23.3% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:NAVN": {
+   "text": "NAVN (Navan, Inc.; Services-Prepackaged Software) +18.6% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "m:NUS": {
+   "text": "NUS (NU SKIN ENTERPRISES, INC.; Wholesale-Drugs, Proprietaries & Druggists' Sundries) +41.8% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:ORA": {
+   "text": "ORA (ORMAT TECHNOLOGIES, INC.; Electric Services) -10.7% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:PLAB": {
+   "text": "PLAB (PHOTRONICS INC; Semiconductors & Related Devices) -22.0% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:PPIH": {
+   "text": "PPIH (Perma-Pipe International Holdings, Inc.; Industrial & Commercial Fans & Blowers & Air Purifing Equip) +21.4% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "m:PRGO": {
+   "text": "PRGO (PERRIGO Co plc; Pharmaceutical Preparations) -5.7% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:RPD": {
+   "text": "RPD (Rapid7, Inc.; Services-Prepackaged Software) -10.2% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:TDG": {
+   "text": "TDG (TransDigm Group INC; Aircraft Parts & Auxiliary Equipment, NEC) +4.9% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:VAC": {
+   "text": "VAC (MARRIOTT VACATIONS WORLDWIDE Corp; Real Estate Agents & Managers (For Others)) +9.1% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:WLY": {
+   "text": "WLY (JOHN WILEY & SONS, INC.; Books: Publishing or  Publishing & Printing) -7.1% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:WOOF": {
+   "text": "WOOF (Petco Health & Wellness Company, Inc.; Retail-Retail Stores, NEC) -23.3% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:YEXT": {
+   "text": "YEXT (Yext, Inc.; Services-Computer Processing & Data Preparation) -10.4% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "n:CHWY": {
+   "text": "CHWY accounts: market value $8.4 bn; cash and equivalents $611.0 m (2026-08-02; investments not counted); long-term debt $591.7 m (2026-08-02); revenue $13.1 bn over the four quarters to 2026-08-02; net income $273.7 m over the four quarters to 2026-08-02"
+  },
+  "n:NUS": {
+   "text": "NUS accounts: market value $175.7 m; cash and equivalents $164.9 m (2026-09-30; investments not counted); long-term debt $183.7 m (2026-09-30); revenue $1.3 bn over the four quarters to 2026-09-30; net income $-234.2 m over the four quarters to 2026-09-30; that cash alone covers about 2.8 quarters of such losses"
+  },
+  "n:VAC": {
+   "text": "VAC accounts: market value $4.2 bn; cash and equivalents $229.0 m (2026-09-30; investments not counted); revenue $5.3 bn over the four quarters to 2026-09-30; net income $-250.0 m over the four quarters to 2026-09-30; that cash alone covers about 3.7 quarters of such losses"
+  },
+  "n:WOOF": {
+   "text": "WOOF accounts: market value $688.5 m; cash and equivalents $293.5 m (2026-08-01; investments not counted); revenue $6.0 bn over the four quarters to 2026-08-01; net income $30.3 m over the four quarters to 2026-08-01"
+  },
+  "p:DNTH~IMVT": {
+   "text": "DNTH and IMVT: market-adjusted daily returns correlated 0.43 over the last 250 sessions; IMVT -6.3% since the close"
+  },
+  "p:IMVT~ROIV": {
+   "text": "IMVT and ROIV: market-adjusted daily returns correlated 0.63 over the last 250 sessions; ROIV -2.6% since the close"
+  },
+  "p:MOD~NVT": {
+   "text": "MOD and NVT: market-adjusted daily returns correlated 0.56 over the last 250 sessions; NVT +4.0% since the close"
+  },
+  "p:NUS~HLF": {
+   "text": "NUS and HLF: market-adjusted daily returns correlated 0.51 over the last 250 sessions; HLF -2.4% since the close"
+  },
+  "p:PLAB~AMAT": {
+   "text": "PLAB and AMAT: market-adjusted daily returns correlated 0.55 over the last 250 sessions; AMAT -0.3% since the close"
+  },
+  "p:PLAB~MKSI": {
+   "text": "PLAB and MKSI: market-adjusted daily returns correlated 0.58 over the last 250 sessions; MKSI -0.2% since the close"
+  },
+  "p:RPD~OKTA": {
+   "text": "RPD and OKTA: market-adjusted daily returns correlated 0.64 over the last 250 sessions; OKTA -4.9% since the close"
+  },
+  "p:RPD~S": {
+   "text": "RPD and S: market-adjusted daily returns correlated 0.60 over the last 250 sessions; S -4.4% since the close"
+  },
+  "p:RPD~SAIL": {
+   "text": "RPD and SAIL: market-adjusted daily returns correlated 0.60 over the last 250 sessions; SAIL -6.9% since the close"
+  },
+  "p:RPD~TENB": {
+   "text": "RPD and TENB: market-adjusted daily returns correlated 0.70 over the last 250 sessions; TENB -3.7% since the close"
+  },
+  "p:RPD~ZS": {
+   "text": "RPD and ZS: market-adjusted daily returns correlated 0.61 over the last 250 sessions; ZS -3.4% since the close"
+  },
+  "p:VAC~TNL": {
+   "text": "VAC and TNL: market-adjusted daily returns correlated 0.65 over the last 250 sessions; TNL -0.0% since the close"
+  },
+  "p:WOOF~TGT": {
+   "text": "WOOF and TGT: market-adjusted daily returns correlated 0.39 over the last 250 sessions; TGT -0.8% since the close"
+  },
+  "p:YEXT~ASAN": {
+   "text": "YEXT and ASAN: market-adjusted daily returns correlated 0.54 over the last 250 sessions; ASAN -4.0% since the close"
+  },
+  "p:YEXT~HUBS": {
+   "text": "YEXT and HUBS: market-adjusted daily returns correlated 0.53 over the last 250 sessions; HUBS -3.8% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR +8.6% (its rate implies +8.3%), SBET +8.0% (its rate implies +7.3%), COIN +8.7% (its rate implies +6.8%), BMNR +4.9% (its rate implies +7.3%), XXI +7.8% (its rate implies +6.8%), ASST +11.5% (its rate implies +9.8%)"
+  },
+  "s13": {
+   "text": "2026-12-09T15:08Z finance.yahoo.com: Chewy Stock Soars 28% as Recurring Deliveries and Margin Growth Drive Strong Earnings -- Chewy\u2019s rising Autoship customer sales and expanding gross margin show the retailer is holding up well in the pet-care market.",
+   "url": "https://finance.yahoo.com/m/2d04599e-1327-3465-ba50-ca0dc115a767/chewy-stock-soars-28%25-as.html?.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-09T17:08Z www.tikr.com: Photronics Sinks 22% on Weak Outlook as CEO Blames \u201cTight Memory Conditions\u201d -- Key TakeawaysPhotronics fell 22% after guiding first-quarter revenue and EPS well below estimates, despite a fourth-quarter beat. Its CEO blamed tight memory conditions in emerging markets, the same squeeze hitting Qualcomm\u2019s handset business.",
+   "url": "https://www.tikr.com/blog/photronics-sinks-22-on-weak-outlook-as-ceo-blames-tight-memory-conditions?ref=yahoofinance&tlnk=yf-261209-8x9jj7cm&.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-09T17:07Z www.tikr.com: Navan Soars 18% on Beat-and-Raise Quarter and First-Ever GAAP Operating Profit -- Key TakeawaysNavan shares jumped 18% after revenue rose 40% to $273 million, beating the $254 million consensus, and it posted its first GAAP operating profit. Record signed bookings and new customers such as United Airlines support a raised outlook and mid-30s% growth next year.",
+   "url": "https://www.tikr.com/blog/navan-soars-18-on-beat-and-raise-quarter-and-first-ever-gaap-operating-profit?ref=yahoofinance&tlnk=yf-261209-55fjrf8w&.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-09T14:00Z finance.yahoo.com: Petco Q3 Earnings Call Highlights Demand Softness and Growth Plans -- Petco cuts its fiscal 2026 sales outlook amid softer discretionary demand and rising costs, while consumables growth and store remodels support its growth plans.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/petco-q3-earnings-call-highlights-140000951.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-09T17:07Z www.tikr.com: Ormat Technologies Sinks 10% on \u201cUpsized\u201d Stock Offering Days After Up to 1 GW Geothermal Deal -- Key TakeawaysOrmat Technologies shares fell 10% after the company sold about $600 million of new stock at $84. 30 a share.",
+   "url": "https://www.tikr.com/blog/ormat-technologies-sinks-10-on-upsized-stock-offering-days-after-up-to-1-gw-geothermal-deal?ref=yahoofinance&tlnk=yf-261209-6gvv66xm&.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-09T04:53Z finance.yahoo.com: Ormat Announces Pricing of Upsized Public Offering of Common Stock -- RENO, Nev., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Ormat Technologies, Inc. (NYSE: ORA) (\u201cOrmat\u201d or the \u201cCompany\u201d), a leading geothermal and renewable energy company, announced today that it has priced its previously announced underwritten public offering, in an increased size of 7,117,438 shares of its common stock at a price of $84.30 per share. The offering is expected to close on December 10",
+   "url": "https://finance.yahoo.com/energy/articles/ormat-announces-pricing-upsized-public-045300790.html?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-09T14:34Z investorshub.advfn.com: Marriott Vacations Raises 2026 Financial Guidance and Targets $1.1 Billion in Adjusted EBITDA by 2029 -- Marriott Vacations Worldwide Corporation (NYSE:VAC) raised its full-year 2026 financial guidance and introduced its 2027 forecasts and longer-term financial targets through 2029 during an Investor Day event in New York City. The company now expects 2026 contract sales of $2.",
+   "url": "https://investorshub.advfn.com/market-news/article/41562/marriott-vacations-raises-2026-financial-guidance-and-targets-1-1-billion-in-adjusted-ebitda-by-2029?.tsrc=rss"
+  },
+  "s42": {
+   "text": "2026-12-09T06:30Z finance.yahoo.com: Maurel & Prom: Receipt of Regulatory Approvals in Colombia and Ecuador for the Acquisition of Gran Tierra\u2019s Assets -- PARIS, December 09, 2026--Regulatory News: \u00c9tablissements Maurel & Prom S.A. (\"M&P\", the \"Group\") (Paris:MAU) is pleased to announce that, in connection with its acquisition of Gran Tierra Energy Inc.\u2019s (\"Gran Tierra\") assets in Colombia and Ecuador announced on 5 August 2026 (the \"Transaction\"), the following regulatory approvals have been ob",
+   "url": "https://finance.yahoo.com/energy/articles/maurel-prom-receipt-regulatory-approvals-063000010.html?.tsrc=rss"
+  },
+  "s43": {
+   "text": "2026-12-08T22:01Z finance.yahoo.com: Gran Tierra Energy Inc. Announces Receipt of Colombian and Ecuadorian Regulatory Approvals for Sale to Maurel & Prom -- CALGARY, Alberta, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. (\u201cGran Tierra\u201d or the \u201cCompany\u201d) (NYSE American:GTE) (TSX:GTE) (LSE:GTE) today announced that, in connection with its proposed transaction with Maurel & Prom (the \u201cSale\u201d), it has received (i) written authorization from the Agencia Nacional de Hidrocarburos, the natio",
+   "url": "https://finance.yahoo.com/energy/articles/gran-tierra-energy-inc-announces-220100556.html?.tsrc=rss"
+  },
+  "s45": {
+   "text": "2026-12-09T17:12Z www.tikr.com: Chipotle Soars 6% on Bullish Bernstein Note: 2027 Outlook Could Leave Investors \u201cPleasantly Surprised\u201d -- Key TakeawaysChipotle stock jumped 6% today after Bernstein said management sees traffic improving. Analysts already expect Chipotle\u2019s normalized EPS to rise 21% in 2027, so the outlook has a high bar to clear.",
+   "url": "https://www.tikr.com/blog/chipotle-soars-6-on-bullish-bernstein-note-2027-outlook-could-leave-investors-pleasantly-surprised?ref=yahoofinance&tlnk=yf-261209-m8f9q8q6&.tsrc=rss"
+  },
+  "s47": {
+   "text": "2026-12-09T16:28Z finance.yahoo.com: TransDigm Has 'Underappreciated' Organic Growth Story, RBC Says -- TransDigm (TDG) has an \"underappreciated\" organic growth story, with mergers and acquisitions the mo",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/transdigm-apos-underappreciated-apos-organic-162833796.html?.tsrc=rss"
+  },
+  "s48": {
+   "text": "2026-12-09T14:20Z finance.yahoo.com: Acacia Research stock rises on $10M share buyback approval -- Investing.com -- Acacia Research Corporation (NASDAQ:ACTG) stock rose 6.9% in premarket trading Wednesday after the company\u2019s board of directors approved a $10 million stock repurchase program.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/acacia-research-stock-rises-10m-142041174.html?.tsrc=rss"
+  },
+  "s49": {
+   "text": "2026-12-09T12:30Z finance.yahoo.com: Acacia Research Corporation Announces $10 Million Stock Repurchase Program -- NEW YORK, December 09, 2026--Acacia Research Corporation (Nasdaq: ACTG) (\"Acacia\"), which acquires and operates businesses across the industrial, energy and technology sectors, today announced that its Board of Directors approved a stock repurchase program authorizing Acacia to repurchase from time to time up to an aggregate of $10 million of its outstanding common stock.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/acacia-research-corporation-announces-10-123000782.html?.tsrc=rss"
+  },
+  "s53": {
+   "text": "2026-12-09T13:30Z finance.yahoo.com: Perrigo Names Albert A. Manzone President and CEO -- Perrigo Company plc (NYSE: PRGO), a leading provider of consumer self-care products, today announced that its Board of Directors has appointed Albert A. Manzone as President and Chief Executive Officer, effective immediately. Mr. Manzone has served in the role on an interim basis since June 8, 2026, and today's appointment is the culmination of the Board's comprehensive search process. Mr. Manzone",
+   "url": "https://finance.yahoo.com/healthcare/articles/perrigo-names-albert-manzone-president-133000019.html?.tsrc=rss"
+  },
+  "s54": {
+   "text": "2026-12-09T15:50Z www.tikr.com: Madrigal Soars 9% as Rival Inventiva\u2019s MASH Trial Reads \u201cCannot Be Reliably Interpreted\u201d -- Key TakeawaysMadrigal shares jumped 9% after rival Inventiva said the biopsy reads from its Phase 3 MASH trial can\u2019t be trusted. That takes one challenger off the near-term calendar, but Novo Nordisk\u2019s Wegovy is still Madrigal\u2019s bigger rival.",
+   "url": "https://www.tikr.com/blog/madrigal-soars-9-as-rival-inventivas-mash-trial-reads-cannot-be-reliably-interpreted?ref=yahoofinance&tlnk=yf-261209-5qf5qjx6&.tsrc=rss"
+  },
+  "s58": {
+   "text": "2026-12-09T12:41Z www.fool.com: Brady: 3 Key Takeaways for Long-Term Investors -- Pricing moves against memory costs running 4x to 5x last year's levels now sit beside a 42.4% segment margin, a tension investors will want to weigh.",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/09/brady-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
+  },
+  "s61": {
+   "text": "2026-12-09T15:29Z finance.yahoo.com: Chipotle stock rallies as Wall Street sees upside in sauces, chili crisp -- Chipotle is ramping up its innovation game.",
+   "url": "https://finance.yahoo.com/markets/article/chipotle-stock-rallies-as-wall-street-sees-upside-in-sauces-chili-crisp-152958799.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-09T17:01Z www.tikr.com: MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d -- Key TakeawaysMBX Biosciences jumped 59% after its once-monthly obesity shot drove up to 10. 6% weight loss in 12 weeks.",
+   "url": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr&.tsrc=rss"
+  },
+  "x:NAVN": {
+   "text": "NAVN: the market carried -0.2% (beta 1.13); its industry (Services-Prepackaged Software, 104 stocks) moved -1.6%; left over after the market and its drivers +18.8%"
+  },
+  "x:PLAB": {
+   "text": "PLAB: the market carried -0.5% (beta 2.67); its industry (Semiconductors & Related Devices, 58 stocks) moved +1.2%; left over after the market and its drivers -21.5%"
+  },
+  "x:RPD": {
+   "text": "RPD: the market carried -0.1% (beta 0.73); its industry (Services-Prepackaged Software, 104 stocks) moved -1.6%; left over after the market and its drivers -10.0%"
+  }
+ },
+ "note": {
+  "backdrop": "At midday the market as a whole is flat and waiting for the Fed's rate decision this afternoon: the S&P 500 -0.2%, the Nasdaq 100 +0.1%, the Russell 2000 +0.3%, the fear gauge -0.9% (k). Oil and the dollar are flat and the 10-year yield is 0.03 point lower (d:oil, d:dollar, d:10-year yield). Bitcoin is +6.6%, about 2.3 of its usual days, and the stocks tied to it rose at about their usual rate (Strategy +8.6% where its rate implies +8.3%; r:bitcoin). Twelve stocks are outside their 9-in-10 range and 41 outside their 2-in-3 range; 31 of the 41 have their own news and 10 have none. No market-wide move and no rising fear were flagged. So the day is still companies' own news, but under the flat index two groups pulled apart: software and security fell (the 104 software stocks -1.6%; x:NAVN) while chips rose (the 58 chip stocks +1.2%; x:PLAB). What changed since this morning's note: (1) Modexus filed its merger agreement, so the Samsung deal is now first-hand, and a second cash takeover, of Nu Skin, was announced; (2) the morning's reporters moved further the same way once the market opened: Chewy from +16.2% to +30.6%, MBX from +36.8% to +59.2%, Navan from +13.4% to +18.6%, Petco from -18.6% to -23.3%, Photronics from -15.7% to -22.0%, Ormat from -6.5% to -10.7%; (3) the fall in security stocks after A10's share sale held and spread to software; (4) Micron is +9.7% in my reading on a reported buyback, the other side of the memory shortage Photronics blamed; (5) Madrigal's rise now has a reported cause; (6) three of last night's stray prints were stray: Fidelity National Financial +0.7%, Roper -0.0% and Smurfit Westrock +1.4% in my reading; (7) Lululemon opened and is +0.7% in my reading, where it was -5.3% before the open. Still not on EDGAR at this check: Nvidia's quarterly report and SailPoint's results.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:dollar",
+   "d:10-year yield",
+   "d:bitcoin",
+   "r:bitcoin",
+   "x:NAVN",
+   "x:PLAB"
+  ],
+  "by": "agent",
+  "calls": [
+   {
+    "by": "2026-12-16",
+    "call": "move",
+    "from": "Two cash takeovers, both now on record: Modexus by Samsung and Nu Skin by a private group",
+    "prob": 0.06,
+    "thesis": "a signed cash offer at $5.30 with the stock about 3.5% under it: a move of 5% either way in five sessions needs the deal to break or a higher bid. The scan's five-session 2-in-3 range, drawn before the deal, is -8.4%..+9.5%, which gives a 5% move more than an even chance.",
+    "threshold": 5.0,
+    "ticker": "NUS"
+   },
+   {
+    "by": "2026-12-16",
+    "call": "move",
+    "from": "Two cash takeovers, both now on record: Modexus by Samsung and Nu Skin by a private group",
+    "prob": 0.07,
+    "thesis": "a signed cash offer at $267.35 with a $525 million fee each way and the stock about 6% under it: a move of 5% either way in five sessions needs regulatory trouble or a rival bid. The scan's five-session 2-in-3 range, drawn before the agreement was filed, is -8.1%..+9.1%, more than an even chance of 5%.",
+    "threshold": 5.0,
+    "ticker": "MOD"
+   }
+  ],
+  "check": "2026-12-09T1736Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-09T14:17:00Z",
+    "quote": "termination fee of $525,000,000",
+    "says": "Modexus's 8-K with the merger agreement (Dec 9): either side may owe the other a termination fee of $525,000,000 in stated cases; either may end the deal if it has not closed by December 8, 2027, extended automatically to June 8, 2028 if only regulatory approvals are missing; holders of two-thirds of the shares must approve",
+    "ticker": "MOD",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T13:20:00Z",
+    "quote": "has completed enrollment in its two potentially registrational trials evaluating IMVT-1402",
+    "says": "Immunovant's 8-K (Dec 9): its majority holder's investor day gave updates on IMVT-1402: enrollment complete in the two Graves' disease trials, topline data expected in mid-2027 and late 2027; a Phase 3 design in rheumatoid arthritis being finalised; other timelines on track",
+    "ticker": "IMVT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-09T16:06:51Z",
+    "quote": "with the new limit becoming effective Dec. 9",
+    "says": "Yahoo Finance (Dec 9): Micron's stock surged as a larger buyback authorization, more than $35 billion, approved by its board in October, took effect on Dec 9; the stock is roughly 40% below its June high",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T16:42:59Z",
+    "quote": "HP sold 29% fewer PCs in its latest quarter while its PC revenue rose 14%",
+    "says": "TIKR (Dec 9): AMD's chief technology officer said at a UBS conference on Dec 1 that rising memory prices will shrink the PC market next year; HP sold 29% fewer PCs in its latest quarter while its PC revenue rose 14%; Micron's guidance is due Dec 17",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-09T16:40:51Z",
+    "quote": "we see limited risk of excess supply due to strong AI demand",
+    "says": "TIKR (Dec 9): an RBC analyst's note on Micron sees limited risk of excess memory supply; it expects flash prices to decline gradually in 2027",
+    "ticker": "MU",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/sandisk-up-3-as-rbc-says-memory-oversupply-risk-is-limited"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T16:37:34Z",
+    "quote": "continued memory shortages and elevated memory prices are weighing on the middle and low end of consumer electronics for emerging markets",
+    "says": "The Motley Fool's account of Photronics' results call (Dec 9): memory shortages and high memory prices are weighing on middle and low-end consumer electronics for emerging markets and delaying design releases",
+    "ticker": "PLAB",
+    "tier": "reported",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/photronics-plab-q4-2026-earnings-call-transcript/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T15:45:00Z",
+    "quote": "he is short Palo Alto and CrowdStrike",
+    "says": "TIKR (Dec 9): Palo Alto Networks rose 18.5% in a week after the NSA urged a faster move to post-quantum encryption; a well-known short seller said on Dec 8 that he is short Palo Alto and CrowdStrike, arguing that AI threatens their platform model",
+    "ticker": "PANW",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/palo-alto-networks-soars-19-in-a-week-on-the-nsas-encryption-warning-michael-burry-is-short-it-is-he-right"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T11:02:28Z",
+    "quote": "confirmed on Wednesday that its systems were operating normally",
+    "says": "InvestorsHub, citing Investing.com (Dec 9): Cloudflare said its systems were operating normally after reports of service disruptions; its shares fell 4.1% in extended trading on Tuesday",
+    "ticker": "NET",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/41513/cloudflare-confirms-normal-operations-following-reports-of-service-disruptions"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T15:38:00Z",
+    "quote": "Management expects fiscal 2027 to be a reset year",
+    "says": "A summary of Lululemon's results call (Dec 9): it cut its outlook after weaker sales over the Thanksgiving weekend in the United States, will stop selling footwear in the first half of 2027, expects adjusted earnings per share of $9.56-$9.78 against $13.26 in fiscal 2025, and calls fiscal 2027 a reset year",
+    "ticker": "LULU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-q3-earnings-call-highlights-153800703.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T22:26:00Z",
+    "quote": "resale of up to 38,571,921 shares",
+    "says": "ChronoScale's registration statement (Dec 4): the resale by holders of up to 38,571,921 shares; the company receives nothing; these holders agreed a 90-day lock-up from the date the registration takes effect",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055462/forms-3.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T22:25:00Z",
+    "quote": "resale of 19,125,000 shares of Common Stock",
+    "says": "ChronoScale's registration statement (Dec 4): the resale of 19,125,000 shares sold in a private placement, under a registration rights agreement of November 18, 2026",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055458/forms-3.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T22:23:00Z",
+    "quote": "resale of up to 42,916,834 shares",
+    "says": "ChronoScale's registration statement (Dec 4): the resale by one holder of up to 42,916,834 shares from a private placement",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055455/forms-3.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T15:53:00Z",
+    "quote": "about 40% below its earlier $1.27 trillion",
+    "says": "TIKR (Dec 9): Bloomberg Intelligence cut its forecast of 2027-2030 spending by renters of AI computing by about 40%, to $754.8 billion; ChronoScale is not named",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/dell-has-a-5-8-billion-iren-order-as-bloomberg-sees-neoclouds-taper-off-sharply"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "About a third of today's move only undoes Tuesday's -16.5% (h:MBX; my arithmetic); the rest is new. The result still rests on 54 people over 12 weeks. Last night's call (15% either way from the after-hours price by Thursday's close) is open: the stock is about 31% above that starting price at this check. No share sale has been filed.",
+    "cause": "First-hand (f:MBX:1, read this morning): up to 10.6% mean weight loss at 12 weeks on the monthly dose against 0.3% on placebo in its Phase 1 obesity trial. The stock is +59.2%, outside its 9-in-10 range (m:MBX); it was +36.8% before the open.",
+    "evidence": [
+     "f:MBX:1",
+     "m:MBX",
+     "h:MBX",
+     "s7"
+    ],
+    "kind": "verified",
+    "t": "MBX"
+   },
+   {
+    "beneath": "Its usual report move is 15.3% (e:NAVN), so this is in character. It rose while its industry fell 1.6% (x:NAVN): the market is still paying for a company's own numbers.",
+    "cause": "First-hand (f:NAVN:1): revenue up 40% and an outlook for the next fiscal year, filed after Tuesday's close. The stock is +18.6%, outside its 9-in-10 range (m:NAVN); it was +13.4% before the open.",
+    "evidence": [
+     "f:NAVN:1",
+     "m:NAVN",
+     "e:NAVN",
+     "x:NAVN",
+     "s27"
+    ],
+    "kind": "verified",
+    "t": "NAVN"
+   },
+   {
+    "beneath": "Nothing new since this morning; its usual report move is 15.2% (e:PPIH).",
+    "cause": "First-hand (f:PPIH:1, read this morning): net sales up 17% to $71.3 million and a backlog of $141.7 million. The stock is +21.4%, outside its 9-in-10 range (m:PPIH), where it stood before the open.",
+    "evidence": [
+     "f:PPIH:1",
+     "m:PPIH",
+     "e:PPIH"
+    ],
+    "kind": "verified",
+    "t": "PPIH"
+   },
+   {
+    "beneath": "The stock is now about 4% below the price the buyers of the new shares paid (my arithmetic), so those buyers are under water on the first day. A10, the other seller of the night, is the opposite: at -6.6% it sits about 7% above its sale price. A larger sale at a smaller discount was the harder one to absorb. That comparison is mine.",
+    "cause": "First-hand (f:ORA:1, f:ORA:2; the pricing release, s33): Ormat sold about $600 million of new shares, a sale enlarged from $500 million, at a price 7.0% below Tuesday's close. The stock is -10.7%, outside its 9-in-10 range (m:ORA); it was -6.5% before the open.",
+    "evidence": [
+     "f:ORA:1",
+     "f:ORA:2",
+     "m:ORA",
+     "s31",
+     "s33"
+    ],
+    "kind": "verified",
+    "t": "ORA"
+   },
+   {
+    "beneath": "A holiday-ownership seller raising guidance on the day a pet shop and a clothes maker cut theirs: spending on extras is not falling everywhere. The company lost $250.0 million over the last four quarters on file (n:VAC), so the long-range targets are promises, not results. Its closest partners did not follow (Travel + Leisure -0.0%; p:VAC~TNL).",
+    "cause": "First-hand (f:VAC:1): at its investor day Marriott Vacations raised its 2026 guidance and gave an outlook for 2027 and through 2029. The stock is +9.1%, outside its 9-in-10 range (m:VAC).",
+    "evidence": [
+     "f:VAC:1",
+     "m:VAC",
+     "n:VAC",
+     "p:VAC~TNL",
+     "s36"
+    ],
+    "kind": "verified",
+    "t": "VAC"
+   },
+   {
+    "beneath": "Nothing new; it had fallen for five sessions before the data (h:DNTH).",
+    "cause": "First-hand (f:DNTH:1, read this morning): positive Phase 2 data in multifocal motor neuropathy. The stock is +14.2%, outside its 2-in-3 range (m:DNTH); it was +17.5% before the open.",
+    "evidence": [
+     "f:DNTH:1",
+     "m:DNTH",
+     "h:DNTH"
+    ],
+    "kind": "verified",
+    "t": "DNTH"
+   },
+   {
+    "beneath": "One challenger is delayed; the same article says a larger rival already sells a drug for the disease. I have not read Inventiva's own statement.",
+    "cause": "Reported (s54, read): a rival, Inventiva, said after Tuesday's close that the liver readings from its Phase 3 trial in the same disease 'cannot be reliably interpreted'. Madrigal is +7.4%, outside its 2-in-3 range (m:MDGL). This was unexplained last night and this morning.",
+    "evidence": [
+     "s54",
+     "m:MDGL"
+    ],
+    "kind": "reported",
+    "t": "MDGL"
+   },
+   {
+    "beneath": "Dianthus, a partner of Immunovant over the year, rose on its own data the same morning (p:DNTH~IMVT); the two work on some of the same diseases, so a rival's good day may be part of it. Not established.",
+    "cause": "First-hand on what was said (its 8-K, read): at its majority holder's investor day, enrollment is complete in the two Graves' disease trials with data in mid-2027 and late 2027, and other timelines are on track. Why the stock is -6.3% (m:IMVT) on that is my inference: nothing was brought forward and the first data are half a year away; its majority holder is -2.6% (p:IMVT~ROIV).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/imvt-20261209.htm",
+     "m:IMVT",
+     "p:IMVT~ROIV",
+     "p:DNTH~IMVT"
+    ],
+    "kind": "inferred",
+    "t": "IMVT"
+   },
+   {
+    "beneath": "Its partners in software are all lower (HubSpot -3.8%, Asana -4.0%; p:YEXT~HUBS, p:YEXT~ASAN).",
+    "cause": "Its only filing (f:YEXT:1) is an agreement to give up part of its New York office. The stock is -10.4% (m:YEXT) after +13.5% on Tuesday's results (h:YEXT): my reading is that it gave back most of Tuesday's rise on a day software fell, not that the office matters.",
+    "evidence": [
+     "f:YEXT:1",
+     "m:YEXT",
+     "h:YEXT",
+     "p:YEXT~HUBS",
+     "p:YEXT~ASAN"
+    ],
+    "kind": "inferred",
+    "t": "YEXT"
+   },
+   {
+    "beneath": "Oil is flat today (d:oil), so this is the deal, not the commodity.",
+    "cause": "Reported (the companies' releases, s43, s42): regulators in Colombia and Ecuador approved the sale of Gran Tierra's assets to Maurel & Prom. The stock is +8.9% (m:GTE).",
+    "evidence": [
+     "s43",
+     "s42",
+     "m:GTE",
+     "d:oil"
+    ],
+    "kind": "reported",
+    "t": "GTE"
+   },
+   {
+    "beneath": "Why a new chief sends it down is not stated anywhere I read; it had risen about 9% over the week before (h:PRGO).",
+    "cause": "Reported (the company's release, s53): Perrigo named a new president and chief executive. The stock is -5.7% (m:PRGO).",
+    "evidence": [
+     "s53",
+     "m:PRGO",
+     "h:PRGO"
+    ],
+    "kind": "reported",
+    "t": "PRGO"
+   },
+   {
+    "beneath": "An analyst's view, not a company fact.",
+    "cause": "Reported (s45): a Bernstein note on its 2027 outlook; an opinion. Chipotle is +5.9% (m:CMG).",
+    "evidence": [
+     "s45",
+     "s61",
+     "m:CMG"
+    ],
+    "kind": "reported",
+    "t": "CMG"
+   },
+   {
+    "beneath": "An analyst's view, not a company fact.",
+    "cause": "Reported (s47): an RBC note on its growth; an opinion. TransDigm is +4.9% (m:TDG).",
+    "evidence": [
+     "s47",
+     "m:TDG"
+    ],
+    "kind": "reported",
+    "t": "TDG"
+   },
+   {
+    "beneath": "Unchanged since this morning.",
+    "cause": "Reported (the company's release, s49): a $10 million share buyback. Acacia Research is +5.6% (m:ACTG).",
+    "evidence": [
+     "s49",
+     "s48",
+     "m:ACTG"
+    ],
+    "kind": "reported",
+    "t": "ACTG"
+   },
+   {
+    "beneath": "Brady did the same on a smaller scale (-4.1% after three rising sessions; h:BRC).",
+    "cause": "No new filing or company news; the stock is -7.1% (m:WLY) after +13.0% on Tuesday's results (h:WLY). My reading: it gave back more than half of Tuesday's rise.",
+    "evidence": [
+     "m:WLY",
+     "h:WLY",
+     "h:BRC"
+    ],
+    "kind": "inferred",
+    "t": "WLY"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Three things. First, proportion: Chewy's move is 3.5 times its usual report move of 8.7% and Petco's is 1.75 times its usual 13.3% (e:CHWY, e:WOOF; my arithmetic). Chewy had risen at only one of its last eight reports and sat 42% below its 52-week high, so little good was expected; that is why a beat of its own guidance moved it this far. Second, it is not one company's gain at the other's cost in money terms: 30.6% of Chewy's $8.4 billion is about $2.6 billion, and 23.3% of Petco's $688.5 million is about $160 million (n:CHWY, n:WOOF; my arithmetic). The market repriced Chewy on its own outlook; Petco is the small loser of the same shift. Third, Lululemon: a cut of about 27% in the year's earnings per share (9.67 against 13.26 at the middle; my arithmetic) left the stock flat, where it had been -5.3% before the open. So the bad news there was already in the price; what the market punished today was surprise, and Petco was the surprise. That last reading is my inference.",
+    "cause": "First-hand, the two results releases cited this morning (f:CHWY:1, f:WOOF:1): Chewy's net sales rose 8.3% with sales and margin above the top of its own guidance; Petco's release had consumables growing and its year's outlook 'Updated'. Reported since (s3): Petco now expects its year's net sales to fall 0.3% to 0.5% where it had expected flat to +1.5%, and narrowed its profit outlook to the low end; its call blamed softer demand for discretionary goods and higher shipping costs. Once the market opened both moves grew: Chewy is +30.6% and Petco -23.3%, both outside their 9-in-10 ranges (m:CHWY, m:WOOF; c1). Lululemon (its call summary, read): it cut its outlook after weaker sales over the Thanksgiving weekend in the United States and expects adjusted earnings per share of $9.56-$9.78 against $13.26 a year earlier; it is +0.7% in my reading. Campbell's is -3.4% in my reading after its mixed report this morning.",
+    "evidence": [
+     "c1",
+     "m:CHWY",
+     "m:WOOF",
+     "f:CHWY:1",
+     "f:WOOF:1",
+     "e:CHWY",
+     "e:WOOF",
+     "n:CHWY",
+     "n:WOOF",
+     "s3",
+     "s13",
+     "https://finance.yahoo.com/markets/stocks/articles/lululemon-q3-earnings-call-highlights-153800703.html"
+    ],
+    "kind": "verified",
+    "mechanism": "The same household, two kinds of spending. Food and medicine for the pet on repeat delivery is kept (Chewy; Petco's own consumables). The toy, the treat and the expensive sports clothes are dropped (Petco's discretionary goods; Lululemon's holiday weekend). A seller's stock then moves on how much of its basket is the first kind.",
+    "members": [
+     "CHWY",
+     "WOOF",
+     "LULU",
+     "CPB"
+    ],
+    "name": "Pet owners keep buying the food and drop the extras: Chewy and Petco move further apart, and Lululemon's cut was already in the price",
+    "read_through": [
+     {
+      "evidence": [
+       "p:WOOF~TGT"
+      ],
+      "t": "TGT",
+      "why": "A partner of Petco over the year and a seller of both kinds of goods; it is -0.8% (p:WOOF~TGT). Untested: whether a seller's news reaches its partners the next day has not been tested here."
+     }
+    ],
+    "watch": "Thursday's inflation report; the next retail sales figure; whether Petco's fall holds into the close (a fall this far past the usual report move is where late sellers and bargain buyers meet)."
+   },
+   {
+    "beneath": "The two deals have nothing in common but the day, so this is two facts, not a trend. What can be read is the gap. Modexus's offer is 30.7% above Tuesday's close, so at +23.3% the stock sits about 6% under it; Nu Skin at +41.8% sits about 3.5% under its offer (my arithmetic). With the 10-year yield near 5% (4.97% on the pages read today), a wait of about half a year is worth about 2.5% to 3% by itself. Both companies expect to close around the middle of 2027 (Modexus 'in mid-calendar year 2027', its release). So the market charges Nu Skin about one point for doubt and Modexus about three: its deadline can stretch to June 2028 for regulators, and a foreign buyer of a maker of data-centre cooling has more of them to pass (the size of the doubt is the market's; the reason is my inference). The $525 million fee is 3.6% of the $14.5 billion price (my arithmetic). Nu Skin's premium is large on a very low base: before today the market valued it at $175.7 million, about its cash ($164.9 million) and less than its debt ($183.7 million), after $234.2 million of losses in four quarters on $1.3 billion of revenue (n:NUS); the buyers pay about a quarter of a year's revenue. Its founders are among the buyers, so the people who know it best are on the buying side: the vote and the proxy statement are where the price gets tested. I have not seen Nu Skin's merger agreement (no 8-K with it yet), so I do not know its fee or whether it may seek other bids.",
+    "cause": "First-hand. Modexus filed its 8-K with the merger agreement at 14:17Z (f:MOD:1; the 8-K, read): Samsung pays $267.35 a share in cash; either side may owe a 'termination fee of $525,000,000' in stated cases; either may walk away if the deal has not closed by December 8, 2027, extended to June 8, 2028 if only regulatory approvals are missing; holders of two-thirds of the shares must approve. The detective case (bcc85b1e) now stands first-hand on all three parts. Nu Skin (its 8-K, f:NUS:1): an investment group led by Sandlot Partners and including Nu Skin's founders will buy it for '$5.30 per share in cash', an enterprise value of about $320 million and 'a premium of 46.8%' to Tuesday's close; closing is expected in the first half of 2027, subject to a stockholder vote and regulatory approvals. Modexus is +23.3% and Nu Skin +41.8%, both outside their 9-in-10 ranges (m:MOD, m:NUS).",
+    "evidence": [
+     "f:MOD:1",
+     "f:NUS:1",
+     "m:MOD",
+     "m:NUS",
+     "h:MOD",
+     "n:NUS",
+     "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+     "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
+    ],
+    "kind": "verified",
+    "mechanism": "A signed cash offer pins a stock just under the offer price. The gap that is left is the market's price for the wait and for the chance that the deal fails.",
+    "members": [
+     "MOD",
+     "NUS"
+    ],
+    "name": "Two cash takeovers, both now on record: Modexus by Samsung and Nu Skin by a private group",
+    "read_through": [
+     {
+      "evidence": [
+       "p:NUS~HLF"
+      ],
+      "t": "HLF",
+      "why": "Nu Skin's closest partner over the year, another direct seller; it is -2.4% (p:NUS~HLF), so no read-through shows. Untested."
+     },
+     {
+      "evidence": [
+       "p:MOD~NVT"
+      ],
+      "t": "NVT",
+      "why": "A partner of Modexus in data-centre cooling and power; it is +4.0% (p:MOD~NVT). Untested, and chips and AI hardware rose today anyway."
+     }
+    ],
+    "watch": "Nu Skin's 8-K with the merger agreement (its fee, any period to seek other bids) and its proxy; for Modexus the antitrust and foreign-investment filings, and any rival bid. A gap that widens without news is the first sign of doubt."
+   },
+   {
+    "beneath": "It is not chips as a whole: the 58 chip stocks are +1.2% today and Photronics' fall is all its own (-21.5% left over; x:PLAB). Its year-long partners in chip equipment barely moved (MKS -0.2%, Applied Materials -0.3%; p:PLAB~MKSI, p:PLAB~AMAT), so the market reads this as the low end only. In proportion: the guide's middle, $213 million, is 3.3% below the $220.3 million just reported, but the stock moved 4.8 times its usual report move of 4.6% (e:PLAB; my arithmetic): a small fall in sales with a large fall in margin, because a mask factory's costs are fixed. Micron's rise has a plain cause today (the buyback) and a contested one (how long the shortage lasts): the same week one analyst cut his target on it by a third (Yahoo) and another said prices would peak within a year (TIKR). So the market does not agree on the shortage's length, and that is the number everything here hangs on.",
+    "cause": "The tie is mine; the pieces are sourced. Photronics, first-hand (f:PLAB:1): a guide for next quarter of $203-$223 million in revenue and a 14% to 18% operating margin against 20.6%, with 'tight memory conditions weighing on near term visibility'; on its call (the Motley Fool's account, read) it said 'continued memory shortages and elevated memory prices are weighing on the middle and low end of consumer electronics for emerging markets', which delays new chip designs. It is -22.0%, outside its 9-in-10 range (m:PLAB). Micron, reported (Yahoo, read): a larger buyback authorization, more than $35 billion, took effect today; an RBC note says it sees 'limited risk of excess supply' (opinion; TIKR, read). Micron is +9.7% in my reading, inside its wide range. Also reported (TIKR, read): AMD's technology chief said on Dec 1 that rising memory prices will shrink the PC market next year, and HP sold 29% fewer PCs while its PC revenue rose 14%. Brady's call is summarised as raising prices against memory costs four to five times last year's (s58; a summary, not read in full); Brady is -4.1% (m:BRC).",
+    "evidence": [
+     "f:PLAB:1",
+     "m:PLAB",
+     "x:PLAB",
+     "e:PLAB",
+     "s15",
+     "s58",
+     "m:BRC",
+     "p:PLAB~MKSI",
+     "p:PLAB~AMAT",
+     "https://www.fool.com/earnings/call-transcripts/2026/12/09/photronics-plab-q4-2026-earnings-call-transcript/",
+     "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
+     "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost",
+     "https://www.tikr.com/blog/sandisk-up-3-as-rbc-says-memory-oversupply-risk-is-limited"
+    ],
+    "kind": "inferred",
+    "mechanism": "One price, two sides. Data centres for AI take the memory, so its price rises; the maker earns more and can hand cash back (Micron). Makers of cheap phones, PCs and screens cannot get or afford memory, so they build less and design fewer new products; fewer new designs means fewer photomasks (Photronics) and fewer units for whoever sells the other parts (AMD's PC chips, HP's PCs).",
+    "members": [
+     "PLAB",
+     "MU",
+     "BRC"
+    ],
+    "name": "Memory is short: its maker rises and those downstream pay (Micron up, Photronics down)",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost"
+      ],
+      "t": "HPQ",
+      "why": "A PC maker that pays the memory price; it is -3.1% in my reading. Untested."
+     }
+    ],
+    "watch": "Broadcom's results after today's close; Micron's results and guidance, reported as due Dec 17; whether other makers of parts for cheap electronics repeat Photronics' words."
+   },
+   {
+    "beneath": "It is not selling of everything in software: Navan, in the same industry, is +18.6% on its own results (m:NAVN). And it is not fear: the fear gauge is lower (k). So it reads as a rotation inside technology on the day, out of software and into chips, on the eve of Adobe's and Broadcom's reports. I cannot say more than that, and one day of it is not a trend. The scan's ranges already allow for it: Microsoft's five-session 2-in-3 range is about -4%..+4%.",
+    "cause": "What is seen: the 104 software stocks are -1.6% (x:NAVN) on a flat market; Microsoft -3.9% and Cloudflare -5.7% are flagged outside their 2-in-3 ranges; Adobe, which reports tonight, is -4.6% in my reading. Security fell most: Rapid7 is -10.2% with no filing and no story (m:RPD), and every one of its year-long partners is down: SailPoint -6.9%, Okta -4.9%, SentinelOne -4.4%, Tenable -3.7%, Zscaler -3.4% (p:RPD~SAIL, p:RPD~OKTA, p:RPD~S, p:RPD~TENB, p:RPD~ZS). A10 is -6.6% after selling shares 13% under Tuesday's close (this morning's note). What is reported: the group had run (Palo Alto +18.5% in a week on the NSA's encryption warning) and a well-known short seller said on Dec 8 'he is short Palo Alto and CrowdStrike' (TIKR, read; an opinion); Cloudflare had reports of service disruptions and said it was operating normally (InvestorsHub, read). For Microsoft I found no cause; the two market round-ups that might say were closed to the engine's reader (robots.txt), and I did not go around that.",
+    "evidence": [
+     "x:NAVN",
+     "m:RPD",
+     "h:RPD",
+     "x:RPD",
+     "p:RPD~SAIL",
+     "p:RPD~OKTA",
+     "p:RPD~S",
+     "p:RPD~TENB",
+     "p:RPD~ZS",
+     "m:NAVN",
+     "k",
+     "https://www.tikr.com/blog/palo-alto-networks-soars-19-in-a-week-on-the-nsas-encryption-warning-michael-burry-is-short-it-is-he-right",
+     "https://investorshub.advfn.com/market-news/article/41513/cloudflare-confirms-normal-operations-following-reports-of-service-disruptions"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference, three small pushes on a group that had just risen: a company in the group sold shares at a discount (new supply, and a sign insiders think the price is good); a public short case; and holders taking the week's gain before the Fed. Rapid7 gave back all of Tuesday's +10.2% (h:RPD).",
+    "members": [
+     "RPD",
+     "ATEN",
+     "NET",
+     "MSFT",
+     "PANW",
+     "CRWD"
+    ],
+    "name": "Software and security sold while chips rose; no single cause established",
+    "watch": "Adobe's results tonight; whether security keeps falling tomorrow; a second share sale in the group; SailPoint's results on EDGAR."
+   }
+  ],
+  "threads": [
+   "The Fed's decision this afternoon (Wednesday Dec 9) and the market's answer; the inflation report on Thursday Dec 10.",
+   "Broadcom, Adobe and Vail after today's close; Ciena on Thursday morning. Does software's fall hold after Adobe; does Broadcom speak of memory?",
+   "Nvidia: the quarterly report, due today, was not on EDGAR at midday; the House hearing on Thursday.",
+   "MBX: the open call is judged at Thursday's close (about 31% above its starting price at midday); a share sale?",
+   "Nu Skin and Modexus: the two new calls (5% either way by Dec 16); Nu Skin's merger agreement on an 8-K.",
+   "ChronoScale: -30% with no news; has the registration for holders to resell 100.6 million shares taken effect? Chaince Digital -21% with none.",
+   "Security stocks: a second day lower after A10's share sale; SailPoint's results still not on EDGAR; why Microsoft fell.",
+   "Memory: Micron's results reported as due Dec 17; who else blames the shortage.",
+   "Petco: does a fall of 1.75 usual report moves hold into the close; Lululemon flat after its cut.",
+   "Annexon and Cogent: still nothing filed; the engine's FDA calendar still shows December 30 for Cogent.",
+   "Still open with nothing new: Freedom Holding's SEC record; International Paper's spin-off filing; O-I Glass and Jack Henry; BKV's funding; Dillard's special dividend around December 11; Vanda's FDA date December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "CHRN",
+    "tried": "-30.3%, outside its 9-in-10 range: no filing today and no story. Its last release (Dec 7) was good news, a price increase on a contract. On Dec 4 it filed three registration statements for holders to resell 100,613,755 shares in all (38,571,921, 19,125,000 and 42,916,834; read), worth about $949 million at late-November prices against a market value of about $1.6 billion; one group is locked up for 90 days and none can sell until the registration takes effect, and I found no notice that it has. Other renters of AI computing rose today (CoreWeave +3.5%, IREN +3.6% in my reading), so it is not the group, and the article on a lower spending forecast does not name it. The large block waiting to be sold is a lead, not a cause."
+   },
+   {
+    "t": "CD",
+    "tried": "-21.2%, outside its 9-in-10 range: no filing since Nov 27 and no story. Bitcoin's rise would have carried it up 4.7%. Its last five sessions were -9.0%, -25.5%, -10.9%, +32.2%, -6.3%: a stock that swings this much on nothing may be thin trading, not news."
+   },
+   {
+    "t": "TBBK",
+    "tried": "+6.6%: no filing; the one story in its feed is about another bank; its partners are flat to lower."
+   },
+   {
+    "t": "BDN",
+    "tried": "+6.7%: no filing since Dec 4 and no story; other office landlords are up about 1%."
+   },
+   {
+    "t": "UROY",
+    "tried": "-9.9%: no story; its last filing is the quarterly report of Dec 8; other uranium stocks are down about 1%."
+   },
+   {
+    "t": "KRSA",
+    "tried": "+14.9% after -16.8% on Tuesday: no filing and no story on either day."
+   },
+   {
+    "t": "NTRS",
+    "tried": "-3.5%: only product releases in its feed; the other custody banks are -1.3%."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-09T17:49:08Z",
+ "sourced": {
+  "ACTG": "press only",
+  "CMG": "press only",
+  "DNTH": "the company's own filing or release",
+  "GTE": "press only",
+  "IMVT": "the company's own filing or release",
+  "MBX": "the company's own filing or release",
+  "MDGL": "press only",
+  "Memory is short: its maker rises and those downstream pay (Micron up, Photronics down)": "the company's own filing or release",
+  "NAVN": "the company's own filing or release",
+  "ORA": "the company's own filing or release",
+  "PPIH": "the company's own filing or release",
+  "PRGO": "press only",
+  "Pet owners keep buying the food and drop the extras: Chewy and Petco move further apart, and Lululemon's cut was already in the price": "the company's own filing or release",
+  "Software and security sold while chips rose; no single cause established": "press only",
+  "TDG": "press only",
+  "Two cash takeovers, both now on record: Modexus by Samsung and Nu Skin by a private group": "the company's own filing or release",
+  "VAC": "the company's own filing or release",
+  "WLY": "no source: the reasoner's own",
+  "YEXT": "the company's own filing or release"
+ }
+}
