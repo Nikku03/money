@@ -1,0 +1,368 @@
+{
+ "asof": "2026-12-08",
+ "at": "2026-12-09T04:24:17Z",
+ "calls": [
+  "a686dd69"
+ ],
+ "case_sha": "d179e24e0680caea",
+ "check": "2026-12-09T0424Z",
+ "claims_noted": 2,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:oil": {
+   "text": "oil +0.9% since the close (its usual day: 3.7%)"
+  },
+  "e:NAVN": {
+   "text": "NAVN expected: before the report: into the report it kept close to the market: +1.0 of its usual months against the market over 21 sessions (-0.0 over 5, +0.6 over 63); 6% below its 52-week high; its usual report move 15.3%, last 20.9%; at its last eight reports it rose 25% of the time, mean +0.19 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 59% rose on the report session (all reports 51%), mean +1.84%; their kinds: no reaction 33, surpr"
+  },
+  "e:WOOF": {
+   "text": "WOOF expected: before the report: into the report it sold off: -1.3 of its usual months against the market over 21 sessions (+0.7 over 5, +0.0 over 63); 35% below its 52-week high; its usual report move 13.3%, last 3.5%; at its last eight reports it rose 62% of the time, mean +0.72 of its usual move; VIX 21.8, the market -1.5% over the last month. Of the 100 most similar past setups, 44% rose on the report session (all reports 51%), mean -0.33%; their kinds: surprise down 27, no reaction 24, sur"
+  },
+  "f:NAVN:1": {
+   "text": "NAVN results report (8-K 2.02) at 2026-12-08T21:24Z: Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook -- Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook Revenue grew 40% and Gross Booking Volume (GBV) grew 46% Year-Over-Year New Signed GBV in SLG Reached a Record $4.4 Billion Over the TTM, Up 72% Year-Over-Year Raises Fiscal Year 2027 Outlook; Expects Mid-30s% Revenue Growth with Margin Expansi",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm"
+  },
+  "f:NRIX:1": {
+   "text": "NRIX 8-K 8.01 at 2026-12-08T21:03Z: 00015495952026FYfalse00015495952026-12-022026-12-02 -- Item 8.01 Other Events. On December 2, 2026, Nurix Therapeutics, Inc. (the \u201cCompany\u201d) received written notice from Genzyme Corporation, a wholly owned subsidiary of Sanofi S.A. ( together with Sanofi S.A., \u201cSanofi\u201d), of Sanofi\u2019s election to terminate STAT6 as a collaboration target under the Collaboration and License Agreement between the Company and Genzyme Corporation, dated December 19, 2019, as amended",
+   "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm"
+  },
+  "f:ORA:1": {
+   "text": "ORA share-sale filing (S-3ASR) at 2026-12-08T21:26Z: As filed with the Securities and Exchange Commission -- As filed with the Securities and Exchange Commission on December 8, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-3 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 ORMAT TECHNOLOGIES, INC. (Exact name of Registrant as specified in its charter) Delaware 88-0326081 (State or other jurisdiction of incorporation or organizati",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127681/ea0314637-s3asr_ormat.htm"
+  },
+  "f:ORA:2": {
+   "text": "ORA share-sale filing (424B5) at 2026-12-08T22:08Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration Statement No.: 333-300482 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not a solicitation of an offer to buy these securities in any jurisdiction where th",
+   "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm"
+  },
+  "f:WOOF:1": {
+   "text": "WOOF results report (8-K 2.02) at 2026-12-08T21:10Z: Petco Reports Third Quarter 2026 Results -- Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today re",
+   "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm"
+  },
+  "g:NAVN": {
+   "text": "NAVN promised: for the quarter it has just reported it had promised revenue of $253.0 million to $255.0 million (on 2026-09-09); its new promise for the next quarter is $237.0 million to $239.0 million, which asks for +34% over the year-ago quarter after +35% in its last quarter on file; its promise for the year is $963.0 million to $965.0 million (raised +3.7% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the rel"
+  },
+  "h:MBX": {
+   "text": "MBX against the market, last sessions: 12-02 +5.3%, 12-03 -5.7%, 12-04 +1.6%, 12-07 -3.4%, 12-08 -16.5%"
+  },
+  "h:MOD": {
+   "text": "MOD against the market, last sessions: 12-02 -1.7%, 12-03 +3.2%, 12-04 -0.3%, 12-07 +34.7%, 12-08 +7.0%"
+  },
+  "h:NRIX": {
+   "text": "NRIX against the market, last sessions: 12-02 +2.5%, 12-03 +1.1%, 12-04 +1.1%, 12-07 -0.8%, 12-08 -5.1%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.3%, Nasdaq 100 (QQQ) -0.4%, Russell 2000 (IWM) -0.2%, S&P 500 futures -0.1%, VIX +0.0% (after the close)"
+  },
+  "m:MBX": {
+   "text": "MBX (MBX Biosciences, Inc.; Pharmaceutical Preparations) +21.2% since the close (after the close), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "m:MOD": {
+   "text": "MOD (MODEXUS SOLUTIONS, INC.; Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip) +23.4% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:NAVN": {
+   "text": "NAVN (Navan, Inc.; Services-Prepackaged Software) +13.7% since the close (after the close), outside its 2-in-3 range (-6%..+8%)"
+  },
+  "m:NRIX": {
+   "text": "NRIX (Nurix Therapeutics, Inc.; Pharmaceutical Preparations) +11.9% since the close (after the close), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:ORA": {
+   "text": "ORA (ORMAT TECHNOLOGIES, INC.; Electric Services) -6.1% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:WOOF": {
+   "text": "WOOF (Petco Health & Wellness Company, Inc.; Retail-Retail Stores, NEC) -17.3% since the close (after the close), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "n:MBX": {
+   "text": "MBX accounts: market value $2.4 bn; cash and equivalents $161.7 m (2026-09-30; investments not counted); net income $-145.1 m over the four quarters to 2026-09-30; that cash alone covers about 4.5 quarters of such losses"
+  },
+  "n:MOD": {
+   "text": "MOD accounts: market value $11.0 bn; cash and equivalents $150.6 m (2026-09-30; investments not counted); revenue $3.6 bn over the four quarters to 2026-09-30; net income $129.8 m over the four quarters to 2026-09-30"
+  },
+  "n:NRIX": {
+   "text": "NRIX accounts: market value $1.7 bn; cash and equivalents $720.2 m (2026-08-31; investments not counted); revenue $701.9 m over the four quarters to 2026-08-31; net income $294.9 m over the four quarters to 2026-08-31"
+  },
+  "n:ORA": {
+   "text": "ORA accounts: market value $5.6 bn; cash and equivalents $348.0 m (2026-09-30; investments not counted); net income $134.4 m over the four quarters to 2026-09-30"
+  },
+  "n:WOOF": {
+   "text": "WOOF accounts: market value $688.5 m; cash and equivalents $293.5 m (2026-08-01; investments not counted); revenue $6.0 bn over the four quarters to 2026-08-01; net income $30.3 m over the four quarters to 2026-08-01"
+  },
+  "p:MOD~AAON": {
+   "text": "MOD and AAON: market-adjusted daily returns correlated 0.55 over the last 250 sessions; AAON +4.4% since the close"
+  },
+  "p:WOOF~CHWY": {
+   "text": "WOOF and CHWY: market-adjusted daily returns correlated 0.39 over the last 250 sessions; CHWY -0.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-09T00:12Z www.marketbeat.com: Petco Health and Wellness Q3 Earnings Call Highlights -- Petco Health and Wellness (NASDAQ:WOOF) lowered its full-year sales outlook after a slowdown in October weighed on third-quarter results, though the pet retailer kept its adjusted earnings forecast within its previous range. Chief Executive Officer Joel Anderson said sales trends were positive thro",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-petco-health-and-wellness-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-08T21:15Z finance.yahoo.com: Navan (NAVN) Q3 Earnings and Revenues Surpass Estimates -- Navan (NAVN) delivered earnings and revenue surprises of +23.08% and +7.53%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/navan-navn-q3-earnings-revenues-211501460.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-08T21:01Z finance.yahoo.com: MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9 -- CARMEL, Ind., and BURLINGTON, Mass., Dec. 08, 2026 (GLOBE NEWSWIRE) -- MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced tha",
+   "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-report-topline-12-210100761.html?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-08T21:02Z finance.yahoo.com: Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi -- STAT6 program includes the clinical-stage STAT6 degrader NX-3911, additional STAT6 degraders and a previously undisclosed STAT6 small molecule inhibitor program Nurix will host an investor webcast today, Tuesday, December 8 at 4:30 p.m. ET BRISBANE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Nurix Therapeutics, Inc. (Nasdaq: NRIX), a clinical-stage biopharmaceutical com",
+   "url": "https://finance.yahoo.com/healthcare/articles/nurix-therapeutics-regain-global-rights-210200591.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-08T22:49Z finance.yahoo.com: Ormat Technologies stock drops after $500M share offering launch -- Investing.com -- Ormat Technologies Inc (NYSE:ORA) stock fell 7.1% in after-hours trading Tuesday after the geothermal and renewable energy company announced the launch of a $500 million underwritten public offering of its common stock.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ormat-technologies-stock-drops-500m-224918299.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-08T21:40Z finance.yahoo.com: Ormat Announces Launch of Public Offering of Common Stock -- RENO, Nev., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Ormat Technologies, Inc. (NYSE: ORA) (\u201cOrmat\u201d or the \u201cCompany\u201d), a leading geothermal and renewable energy company, announced today the launch of an underwritten public offering of shares of its common stock having an aggregate offering price of $500 million. Ormat expects to grant the underwriters a 30-day option to purchase up to an additional $75 mi",
+   "url": "https://finance.yahoo.com/energy/articles/ormat-announces-launch-public-offering-214000597.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-08T21:48Z finance.yahoo.com: Petco stock sinks on weak outlook and earnings miss -- Investing.com -- Petco Health and Wellness Company Inc (NASDAQ:WOOF) reported third quarter 2026 results that missed analyst expectations on both earnings and revenue, while issuing a cautious outlook, sending shares down 13.5% in after-hours trading Tuesday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/petco-stock-sinks-weak-outlook-214844184.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-08T21:20Z finance.yahoo.com: Petco Health & Wellness (WOOF) Lags Q3 Earnings and Revenue Estimates -- Petco (WOOF) delivered earnings and revenue surprises of -50.00% and -1.00%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/petco-health-wellness-woof-lags-212002834.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-08T23:53Z finance.yahoo.com: Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling -- Investing.com -- Samsung Electronics Co Ltd (KS:005930) has entered into a definitive agreement to acquire Modexus Solutions (NYSE:MOD) in an all-cash transaction valued at approximately $14.5 billion, marking a major expansion of the South Korean technology giant\u2019s commercial heating, ventilation, and air conditioning footprint. Shares of Modexus jumped 22% in after-hours tradi",
+   "url": "https://finance.yahoo.com/technology/ai/articles/samsung-acquire-modexus-solutions-14-235310343.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-08T22:56Z finance.yahoo.com: Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash -- Modexus Solutions (NYSE: MOD) (\"Modexus\" or the \"Company\"), a global leader in thermal management technology and solutions, today announced a definitive agreement under which Samsung Electronics Co., Ltd. (KRX: 005930) (\"Samsung\"), a global technology company with businesses spanning consumer electronics, semiconductors and heating and c",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-samsung-announce-definitive-225600771.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-08T22:00Z finance.yahoo.com: Navan stock climbs 12% on revenue beat and raised outlook -- Investing.com -- Navan, Inc. (NASDAQ: NAVN) reported third quarter fiscal year 2027 results Thursday, posting revenue and earnings above analyst estimates and raising its full-year outlook, sending shares up 12% in after-hours trading Tuesday.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/navan-stock-climbs-12-revenue-220001048.html?.tsrc=rss"
+  },
+  "z:MBX": {
+   "text": "MBX mosaic: at the close of 2026-12-08, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 5.1% (the usual stock: 0.9%; raised most by 2 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:ORA": {
+   "text": "ORA mosaic: at the close of 2026-12-08, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 0.3% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "How Tuesday settled, in my readings close to close: the S&P 500 +0.4%, the Nasdaq 100 +0.9%, the Russell 2000 -0.3%. The three themes of the midday note all held to the close. Security and networking: A10 +9.7%, Fortinet +9.6%, SailPoint +11.1%, Okta +7.1%, IBM +6.8%, Cisco +5.8%, with Microsoft +4.0% and the chip makers lower (Nvidia -0.8%, AMD -2.3%, Micron -1.9%). Cable: Charter +11.5%, Comcast +8.5%. Rates and the big purchases: Thor -7.2%, Fox Factory -5.5%, Toll Brothers -5.5%, PulteGroup -4.0%, Winnebago -3.9%. So the split of the day stayed: large technology up, small companies and anything bought with a loan down. After the close the market itself is quiet (S&P 500 -0.3%, Nasdaq 100 -0.4%, futures -0.1%, the fear gauge flat, k) and none of the drivers moved by more than a fraction of its usual day (d:oil, d:10-year yield, d:dollar), so no mover tonight is the market's or a driver's doing: 7 of the 11 stocks outside their 2-in-3 range have their own news and 4 have none. No market-wide move and no rising fear were flagged. What is new tonight came from companies' own reports, and it sorts along one line (my inference, set out in the two themes): the sellers to households reported a weaker autumn, the sellers to business and government budgets raised. Also reported after the close and little moved in my readings: GameStop (net sales -9.1%, collectibles +47%; -5.0%), Braze (+0.2%), Casey's (-0.7%). Open from the midday note and not settled: Nvidia's quarterly report is still not on EDGAR; Cogent and SailPoint have filed nothing about Tuesday's news; Annexon's fall of 30.6% still has no cause.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+  ],
+  "by": "agent",
+  "calls": [
+   {
+    "by": "2026-12-10",
+    "call": "move",
+    "from": "MBX",
+    "prob": 0.55,
+    "thesis": "topline 12-week Phase 1 obesity results at 8:00 a.m. ET on Wednesday Dec 9 (the company's notice); the scan's five-session 9-in-10 range of -21%..+22% was drawn without that date and gives roughly one chance in five to a move past 15% over a week, less over two sessions; the stock moved -16.5% and +21.2% in the last day on no result at all. Measured from the after-hours price, either way, at Thursday's close.",
+    "threshold": 15.0,
+    "ticker": "MBX"
+   }
+  ],
+  "check": "2026-12-09T0424Z",
+  "read": [
+   {
+    "direction": "down",
+    "published": "2026-12-08T21:08:38Z",
+    "quote": "Americas comparable sales decreased 19%",
+    "says": "Lululemon's results release on its 8-K (Dec 8): third-quarter net revenue fell 9% to $2.3 billion; Americas net revenue fell 16% and international rose 8%; comparable sales fell 13% (Americas 19%); gross margin rose 150 basis points to 57.1% including $85.5 million of tariff refunds worth 360 basis points; income from operations fell 39% to $266.2 million; the company plans to exit the footwear category",
+    "ticker": "LULU",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-08T21:19:16Z",
+    "quote": "record backlog of approximately $14 billion up more than $3 billion quarter over quarter",
+    "says": "Synopsys's results release on its 8-K (Dec 8): record fourth-quarter revenue of $2.612 billion; record backlog of about $14 billion, up more than $3 billion in the quarter; GAAP net income for the quarter of $162.0 million against $448.7 million a year earlier",
+    "ticker": "SNPS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T21:03:59Z",
+    "quote": "Bookings of $1.2 billion and book-to-bill ratio of 2.2 for the quarter",
+    "says": "AeroVironment's results release on its 8-K (Dec 8): record second-quarter revenue of $549.5 million, up 16%; bookings of $1.2 billion, a book-to-bill ratio of 2.2; record funded backlog of $2.0 billion, up 80%; the company raised its fiscal 2027 guidance across all metrics",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-08T21:52:57Z",
+    "quote": "Collectibles sales rose 47% to $376.6 million",
+    "says": "GameStop's results release on its 8-K (Dec 8): net sales fell 9.1% to $746.0 million on planned store closures and the sale of the French business; collectibles sales rose 47% to $376.6 million, just over half of net sales; a $430.5 million loss on a convertible note exchange and a $330.7 million unrealized gain on eBay shares",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The offer is 30.7% above Tuesday's close and the stock stopped 5.9% short of it (my readings). That gap is the market's price for time and for the approvals the announcement lists: holders of two-thirds of the shares, the antitrust waiting period, and clearance by the Committee on Foreign Investment in the United States, with closing expected in the middle of 2027. A Korean buyer of an American maker of data-centre cooling is the kind of deal that committee reads closely (my inference). In proportion: $14.5 billion is 4.0 times the $3.6 billion of revenue of its last four quarters and about 112 times its $129.8 million of net income (n:MOD, my arithmetic); from Friday's close the offer is about 88% higher (my arithmetic from h:MOD). From here the stock trades on the odds of the deal closing, not on its business, so the scan's range for it no longer describes it. Its partner AAON, another maker of cooling equipment, is +4.4% after the close (p:MOD~AAON): a read-through, untested.",
+    "cause": "Reported: the two companies' own announcement, as carried on Yahoo Finance (s6, read; also s5): Samsung Electronics 'will acquire Modexus for $267.35 per share in cash, representing an equity value of approximately $14.5 billion'; Samsung 'expects to use cash on hand' and there is no financing condition; both boards approved it. Modexus is +23.4% after the close, outside its 9-in-10 range (m:MOD), after +34.7% on Monday and +7.0% on Tuesday on press reports of the talks (h:MOD). Standing (detective case bcc85b1e): press only, because Modexus has filed nothing with the SEC yet and the engine grades a release carried on Yahoo as press. Monday's open question (press only, about $15 billion) is now an announced deal at $14.5 billion; the 8-K with the agreement is the record still to come.",
+    "evidence": [
+     "m:MOD",
+     "h:MOD",
+     "n:MOD",
+     "s5",
+     "s6",
+     "p:MOD~AAON"
+    ],
+    "kind": "reported",
+    "t": "MOD"
+   },
+   {
+    "beneath": "Why a partner leaving lifts the stock is my inference: Nurix now owns all of a drug already in human trials and has $720.2 million of cash on file to pay for it (n:NRIX; investments not counted). The other reading is that a partner walks away when it has seen something it does not like, and the filing does not say why Sanofi left. The notice came on Wednesday December 2 and the 8-K on Tuesday December 8, the fourth business day, which is the filing deadline.",
+    "cause": "First-hand (Nurix's 8-K, f:NRIX:1): on December 2 it received written notice of Sanofi's election to terminate STAT6 as a collaboration target; within 90 days all rights to the STAT6 programmes, among them the clinical-stage NX-3911, revert to Nurix; Sanofi's licence to a different, undisclosed autoimmune programme is unchanged. The company's release calls it regaining global rights (s12). Nurix is +11.9% after the close, outside its 2-in-3 range (m:NRIX), after -5.1% during the day (h:NRIX).",
+    "evidence": [
+     "f:NRIX:1",
+     "m:NRIX",
+     "h:NRIX",
+     "n:NRIX",
+     "s12"
+    ],
+    "kind": "verified",
+    "t": "NRIX"
+   },
+   {
+    "beneath": "In proportion: $500 million is about 8.9% of its $5.6 billion market value, 10.3% with the option (n:ORA, my arithmetic), so a fall of 6% is roughly the new shares being priced in. The prospectus says the money is for general corporate purposes, which may include capital spending, acquisitions and other projects in 2027, and repaying debt (f:ORA:2, read): no single project is named. The mosaic had given a sale of new shares 0.3% against 0.9% for the usual stock (z:ORA): it did not see this one coming.",
+    "cause": "First-hand (Ormat's registration and prospectus supplement, f:ORA:1, f:ORA:2; its release, s14): an underwritten public offering of common stock with an aggregate offering price of $500 million, and an option for the underwriters on a further $75 million. Ormat is -6.1% after the close, outside its 2-in-3 range (m:ORA); the press had it -7.1% (s13).",
+    "evidence": [
+     "f:ORA:1",
+     "f:ORA:2",
+     "m:ORA",
+     "n:ORA",
+     "z:ORA",
+     "s13",
+     "s14"
+    ],
+    "kind": "verified",
+    "t": "ORA"
+   },
+   {
+    "beneath": "The notice gives a date, not a result. The two moves nearly cancel: -16.5% then +21.2% leaves it about 1% above Monday's close (my arithmetic). Why it fell during the day I did not find, and why it rose on a date is my inference: a company that schedules a call for early results is read as having something to show. The result comes before Wednesday's open and is a yes-or-no event for a company with no sales, whose cash on file covers about 4.5 quarters of losses and whose chance of a sale of new shares is 5.1% against 0.9% usually (n:MBX, z:MBX).",
+    "cause": "Reported (the company's own notice, s11, read): MBX Biosciences will report topline 12-week results from part of its Phase 1 trial of MBX 4291, a once-monthly obesity drug candidate, on Wednesday December 9, with a call at 8:00 a.m. Eastern. The stock is +21.2% after the close, outside its 2-in-3 range (m:MBX), after -16.5% during the day (h:MBX).",
+    "evidence": [
+     "s11",
+     "m:MBX",
+     "h:MBX",
+     "n:MBX",
+     "z:MBX"
+    ],
+    "kind": "reported",
+    "t": "MBX"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion. Petco: the middle of its profit outlook moved from $422.5 million to $417 million, about 1.3% (my arithmetic), and the stock fell 17.3%. The fall is about the direction of sales, not this year's profit: the stock market values the whole company at $688.5 million against $6.0 billion of sales a year (n:WOOF), about a ninth, so a small change in where sales are heading moves the shares a great deal; its usual move on a report is 13.3% (e:WOOF), so 17.3% is large but in character. Lululemon: its gross margin rose 150 basis points only because of $85.5 million of tariff refunds worth 360 basis points; without them it fell about 210 (my arithmetic). And its weakness is not only the shopper: sales outside the Americas rose 8%, so part of this is the company's own trouble at home, which is older than October. The link across companies is my inference: with Tuesday's Thor and Toll Brothers (buyers held back by rates) and Academy (lower-income shoppers came less often, in a summary of its call), that makes five unrelated sellers in two days describing a household that is spending less. Five reports are not a measurement; Thursday's inflation report and the next retail sales figure are.",
+    "cause": "First-hand, two results releases filed after the close. Petco (f:WOOF:1): net sales of $1.5 billion, down 0.3%, comparable sales up 0.2%; its chief executive, in the release: 'while sales were positive through September, industry headwinds impacted us in October, particularly in discretionary categories'; the year's net sales outlook went from 'Flat to up 1.5%' to 'Down 0.5% to 0.3%' and the adjusted EBITDA outlook from $415-$430 million to $415-$419 million; for the fourth quarter it expects net sales 'Down 2.0% to 1.0%'. The press counts the quarter as a miss on both sales and earnings (s3, s4). Petco is -17.3% after the close, outside its 9-in-10 range (m:WOOF). Lululemon (its release, read): net revenue down 9% to $2.3 billion, Americas down 16% and international up 8%; comparable sales down 13%, 'Americas comparable sales decreased 19%'; income from operations down 39%; it will leave the footwear category. Lululemon is -7.2% after the close in my reading (the engine's check did not flag it).",
+    "evidence": [
+     "f:WOOF:1",
+     "m:WOOF",
+     "n:WOOF",
+     "e:WOOF",
+     "s1",
+     "s3",
+     "s4",
+     "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Both sell what a household can put off: the pet goods that are not food, and sports clothing at a high price. When a household tightens, those go first, and Petco's release says when it happened: October. Petco's fourth-quarter outlook (sales down 1% to 2%) says it expects the same through the holidays.",
+    "members": [
+     "WOOF",
+     "LULU"
+    ],
+    "name": "Sellers to the household report a weaker autumn: Petco cuts its year, Lululemon's Americas sales fall 19%",
+    "read_through": [
+     {
+      "evidence": [
+       "p:WOOF~CHWY",
+       "f:WOOF:1"
+      ],
+      "t": "CHWY",
+      "why": "Chewy sells pet goods online, moved with Petco over the year (0.39) and reports before Wednesday's open; it was flat after the close. Petco's weakness was in discretionary goods while its consumables grew; Chewy, as I understand it and have not checked here, sells mostly consumables, so the same cause may not reach it. Untested: whether one retailer's report says anything about the next one's has not been tested here."
+     }
+    ],
+    "watch": "Chewy's and Campbell's reports before Wednesday's open: do they describe October the same way; what Lululemon says on its call about the holiday quarter; the inflation report on Thursday."
+   },
+   {
+    "beneath": "The contrast with the first theme is the point, and it is an inference: on one evening the household's sellers cut and the budget-holders' sellers raised. It matches Tuesday's tape (large technology up, small companies and housing down) and Samsung paying four times a year's sales for a maker of data-centre cooling (the Modexus entry below). What weakens it: three reports are not a survey; Synopsys's profit under GAAP fell to $162.0 million from $448.7 million; Navan's promise for the next quarter ($237-$239 million) is below the $273 million just reported, though it asks for +34% on the year-ago quarter (g:NAVN), and at its last eight reports it rose only a quarter of the time (e:NAVN), with a usual report move of 15.3%: tonight's 13.7% is its ordinary size.",
+    "cause": "The facts are first-hand; the tie between them is mine. Synopsys (its release, read): record fourth-quarter revenue of $2.612 billion and a 'record backlog of approximately $14 billion up more than $3 billion quarter over quarter'; +6.5% after the close in my reading. Navan (f:NAVN:1): revenue of $273 million, up 40%; its first operating profit under GAAP ($2 million against a loss of $79 million); it had promised $253-$255 million for the quarter (g:NAVN), so it delivered about 7.5% above the middle (my arithmetic), and it raised the year to $963-$965 million; +13.7%, outside its 2-in-3 range (m:NAVN). AeroVironment (its release, read): record revenue of $549.5 million, up 16%, 'Bookings of $1.2 billion and book-to-bill ratio of 2.2 for the quarter', funded backlog of $2.0 billion, up 80%, and guidance raised across all metrics; +17.1% after the close in my reading (it is not among the scan's stocks).",
+    "evidence": [
+     "f:NAVN:1",
+     "m:NAVN",
+     "g:NAVN",
+     "e:NAVN",
+     "s9",
+     "s10",
+     "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+     "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "Synopsys sells the software chips are designed with, Navan sells travel booking to companies, AeroVironment sells drones to armed forces. Their customers are companies and governments spending to plans made quarters ago, not households deciding week by week. A backlog and bookings are orders already signed, which is why a report built on them reads as firmer than one built on last month's shop sales.",
+    "members": [
+     "SNPS",
+     "NAVN"
+    ],
+    "name": "The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment",
+    "watch": "Broadcom and Adobe after Wednesday's close and Ciena on Thursday morning: do orders tied to AI building hold; Nvidia's quarterly report, due Wednesday within its extension."
+   }
+  ],
+  "threads": [
+   "MBX: the Phase 1 obesity results before Wednesday's open (a recorded call: 15% either way by Thursday's close).",
+   "Modexus: the 8-K with the merger agreement (it would move the case from press only to first-hand); the gap to the offer.",
+   "Chewy and Campbell's before Wednesday's open: do they describe October as Petco did; Lululemon's call.",
+   "The Fed decides on Wednesday Dec 9; the inflation report on Thursday Dec 10. The rates-and-big-purchases theme has those dates.",
+   "Nvidia: the quarterly report within its extension (by Wednesday Dec 9), still not on EDGAR; the House hearing on Thursday.",
+   "Broadcom, Adobe and Vail after Wednesday's close; Ciena on Thursday morning.",
+   "Annexon: -30.6% on Tuesday with no filing and no company news found; look again.",
+   "Cogent: an 8-K with the FDA's new timing; the engine's FDA calendar still shows December 30.",
+   "SailPoint's results on EDGAR; does the security rally hold a third day; cable: Charter's and Comcast's own counts.",
+   "Why Sanofi gave up STAT6 (Nurix's webcast); what Ormat's $500 million is for beyond 'general corporate purposes'.",
+   "Tonight's prints with no news (Fidelity National Financial, Roper, Smurfit Westrock, Madrigal, Herbalife): real at the open, or stray?",
+   "Still open with nothing new: Freedom Holding's SEC record; International Paper's spin-off filing; O-I Glass and Jack Henry (Tuesday's falls, no cause found); BKV's funding; Dillard's special dividend goes ex around December 11; Vanda's FDA date December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "FNF",
+    "tried": "-8.0% after the close, outside its 2-in-3 range: no filing since the close and no story in its feed; its closest partner First American is flat (p:FNF~FAF); the reading rests on a print at 23:00Z, so it may be a stray trade."
+   },
+   {
+    "t": "ROP",
+    "tried": "-4.3% after the close: no filing and no story; its partners are flat; a single late print."
+   },
+   {
+    "t": "SW",
+    "tried": "-5.2% after the close: no filing and no story; its partner International Paper is +0.7% (p:SW~IP); a print at 23:06Z. It fell 2.5% in the session with the packaging stocks."
+   },
+   {
+    "t": "MDGL",
+    "tried": "+7.3% after the close: no filing and no story in its feed; a print at 23:31Z."
+   },
+   {
+    "t": "HLF",
+    "tried": "-5.3% after the close: the only story in its feed is a commentary piece that explains nothing (s15); no filing."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-09T04:37:57Z",
+ "sourced": {
+  "MBX": "press only",
+  "MOD": "press only",
+  "NRIX": "the company's own filing or release",
+  "ORA": "the company's own filing or release",
+  "Sellers to the household report a weaker autumn: Petco cuts its year, Lululemon's Americas sales fall 19%": "the company's own filing or release",
+  "The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment": "an independent record"
+ }
+}

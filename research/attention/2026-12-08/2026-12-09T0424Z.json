@@ -1,0 +1,793 @@
+{
+ "check": "2026-12-09T0424Z",
+ "asof": "2026-12-08",
+ "built_at": "2026-12-09T04:27:46Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 34,
+ "focus": [
+  {
+   "t": "WOOF",
+   "company": "Petco Health & Wellness Company, Inc.",
+   "move": -0.17286919831223635,
+   "z": -4.497548044314571,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5068415749141809,
+   "parts": {
+    "surprise": 0.636,
+    "unexplained": 0.989,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ],
+   "attention": 0.16928707787339287,
+   "bars": 15,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T21:10:17Z",
+     "title": "Petco Reports Third Quarter 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+     "key": [
+      "Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures.",
+      "The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr.",
+      "Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments.",
+      "While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management.",
+      "A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations.",
+      "About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it."
+     ],
+     "text": "EX-99.1 2 woof-ex99_1.htm EX-99.1 Exhibit 99.1 Petco Reports Third Quarter 2026 Results \u2022 Third Consecutive Quarter of Positive Comparable Sales; Consumables Growth Accelerates for Second Consecutive Quarter \u2022 Third Quarter Profitability in Line with Outlook \u2022 Fiscal 2026 Outlook Updated San Diego, December 8, 2026 \u2013 Petco (Nasdaq: WOOF), the retailer \u201cwhere the pets go\u201d to find everything they need to live their best lives, today reported its third quarter 2026 financial results. Joel Anderson, Chief Executive Officer of Petco, stated, \u201cWe delivered third quarter profitability in line with our outlook, driven by disciplined actions and successful navigation of elevated supply chain pressures. The green shoots of our 'Reach for the Sky\u2019 strategy are tangible, evidenced by a sequential acceleration in consumables and our third consecutive quarter of positive comp growth.\" Mr. Anderson continued: \"That said, while sales were positive through September, industry headwinds impacted us in October, particularly in discretionary categories. As a result, we are taking a more measured view for the balance of the year as we navigate a volatile backdrop. Our underlying conviction in our strategic path remains unchanged as we continue to advance the initiatives that we believe will drive our long-term growth.\" Q3 2026 Overview For the third quarter of 2026 compared to the third quarter of 2025: \u2022 Net sales of $1.5 billion decreased 0.3%; comparable sales increased 0.2%. \u2022 Gross profit was $564.2 million; gross margin rate decreased 22 basis points to 38.6% of net sales, compared to $569.0 million or 38.9% of net sales. \u2022 Operating income was $28.7 million compared to $29.2 million; operating margin was flat at 2.0%. \u2022 Net loss was $1.0 million versus net income of $9.3 million. \u2022 Adjusted EBITDA2 was $100.9 million versus $98.6 million. \u2022 The Company closed 2 net stores, ending the quarter with 1,375 stores. Sabrina Simmons, Chief Financial Officer of Petco, added, \u201cFor eight consecutive quarters, we delivered on our bottom-line commitments. While our outlook reflects a revised view on topline trends as well as elevated supply chain pressures, our updated full-year EBITDA outlook remains within our original range \u2013 a testament to our disciplined management. This discipline, together with our strengthened balance sheet, positions us to navigate this period of volatility from a place of financial strength as we continue executing on our long-term economic model.\" Q3 2026 Balance Sheet and Cash Flow \u2022 Ending cash balance was $207.9 million compared to $237.4 million last year. \u2022 Inventory increased 2.8% year-over-year and was down 7.7% on a 2-year basis. \u2022 Cash provided by operating activities year-to-date was $162.7 million compared to $160.5 million last year. \u2022 Free cash flow2 was $51.5 million year-to-date versus $70.6 million year-to-date last year. \u2022 Total debt was $1.41 billion, down from $1.59 billion last year. \u2022 As announced on September 2, 2026, the Company prepaid $75.0 million in debt early in the third quarter, underscoring its commitment to lowering its leverage ratio1 to 2x. 2026 Outlook The Company is providing its outlook for the fourth quarter of 2026 and updating its fiscal 2026 outlook as set forth below. Assumptions in the outlook include that economic conditions, currency rates and the tax and regulatory landscape remain generally consistent, and that current tariffs on imports into the U.S. from China and other countries as of December 8, 2026, will remain at current levels. Additionally, the outlook assumes no additional IEEPA tariff refunds are received for the balance of the year. Fourth Quarter 2026 Outlook Q4 2026 Outlook* Net Sales Down 2.0% to 1.0% year-over-year Adjusted EBITDA2 $94 million to $98 million 2 Full Year 2026 Outlook FY 2026 Prior Outlook FY 2026 Current Outlook Net Sales Flat to up 1.5% year-over-year Down 0.5% to 0.3% year-over-year Adjusted EBITDA* $415 million to $430 million $415 million to $419 million Net Interest Expense ~$122 million ~$115 million Capital Expenditures ~$140 million ~$145 million Depreciation & Amortization ~$200 million ~$200 million Net Store Closures 15-20 15-20 (1) Leverage ratio is defined as net debt2 divided by Adjusted EBITDA2. (2) Adjusted EBITDA, Net Debt and Free Cash Flow are non-GAAP financial measures. See \u201cNon-GAAP Financial Measures\u201d for additional information on non-GAAP financial measures and a reconciliation to the most comparable GAAP measures. * Adjusted EBITDA is a non-GAAP financial measure and has not been reconciled to the most comparable GAAP outlook because it is not possible to do so without unreasonable efforts due to the uncertainty and potential variability of reconciling items, which are dependent on future events and often outside of management\u2019s control and which could be significant. Because such items cannot be reasonably predicted with the level of precision required, we are unable to provide outlook for the comparable GAAP measures. Forward-looking estimates of Adjusted EBITDA are made in a manner consistent with the relevant definitions and assumptions noted herein and in our filings with the Securities and Exchange Commission. Earnings Conference Call Webcast Information: Management will host an earnings conference call on December 8, 2026, at approximately 4:15 PM Eastern Time to discuss the Company\u2019s financial results. A live webcast of the conference call will be available on the Company's Investor Relations page at https://ir.petco.com/news-and-events/events-and-presentations. A replay of the webcast will be available through the same link approximately two hours after the conference call. About Petco: We're proud to be \"where the pets go\" to find everything they need to live their best lives for more than 60 years \u2014 from their favorite meals and toys, to trusted supplies and expert support from people who get it, because we live it. We believe in the universal truths of pet parenthood \u2014 th"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-petco-health-and-wellness-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/petco-health-wellness-co-inc-232019411.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T23:20:19Z",
+     "key": [
+      "GuruFocus News Tue, December 8, 2026 at 3:20 PM PST 8 min read WOOF -20.65% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "SG&A: $535 million, or 36.7% of net sales, leveraging 90 basis points year-over-year; expenses down $4 million versus prior year.",
+      "Adjusted EBITDA: $101 million, or 6.9% of net sales, up 18 basis points year-over-year; year-to-date adjusted EBITDA growth of nearly $20 million, or 6%.",
+      "Total Debt: $1.4 billion, a reduction of $187 million versus Q3 last year; $75 million voluntarily repaid early in Q3.",
+      "Q4 Outlook: Net sales expected down 2% to 1% year-over-year; adjusted EBITDA of $94 million to $98 million.",
+      "Full Year Outlook: Net sales down 0.5% to 0.3%; flat to slightly positive comps; adjusted EBITDA narrowed to $415 million to $419 million; interest expense about $115 million; D&A about $200 million; capex about $145 million; net store closures of 15 to 20."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,218.00 -43.50 -0.60% Dow Futures 50,546.00 -233.00 -0.46% Nasdaq Futures 26,431.25 -281.75 -1.05% Russell 2000 Futures 2,707.90 -11.40 -0.42% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,807.60 +10.50 +0.28% Bitcoin USD 47,335.87 +57.58 +0.12% Crude Oil Jan 27 82.33 +0.04 +0.05% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT Petco Health and Wellness Co Inc (WOOF) (Q3 2026) Earnings Call Highlights: Third Consecutive ... GuruFocus News Tue, December 8, 2026 at 3:20 PM PST 8 min read WOOF -20.65% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Net Sales: $1.5 billion in Q3, slightly below last year. Comparable Sales: Positive 0.2% in Q3, third consecutive quarter of positive comps, led by accelerating consumables. Gross Profit: $564 million in Q3. Gross Margin Rate: 38.6%, down 22 basis points year-over-year on supply chain inflation and services margin deleverage. SG&A: $535 million, or 36.7% of net sales, leveraging 90 basis points year-over-year; expenses down $4 million versus prior year. Operating Profit: Approximately flat year-over-year at $29 million, or 2% of net sales. Adjusted EBITDA: $101 million, or 6.9% of net sales, up 18 basis points year-over-year; year-to-date adjusted EBITDA growth of nearly $20 million, or 6%. Inventory: Up 2.8% year-over-year, but down 7.7% on a two-year basis. Free Cash Flow: $52 million year-to-date. Cash Balance: $208 million at quarter end. Total Debt: $1.4 billion, a reduction of $187 million versus Q3 last year; $75 million voluntarily repaid early in Q3. Store Count: 1,375 US stores at quarter end, with two net store closures in Q3. Digital/Autoship: Autoship accounted for over half of total digital sales in the quarter. Q4 Outlook: Net sales expected down 2% to 1% year-over-year; adjusted EBITDA of $94 million to $98 million. Full Year Outlook: Net sales down 0.5% to 0.3%; flat to slightly positive comps; adjusted EBITDA narrowed to $415 million to $419 million; interest expense about $115 million; D&A about $200 million; capex about $145 million; net store closures of 15 to 20. Warning! GuruFocus has detected 4 Warning Signs with WOOF. Is WOOF fairly valued? Test your thesis with our free DCF calculator. Release Date: December 08, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Petco Health and Wellness Co Inc (NASDAQ:WOOF) delivered positive comparable sales for the third consecutive quarter, with consumables accelerating sequentially. Adjusted EBITDA came in within outlook at $101 million, up 18 basis points year-over-year, despite industry headwinds. The company gained market share in the pet specialty channel year-to-date through Q3, per Nielsen data. Active customer count grew year-over-year for the first time since CEO Joel Anderson joined, driven by Autoship sign-ups in stores and omni-channel initiatives. New store format tests are performing well, with 12 stores approaching double-digit comp increases versus the control group, and the company plans to open new vet hospitals in 2027. Negative Points Net sales came in below outlook at $1.5 billion, with a 0.2% comp increase, as industry headwinds became more pronounced in October. Gross margin rate declined 22 basis points year-over-year to 38.6%, pressured by higher supply chain inflation and services margin deleverage. Services business growth decelerated in Q3, with pet parents stretching time between visits, skipping non-essential tests, and trading down on services. The company updated its full-year net sales outlook to down 0.5% to 0.3% and narrowed adjusted EBITDA guid"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.497548044314571,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.4,
+      0.0
+     ],
+     [
+      "NKE",
+      0.4,
+      -0.00029
+     ],
+     [
+      "MBC",
+      0.4,
+      0.0
+     ],
+     [
+      "CHWY",
+      0.39,
+      -0.00049
+     ],
+     [
+      "TGT",
+      0.39,
+      -0.00104
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NAVN",
+   "company": "Navan, Inc.",
+   "move": 0.13704347826086938,
+   "z": 2.7989496828388942,
+   "wave": -0.14038754999637604,
+   "mover": true,
+   "score": 0.4768522588776758,
+   "parts": {
+    "surprise": 0.296,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.529
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of a sale of new shares 4.6% against 0.9% usually"
+   ],
+   "attention": 0.13185264752970127,
+   "bars": 19,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-08T21:24:26Z",
+     "title": "Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook",
+     "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+     "key": [
+      "New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again.",
+      "Gross Profit \u2022GAAP gross profit reached $208 million, representing 76% gross margin, compared to $138 million, or 71% gross margin in the third quarter of fiscal year 2026. \u2022Non-GAAP gross profit was $212 million, representing 78% non-GAAP gross margin, compared to $144 million, or 74% non-GAAP gross margin in the third quarter of fiscal year 2026.",
+      "Net Income (Loss) \u2022GAAP net loss was $(9) million, compared to a GAAP net loss of $(225) million in the third quarter of fiscal year 2026. \u2022Non-GAAP net income was $44 million, compared to non-GAAP net income of $9 million in the third quarter of fiscal year 2026.",
+      "Financial Outlook: For the fourth quarter of fiscal year 2027 (ending January 31, 2027), Navan currently expects: \u2022Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint. \u2022Non-GAAP income from operations of $7.5 - $8.5 million and non-GAAP operating margin of 3% at the midpoint.",
+      "For the fiscal year 2027 (ending January 31, 2027), Navan increased its total revenue and non-GAAP operating outlook as follows: \u2022Total revenue in the range of $963 - $965 million, representing year-over-year growth of 37% at the midpoint. \u2022Non-GAAP income from operat"
+     ],
+     "text": "EX-99.1 2 exhibit991-q327earningspre.htm EX-99.1 Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook Revenue grew 40% and Gross Booking Volume (GBV) grew 46% Year-Over-Year New Signed GBV in SLG Reached a Record $4.4 Billion Over the TTM, Up 72% Year-Over-Year Raises Fiscal Year 2027 Outlook; Expects Mid-30s% Revenue Growth with Margin Expansion in Fiscal Year 2028 PALO ALTO, CA, December 8, 2026 \u2014 Navan, Inc. (NASDAQ: NAVN), the global AI-powered business travel and expense platform, today reported financial results for its third quarter ended October 31, 2026. Management Commentary \u201cWe had a really, really good quarter. Enterprise momentum is building, and customers are trusting Navan with more of their business,\u201d said Ariel Cohen, Navan co-founder and CEO. \u201cWhen the FAA ground stop disrupted travel, our people and AI delivered when it mattered most, with even better resolution and customer satisfaction than during earlier disruptions this year. That\u2019s the power of the relationships, infrastructure and technology we\u2019ve spent a decade building. New signed GBV in SLG reached a record $4.4 billion over the last twelve months, and PLG revenue approximately doubled again. We\u2019re winning more business, delivering more value, and we\u2019re having a great time doing it.\u201d \u201cQ3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan\u2019s history,\u201d said Aur\u00e9lien Nolf, Navan CFO. \u201cThese results and the revenue contribution we expect from signed customers support our increased FY27 outlook and our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion.\u201d Third Quarter Fiscal Year 2027 Financial Highlights Revenue \u2022Total Revenue was $273 million, an increase of 40% year-over-year. \u25e6Usage revenue was $251 million, an increase of 40% year-over-year. \u25e6Subscription revenue was $22 million, an increase of 48% year-over-year. \u25e6Gross Booking Volume grew 46% year-over-year, to $3.8 billion in the quarter. \u25e6Payment Volume grew 43% year-over-year, to $1.6 billion in the quarter. Gross Profit \u2022GAAP gross profit reached $208 million, representing 76% gross margin, compared to $138 million, or 71% gross margin in the third quarter of fiscal year 2026. \u2022Non-GAAP gross profit was $212 million, representing 78% non-GAAP gross margin, compared to $144 million, or 74% non-GAAP gross margin in the third quarter of fiscal year 2026. Income (Loss) from Operations \u2022GAAP income from operations was $2 million, compared to a GAAP loss from operations of $(79) million in the third quarter of fiscal year 2026; GAAP operating margin was 1%, compared to (41)% in the third quarter of fiscal year 2026. \u2022Non-GAAP income from operations was $52 million, compared to non-GAAP income from operations of $25 million in the third quarter of fiscal year 2026; non-GAAP operating margin was 19%, compared to 13% in the third quarter of fiscal year 2026. Net Income (Loss) \u2022GAAP net loss was $(9) million, compared to a GAAP net loss of $(225) million in the third quarter of fiscal year 2026. \u2022Non-GAAP net income was $44 million, compared to non-GAAP net income of $9 million in the third quarter of fiscal year 2026. Recent Business Highlights: \u2022United Airlines selects Navan for corporate travel: United Airlines selected Navan as their new corporate travel management partner. Navan will support United employees\u2019 hotel and lodging needs during travel. The collaboration brings together Navan\u2019s extensive inventory, modern booking experience, and integrated payment capabilities to support United\u2019s employee travel needs. \u2022Expanded Multi-Product Adoption: Netflix broadened its longstanding relationship with Navan to include expense management, building on its existing use of Navan for travel and travel payments. Approximately half of sales-led growth customers now use three or more Navan products. \u2022Continued Enterprise Momentum: Continued to gain traction in the enterprise market, with global leaders including a Fortune 50 consumer goods company, Dentsu International, Investec, and Wise selecting Navan for their travel programs. Navan won six new S&P 500 customers during the quarter. \u2022Strong Customer Experience at Scale: Navan achieved a customer satisfaction score (CSAT) of 96% and a Net Promoter Score (NPS) of 45 in Q3, reflecting the strength of its people and technology in supporting travelers as the business scales. \u2022Advanced AI Models and Customer Support: Ava most recently resolved approximately 64% of customer interactions and over 80% of AI calls ran on Navan\u2019s own proprietary models, up from over 50% reported last quarter, driving greater accuracy, speed, reliability, and cost efficiency at scale. \u2022Launched Agentic Travel Management in Slack: Brought Navan into employees\u2019 everyday workflows so travelers can search, book, and manage business travel through Slack, while administrators gain conversational access to travel and expense insights. \u2022Expanded Global Payments and Expense Capabilities: Expanded local card issuing to support five additional currencies\u2014Australian dollars, Canadian dollars, Danish kroner, Swedish kronor, and Polish zloty\u2014and announced Guest Expenses to simplify travel and reimbursement for non-employees through one connected workflow. Financial Outlook: For the fourth quarter of fiscal year 2027 (ending January 31, 2027), Navan currently expects: \u2022Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint. \u2022Non-GAAP income from operations of $7.5 - $8.5 million and non-GAAP operating margin of 3% at the midpoint. For the fiscal year 2027 (ending January 31, 2027), Navan increased its total revenue and non-GAAP operating outlook as follows: \u2022Total revenue in the range of $963 - $965 million, representing year-over-year growth of 37% at the midpoint. \u2022Non-GAAP income from operat"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-navan-q3-earnings-call-highlights-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/navan-inc-navn-q3-2027-002023174.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T00:20:23Z",
+     "key": [
+      "GuruFocus News Tue, December 8, 2026 at 4:20 PM PST 7 min read NAVN +9.93% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Revenue grew 40% year over year to $273 million, with gross bookings volume up 46% to $3.8 billion.",
+      "Non-GAAP operating margin expanded to 19% from 13% a year ago, and GAAP operating income turned positive for the first time.",
+      "Raised fiscal 2027 revenue outlook to $963-965 million (37% growth) and non-GAAP operating income to $100-101 million (10% margin), and provided initial fiscal 2028 revenue growth outlook of mid-30s with further margin expansion.",
+      "Negative Points Q3 non-GAAP operating margin of 19% included a $4.6 million one-time item; excluding it, margin would have been 17%.",
+      "Q4 revenue guidance of $237-239 million implies a deceleration to 34% growth from 40% in Q3."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,217.25 -44.25 -0.61% Dow Futures 50,543.00 -236.00 -0.46% Nasdaq Futures 26,429.25 -283.75 -1.06% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.00 +10.90 +0.29% Bitcoin USD 47,343.50 +65.21 +0.14% Crude Oil Jan 27 82.27 -0.02 -0.02% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT Navan Inc (NAVN) Q3 2027 Earnings Call Highlights: Revenue Surges 40% as First GAAP Profit ... GuruFocus News Tue, December 8, 2026 at 4:20 PM PST 7 min read NAVN +9.93% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 08, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Revenue grew 40% year over year to $273 million, with gross bookings volume up 46% to $3.8 billion. Non-GAAP operating margin expanded to 19% from 13% a year ago, and GAAP operating income turned positive for the first time. Signed $4.4 billion in new sales-led GTV over the last 12 months, up 72% year over year, indicating strong future revenue visibility. Added six S&P 500 customers in Q3, the strongest enterprise quarter yet, with approximately half of sales customers now using three or more products. Raised fiscal 2027 revenue outlook to $963-965 million (37% growth) and non-GAAP operating income to $100-101 million (10% margin), and provided initial fiscal 2028 revenue growth outlook of mid-30s with further margin expansion. Negative Points Q3 non-GAAP operating margin of 19% included a $4.6 million one-time item; excluding it, margin would have been 17%. Q4 revenue guidance of $237-239 million implies a deceleration to 34% growth from 40% in Q3. Usage yield (revenue as a percentage of gross bookings) remains under pressure due to the mix shift toward larger enterprise customers and the migration of recent customers, and management does not view it as a key metric. The company still relies on ramping recently signed customers to realize revenue, and the largest customer win (a global food and beverage company) is not yet contributing to financial statements. Sales and marketing investments will continue to increase to fuel future growth, which could limit margin expansion despite overall operating leverage. Q & A Highlights Warning! GuruFocus has detected 5 Warning Sign with NAVN. Is NAVN fairly valued? Test your thesis with our free DCF calculator. Q: Can you discuss the largest customer win in the quarter and whether it marks an inflection point for further penetration into mega-enterprise accounts? A: President Michael Sindicich said Navan has spent 11 years building global infrastructure and operations and is now ready to move further upmarket. The company has deliberately focused on customers that want to innovate while scaling lower enterprise, mid-market and commercial segments. He called the new mega-enterprise win a potential landmark, highly referenceable customer. CFO Aurelien Nolf added that Q3's 40% revenue growth came mostly from customers signed in fiscal 2026, and the new mega customer is not yet in financials, so its ramp is future upside along with the $4.4 billion of new signed GTV over the last 12 months. Q: What gives you confidence in the mid-thirties revenue growth outlook for fiscal 2028, and how does visibility work? A: Nolf cited a strong existing customer base that keeps extending and growing, a 98% gross revenue retention rate last year that continues to trend positively, and $4.4 billion in new signed GTV that is only partially reflected in results as customers ramp. He said the work needed to achieve next year's growth is already largel"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": -0.14038754999637604,
+    "own": 2.7989496828388942,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "MOD",
+      -0.12
+     ],
+     [
+      "WOOF",
+      -0.07
+     ],
+     [
+      "MBX",
+      0.06
+     ],
+     [
+      "FNF",
+      -0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "PATH",
+      0.43,
+      -0.00097
+     ],
+     [
+      "KVYO",
+      0.43,
+      -0.02941
+     ],
+     [
+      "OTEX",
+      0.43,
+      -0.00022
+     ],
+     [
+      "WK",
+      0.42,
+      -0.0
+     ],
+     [
+      "PCTY",
+      0.42,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MOD",
+   "company": "MODEXUS SOLUTIONS, INC.",
+   "move": 0.2344918187346985,
+   "z": 4.836741089132434,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.47292979866292495,
+   "parts": {
+    "surprise": 0.6,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.778,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it",
+    "17 stocks moved closely with it over the year"
+   ],
+   "attention": 0.12761243562046998,
+   "bars": 11,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/samsung-acquire-modexus-solutions-14-235310343.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T23:53:10Z",
+     "key": [
+      "Shares of Modexus jumped 22% in after-hours trading following the Tuesday announcement, extending a rally of more than 40% over the past week after Bloomberg first reported that the two companies were in advanced negotiations.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Under the terms of the agreement, Samsung will pay $267.35 in cash for each share of Modexus common stock, utilizing cash on hand with no financing condition attached.",
+      "Modexus, which rebranded from Modine Manufacturing Co. last month, has seen rapid growth in its data center segment by supplying heavy-duty cooling systems to hyperscalers expanding their computing capacity.",
+      "Integrating Modexus's specialized thermal engineering with Samsung's manufacturing and global distribution network is expected to strengthen its competitive position against industry rivals such as Daikin Industries, LG Electronics, and Vertiv Holdings across North America and Asia.",
+      "Completion remains subject to approval by holders of at least two-thirds of Modexus's outs"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,217.75 -43.75 -0.60% Dow Futures 50,546.00 -233.00 -0.46% Nasdaq Futures 26,430.75 -282.25 -1.06% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.10 +11.00 +0.29% Bitcoin USD 47,367.17 +88.88 +0.19% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling Luke Juricic Tue, December 8, 2026 at 3:53 PM PST 3 min read 005930.KS -2.35% MOD +8.20% Investing.com -- Samsung Electronics Co Ltd (KS:005930) has entered into a definitive agreement to acquire Modexus Solutions (NYSE:MOD) in an all-cash transaction valued at approximately $14.5 billion, marking a major expansion of the South Korean technology giant's commercial heating, ventilation, and air conditioning footprint. Shares of Modexus jumped 22% in after-hours trading following the Tuesday announcement, extending a rally of more than 40% over the past week after Bloomberg first reported that the two companies were in advanced negotiations. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Under the terms of the agreement, Samsung will pay $267.35 in cash for each share of Modexus common stock, utilizing cash on hand with no financing condition attached. The takeover represents the largest overseas acquisition by a South Korean company and underscores intensifying corporate competition to supply infrastructure for artificial intelligence computing. For Samsung, the transaction addresses a strategic priority to build a scaled, global platform in commercial HVAC and mission-critical thermal management. Modexus, which rebranded from Modine Manufacturing Co. last month, has seen rapid growth in its data center segment by supplying heavy-duty cooling systems to hyperscalers expanding their computing capacity. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb \"HVAC is an important strategic priority for Samsung, and this transaction is a significant step toward Samsung's ambition to build a leading global platform in commercial HVAC and mission-critical cooling,\" Samsung Electronics President and CEO TM Roh said in a statement. Integrating Modexus's specialized thermal engineering with Samsung's manufacturing and global distribution network is expected to strengthen its competitive position against industry rivals such as Daikin Industries, LG Electronics, and Vertiv Holdings across North America and Asia. Modexus has reshaped its operations in recent years through an 80/20 business model, sharpening its focus on higher-margin commercial HVAC and data center cooling technologies. Modexus CEO Neil D. Brinker noted that the deal delivers certain value to shareholders while providing the capital and global reach required to accelerate investment in energy-efficient cooling capabilities. Following the close of the transaction, Modexus will operate as a standalone subsidiary of Samsung and retain its existing management team. The company will also maintain its headquarters in Racine, Wisconsin, alongside its existing manufacturing and technology centers across North America, Europe, and Asia. The boards of directors of both companies have unanimously approved the merger, which is targeted to close in mid-2027. Completion remains subject to approval by holders of at least two-thirds of Modexus's outs"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-samsung-announce-definitive-225600771.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T22:56:00Z",
+     "key": [
+      "TM Roh, President and CEO of Samsung Electronics, said, \"Modexus Solutions has built a strong business with leading technologies, deep customer relationships and an experienced management team.",
+      "By combining Modexus's innovation and deep thermal-management expertise with Samsung's technology, scale and global reach, Samsung expects to deliver greater value to customers and accelerate the business's growth.",
+      "We look forward to welcoming the Modexus team to Samsung.\" Neil D.",
+      "Brinker, Modexus Solutions President and Chief Executive Officer, said, \"This transaction delivers substantial and certain value to our shareholders and marks an exciting next chapter for Modexus.",
+      "We have transformed the Company through the consistent execution of our 80/20 operating model and strengthened our focus on data center cooling and commercial HVAC solutions.",
+      "The combination is expected to: Establish a global leader in mission-critical cooling, combining Modexus's differentiated data center cooling capabilities with Samsung's global technology, manufacturing and commercial platform."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,217.75 -43.75 -0.60% Dow Futures 50,546.00 -233.00 -0.46% Nasdaq Futures 26,430.75 -282.25 -1.06% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.10 +11.00 +0.29% Bitcoin USD 47,367.17 +88.88 +0.19% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash PR Newswire Tue, December 8, 2026 at 2:56 PM PST 11 min read MOD +32.86% 005930.KS -2.35% Combination Will Significantly Expand Samsung's Global HVAC Platform and Position Samsung to Capture Growing Demand for Mission-Critical Thermal Solutions Brings Together Modexus's Leading Data Center and Commercial HVAC Capabilities with Samsung's Global Scale, Technology Leadership and Customer Reach Modexus to Maintain Its Existing Management Team and Headquarters Following Transaction Close RACINE, Wis., Dec. 8, 2026 /PRNewswire/ -- Modexus Solutions (NYSE: MOD) (\"Modexus\" or the \"Company\"), a global leader in thermal management technology and solutions, today announced a definitive agreement under which Samsung Electronics Co., Ltd. (KRX: 005930) (\"Samsung\"), a global technology company with businesses spanning consumer electronics, semiconductors and heating and cooling solutions, will acquire Modexus for $267.35 per share in cash, representing an equity value of approximately $14.5 billion. TM Roh, President and CEO of Samsung Electronics, said, \"Modexus Solutions has built a strong business with leading technologies, deep customer relationships and an experienced management team. The Company has a differentiated position in key areas of the global HVAC market where we see continued growth and opportunity. HVAC is an important strategic priority for Samsung, and this transaction is a significant step toward Samsung's ambition to build a leading global platform in commercial HVAC and mission-critical cooling. By combining Modexus's innovation and deep thermal-management expertise with Samsung's technology, scale and global reach, Samsung expects to deliver greater value to customers and accelerate the business's growth. We look forward to welcoming the Modexus team to Samsung.\" Neil D. Brinker, Modexus Solutions President and Chief Executive Officer, said, \"This transaction delivers substantial and certain value to our shareholders and marks an exciting next chapter for Modexus. We have transformed the Company through the consistent execution of our 80/20 operating model and strengthened our focus on data center cooling and commercial HVAC solutions. With Samsung's resources and global reach, Modexus will be able to invest further in our capabilities, better serve our customers and create new opportunities for our employees. I am proud of our team and energized to join forces with Samsung as we continue to pursue our purpose of Engineering a Cleaner, Healthier World.\" The combination will significantly advance Samsung's strategy to build a scaled, global HVAC and mission-critical cooling platform. Modexus has developed a differentiated portfolio of highly engineered thermal management technologies and established strong positions in commercial HVAC and the rapidly growing data center cooling market. The combination is expected to: Establish a global leader in mission-critical cooling, combining Modexus's differentiated data center cooling capabilities with Samsung's global technology, manufacturing and commercial platform. Create a broader end-to-end HVAC portfolio, bringing together complementary commercial HVAC, air-handling and thermal-manageme"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Outside 9-in-10: SITM \u221269.5% (split), BKV \u221230.0% (was \u22127.4% pre-open), BHF \u221220.1%, MOD +36.0% (headline s7 \"Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars\"; was +48.0%), TSLA \u221211.0%, PRM \u22128.8% (no real news), DDS \u22129.3% (no news), IDT +7.5% (no filing), MMSI +7.8% (f:MMSI:1: agreement to acquire peripheral embolization coils fr..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.836741089132434,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NVT",
+      0.56,
+      0.00293
+     ],
+     [
+      "AAON",
+      0.55,
+      0.04405
+     ],
+     [
+      "BHE",
+      0.52,
+      0.0
+     ],
+     [
+      "CAT",
+      0.52,
+      -0.00426
+     ],
+     [
+      "STRL",
+      0.51,
+      -0.00486
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NRIX",
+   "company": "Nurix Therapeutics, Inc.",
+   "move": 0.11851332398316972,
+   "z": 3.2313004630110655,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4392896076522741,
+   "parts": {
+    "surprise": 0.169,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.475
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-08T21:03Z",
+    "1 story names it",
+    "chance of a sale of new shares 3.9% against 0.9% usually"
+   ],
+   "attention": 0.096415106803036,
+   "bars": 24,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-08T21:03:20Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1549595/000154959526000058 Parent Directory Name Size Last Modified 0001549595-26-000058-index-headers.html 2026-12-08 16:03:20 0001549595-26-000058-index.html 2026-12-08 16:03:20 0001549595-26-000058.txt 2026-12-08 16:03:20 0001549595-26-000058-xbrl.zip 9861 2026-12-08 16:03:20 FilingSummary.xml 1621 2026-12-08 16:03:20 MetaLinks.json 18238 2026-12-08 16:03:20 nrix-20261202.htm 29350 2026-12-08 16:03:20 nrix-20261202.xsd 1782 2026-12-08 16:03:20 nrix-20261202_htm.xml 3012 2026-12-08 16:03:20 nrix-20261202_lab.xml 23431 2026-12-08 16:03:20 nrix-20261202_pre.xml 13578 2026-12-08 16:03:20 R1.htm 41408 2026-12-08 16:03:20 report.css 2766 2026-12-08 16:03:20 Show.js 1084 2026-12-08 16:03:20 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/nurix-therapeutics-regain-global-rights-210200591.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T21:02:00Z",
+     "key": [
+      "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi Nurix Therapeutics, Inc.",
+      "Tue, December 8, 2026 at 1:02 PM PST 4 min read NRIX +5.75% SNY +0.13% Nurix Therapeutics, Inc.",
+      "STAT6 program includes the clinical-stage STAT6 degrader NX-3911, additional STAT6 degraders and a previously undisclosed STAT6 small molecule inhibitor program Nurix will host an investor webcast today, Tuesday, December 8 at 4:30 p.m.",
+      "Nurix will work with Sanofi to facilitate the orderly transition of the STAT6 programs, including the transfer of relevant nonclinical and clinical data and program materials.",
+      "In accordance with the terms of the agreement, Nurix will regain rights to the STAT6 programs, providing the company with the opportunity to independently advance a broad portfolio of STAT6-targeted programs, including the clinical-stage STAT6 degrader NX-3911, additional STAT6 degraders and a previously undisclosed STAT6 small molecule inhibitor program.",
+      "In addition to reversion of STAT6-targeted licensed products, the termination ends target exclusivity limitations allowing Nurix to independently develop small molecules targeting STAT6."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,218.00 -43.50 -0.60% Dow Futures 50,544.00 -235.00 -0.46% Nasdaq Futures 26,432.75 -280.25 -1.05% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.00 +10.90 +0.29% Bitcoin USD 47,367.17 +88.88 +0.19% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi Nurix Therapeutics, Inc. Tue, December 8, 2026 at 1:02 PM PST 4 min read NRIX +5.75% SNY +0.13% Nurix Therapeutics, Inc. STAT6 program includes the clinical-stage STAT6 degrader NX-3911, additional STAT6 degraders and a previously undisclosed STAT6 small molecule inhibitor program Nurix will host an investor webcast today, Tuesday, December 8 at 4:30 p.m. ET BRISBANE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Nurix Therapeutics, Inc. (Nasdaq: NRIX), a clinical-stage biopharmaceutical company focused on targeted protein degradation medicines, today announced that the STAT6 drug discovery and development programs, including rights to STAT6-targeted licensed products and freedom to work on STAT6 unencumbered by any exclusivity provisions, will revert fully to Nurix following the recent receipt of written notice from Sanofi of its election to terminate the collaboration target STAT6. The termination will become effective within 90 days, during which time transfer of the STAT6 programs will occur. Nurix will work with Sanofi to facilitate the orderly transition of the STAT6 programs, including the transfer of relevant nonclinical and clinical data and program materials. In accordance with the terms of the agreement, Nurix will regain rights to the STAT6 programs, providing the company with the opportunity to independently advance a broad portfolio of STAT6-targeted programs, including the clinical-stage STAT6 degrader NX-3911, additional STAT6 degraders and a previously undisclosed STAT6 small molecule inhibitor program. In addition to reversion of STAT6-targeted licensed products, the termination ends target exclusivity limitations allowing Nurix to independently develop small molecules targeting STAT6. Sanofi's exclusive license to a different, undisclosed program for autoimmune diseases under the Collaboration and License Agreement between the parties dated December 19, 2019, as amended, remains unchanged. Investor Webcast Nurix will host an investor webcast today, Tuesday, December 8 at 4:30 p.m. ET. A live webcast and replay of today's event will be available on the Investors section of the Nurix website at https://ir.nurixtx.com/events. About Nurix Therapeutics, Inc. Nurix Therapeutics is a clinical-stage biopharmaceutical company developing targeted protein degradation medicines for cancer and autoimmune diseases. Its clinical-stage oncology pipeline includes bexobrutideg, a BTK degrader co-developed with Roche, and NX-1607, an inhibitor of CBL-B, an E3 ligase involved in immune cell activation. Its autoimmune disease pipeline includes bexobrutideg in collaboration with Roche and an IRAK4 degrader in collaboration with Gilead. Nurix uses an AI-integrated discovery engine and its E3 ligase expertise to advance degraders and degrader antibody conjugates through its internal programs and collaborations. Nurix is headquartered in Brisbane, California. For more information, visit www.nurixtx.com. Forward-Looking Statements This press release contains statements that relate to future events and expectations and as such constitute forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. When or if used in this press release, the wor"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "...M | 114% | | **APLD** Applied Digital | 10\u201108 | $7.70B | 12.6\u00d7 | $266M | 73% | (UEC screens through but EDGAR only yields 2 past 2.02 filings \u2014 not enough history to project from. NRIX/SFNC gap 3% and 2.6%; too small to pay for premium.) ## My read, and the consensus against it..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.2313004630110655,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMCR",
+      0.47,
+      0.0
+     ],
+     [
+      "KURA",
+      0.46,
+      0.01637
+     ],
+     [
+      "CGEM",
+      0.45,
+      0.0
+     ],
+     [
+      "IMNM",
+      0.44,
+      0.0
+     ],
+     [
+      "KYMR",
+      0.43,
+      -0.00146
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MBX",
+   "company": "MBX Biosciences, Inc.",
+   "move": 0.21249229587702412,
+   "z": 4.584637249214281,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.36394725541951667,
+   "parts": {
+    "surprise": 0.252,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.56
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a sale of new shares 5.1% against 0.9% usually"
+   ],
+   "attention": 0.051460265368959854,
+   "bars": 17,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-report-topline-12-210100761.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T21:01:00Z",
+     "key": [
+      "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9 MBX Biosciences, Inc.",
+      "Tue, December 8, 2026 at 1:01 PM PST 2 min read MBX +2.27% MBX Biosciences, Inc.",
+      "MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing.",
+      "Eastern Time on Wednesday, December 9, 2026, to discuss the topline results from the Phase 1 trial of MBX 4291.",
+      "The live and archived webcast of the call and slide presentation will be available in the Investors section of the Company's website at https://investors.mbxbio.com/news-events/events.",
+      "About MBX Biosciences MBX Biosciences is a biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies based on its proprietary PEP\u2122 platform, for the treatment of endocrine and metabolic disorders."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,218.00 -43.50 -0.60% Dow Futures 50,544.00 -235.00 -0.46% Nasdaq Futures 26,432.75 -280.25 -1.05% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.00 +10.90 +0.29% Bitcoin USD 47,334.93 +56.64 +0.12% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9 MBX Biosciences, Inc. Tue, December 8, 2026 at 1:01 PM PST 2 min read MBX +2.27% MBX Biosciences, Inc. CARMEL, Ind., and BURLINGTON, Mass., Dec. 08, 2026 (GLOBE NEWSWIRE) -- MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced that it will report topline 12-week results from the multiple ascending dose (MAD) Part C in its ongoing Phase 1 clinical trial of MBX 4291 in adults with obesity on Wednesday, December 9, 2026. MBX 4291 is an investigational GLP-1/GIP receptor co-agonist peptide prodrug designed to provide competitive weight loss, improved tolerability and convenient once-monthly dosing. The Company will host a conference call and webcast at 8:00 a.m. Eastern Time on Wednesday, December 9, 2026, to discuss the topline results from the Phase 1 trial of MBX 4291. Those who would like to participate may access the live webcast here or dial 1-877-407-0779 (US) or 1-201-389-0914 (international). The live and archived webcast of the call and slide presentation will be available in the Investors section of the Company's website at https://investors.mbxbio.com/news-events/events. About MBX Biosciences MBX Biosciences is a biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies based on its proprietary PEP\u2122 platform, for the treatment of endocrine and metabolic disorders. The Company is advancing a pipeline of novel candidates for endocrine and metabolic disorders with clinically validated targets, established endpoints for regulatory approval, significant unmet medical needs and large potential market opportunities. The Company's pipeline includes canvuparatide for the treatment of chronic hypoparathyroidism in Phase 3; and an obesity portfolio that includes MBX 4291 in Phase 1, and MBX 5765 and MBX 6180 in preclinical development, as well as additional discovery candidates. The Company is based in Carmel, Indiana and Burlington, Massachusetts. To learn more, please visit the Company website at https://mbxbio.com/ and follow us on LinkedIn. Media Contact: Alexandra Weingarten MBX Biosciences aweingarten@mbxbio.com Investor Contact: Pete De Spain MBX Biosciences pdespain@mbxbio.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.584637249214281,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMVT",
+      0.42,
+      -0.0
+     ],
+     [
+      "AMLX",
+      0.41,
+      0.0
+     ],
+     [
+      "SVRA",
+      0.4,
+      -0.00248
+     ],
+     [
+      "NAMS",
+      0.4,
+      0.0
+     ],
+     [
+      "CYTK",
+      0.39,
+      0.02067
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ORA",
+   "company": "ORMAT TECHNOLOGIES, INC.",
+   "move": -0.060810075479416525,
+   "z": -2.537903469333947,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.35894924132174366,
+   "parts": {
+    "surprise": 0.117,
+    "unexplained": 0.956,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (S-3ASR) at 2026-12-08T21:26Z",
+    "filed share-sale filing (424B5) at 2026-12-08T22:08Z",
+    "2 stories name it"
+   ],
+   "attention": 0.0493609608788699,
+   "bars": 7,
+   "filings": [
+    {
+     "what": "share-sale filing (S-3ASR)",
+     "at": "2026-12-08T21:26:00Z",
+     "title": "As filed with the Securities and Exchange Commission",
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127681/ea0314637-s3asr_ormat.htm",
+     "key": [
+      "A prospectus supplement may also add, change or update information contained in this prospectus.",
+      "The net proceeds we expect to receive from such sales by us will be set forth in the prospectus supplement.",
+      "Our common stock is traded on the New York Stock Exchange and the Tel Aviv Stock Exchange under the symbol \u201cORA.\u201d On December 7, 2026, the last reported sale price of our common stock on the New York Stock Exchange was $90.54 per share and, on December 7, 2026, the last reported sale price of our common stock on the Tel Aviv Stock Exchange was NIS 304.50 per share.",
+      "TABLE OF CONTENTS Page About this Prospectus ii Where You Can Find More Information iii Special Note About Forward-Looking Statements iv Ormat Technologies, Inc. 1 Risk Factors 2 Use of Proceeds 3 Dividend Policy 3 Description of Common Stock and Preferred Stock 4"
+     ],
+     "text": "S-3ASR 1 ea0314637-s3asr_ormat.htm REGISTRATION STATEMENT As filed with the Securities and Exchange Commission on December 8, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-3 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 ORMAT TECHNOLOGIES, INC. (Exact name of Registrant as specified in its charter) Delaware 88-0326081 (State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification Number) 6884 Sierra Center Parkway Reno, Nevada 89511 (775) 356-9029 (Address, including zip code, and telephone number, including area code, of registrant\u2019s principal executive offices) Jessica Woelfel General Counsel, Chief Compliance Officer and Corporate Secretary 6884 Sierra Center Parkway Reno, Nevada 89511 (775) 356-9029 (Name, address, including zip code, and telephone number, including area code, of agent for service) With a copy to: Andrew J. Ericksen Laura Katherine Mann White & Case LLP 609 Main Street, Suite 2900 Houston, Texas 77002 (713) 496-9700 Scott Levi White & Case LLP 1221 Avenue of the Americas New York, New York 10020 (212) 819-8200 Approximate date of commencement of proposed sale to the public: From time to time after this Registration Statement becomes effective. If the only securities being registered on this Form are being offered pursuant to dividend or interest reinvestment plans, please check the following box: \u2610 If any of the securities being registered on this Form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933, other than securities offered only in connection with dividend or interest reinvestment plans, check the following box: \u2612 If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, please check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. \u2610 If this Form is a post-effective amendment filed pursuant to Rule 462(c) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. \u2610 If this Form is a registration statement pursuant to General Instruction I.D. or a post-effective amendment thereto that shall become effective upon filing with the Commission pursuant to Rule 462(e) under the Securities Act, check the following box. \u2612 If this Form is a post-effective amendment to a registration statement filed pursuant to General Instruction I.D. filed to register additional securities or additional classes of securities pursuant to Rule 413(b) under the Securities Act, check the following box. \u2610 Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of \u201clarge accelerated filer,\u201d \u201caccelerated filer,\u201d \u201csmaller reporting company\u201d and \u201cemerging growth company\u201d in Rule 12b-2 of the Exchange Act. Large accelerated filer \u2612 Accelerated filer \u2610 Non-accelerated filer \u2610 Smaller reporting company \u2610 Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 7(a)(2)(B) of Securities Act. \u2610 PROSPECTUS Common Stock Preferred Stock Purchase Contracts Debt Securities Warrants Units Ormat Technologies, Inc. (\u201cwe\u201d or \u201cus\u201d), or one or more selling security holders to be identified in a prospectus supplement, may offer and sell the securities listed above from time to time, together or separately, in one or more classes or series, in amounts, at prices and on terms that we will determine at the time of offering. We will provide the specific terms of any securities we actually offer for sale in supplements to this prospectus. A prospectus supplement may also add, change or update information contained in this prospectus. You should read this prospectus and any applicable prospectus supplement carefully before you purchase any of our securities. We, or one or more selling security holders to be identified in a prospectus supplement, may offer and sell the securities directly to you, through agents we or one or more selling security holders select, or through underwriters or dealers we or one or more selling security holders select. If we or one or more selling security holders use agents, underwriters or dealers to sell the securities, we will name them and describe their compensation in a prospectus supplement. The net proceeds we expect to receive from such sales by us will be set forth in the prospectus supplement. Our common stock is traded on the New York Stock Exchange and the Tel Aviv Stock Exchange under the symbol \u201cORA.\u201d On December 7, 2026, the last reported sale price of our common stock on the New York Stock Exchange was $90.54 per share and, on December 7, 2026, the last reported sale price of our common stock on the Tel Aviv Stock Exchange was NIS 304.50 per share. Investing in our securities involves risks. See the \u201cRisk Factors\u201d section beginning on page 2 of this prospectus. You should carefully consider these risk factors and risks before investing in any of our securities. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or determined if this prospectus is truthful or complete. Any representation to the contrary is a criminal offense. The date of the prospectus is December 8, 2026. TABLE OF CONTENTS Page About this Prospectus ii Where You Can Find More Information iii Special Note About Forward-Looking Statements iv Ormat Technologies, Inc. 1 Risk Factors 2 Use of Proceeds 3 Dividend Policy 3 Description of Common Stock and Preferred Stock 4"
+    },
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-08T22:08:01Z",
+     "title": "Filed Pursuant to Rule 424(b)(5)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026127723/ea0314637-424b5_ormat.htm",
+     "key": [
+      "424B5 1 ea0314637-424b5_ormat.htm PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No.: 333-300482 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed.",
+      "SUBJECT TO COMPLETION, DATED DECEMBER 8, 2026 PROSPECTUS SUPPLEMENT (to Prospectus dated December 8, 2026) $500,000,000 Ormat Technologies, Inc.",
+      "Shares of Common Stock We are offering shares of our common stock, par value $0.001 per share (\u201ccommon stock\u201d), having an aggregate offering price of $500,000,000, pursuant to this prospectus supplement and the accompanying prospectus.",
+      "Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) and the Tel Aviv Stock Exchange (the \u201cTASE\u201d) under the symbol \u201cORA.\u201d On December 7, 2026, the last reported sale price of our common stock on the NYSE was $90.54 per share and, on December 7, 2026, the last reported sale price of our common stock on the TASE was NIS 304.50 per share.",
+      "Please read \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement, on page 3 of the accompanying prospectus and in the documents incorporated by reference into this prospectus supplement and the accompanying prospectus.",
+      "Morgan Citigroup Prospectus Supplement dated , 2026 Table of Contents Prospectus Supplement Page Important Notice About Information in this Prospectus Supplement and the Accompanying Prospectus S-iii Special Note Regarding Forward-Looking Statements S-iii Prospectus Supplement Summary S-1 Risk Factors S-4 Use of Proceeds S-7 Capitalization S-8 Material U.S."
+     ],
+     "text": "424B5 1 ea0314637-424b5_ormat.htm PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No.: 333-300482 The information contained in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities and are not a solicitation of an offer to buy these securities in any jurisdiction where the offer or sale is not permitted. SUBJECT TO COMPLETION, DATED DECEMBER 8, 2026 PROSPECTUS SUPPLEMENT (to Prospectus dated December 8, 2026) $500,000,000 Ormat Technologies, Inc. Shares of Common Stock We are offering shares of our common stock, par value $0.001 per share (\u201ccommon stock\u201d), having an aggregate offering price of $500,000,000, pursuant to this prospectus supplement and the accompanying prospectus. Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) and the Tel Aviv Stock Exchange (the \u201cTASE\u201d) under the symbol \u201cORA.\u201d On December 7, 2026, the last reported sale price of our common stock on the NYSE was $90.54 per share and, on December 7, 2026, the last reported sale price of our common stock on the TASE was NIS 304.50 per share. Investing in our common stock involves a high degree of risk. Please read \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement, on page 3 of the accompanying prospectus and in the documents incorporated by reference into this prospectus supplement and the accompanying prospectus. Per Share Total Public offering price $ $ Underwriting discounts(1) $ $ Proceeds to us before expenses $ $ (1) See the section titled \u201cUnderwriting\u201d for a description of the compensation payable to the underwriters. We have granted the underwriters an option for a period of 30 days to purchase up to an additional $75,000,000 of shares of our common stock. If the underwriters exercise the option in full, the total underwriting discounts payable by us will be $ , and the total proceeds to us, before expenses, will be $ . Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or determined if this prospectus supplement or the accompanying prospectus is truthful or complete. Any representation to the contrary is a criminal offense. Delivery of the shares of common stock is expected to be made on or about , 2026. J.P. Morgan Citigroup Prospectus Supplement dated , 2026 Table of Contents Prospectus Supplement Page Important Notice About Information in this Prospectus Supplement and the Accompanying Prospectus S-iii Special Note Regarding Forward-Looking Statements S-iii Prospectus Supplement Summary S-1 Risk Factors S-4 Use of Proceeds S-7 Capitalization S-8 Material U.S. Federal Tax Considerations for Non-U.S. Holders of Our Common Stock S-9 Underwriting S-13 Legal Matters S-20 Experts S-20 Incorporation of Certain Information by Reference S-20 Prospectus Page About this Prospectus ii Where You Can Find More Information iii Special Note About Forward-Looking Statements iv Ormat Technologies, Inc. 1 Risk Factors 2 Use of Proceeds 3 Dividend Policy 3 Description of Common Stock and Preferred Stock 4 Description of Debt Securities 5 Description of Warrants 13 Description of Purchase Contracts 14 Description of Units 15 Global Securities 16 Selling Security Holders 19 Plan of Distribution 20 Legal Matters 24 Experts 24 Neither we nor the underwriters have authorized anyone to provide any information other than that contained or incorporated by reference in this prospectus supplement or in any free writing prospectus prepared by or on behalf of us or to which we have referred you. Neither we nor the underwriters take responsibility for, and can provide no assurance as to the reliability of, any other information that others may give you. S-i This prospectus supplement, the accompanying prospectus and any related free writing prospectus do not constitute an offer to sell, or a solicitation of an offer to purchase, the securities offered hereby in any jurisdiction to or from any person to whom or from whom it is unlawful to make such offer or solicitation of an offer in such jurisdiction. You should not assume that the information contained or incorporated by reference in this prospectus supplement or the accompanying prospectus is accurate as of any date other than the date on the front cover of the applicable document. Neither the delivery of this prospectus supplement, the accompanying prospectus and any related free writing prospectus, nor any distribution of securities pursuant to this prospectus supplement or the accompanying prospectus shall, under any circumstances, create any implication that there has been no change in our business, financial condition, results of operations and prospects since the date of this prospectus supplement or the accompanying prospectus. You should read this prospectus supplement, the accompanying prospectus, the documents incorporated by reference in the accompanying prospectus, and any free writing prospectus that we have authorized for use in connection with this offering, in their entirety before making an investment decision. You should also read and consider the information in the documents to which we have referred you in the section of the prospectus supplement entitled \u201cIncorporation of Certain Information by Reference\u201d and in the section of the accompanying prospectus entitled \u201cWhere You Can Find More Information.\u201d For investors outside the United States: we and the underwriters have not done anything that would permit this offering or possession or distribution of this prospectus supplement, the accompanying prospectus and any free writing prospectus that we have authorized for use in connection with this offering in any jurisdiction where action for that purpose is required, other than in the United States. Persons outside the United States who come into possession of this"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ormat-technologies-stock-drops-500m-224918299.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T22:49:18Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The company also said it expects to grant underwriters a 30-day option to purchase up to an additional $75 million in shares at the public offering price, less underwriting discounts and commissions.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb Ormat said it intends to use the net proceeds for general corporate purposes, which may include working capital and capital expenditures, funding potential acquisitions and other projects in 2027, and potential debt repayment."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,218.00 -43.50 -0.60% Dow Futures 50,544.00 -235.00 -0.46% Nasdaq Futures 26,432.75 -280.25 -1.05% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.00 +10.90 +0.29% Bitcoin USD 47,334.93 +56.64 +0.12% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT Ormat Technologies stock drops after $500M share offering launch Luke Juricic Tue, December 8, 2026 at 2:49 PM PST 1 min read ORA -5.03% Investing.com -- Ormat Technologies Inc (NYSE:ORA) stock fell 7.1% in after-hours trading Tuesday after the geothermal and renewable energy company announced the launch of a $500 million underwritten public offering of its common stock. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The company also said it expects to grant underwriters a 30-day option to purchase up to an additional $75 million in shares at the public offering price, less underwriting discounts and commissions. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Ormat said it intends to use the net proceeds for general corporate purposes, which may include working capital and capital expenditures, funding potential acquisitions and other projects in 2027, and potential debt repayment. J.P. Morgan and Citigroup are acting as joint book-running managers for the offering, with Barak Leumi Underwriters serving as the Israeli placement agent for the offering in Israel. The offering is subject to market and other conditions, and there can be no assurance as to whether or when the offering may be completed, or as to the actual size or terms of the offering. Original Article Ormat Technologies stock drops after $500M share offering launch Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling GameStop exits Bitcoin position with $328.7 mln sale in Q3 Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/ormat-announces-launch-public-offering-214000597.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-08T21:40:00Z",
+     "key": [
+      "Ormat Announces Launch of Public Offering of Common Stock Ormat Technologies, Inc.",
+      "Tue, December 8, 2026 at 1:40 PM PST 5 min read ORA +0.08% Ormat Technologies, Inc.",
+      "RENO, Nev., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Ormat Technologies, Inc. (NYSE: ORA) (\"Ormat\" or the \"Company\"), a leading geothermal and renewable energy company, announced today the launch of an underwritten public offering of shares of its common stock having an aggregate offering price of $500 million.",
+      "Ormat expects to grant the underwriters a 30-day option to purchase up to an additional $75 million of shares of its common stock at the public offering price, less underwriting discounts and commissions.",
+      "Ormat intends to use the net proceeds from the offering for general corporate purposes, which may include working capital and capital expenditures, funding potential acquisitions and other projects in 2027, and potential debt repayment.",
+      "ABOUT ORMAT TECHNOLOGIES With over six decades of experience, Ormat Technologies, Inc. is a leading geothermal company, and the only vertically integrated company engaged in geothermal and recovered energy generation (\"REG\"), with robust plans to accelerate long-term growth in the energy storage market and to establish a leading position in the U.S. energy storage market."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,218.00 -43.50 -0.60% Dow Futures 50,544.00 -235.00 -0.46% Nasdaq Futures 26,432.75 -280.25 -1.05% Russell 2000 Futures 2,708.30 -11.00 -0.40% 10-Yr Bond 5.00 0.00 0.00% VIX 21.83 -1.43 -6.15% Gold 3,808.00 +10.90 +0.29% Bitcoin USD 47,334.93 +56.64 +0.12% Crude Oil Jan 27 82.28 -0.01 -0.01% US Private Equity 10,636.83 +22.41 +0.21% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Ormat Announces Launch of Public Offering of Common Stock Ormat Technologies, Inc. Tue, December 8, 2026 at 1:40 PM PST 5 min read ORA +0.08% Ormat Technologies, Inc. RENO, Nev., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Ormat Technologies, Inc. (NYSE: ORA) (\"Ormat\" or the \"Company\"), a leading geothermal and renewable energy company, announced today the launch of an underwritten public offering of shares of its common stock having an aggregate offering price of $500 million. Ormat expects to grant the underwriters a 30-day option to purchase up to an additional $75 million of shares of its common stock at the public offering price, less underwriting discounts and commissions. Ormat intends to use the net proceeds from the offering for general corporate purposes, which may include working capital and capital expenditures, funding potential acquisitions and other projects in 2027, and potential debt repayment. J.P. Morgan and Citigroup are acting as joint book-running managers for the offering. Barak Leumi Underwriters are acting as Israeli placement agent for the offering in Israel. The offering is subject to market and other conditions, and there can be no assurance as to whether or when the offering may be completed, or as to the actual size or terms of the offering. This press release shall not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. The offering is being made pursuant to an automatically effective shelf registration statement on Form S-3 filed with the U.S. Securities and Exchange Commission on December 8, 2026. A preliminary prospectus supplement relating to the offering will be filed with the Securities and Exchange Commission. The offering may be made only by means of a base prospectus and a related prospectus supplement, copies of which may be obtained, when available, at www.sec.gov or by contacting J.P. Morgan Securities LLC, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 or by email at prospectus-eq_fi@jpmchase.com and postsalemanualrequests@broadridge.com; or Citigroup, c/o Broadridge Financial Solutions, 1155 Long Island Avenue, Edgewood, NY 11717 (Tel: 800-831-9146). ABOUT ORMAT TECHNOLOGIES With over six decades of experience, Ormat Technologies, Inc. is a leading geothermal company, and the only vertically integrated company engaged in geothermal and recovered energy generation (\"REG\"), with robust plans to accelerate long-term growth in the energy storage market and to establish a leading position in the U.S. energy storage market. The Company owns, operates, designs, manufactures and sells geothermal and REG power plants primarily based on the Ormat Energy Converter \u2013 a power generation unit that converts low-, medium- and high-temperature heat into electricity. The Company has engineered, manufactured and constructed power plants, which it currently owns or has installed for utilities and developers worldwide, totaling approximately 3,600MW of gross capacity. Ormat has leveraged its core capabilities in the geothermal and RE"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -2.537903469333947,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CWEN",
+      0.49,
+      0.01185
+     ],
+     [
+      "NXT",
+      0.34,
+      0.0
+     ],
+     [
+      "LZ",
+      -0.33,
+      0.0
+     ],
+     [
+      "GDDY",
+      -0.32,
+      -0.0002
+     ],
+     [
+      "MTCH",
+      -0.32,
+      -0.00493
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "HLF",
+   "score": 0.2905044822772012,
+   "attention": 0.02790446896958848,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "MDGL",
+   "score": 0.27405768048026574,
+   "attention": 0.0243304869864913,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 3.4% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "NDAQ",
+   "score": 0.26143044371027874,
+   "attention": 0.021900362723392283,
+   "reasons": [
+    "36 stocks moved closely with it over the year",
+    "moved against its wave (+1.3 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "BKV",
+   "score": 0.2279297301136348,
+   "attention": 0.016565638598691885,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "OFIX",
+   "score": 0.22729726149575483,
+   "attention": 0.016478557894920542,
+   "reasons": [
+    "10 stocks moved closely with it over the year",
+    "moved against its wave (+1.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.22615995481533419,
+   "attention": 0.016323119198068153,
+   "reasons": [
+    "133 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "PHM",
+   "score": 0.21949437548928613,
+   "attention": 0.01544114908177744,
+   "reasons": [
+    "180 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.2174119751786992,
+   "attention": 0.015175505204724792,
+   "reasons": [
+    "109 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "THO",
+   "score": 0.2084063374958603,
+   "attention": 0.014078314680949194,
+   "reasons": [
+    "99 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "WGO",
+   "score": 0.20626469505138756,
+   "attention": 0.013829287518371876,
+   "reasons": [
+    "47 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "OKTA",
+   "score": 0.2055627939632969,
+   "attention": 0.01374863369454396,
+   "reasons": [
+    "33 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  },
+  {
+   "t": "TOL",
+   "score": 0.20162705449442064,
+   "attention": 0.013305022860255538,
+   "reasons": [
+    "140 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "IBM",
+   "score": 0.20094615975836158,
+   "attention": 0.01322974230421837,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  },
+  {
+   "t": "CRWD",
+   "score": 0.20023542515593534,
+   "attention": 0.013151616928992317,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  },
+  {
+   "t": "FTNT",
+   "score": 0.1903856580913152,
+   "attention": 0.012115229762799383,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  },
+  {
+   "t": "PANW",
+   "score": 0.18804892211468963,
+   "attention": 0.01188159446832523,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  },
+  {
+   "t": "FNF",
+   "score": 0.18430902559300943,
+   "attention": 0.01151700587827742,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "32 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "FOXF",
+   "score": 0.1841078391866637,
+   "attention": 0.011497713180211321,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'Rates and the big purchases: the fall spreads from the two reporters to their neighbours'"
+   ]
+  },
+  {
+   "t": "MD",
+   "score": 0.18300979822948865,
+   "attention": 0.011392985060080747,
+   "reasons": [
+    "moved against its wave (+1.5 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "ATEN",
+   "score": 0.17849993759167015,
+   "attention": 0.010972757920735779,
+   "reasons": [
+    "in the last note's theme \"Security and networking rise again on a peer's in-line report; the chip makers slip\""
+   ]
+  }
+ ]
+}
