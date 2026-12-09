@@ -446,3 +446,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   Thor's fall widened with no new news; this morning's retailer falls did not hold. Annexon -23% unexplained.
   No calls. Explorer Version 42.
 
+## 2026-12-09 the after-close check of Tuesday Dec 8
+- Scan at the close recorded (2,441 stocks, 96 left out); score at 16 judged scans: the 2-in-3 range held 65.7%,
+  the 9-in-10 range 90.4%. After hours 2 of 2,439 outside their 9-in-10 range (Petco, Modexus), 11 outside 2-in-3.
+- The three midday themes held to the close. After the close the reports sorted along one line (inference):
+  Petco and Lululemon weak (households), Synopsys, Navan and AeroVironment strong (business and government budgets).
+- Samsung and Modexus: Monday's press report became an announced deal at $14.5bn. Opened detective case bcc85b1e;
+  it stands press only because the release was read on Yahoo and Modexus had filed no 8-K by about 04:40Z.
+- One call recorded before its outcome: MBX moves 15% or more either way by Thursday's close, chance 0.55.
+- Ripple record, the reporters' cards for Dec 9 and Dec 10, the FDA dates (no new documents). Explorer Version 43,
+  prices scrubbed by hand again (the code fix still waits for the person's yes).
+

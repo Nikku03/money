@@ -595,7 +595,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-04/2026-12-05T0418Z.json`, after Friday's close)
+## The market thread (last desk note: `research/desk/2026-12-08/2026-12-09T0424Z.json`, after Tuesday's close)
+
+- Tue 2026-12-08: S&P 500 +0.4%, Nasdaq 100 +0.9%, Russell 2000 -0.3% at the close (my readings). The day's split
+  held: security and networking up a second leg after SailPoint's in-line report (A10 +9.7%, Fortinet +9.6%, Cisco
+  +5.8%, IBM +6.8%), chip makers lower; cable up after AT&T's chief executive said its fibre additions slowed
+  (Charter +11.5%, Comcast +8.5%); Thor -7.2%, Toll -5.5% and the builders down on weak buyers (their own releases).
+  Cogent -31.9% (FDA wants a risk programme; press, no 8-K), Annexon -30.6% with no cause found. After the close:
+  Samsung and Modexus announced a signed deal at $267.35 a share in cash, about $14.5bn (their release as carried on
+  Yahoo; no 8-K yet, so detective case bcc85b1e stands press only; Modexus +23.4% after hours, 5.9% under the offer;
+  close expected mid-2027; needs two-thirds of shares, HSR, CFIUS). Petco -17.3% (cut its year; 'industry headwinds
+  impacted us in October'), Lululemon -7.2% (Americas comparable sales -19%; leaves footwear), against Synopsys
+  +6.5% (backlog about $14bn), Navan +13.7% (revenue +40%, year raised), AeroVironment +17.1% (bookings $1.2bn):
+  my inference, households' sellers cut while business and government budgets' sellers raised. Nurix +11.9%
+  (Sanofi gave back STAT6; 8-K), Ormat -6.1% ($500m share sale; filings). One desk call recorded: MBX moves 15%+
+  either way from its after-hours price by Thursday Dec 10's close, chance 0.55 (Phase 1 obesity results Wed 8 am
+  ET). Scan score at 16 judged scans: 65.7% and 90.4%. Desk calls 4 of 4 right, 1 open, Brier 0.312, says nothing
+  yet. Explorer Version 43. Open: Nvidia's 10-Q (due Wed Dec 9), the Fed on Wed, inflation Thu, Broadcom and Adobe
+  after Wednesday's close. (Dec 7's and the midday notes are in `research/desk/2026-12-07/`.)
 
 - Fri 2026-12-04: S&P 500 -1.5%, Nasdaq 100 -2.6%, Russell 2000 -0.3% at the close (midday they were -1.0% and
   -2.0%). The AI group fell on the evening-before OpenAI report and press accounts of a Nvidia filing delay: Nvidia
