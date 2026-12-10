@@ -457,3 +457,23 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Ripple record, the reporters' cards for Dec 9 and Dec 10, the FDA dates (no new documents). Explorer Version 43,
   prices scrubbed by hand again (the code fix still waits for the person's yes).
 
+## 2026-12-09 the before-open and midday checks of Wednesday
+- Before the open: the household keeps essentials and cuts extras (Chewy up, Campbell's down); A10 and Ormat sold
+  new shares into strength. No calls.
+- Midday: four themes (pets: Chewy and Petco apart; two cash takeovers, Modexus and Nu Skin, both checked against
+  their 8-Ks; memory short, Micron up and Photronics down; software sold with no cause established). Two calls
+  recorded: Nu Skin and Modexus each move 5% or more by Dec 16, chances 0.06 and 0.07. Detective cases c7483844
+  (Nu Skin) and d757991e (the EU's cloud gatekeepers, on record). Explorer Version 45.
+
+## 2026-12-10 the after-close check of Wednesday Dec 9
+- Scan recorded (2,444 stocks, 93 left out); score at 17 judged scans: 66.0% and 90.6%. After hours 5 of 2,443
+  outside their 9-in-10 range: four results reports and one late print.
+- Read first-hand: the Fed's two pages, Broadcom, Adobe, Nvidia's 10-Q and 8-K, MBX's prospectus, Vail, Nu Skin's
+  merger agreement, and the four reporters (Methode, Oxford, Daktronics, Frequency Electronics).
+- Caught before recording: the first draft blamed Methode's and Daktronics' falls on inflation alone. Reading on,
+  Methode's guidance leaves out a top-five customer that exits Dec 31 (its 10-Q), and $12.3m of Daktronics' swing
+  is one-off charges. The note says inflation is a third to a half of each story.
+- Four themes (inflation from both ends; the household cuts extras, part three; hardware doubles while software
+  slows; the two takeovers settle). No new call. Six names listed as unexplained.
+- Ripple record, the reporters' cards for Dec 10 and Dec 11, the FDA dates, the explorer.
+

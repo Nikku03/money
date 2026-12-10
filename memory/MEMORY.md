@@ -595,7 +595,33 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-08/2026-12-09T0424Z.json`, after Tuesday's close)
+## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T0418Z.json`, after Wednesday's close)
+
+- Wed 2026-12-09: S&P 500 +0.1%, Nasdaq 100 +0.6%, Russell 2000 +0.7% at the close (the bank's bars). The Fed
+  raised a quarter point to 4 to 4-1/4 percent; its median for the end of 2027 went to 4.6% from 4.1% (two more
+  rises), then 4.1% in 2028 (the Fed's pages, read; quoted in the note's `read`). The market took it calmly. The
+  day: Chewy +28.2% (beat, kept its year) against Petco -24.3% (the cut held), Lululemon +3.7%, Campbell's -4.3%.
+  Two cash takeovers on record: Modexus by Samsung ($267.35; case bcc85b1e first-hand once the 8-K came) +22.7%,
+  Nu Skin by a private group ($5.30; case c7483844 first-hand) +42.9%; calls recorded at midday that each moves
+  under 5% by Dec 16 (chance of a 5% move 0.07 and 0.06). Micron +11.1% (larger buyback took effect), Photronics
+  -22.9% (its call: memory shortages weigh on cheap electronics), Brady -6.9%. Software and security fell into
+  the close: Microsoft -4.0% (press: the EU named Azure a cloud gatekeeper; on record, case d757991e, but the page
+  is dated Dec 8 and names AWS too, and Amazon ended -0.7%), Adobe -5.7%, Cloudflare -7.0%, SailPoint -8.6%,
+  Rapid7 -12.9%. MBX +64.1% on its obesity trial, then filed to sell $400m of shares the same evening (-1.0%
+  after hours); the Tuesday call (15% either way by Thursday's close) stands about 34% above its start.
+  ChronoScale -18.0% and Chaince Digital -12.6% with nothing filed. After the close: Broadcom (revenue +97%, AI
+  chips +245%, guides +100%; +2.7%), Adobe (guides recurring revenue +3% from 9.5%; -3.7%), Vail (pass units
+  -12%, year kept; flat), Nvidia's late 10-Q (controls 'not effective', material weaknesses; +1.2%), Nu Skin's
+  merger agreement (no shopping period, fee $10.9m, end date Sept 10, 2027). Outside their 9-in-10 range after
+  hours: Methode -28.1% (inflation, Egypt freight, and its guidance leaves out a top-five car customer that
+  leaves Dec 31, 5-10% of sales), Oxford -18.8% (cut its year; weak through the holiday start), Daktronics -12.8%
+  (half its loss is one-off charges; components about $4m), Frequency Electronics +22.3% (revenue +35%), MGE
+  Energy +5.6% (one late print, no news). Corrections I made to my own midday reading: a stock that has already
+  fallen is not safe from a cut (Oxford); the move follows what is promised for the year, not the weak number
+  (Vail). No new call. Scan: 2,444 stocks, 93 left out; score at 17 judged scans 66.0% and 90.6%. Desk calls 4 of
+  4 right, 3 open, Brier 0.312, says nothing yet. Open: inflation Thursday, Ciena before the open, Costco and
+  Planet Labs after Thursday's close, the House hearing on Nvidia, Micron reported as due Dec 17. (The before-open
+  and midday notes are in `research/desk/2026-12-08/`.)
 
 - Tue 2026-12-08: S&P 500 +0.4%, Nasdaq 100 +0.9%, Russell 2000 -0.3% at the close (my readings). The day's split
   held: security and networking up a second leg after SailPoint's in-line report (A10 +9.7%, Fortinet +9.6%, Cisco
