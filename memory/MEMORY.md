@@ -595,8 +595,20 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T1330Z.json`, before Thursday's open)
+## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T1737Z.json`, Thursday midday)
 
+- Thu 2026-12-10, midday (read 17:37Z): a market-wide fall and rising fear both flagged. S&P 500 -2.1%, Nasdaq
+  100 -2.2%, Russell 2000 -2.2%, VIX +15.0%; dollar +0.7%, bitcoin -5.7%, gold -1.4%, 10-year yield -0.02 pt.
+  7 of 2,443 outside their 9-in-10 range, 131 outside 2-in-3. Not the inflation report (as expected) and not long
+  rates: a squeeze on borrowing. Three cases in four days: Brighthouse's buyer could not fund (Mon, its release),
+  Methode's lenders cut its line $375m to $350m on Dec 8 (its 10-Q; case 1edd06a1, first-hand), Nscale paused a
+  $45bn data centre (Wed, press). Nvidia's 10-Q: $118.0bn of guarantees, $105.0bn behind an OpenAI affiliate's
+  leases; nothing paid. Life insurers -4.5% and private lenders about -4% with no stated cause (the credit link is
+  my inference). Debt decides who is hit: Methode -55.1% (debt $309.5m, market value now about half of it; a
+  top-five customer leaves Dec 31), CrossAmerica -18.2% (payout cut 24%), Coty -12.3% (Goldman Sell, debt 3.4x),
+  Matthews +19.5% (Tesla pays in full). Vanda's board rejected Bausch's $7.00 and adopted a rights plan: +32.7%,
+  about 18% under the proposal; FDA decision due by Sat Dec 12. Oxford reversed from -19% to +1.8%, no reason
+  given; Hooker -9.9% on 'sluggish' demand. No calls. Explorer Version 48.
 - Thu 2026-12-10, before the open (read 13:30Z, the minute the inflation report came out): S&P 500 -0.6%, Nasdaq
   100 -0.8%, Russell 2000 -0.6%. November consumer prices as expected (press, Stock Analysis; the bureau's page
   refuses readers): 3.7% over twelve months, -0.1% in the month on gasoline, core 2.9% (2.6% in September).

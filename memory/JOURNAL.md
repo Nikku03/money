@@ -489,3 +489,15 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   two unexplained fallers with big resale registrations on file (inferred).
 - Weighed a call on Vanda and made none. Explorer Version 47. Full memory save left for the after-close check.
 
+## 2026-12-10 the midday check of Thursday
+- Watch read at 17:37Z: market-wide move and rising fear both flagged (S&P 500 -2.1%, VIX +15.0%); 7 outside
+  9-in-10, 131 outside 2-in-3.
+- Read first-hand: Methode's 10-Q and release (fifth credit amendment of Dec 8; the departing customer; the
+  guidance table), Nvidia's 10-Q (guarantees of $118.0bn), CrossAmerica's and Matthews' 8-Ks, Hooker's release,
+  Brighthouse's release of Dec 7. Press: the market story, the Fed's dots, Caterpillar and Nscale, Coty, Vanda's
+  rejection (its own release as carried on Yahoo), Oxford's reversal.
+- Cases: opened 1edd06a1 (Methode; all three parts first-hand); 1f3fd3b2 part 3 now sourced (press only).
+- Four themes: financing that did not arrive (reported; the lender link inferred); debt decides who is hit
+  hardest (inferred from first-hand facts); Vanda's board says no; household extras, part five. No calls.
+- A draft said Lululemon reports tonight; I could not confirm it and removed it before recording.
+- Explorer Version 48. Full memory save still left for the after-close check.
