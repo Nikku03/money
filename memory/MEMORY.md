@@ -595,7 +595,26 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T0418Z.json`, after Wednesday's close)
+## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T1330Z.json`, before Thursday's open)
+
+- Thu 2026-12-10, before the open (read 13:30Z, the minute the inflation report came out): S&P 500 -0.6%, Nasdaq
+  100 -0.8%, Russell 2000 -0.6%. November consumer prices as expected (press, Stock Analysis; the bureau's page
+  refuses readers): 3.7% over twelve months, -0.1% in the month on gasoline, core 2.9% (2.6% in September).
+  Themes: (1) reported: Nscale paused a $45bn West Virginia data-centre project, financing 'not yet secured';
+  CoreWeave, Iren, Applied Digital -2% to -3%, Nvidia flat, Broadcom +2.3%; my inference that the Fed's rise
+  reaches the AI build-out through its borrowing. (2) Household extras, part four: Birkenstock about -18% (weak
+  U.S. demand, excess inventory; press), Oxford -19.0% held (adjusted EPS now $0.80-$1.00 against $2.11; its
+  $2.80 yearly dividend is about three times that), Goldman cut Target to Sell (apparel and home). (3) Bausch
+  Health went public with a non-binding $7.00 cash proposal for Vanda first made Nov 30 (case 1f3fd3b2, press
+  only; Vanda +40.3%, about 13% under it; FDA date Dec 12 is for a psoriasis drug). Considered a call on Vanda
+  and made none (about 4 in 10 against the scan's 1 in 3). (4) inferred: Uranium Royalty (226.7m of 380.7m
+  shares registered for resale; S-1 of Oct 1 amended Dec 9; lock-up to about Jan 23, 2027) and ChronoScale
+  (100.6m shares registered Dec 4) both fell on Wednesday with no news. Singles: Methode -30.8% (shares now
+  worth less than its long-term debt; no 8-K since mid-September mentions the departing customer), Ciena -6.8%
+  (revenue +33%, year raised to $8.6bn, $5bn buyback, but an inventory charge), Adobe -6.2% alone (security
+  names steady), Matthews +9.1% (settled with Tesla), Coty -7.4% (Goldman to Sell), Forward Industries
+  (borrowed $109.8m against SOL). Strays: MGE Energy's late print and Norfolk Southern's +5.5%. No new call.
+  Explorer Version 47.
 
 - Wed 2026-12-09: S&P 500 +0.1%, Nasdaq 100 +0.6%, Russell 2000 +0.7% at the close (the bank's bars). The Fed
   raised a quarter point to 4 to 4-1/4 percent; its median for the end of 2027 went to 4.6% from 4.1% (two more

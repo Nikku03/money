@@ -478,3 +478,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Ripple record, the reporters' cards for Dec 10 and Dec 11, the FDA dates (no new documents; Vanda Dec 12,
   Corcept Dec 17). Explorer Version 46, prices scrubbed by hand again (the code fix still waits for the person's yes).
 
+## 2026-12-10 the before-open check of Thursday
+- Watch read at 13:30Z, the minute the inflation report came out; 6 of 2,443 outside their 9-in-10 range.
+- Read first-hand: Ciena's release, Bausch's release on Vanda (as carried on Yahoo), Matthews' and Forward
+  Industries' 8-Ks, Uranium Royalty's amended resale registration, Oxford's release again for its guidance.
+- The bureau's inflation page refused the reader (robots); took the figures from a press report read by the
+  engine and said so. Inflation as expected: 3.7%, core 2.9%.
+- Four themes: the Fed's rise and the paused $45bn data-centre project (reported; the link is inference);
+  household extras, part four (Birkenstock, Oxford, Target); Bausch's unsigned bid for Vanda (case 1f3fd3b2);
+  two unexplained fallers with big resale registrations on file (inferred).
+- Weighed a call on Vanda and made none. Explorer Version 47. Full memory save left for the after-close check.
+
