@@ -619,7 +619,7 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   Energy +5.6% (one late print, no news). Corrections I made to my own midday reading: a stock that has already
   fallen is not safe from a cut (Oxford); the move follows what is promised for the year, not the weak number
   (Vail). No new call. Scan: 2,444 stocks, 93 left out; score at 17 judged scans 66.0% and 90.6%. Desk calls 4 of
-  4 right, 3 open, Brier 0.312, says nothing yet. Open: inflation Thursday, Ciena before the open, Costco and
+  4 right, 3 open, Brier 0.312, says nothing yet. Explorer Version 46. Open: inflation Thursday, Ciena before the open, Costco and
   Planet Labs after Thursday's close, the House hearing on Nvidia, Micron reported as due Dec 17. (The before-open
   and midday notes are in `research/desk/2026-12-08/`.)
 

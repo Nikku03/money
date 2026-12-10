@@ -475,5 +475,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   is one-off charges. The note says inflation is a third to a half of each story.
 - Four themes (inflation from both ends; the household cuts extras, part three; hardware doubles while software
   slows; the two takeovers settle). No new call. Six names listed as unexplained.
-- Ripple record, the reporters' cards for Dec 10 and Dec 11, the FDA dates, the explorer.
+- Ripple record, the reporters' cards for Dec 10 and Dec 11, the FDA dates (no new documents; Vanda Dec 12,
+  Corcept Dec 17). Explorer Version 46, prices scrubbed by hand again (the code fix still waits for the person's yes).
 
