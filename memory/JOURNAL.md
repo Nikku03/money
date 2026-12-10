@@ -479,3 +479,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   was reset, so `memory save` here would have packed a talk of this session alone, and this branch's journal lacks
   whatever the scheduled checks wrote elsewhere since Dec 9; either would have become "the newest". This session's
   history can be brought in later with `memory import --session session_01MSaQVSs9DCUrWT57HPGkQi`.
+- Later the same day: the person asked what I think of designing the network for one algorithm (a molecule or a
+  physics simulation). Said it is the best idea so far, with one change (aim at the answer, not the quantum
+  steps), and that it exists already (DMRG). "ok, do it": built the sweep solver for a chain of magnets with the
+  conservation rule built in (experiment 12, results in MEMORY.md). Offered a small molecule next.

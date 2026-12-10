@@ -563,6 +563,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Particle chains (`chain_run.py`): the transverse-field Ising chain in time steps. 14 magnets match the full list
   to 4-5 decimals; 100 magnets match the exact free-fermion solution until the tables fill: to about time 2, 3 and
   4 for tables up to 8, 16 and 32. The run with tables up to 64 was stopped at the 30-minute limit.
+- Purpose-built for one problem (experiment 12; the person: "what if we design the model on ... a molecule
+  simulation or simply physics simulation algorithm"; `ground_lib.py`, `ground_run.py`): the lowest-energy state
+  of a chain of magnets by sweeps (two-site DMRG), with and without the conservation rule built into the tables
+  (the number of up-magnets; only allowed entries stored). Told the person to shape the network around the answer
+  (the lowest-energy state), not around the quantum computer's steps. Checked: 8 and 12 magnets to 15 decimals;
+  20 magnets against the full list (tables up to 64: error 5e-13 XX, 1e-12 Heisenberg); 100 magnets XX against
+  the exact formula (5.4e-7 at tables 64, 2.0e-9 at 128). The rule gives the same energy with 4-5 times fewer
+  numbers (100 magnets, tables 64: 150,110 against 731,816) and smaller problems to solve; at about equal storage
+  it is about 90 times closer (5.4e-7 with 150,110 numbers against 4.8e-5 with 187,048). The general machine,
+  cooling in small time steps, reached the same accuracy as sweeps at the same table size (100 magnets XX,
+  tables 16: 1.5e-3 against 1.7e-3) but took 87 seconds against 1.9 and stored 94,760 numbers against 11,248.
+  Heisenberg at 100 magnets has no exact check here: its reference is the rule solver at tables 128
+  (-44.1277398907). Next offered: a small real molecule (a short hydrogen chain).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
