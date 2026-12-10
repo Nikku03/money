@@ -1,0 +1,427 @@
+{
+ "asof": "2026-12-09",
+ "at": "2026-12-10T04:18:21Z",
+ "calls": [],
+ "case_sha": "ba35612969e4d8f7",
+ "check": "2026-12-10T0418Z",
+ "claims_noted": 9,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +3.5% since the close (its usual day: 2.9%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:oil": {
+   "text": "oil -0.4% since the close (its usual day: 3.7%)"
+  },
+  "e:DAKT": {
+   "text": "DAKT expected: before the report: into the report it sold off: -1.3 of its usual months against the market over 21 sessions (-1.9 over 5, -0.5 over 63); 40% below its 52-week high; its usual report move 11.7%, last 1.1%; at its last eight reports it rose 38% of the time, mean +0.29 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 48% rose on the report session (all reports 51%), mean -0.60%; their kinds: surprise down 24, relief 21, no react"
+  },
+  "e:FEIM": {
+   "text": "FEIM expected: before the report: into the report it kept close to the market: -0.1 of its usual months against the market over 21 sessions (-0.0 over 5, +0.1 over 63); 32% below its 52-week high; its usual report move 14.3%, last 34.5%; at its last eight reports it rose 62% of the time, mean +0.71 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean +0.01%; their kinds: surprise down 40, su"
+  },
+  "e:MEI": {
+   "text": "MEI expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (-0.7 over 5, -0.4 over 63); 47% below its 52-week high; its usual report move 23.9%, last 15.5%; at its last eight reports it rose 38% of the time, mean -0.31 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 53% rose on the report session (all reports 51%), mean +2.99%; their kinds: surprise down 35, sur"
+  },
+  "e:OXM": {
+   "text": "OXM expected: before the report: into the report it sold off: -1.8 of its usual months against the market over 21 sessions (-1.7 over 5, -1.0 over 63); 52% below its 52-week high; its usual report move 14.1%, last 16.5%; at its last eight reports it rose 25% of the time, mean -0.42 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 66% rose on the report session (all reports 51%), mean +4.02%; their kinds: relief 43, no reaction 21, surprise d"
+  },
+  "f:DAKT:1": {
+   "text": "DAKT results report (8-K 2.02) at 2026-12-09T21:05Z: Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results -- Exhibit 99.1 Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results Sales of $217 million, Operating loss of $2 million, Adjusted operating income(1) of $10 million, Loss per share of $0.01, Adjusted earnings per share(1) of $0.18 Quarterly orders(2) of $253 million, up 27% year-over-year, second highest quarter on record Product backlog(2) of $346 million, up 8% year-over",
+   "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm"
+  },
+  "f:FEIM:1": {
+   "text": "FEIM results report (8-K 2.02) at 2026-12-09T21:15Z: Frequency Electronics, Inc. Announces Second -- Exhibit 99.1 PRESS RELEASE Frequency Electronics, Inc. Announces Second Quarter Of Fiscal Year 2027 Financial Results \u00b7 Announces Quarterly Revenue of $23.1 Million, Up 35% Year-over-Year, First Half Fiscal Year 2027 Revenue Up 50% Year-over-Year \u00b7 Reports Record Gross Margin of 56% and Record Operating Margin of 27%, Demonstrating Strong Manufacturing Efficiencies and Operating Leverage \u00b7 Genera",
+   "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm"
+  },
+  "f:MEI:1": {
+   "text": "MEI results report (8-K 2.02) at 2026-12-09T21:31Z: Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results -- Exhibit 99.1 Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results Industrial momentum led by data center growth; margin pressured by industry wide inflation Consolidated Fiscal Second Quarter 2027 Highlights \u2022 Net sales of $267.0 million, up 8.1% year-over-year \u2022 Net loss of $21.1 million, compared to $9.9 million in prior-year period \u2022 A",
+   "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-ex99_1.htm"
+  },
+  "f:OXM:1": {
+   "text": "OXM results report (8-K 2.02) at 2026-12-09T21:07Z: Oxford: Owner of Tommy Bahama, Lilly Pulitzer and Johnny Was Reports Third Quarter Results -- EXHIBIT 99.1 Oxford: Owner of Tommy Bahama, Lilly Pulitzer and Johnny Was Reports Third Quarter Results ATLANTA, December 9, 2026 (GLOBE NEWSWIRE) -- Oxford Industries, Inc. (NYSE:OXM) today announced financial results for its third quarter of fiscal 2026 ended October 31, 2026. Consolidated net sales in the third quarter of fiscal 2026 were $294 milli",
+   "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm"
+  },
+  "g:OXM": {
+   "text": "OXM promised: for the quarter it has just reported it had promised revenue of $280.0 million to $300.0 million (on 2026-09-03); its record over its last 8 quarterly promises: kept 88%, beat 0%; its habit (+0.7% against the midpoint over its last 4 deliveries on file) put the delivery near $292.1 million; its promise for the year is $1.42 billion to $1.44 billion (cut -1.4% against its last promise for the same year); its new promise for the next quarter is $340.0 million to $360.0 million, which"
+  },
+  "h:OXM": {
+   "text": "OXM against the market, last sessions: 12-03 -4.4%, 12-04 -3.0%, 12-07 -3.1%, 12-08 +0.8%, 12-09 -2.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.3%, Russell 2000 (IWM) -0.2%, S&P 500 futures -0.6%, VIX +0.0% (after the close)"
+  },
+  "m:DAKT": {
+   "text": "DAKT (DAKTRONICS INC /SD/; Miscellaneous Manufacturing Industries) -12.8% since the close (after the close), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:FEIM": {
+   "text": "FEIM (FREQUENCY ELECTRONICS INC; Instruments For Meas & Testing of  Electricity & Elec Signals) +22.3% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+11%)"
+  },
+  "m:MEI": {
+   "text": "MEI (METHODE ELECTRONICS INC; Electronic Connectors) -28.1% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:OXM": {
+   "text": "OXM (OXFORD INDUSTRIES INC; Men's & Boys' Furnishgs, Work Clothg, & Allied Garments) -18.8% since the close (after the close), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "n:FEIM": {
+   "text": "FEIM accounts: market value $621.5 m; cash and equivalents $61.4 m (2026-07-31; investments not counted); revenue $72.9 m over the four quarters to 2026-07-31; net income $2.7 m over the four quarters to 2026-07-31"
+  },
+  "n:MEI": {
+   "text": "MEI accounts: market value $364.5 m; cash and equivalents $112.8 m (2026-10-31; investments not counted); long-term debt $309.5 m (2026-10-31); revenue $1.1 bn over the four quarters to 2026-10-31; net income $-48.0 m over the four quarters to 2026-10-31; that cash alone covers about 9.4 quarters of such losses"
+  },
+  "p:MEI~LFUS": {
+   "text": "MEI and LFUS: market-adjusted daily returns correlated 0.50 over the last 250 sessions; LFUS +0.0% since the close"
+  },
+  "p:OXM~COLM": {
+   "text": "OXM and COLM: market-adjusted daily returns correlated 0.38 over the last 250 sessions; COLM -0.0% since the close"
+  },
+  "s12": {
+   "text": "2026-12-10T00:13Z www.marketbeat.com: Frequency Electronics Q2 Earnings Call Highlights -- Frequency Electronics (NASDAQ:FEIM) reported second-quarter fiscal 2027 revenue of $23.1 million, up 35% from a year earlier, as satellite work and production efficiencies helped lift gross and operating margins to company records. Net income for the quarter ended Oct. 31, 2026, rose to approximate",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-frequency-electronics-q2-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-09T22:00Z finance.yahoo.com: Frequency Electronics soars 23% on strong second-quarter beat -- Investing.com -- Frequency Electronics Inc (NASDAQ:FEIM) reported second quarter fiscal year 2027 results Wednesday, posting earnings and revenue that significantly exceeded analyst expectations, sending shares up 23% in after-hours trading.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-soars-23-strong-220045935.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-10T00:13Z www.marketbeat.com: Oxford Industries Q3 Earnings Call Highlights -- Oxford Industries (NYSE:OXM) cut its full-year earnings outlook and launched a multiyear restructuring program after weaker-than-expected comparable sales and markdowns weighed on its third-quarter results. The owner of Tommy Bahama, Lilly Pulitzer and Johnny Was said it now expects adjusted earnin",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-oxford-industries-q3-earnings-call-highlights-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-09T23:20Z finance.yahoo.com: Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guidance Cut, and ... -- AI-generated: Oxford Industries Inc (OXM) posted a 10% comparable sales decline and slashed full-year adjusted EPS guidance to $0.80--$1.00, while launching a multi-year transformation initiative to restore growth",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oxford-industries-inc-oxm-q3-232024288.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-10T00:13Z www.marketbeat.com: What Daktronics (DAKT) Said on Its Q2 Earnings Call -- Daktronics (NASDAQ:DAKT) reported a 5% decline in fiscal second-quarter revenue despite a 27% increase in orders, as the timing of bookings and higher component costs weighed on results. Revenue fell to $217 million from $229 million a year earlier, while gross margin narrowed to 24.9% from 27%. Th",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-what-daktronics-dakt-said-on-its-q2-earnings-call-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "Wednesday's question was the Fed, and the day answered it calmly. The Fed raised its rate by a quarter point to 4 to 4-1/4 percent and its median projection for the end of 2027 rose to 4.6% from 4.1% in September, which is two more quarter-point rises (the Fed's own pages, read). The market still ended a little higher: the S&P 500 +0.1%, the Nasdaq 100 +0.6%, the Russell 2000 +0.7% on the day (the bank's daily bars, my arithmetic). After the close it gave a little back: the S&P 500 -0.1%, the Nasdaq 100 -0.3%, futures -0.6%, the fear gauge flat (k). Oil, the dollar and the 10-year yield are flat; bitcoin is +3.5%, about 1.2 of its usual days (d:oil, d:dollar, d:10-year yield, d:bitcoin). Five stocks are outside their 9-in-10 range after the close; four are results reports and one is a single late print. No market-wide move and no rising fear were flagged. How the day settled the midday note's questions: (1) the Fed: above; (2) Broadcom, Adobe and Vail reported and are read below: Broadcom +2.7%, Adobe -3.7% and Vail -0.1% after the close in my reading; (3) Nvidia filed its late quarterly report at 21:41Z; (4) MBX did sell shares: it filed to sell $400 million the same evening; (5) Nu Skin filed its merger agreement; (6) software's fall held and deepened into the close (Microsoft -4.0%, Adobe -5.7%, Cloudflare -7.0%, SailPoint -8.6%, Rapid7 -12.9% on the day); (7) Petco's fall held (-24.3% on the day; Chewy +28.2%); Lululemon ended +3.7%; (8) Micron ended +11.1% and Photronics -22.9%; (9) ChronoScale ended -18.0% (it was -30.3% at midday) and Chaince Digital -12.6%, still with nothing filed; (10) SailPoint's quarterly report is now on EDGAR. The day's closing moves here are from the bank's daily bars and the after-hours moves outside the case file are my readings of the last after-hours prices.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:dollar",
+   "d:10-year yield",
+   "d:bitcoin",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-10T0418Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-09T19:00:00Z",
+    "quote": "maintain the federal funds rate in a target range of 4 to 4-1/4 percent",
+    "says": "The Federal Reserve's implementation note of Dec 9, 2026: the Desk is to keep the federal funds rate in a target range of 4 to 4-1/4 percent; the rate paid on reserve balances rises to 4.15 percent, effective Dec 10",
+    "tier": "reported",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T19:00:00Z",
+    "quote": "Federal funds rate 4.1 4.6 4.1 3.6 3.4",
+    "says": "The Fed's December 2026 projections: the median federal funds rate is 4.1% at the end of 2026, 4.6% in 2027, 4.1% in 2028; in September it was 4.1%, 4.1%, 3.9%. Median inflation (PCE) 3.7% in 2026 and 2.4% in 2027; core 3.3% and 2.7% (September: 3.4% and 2.5%)",
+    "tier": "reported",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T21:41:02Z",
+    "quote": "Policymakers raised the benchmark interest rate by 25 basis points",
+    "says": "The Motley Fool's round-up of Dec 9: the Fed raised its rate by 25 basis points and signalled two more rises in 2027; Micron rose as its buyback limit lifted; Microsoft fell about 4% after the European Commission designated Azure a gatekeeper; the consumer price report is due Thursday",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-08T12:00:00Z",
+    "quote": "has today designated the first gatekeepers for cloud computing services",
+    "says": "The European Commission's press release, dated 8 December 2026: it designated Amazon, for AWS, and Microsoft, for Azure, as the first gatekeepers for cloud computing under the Digital Markets Act; they have six months to comply",
+    "ticker": "MSFT",
+    "tier": "reported",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-09T21:17:00Z",
+    "quote": "AI semiconductor revenue of $22.3 billion increased 245% year-over-year",
+    "says": "Broadcom's results release (Dec 9): fourth-quarter revenue of $35.4 billion, up 97%; AI semiconductor revenue of $22.3 billion, up 245%; it expects first-quarter revenue of about $38.7 billion, up 100%, and AI semiconductor revenue of $26.0 billion; the dividend rises 11%",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:05:00Z",
+    "quote": "we expect ending ARR to grow approximately 3%",
+    "says": "Adobe's results release (Dec 9): record fourth-quarter revenue of $6.87 billion, up 11%; for fiscal 2027 it targets revenue of $27.90 to $28.10 billion against $26.64 billion, including about $520 million from an extra week, and expects recurring revenue to grow about 3% (9.5% this year) and Creativity subscription revenue to be about flat",
+    "ticker": "ADBE",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T21:41:00Z",
+    "quote": "were not effective to provide reasonable assurance",
+    "says": "Nvidia's quarterly report (filed Dec 9, within its extension): its chief executive and chief financial officer concluded that its disclosure controls were not effective, and it names material weaknesses in its control environment tied to the matter behind its chief executive's resignation and reinstatement",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T21:39:00Z",
+    "quote": "Other Executive Officer Retention Awards",
+    "says": "Nvidia's 8-K (filed Dec 9): its compensation committee approved retention awards of restricted stock units to its executive officers, effective Dec 8, vesting over two years",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T22:26:00Z",
+    "quote": "We are offering $400.0 million of shares of our common stock",
+    "says": "MBX Biosciences' preliminary prospectus supplement (Dec 9): it is offering $400.0 million of common stock, with an option for the underwriters to buy up to $60.0 million more",
+    "ticker": "MBX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/mbx_december_2026_pro_su.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:06:00Z",
+    "quote": "product units decreased approximately 12%",
+    "says": "Vail Resorts' results release (Dec 9): season pass product units for the coming ski season fell about 12% and sales dollars about 5%; first-quarter net loss of $208.0 million against $186.8 million; the year's guidance reaffirmed",
+    "ticker": "MTN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T21:05:00Z",
+    "quote": "termination fee of $10,923,000",
+    "says": "Nu Skin's 8-K with its merger agreement (Dec 9): it may not solicit other offers, subject to its board's duties; it owes the buyer a termination fee of $10,923,000 in stated cases; either side may end the deal if it has not closed by September 10, 2027",
+    "ticker": "NUS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:35:00Z",
+    "quote": "notified us of its intent to terminate our supply relationship",
+    "says": "Methode's quarterly report (filed Dec 9): in September 2026 one of its five largest customers gave notice that it will end its supply relationship for certain automotive user-interface parts on December 31, 2026; that customer was about 5% to 10% of fiscal 2026 net sales",
+    "ticker": "MEI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000071/mei-20261031.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "A small company: the market valued it at $621.5 million on $72.9 million of yearly revenue before tonight (n:FEIM), about 8.5 times sales, so much was already expected. The move is 1.6 times its usual report move of 14.3%; last time it moved 34.5% (e:FEIM). Tonight's contrast with Methode and Daktronics is margin: here sales growth reached profit.",
+    "cause": "First-hand (f:FEIM:1): quarterly revenue of $23.1 million, up 35%, with a record gross margin of 56% and operating margin of 27%. Frequency Electronics is +22.3% after the close, outside its 9-in-10 range (m:FEIM).",
+    "evidence": [
+     "f:FEIM:1",
+     "m:FEIM",
+     "n:FEIM",
+     "e:FEIM",
+     "s12",
+     "s14"
+    ],
+    "kind": "verified",
+    "t": "FEIM"
+   },
+   {
+    "beneath": "Both earlier notes asked whether a share sale would follow; it came the same evening. In proportion: the company was valued near $2.4 billion before the jump (the midday case file), so near $3.9 billion at the close; $400 million is about a tenth of that (my arithmetic). The price of the sale is not set yet. A fall of only 1% says buyers expected it. The open call (15% either way from Tuesday night's after-hours price, judged at Thursday's close) stands about 34% above its starting price.",
+    "cause": "First-hand (its prospectus supplement, read): 'We are offering $400.0 million of shares of our common stock', with up to $60.0 million more for the underwriters, filed at 22:26Z on the day its trial result sent it up 64.1% (the bank's bars). After the close it is -1.0% in my reading.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1776111/000119312526492244/mbx_december_2026_pro_su.htm"
+    ],
+    "kind": "verified",
+    "t": "MBX"
+   },
+   {
+    "beneath": "The report arrived, which was the open question, and the admission in it did not move the stock: after a month of this matter the weakness was expected. It is the kind of piece the mosaic counts (unreliable accounts), here stated by the company itself. I record only what the filing says about the company's controls. The House hearing is Thursday.",
+    "cause": "First-hand (its quarterly report, filed 21:41Z within its extension, read): its chief executive and chief financial officer concluded its disclosure controls 'were not effective to provide reasonable assurance', and it names material weaknesses in its control environment. An 8-K the same evening gives retention awards to its executive officers. Nvidia ended the day +2.3% and is +1.2% after the close in my reading.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    ],
+    "kind": "verified",
+    "t": "NVDA"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Both companies name inflation first, and in both it is real but not the whole fall. My arithmetic: at Daktronics, component costs are about $4 million of an $11.3 million drop in adjusted operating income, about a third; the rest is lower sales and other costs, and the adjusted figure includes $4.6 million of tariff refunds, without which it would be $5.7 million. At Methode, sales rose 8% and adjusted EBITDA fell 56%, but the automotive unit also lost volume, the Egypt plant had its own problems, and a customer worth 5% to 10% of sales leaves in three weeks and is not in the guidance. So a reader who takes the headline (inflation) gets a third to a half of the story. I did not establish whether the customer's exit was already public before tonight. In proportion neither fall is out of character: Methode's usual move on a report is 23.9% and Daktronics' is 11.7% (e:MEI, e:DAKT), so these are 1.2 and 1.1 usual report moves. The scan's range does not know a report is due; these stocks' own history does. And the market's calm about the Fed has a plain reading: the rise was expected (the Motley Fool), and the projection has rates going up in 2027 and back down to 4.1% in 2028, so the Fed itself pencils the extra tightening in as temporary. What I cannot say is whether Daktronics' components are the same memory chips Photronics and Brady named; its release does not say.",
+    "cause": "The tie is mine; each piece is first-hand. The Fed (its pages, read): the target range is now '4 to 4-1/4 percent' and the median projection for the end of 2027 is 4.6%, against 4.1% in September; it sees inflation at 3.7% this year and core inflation at 2.7% next year, up from 2.5% in September. Methode (f:MEI:1): net sales up 8.1% to $267.0 million, yet adjusted EBITDA of $7.8 million against $17.6 million, 'margin pressured by industry wide inflation'; it lowered its year's adjusted EBITDA guidance, 'Reflecting our first-half results and expected elevated levels of inflation'. But it also names its own troubles (premium freight, mainly at its Egypt plant), and its guidance 'does not reflect the impact of the termination of our supply relationship with a top five automotive customer': its quarterly report, filed the same evening, says that customer gave notice in September, leaves on December 31 and was about 5% to 10% of last year's sales. Methode is -28.1% after the close (m:MEI). Daktronics (f:DAKT:1): orders up 27%, sales down 5% (it calls that timing), and an operating loss of $2.1 million against income of $21.6 million. Of that swing, $12.3 million is restructuring, consulting and a past endorsement agreement; adjusted operating income was $10.3 million against $21.6 million, and it names 'a year-over-year increase of approximately $4 million in component costs'. It is -12.8% (m:DAKT). Both are outside their 9-in-10 ranges. Earlier this week Brady was reported raising prices against memory costs and Photronics blamed tight memory (the midday note).",
+    "evidence": [
+     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+     "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
+     "https://www.sec.gov/Archives/edgar/data/65270/000006527026000071/mei-20261031.htm",
+     "f:MEI:1",
+     "m:MEI",
+     "e:MEI",
+     "n:MEI",
+     "f:DAKT:1",
+     "m:DAKT",
+     "e:DAKT",
+     "s8",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "The Fed fights the price rises households see. A mid-size maker meets the same inflation one step earlier, as the price of materials, components and freight, and it cannot pass it on at once: Methode says it is 'having active discussions with customers to secure recoveries', Daktronics that it is 'actively working to mitigate that pressure through targeted pricing actions'. Until they can, the cost comes out of the margin. If they succeed, the cost becomes someone else's price.",
+    "members": [
+     "MEI",
+     "DAKT",
+     "BRC",
+     "PLAB"
+    ],
+    "name": "Inflation from both ends: the Fed raises and pencils in two more, and two of tonight's makers name rising costs, though in neither is it the whole fall",
+    "read_through": [
+     {
+      "evidence": [
+       "p:MEI~LFUS"
+      ],
+      "t": "LFUS",
+      "why": "Methode's closest partner over the year, another maker of electronic parts; flat after the close (p:MEI~LFUS). Untested: whether one maker's cost squeeze shows at its partners has not been tested here."
+     }
+    ],
+    "watch": "Thursday's consumer price report (Dec 10), the first test of the Fed's view; whether more reporters name materials, components or freight; whether Methode's customers pay the recoveries, and what the departing customer costs it."
+   },
+   {
+    "beneath": "Three sellers of extras in two days date the weakness to the same weeks, so it is one fact seen three times, not three stories. Two corrections to my midday reading. First, I said Lululemon's cut left it flat because the bad news was already in the price. Oxford had sold off harder before its report (-1.8 of its usual months against the market over 21 sessions, 52% below its high; e:OXM) and still fell 1.3 times its usual report move of 14.1% (my arithmetic). So a stock that has already fallen is not safe from a cut; that inference does not generalise. Second, Vail shows the size of the move depends on what is promised, not on the weak number: units fell 12% and the stock did not move, because the year's guidance stayed. Oxford and Petco cut the year; Vail and Chewy did not. The engine's own test says the same about report days (G1b: a cut year, -3.70% on average), and that explains a move; it is not a forecast.",
+    "cause": "First-hand, two more reports tonight. Oxford Industries, which owns Tommy Bahama and Lilly Pulitzer (f:OXM:1): net sales of $294 million against $307 million; 'consumers remained highly selective in a competitive and promotional environment'; sales were 'softer than planned through the start of the holiday season' and it is lowering its year's sales and earnings guidance (its promise for the year is cut 1.4%; g:OXM). It is -18.8% after the close, outside its 9-in-10 range (m:OXM). Vail Resorts (its release, read): season pass 'product units decreased approximately 12%' and pass sales in dollars about 5%; it kept its year's guidance and is -0.1% after the close in my reading. On the day Petco ended -24.3% and Chewy +28.2%, so this morning's moves held; Lululemon ended +3.7% and Campbell's -4.3% (the bank's bars).",
+    "evidence": [
+     "f:OXM:1",
+     "m:OXM",
+     "e:OXM",
+     "g:OXM",
+     "h:OXM",
+     "s4",
+     "s5",
+     "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Resort clothes and ski passes are things a household can put off. Oxford names the same weeks Lululemon and Petco did: late October through the start of the holiday season.",
+    "members": [
+     "OXM",
+     "MTN",
+     "WOOF",
+     "CHWY",
+     "LULU"
+    ],
+    "name": "The household still cuts the extras: Oxford lowers its year, Vail sells fewer passes; Petco's fall and Chewy's rise held",
+    "read_through": [
+     {
+      "evidence": [
+       "p:OXM~COLM"
+      ],
+      "t": "COLM",
+      "why": "A partner of Oxford over the year in clothing; flat after the close (p:OXM~COLM). Untested."
+     },
+     {
+      "evidence": [
+       "f:OXM:1"
+      ],
+      "t": "COST",
+      "why": "Reports after Thursday's close (the weekly calendar): the essentials side of the same household. What it says of November is the next evidence either way; untested as a read-through."
+     }
+    ],
+    "watch": "Costco after Thursday's close; Thursday's consumer price report; whether Oxford's partners in clothing follow at the open."
+   },
+   {
+    "beneath": "At midday I could only call it a rotation with no cause. Tonight each side has a number: +100% and +3%. Broadcom's AI chip revenue in one quarter ($22.3 billion) is most of Adobe's whole year ($26.64 billion). Two cautions. Broadcom doubled and moved +2.7%, a quarter of its usual report move of 10.3%: the doubling was expected and is in the price. And Microsoft: the press gives the European Commission's ruling as the cause (the Motley Fool), and the ruling is on record (case d757991e): Azure and AWS were designated gatekeepers with six months to comply. But the Commission's page is dated Tuesday Dec 8 and names Amazon too, and Amazon ended -0.7%. A ruling that hits two companies and moves one does not explain a 4% fall by itself; I treat Microsoft's cause as reported, not established. Navan, +17.7% on the day, shows software with its own good numbers was still paid.",
+    "cause": "First-hand numbers; the tie is mine. Broadcom (its release, read): revenue of $35.4 billion, up 97%; 'AI semiconductor revenue of $22.3 billion increased 245% year-over-year'; it expects about $38.7 billion next quarter, up 100%. It is +2.7% after the close in my reading. Adobe (its release, read): a record quarter, revenue up 11%, but for the coming year 'we expect ending ARR to grow approximately 3%', against 9.5% this year, with Creativity subscription revenue about flat; its revenue target of $27.90 to $28.10 billion is about +5% and includes an extra week worth about $520 million, so about +3% without it (my arithmetic). Adobe is -3.7% after the close on top of -5.7% in the session. During the day software fell further into the close: Microsoft -4.0%, Salesforce -4.7%, Cloudflare -7.0%, SailPoint -8.6%, Rapid7 -12.9%, while Micron ended +11.1% and AMD +4.5% (the bank's bars).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+     "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+     "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference: the money companies spend on AI goes first to the chips that run it, and buyers of software are slower to add seats while they wait to see what AI replaces. Adobe's own words for its plan are 'the agentic AI era'; its numbers say the old subscriptions have nearly stopped growing.",
+    "members": [
+     "AVGO",
+     "ADBE",
+     "MSFT",
+     "RPD",
+     "NET",
+     "MU"
+    ],
+    "name": "Hardware doubles while software slows: Broadcom guides +100% and Adobe guides its recurring revenue to +3% on the same evening",
+    "watch": "Adobe and the software group at Thursday's open; Oracle's results next (a date to confirm); Micron's results, reported as due Dec 17; whether Broadcom's call said anything about memory supply (its release does not mention it)."
+   },
+   {
+    "beneath": "This answers midday's open question: there is no period to seek other bids, and the fee is about 3.4% of the $320 million enterprise value (my arithmetic), an ordinary size. A higher bid is allowed but must come unasked. Against the price at the midday check, when the two calls were recorded, Nu Skin is about +0.2% and Modexus about -0.5% (my arithmetic, close and after-hours together): both pinned, as the calls said.",
+    "cause": "First-hand (Nu Skin's 8-K with the merger agreement, read): Nu Skin may not solicit other offers, subject to its board's duties; it owes the buyer a 'termination fee of $10,923,000' if it leaves for a better offer; either side may end the deal if it has not closed by September 10, 2027; some holders roll their shares over. On the day Nu Skin ended +42.9% and Modexus +22.7% (the bank's bars); after the close Nu Skin is -0.6% and Modexus flat in my reading.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "A signed cash offer pins the stock just under the offer; the gap is the price of time and doubt.",
+    "members": [
+     "NUS",
+     "MOD"
+    ],
+    "name": "The two cash takeovers settle near their offers; Nu Skin's agreement is now on file",
+    "watch": "Nu Skin's proxy statement (who rolls over, and at what value); Modexus's regulatory filings; any rival bid."
+   }
+  ],
+  "threads": [
+   "Thursday Dec 10: the consumer price report; Ciena before the open; Costco and Planet Labs after the close; the House hearing on Nvidia.",
+   "MBX: the open call is judged at Thursday's close; the price of its $400 million share sale.",
+   "Nu Skin and Modexus: the two calls (5% either way by Dec 16); Nu Skin's proxy statement.",
+   "Software after Adobe's targets: does the fall hold a third day; why Microsoft fell more than Amazon on the same ruling.",
+   "Cost inflation in results: who else names materials, components or freight; Methode's recoveries from customers and the customer that leaves on December 31 (was it public before tonight?).",
+   "Oxford's partners in clothing at the open; Vail's proxy contest.",
+   "MGE Energy's late print: real or stray. ChronoScale and Chaince Digital: still no news.",
+   "Memory: Micron's results reported as due Dec 17; Broadcom's call on memory supply.",
+   "Annexon and Cogent: still nothing filed; the engine's FDA calendar still shows December 30 for Cogent.",
+   "Still open with nothing new: Freedom Holding's SEC record; International Paper's spin-off filing; O-I Glass and Jack Henry; BKV's funding; Dillard's special dividend around December 11; Vanda's FDA date December 12."
+  ],
+  "unexplained": [
+   {
+    "t": "MGEE",
+    "tried": "+5.6% after the close, outside its 9-in-10 range: one print at 22:54Z; no filing since November and no story; the other utilities are flat (p:MGEE~LNT). Three of Tuesday night's four lone prints were gone by midday, but an announcement after the close (an index change, for one) is not ruled out."
+   },
+   {
+    "t": "CHRN",
+    "tried": "Ended -18.0% after -30.3% at midday and is -3.1% after the close: still no filing since Dec 8 and no story; no notice that the Dec 4 resale registrations took effect."
+   },
+   {
+    "t": "CD",
+    "tried": "Ended -12.6%: still no filing and no story."
+   },
+   {
+    "t": "NTRS",
+    "tried": "Ended -6.5%, twice its 2-in-3 range: its feed holds a prime-rate notice and product releases; a headline about a bank's message to Wall Street falling flat was not read."
+   },
+   {
+    "t": "UROY",
+    "tried": "Ended -11.9%: no story and no new filing."
+   },
+   {
+    "t": "BDN",
+    "tried": "Ended +7.6%: no story and no filing since Dec 4."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-10T04:27:13Z",
+ "sourced": {
+  "FEIM": "the company's own filing or release",
+  "Hardware doubles while software slows: Broadcom guides +100% and Adobe guides its recurring revenue to +3% on the same evening": "an independent record",
+  "Inflation from both ends: the Fed raises and pencils in two more, and two of tonight's makers name rising costs, though in neither is it the whole fall": "an independent record",
+  "MBX": "the company's own filing or release",
+  "NVDA": "the company's own filing or release",
+  "The household still cuts the extras: Oxford lowers its year, Vail sells fewer passes; Petco's fall and Chewy's rise held": "the company's own filing or release",
+  "The two cash takeovers settle near their offers; Nu Skin's agreement is now on file": "the company's own filing or release"
+ }
+}
