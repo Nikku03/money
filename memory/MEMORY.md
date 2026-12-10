@@ -529,6 +529,45 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Say it as: the winners' side only, one stormy week, a 1-in-12 draw, kept valued at the day's opening price.
   Not a forecast, never an edge, never a reason to try a flash loan. A new week is a new study with its own id.
 
+## The quantum machine (2026-12-10, at the person's request; `research/quantum/`)
+
+- Not about markets. The person's idea: a network whose neurons are qubits ("each neuron free and in
+  superposition just like a qubit"), run all at once, each choosing its value, with a quantum algorithm on top.
+  Then: "we are trying to make a compute model quantum one not ai". So the goal is a machine that runs quantum
+  computations on a normal computer without storing the full list of 2^n numbers.
+- Everything is a noiseless simulation in numpy (torch, scikit-learn, scipy and pymatching were pip-installed for
+  some scripts). The scripts are in `research/quantum/`; the first lines of each say what was fixed before it ran.
+  They were written in a scratch folder and copied here; they import each other by file name, so run them from
+  inside that folder.
+- As a learner (experiments 1-6): no edge on ordinary data. Rings: the quantum circuit 94.0-97.5% against
+  99.3-99.5% for a 17-number network. Digits 8x8 (64 inputs): the person's design (4-state neurons that share
+  small tables with their neighbours; in physics a matrix product state) 97.2% by gradient training and 98.4% by
+  sweep training with tables up to 16 (30,528 numbers), against 98.5% for an 8,260-number network. Parity of
+  16-64 bits: 50% for every model and both trainings. The one win was on quantum data: telling tangled from
+  untangled 4-qubit states from physical copies, 98.9% against 84.7% with 16 copies (training found the swap
+  test by itself, five starts of five). The Grover-style readout (amplitude estimation) halves the error of the
+  estimated chance at large budgets, helps decisions only at 32-144 circuit calls, and 1% noise a call removes it.
+- As a computer (experiments 7-11). `qc_lib.py` (tables only): GHZ and a hidden-string circuit at 100 qubits,
+  Grover at 30 qubits (232 numbers, all 25,735 steps); it loses random circuits as layers grow (16 qubits, 12
+  layers: 9.7% to 92.2% held for tables 4 to 32). `easy_lib.py` adds a ledger for the easy gates (H, S, CNOT; a
+  stabilizer tableau) and folds one hard gate (T) into each unused qubit: exact at 200 qubits, 200 layers and 200
+  hard gates; about a dozen hard gates past one per qubit it starts losing the state (60 qubits, 72 hard gates:
+  88.7% kept). `machine.py` is the merged machine: ledger or tables only, any rotation about Z, single readings
+  with their exact chance, and tidying (moving untangling easy gates into the ledger), which helped a little (40
+  qubits, tables up to 32, 64 hard gates: 0.32 kept against 0.27). Three single readings at 60 qubits with 60
+  hard gates took 614 seconds.
+- Noise (`noise_lib.py`, `noise_run.py`): random flips carried through easy gates. Checked: 200 of 200 random
+  circuits against the full list; the repetition code against its formula; the 7-qubit Steane code corrects 21 of
+  21 single errors and beats a bare qubit up to an error chance between 6% and 10%; the surface code (distances
+  3-11, up to 241 qubits, PyMatching as the decoder, perfect checks) crosses near 10% (known: about 10.3%).
+- Particle chains (`chain_run.py`): the transverse-field Ising chain in time steps. 14 magnets match the full list
+  to 4-5 decimals; 100 magnets match the exact free-fermion solution until the tables fill: to about time 2, 3 and
+  4 for tables up to 8, 16 and 32. The run with tables up to 64 was stopped at the 30-minute limit.
+- Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
+  (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
+  heavily tangled circuits with many hard gates. Nothing here was tested on prices.
+- Not built: noise on the checks themselves and on gates; noise together with hard gates; faster single readings.
+
 ## The company file (2026-11-26; `docs/FILE.md`)
 
 - `python -m brain file TICKER` (`brain/file.py`, about 20 s a company): eight sections on one page: what it is;

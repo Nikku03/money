@@ -457,3 +457,21 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Ripple record, the reporters' cards for Dec 9 and Dec 10, the FDA dates (no new documents). Explorer Version 43,
   prices scrubbed by hand again (the code fix still waits for the person's yes).
 
+## 2026-12-10 the quantum machine (not about markets)
+- The person: "lets plot a neural network, and each neuron free and in superposition just like a qubit ... and
+  see if it can solve complex tasks". Simulated it in numpy and tested step by step, each measure fixed before
+  its run. The person asked for "in simple" several times and steered: Grover readout and a quantum task; "what
+  if we remove storing part?"; sub-neurons inside a neuron, one lighting up; "neuron can have 4 states"; "combine
+  the two and run it"; train it at a size the full list cannot reach; then "we are trying to make a compute model
+  quantum one not ai"; "can we make it work on heavily tangled ones?"; "do all 3 one by one" (noise, particle
+  chains, one merged machine).
+- Results are in `memory/MEMORY.md` under "The quantum machine"; the scripts in `research/quantum/`. In short:
+  as a learner it matched ordinary networks at best and won only on quantum data; as a computer it runs lightly
+  tangled circuits at 100 qubits and easy-gate circuits at 200, and stops about a dozen hard gates past one per
+  qubit; noise and particle chains matched the known answers.
+- Mistakes caught on the way and said to the person: the first heavy-tangling test used circuits that were only
+  moderately tangled (re-run on dense ones); sweep training first scored about 15% with too weak a penalty;
+  the parity pass mark (near 100% at 64 bits) FAILED for both trainings; the first tidying was too slow and its
+  run, and the chain run with tables up to 64, were stopped at the 30-minute limit.
+- This session did not run `memory start` at its beginning and worked in a scratch folder until the end. The
+  local home was reset (223 passages of talk, this session only).
