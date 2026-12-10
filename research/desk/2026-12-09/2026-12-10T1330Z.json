@@ -1,0 +1,553 @@
+{
+ "asof": "2026-12-09",
+ "at": "2026-12-10T13:30:54Z",
+ "calls": [],
+ "case_sha": "d54969960acde031",
+ "check": "2026-12-10T1330Z",
+ "claims_noted": 12,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -4.2% since the close (its usual day: 2.9%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.2% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +0.5% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +1.3% since the close (its usual day: 3.7%)"
+  },
+  "e:DAKT": {
+   "text": "DAKT expected: before the report: into the report it sold off: -1.3 of its usual months against the market over 21 sessions (-1.9 over 5, -0.5 over 63); 40% below its 52-week high; its usual report move 11.7%, last 1.1%; at its last eight reports it rose 38% of the time, mean +0.29 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 48% rose on the report session (all reports 51%), mean -0.60%; their kinds: surprise down 24, relief 21, no react"
+  },
+  "e:FEIM": {
+   "text": "FEIM expected: before the report: into the report it kept close to the market: -0.1 of its usual months against the market over 21 sessions (-0.0 over 5, +0.1 over 63); 32% below its 52-week high; its usual report move 14.3%, last 34.5%; at its last eight reports it rose 62% of the time, mean +0.71 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean +0.01%; their kinds: surprise down 40, su"
+  },
+  "e:MEI": {
+   "text": "MEI expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (-0.7 over 5, -0.4 over 63); 47% below its 52-week high; its usual report move 23.9%, last 15.5%; at its last eight reports it rose 38% of the time, mean -0.31 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 53% rose on the report session (all reports 51%), mean +2.99%; their kinds: surprise down 35, sur"
+  },
+  "e:OXM": {
+   "text": "OXM expected: before the report: into the report it sold off: -1.8 of its usual months against the market over 21 sessions (-1.7 over 5, -1.0 over 63); 52% below its 52-week high; its usual report move 14.1%, last 16.5%; at its last eight reports it rose 25% of the time, mean -0.42 of its usual move; VIX 20.7, the market -3.7% over the last month. Of the 100 most similar past setups, 66% rose on the report session (all reports 51%), mean +4.02%; their kinds: relief 43, no reaction 21, surprise d"
+  },
+  "f:DAKT:1": {
+   "text": "DAKT results report (8-K 2.02) at 2026-12-09T21:05Z: Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results -- Exhibit 99.1 Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results Sales of $217 million, Operating loss of $2 million, Adjusted operating income(1) of $10 million, Loss per share of $0.01, Adjusted earnings per share(1) of $0.18 Quarterly orders(2) of $253 million, up 27% year-over-year, second highest quarter on record Product backlog(2) of $346 million, up 8% year-over",
+   "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm"
+  },
+  "f:FEIM:1": {
+   "text": "FEIM results report (8-K 2.02) at 2026-12-09T21:15Z: Frequency Electronics, Inc. Announces Second -- Exhibit 99.1 PRESS RELEASE Frequency Electronics, Inc. Announces Second Quarter Of Fiscal Year 2027 Financial Results \u00b7 Announces Quarterly Revenue of $23.1 Million, Up 35% Year-over-Year, First Half Fiscal Year 2027 Revenue Up 50% Year-over-Year \u00b7 Reports Record Gross Margin of 56% and Record Operating Margin of 27%, Demonstrating Strong Manufacturing Efficiencies and Operating Leverage \u00b7 Genera",
+   "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm"
+  },
+  "f:MATW:1": {
+   "text": "MATW 8-K 1.01 at 2026-12-10T13:00Z: 0000063296false00000632962026-12-092026-12-09 -- Item 1.01 Entry into a Material Definitive Agreement On December 9, 2026, Matthews International Corporation, together with its subsidiary Matthews International GmbH (collectively, \"Matthews\" or the \u201cCompany\u201d), entered into an Intellectual Property Transfer, License, and Settlement Agreement (the \u201cSettlement Agreement\u201d) with Tesla, Inc. (\u201cTesla\u201d) to resolve the previously disclosed dry battery electrode (\u201cDBE\u201d)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm"
+  },
+  "f:MEI:1": {
+   "text": "MEI results report (8-K 2.02) at 2026-12-09T21:31Z: Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results -- Exhibit 99.1 Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results Industrial momentum led by data center growth; margin pressured by industry wide inflation Consolidated Fiscal Second Quarter 2027 Highlights \u2022 Net sales of $267.0 million, up 8.1% year-over-year \u2022 Net loss of $21.1 million, compared to $9.9 million in prior-year period \u2022 A",
+   "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-ex99_1.htm"
+  },
+  "f:OXM:1": {
+   "text": "OXM results report (8-K 2.02) at 2026-12-09T21:07Z: Oxford: Owner of Tommy Bahama, Lilly Pulitzer and Johnny Was Reports Third Quarter Results -- EXHIBIT 99.1 Oxford: Owner of Tommy Bahama, Lilly Pulitzer and Johnny Was Reports Third Quarter Results ATLANTA, December 9, 2026 (GLOBE NEWSWIRE) -- Oxford Industries, Inc. (NYSE:OXM) today announced financial results for its third quarter of fiscal 2026 ended October 31, 2026. Consolidated net sales in the third quarter of fiscal 2026 were $294 milli",
+   "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm"
+  },
+  "g:OXM": {
+   "text": "OXM promised: for the quarter it has just reported it had promised revenue of $280.0 million to $300.0 million (on 2026-09-03); its record over its last 8 quarterly promises: kept 88%, beat 0%; its habit (+0.7% against the midpoint over its last 4 deliveries on file) put the delivery near $292.1 million; its promise for the year is $1.42 billion to $1.44 billion (cut -1.4% against its last promise for the same year); its new promise for the next quarter is $340.0 million to $360.0 million, which"
+  },
+  "h:MEI": {
+   "text": "MEI against the market, last sessions: 12-03 -3.8%, 12-04 -6.4%, 12-07 -1.6%, 12-08 +2.0%, 12-09 +0.6%; flagged before: 12-10 04:18Z -28.1%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -0.8%, Russell 2000 (IWM) -0.6%, S&P 500 futures -0.6%, VIX +2.6% (before the open)"
+  },
+  "m:COTY": {
+   "text": "COTY (COTY INC.; Perfumes, Cosmetics & Other Toilet Preparations) -7.4% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:DAKT": {
+   "text": "DAKT (DAKTRONICS INC /SD/; Miscellaneous Manufacturing Industries) -12.2% since the close (before the open), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:FEIM": {
+   "text": "FEIM (FREQUENCY ELECTRONICS INC; Instruments For Meas & Testing of  Electricity & Elec Signals) +25.4% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+11%)"
+  },
+  "m:MATW": {
+   "text": "MATW (MATTHEWS INTERNATIONAL CORP; Nonferrous Foundries (Castings)) +9.1% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:MEI": {
+   "text": "MEI (METHODE ELECTRONICS INC; Electronic Connectors) -30.8% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:OXM": {
+   "text": "OXM (OXFORD INDUSTRIES INC; Men's & Boys' Furnishgs, Work Clothg, & Allied Garments) -19.0% since the close (before the open), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:TGT": {
+   "text": "TGT (TARGET CORP; Retail-Variety Stores) -3.8% since the close (before the open), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:VNDA": {
+   "text": "VNDA (Vanda Pharmaceuticals Inc.; Pharmaceutical Preparations) +40.3% since the close (before the open), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "n:COTY": {
+   "text": "COTY accounts: market value $3.8 bn; cash and equivalents $210.6 m (2026-09-30; investments not counted); long-term debt $2.7 bn (2026-09-30); revenue $5.8 bn over the four quarters to 2026-09-30; net income $-563.2 m over the four quarters to 2026-09-30; that cash alone covers about 1.5 quarters of such losses"
+  },
+  "n:MATW": {
+   "text": "MATW accounts: market value $529.3 m; cash and equivalents $26.1 m (2026-09-30; investments not counted); long-term debt $588.4 m (2026-09-30); net income $-21.4 m over the four quarters to 2026-09-30; that cash alone covers about 4.9 quarters of such losses"
+  },
+  "n:MEI": {
+   "text": "MEI accounts: market value $364.5 m; cash and equivalents $112.8 m (2026-10-31; investments not counted); long-term debt $309.5 m (2026-10-31); revenue $1.1 bn over the four quarters to 2026-10-31; net income $-48.0 m over the four quarters to 2026-10-31; that cash alone covers about 9.4 quarters of such losses"
+  },
+  "n:VNDA": {
+   "text": "VNDA accounts: market value $258.2 m; cash and equivalents $61.9 m (2026-09-30; investments not counted); revenue $229.3 m over the four quarters to 2026-09-30; net income $-274.8 m over the four quarters to 2026-09-30; that cash alone covers about 0.9 quarters of such losses"
+  },
+  "p:OXM~DECK": {
+   "text": "OXM and DECK: market-adjusted daily returns correlated 0.38 over the last 250 sessions; DECK -2.0% since the close"
+  },
+  "p:OXM~GIII": {
+   "text": "OXM and GIII: market-adjusted daily returns correlated 0.44 over the last 250 sessions; GIII -0.0% since the close"
+  },
+  "p:OXM~LULU": {
+   "text": "OXM and LULU: market-adjusted daily returns correlated 0.37 over the last 250 sessions; LULU -1.3% since the close"
+  },
+  "p:TGT~KSS": {
+   "text": "TGT and KSS: market-adjusted daily returns correlated 0.43 over the last 250 sessions; KSS -4.8% since the close"
+  },
+  "s17": {
+   "text": "2026-12-10T12:20Z finance.yahoo.com: Goldman Sachs cuts Target to Sell on tough comparisons, competition -- Investing.com -- In a note to clients on Thursday, Goldman Sachs downgraded Target to Sell from Neutral, telling investors that tougher comparisons and higher costs in fiscal 2027 could put the retailer\u2019s longer-term earnings algorithm at risk.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-cuts-target-sell-122059481.html?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-10T05:22Z www.tikr.com: Oppenheimer Raises Its Costco Target to $1,200. Is It Still Too Low? -- Key TakeawaysOppenheimer raised its Costco price target to $1,200 from $1,160 and kept its Outperform rating, but removed the stock as a top pick before the Dec. 10 report.",
+   "url": "https://www.tikr.com/blog/oppenheimer-raises-its-costco-target-to-1200-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261210-xq2f3823&.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-10T13:04Z finance.yahoo.com: Premarket movers: Birkenstock, Oxford Industries sink; Neocloud stocks slide -- Investing.com - U.S. stock futures fell on Thursday as renewed concerns over the sustainability of artificial intelligence infrastructure spending weighed on technology shares, after neocloud company Nscale delayed construction of a major data center project for Anthropic, citing difficulties securing financing.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-10T13:00Z finance.yahoo.com: Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction -- Bausch Health Companies Inc. (NYSE: BHC) (TSX: BHC) (\"Bausch Health\" or \"Bausch\"), a global, diversified pharmaceutical company, today made public the non-binding proposal it submitted on November 30, 2026 to the Chief Executive Officer and Board of Directors of Vanda Pharmaceuticals Inc. (NASDAQ: VNDA) (\"Vanda\" or \"the Company\") to acquire all ",
+   "url": "https://finance.yahoo.com/healthcare/articles/bausch-health-announces-proposal-acquire-130000873.html?.tsrc=rss"
+  },
+  "x:VNDA": {
+   "text": "VNDA: the market carried -0.5% (beta 0.90); its industry (Pharmaceutical Preparations, 146 stocks) moved +0.0%; left over after the market and its drivers +40.8%"
+  }
+ },
+ "note": {
+  "backdrop": "Before Thursday's open the market leans lower: S&P 500 -0.6%, Nasdaq 100 -0.8%, Russell 2000 -0.6%, the fear gauge +2.6% (k). No market-wide move and no rising fear were flagged. Oil +1.3%, gold +0.5%, the dollar +0.2%, the 10-year yield flat, bitcoin -4.2%, about one and a half of its usual days (d:oil, d:gold, d:dollar, d:10-year yield, d:bitcoin). Two things to know about this reading. First, it was taken at 13:30Z, the minute the November consumer price report came out, so it mostly shows the market before the report. The report came in as expected (reported; the statistics bureau's own page refuses automated readers, which I respect, so this is the press's account): prices rose 3.7% over twelve months, the same as in September; over the month they fell 0.1% because gasoline fell 8.6%; core prices, without food and energy, rose 0.2% in the month and 2.9% over twelve months, against 2.6% in September. Economists had expected 3.7% and 0.2% (the live market page). So the headline is flat because petrol got cheaper while the core rate is rising, which is the Fed's reason for Wednesday's rise. Six minutes after the release the index funds were a little lower than at the reading (S&P 500 -0.8%, Nasdaq 100 -0.9%, Russell 2000 -1.0%; my readings). Second, the press gives the morning's fall a cause from before the report: a builder of AI data centres paused a $45 billion project because its financing is not secured (theme 1). Six stocks are outside their 9-in-10 range: four of last night's results reports, a takeover proposal for Vanda, and one early print with no news. How last night's questions stand: (1) Ciena reported and is -6.8% in my reading; (2) MGE Energy's late print is gone (flat), so it was a stray, and Norfolk Southern's +5.5% at this reading was +0.7% in my own reading of its latest trade, another stray; (3) software: Adobe is -6.2% but Cloudflare +2.3%, Rapid7 +0.3% and SailPoint -0.1%, so the third day is Adobe's own fall, not the group's; (4) MBX is -1.6% with no price yet for its share sale; its open call stands about 33% above its start; (5) Nu Skin -0.6% and Modexus +0.2%: pinned; (6) Methode: none of its three 8-Ks since mid-September mentions the customer that leaves, so I found no earlier filing of it, though I did not check its September report or call; (7) Uranium Royalty's fall now has something on file (theme 4); ChronoScale and Chaince Digital still have no news. Moves outside the case file are my readings at about 13:35Z against Wednesday's close.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:dollar",
+   "d:10-year yield",
+   "d:bitcoin",
+   "s20",
+   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-10T1330Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-10T13:33:06Z",
+    "quote": "US consumer prices rose 3.7% in the 12 months through November",
+    "says": "Stock Analysis reporting the Bureau of Labor Statistics (Dec 10): consumer prices rose 3.7% in the 12 months through November, as in September; the index fell 0.1% in the month as gasoline fell 8.6%; core prices rose 0.2% in the month and 2.9% over 12 months, against 2.6% in September",
+    "tier": "reported",
+    "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-10T12:45:34Z",
+    "quote": "Economists expect annual inflation to hold at 3.7%.",
+    "says": "Yahoo's live market page before the report (Dec 10): futures slid ahead of the consumer price report; economists expect annual inflation to hold at 3.7% and core prices to rise 0.2% in the month",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09T19:00:00Z",
+    "quote": "Federal funds rate 4.1 4.6 4.1 3.6 3.4",
+    "says": "The Fed's December 2026 projections: the median federal funds rate is 4.1% at the end of 2026, 4.6% in 2027 and 4.1% in 2028",
+    "tier": "reported",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-10T11:22:10Z",
+    "quote": "market conditions are slowing the process",
+    "says": "GuruFocus on Yahoo (Dec 10): Nscale will delay a $45 billion West Virginia data centre project, said to be built under a compute supply agreement with Anthropic; it says full financing is not yet secured and market conditions are slowing the process; CoreWeave, Nebius, Iren and Applied Digital fell 2% to 3% before the open and Oracle less than 1%",
+    "ticker": "CRWV",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-10T13:20:59Z",
+    "quote": "Nscale halted construction on a giant West Virginia site because of a financing delay.",
+    "says": "24/7 Wall St. (Dec 10): Nscale, a builder of AI data centres backed by Nvidia, halted construction on a West Virginia site because of a financing delay; such builders are Nvidia's fastest-growing group of customers, $48 billion last quarter by its count",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-10T12:00:00Z",
+    "quote": "Raising revenue guidance for fiscal year 2027 to $8.60 billion",
+    "says": "Ciena's results release (Dec 10): fourth-quarter revenue of $1.80 billion, up 33%; it raises its revenue guidance for fiscal 2027 to $8.60 billion, plus or minus $200 million, up 33% at the midpoint; a new share repurchase programme of up to $5.0 billion; gross margin was cut about 3.4 points by an inventory charge on older product lines; two customers were about 42% of the quarter's revenue",
+    "ticker": "CIEN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-10T12:40:30Z",
+    "quote": "beating the consensus estimate of $1.76 billion",
+    "says": "Investing.com on Yahoo (Dec 10): Ciena's stock dropped after its results; revenue beat the consensus of $1.76 billion; gross margin was hit about 3.4 points by an excess and obsolete inventory charge",
+    "ticker": "CIEN",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-10T11:21:30Z",
+    "quote": "Analysts had looked for about $29.1 billion.",
+    "says": "GuruFocus on Yahoo (Dec 10): Adobe fell more than 10% early Thursday; it expects fiscal 2027 revenue of $27.9 to $28.1 billion where analysts had looked for about $29.1 billion",
+    "ticker": "ADBE",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-plunge-ceo-delivers-112130908.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:07:00Z",
+    "quote": "Adjusted EPS is now expected to be between $0.80 and $1.00",
+    "says": "Oxford Industries' results release (Dec 9): it now expects adjusted earnings of $0.80 to $1.00 a share for the year, against $2.11 last year; it names greater-than-anticipated markdown pressure; it declared a quarterly dividend of $0.70 a share; its GAAP figure includes $2.09 a share of tariff refunds",
+    "ticker": "OXM",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:35:00Z",
+    "quote": "notified us of its intent to terminate our supply relationship",
+    "says": "Methode's quarterly report (filed Dec 9): in September 2026 one of its five largest customers gave notice that it will end its supply relationship for certain automotive parts on December 31, 2026; that customer was about 5% to 10% of fiscal 2026 net sales",
+    "ticker": "MEI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000071/mei-20261031.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-09T21:56:00Z",
+    "quote": "up to 226,719,982 shares of our common stock",
+    "says": "Uranium Royalty's amended registration (filed Dec 9, after the close): it covers the resale by holders of up to 226,719,982 shares, issued in the arrangement that closed on July 27, 2026; the company sells nothing and gets no proceeds; 380,681,211 shares would be outstanding; the holders are locked up for 180 days after closing, with an early release tied to the share price",
+    "ticker": "UROY",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/2143673/000149315226056046/forms-1a.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-04T22:26:00Z",
+    "quote": "Common Stock, par value $0.001 per share Other 38,571,921",
+    "says": "ChronoScale's registration fee table (Dec 4): 38,571,921 shares of common stock registered",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055462/ex107.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-04T22:25:00Z",
+    "quote": "Common Stock, par value $0.001 per share 457(a) 19,125,000",
+    "says": "ChronoScale's registration fee table (Dec 4): 19,125,000 shares of common stock registered",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055458/ex107.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-04T22:23:00Z",
+    "quote": "Common Stock, par value $0.001 per share Other 42,916,834",
+    "says": "ChronoScale's registration fee table (Dec 4): 42,916,834 shares of common stock registered",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055455/ex107.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-10T00:18:00Z",
+    "quote": "The Galaxy Loans bear no interest and mature on November 26, 2027",
+    "says": "Forward Industries' 8-K (Dec 10): it borrowed $10.0 million and $99.8 million from Galaxy, a holder of more than 5% of its shares, against 2.25 million SOL tokens as collateral; the loans bear no interest, mature November 26, 2027 and carry a price floor and ceiling",
+    "ticker": "FWDI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009393/forward_8k.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The fall is now 1.3 times its usual report move of 23.9% (e:MEI). One proportion the night did not have: before the fall the market valued Methode at $364.5 million against long-term debt of $309.5 million (n:MEI); at -30.8% the shares are worth about $252 million, less than the debt (my arithmetic). It holds $112.8 million of cash. None of its three 8-Ks since mid-September mentions the customer's notice.",
+    "cause": "First-hand (f:MEI:1 and its quarterly report, read): the results, the lowered profit guidance, and a top-five customer, 5% to 10% of last year's sales, that leaves on December 31 and is not in the guidance. Methode is -30.8% before the open, deeper than last night's -28.1% (m:MEI, h:MEI).",
+    "evidence": [
+     "f:MEI:1",
+     "https://www.sec.gov/Archives/edgar/data/65270/000006527026000071/mei-20261031.htm",
+     "m:MEI",
+     "h:MEI",
+     "e:MEI",
+     "n:MEI"
+    ],
+    "kind": "verified",
+    "t": "MEI"
+   },
+   {
+    "beneath": "About one usual report move (11.7%; e:DAKT). Nothing new since the close.",
+    "cause": "First-hand (f:DAKT:1): last night's results, an operating loss after one-off charges and higher component costs. It is -12.2%, where it was last night (m:DAKT).",
+    "evidence": [
+     "f:DAKT:1",
+     "m:DAKT",
+     "e:DAKT"
+    ],
+    "kind": "verified",
+    "t": "DAKT"
+   },
+   {
+    "beneath": "About 1.8 times its usual report move of 14.3% (e:FEIM).",
+    "cause": "First-hand (f:FEIM:1): revenue up 35% with record margins. It is +25.4%, a little above last night's +22.3% (m:FEIM).",
+    "evidence": [
+     "f:FEIM:1",
+     "m:FEIM",
+     "e:FEIM"
+    ],
+    "kind": "verified",
+    "t": "FEIM"
+   },
+   {
+    "beneath": "About half its usual report move of 12.6% (the engine's card). Sales beat and the year was raised, and it still fell: the write-down says part of what it built is not what its customers now buy, and two customers were 42% of the quarter. It reported on the morning its customers' kind of spending was in doubt (theme 1); I cannot separate the two.",
+    "cause": "First-hand (its release, read): revenue of $1.80 billion, up 33%; it is 'Raising revenue guidance for fiscal year 2027 to $8.60 billion', up 33%; a new buyback of up to $5.0 billion. Against that, gross margin fell to 40.5% from 42.7% because of an inventory charge on older product lines, and the press says earnings missed (Investing.com). Ciena is -6.8% before the open in my reading.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "t": "CIEN"
+   },
+   {
+    "beneath": "About one usual report move (5.7%), on top of Wednesday's -5.7%. The rest of software did not follow this morning (Cloudflare +2.3%, Rapid7 +0.3%), so today it is Adobe's own news.",
+    "cause": "Last night's targets (recurring revenue growth of about 3%, from 9.5%) against what analysts wanted: about $29.1 billion of revenue where Adobe guides $27.9 to $28.1 billion (GuruFocus). Adobe is -6.2% before the open in my reading; the press had it down more than 10% earlier.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-plunge-ceo-delivers-112130908.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "t": "ADBE"
+   },
+   {
+    "beneath": "The filing gives no sum. The weight is in the balance sheet: a market value of $529.3 million against long-term debt of $588.4 million and $26.1 million of cash (n:MATW), so a payment and the end of a legal cost matter more here than they would elsewhere.",
+    "cause": "First-hand (f:MATW:1): Matthews settled its battery-equipment dispute with Tesla. It is paid in full for equipment delivered, keeps the rights to its own technology, and grants Tesla a licence. It is +9.1% (m:MATW).",
+    "evidence": [
+     "f:MATW:1",
+     "m:MATW",
+     "n:MATW"
+    ],
+    "kind": "verified",
+    "t": "MATW"
+   },
+   {
+    "beneath": "An analyst's view, not an event. Coty lost $563.2 million over four quarters and carries $2.7 billion of long-term debt against a market value of $3.8 billion (n:COTY).",
+    "cause": "Opinion (s20): Goldman Sachs cut Coty to Sell, saying it lost market share between 2019 and 2025 while the beauty market grew. Coty is -7.4% (m:COTY).",
+    "evidence": [
+     "s20",
+     "m:COTY",
+     "n:COTY"
+    ],
+    "kind": "reported",
+    "t": "COTY"
+   },
+   {
+    "beneath": "It is on the scan's list of likeliest 20%+ days (13.2%). A loan with no interest is paid for another way: the ceiling gives the lender the token's rise above it.",
+    "cause": "First-hand (its 8-K, read): Forward Industries borrowed $109.8 million from Galaxy, a large holder, against 2.25 million SOL tokens, at no interest, with a floor and a ceiling on the token's price. It is -3.7% in my reading with bitcoin -4.2% (d:bitcoin).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/38264/000168316826009393/forward_8k.htm",
+     "d:bitcoin"
+    ],
+    "kind": "verified",
+    "t": "FWDI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Last night's two themes meet here. Broadcom told us chip sales to AI doubled and will double again; this morning one of the buyers of such chips could not fund its building. The question underneath both is who pays for the build-out, and with what money. In proportion: $45 billion is twice Broadcom's AI chip revenue of last quarter ($22.3 billion) and close to the $48 billion a quarter that the press says Nvidia sells to builders of this kind (24/7 Wall St.; press, unchecked). Yet the builders fell 2% to 3% and Nvidia hardly at all: the market reads one stalled buyer, not a turn. What I cannot say: whether the cause is the Fed or Nscale itself. One project is one data point.",
+    "cause": "The press reports it; no filing exists to check, since the builder is not a company the bank holds. Nscale said it will wind down and pause the Monarch Project in West Virginia, a planned $45 billion data centre tied to a supply agreement with Anthropic; full financing is 'not yet secured' and 'market conditions are slowing the process' (GuruFocus; the premarket story s20 says the same). Stocks of companies that rent out AI computing fell before the open: CoreWeave -2.6%, Iren -2.7%, Applied Digital -2.1%, Oracle -0.8% (my readings); Nvidia -0.2%; Broadcom, after last night's doubled sales, +2.3%. A fund of such builders fell more than 4% (s20).",
+    "evidence": [
+     "s20",
+     "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
+     "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+     "k"
+    ],
+    "kind": "reported",
+    "mechanism": "These builders borrow most of what a data centre costs (s20: they 'rely heavily on debt'). On Wednesday the Fed raised the price of that borrowing and pencilled in two more rises for 2027 (its projections). My inference: a project whose money is not yet committed is the first to stop when lenders ask for more. The press draws the same line but Nscale gave no such reason beyond 'market conditions'.",
+    "members": [
+     "CRWV",
+     "IREN",
+     "APLD",
+     "ORCL",
+     "NVDA",
+     "AVGO"
+    ],
+    "name": "The Fed's rise reaches the AI build-out through its borrowing: a $45 billion data-centre project is paused for want of financing",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm"
+      ],
+      "t": "CIEN",
+      "why": "Sells the optical links between such data centres; two customers were about 42% of its quarter (its release). Untested: whether a builder's pause reaches a supplier's stock has not been tested here, and the customer link test C1a FAILED."
+     },
+     {
+      "evidence": [
+       "s20"
+      ],
+      "t": "CORZ",
+      "why": "Hosts AI computing and builds with borrowed money, like the names that fell. Untested."
+     }
+    ],
+    "watch": "Whether a second builder delays or a financing is pulled; Nvidia at today's House hearing; what the inflation report did to rate expectations; any statement from Nscale's lenders or customer."
+   },
+   {
+    "beneath": "That makes five sellers of extras in three days (Petco, Lululemon, Oxford, Vail's pass units, Birkenstock), and two of them name the mechanism: Oxford's markdowns and Birkenstock's excess inventory. The number that shows what markdowns do is Oxford's. Its sales promise for the year fell 1.4% (g:OXM), but its profit guide was cut by about half (press gives the old range as $1.60 to $2.00; s20). A small miss in sales, cleared at lower prices, takes most of the profit. One more piece of first-hand arithmetic: Oxford declared a dividend of $0.70 a quarter, $2.80 a year, about three times the adjusted earnings it now expects; and its GAAP figure of $1.89 to $2.09 includes $2.09 of tariff refunds, so without them it is about nothing (my arithmetic from its release). What the board does about that is not known and I make no call on it. The essentials side reports tonight: Costco.",
+    "cause": "Three pieces, each with its standing. Reported (s20): Birkenstock, which the scan does not cover, fell about 18% before the open after it forecast a sharp slowdown in revenue growth for fiscal 2027, 'as weaker U.S. demand and excess inventory weighed on its outlook' (it was -13.9% in my reading). First-hand: Oxford is -19.0%, where it was last night (m:OXM); its release names 'greater-than-anticipated markdown pressure' and now expects adjusted earnings of $0.80 to $1.00 a share, against $2.11 last year. Opinion (s17): Goldman Sachs cut Target to Sell, citing soft trends in apparel and home, about 30% of its sales; Target is -3.8% (m:TGT). Oxford's partners in clothing are a little lower: Deckers -2.0%, Lululemon -1.3% (p:OXM~DECK, p:OXM~LULU); Kohl's, a partner of Target, -4.8% (p:TGT~KSS).",
+    "evidence": [
+     "s20",
+     "s17",
+     "https://www.sec.gov/Archives/edgar/data/75288/000007528826000106/oxm-12092026xexx991.htm",
+     "m:OXM",
+     "m:TGT",
+     "g:OXM",
+     "e:OXM",
+     "f:OXM:1",
+     "p:OXM~DECK",
+     "p:OXM~LULU",
+     "p:TGT~KSS"
+    ],
+    "kind": "reported",
+    "mechanism": "Shoes, resort clothes, home goods: purchases a household can put off. When they are put off the seller is left with stock, and clears it by cutting prices.",
+    "members": [
+     "OXM",
+     "TGT",
+     "LULU",
+     "DECK",
+     "KSS"
+    ],
+    "name": "The household cuts the extras, part four: Birkenstock warns, Oxford's cut holds, and an analyst turns on Target for the same categories",
+    "read_through": [
+     {
+      "evidence": [
+       "s18"
+      ],
+      "t": "COST",
+      "why": "Reports after today's close: the seller of essentials to the same household. What it says of November is the next evidence either way; untested as a read-through."
+     },
+     {
+      "evidence": [
+       "p:OXM~GIII"
+      ],
+      "t": "GIII",
+      "why": "Oxford's closest partner over the year in clothing; flat before the open (p:OXM~GIII). Untested."
+     }
+    ],
+    "watch": "Costco after the close; whether more sellers name inventory and markdowns; Oxford's dividend against its earnings."
+   },
+   {
+    "beneath": "The doubt can be measured: Vanda trades about 13% under the proposal (my reading), where Modexus sat 6% under a signed offer. The bidder's case is about money, in its own words: Vanda's cash fell from about $264 million to about $140 million in nine months and its main drug loses exclusivity in November 2027. The bank's figures agree on the direction: a net loss of $274.8 million over four quarters on revenue of $229.3 million (n:VNDA). At $7.00 the company would be valued at about $423 million, about 1.8 times its revenue (my arithmetic from n:VNDA). Vanda also has an FDA decision due by December 12, a Saturday, but it is for a psoriasis drug, not the one the bid turns on (the engine's FDA calendar). The engine's record for thinly traded stocks across such dates (U3a) describes a group without a bid on the table; I do not apply it here. I weighed a call that Vanda moves 10% or more either way by December 16 and put it near 4 in 10, too close to the scan's own 1 in 3 to say anything new. No call.",
+    "cause": "Bausch Health's own release, read as carried on Yahoo (s4; case 1f3fd3b2, press only until a filing appears): it 'today made public the non-binding proposal it submitted on November 30, 2026' to buy Vanda for $7.00 a share in cash, a premium of 66% to Vanda's close that day; it has about $2 billion of cash and no financing condition; it asked for an answer by December 7 and now urges Vanda's shareholders to press the board to allow it to examine the books, after which it 'could' offer more. Vanda is +40.3% (m:VNDA) and has filed nothing in reply. The two signed deals of this week sit still: Nu Skin -0.6%, Modexus +0.2% (my readings).",
+    "evidence": [
+     "s4",
+     "m:VNDA",
+     "n:VNDA",
+     "x:VNDA"
+    ],
+    "kind": "reported",
+    "mechanism": "A signed cash deal pins a stock just under its price. A public, unsigned proposal does less: the stock moves toward the price and stops where the doubt begins.",
+    "members": [
+     "VNDA",
+     "BHC",
+     "NUS",
+     "MOD"
+    ],
+    "name": "A third cash bid this week, but this one is unsigned: Bausch goes public with $7.00 a share for Vanda, ten days after first proposing it",
+    "watch": "Vanda's answer (an 8-K or a Schedule 14D-9); whether Bausch files its letter with the SEC; the FDA decision; any rival bidder."
+   },
+   {
+    "beneath": "Two of last night's six unexplained names share this one fact on file, which is why I set them together. It is weaker than it looks: neither registration was new on Wednesday (Uranium Royalty's amendment came after the close), I found no notice that either has taken effect, and a registered share is not a sold share. It is a reason to look, not a cause established. This is not the mosaic's 'sale of new shares': these are existing holders' shares and the companies receive nothing.",
+    "cause": "The filings are first-hand; the link to Wednesday's falls is my inference. Uranium Royalty fell 11.9% on Wednesday with no news. After the close it amended a registration first filed on October 1 that lets holders resell 'up to 226,719,982 shares of our common stock': 60% of the 380.7 million shares it would have outstanding (my arithmetic). The company sells nothing. The holders received the shares in a deal that closed on July 27 and are locked up for 180 days, to about January 23, 2027, unless the share price triggers an early release. ChronoScale fell 18.0% on Wednesday, also with no news; on December 4 it registered 100.6 million shares in three filings (38,571,921 + 19,125,000 + 42,916,834).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/2143673/000149315226056046/forms-1a.htm",
+     "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055462/ex107.htm",
+     "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055458/ex107.htm",
+     "https://www.sec.gov/Archives/edgar/data/1549084/000149315226055455/ex107.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "When a registration takes effect, or a lock-up ends, holders who got their shares in a deal are free to sell them in the market. Buyers step back before that day.",
+    "members": [
+     "UROY",
+     "CHRN"
+    ],
+    "name": "Shares waiting to be sold: Uranium Royalty and ChronoScale each have a large block of holders' shares registered for resale",
+    "watch": "A notice of effectiveness on EDGAR for either; Uranium Royalty's lock-up date; volume on the days after."
+   }
+  ],
+  "threads": [
+   "The consumer price report came in as expected (3.7%; core 2.9%, up from 2.6% in September): what the market makes of it by the close.",
+   "AI build-out funding: a second paused project or a pulled financing; Nvidia's House hearing today.",
+   "Costco and Planet Labs after today's close. MBX: the call is judged at today's close; the price of its share sale.",
+   "Vanda: its board's answer to Bausch; the FDA decision due by December 12. Nu Skin and Modexus calls (Dec 16).",
+   "Household extras: who else names inventory and markdowns; Oxford's dividend against its earnings.",
+   "Uranium Royalty and ChronoScale: a notice that the resale registrations took effect. Chaince Digital: still no news.",
+   "Methode: what the departing customer costs; whether its debt terms come up. Matthews: the sum Tesla pays.",
+   "Software: Adobe alone today, or the group again by the close; why Microsoft fell more than Amazon on Tuesday's ruling.",
+   "Memory: Micron's results reported as due Dec 17.",
+   "Still open with nothing new: Annexon and Cogent; Freedom Holding; International Paper; O-I Glass; Jack Henry; BKV; Dillard's special dividend around December 11."
+  ],
+  "unexplained": [
+   {
+    "t": "CERS",
+    "tried": "-12.9%, outside its 9-in-10 range, on one print at 11:00Z: no filing since the close and no story in its feed. This week such lone prints have mostly vanished by the next reading (MGE Energy last night, Norfolk Southern this morning)."
+   },
+   {
+    "t": "NSC",
+    "tried": "+5.5% at the reading and +0.7% in my own reading of its latest trade, with no filing and no story: a stray print."
+   },
+   {
+    "t": "HP",
+    "tried": "-7.0% on a print at 12:53Z: its only filing is a notice of its regular dividend (f:HP:1); its partners are flat (p:HP~NBR)."
+   },
+   {
+    "t": "MSCI",
+    "tried": "-4.4% on a print at 12:13Z: no filing, no story; its partners are flat (p:MSCI~SPGI)."
+   },
+   {
+    "t": "VIR",
+    "tried": "-7.3% on a print at 11:34Z: no filing, no story."
+   },
+   {
+    "t": "ABUS",
+    "tried": "+5.2%: no filing, no story."
+   },
+   {
+    "t": "CRSR",
+    "tried": "-5.3%, of which the market carried about a fifth (x:CRSR): no filing, no story naming it."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-10T13:43:37Z",
+ "sourced": {
+  "A third cash bid this week, but this one is unsigned: Bausch goes public with $7.00 a share for Vanda, ten days after first proposing it": "press only",
+  "ADBE": "press only",
+  "CIEN": "the company's own filing or release",
+  "COTY": "press only",
+  "DAKT": "the company's own filing or release",
+  "FEIM": "the company's own filing or release",
+  "FWDI": "the company's own filing or release",
+  "MATW": "the company's own filing or release",
+  "MEI": "the company's own filing or release",
+  "Shares waiting to be sold: Uranium Royalty and ChronoScale each have a large block of holders' shares registered for resale": "the company's own filing or release",
+  "The Fed's rise reaches the AI build-out through its borrowing: a $45 billion data-centre project is paused for want of financing": "an independent record",
+  "The household cuts the extras, part four: Birkenstock warns, Oxford's cut holds, and an analyst turns on Target for the same categories": "the company's own filing or release"
+ }
+}
