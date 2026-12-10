@@ -1,0 +1,831 @@
+{
+ "check": "2026-12-10T1737Z",
+ "asof": "2026-12-09",
+ "built_at": "2026-12-10T17:42:11Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 60,
+ "focus": [
+  {
+   "t": "VNDA",
+   "company": "Vanda Pharmaceuticals Inc.",
+   "move": 0.32669788333794564,
+   "z": 7.290911642356334,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6905957658749515,
+   "parts": {
+    "surprise": 0.833,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "in the last note's theme 'A third cash bid this week, but this one is unsigned: Bausch goes public with $7.00 a share for Vanda, ten days after first proposing it'",
+    "cash covers about 0.9 quarters of losses"
+   ],
+   "attention": 0.1864239256856026,
+   "bars": 45,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/vanda-pharmaceuticals-rejects-bausch-s-buyout-deal-ahead-of-fda-decision-on-skin-disease-drug/cN5N7kMR9xC?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T16:55:20Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA2.46% SPY2.12% QQQ2.18% Trending VKTX4.12% AVGO2.95% VNDA33.26% TLT0.62% CAT6.34% UVXY16.54% SPY2.12% RH6.20% IBM2.88% ADBE3.52% HomeNewsMarketsEquityVanda Pharmaceuticals Rejects Bausch\u2019s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug Advertisement|Remove ads.",
+      "Bausch Health\u2019s all-cash proposal of $7.00 per share implied a premium of approximately 64% from VNDA\u2019s closing price on Wednesday.",
+      "Vanda Pharmaceuticals Inc. (VNDA) on Thursday said it has unanimously rejected a cash offer from Bausch Health Companies Inc. (BHC) to acquire the company for $7 per share.",
+      "Timing Puts Focus On Upcoming FDA Review The buyout proposal and its subsequent rejection come just days before the FDA is scheduled to decide on Vanda\u2019s experimental treatment, Quimilza, for generalized pustular psoriasis, a rare inflammatory skin disease.",
+      "If approved by the December 12 deadline that the FDA has set, Quimilza would become Vanda\u2019s third new drug to secure FDA approval within 12 months.",
+      "Bausch\u2019s Bid Bausch Health\u2019s all-cash proposal of $7 per share implied a premium of approximately 64% from VNDA stock\u2019s closing price on Wednesday."
+     ],
+     "text": "AI Agent Trending News Earnings DIA2.46% SPY2.12% QQQ2.18% Trending VKTX4.12% AVGO2.95% VNDA33.26% TLT0.62% CAT6.34% UVXY16.54% SPY2.12% RH6.20% IBM2.88% ADBE3.52% HomeNewsMarketsEquityVanda Pharmaceuticals Rejects Bausch\u2019s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug Advertisement|Remove ads. Vanda Pharmaceuticals Rejects Bausch\u2019s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug The Washington-based biopharmaceutical firm said its board, after consulting independent financial and legal advisers, determined the proposal substantially undervalues Vanda. In this photo illustration, the Vanda Pharmaceuticals logo is seen displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Anan Ashraf\u00b7Stocktwits Published Dec 10, 2026 | 11:55 AM EST Share \u00b7 Add us on The buyout proposal and its subsequent rejection come just days before the FDA is scheduled to decide on Vanda\u2019s experimental treatment, Quimilza, for generalized pustular psoriasis. Bausch Health\u2019s all-cash proposal of $7.00 per share implied a premium of approximately 64% from VNDA\u2019s closing price on Wednesday. Oppenheimer analyst Les Sulewski had noted that Vanda rejected higher offers in 2024. Advertisement|Remove ads. Vanda Pharmaceuticals Inc. (VNDA) on Thursday said it has unanimously rejected a cash offer from Bausch Health Companies Inc. (BHC) to acquire the company for $7 per share. The Washington-based biopharmaceutical firm said its board, after consulting independent financial and legal advisers, determined the proposal substantially undervalues Vanda and is not in the best interests of the company or its stockholders. Read Next CAT Stock In Focus: Wells Fargo Flags Monarch Project Financing Risks, Barclays Sees Potential Backlog Impact Heera Hari Vanda received the proposal on November 30 and Bausch Health made the offer public earlier today, sending VNDA stock higher by as much as 39%, though it remained below the offer price. At the time of writing, the stock was still trading 30% higher. Advertisement|Remove ads. Timing Puts Focus On Upcoming FDA Review The buyout proposal and its subsequent rejection come just days before the FDA is scheduled to decide on Vanda\u2019s experimental treatment, Quimilza, for generalized pustular psoriasis, a rare inflammatory skin disease. If approved by the December 12 deadline that the FDA has set, Quimilza would become Vanda\u2019s third new drug to secure FDA approval within 12 months. Vanda\u2019s overall commercial portfolio consists of five FDA-approved products. They include Fanapt for schizophrenia and bipolar I disorder, BYSANTI for the same indications, HETLIOZ for Non-24-Hour Sleep-Wake Disorder and nighttime sleep disturbances in Smith-Magenis syndrome, PONVORY for relapsing forms of multiple sclerosis, and NEREUS for the prevention of motion-induced vomiting. Bausch\u2019s Bid Bausch Health\u2019s all-cash proposal of $7 per share implied a premium of approximately 64% from VNDA stock\u2019s closing price on Wednesday. The Quebec-based company stated the offer, of which Vanda\u2019s schizophrenia drug Bysanti is central, would be fully funded from cash on hand, with no financing condition. Advertisement|Remove ads. FDA approved Bysanti for schizophrenia and the acute treatment of manic or mixed episodes associated with bipolar I disorder in adults in February. The drug is yet to be launched commercially; Vanda has previously said it would be launched by year-end. \u201cEach day the Bysanti launch continues to be delayed or not successfully launched, the value of Bysanti's commercial opportunity is diminished. If we are not able to engage with Vanda quickly, the product will be too far into its launch for us to continue to see the value that we do today, and we will turn our focus to other acquisition opportunities,\u201d Bausch CEO Thomas J. Appio said about the proposal. However, Oppenheimer analyst Les Sulewski had noted that Vanda rejected higher offers in 2024. The firm, which saw ju"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-rejects-unsolicited-acquisition-155100284.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T15:51:00Z",
+     "key": [
+      "Vanda received the Proposal on November 30, 2026, and, consistent with its fiduciary duties, and in consultation with its independent financial and legal advisors, the Board carefully and thoroughly evaluated the Proposal and concluded that it substantially undervalues the Company and is not in the best interests of Vanda and its stockholders.",
+      "Vanda Logo In response to the acquisition proposal, the Vanda Board has adopted a limited duration stockholder rights plan (the \"Rights Plan\") to protect stockholder interests.",
+      "The Rights Plan will generally be triggered if any person or group acquires beneficial ownership of 10% or more of Vanda's outstanding common stock, or 20% or more in the case of a passive institutional investor.",
+      "About Vanda Pharmaceuticals Inc.",
+      "Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients.",
+      "For more on Vanda Pharmaceuticals Inc., please visit www.vandapharma.com and follow us on X @vandapharma."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,106.00 -152.07 -2.10% Dow 30 49,488.59 -1,246.58 -2.46% Nasdaq 23,563.47 -499.92 -2.08% Russell 2000 2,678.64 -56.22 -2.06% 10-Yr Bond 4.9150 -0.0220 -0.45% VIX 24.35 +3.62 +17.43% Gold 3,747.40 -54.40 -1.43% Bitcoin USD 47,489.20 -3,309.22 -6.51% Crude Oil Jan 27 82.35 +0.34 +0.41% US Private Equity 10,637.80 +0.98 +0.01% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health PR Newswire Thu, December 10, 2026 at 7:51 AM PST 4 min read VNDA +33.46% BHC -2.13% Board Determines Proposal Substantially Undervalues Vanda Board Approves Adoption of Limited Duration Stockholder Rights Plan WASHINGTON, Dec. 10, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (\"Vanda\" or the \"Company\") (NASDAQ: VNDA) today announced that its Board of Directors (the \"Board\") has unanimously rejected an unsolicited, non-binding proposal from Bausch Health Companies Inc. (\"Bausch Health\") (NYSE: BHC) to acquire all of the outstanding shares of common stock of Vanda for $7.00 per share (the \"Proposal\"). Vanda received the Proposal on November 30, 2026, and, consistent with its fiduciary duties, and in consultation with its independent financial and legal advisors, the Board carefully and thoroughly evaluated the Proposal and concluded that it substantially undervalues the Company and is not in the best interests of Vanda and its stockholders. Vanda Logo In response to the acquisition proposal, the Vanda Board has adopted a limited duration stockholder rights plan (the \"Rights Plan\") to protect stockholder interests. The Rights Plan is effective immediately. The Rights Plan is intended to enable stockholders to realize the full value of their investment in Vanda and will reduce the likelihood that any entity, person or group gains control of the Company through open-market accumulation without paying all stockholders an appropriate control premium or providing the Board sufficient opportunity to make informed judgments and take actions that are in the best interests of all stockholders. The Rights Plan will generally be triggered if any person or group acquires beneficial ownership of 10% or more of Vanda's outstanding common stock, or 20% or more in the case of a passive institutional investor. The Rights Plan applies equally to all current and future stockholders and is not intended to deter offers or preclude the Board from considering offers that are fair and otherwise in the best interest of the Company's stockholders. There is no action for stockholders to take at this time. The Company does not intend to comment further on this matter unless it determines that additional disclosure is appropriate or required. About Vanda Pharmaceuticals Inc. Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients. For more on Vanda Pharmaceuticals Inc., please visit www.vandapharma.com and follow us on X @vandapharma. Cautionary Note Regarding Forward-Looking Statements Various statements in this press release are \"forward-looking statements\" under the securities laws. These forward-looking statements include, without limitation, statements with respect to the anticipated benefits and expected consequences of the Rights Plan that the Board has adopted. The words \"anticipate,\" \"assume,\" \"believe,\" \"budget,\" \"continue,\" \"could,\" \"estimate,\" \"expect,\" \"intend,\" \"may,\" \"plan,\" \"potential,\" \"predict,\" \"project,\" \"should,\" \"will,\" \"future\" and the negative of these or similar terms and phrases are intended to identify forward-looking statements in this pre"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "... So I won't quote a size range for any decision. I'll only show each stock's normal two-day move, as a floor. **What it says about the coming decisions (next 45 days)** - **Vanda (VNDA), Dec 12** is the only one in the thin group. It trades about $4.2M a day and its normal two-day move is 6.5%. Its group's record is the one above: most fell, but about 1 in 4 rose. - Exelixis, Corcept, Praxis, Viatris, Cogent, ImmunityBio, Mineralys and ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "... | BBP-418, LGMD2I | NDA | | $66.60 | | | Nov 30 | COGT | bezuclastinib + sunitinib, GIST | NDA \u2014 MarketBeat gives a conflicting date for another indication | | $31.50 | | | Dec | VNDA (12), CORT (17), CAMX (18), MLYS (22), PRAX relutrigine (27) | | | | | | **One more correction:** last turn I listed AGIO and CYTK as if they were headline binaries. Both are **supplemental** applications \u2014 label expansions for drugs already on the market..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 7.290911642356334,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.49,
+      0.01657
+     ],
+     [
+      "RCUS",
+      0.47,
+      -0.01555
+     ],
+     [
+      "XNCR",
+      0.45,
+      -0.02367
+     ],
+     [
+      "DNTH",
+      0.45,
+      -0.05189
+     ],
+     [
+      "STOK",
+      0.44,
+      0.00189
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MATW",
+   "company": "MATTHEWS INTERNATIONAL CORP",
+   "move": 0.19502066700601328,
+   "z": 9.991748193615447,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6343321293959069,
+   "parts": {
+    "surprise": 0.82,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.793,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "18 stocks moved closely with it over the year"
+   ],
+   "attention": 0.1166478553982757,
+   "bars": 38,
+   "filings": [
+    {
+     "what": "8-K 1.01",
+     "at": "2026-12-10T13:00:07Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/63296/000006329626000158 Parent Directory Name Size Last Modified 0000063296-26-000158-index-headers.html 2026-12-10 08:00:07 0000063296-26-000158-index.html 2026-12-10 08:00:07 0000063296-26-000158.txt 2026-12-10 08:00:07 0000063296-26-000158-xbrl.zip 9691 2026-12-10 08:00:07 FilingSummary.xml 1628 2026-12-10 08:00:07 matw-20261209.htm 26889 2026-12-10 08:00:07 matw-20261209.xsd 1774 2026-12-10 08:00:07 matw-20261209_htm.xml 2724 2026-12-10 08:00:07 matw-20261209_lab.xml 21880 2026-12-10 08:00:07 matw-20261209_pre.xml 12506 2026-12-10 08:00:07 MetaLinks.json 16850 2026-12-10 08:00:07 R1.htm 38083 2026-12-10 08:00:07 report.css 2766 2026-12-10 08:00:07 Show.js 1084 2026-12-10 08:00:07 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "shares registered for resale\" (UROY, CHRN). Singles MEI, DAKT, FEIM, CIEN, ADBE, MATW, COTY, FWDI. Unexplained CERS, NSC, HP, MSCI, VIR, ABUS, CRSR. **No calls** (a Vanda call was weighed, about 4 in 10 vs the scan's 1 in 3, and not made). Its threads (the MEMORY for the midday case file): the inflation report as expected (3.7%; core 2.9% ..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "- *Others:* Matthews 8-K (settlement with Tesla over dry battery electrode litigation: paid in full for delivered equipment, keeps its rights, grants Tesla a licence; no sum; n:MATW market value $529.3m, LT debt $588.4m); Forward Industries 8-K (borrowed $10.0m + $99.8m from Galaxy against 2.25m SOL, no interest, matures Nov 26, 2027, price floor/ceiling); H&P 8-K is only its regular $0.25 dividend; Microsoft's 8-K of Dec 9 is only a..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 9.991748193615447,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "EQBK",
+      0.5,
+      0.01056
+     ],
+     [
+      "FMNB",
+      0.49,
+      -0.00865
+     ],
+     [
+      "HFWA",
+      0.49,
+      -0.00434
+     ],
+     [
+      "PRK",
+      0.48,
+      -0.01434
+     ],
+     [
+      "AROW",
+      0.48,
+      -0.00532
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MEI",
+   "company": "METHODE ELECTRONICS INC",
+   "move": -0.5511307711680964,
+   "z": -7.987658377054015,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6280660701168174,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.878,
+    "news": 1.0,
+    "reach": 0.524,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ],
+   "attention": 0.11071313123761449,
+   "bars": 62,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T21:31:50Z",
+     "title": "Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-ex99_1.htm",
+     "key": [
+      "I am confident in our strategy and our team\u2019s ability to deliver sustainable, profitable growth and long-term value for our shareholders.\" Consolidated Fiscal Second Quarter 2027 Financial Results Methode's net sales were $267.0 million, compared to $246.9 million in the same quarter of fiscal 2026.",
+      "Net loss was $21.1 million or $0.59 per diluted share, compared to $9.9 million or $0.28 per diluted share in the same quarter of fiscal 2026.",
+      "Adjusted net loss, a non-GAAP financial measure, was $11.9 million or $0.33 per diluted share, compared to $6.7 million or $0.19 per diluted share in the same quarter of fiscal 2026.",
+      "EBITDA (Earnings Before Interest, Taxes, Depreciation and Amortization of Intangibles), a non-GAAP financial measure, was $3.9 million or 1.5% of net sales, compared to $16.5 million or 6.7% of net sales in the same quarter of fiscal 2026.",
+      "Adjusted EBITDA, a non-GAAP financial measure, was $7.8 million, or 2.9% of net sales, compared to $17.6 million, or 7.1% of net sales, in the same quarter of fiscal 2026.",
+      "Net sales increased $34.9 million or 27.5%, driven by higher sales volumes for data center and on-highway and off-highway lighting products. \u2022 Income from operations was $28.0 million, or 17.3% of Industrial segment"
+     ],
+     "text": "EX-99.1 2 mei-ex99_1.htm EX-99.1 Exhibit 99.1 Methode Electronics, Inc. Reports Fiscal 2027 Second Quarter Financial Results Industrial momentum led by data center growth; margin pressured by industry wide inflation Consolidated Fiscal Second Quarter 2027 Highlights \u2022 Net sales of $267.0 million, up 8.1% year-over-year \u2022 Net loss of $21.1 million, compared to $9.9 million in prior-year period \u2022 Adjusted EBITDA of $7.8 million compared to $17.6 million in prior-year period \u2022 Lowering certain aspects of fiscal 2027 guidance Southfield, MI \u2013 December 9, 2026 \u2013 Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, user interface, lighting, and sensor applications, today announced financial results for the second quarter of fiscal 2027 ended October 31, 2026. President and Chief Executive Officer Jon DeGaynor said, \"In the second quarter, we delivered net sales growth of 8% led by data center power distribution and on-highway and off-highway lighting products. Profitability fell short of our internal expectations, primarily driven by industry-wide material and freight inflation as well as Methode specific challenges, such as premium freight which was primarily in Egypt, that weakened results. We are acting on each issue within our control. We are having active discussions with customers to secure recoveries for higher material and freight costs, have added dedicated EMEA leadership, are implementing planning and systems changes at the facility level, and have executed restructuring actions that will result in $4 million of annualized run-rate savings. Reflecting our first-half results and expected elevated levels of inflation, we are lowering our fiscal 2027 Adjusted EBITDA guidance. Mr. DeGaynor continued, \"Methode\u2019s transformation is a multi-year effort, and progress will not be linear, but the structural changes we are making are strengthening the Company\u2019s foundation. Momentum remains strong in our Industrial business, particularly in data centers and lighting solutions, and it positions us well for the opportunities ahead. Once complete, this transformation will leave us a more focused company, built on our core power and lighting capabilities that is better positioned to capitalize on megatrends. I am confident in our strategy and our team\u2019s ability to deliver sustainable, profitable growth and long-term value for our shareholders.\" Consolidated Fiscal Second Quarter 2027 Financial Results Methode's net sales were $267.0 million, compared to $246.9 million in the same quarter of fiscal 2026. The increase was primarily driven by higher Industrial segment volumes and mix, partially offset by lower Interface segment sales reflecting the impacts from the dataMate business divestiture and consumer appliance program roll-offs, and lower Automotive segment volume. Gross profit was $38.3 million, compared to $47.7 million in the prior-year quarter. Higher Industrial sales volumes and mix were more than offset by higher material and freight costs. Selling and administrative expenses were $44.2 million, compared to $39.0 million in the prior-year quarter, primarily reflecting investments in talent and capabilities as well as higher professional fees. Loss from operations was $11.5 million, compared to income from operations of $2.9 million in the same quarter of fiscal 2026. Adjusted loss from operations, a non-GAAP financial measure, was $7.5 million, compared to adjusted income from operations of $4.0 million in the same quarter of fiscal 2026. Income tax expense was $5.5 million, compared to $5.7 million in the same quarter of fiscal 2026. Net loss was $21.1 million or $0.59 per diluted share, compared to $9.9 million or $0.28 per diluted share in the same quarter of fiscal 2026. Adjusted net loss, a non-GAAP financial measure, was $11.9 million or $0.33 per diluted share, compared to $6.7 million or $0.19 per diluted share in the same quarter of fiscal 2026. EBITDA (Earnings Before Interest, Taxes, Depreciation and Amortization of Intangibles), a non-GAAP financial measure, was $3.9 million or 1.5% of net sales, compared to $16.5 million or 6.7% of net sales in the same quarter of fiscal 2026. Adjusted EBITDA, a non-GAAP financial measure, was $7.8 million, or 2.9% of net sales, compared to $17.6 million, or 7.1% of net sales, in the same quarter of fiscal 2026. Net cash provided in operating activities was $5.3 million, compared to net cash used in operating activities of $7.4 million in the same quarter of fiscal 2026. The increase in cash from operations was primarily due to improved accounts receivables and accounts payables, partially offset by increased inventory and lower earnings. Free cash flow, a non-GAAP financial measure defined as net cash provided by operating activities less purchases of property, plant, and equipment, was an outflow of $3.2 million, compared to $11.6 million in the same quarter of fiscal 2026. Segment Fiscal Second Quarter 2027 Financial Results Comparing the Automotive segment\u2019s quarter to the same quarter of fiscal 2026: \u2022 Net sales were $104.7 million, down from $110.5 million. Net sales decreased $5.8 million or 5.2% largely due to lower volumes. Foreign exchange decreased net sales by $0.8 million. \u2022 Loss from operations was $18.7 million, or (17.9)% of Automotive segment net sales, compared to a loss of $10.9 million, or (9.9)% in the prior-year. The increase in loss from operations was primarily due to lower volumes, higher material and freight inflation, and operational performance primarily in Egypt, partially offset by customer recoveries. Comparing the Industrial segment\u2019s quarter to the same quarter of fiscal 2026: \u2022 Net sales were $161.8 million, up from $126.9 million. Net sales increased $34.9 million or 27.5%, driven by higher sales volumes for data center and on-highway and off-highway lighting products. \u2022 Income from operations was $28.0 million, or 17.3% of Industrial segment "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-what-methode-electronics-mei-said-on-its-q2-earnings-call-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-inc-mei-q2-142028952.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T14:20:28Z",
+     "key": [
+      "GuruFocus News Thu, December 10, 2026 at 6:20 AM PST 7 min read MEI -55.63% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Net sales rose 8% year over year to $267 million, driven by 28% growth in the industrial segment on data center and lighting demand.",
+      "Power Solutions sales have grown at a compound annual growth rate of about 30% from $116 million in fiscal 2022 to about $400 million expected in fiscal 2027.",
+      "The lighting business has grown from about $206 million in fiscal 2025 to about $260 million expected in fiscal 2027, with cross-selling opportunities under One Methode.",
+      "Negative Points Adjusted EBITDA fell to $7.8 million from $17.6 million last year, missing expectations due to material and freight inflation and execution challenges.",
+      "Adjusted EBITDA guidance was lowered to $67 million-$72 million from $72 million-$82 million due to persistent inflation and premium freight costs."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 7,100.68 -157.39 -2.17% Dow 30 49,465.16 -1,270.01 -2.50% Nasdaq 23,545.61 -517.77 -2.15% Russell 2000 2,678.93 -55.92 -2.04% 10-Yr Bond 4.9170 -0.0200 -0.41% VIX 24.28 +3.55 +17.10% Gold 3,739.40 -62.40 -1.64% Bitcoin USD 47,482.20 -3,316.22 -6.53% Crude Oil Jan 27 82.29 +0.28 +0.34% US Private Equity 10,637.80 +0.98 +0.01% ADVERTISEMENT Methode Electronics Inc (MEI) (Q2 2027) Earnings Call Highlights: Data Center and Power Growth ... GuruFocus News Thu, December 10, 2026 at 6:20 AM PST 7 min read MEI -55.63% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 10, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Net sales rose 8% year over year to $267 million, driven by 28% growth in the industrial segment on data center and lighting demand. Data center sales remain a key growth driver, with fiscal 2027 sales expected at about $130 million and potential to surpass that as Mexico production comes online. Power Solutions sales have grown at a compound annual growth rate of about 30% from $116 million in fiscal 2022 to about $400 million expected in fiscal 2027. The company is expanding USMCA-compliant manufacturing in Mexico, with customer approvals expected in the coming weeks, positioning it to win new business. Headcount reductions primarily in corporate overhead are expected to deliver about $4 million of annualized run-rate savings. The lighting business has grown from about $206 million in fiscal 2025 to about $260 million expected in fiscal 2027, with cross-selling opportunities under One Methode. Negative Points Adjusted EBITDA fell to $7.8 million from $17.6 million last year, missing expectations due to material and freight inflation and execution challenges. Material and freight inflation reduced second quarter results by about $9 million, with most increases not indexed and requiring lengthy customer negotiations for recovery. Premium freight costs of $4 million, primarily in Egypt due to material shortages, hurt profitability and highlighted execution issues. A large customer notified the company of its intent to terminate supply for certain automotive user interface parts effective December 31, 2026, with no potential impact reflected in guidance. Adjusted EBITDA guidance was lowered to $67 million-$72 million from $72 million-$82 million due to persistent inflation and premium freight costs. Free cash flow expectations were reduced to only slightly positive, and the company amended its credit agreement to relax financial covenants through October 2028. Q & A Highlights Warning! GuruFocus has detected 4 Warning Signs with MEI. Is MEI fairly valued? Test your thesis with our free DCF calculator. Q: What drove the material and freight inflation this quarter, and why is it taking longer to recover these costs from customers?A: CEO Jon DeGaynor explained that the inflation was driven by timing issues related to spot buys and pre-buys, volatility in the PCB market, and constraints in the electronic components space caused by data center growth. He noted that recovery negotiations have been particularly challenging with a couple of customers, which has extended the timeline for passing through these non-indexed cost increases. Q: Can you provide an update on the data center business, including demand trends, your position in the value chain, and the 800-volt architecture opportunity?A: CEO Jon DeGaynor stated there is no softness in demand from hyperscaler customers, and the company is actually seeing acceleration. Methode has passed a customer audit in Mexico "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...4Z); \"Oxford Industries shares reverse early slide after sharp guidance cut\" (proactiveinvestors 16:25Z); \"Coty downgraded to Sell at Goldman\" (15:55Z); \"What Methode Electronics (MEI) Said on Its Q2 Earnings Call\" (marketbeat, bot check likely) and \"Methode Electronics Inc (MEI) (Q2 2027) Earnings Call Highlights\" (Yahoo 14:20Z). Still to establish: why Methode halved (call content: the departing customer? debt/covenants?), why the mar..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": ".../yr \u2248 3\u00d7 the adjusted EPS midpoint); GAAP EPS $1.89\u2013$2.09 includes $2.09 of tariff refunds; net sales guide $1.420\u2013$1.440bn; Oxford filed its 10-Q at 14:01Z Dec 10. - *Methode:* n:MEI market value $364.5m, long-term debt $309.5m, cash $112.8m; none of its three 8-Ks since mid-September (Items 5.02/5.07) mention the customer's notice; usual report move 23.9%...."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "- `desk build`: done; check id **2026-12-10T0418Z**, scan date 2026-12-09; case file has 5 movers (MEI, OXM, DAKT, FEIM, MGEE), no clusters, stories s1\u2013s15 (s1\u2013s3 MEI; s4\u2013s7 OXM; s8\u2013s11 DAKT; s12\u2013s15 FEIM). Key case-file lines: e:MEI usual report move 23.9% (47% below its high; n:MEI market value $364.5m, long-term debt $309.5m, net loss $48.0m over four qu..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -7.987658377054015,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "LFUS",
+      0.5,
+      -0.02933
+     ],
+     [
+      "AVT",
+      0.48,
+      -0.01635
+     ],
+     [
+      "MTRN",
+      0.47,
+      -0.05359
+     ],
+     [
+      "CTS",
+      0.47,
+      -0.02567
+     ],
+     [
+      "KN",
+      0.46,
+      -0.0243
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DAKT",
+   "company": "DAKTRONICS INC /SD/",
+   "move": -0.1702508755482225,
+   "z": -6.485935538450222,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5791523560038657,
+   "parts": {
+    "surprise": 0.719,
+    "unexplained": 0.873,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.748
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 3.1% against 0.3% usually"
+   ],
+   "attention": 0.0736502964808228,
+   "bars": 34,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T21:05:50Z",
+     "title": "Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
+     "key": [
+      "EX-99.1 2 dakt-20261031x8kexx991.htm EX-99.1 Exhibit 99.1 Daktronics, Inc.",
+      "Despite a 5% timing-related decline in net sales compared to the second quarter of fiscal 2026 and a year-over-year increase of approximately $4 million in component costs, adjusted operating income(1) was $10.3 million.",
+      "While market-driven component cost inflation remains a headwind, we are actively working to mitigate that pressure through targeted pricing actions, supply chain measures, and additional cost containment.\u201d \u201cMore fundamentally, we are moving decisively to build a less complicated, more focused Daktronics.",
+      "All five business units delivered year-over-year order growth, including 13.2% year-over-year increase in Live Events and a record quarter of $47.4 million in International.",
+      "Product backlog(2) of $345.9 million was up 8% year-over-year.",
+      "Net sales for the second quarter of fiscal 2027 were $217.2 million, compared to $229.3 million in the second quarter of fiscal 2026, a decrease of 5.2%."
+     ],
+     "text": "EX-99.1 2 dakt-20261031x8kexx991.htm EX-99.1 Exhibit 99.1 Daktronics, Inc. Announces Fiscal 2027 Second Quarter Results Sales of $217 million, Operating loss of $2 million, Adjusted operating income(1) of $10 million, Loss per share of $0.01, Adjusted earnings per share(1) of $0.18 Quarterly orders(2) of $253 million, up 27% year-over-year, second highest quarter on record Product backlog(2) of $346 million, up 8% year-over-year, 7th consecutive quarter backlog exceeded $300 million Optimization and rationalization initiatives already in process BROOKINGS, S.D., December 9, 2026 \u2013 Daktronics, Inc. (NASDAQ: DAKT) (\u201cDaktronics,\u201d the \u201cCompany,\u201d \u201cwe,\u201d or \u201cus\u201d), the leading U.S.-based designer and manufacturer of best-in-class dynamic video communication displays and control systems for customers worldwide, today reported results for its fiscal 2027 second quarter ended October 31, 2026. \u201cIn Q2, we generated substantial order growth and grew our backlog,\u201d said Ramesh Jayaraman, Daktronics\u2019 President and Chief Executive Officer. \u201cBut timing of backlog conversion, order bookings coming in at the end of the quarter, and higher component costs weighed on our results. We view this as a mixed quarter, and are responding with targeted near-term actions while advancing structural improvements to our operating model, which we expect to have durable benefits to our cost structure.\u201d \u201cOrders(2) grew 27%, the second highest quarterly orders recorded by the Company, with strong late-quarter orders expected to support revenue conversion in the coming quarters,\u201d continued Jayaraman. \u201cWe ended the quarter with a solid $346 million product backlog(2), a strong pipeline of opportunities, and continued growth in several of our key markets. All of our segments showed order growth with International setting a record, and Live Events having the second largest quarter in the business unit's history. Despite a 5% timing-related decline in net sales compared to the second quarter of fiscal 2026 and a year-over-year increase of approximately $4 million in component costs, adjusted operating income(1) was $10.3 million. While market-driven component cost inflation remains a headwind, we are actively working to mitigate that pressure through targeted pricing actions, supply chain measures, and additional cost containment.\u201d \u201cMore fundamentally, we are moving decisively to build a less complicated, more focused Daktronics. We are building teams and putting in place the behaviors and activities to make operational efficiency an ongoing hallmark of the Company. We have already begun streamlining our manufacturing network, sharpening our portfolio of solutions to continue to enhance our competitive position, and reducing complexity across the business. These actions are already underway and are designed to improve our cost structure and enhance our operating leverage to drive growth, stronger margins, free cash flow, and stockholder returns,\u201d said Jayaraman. (1) Adjusted Operating Income, Adjusted Operating Margin, Adjusted Net Income, Adjusted EPS, and Free Cash Flow are measures not defined by accounting principles generally accepted in the United States of America (\u201cGAAP\u201d). We use these non-GAAP measures to provide additional information regarding our operating performance and cash generation. The adjusted measures exclude certain items that are non-recurring or not core to our operating business, while Free Cash Flow reflects cash provided by operating activities less purchases of property and equipment. We believe these non-GAAP financial measures provide investors with additional information to analyze our performance and cash generation. For more information, see the supplemental calculations contained later in this release. (2) Orders and backlog metrics are operating measures not defined by GAAP, and our methodology for determining orders and backlog may vary from the methodology used by other companies in determining their orders and backlog amounts. For more information related to backlog, see Part I, Item 1. \u201cBusiness\u201d of our Annual Report on Form 10-K for the fiscal year ended May 2, 2026. Fiscal 2027 Q2 Financial Results: \u201cNet sales in the quarter declined due to a higher than usual concentration in late quarter orders, which along with higher input costs, negatively affected our margins,\u201d said Howard Atkins, Acting Chief Financial Officer. \u201cWe are working to mitigate the impact of higher component costs, and we had already begun an effort in earnest to lower our fixed cost base and improve operating efficiency. The sole focus of these initiatives is to build a resilient market leader.\u201d Three Months Ended (in millions, except per share data) October 31, 2026 November 1, 2025 Dollar Change Percent Change Net sales $ 217.2 $ 229.3 $ (12.1) (5.3) % Operating (loss) income (2.1) 21.6 (23.7) (109.7) Adjusted operating income(1) 10.3 21.6 (11.3) (52.3) Diluted EPS (0.01) 0.35 (0.36) (102.9) Adjusted diluted EPS(1) 0.18 0.35 (0.17) (48.6) Operating cash flow 12.1 16.5 (4.4) (26.7) New product and service orders(2) 252.9 199.1 53.8 27.0 Product backlog(2) 345.9 320.6 25.3 7.9 Orders(2) for the second quarter of fiscal 2027 were $252.9 million, up 27.0% compared to $199.1 million in the second quarter of fiscal 2026. All five business units delivered year-over-year order growth, including 13.2% year-over-year increase in Live Events and a record quarter of $47.4 million in International. Product backlog(2) of $345.9 million was up 8% year-over-year. Net sales for the second quarter of fiscal 2027 were $217.2 million, compared to $229.3 million in the second quarter of fiscal 2026, a decrease of 5.2%. Sales growth in High School Park and Recreation and Transportation was offset by lower sales in Live Events, International, and Commercial. The higher than usual concentration of orders booked late in the quarter resulted in a lower conversion of bookings to revenue by quarter end. Gross profit decreased to $54.2 million, or"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/daktronics-dakt-q2-2027-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T15:10:25Z",
+     "key": [
+      "DATE Wednesday, Dec. 9, 2026 CALL PARTICIPANTS Investor Relations Officer - Mike Knapp President and Chief Executive Officer - Ramesh Jayaraman Acting Chief Financial Officer - Howard Ian Atkins TAKEAWAYS Total Orders -- $252.9 million, growing 27.0% year over year and representing the second-highest quarterly bookings in company history.",
+      "Adjusted EPS -- $0.18, declining from $0.35 in the prior-year period due to lower revenue realization and higher manufacturing input costs.",
+      "Product Backlog -- $345.9 million, increasing 8% year over year and marking the seventh consecutive quarter exceeding the $300 million threshold.",
+      "Net Sales -- $217.2 million, decreasing 5.3% year over year as a result of delayed order bookings in the first quarter and late-period timing in the second quarter.",
+      "International Orders -- $47.4 million, surging 165.0% year over year driven by a major stadium project in North Africa and record demand in the business unit.",
+      "Gross Margin -- 24.9%, contracting from 27.0% in the year-ago quarter due to higher material costs and unfavorable revenue timing for standard orders."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,109.06 -2.1% -149.01 DJI 49,526.00 -2.4% -1,209.17 NASDAQ 23,578.78 -2.0% -484.61 Bitcoin $47,655.00 -6.2% -$3,135.63 ANT $120.90 +2.0% +$2.43 SPCX $139.13 +0.8% +$1.15 AAPL $344.19 -2.3% -$8.08 AMZN $251.95 -2.2% -$5.60 GOOG $269.88 -3.1% -$8.72 META $648.01 -0.5% -$3.16 MSFT $447.80 -2.2% -$10.09 NVDA $126.99 -4.4% -$5.84 TSLA $350.77 +0.5% +$1.75 Free ArticleExplore Premium Services Earnings Call Transcript Daktronics (DAKT) Q2 2027 Earnings Call Transcript Record orders climbed while margins tightened under component costs. By Motley Fool Transcribing \u2013 Dec 10, 2026 at 10:10AM EST Image source: The Motley Fool. DATE Wednesday, Dec. 9, 2026 CALL PARTICIPANTS Investor Relations Officer - Mike Knapp President and Chief Executive Officer - Ramesh Jayaraman Acting Chief Financial Officer - Howard Ian Atkins TAKEAWAYS Total Orders -- $252.9 million, growing 27.0% year over year and representing the second-highest quarterly bookings in company history. Adjusted EPS -- $0.18, declining from $0.35 in the prior-year period due to lower revenue realization and higher manufacturing input costs. Product Backlog -- $345.9 million, increasing 8% year over year and marking the seventh consecutive quarter exceeding the $300 million threshold. Net Sales -- $217.2 million, decreasing 5.3% year over year as a result of delayed order bookings in the first quarter and late-period timing in the second quarter. International Orders -- $47.4 million, surging 165.0% year over year driven by a major stadium project in North Africa and record demand in the business unit. Component Costs -- $4 million, reflecting net inflationary headwinds across the supply chain that impacted gross profit despite mitigation efforts. Gross Margin -- 24.9%, contracting from 27.0% in the year-ago quarter due to higher material costs and unfavorable revenue timing for standard orders. Tariff Refunds -- $4.6 million, providing a partial offset to gross margin pressure during the second quarter. Restructuring Charges -- $5.3 million, primarily related to the planned exit from the Ireland manufacturing facility and manufacturing network optimization. Ireland Savings -- $7.7 million, representing the expected annualized run rate savings once the facility closure and portfolio pruning are complete. Network Realignment Savings -- $7 million, anticipated annually from optimizing production and capacity across the United States, Mexico, and China. MicroLED Cost Savings -- $800,000, expected per quarter starting in the third quarter following a refinement of the company's hardware development strategy. Live Events Orders -- $101.0 million, increasing 13.2% year over year reflecting demand for sophisticated display systems in professional and collegiate venues. Transportation Orders -- $19.2 million, rising 36.5% year over year bolstered by a multiyear procurement award from the Texas Department of Transportation. Commercial Orders -- $47.3 million, growing 11.8% year over year despite management observing signs of softer demand in the broader macro environment. Cash Balance -- $150.4 million, which management stated provides resiliency and flexibility to execute capital management objectives. Share Repurchases -- $7.4 million, representing 411,000 shares retired during the second quarter at an average price of $18.08 per share. Adjusted Operating Income -- $10.3 million, which excludes $12.4 million in special items including restructuring, management transition, and legal costs. Product Development Expenses -- $11.9 million, increasing from $10.4 million last year due to the absorption of staffing expenses from XDC. Project Cost Overruns -- $1.2 million, including $800,000 for one large complex project and additional expedited shipping fees to meet delivery commitments. CapEx Guidance -- $20 million to "
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-what-daktronics-dakt-said-on-its-q2-earnings-call-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "- `desk build`: done; check id **2026-12-10T0418Z**, scan date 2026-12-09; case file has 5 movers (MEI, OXM, DAKT, FEIM, MGEE), no clusters, stories s1\u2013s15 (s1\u2013s3 MEI; s4\u2013s7 OXM; s8\u2013s11 DAKT; s12\u2013s15 FEIM). Key case-file lines: e:MEI usual report move 23.9% (47% below its high; n:MEI market value $364.5m, long-term debt $309.5m, net loss $48.0m over four quarters); e..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "shares registered for resale\" (UROY, CHRN). Singles MEI, DAKT, FEIM, CIEN, ADBE, MATW, COTY, FWDI. Unexplained CERS, NSC, HP, MSCI, VIR, ABUS, CRSR. **No calls** (a Vanda call was weighed, about 4 in 10 vs the scan's 1 in 3, and not made). Its threads (the MEMORY for the midday case file): the inflation report as ex..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...ght's results (Methode, Daktronics; earlier Brady, Photronics, Petco's shipping) \u2014 tie inferred, pieces first-hand; in proportion MEI \u221228.1% is about 1.2 of its usual report move, DAKT about 1.1; (2) the household cuts extras, part three: Oxford cuts its year (\u221218.8%, about 1.3 usual report moves, although it had already sold off into the report \u2014 which weakens my midday inference that bad news \"in the price\" protects a stock), Vail's p..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.485935538450222,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "CAPL",
+   "company": "CrossAmerica Partners LP",
+   "move": -0.18163678641880943,
+   "z": -12.95978162726072,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5665573328274047,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.983,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-09T21:47Z",
+    "2 stories name it"
+   ],
+   "attention": 0.06631191814969749,
+   "bars": 14,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-09T21:47:23Z",
+     "title": "CrossAmerica Partners LP Announces Expected Reduction of Quarterly Distribution",
+     "url": "https://www.sec.gov/Archives/edgar/data/1538849/000119312526492157/capl-ex99_1.htm",
+     "key": [
+      "The Partnership expects to reduce its quarterly unitholder distribution to $0.40 per unit, from the current $0.5250 per unit (a reduction of approximately 24%), beginning with the distribution, if any, attributable to the fourth quarter of 2026, and to reinvest the retained cash in its existing asset base.",
+      "The Board of Directors of CrossAmerica\u2019s general partner (the \u201cBoard\u201d) has determined that retaining approximately $19 million of annual cash flow beginning in 2027 to invest in the Partnership\u2019s existing portfolio is in the best interests of the Partnership and its unitholders.",
+      "Beginning in 2027, the Partnership expects total annual capital expenditures to ramp up, eventually reaching approximately $50 million, a level the Board will review annually.",
+      "The program is intended to improve the quality of CrossAmerica\u2019s assets and to add income-generating offerings to its locations, primarily its company operated convenience store portfolio.",
+      "Projects are expected to include raze and rebuilds, material convenience store refreshes, and new food and beverage offerings, including additional quick service restaurant concepts and CrossAmerica\u2019s proprietary Kwik Bites program.",
+      "Through the first nine months of 2026, CrossAmerica generated $125.6 million of Adjusted EBITDA and $76.9 million of Distributable Cash Flow, materially ahead of the first nine months of 2025, providing a year-to-date distribution coverage ratio of 1.28x."
+     ],
+     "text": "EX-99.1 2 capl-ex99_1.htm EX-99.1 CAPITAL INVESTMENT PROGRAM Exhibit 99.1 NEWS RELEASE CrossAmerica Partners LP Announces Expected Reduction of Quarterly Distribution to Fund Elevated Growth Capital Investment Program \u2022 Board currently expects to set the quarterly distribution at $0.40 per unit, down from $0.5250 per unit, beginning with the distribution, if any, attributable to the fourth quarter of 2026 \u2022 Approximately $19 million of annual incremental retained cash flow expected to be reinvested in the Partnership\u2019s existing assets \u2022 Total annual capital expenditures targeted at approximately $50 million after a period of ramped spending, compared to approximately $30 million historically \u2022 Capital expenditures and distributions to be funded primarily from operating cash flow Allentown, PA, December 9, 2026 \u2013 CrossAmerica Partners LP (NYSE: CAPL) (\u201cCrossAmerica\u201d or the \u201cPartnership\u201d), a leading wholesale fuels distributor, convenience store operator, and owner and lessor of real estate used in the retail distribution of motor fuels, today announced a strategic shift in how it allocates cash flow to accelerate its growth capital investment program. The Partnership expects to reduce its quarterly unitholder distribution to $0.40 per unit, from the current $0.5250 per unit (a reduction of approximately 24%), beginning with the distribution, if any, attributable to the fourth quarter of 2026, and to reinvest the retained cash in its existing asset base. The Board of Directors of CrossAmerica\u2019s general partner (the \u201cBoard\u201d) has determined that retaining approximately $19 million of annual cash flow beginning in 2027 to invest in the Partnership\u2019s existing portfolio is in the best interests of the Partnership and its unitholders. Based on that determination, the Board currently expects to consider a quarterly distribution of $0.40 per unit attributable to the fourth quarter of 2026 in January 2027 and expects to announce its determination during the last week of January 2027. \u201cWe recognize how much our unitholders value the distribution, and this was not a decision the Board or management took lightly,\u201d said Maura Topper, CEO and President of CrossAmerica. \u201cWith this change, we are choosing to reinvest cash flow in our existing portfolio, particularly our company operated stores, where we see the compelling opportunity to add income-generating offerings, improve the quality of our assets and best position them to stand up to competition, and make our cash flow more durable. We believe that is the best long-term use of this cash for our unitholders, and we intend to be disciplined and transparent as the program develops.\u201d The Partnership expects to direct the retained cash flow to an increased capital expenditure program in its existing assets. Capital expenditures have averaged approximately $30 million annually from 2023 through 2026, excluding external acquisitions. Beginning in 2027, the Partnership expects total annual capital expenditures to ramp up, eventually reaching approximately $50 million, a level the Board will review annually. The Board has also determined that the Partnership should utilize a multi-year framework of funding all capital expenditures and distributions primarily from operating cash flow, subject to annual Board and management discretion, which allows the Partnership to pursue this program without relying on incremental borrowings to fund it. The program is intended to improve the quality of CrossAmerica\u2019s assets and to add income-generating offerings to its locations, primarily its company operated convenience store portfolio. Projects are expected to include raze and rebuilds, material convenience store refreshes, and new food and beverage offerings, including additional quick service restaurant concepts and CrossAmerica\u2019s proprietary Kwik Bites program. The Partnership will evaluate projects based on their expected returns and expects to update investors on the program\u2019s progress in its periodic reporting as it develops. \u201cThis decision comes from a position of operating strength, with the Board\u2019s motivation to solidify and increase that strength into the future,\u201d commented Joseph V. Topper, Jr., the founder and Board Chairman of the Partnership. Through the first nine months of 2026, CrossAmerica generated $125.6 million of Adjusted EBITDA and $76.9 million of Distributable Cash Flow, materially ahead of the first nine months of 2025, providing a year-to-date distribution coverage ratio of 1.28x. At the distribution rate being considered, distribution coverage for the same period would have been approximately 1.7x on a pro forma basis. \u201cThe time is right for the Partnership to invest in maximizing the income-producing capacity of its assets and doing so in a way that does not undermine the current strength of our balance sheet,\u201d he concluded. Consistent with the Partnership\u2019s partnership agreement and past practice, the Board considers and determines distributions each quarter, in its sole discretion, based on then-current circumstances. The expectations described in this release reflect the Board\u2019s current view. They do not obligate the Board to declare any particular distribution, and the amount of any distribution, including the distribution attributable to the fourth quarter of 2026, may differ from what is described here, or no distribution may be declared. Supplemental Disclosure Regarding Non-GAAP Financial Measures CrossAmerica uses the non-GAAP financial measures EBITDA, Adjusted EBITDA, Distributable Cash Flow and Distribution Coverage Ratio. EBITDA represents net income (loss) before deducting interest expense, income taxes and depreciation, amortization and accretion (which includes certain impairment charges). Adjusted EBITDA represents EBITDA as further adjusted to exclude equity-based compensation expense, gains or losses on dispositions and lease terminations, net and certain discrete acquisition-related costs, such as legal and other professio"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/crossamerica-partners-stock-falls-24-224536310.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T22:45:36Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The partnership said its board expects to set the quarterly distribution at $0.40 per unit, down from $0.5250 per unit, beginning with the distribution attributable to the fourth quarter of 2026.",
+      "The reduction is expected to generate approximately $19 million in annual incremental retained cash flow, which will be reinvested in the partnership's existing assets.",
+      "CrossAmerica said capital expenditures, which have averaged approximately $30 million annually from 2023 through 2026, are expected to ramp up to approximately $50 million annually beginning in 2027.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Through the first nine months of 2026, CrossAmerica reported $125.6 million in Adjusted EBITDA and $76.9 million in Distributable Cash Flow, compared to $102.7 million and $59.3 million, respectively, in the same period of 2025."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,100.11 -157.96 -2.18% Dow 30 49,465.07 -1,270.10 -2.50% Nasdaq 23,543.48 -519.90 -2.16% Russell 2000 2,678.61 -56.24 -2.06% 10-Yr Bond 4.9150 -0.0220 -0.45% VIX 24.34 +3.61 +17.43% Gold 3,741.20 -60.60 -1.59% Bitcoin USD 47,548.56 -3,249.86 -6.40% Crude Oil Jan 27 82.24 +0.23 +0.28% US Private Equity 10,637.80 +0.98 +0.01% ADVERTISEMENT CrossAmerica Partners stock falls after 24% distribution cut Luke Juricic Wed, December 9, 2026 at 2:45 PM PST 2 min read CAPL -16.73% Investing.com -- Crossamerica Partners LP Unit (NYSE:CAPL) units fell 3.8% in after-hours trading Wednesday after the partnership announced a 24% reduction in its quarterly distribution to fund an expanded capital investment program. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The partnership said its board expects to set the quarterly distribution at $0.40 per unit, down from $0.5250 per unit, beginning with the distribution attributable to the fourth quarter of 2026. The reduction is expected to generate approximately $19 million in annual incremental retained cash flow, which will be reinvested in the partnership's existing assets. CrossAmerica said capital expenditures, which have averaged approximately $30 million annually from 2023 through 2026, are expected to ramp up to approximately $50 million annually beginning in 2027. The partnership said capital expenditures and distributions will be funded primarily from operating cash flow, without relying on incremental borrowings. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The retained cash is intended to fund projects including store rebuilds, convenience store refreshes, and new food and beverage offerings at the partnership's company-operated locations. Through the first nine months of 2026, CrossAmerica reported $125.6 million in Adjusted EBITDA and $76.9 million in Distributable Cash Flow, compared to $102.7 million and $59.3 million, respectively, in the same period of 2025. The distribution coverage ratio for the period stood at 1.28x, up from 0.99x a year earlier. The partnership noted that at the reduced distribution rate, the pro forma coverage ratio for the same period would have been approximately 1.7x. \"We recognize how much our unitholders value the distribution, and this was not a decision the Board or management took lightly,\" said Maura Topper, CEO and President of CrossAmerica. \"We believe that is the best long-term use of this cash for our unitholders, and we intend to be disciplined and transparent as the program develops.\" The board is expected to formally consider the fourth quarter 2026 distribution in January 2027, with an announcement anticipated during the last week of that month. Original Article CrossAmerica Partners stock falls after 24% distribution cut Samsung makes a $14.5 billion bet that the AI bottleneck is no longer just chips Micron ends over 11% higher as $35 billion buyback authorization becomes available Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/crossamerica-partners-lp-announces-expected-213000162.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-09T21:30:00Z",
+     "key": [
+      "The Partnership expects to reduce its quarterly unitholder distribution to $0.40 per unit, from the current $0.5250 per unit (a reduction of approximately 24%), beginning with the distribution, if any, attributable to the fourth quarter of 2026, and to reinvest the retained cash in its existing asset base.",
+      "The Board of Directors of CrossAmerica's general partner (the \"Board\") has determined that retaining approximately $19 million of annual cash flow beginning in 2027 to invest in the Partnership's existing portfolio is in the best interests of the Partnership and its unitholders.",
+      "We believe that is the best long-term use of this cash for our unitholders, and we intend to be disciplined and transparent as the program develops.\" The Partnership expects to direct the retained cash flow to an increased capital expenditure program in its existing assets.",
+      "Capital expenditures have averaged approximately $30 million annually from 2023 through 2026, excluding external acquisitions.",
+      "Beginning in 2027, the Partnership expects total annual capital expenditures to ramp up, eventually reaching approximately $50 million, a level the Board will review annually."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,100.11 -157.96 -2.18% Dow 30 49,465.07 -1,270.10 -2.50% Nasdaq 23,543.48 -519.90 -2.16% Russell 2000 2,678.61 -56.24 -2.06% 10-Yr Bond 4.9150 -0.0220 -0.45% VIX 24.34 +3.61 +17.43% Gold 3,741.20 -60.60 -1.59% Bitcoin USD 47,548.56 -3,249.86 -6.40% Crude Oil Jan 27 82.24 +0.23 +0.28% US Private Equity 10,637.80 +0.98 +0.01% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. CrossAmerica Partners LP Announces Expected Reduction of Quarterly Distribution to Fund Elevated Growth Capital Investment Program CrossAmerica Partners Wed, December 9, 2026 at 1:30 PM PST 9 min read CAPL -17.17% CrossAmerica Partners Allentown, PA, Dec. 09, 2026 (GLOBE NEWSWIRE) -- CrossAmerica Partners LP Announces Expected Reduction of Quarterly Distribution to Fund Elevated Growth Capital Investment Program Board currently expects to set the quarterly distribution at $0.40 per unit, down from $0.5250 per unit, beginning with the distribution, if any, attributable to the fourth quarter of 2026 Approximately $19 million of annual incremental retained cash flow expected to be reinvested in the Partnership's existing assets Total annual capital expenditures targeted at approximately $50 million after a period of ramped spending, compared to approximately $30 million historically Capital expenditures and distributions to be funded primarily from operating cash flow Allentown, PA, December 9, 2026 \u2013 CrossAmerica Partners LP (NYSE: CAPL) (\"CrossAmerica\" or the \"Partnership\"), a leading wholesale fuels distributor, convenience store operator, and owner and lessor of real estate used in the retail distribution of motor fuels, today announced a strategic shift in how it allocates cash flow to accelerate its growth capital investment program. The Partnership expects to reduce its quarterly unitholder distribution to $0.40 per unit, from the current $0.5250 per unit (a reduction of approximately 24%), beginning with the distribution, if any, attributable to the fourth quarter of 2026, and to reinvest the retained cash in its existing asset base. The Board of Directors of CrossAmerica's general partner (the \"Board\") has determined that retaining approximately $19 million of annual cash flow beginning in 2027 to invest in the Partnership's existing portfolio is in the best interests of the Partnership and its unitholders. Based on that determination, the Board currently expects to consider a quarterly distribution of $0.40 per unit attributable to the fourth quarter of 2026 in January 2027 and expects to announce its determination during the last week of January 2027. \"We recognize how much our unitholders value the distribution, and this was not a decision the Board or management took lightly,\" said Maura Topper, CEO and President of CrossAmerica. \"With this change, we are choosing to reinvest cash flow in our existing portfolio, particularly our company operated stores, where we see the compelling opportunity to add income-generating offerings, improve the quality of our assets and best position them to stand up to competition, and make our cash flow more durable. We believe that is the best long-term use of this cash for our unitholders, and we intend to be disciplined and transparent as the program develops.\" The Partnership expects to direct the retained cash flow to an increased capital expenditure program in its existing assets. Capital expenditures have averaged approximately $30 million annually from 2023 through 2026, excluding external acquisitions. Beginning in 2027, the Partnership expects total annual capital expenditures to ramp up, eventually reaching approximately $50 million, a level the Board will review annually. The Board has also determined t"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-12",
+     "kind": "me",
+     "text": "- EYE \u221213.2% (\"earnings beat offset by revenue miss and weak outlook\") - CTVA \u221210.0% (Q3 results, updated outlook) - MDU +10.3% and CAPL \u22127.9% (no news found) - **Others with news:** - NIQ \u221212.3% (results, raised guidance) - YETI \u22128.4% (\"revenue miss despite earnings beat\") - LUNR +12.8% (Q3 results) - HWC \u22125.3% (buying Trustmark) - KDP \u22124.0% (selling new shares) A flag says where to look,..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -12.95978162726072,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OKE",
+      0.37,
+      -0.00713
+     ],
+     [
+      "LB",
+      0.31,
+      -0.01118
+     ],
+     [
+      "WES",
+      0.31,
+      0.01767
+     ],
+     [
+      "PAGP",
+      0.31,
+      -0.00287
+     ],
+     [
+      "PAA",
+      0.31,
+      -0.00165
+     ]
+    ]
+   }
+  },
+  {
+   "t": "FEIM",
+   "company": "FREQUENCY ELECTRONICS INC",
+   "move": 0.3113269493451598,
+   "z": 6.566893050531397,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5565037073880111,
+   "parts": {
+    "surprise": 0.708,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ],
+   "attention": 0.06098265198104576,
+   "bars": 52,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-09T21:15:49Z",
+     "title": "Frequency Electronics, Inc. Announces Second",
+     "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/feimex99-1.htm",
+     "key": [
+      "EX-99.1 2 feimex99-1.htm EXHIBIT 99.1 Exhibit 99.1 PRESS RELEASE Frequency Electronics, Inc.",
+      "FEI President and CEO, Tom McClelland, commented, \u201cI am very pleased to announce another strong quarter, as we generated $23.1 million in revenue, up 35% year-over-year and nearly equaling the all-time record we set last quarter.",
+      "On our fourth quarter call in July, we told you that we believe we can see multiple new quarterly revenue records for Frequency in the quarters ahead.",
+      "We look forward to sharing more details on our earnings call this afternoon.\u201d Reported Results Revenue for the three and six months ended October 31, 2026, was approximately $23.1 million and $46.5 million, respectively, compared to $17.1 million and $30.9 million, respectively, reported for the same period of fiscal year 2026.",
+      "Operating income for the three and six months ended October 31, 2026 was $6.3 million and $11.5 million, respectively, compared to an operating income of $1.7 million and $2.1 million, respectively, reported for the same period of the previous fiscal year.",
+      "Net income for the three and six months ended October 31, 2026, was $5.2 million or $0.46 per diluted share and $9.4 million or $0.88 per diluted share, respectively, compared to net income for the three and six months ended October 31, 2025 of $1.8 million or $0.18 per diluted share and $2.4 million or $0.25 per diluted share, respectively."
+     ],
+     "text": "EX-99.1 2 feimex99-1.htm EXHIBIT 99.1 Exhibit 99.1 PRESS RELEASE Frequency Electronics, Inc. Announces Second Quarter Of Fiscal Year 2027 Financial Results \u00b7 Announces Quarterly Revenue of $23.1 Million, Up 35% Year-over-Year, First Half Fiscal Year 2027 Revenue Up 50% Year-over-Year \u00b7 Reports Record Gross Margin of 56% and Record Operating Margin of 27%, Demonstrating Strong Manufacturing Efficiencies and Operating Leverage \u00b7 Generates $9.8 Million in Operating Cash Flow and $9.2 Million in Free Cash Flow Mitchel Field, NY, December 9, 2026 \u2013 Frequency Electronics, Inc. (\u201cFEI,\u201d \u201cFrequency,\u201d the \u201cCompany,\u201d \u201cwe\u201d or \u201cus\u201d) (NASDAQ-FEIM) today announced its financial results for the second quarter of fiscal year 2027. FEI President and CEO, Tom McClelland, commented, \u201cI am very pleased to announce another strong quarter, as we generated $23.1 million in revenue, up 35% year-over-year and nearly equaling the all-time record we set last quarter. On our fourth quarter call in July, we told you that we believe we can see multiple new quarterly revenue records for Frequency in the quarters ahead. Two quarters into fiscal year 2027, we can proudly say that we have already done so twice. In fact, for the first half of fiscal 2027, our revenue is up more than 50% over last year. This progress to date, combined with what we see in backlog and in the pipeline, gives us further confidence that we will meet or exceed the Fiscal 2029 revenue target of $150 million or better that we established just over seven months ago at the end of our Fiscal 2026. \u201cOur strong revenue growth and operational efficiency allowed us to expand upon the significant profitability improvement that we demonstrated last quarter. Our gross margin was a record 56%, up 18 points year-over-year and 10 points sequentially. This strong achievement is the first time the Company has exceeded 50% gross margins in a quarter. In addition, our operating margin was a record 27%, up 17 points year-over-year and 5 points sequentially. In our fiscal fourth quarter earnings report in July, we provided long-range targets of 50% gross margins and 30% operating margins to be achieved by April 30, 2029, the end of our fiscal 2029. Should we continue to make this kind of progress, we will have to reassess whether to raise the minimum margin targets we gave just two quarters ago. But for now, we are happy to be delivering on our growth and margin improvement, putting our employees to their highest and best uses, delivering for our customers and increasing the strategic importance of our company in the industry, which should deliver more value for our shareholders. \u201cIn addition, further growth is supported by our funded backlog, which, at $123 million, remains near the record we hit last quarter, and is up 50% year-over-year. Further, we expect additional significant contracts in the balance of Fiscal 2027 and through calendar 2027, and expect backlog to continue to grow over the next year even as we convert that funded backlog into revenue. The world continues to move in the direction of needing more of what we provide. Our backlog, growing order book and the significantly larger end markets that we are continuing to sell into, all of which are based on technology that leverages our long-standing market leadership in space and defense applications, provide excellent foundation and visibility for years of continued, profitable, cash-generative growth. \u201cSpeaking of cash, we had a strong quarter, generating $9.8 million of operating cash flow and $9.2 million of free cash flow. Between that cash generation and the additional $14.1 million that came in at the start of the quarter from the exercise of the greenshoe following our July equity offering, we ended the quarter with over $83 million in cash and marketable securities and zero debt. This strong balance sheet further supports our ability to continue to grow for years to come, as our business plan is fully funded. \u201cIn short, business continues to be very strong for FEI and is poised to continue to be strong for many years. We look forward to sharing more details on our earnings call this afternoon.\u201d Reported Results Revenue for the three and six months ended October 31, 2026, was approximately $23.1 million and $46.5 million, respectively, compared to $17.1 million and $30.9 million, respectively, reported for the same period of fiscal year 2026. Operating income for the three and six months ended October 31, 2026 was $6.3 million and $11.5 million, respectively, compared to an operating income of $1.7 million and $2.1 million, respectively, reported for the same period of the previous fiscal year. Net income for the three and six months ended October 31, 2026, was $5.2 million or $0.46 per diluted share and $9.4 million or $0.88 per diluted share, respectively, compared to net income for the three and six months ended October 31, 2025 of $1.8 million or $0.18 per diluted share and $2.4 million or $0.25 per diluted share, respectively. Net cash provided by operating activities was approximately $12.4 million in the six months of fiscal year 2027, compared to net cash provided by operations of $0.6 million for the same period of fiscal year 2026. Backlog at October 31, 2026 was approximately $123 million compared to $111 million at April 30, 2026. Investor Conference Call As previously announced, the Company will hold a conference call to discuss these results on Wednesday, December 9, 2026, at 4:30 PM Eastern Time. Investors and analysts may access the call by dialing 1-888-506-0062. International callers may dial 1-973-528-0011. Callers should provide participant access code: 957995 or ask for the Frequency Electronics conference call. The archived call may be accessed by calling 1-877-481-4010 (domestic), or 1-919-882-2331 (international), for one week following the call (replay passcode: 54902). Subsequent to that, the call can be accessed via a link available on the Company\u2019s website through Marc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/frequency-electronics-feim-q2-2027-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T15:10:26Z",
+     "key": [
+      "DATE Wednesday, Dec. 9, 2026 CALL PARTICIPANTS President and Chief Executive Officer - Thomas McClelland Chief Financial Officer - Allen Kaplan TAKEAWAYS Revenue -- $23.1 million, representing a 35% increase year over year driven by higher volume in the satellite market.",
+      "Gross Margin -- 56%, a record level for the company reflecting higher throughput and operational execution efficiencies.",
+      "Satellite Revenue -- $11.8 million, or 51% of consolidated revenue, reflecting a 151% increase over the previous year as programs advanced into production phases.",
+      "Government Revenue -- $10.9 million, or 47% of consolidated revenue, which decreased 9% year over year due to a shift toward satellite-related work.",
+      "FEI-Zyfer Segment Revenue -- $1.6 million, a decrease of 3.7% for the quarter reflecting the timing of contract execution phases.",
+      "Research and Development Expenses -- $2.1 million, or 9% of revenue, representing an increase from 7% in the prior year to support future growth opportunities."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,109.06 -2.1% -149.01 DJI 49,526.00 -2.4% -1,209.17 NASDAQ 23,578.78 -2.0% -484.61 Bitcoin $47,655.00 -6.2% -$3,135.63 ANT $120.90 +2.0% +$2.43 SPCX $139.13 +0.8% +$1.15 AAPL $344.19 -2.3% -$8.08 AMZN $251.95 -2.2% -$5.60 GOOG $269.88 -3.1% -$8.72 META $648.01 -0.5% -$3.16 MSFT $447.80 -2.2% -$10.09 NVDA $126.99 -4.4% -$5.84 TSLA $350.77 +0.5% +$1.75 Free ArticleExplore Premium Services Earnings Call Transcript Frequency Electronics (FEIM) Q2 2027 Earnings Call Transcript Record margins and satellite growth are reshaping this space defense company's path. By Motley Fool Transcribing \u2013 Dec 10, 2026 at 10:10AM EST Image source: The Motley Fool. DATE Wednesday, Dec. 9, 2026 CALL PARTICIPANTS President and Chief Executive Officer - Thomas McClelland Chief Financial Officer - Allen Kaplan TAKEAWAYS Revenue -- $23.1 million, representing a 35% increase year over year driven by higher volume in the satellite market. Gross Margin -- 56%, a record level for the company reflecting higher throughput and operational execution efficiencies. Operating Margin -- 27%, an improvement from 10% in the prior year due to significant operating leverage on research and development and administrative expenses. Net Income -- $5.2 million, compared to $1.8 million in the second quarter of the prior fiscal year. Non-GAAP EPS -- $0.46 per diluted share, up from $0.18 per diluted share in the year-ago period. Funded Backlog -- $123 million, an increase of 50% year over year supported by customer demand in space and defense markets. Satellite Revenue -- $11.8 million, or 51% of consolidated revenue, reflecting a 151% increase over the previous year as programs advanced into production phases. Non-U.S. Government Revenue -- $10.9 million, or 47% of consolidated revenue, which decreased 9% year over year due to a shift toward satellite-related work. Operating Cash Flow -- $9.8 million, generated during the quarter and contributing to a total cash and marketable securities balance of over $83 million. Free Cash Flow -- $9.2 million, supporting the company's fully funded business plan. FEI-NY Segment Revenue -- $21.5 million, an increase of 59% year over year driven by higher production volume on satellite contracts. FEI-Zyfer Segment Revenue -- $1.6 million, a decrease of 3.7% for the quarter reflecting the timing of contract execution phases. Selling, General and Administrative Expenses -- 20% of revenue, a decrease from 21% in the prior year as the company realized leverage on higher revenue. Research and Development Expenses -- $2.1 million, or 9% of revenue, representing an increase from 7% in the prior year to support future growth opportunities. Fiscal 2029 Revenue Target -- $150 million, a multiyear goal management believes the company can meet or exceed based on current backlog and pipeline. First Half Fiscal 2027 Revenue -- $46.5 million, representing growth of more than 50% compared to the first half of fiscal 2026. Operating Profit Growth -- more than fivefold, rising from $2.1 million in the first half of fiscal 2026 to $11.5 million in the first half of fiscal 2027. Marketable Securities -- $65 million, consisting entirely of U.S. Treasuries available to fund growth initiatives. Gross Margin Rate Improvement -- 18 percentage points, driven by higher production levels and improved labor and overhead allocation. Operating Income Increase -- $4.6 million, representing a 270% increase year over year. Pretax Income -- $6.6 million, up from $1.8 million in the second quarter of fiscal 2026. Inventory -- $23.9 million, an increase from $22.6 million at the end of the prior fiscal year. Need a quote from a Motley Fool analyst? Email [email protected] RISKS McClelland stated, \"Russia plans to deploy nuclear-armed satellites within the next month or two,\" noting that such capabilit"
+    },
+    {
+     "url": "https://www.tikr.com/blog/frequency-electronics-soars-28-on-record-56-margins-ceo-weighs-raising-minimum-margin-targets?ref=yahoofinance&tlnk=yf-261210-qh52c63j&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T15:28:31Z",
+     "key": [
+      "Frequency already beats the 50% gross margin target it set for fiscal 2029, and its CEO says it may raise its margin targets.",
+      "First-half earnings of $0.88 a share already cover most of the $1.23 analysts expect for the full year.",
+      "Frequency Electronics (FEIM) soared 28% today after a fiscal second quarter that put it past a margin target it set for 2029.",
+      "Frequency earned $0.88 a share (GAAP) in the six months to Oct. 31, against $1.23 expected for all of fiscal 2027.",
+      "But the stock now needs 56% to hold, and gross margin has swung hard, from 25.7% in the three months to April 30, 2026 to 56% two quarters later: Frequency Electronics (FEIM): gross margin (%), last 8 quarters (to October 31, 2026) (TIKR) Still, I think the jump is earned.",
+      "If gross margin stays at or above 50% and operating margin gets near 30%, I\u2019d expect Frequency to raise its targets."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing Frequency Electronics Soars 28% on Record 56% Margins: CEO Weighs Raising \u201cMinimum Margin Targets\u201d Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 10, 2026 @cineuno from Getty Images via Canva; @xenotar from Getty Images Signature via Canva Key Takeaways Frequency Electronics shares jumped 28% after fiscal second-quarter revenue rose 35% and gross margin hit a record 56%. Frequency already beats the 50% gross margin target it set for fiscal 2029, and its CEO says it may raise its margin targets. First-half earnings of $0.88 a share already cover most of the $1.23 analysts expect for the full year. The stock traded at 39x forward earnings before the jump, well above its 22x average, so margins have to hold. Frequency Electronics (FEIM) soared 28% today after a fiscal second quarter that put it past a margin target it set for 2029. Ahead of schedule Here\u2019s the quarter, the three months to Oct. 31: Revenue: $23.1 million, up 35% year over year Gross margin: a record 56%, from 38% a year earlier and 46% last quarter Operating margin: a record 27%, from 10% a year earlier Funded backlog: $123 million, up 50% year over year In July, Frequency set targets of 50% gross margin and 30% operating margin by the end of fiscal 2029, in April 2029. It\u2019s past the first and three points shy of the second, and CEO Tom McClelland said in the release that a higher bar may be coming: \u201cShould we continue to make this kind of progress, we will have to reassess whether to raise the minimum margin targets we gave just two quarters ago.\u201d On the call, management credited higher throughput, efficiencies and business mix, though McClelland cautioned that margins can vary from quarter to quarter. The estimates look too low Analysts expected Frequency\u2019s normalized EPS to climb through fiscal 2029: Frequency Electronics (FEIM): normalized EPS, actual and consensus estimates, $ per share, fiscal 2025-2029 (years to April) (TIKR) Those estimates came before the report. Frequency earned $0.88 a share (GAAP) in the six months to Oct. 31, against $1.23 expected for all of fiscal 2027. The second half needs just $0.35, after the second quarter alone brought in $0.46. See analyst ratings on Frequency Electronics (it\u2019s free): See the full breakdown of Buy, Hold, and Sell ratings on Frequency Electronics, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Frequency Electronics\u2019 Analyst Ratings The price already assumes a lot Before today, Frequency traded at 39x forward earnings, well above its five-year average of 22x, and at today\u2019s price, it\u2019s even higher. Frequency Electronics (FEIM): forward (NTM) P/E, last 5 years (TIKR) Higher estimates would bring that multiple back down. But the stock now needs 56% to hold, and gross margin has swung hard, from 25.7% in the three months to April 30, 2026 to 56% two quarters later: Frequency Electronics (FEIM): gross margin (%), last 8 quarters (to October 31, 2026) (TIKR) Still, I think the jump is earned. A business already past its 2029 gross margin target, with over $83 million in cash and marketable securities and no debt, deserves a higher earnings base. The fiscal third-quarter report, for the three months to Jan. 31, comes next. If gross margin stays at or above 50% and operating margin gets near 30%, I\u2019d expect Frequency to raise its targets. If gross margin slips back into the 40s, today\u2019s price looks rich. So what is Frequency Electronics stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Frequency Electronics could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Frequency Electronics for free Disclaimer: Please note that the artic"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "- `desk build`: done; check id **2026-12-10T0418Z**, scan date 2026-12-09; case file has 5 movers (MEI, OXM, DAKT, FEIM, MGEE), no clusters, stories s1\u2013s15 (s1\u2013s3 MEI; s4\u2013s7 OXM; s8\u2013s11 DAKT; s12\u2013s15 FEIM). Key case-file lines: e:MEI usual report move 23.9% (47% below its high; n:MEI market value $364.5m, long-term debt $309.5m, net loss $48.0m over four quarters); e:OXM s..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...takeovers: Nu Skin's agreement terms now known, both stocks pinned. Singles: Nvidia (10-Q with ineffective controls, +1.2% after hours), MBX ($400m share sale, \u22121.0% after hours), FEIM. Unexplained: MGEE (stray print or unknown news), CHRN, CD, NTRS, UROY, BDN. A possible call on MGEE's late print was being weighed (alternative explanation: real news such as an index change) \u2014 undecided; \"A note with no calls is fine.\" 6. All user messa..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...roadcom guides +100% and Adobe guides its recurring revenue to +3% on the same evening\" (AVGO, ADBE, MSFT, RPD, NET, MU); (t4, verified) the two cash takeovers (NUS, MOD). Singles FEIM, MBX, NVDA. Unexplained MGEE, CHRN, CD, NTRS, UROY, BDN. No calls...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 6.566893050531397,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MRCY",
+      0.47,
+      0.00791
+     ],
+     [
+      "VOYG",
+      0.46,
+      0.04614
+     ],
+     [
+      "LASR",
+      0.42,
+      -0.01533
+     ],
+     [
+      "LUNR",
+      0.41,
+      -0.0078
+     ],
+     [
+      "LPTH",
+      0.41,
+      -0.00971
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "COTY",
+   "score": 0.4908345953149407,
+   "attention": 0.03528107952188941,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "cash covers about 1.5 quarters of losses"
+   ]
+  },
+  {
+   "t": "HOFT",
+   "score": 0.45505594790371895,
+   "attention": 0.02618512324100077,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "moved against its wave (-2.5 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "UEC",
+   "score": 0.41674888698904616,
+   "attention": 0.019029034163323615,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "23 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ALMS",
+   "score": 0.411986180733253,
+   "attention": 0.018288577924506035,
+   "reasons": [
+    "most of the move is its own",
+    "filed a restructuring, an officer or director change",
+    "1 story names it",
+    "moved against its wave (-1.3 usual days against a wave of +0.4)"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.3818426972999086,
+   "attention": 0.014226138508712063,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "47 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "PFG",
+   "score": 0.3743276837338179,
+   "attention": 0.013362548414691715,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "80 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "AVGO",
+   "score": 0.3686652411238943,
+   "attention": 0.012746654917512723,
+   "reasons": [
+    "in the last note's theme \"The Fed's rise reaches the AI build-out through its borrowing: a $45 billion data-centre project is paused for want of financing\""
+   ]
+  },
+  {
+   "t": "TOST",
+   "score": 0.35835460066958497,
+   "attention": 0.01169716931900767,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "97 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RUSHA",
+   "score": 0.35808596358166467,
+   "attention": 0.011671012828256182,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "66 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "GPN",
+   "score": 0.34433490257518096,
+   "attention": 0.01040738922779236,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "29 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RGA",
+   "score": 0.3407149393505752,
+   "attention": 0.010098124326234272,
+   "reasons": [
+    "most of the move is its own",
+    "33 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "GCMG",
+   "score": 0.32620055283735305,
+   "attention": 0.008947699636391283,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 2.9% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "CNMD",
+   "score": 0.3256927411992684,
+   "attention": 0.008909915090333419,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "16 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "WGS",
+   "score": 0.31727295475479694,
+   "attention": 0.008306180071771311,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "WEST",
+   "score": 0.31514112515807163,
+   "attention": 0.008159921738469834,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 5.1% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "MET",
+   "score": 0.3145983817613511,
+   "attention": 0.00812309887658518,
+   "reasons": [
+    "most of the move is its own",
+    "64 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ZYME",
+   "score": 0.30447972030484277,
+   "attention": 0.007466225156454894,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 3.5% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "DECK",
+   "score": 0.3024382462021959,
+   "attention": 0.007340281940668442,
+   "reasons": [
+    "36 stocks moved closely with it over the year",
+    "in the last note's theme \"The household cuts the extras, part four: Birkenstock warns, Oxford's cut holds, and an analyst turns on Target for the same categories\""
+   ]
+  },
+  {
+   "t": "KNSA",
+   "score": 0.29331969173940836,
+   "attention": 0.006803174214845486,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it"
+   ]
+  },
+  {
+   "t": "ETD",
+   "score": 0.29063938517961385,
+   "attention": 0.006652903737170893,
+   "reasons": [
+    "55 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.3)"
+   ]
+  }
+ ]
+}
