@@ -475,3 +475,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   run, and the chain run with tables up to 64, were stopped at the 30-minute limit.
 - This session did not run `memory start` at its beginning and worked in a scratch folder until the end. The
   local home was reset (223 passages of talk, this session only).
+- Saved to git only (`research/quantum/`, `memory/`). Nothing was uploaded to Drive from this session: the home
+  was reset, so `memory save` here would have packed a talk of this session alone, and this branch's journal lacks
+  whatever the scheduled checks wrote elsewhere since Dec 9; either would have become "the newest". This session's
+  history can be brought in later with `memory import --session session_01MSaQVSs9DCUrWT57HPGkQi`.
