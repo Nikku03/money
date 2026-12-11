@@ -1,0 +1,812 @@
+{
+ "check": "2026-12-11T1808Z",
+ "asof": "2026-12-10",
+ "built_at": "2026-12-11T18:18:29Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 131,
+ "focus": [
+  {
+   "t": "JOUT",
+   "company": "JOHNSON OUTDOORS INC",
+   "move": -0.2281910810386707,
+   "z": -10.663028881404898,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6729190600673285,
+   "parts": {
+    "surprise": 0.892,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "159 stocks moved closely with it over the year"
+   ],
+   "attention": 0.13194484705637632,
+   "bars": 21,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-11T12:30:17Z",
+     "title": "Johnson Outdoors Reports Results for Fiscal Year 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm",
+     "key": [
+      "We are confident that these investments and initiatives are the right drivers for long-term success.\u201d FISCAL 2026 RESULTS Total Company fiscal 2026 net sales were $629.0 million, an increase of 6 percent, versus fiscal 2025 net sales of $592.4 million.",
+      "Profit before income taxes was $14.2 million in fiscal 2026, compared to loss before taxes of $9.3 million in fiscal 2025.",
+      "Net income for the fiscal 2026 improved to $8.3 million, or $0.79 per diluted share, versus net loss of $34.3 million, or $(3.35) per diluted share, in the fiscal 2025.",
+      "FOURTH QUARTER RESULTS Total Company net sales in the fiscal fourth quarter were $103.9 million, a decrease of $31.9 million from the prior fiscal year fourth quarter\u2019s sales.",
+      "Operating expenses decreased by $3.4 million, mainly due to lower sales volume-related costs.",
+      "Operating loss of $19.7 million in the current year fourth quarter declined from a loss of $8.2 million in the prior-year fourth quarter."
+     ],
+     "text": "EX-99.1 2 exh_991.htm PRESS RELEASE EXHIBIT 99.1 Johnson Outdoors Reports Results for Fiscal Year 2026 RACINE, Wis., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Johnson Outdoors Inc. (Nasdaq:JOUT), a leading global innovator of outdoor recreation equipment and technology, today announced operating results for the fiscal year ending October 2, 2026. \u201cFiscal year 2026 was a year of solid progress as we delivered 6 percent sales growth, expanded gross margins for the full year, and improved profitability,\u201d said Helen Johnson-Leipold, Chairman and Chief Executive Officer. \u201cThese results reflect the positive impact of our continued investments in product innovation, e-commerce capabilities, and operational efficiencies, as well as the strength of our market-leading brands. While fourth quarter results were softer and the marketplace remains dynamic, we remain focused on executing our strategic priorities. We are confident that these investments and initiatives are the right drivers for long-term success.\u201d FISCAL 2026 RESULTS Total Company fiscal 2026 net sales were $629.0 million, an increase of 6 percent, versus fiscal 2025 net sales of $592.4 million. In Fishing, sales increased 7 percent due to a stronger competitive position in the trolling motor market as well as pricing actions Diving sales increased 4 percent primarily due to modest growth across certain geographic regions and favorable foreign currency translation within the period Camping & Watercraft Recreation sales remained flat due to overall marketplace weakness for this segment\u2019s product Total Company operating income was $6.1 million in fiscal 2026, which compared favorably to an operating loss of $16.2 million in the prior fiscal year. Gross margin increased to 39.3 percent in fiscal 2026, compared to 35.1 percent in the prior year. The year-over-year improvement in gross margin was primarily due to $15.6 million of IEEPA tariff refunds, pricing actions taken by the Company, improved overhead absorption and cost savings initiatives which offset the impact of higher raw material costs incurred in fiscal 2026. Operating expenses increased $16.9 million versus the prior year. The primary drivers for the increase in expense were higher sales volume driven expenses, higher variable compensation, and increased spending on advertising and professional services. Profit before income taxes was $14.2 million in fiscal 2026, compared to loss before taxes of $9.3 million in fiscal 2025. The improvement was due to the factors mentioned above. Net income for the fiscal 2026 improved to $8.3 million, or $0.79 per diluted share, versus net loss of $34.3 million, or $(3.35) per diluted share, in the fiscal 2025. The effective tax rate was 41.5 percent compared to the previous fiscal year\u2019s rate of (269.6) percent, which reflected a $25.9 million non-cash reserve on U.S. deferred tax assets. FOURTH QUARTER RESULTS Total Company net sales in the fiscal fourth quarter were $103.9 million, a decrease of $31.9 million from the prior fiscal year fourth quarter\u2019s sales. The decline is a reflection of the comparison to a strong prior-year fourth quarter as well as the pacing of new product introductions. Gross margin declined from the prior year quarter primarily due to increases in raw material and freight costs. Operating expenses decreased by $3.4 million, mainly due to lower sales volume-related costs. Operating loss of $19.7 million in the current year fourth quarter declined from a loss of $8.2 million in the prior-year fourth quarter. Loss before income taxes was $18.0 million in the current year quarter, compared to a loss of $5.0 million in the prior-year fourth quarter. Net loss for the fourth quarter was $12.7 million compared to a loss of $29.1 million in fiscal 2025. OTHER FINANCIAL INFORMATION The Company reported cash and investments of $127.2 million as of October 2, 2026, a $49.2 million decrease from the prior year, with no debt on its balance sheet. Depreciation and amortization were $19.8 million compared to $20.6 million in fiscal 2025. Capital spending totaled $23.7 million in fiscal 2026 compared with $16.0 million in fiscal 2025. In December 2026, the Company\u2019s Board of Directors approved a quarterly cash dividend to shareholders of record as of January 14, 2027, which will be payable on January 28, 2027. \u201cOur fiscal 2026 results benefited from continued demand for our products as well as tariff refunds, while disciplined pricing and cost actions helped offset higher material costs,\u201d said Asad Rahman, Chief Financial Officer. \u201cWe strategically increased inventory to support higher sales volumes, which when combined with higher input costs, increased our working capital investment during the year. As we look ahead, we will remain focused on improving working capital efficiency, maintaining cost discipline and investing prudently in our long-term growth priorities. Our debt-free balance sheet and financial flexibility position us well to execute on these priorities.\u201d WEBCAST The Company will host a conference call and audio webcast at 11:00 a.m. Eastern Time on Friday, December 11, 2026. A live listen-only webcast of the conference call may be accessed at Johnson Outdoors\u2019 home page here. A replay of the call will be available for 30 days on the Internet. About Johnson Outdoors Inc. JOHNSON OUTDOORS is a leading global innovator of outdoor recreation equipment and technologies that inspire more people to experience the awe of the great outdoors. The company designs, manufactures and markets a portfolio of winning, consumer-preferred brands across four categories: Watercraft Recreation, Fishing, Diving and Camping. Johnson Outdoors' iconic brands include: Old Town\u00ae canoes and kayaks; Carlisle\u00ae paddles; Minn Kota\u00ae trolling motors, fish finders, shallow water anchors and battery chargers; Cannon\u00ae downriggers; Humminbird\u00ae marine electronics and charts; SCUBAPRO\u00ae dive equipment; and Jetboil\u00ae outdoor cooking systems. Visit Johnson Outdoors at h"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoors-inc-jout-q4-172023033.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T17:20:23Z",
+     "key": [
+      "GuruFocus News Fri, December 11, 2026 at 9:20 AM PST 6 min read JOUT -23.39% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Gross Margin (FY2026): 39.3% vs. 35.1% in FY2025, up 420 bps; ~$15.6M tariff refunds contributed 250 bps; ex-refunds, up 170 bps.",
+      "Operating Income (FY2026): $6.1 million vs. prior-year operating loss of $16.2 million; still an operating loss excluding $15.6M tariff refunds, but improved $6.7 million YoY.",
+      "Net Income (FY2026): $8.3 million, or $0.79 per diluted share, vs. prior-year net loss of $34.3 million, or $3.35 per diluted share.",
+      "Operating income turned positive at $6.1 million versus a $16.2 million loss last year, and net income was $8.3 million or $0.79 per diluted share.",
+      "Negative Points Fourth-quarter sales declined 22% to $103.9 million and operating loss widened to $19.7 million from $8.2 million."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 2h 48m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 2h 48m S&P 500 7,111.23 +64.66 +0.92% Dow 30 49,332.60 +184.01 +0.37% Nasdaq 23,680.27 +345.93 +1.48% Russell 2000 2,665.59 +12.56 +0.47% 10-Yr Bond 4.8810 -0.0480 -0.97% VIX 23.12 -3.11 -11.85% Gold 3,746.90 +1.10 +0.03% Bitcoin USD 46,859.64 -533.25 -1.13% Crude Oil Jan 27 77.23 -4.68 -5.71% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT Johnson Outdoors Inc (JOUT) (Q4 2026) Earnings Call Highlights: Full-Year Sales Rise 6% and ... GuruFocus News Fri, December 11, 2026 at 9:20 AM PST 6 min read JOUT -23.39% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Net Sales (FY2026): Increased 6% to $629 million. Fishing Sales: Up 7%, driven by trolling motor market position and pricing actions. Diving Sales: Up 4% on modest geographic growth and favorable FX. Camping & Watercraft Recreation Sales: Essentially flat versus prior year. Gross Margin (FY2026): 39.3% vs. 35.1% in FY2025, up 420 bps; ~$15.6M tariff refunds contributed 250 bps; ex-refunds, up 170 bps. Operating Expenses (FY2026): Increased $16.9 million on higher volume-related costs, variable compensation, advertising and professional services. Operating Income (FY2026): $6.1 million vs. prior-year operating loss of $16.2 million; still an operating loss excluding $15.6M tariff refunds, but improved $6.7 million YoY. Profit Before Income Taxes (FY2026): $14.2 million vs. prior-year pre-tax loss of $9.3 million. Net Income (FY2026): $8.3 million, or $0.79 per diluted share, vs. prior-year net loss of $34.3 million, or $3.35 per diluted share. Q4 Net Sales: $103.9 million vs. $135.8 million in prior-year Q4. Q4 Gross Margin: Declined on higher raw material and freight costs. Q4 Operating Expenses: Decreased $3.4 million on lower volume-related costs. Q4 Operating Loss: $19.7 million vs. $8.2 million loss in prior-year quarter. Q4 Loss Before Income Taxes: $18 million vs. $5 million loss a year ago. Inventory: $226.3 million at year end, up $55.6 million YoY on strategic build and higher input costs. Cash & Investments: $127.2 million with no debt. Dividend: Recent dividend approved in December. Warning! GuruFocus has detected 2 Warning Signs with JOUT. Is JOUT fairly valued? Test your thesis with our free DCF calculator. Release Date: December 11, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Full-year sales increased 6% to $629 million, driven by strength in Fishing and Diving segments. Gross margin improved 420 basis points to 39.3%, including 250 basis points from tariff refunds, with underlying margin up 170 basis points on pricing and cost savings. Operating income turned positive at $6.1 million versus a $16.2 million loss last year, and net income was $8.3 million or $0.79 per diluted share. Strong balance sheet with $127.2 million in cash and investments and no debt. Continued innovation with new Minn Kota integrated fishing system, Jetboil expansion, Old Town Sportsman 120 PRO kayak, and SCUBAPRO Aladin 100 dive computer. Negative Points Fourth-quarter sales declined 22% to $103.9 million and operating loss widened to $19.7 million from $8.2 million. Camping and Watercraft Recreation sales were flat for the year due to overall marketplace weakness. Inventory increased $55.6 million to $226.3 million, driven by higher input costs and strategic build, raising working capital investment. Higher raw material and freight costs, including chip and memory card shortages, pressured margins and are expected to continue as headwinds. Operating expenses rose $16.9 million for the year, due to higher sales volume costs, variable compensation,"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103413/johnson-outdoors-steep-fourth-quarter-earnings-miss-overshadows-return-to-annual-profitability-1103413.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T15:05:00Z",
+     "key": [
+      "Johnson Outdoors' steep fourth-quarter earnings miss overshadows return to annual profitability Published: 10:05 11 Dec 2026 EST Johnson Outdoors (NASDAQ: JOUT) reported a fourth-quarter net loss of $12.7 million, or $1.24 per share, well below the loss of $0.60 per share analysts expected.",
+      "Fourth-quarter net sales fell 23.5% to $103.9 million from $135.8 million a year earlier, below the $125.3 million analyst estimate.",
+      "Shares fell $9.03, or 21.46%, to $33.04 on Friday.",
+      "For the fiscal year ended October 2, net sales rose 6% to $629.0 million from $592.4 million.",
+      "Full-year gross margin increased to 39.3% from 35.1%, helped by $15.6 million in IEEPA tariff refunds, pricing actions, improved overhead absorption and cost-saving initiatives.",
+      "Net income was $8.3 million, or $0.79 per diluted share, compared with a net loss of $34.3 million, or $3.35 per diluted share, a year earlier, when a $25.9 million non-cash reserve on US deferred tax assets affected results."
+     ],
+     "text": "What are you searching for? Retail & ConsumerLeisure, Gaming And Gambling Written by: Sorab Ghaswalla Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Sorab Ghaswalla With over four decades of experience in global journalism, communications, digital strategy, and emerging technologies, Sorab Ghaswalla brings a rare combination of editorial depth, storytelling expertise, and AI-driven organisation innovation. Over the last 15 years, he expanded his role from newsroom professional to content strategist and digital marketer. For the past four years, he has been deeply engaged in the field of artificial intelligence, positioning himself as an AI... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Johnson Outdoors' steep fourth-quarter earnings miss overshadows return to annual profitability Published: 10:05 11 Dec 2026 EST Johnson Outdoors (NASDAQ: JOUT) reported a fourth-quarter net loss of $12.7 million, or $1.24 per share, well below the loss of $0.60 per share analysts expected. Fourth-quarter net sales fell 23.5% to $103.9 million from $135.8 million a year earlier, below the $125.3 million analyst estimate. The company blamed the decline on a tough comparison with a strong prior-year quarter and the pacing of new product introductions. Shares fell $9.03, or 21.46%, to $33.04 on Friday. Gross margin declined in the quarter, primarily because of higher raw material and freight costs, while the operating loss widened to $19.7 million from $8.2 million a year earlier. For the fiscal year ended October 2, net sales rose 6% to $629.0 million from $592.4 million. Fishing sales increased 7%, supported by a stronger competitive position in trolling motors and pricing actions, while diving sales rose 4% and Camping & Watercraft Recreation sales were flat. Full-year gross margin increased to 39.3% from 35.1%, helped by $15.6 million in IEEPA tariff refunds, pricing actions, improved overhead absorption and cost-saving initiatives. Operating income was $6.1 million, compared with a loss of $16.2 million a year earlier. Net income was $8.3 million, or $0.79 per diluted share, compared with a net loss of $34.3 million, or $3.35 per diluted share, a year earlier, when a $25.9 million non-cash reserve on US deferred tax assets affected results. Cash and investments fell $49.2 million to $127.2 million, and the company has no debt. Inventories increased to $226.3 million from $170.7 million, as the company strategically built stock to support higher sales volumes amid increased input costs, Chief Financial"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -10.663028881404898,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CAL",
+      0.56,
+      0.12146
+     ],
+     [
+      "SBSI",
+      0.56,
+      -0.00793
+     ],
+     [
+      "PEBO",
+      0.55,
+      -0.00996
+     ],
+     [
+      "FIBK",
+      0.54,
+      -0.00676
+     ],
+     [
+      "BANF",
+      0.53,
+      -0.00098
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RH",
+   "company": "RH",
+   "move": -0.1894585025130392,
+   "z": -5.539525826564447,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6153665018123623,
+   "parts": {
+    "surprise": 0.282,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.95,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "filed its results",
+    "4 stories name it",
+    "33 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part seven: RH the morning after: the fall narrows, and RH corrects its own outlook'"
+   ],
+   "attention": 0.08167756466227623,
+   "bars": 52,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:21:17Z",
+     "title": "RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
+     "key": [
+      "The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market."
+     ],
+     "text": "EX-99.1 2 rh-ex99d1.htm EX-99.1 Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS \u200b CORTE MADERA, Calif.--(BUSINESS WIRE)--RH (NYSE: RH) has released its financial results for the third quarter ended October 31, 2026, in a shareholder letter from Chairman and Chief Executive Officer Gary Friedman, available on the Investor Relations section of its website at ir.rh.com. \u200b RH leadership will host a live conference call and audio webcast at 2:00 pm Pacific Time (5:00 pm Eastern Time) today. The live conference call may be accessed by dialing 833.461.5787 or 585.542.9983 for international callers (meeting ID: 999 257 734). The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market. Operating across the United States, Canada, the United Kingdom and Europe, the Company offers collections through its retail galleries, sourcebooks and online at RH.com, with integrated hospitality experiences in galleries throughout the United States and internationally. \u200b \u200b CONTACTS \u200b PRESS CONTACT truthgroup@RH.com \u200b INVESTOR RELATIONS CONTACT Allison Malkin, 203.682.8225, allison.malkin@icrinc.com 1 \u200b \u200b"
+    },
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-11T11:04:21Z",
+     "title": "THIRD QUARTER 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-ex99d2.htm",
+     "key": [
+      "EX-99.2 2 rh-ex99d2.htm EX-99.2 Exhibit 99.2 \u200b THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b CORRECTING AND REPLACING RH REPORTS THIRD QUARTER 2026 RESULTS \u200b In a shareholder letter released on December 10, 2026, the Fiscal 2026 outlook range for adjusted EBITDA margin was incorrect due to a miscalculation.",
+      "The corrected adjusted EBITDA margin outlook for Fiscal 2026 is 12.7% to 13.0%.",
+      "There are no adjustments to GAAP net revenues presented in this press release. \u200b \u200b TO OUR PEOPLE, PARTNERS AND SHAREHOLDERS Third quarter net revenues of $909 million increased 2.9% versus a year ago, falling short of the 5.5% midpoint of our guidance.",
+      "All leading to the rapid decline in existing home sales year over year, from down 1.2% in August to down 8.8% in October and down 14.7% in November.",
+      "We have reduced our capital plan from the last outlook and now expect adjusted capital expenditures to decrease from approximately $260 million in 2026 to a range of $100 to $120 million in 2027 reducing to a range of $90 to $100 million in 2028 and 2029.",
+      "Today our real estate portfolio investments are categorized as: Operating Properties - Valued at $200 million, inclusive of the New York Guesthouse, RH Detroit, RH England, RH Cleveland and RH Indianapolis."
+     ],
+     "text": "EX-99.2 2 rh-ex99d2.htm EX-99.2 Exhibit 99.2 \u200b THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b CORRECTING AND REPLACING RH REPORTS THIRD QUARTER 2026 RESULTS \u200b In a shareholder letter released on December 10, 2026, the Fiscal 2026 outlook range for adjusted EBITDA margin was incorrect due to a miscalculation. The corrected adjusted EBITDA margin outlook for Fiscal 2026 is 12.7% to 13.0%. The miscalculation did not affect the Fourth Quarter outlook or any other aspect of the outlook for Fiscal 2026. \u200b The corrected shareholder letter reads: \u200b A LETTER FROM OUR CHAIRMAN AND CEO RH REPORTS THIRD QUARTER 2026 RESULTS \u200b THIRD QUARTER 2026 HIGHLIGHTS \u200b GAAP Net Revenues Increased 2.9% to $909M GAAP Net Loss of $8M, EBITDA of $88M and EBITDA Margin of 9.7% Adjusted EBITDA of $115M and Adjusted EBITDA Margin of 12.7% Adjusted Free Cash Flow of ($10M), inclusive of Free Cash Flow and $2M of Asset Sales \u200b Please see the tables below for reconciliations of all GAAP to non-GAAP measures referenced in this press release. There are no adjustments to GAAP net revenues presented in this press release. \u200b \u200b TO OUR PEOPLE, PARTNERS AND SHAREHOLDERS Third quarter net revenues of $909 million increased 2.9% versus a year ago, falling short of the 5.5% midpoint of our guidance. Despite the revenue shortfall, adjusted EBITDA margin of 12.7% reached the low end of our outlook for the quarter. Our slowdown in demand corresponded with mortgage rates rising from the mid-six percent range in late August, to the mid-seven percent range by mid-October, resulting in a sharp drop in mortgage purchase applications from flat in late August, to down 14% in late September, and down nearly 20% in late October. All leading to the rapid decline in existing home sales year over year, from down 1.2% in August to down 8.8% in October and down 14.7% in November. While we believe our product elevation and brand expansion strategies will mitigate the impact of this sharp and sudden downturn, we also believe it is prudent to lower our expectations and adjust our priorities to reflect the realities of the current market. \u200b UPDATED FISCAL 2026 OUTLOOK Revenue Growth of 2.7% to 3.2% Adjusted EBITDA Margin of 12.7% to 13.0% Free Cash Flow, Asset Sales and Distribution of Equity Method Investments of approximately $200M The above outlook includes an approximate negative 370 basis point adjusted EBITDA margin impact from pre-opening and startup costs to support our international expansion. \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b 1 THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER \u200b \u200b \u200b \u200b \u200b \u200b UPDATED FOURTH QUARTER 2026 OUTLOOK Revenue Growth of 7.0% to 9.0% Adjusted EBITDA Margin of 11.0% to 12.0% The above outlook includes an approximate negative 240 basis point adjusted EBITDA margin impact from pre-opening and startup costs to support our international expansion. \u200b 2027 THE YEAR OF CASH GENERATION, EXECUTION, AND PLATFORM MONETIZATION We\u2019ve spent the better part of the past decade elevating our product and expanding our platform despite what has been a multi-year downturn of the housing market post the COVID fueled, low interest rate, housing surge of mid-2020 through 2022. The deceleration in 2023 and 2024 following those inflated highs was widely expected, but the past two years of a frozen market due to the interest rate gap caused by persistent inflation from tariffs and war have not been. While a recovery in the housing market would certainly be welcome, we are developing our plans without one. Our priorities are clear: Cash Generation, Execution, and Platform Monetization. Let me expand on some of the initiatives embedded in our plans: \u200b CASH GENERATION As previously communicated, our record investment cycle is now post-peak, which will result in lower capital spending and higher returns on invested capital. We have reduced our capital plan from the last outlook and now expect adjusted capital expenditures to decrease from approximately $260 million in 2026 to a range of $100 to $120 million in 2027 reducing to a range of $90 to $100 million in 2028 and 2029. The reduction is a result of our capital-light real estate concepts, inclusive of Design Compounds, examples being RH Naples opening in 2027 and RH Miami opening in 2028; Design Ecosystems, examples being the addition of RH Estates and Cucina Angelina to the Greenwich market, joining The Gallery at the Historic Post Office and our freestanding RH Outdoor Gallery, the addition of RH Estates and Cucina Angelina to the Los Angeles market, joining RH West Hollywood, The Gallery on Melrose Avenue, and RH Modern on Beverly Blvd. Ecosystems are a capital efficient way to expand our brand in existing markets by adding a second or third location such as RH Estates and RH Outdoor plus a restaurant, versus consolidating the concepts into a new multi-story Gallery. We are also developing single story Design Galleries, with and without restaurants, opening in secondary markets over the next several years. All of the mentioned concepts have return on capital expectations of 12 to 24 months. We have expanded our strategy to monetize our significant real estate assets which we now believe are valued in a range of $550 million in the current depressed market and up to $750 million in a more normalized real estate market. Today our real estate portfolio investments are categorized as: Operating Properties - Valued at $200 million, inclusive of the New York Guesthouse, RH Detroit, RH England, RH Cleveland and RH Indianapolis. Development Properties - Valued at $100 million, inclusive of RH Estates West Hollywood, RH New Jersey, the Gallery in Morris Township, our former San Francisco Gallery at the SF Design Center, and a small home purchased as part of RH Yountville, The Gallery in the Napa Valley. Aspen Properties - Valued at $200 million, inclusive of the RH Mountain House Aspen opening next week, and the RH Aspen Guesthouse under development, plus nine other core retail"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/rh-rh-q3-2026-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T15:09:24Z",
+     "key": [
+      "Friedman Chief Financial Officer - Jack Preston TAKEAWAYS Net Revenues -- $909 million, representing 2.9% year-over-year growth but finishing below the 5.5% midpoint of management guidance.",
+      "Fiscal 2026 Revenue Outlook -- 2.7% to 3.2% growth, adjusted downward to reflect current market realities and housing sales declines.",
+      "Fiscal 2026 Adjusted EBITDA Margin Outlook -- 12.7% to 13.2%, which includes a 370 basis point impact from international expansion costs.",
+      "Fourth Quarter Revenue Outlook -- 7% to 9% growth, supported by the RH Estates mailing and promotional events.",
+      "Fourth Quarter Adjusted EBITDA Margin Outlook -- 11% to 12%, including a 240 basis point impact from startup and pre-opening costs.",
+      "RH Events Revenue -- $50,000 to $500,000 in incremental revenue per event, with profitability flow-through between 50% to 60%."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,105.70 +0.8% +59.13 DJI 49,329.73 +0.4% +181.14 NASDAQ 23,642.01 +1.3% +307.67 Bitcoin $46,929.00 -1.3% -$615.92 ANT $117.72 +1.3% +$1.52 SPCX $140.25 +0.7% +$1.03 AAPL $341.53 +0.0% +$0.10 AMZN $253.14 +1.3% +$3.25 GOOG $264.29 -1.5% -$4.05 META $684.44 +5.4% +$35.10 MSFT $441.93 +0.1% +$0.33 NVDA $127.37 +1.4% +$1.80 TSLA $345.58 -0.7% -$2.30 Free ArticleExplore Premium Services Earnings Call Transcript RH (RH) Q3 2026 Earnings Call Transcript Management cut full-year guidance and is weighing a real estate monetization push. By Motley Fool Transcribing \u2013 Dec 11, 2026 at 10:09AM EST Image source: The Motley Fool. DATE Thursday, Dec. 10, 2026 CALL PARTICIPANTS Chairman and Chief Executive Officer - Gary G. Friedman Chief Financial Officer - Jack Preston TAKEAWAYS Net Revenues -- $909 million, representing 2.9% year-over-year growth but finishing below the 5.5% midpoint of management guidance. Adjusted EBITDA Margin -- 12.7%, reaching the low end of the quarterly outlook despite revenue results. Fiscal 2026 Revenue Outlook -- 2.7% to 3.2% growth, adjusted downward to reflect current market realities and housing sales declines. Fiscal 2026 Adjusted EBITDA Margin Outlook -- 12.7% to 13.2%, which includes a 370 basis point impact from international expansion costs. Fourth Quarter Revenue Outlook -- 7% to 9% growth, supported by the RH Estates mailing and promotional events. Fourth Quarter Adjusted EBITDA Margin Outlook -- 11% to 12%, including a 240 basis point impact from startup and pre-opening costs. Adjusted Capital Expenditures -- $260 million for fiscal 2026, with planned reductions to a range of $100 million to $120 million in fiscal 2027. Real Estate Portfolio Valuation -- $550 million to $750 million, depending on whether the market is depressed or normalized. Operating Property Asset Value -- $200 million, encompassing the New York Guesthouse, Detroit, England, Cleveland, and Indianapolis locations. Cost Savings Opportunity -- $40 million to $60 million for fiscal 2027, driven by AI efficiencies and the annualization of development costs. Gallery Opening Costs -- $18 million projected for fiscal 2027, representing a decrease from $45 million in fiscal 2026. Promotional Assortment -- 74% of products, currently offered at an incremental 10% discount from member pricing to capture market share. Existing Home Sales -- Down 14.7% in November, reflecting a sudden downturn in the broader housing market. Mortgage Purchase Applications -- Down nearly 20% in late October, corresponding with interest rates rising from the mid-6% range to the mid-7% range. RH Events Revenue -- $50,000 to $500,000 in incremental revenue per event, with profitability flow-through between 50% to 60%. Guesthouse Room Revenues -- 74% growth year over year, despite the company providing zero marketing investment for the concept. Aspen Property Holdings -- $200 million in value, inclusive of the Mountain House opening and nine other core retail properties. Investment Return Cycles -- 12 to 24 months, expected for new capital-light design compounds and single-store design galleries. Real Estate Monetization -- $63 million realized to date through Aspen investments. Asset Specific Offers -- $57 million and $60 million, received for the New York Guesthouse as the company explores liquidity options. Need a quote from a Motley Fool analyst? Email [email protected] RISKS Friedman stated, \"this looks like it's fell off the cliff here,\" regarding the sharp drop in mortgage purchase applications and housing sales observed over the past 10 weeks. Friedman warned that \"the past 2 years of a frozen housing market due to the interest rate gap caused by persistent inflation from tariffs and war have not been\" expected, creating a multiyear macro-driven challenge for the furniture sector. SUMMAR"
+    },
+    {
+     "url": "https://finance.yahoo.com/real-estate/articles/rh-rh-q3-2026-earnings-002029568.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T00:20:29Z",
+     "key": [
+      "Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall.",
+      "RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029.",
+      "RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027.",
+      "Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown.",
+      "RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment.",
+      "RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 2h 45m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 2h 45m S&P 500 7,110.61 +64.04 +0.91% Dow 30 49,345.52 +196.93 +0.40% Nasdaq 23,676.64 +342.29 +1.47% Russell 2000 2,665.22 +12.19 +0.46% 10-Yr Bond 4.8810 -0.0480 -0.97% VIX 23.11 -3.12 -11.90% Gold 3,747.50 +1.70 +0.05% Bitcoin USD 46,859.06 -533.83 -1.13% Crude Oil Jan 27 77.28 -4.63 -5.65% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT RH (RH) (Q3 2026) Earnings Call Highlights: Navigating a Housing Downturn with Cost Cuts and ... GuruFocus News Thu, December 10, 2026 at 4:20 PM PST 7 min read RH -18.08% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 10, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall. RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029. RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027. RH (NYSE:RH) is monetizing its real estate assets, having already generated $63 million from Aspen investments, and is exploring secured borrowings to pay down debt while retaining upside. RH (NYSE:RH) is launching new capital-light real estate concepts (e.g., RH Naples, RH Miami) with expected returns on capital of 12-24 months, and is expanding its RH Estates and RH Outdoor Gallery formats. Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown. RH (NYSE:RH) experienced a significant drop in mortgage purchase applications and housing sales, with year-over-year demand declining from down 1.2% in August to down 14.7% in November. RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment. RH (NYSE:RH) faces a highly promotional furniture market, with 99-100% of furniture sold on sale, forcing the company to increase discounts and potentially impacting margins. RH (NYSE:RH) anticipates tariff and ocean rate headwinds in 2027, which may require price increases and could further pressure demand. Q & A Highlights Warning! GuruFocus has detected 7 Warning Signs with RH. Is RH fairly valued? Test your thesis with our free DCF calculator. Q: Given the holiday sale and the recent inclusion of the RH Estates collection, what early learnings are you seeing around elasticity and pricing, and how is the consumer responding?A: CEO Gary Friedman said the biggest headline is that consumers are drawing a hard line on interest ratesmortgage purchase applications fell sharply as rates moved from the mid-6% range to the mid-7% range, and housing sales followed. He noted that roughly 95% of furniture in the U.S. is sold on sale, so RH decided it was not the right time to hold back on promoting Estates. RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns. Friedman said RH will \"pray for peace and plan for war,\" fighting for market share and optimizing profitability. Q: With housing turnover expected to remain depressed through 2027, what specific levers can produce meaningful earnings growth, and to what degree are they constrained by balance sheet leverage?A: Friedman said the last 810 weeks l"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...da-1210-close.txt`) and **`bqk6uv32c`** (the second, clean `scan watch --record`, output `$S/watch2-1210-close.txt`, started about 04:37Z, ~25 min). I was in the middle of reading RH's 10-Q (total debt $2,380.3m vs market value $1.6bn) to place RH in the \"debt decides who is hit hardest\" and \"household extras\" themes. The last status line to the user said the watch was being re-run for a clean record while I read the first pass. The wor..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "- *RH (10-Q first-hand, https://www.sec.gov/Archives/edgar/data/1528849/000110465926136289/rh-20261031x10q.htm):* total debt $2,380.3m (Term loan B $1,900m, B-2 $480m), cash $103.9m, net debt $2,276.4m, against a market value of $1.6bn (n:RH). Press (call highlig..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "me",
+     "text": "Reading RH's own shareholder letter now (it corrects a press summary: the \"down 14.7% in November\" figure is existing home sales, not RH's demand); the clean after-hours watch is still running...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.539525826564447,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.58,
+      0.03939
+     ],
+     [
+      "WSM",
+      0.56,
+      0.00658
+     ],
+     [
+      "BLDR",
+      0.54,
+      0.0631
+     ],
+     [
+      "SWK",
+      0.53,
+      0.03395
+     ],
+     [
+      "HD",
+      0.53,
+      0.01427
+     ]
+    ]
+   }
+  },
+  {
+   "t": "GME",
+   "company": "GameStop Corp.",
+   "move": -0.14783987316686487,
+   "z": -6.279640706445597,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5567663271146442,
+   "parts": {
+    "surprise": 0.947,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-10T21:21Z",
+    "filed 8-K 8.01 at 2026-12-10T21:25Z",
+    "5 stories name it"
+   ],
+   "attention": 0.05012122487972056,
+   "bars": 57,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-10T21:21:56Z",
+     "title": "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227dexfilingfees.htm",
+     "key": [
+      "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp.",
+      "N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp."
+     ],
+     "text": "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp. Table 1: Newly Registered and Carry Forward Securities \u2610Not Applicable Security Type Security Class Title Fee Calculation or Carry Forward Rule Amount Registered Proposed Maximum Offering Price Per Unit Maximum Aggregate Offering Price Fee Rate Amount of Registration Fee Carry Forward Form Type Carry Forward File Number Carry Forward Initial Effective Date Filing Fee Previously Paid in Connection with Unsold Securities to be Carried Forward Newly Registered Securities Fees to be Paid 1 Equity Class A common stock, par value $0.001 per share 457(a) 600,000,000 $ 25.22 $ 15,132,000,000.00 0.000087 $ 1,316,484.00 Fees Previously Paid Carry Forward Securities Carry Forward Securities Total Offering Amounts: $ 15,132,000,000.00 $ 1,316,484.00 Total Fees Previously Paid: $ 0.00 Total Fee Offsets: $ 0.00 Net Fee Due: $ 1,316,484.00 Offering Note 1 Estimated solely for the purpose of calculating the registration fee pursuant to Rule 457(c) under the Securities Act of 1933, as amended, based on the average of the high and low prices of our common stock on The New York Stock Exchange on December 3, 2026. The proposed maximum offering price per share of common stock will be determined from time to time in connection with, and at the time of, the sale of the shares of common stock registered hereunder. This registration fee table shall be deemed to update the \"Calculation of Filing Fee Tables\" in the Company's Registration Statement on Form S-3 (File No. 333-290695) in accordance with Rules 456(b) and 457(r) under the Securities Act of 1933, as amended. Table 2: Fee Offset Claims and Sources \u2611Not Applicable Registrant or Filer Name Form or Filing Type File Number Initial Filing Date Filing Date Fee Offset Claimed Security Type Associated with Fee Offset Claimed Security Title Associated with Fee Offset Claimed Unsold Securities Associated with Fee Offset Claimed Unsold Aggregate Offering Amount Associated with Fee Offset Claimed Fee Paid with Fee Offset Source Rules 457(b) and 0-11(a)(2) Fee Offset Claims Fee Offset Sources Rule 457(p) Fee Offset Claims Fee Offset Sources Table 3: Combined Prospectuses \u2611Not Applicable Security Type Security Class Title Amount of Securities Previously Registered Maximum Aggregate Offering Price of Securities Previously Registered Form Type File Number Initial Effective Date Narrative Disclosure The maximum aggregate offering price of the securities to which the prospectus relates is $15,132,000,000.00. The prospectus is a final prospectus for the related offering."
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-10T21:25:40Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1326380/000119312526493260 Parent Directory Name Size Last Modified 0001193125-26-493260-index-headers.html 2026-12-10 16:25:40 0001193125-26-493260-index.html 2026-12-10 16:25:40 0001193125-26-493260.txt 2026-12-10 16:25:40 0001193125-26-493260-xbrl.zip 13438 2026-12-10 16:25:40 d86160d8k.htm 33572 2026-12-10 16:25:40 d86160d8k_htm.xml 3471 2026-12-10 16:25:40 d86160dex232.htm 1668 2026-12-10 16:25:40 d86160dex51.htm 8205 2026-12-10 16:25:40 FilingSummary.xml 1708 2026-12-10 16:25:40 g86160snap5.jpg 13652 2026-12-10 16:25:40 g86160snap6.jpg 9449 2026-12-10 16:25:40 gme-20261210.xsd 3178 2026-12-10 16:25:40 gme-20261210_lab.xml 17234 2026-12-10 16:25:40 gme-20261210_pre.xml 10812 2026-12-10 16:25:40 MetaLinks.json 18763 2026-12-10 16:25:40 R1.htm 38060 2026-12-10 16:25:40 report.css 2767 2026-12-10 16:25:40 Show.js 1085 2026-12-10 16:25:40 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T16:44:36Z",
+     "key": [
+      "Aaron McDade Fri, December 11, 2026 at 8:59 AM PST 2 min read GME -15.10% GME31248-USD -2.89% EBAY +3.07% BTC-USD -1.09% GameStop (GME) stock tumbled Friday after the company unveiled a significant new fundraising effort.",
+      "GameStop stock was down 10% in Friday morning trading, paring some of its earlier losses.",
+      "Even with today's declines, GameStop stock is still up about 12% for the year.",
+      "The company said in Thursday's filing that it plans to use the offering's proceeds for general corporate purposes, which could include funding the cash portion of the offer to acquire eBay (EBAY) that GameStop made earlier this year.",
+      "At Thursday's closing price of $25.23, the sale of 600 million new shares could raise as much as $15 billion at Thursday's close of $25.23 before any fees go to Jefferies (JEF), the offering's sales agent. (GME ) Go deeper with AlphaSpace 21.42 -3.81 (-15.10%) As of 1:15:34 PM EST.",
+      "Days later, eBay rejected the offer, calling it \"neither credible nor attractive.\" In Thursday's filing, GameStop said it now owns about 9.9% of eBay, with a stake of about 43.39 million shares, and that it had about $5.2 billion in cash and other investments on hand as of the end of October."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 2h 45m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 2h 45m S&P 500 7,107.90 +61.33 +0.87% Dow 30 49,327.57 +178.98 +0.36% Nasdaq 23,665.68 +331.34 +1.42% Russell 2000 2,665.94 +12.92 +0.49% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.04 -3.19 -12.15% Gold 3,747.90 +2.10 +0.06% Bitcoin USD 46,858.47 -534.42 -1.13% Crude Oil Jan 27 77.26 -4.65 -5.68% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT GameStop stock drops on new fundraising effort. Investors don't seem to love the idea. Aaron McDade Fri, December 11, 2026 at 8:59 AM PST 2 min read GME -15.10% GME31248-USD -2.89% EBAY +3.07% BTC-USD -1.09% GameStop (GME) stock tumbled Friday after the company unveiled a significant new fundraising effort. After last night's closing bell, the video game retailer said in an SEC filing that it is opening a new offering to sell up to 600 million new shares. If it sold all those shares, GameStop would have about 1.1 billion shares outstanding, more than double the 504.89 million the company said were outstanding as of Dec. 3 in this week's earnings report. GameStop stock was down 10% in Friday morning trading, paring some of its earlier losses. Investors may be worried that their shares will be diluted by the company's plan to issue new stock. Even with today's declines, GameStop stock is still up about 12% for the year. The company said in Thursday's filing that it plans to use the offering's proceeds for general corporate purposes, which could include funding the cash portion of the offer to acquire eBay (EBAY) that GameStop made earlier this year. At Thursday's closing price of $25.23, the sale of 600 million new shares could raise as much as $15 billion at Thursday's close of $25.23 before any fees go to Jefferies (JEF), the offering's sales agent. (GME ) Go deeper with AlphaSpace 21.42 -3.81 (-15.10%) As of 1:15:34 PM EST. Market Open. In May, the retailer made a half cash, half stock offer to acquire eBay for $125 per share, valuing the firm at about $55.5 billion. GameStop said at the time it would fund the deal with a combination of cash and outside financing. Days later, eBay rejected the offer, calling it \"neither credible nor attractive.\" In Thursday's filing, GameStop said it now owns about 9.9% of eBay, with a stake of about 43.39 million shares, and that it had about $5.2 billion in cash and other investments on hand as of the end of October. The news rounds out a busy week for GameStop, which also reported earnings on Tuesday. The retailer's sales and profits fell short of estimates. It also disclosed that it had sold its stockpile of 3,858 bitcoin (BTC-USD) during the quarter for about $328.7 million. That's a sizable loss after investing $500 million to buy the cryptocurrency in 2025, but still well above the roughly $180 million that those coins would be worth at Friday's prices after bitcoin's recent crash. An advertisement for the latest installment of the action-adventure video game \"Grand Theft Auto VI\" is seen at a GameStop store in New York on Nov. 19, 2026. (Ryan Murphy/AFP via Getty Images) \u00b7 RYAN MURPHY via Getty Images Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/game-stop-s-better-than-expected-revenue-in-collectibles-business-drove-strength-in-the-quarter-says-analyst/cN58h8MR9yA?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T16:16:12Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.42% SPY0.93% QQQ1.81% Trending NFLX3.57% NOW3.81% RH18.01% LTC12.30% META5.49% PL7.20% CORT7.18% AGLT13.03% CLF4.80% AXSM1.83% HomeNewsMarketsEquityGameStop\u2019s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst Advertisement|Remove ads.",
+      "GameStop\u2019s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst Needham raised its GameStop price target to $35 from $33 and maintained a \u2018Buy\u2019 rating following the company\u2019s third-quarter results, according to The Fly.",
+      "Earlier this week, GameStop reported that collectibles sales jumped 47% year over year to $376.6 million, accounting for 50.5% of its total third-quarter net sales.",
+      "Read Next FDA\u2019s Extension Is A \u2018Constructive Signal\u2019 For Corcept, Says HC Wainwright \u2013 Analyst Sees Over 120% Upside Potential In CORT Stock Arnab Paul According to The Fly, Needham analyst Stefanos Crist raised the firm's price target on GameStop to $35 from $33 while maintaining a \u2018Buy\u2019 rating.",
+      "At the time of writing, GME stock traded 10% lower, while EBAY shares traded 2.6% higher.",
+      "GameStop's collectibles sales jumped 47% year-over-year to $376.6 million, accounting for 50.5% of total Q3 net sales."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.42% SPY0.93% QQQ1.81% Trending NFLX3.57% NOW3.81% RH18.01% LTC12.30% META5.49% PL7.20% CORT7.18% AGLT13.03% CLF4.80% AXSM1.83% HomeNewsMarketsEquityGameStop\u2019s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst Advertisement|Remove ads. GameStop\u2019s Better-Than-Expected Revenue In Collectibles Business Drove Strength In The Quarter, Says Analyst Needham raised its GameStop price target to $35 from $33 and maintained a \u2018Buy\u2019 rating following the company\u2019s third-quarter results, according to The Fly. A Gamestop store is seen in Union Square on April 04, 2025 in New York City. (Photo by Michael M. Santiago/Getty Images) Heera Hari\u00b7Stocktwits Published Dec 11, 2026 | 11:16 AM EST Share \u00b7 Add us on Analyst Stefanos Crist said better-than-expected collectibles revenue drove more than 1,200 basis points of year-over-year gross margin expansion. Earlier this week, GameStop reported that collectibles sales jumped 47% year over year to $376.6 million, accounting for 50.5% of its total third-quarter net sales. On Thursday, the company filed to offer up to 600 million additional shares. Advertisement|Remove ads. GameStop Corp. (GME) shares were in focus on Friday after Needham raised its price target on the stock, highlighting the retailer\u2019s collectibles business, which helped drive a sharp expansion in gross margin in the third quarter. However, the stock was on track for a fourth consecutive session of losses, after the company filed on Thursday to offer up to 600 million additional shares. GameStop said proceeds could be used for general corporate purposes, including funding part of the cash consideration for its proposed acquisition of eBay Inc. (EBAY). Read Next FDA\u2019s Extension Is A \u2018Constructive Signal\u2019 For Corcept, Says HC Wainwright \u2013 Analyst Sees Over 120% Upside Potential In CORT Stock Arnab Paul According to The Fly, Needham analyst Stefanos Crist raised the firm's price target on GameStop to $35 from $33 while maintaining a \u2018Buy\u2019 rating. Advertisement|Remove ads. At the time of writing, GME stock traded 10% lower, while EBAY shares traded 2.6% higher. Needham\u2019s Take On GameStop Needham attributed the margin improvement to a combination of product mix and dynamic pricing in the collectibles category, noting that stronger demand for trading cards has allowed retailers to raise prices above manufacturers' suggested retail prices (MSRP). Looking ahead, the firm is modeling flat margins for next year. Its outlook assumes slightly lower margins in collectibles, offset by improvements in the company's overall product mix, according to a report published by Investing.com. Advertisement|Remove ads. However, Needham sees potential upside to its estimates from growth in Power Packs, kiosks and other new collectibles initiatives. The firm also pointed to the potential for GameStop to generate returns from its substantial cash position. Needham views the long-term trends supporting the collectibles category as sustainable, although the company could face tougher year-over-year comparisons in the coming year, Investing.com reported. Earlier this week, GameStop reported its third-quarter earnings, with net sales falling 9.1% year-over-year to $746 million, primarily due to planned store closures and the sale of its French business. However, operating income reached a third-quarter record of $163.7 million, compared with $41.3 million a year earlier. Advertisement|Remove ads. GameStop's collectibles sales jumped 47% year-over-year to $376.6 million, accounting for 50.5% of total Q3 net sales. Adjusted net income, on the other hand, increased to $175.3 million from $139.3 million. GameStop submitted a non-binding offer of $125 per share in cash and stock in May, which eBay's board rejected. GameStop held approximately 43.4 million eBay shares, representing about 9.9% of the company, as of December 7. Retail\u2019s Take On GME On Stocktwits, retail sentiment around GME "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...0 shares through Jefferies as agent on 504,885,143 outstanding, +119%; proceeds may fund part of the cash for the proposed eBay acquisition; 140m shares sold before for ~$3.5bn; n:GME market value $14.7bn; z:GME share-sale chance 5.8% vs 0.9%); RH (letter: revenue $909m +2.9% vs 5.5% guided midpoint; mortgage rates mid-6% \u2192 mid-7%; FY growth 2.7\u20133.2%, Q4 7\u20139%; net debt $2,276m = 4.6\u00d7 EBITDA \u2248 1.4\u00d7 market value; term loans due Oct 20, 20..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...APO, BX, KKR, OWL, BLK); (t3, reported) \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings\u2026\" (GME, RH, MEI, COTY, CAPL, MATW); (t4, verified) \"The..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *After-hours readings (mine, ~04:30Z):* LULU \u22127.2%, SNPS +6.5%, AVAV +17.1% (not in the watch's flags; possibly outside the scan), GME \u22125.0%, BRZE +0.2%, CASY \u22120.7%, PLAY +0.9%, CHWY \u22120.0%, CPB \u22120.3%, NVDA +0.1%, AVGO \u22120.4%, ADBE \u22120.6%, COGT \u22120.8%, ANNX +2.1%, CHTR \u22120.5%, FRHC +1.5%, AAON +4.4% (MOD's partner), NVT +0.3%, VRT \u22120.5%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.279640706445597,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "UAL",
+   "company": "United Airlines Holdings, Inc.",
+   "move": 0.1051394731215809,
+   "z": 3.555485070733288,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.45973287489054265,
+   "parts": {
+    "surprise": 0.302,
+    "unexplained": 0.696,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ],
+   "attention": 0.02232779839176725,
+   "bars": 28,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-holdings-ual-moved-161914857.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T16:19:14Z",
+     "key": [
+      "Al Bentley Fri, December 11, 2026 at 8:19 AM PST 4 min read UAL +10.48% CL=F -5.73% United Airlines Holdings (UAL) jumped after a sharp drop in international crude oil prices and easing Middle East risks reduced fuel cost pressure, helping trigger a broader rally across airline stocks.",
+      "For context, United Airlines Holdings now trades at US$102.15, with the share price down 15.27% over the past month and 9.61% year to date.",
+      "The jump in United Airlines Holdings after weeks of share price weakness leaves a wide 32% gap to analyst targets.",
+      "Most Popular Narrative: 32% Undervalued On the Simply Wall St analyst consensus Narrative, United Airlines Holdings screens as undervalued, with a fair value of $149.70 against the last close at $102.15.",
+      "See why 76 investors see United Airlines Holdings as 32% undervalued.",
+      "Result: Fair Value of $149.70 (UNDERVALUED) Still, the narrative around United Airlines Holdings can break if fuel price swings persist or if thin pretax margins fail to turn into stronger free cash flow."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 2h 45m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 2h 45m S&P 500 7,106.41 +59.84 +0.85% Dow 30 49,324.72 +176.13 +0.36% Nasdaq 23,658.40 +324.06 +1.39% Russell 2000 2,665.90 +12.87 +0.49% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.05 -3.18 -12.13% Gold 3,746.80 +1.00 +0.03% Bitcoin USD 46,856.19 -536.70 -1.13% Crude Oil Jan 27 77.26 -4.65 -5.68% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT United Airlines Holdings (UAL) Moved Today, What Is Drawing Investors In? Al Bentley Fri, December 11, 2026 at 8:19 AM PST 4 min read UAL +10.48% CL=F -5.73% United Airlines Holdings (UAL) jumped after a sharp drop in international crude oil prices and easing Middle East risks reduced fuel cost pressure, helping trigger a broader rally across airline stocks. For context, United Airlines Holdings now trades at US$102.15, with the share price down 15.27% over the past month and 9.61% year to date. This comes even though the 3 year total shareholder return of 134.34% and 5 year total shareholder return of 155.06% point to strong longer run momentum that recent pullbacks have cooled rather than reversed. Spot other airline plays that could also benefit when fuel costs ease by scanning the list of solid balance sheet and fundamentals (25 results) for ideas beyond United Airlines Holdings. The jump in United Airlines Holdings after weeks of share price weakness leaves a wide 32% gap to analyst targets. Is that discount pointing to mispricing, or to a market that still does not trust the story? Most Popular Narrative: 32% Undervalued On the Simply Wall St analyst consensus Narrative, United Airlines Holdings screens as undervalued, with a fair value of $149.70 against the last close at $102.15. That framework ties the upside case directly to how effectively management converts premium, technology and fleet spending into cash. The main thing that has to go right is that United Airlines Holdings turns its premium, technology and fleet investments, including the United Next plan and loyalty growth, into margin expansion and stronger free cash flow while managing fuel volatility and leverage. See why 76 investors see United Airlines Holdings as 32% undervalued. Result: Fair Value of $149.70 (UNDERVALUED) Still, the narrative around United Airlines Holdings can break if fuel price swings persist or if thin pretax margins fail to turn into stronger free cash flow. Find out about the key risks to this United Airlines Holdings narrative. Another View: What The DCF Model Says About United Airlines Holdings The analyst narrative describes United Airlines Holdings as undervalued at around $149.70 fair value, yet the Simply Wall St DCF model suggests a different picture. Based on future cash flows, it points to a value of roughly $70.58 per share, which makes the current $102.15 price appear expensive. Which basis do you consider more informative: earnings multiples or cash generation potential? Look into how the SWS DCF model arrives at its fair value. UAL Discounted Cash Flow as at Dec 2026 Simply Wall St performs a discounted cash flow (DCF) on every stock in the world every day (check out United Airlines Holdings for example). We show the entire calculation in full. You can track the result in your watchlist or portfolio and be alerted when this changes, or use our stock screener to discover 31 high quality undervalued stocks. If you save a screener we even alert you when new companies match - so you never miss a potential opportunity. Next Steps Mixed views like this are exactly where your edge can come from. Move quickly, weigh both sides of United Airlines Holdings, then drill into the 5 key rewards and 3 important warning signs Looking for more investment ideas beyond United Airlines Holdings? Do not stop with United Airlines Holdings. Use the tools at hand to hunt "
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-declines-more-220003208.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T22:00:03Z",
+     "key": [
+      "Elsewhere, the Dow saw a downswing of 3.13%, while the tech-heavy Nasdaq depreciated by 3.03%.",
+      "The airline's stock has dropped by 10.18% in the past month, falling short of the Transportation sector's gain of 0.82% and the S&P 500's loss of 3.74%.",
+      "Investors will be eagerly watching for the performance of United Airlines in its upcoming earnings disclosure.",
+      "The company's upcoming EPS is projected at $1.32, signifying a 57.42% drop compared to the same quarter of the previous year.",
+      "Regarding the entire year, the Zacks Consensus Estimates forecast earnings of $7.13 per share and revenue of $68.48 billion, indicating changes of -32.86% and +15.93%, respectively, compared to the previous year.",
+      "The Zacks Rank system, which ranges from #1 (Strong Buy) to #5 (Strong Sell), has an impressive outside-audited track record of outperformance, with #1 stocks generating an average annual return of +25% since 1988."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 2h 45m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 2h 45m S&P 500 7,106.41 +59.84 +0.85% Dow 30 49,324.72 +176.13 +0.36% Nasdaq 23,658.40 +324.06 +1.39% Russell 2000 2,665.90 +12.87 +0.49% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.05 -3.18 -12.13% Gold 3,746.80 +1.00 +0.03% Bitcoin USD 46,856.19 -536.70 -1.13% Crude Oil Jan 27 77.26 -4.65 -5.68% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT United Airlines (UAL) Declines More Than Market: Some Information for Investors Zacks Equity Research Thu, December 10, 2026 at 2:00 PM PST 3 min read UAL +10.57% ^GSPC +0.83% ^DJI +0.38% ^IXIC +1.31% United Airlines (UAL) ended the recent trading session at $102.15, demonstrating a -3.92% change from the preceding day's closing price. This change lagged the S&P 500's daily loss of 2.91%. Elsewhere, the Dow saw a downswing of 3.13%, while the tech-heavy Nasdaq depreciated by 3.03%. The airline's stock has dropped by 10.18% in the past month, falling short of the Transportation sector's gain of 0.82% and the S&P 500's loss of 3.74%. Investors will be eagerly watching for the performance of United Airlines in its upcoming earnings disclosure. The company's upcoming EPS is projected at $1.32, signifying a 57.42% drop compared to the same quarter of the previous year. Alongside, our most recent consensus estimate is anticipating revenue of $18.57 billion, indicating a 20.61% upward movement from the same quarter last year. Regarding the entire year, the Zacks Consensus Estimates forecast earnings of $7.13 per share and revenue of $68.48 billion, indicating changes of -32.86% and +15.93%, respectively, compared to the previous year. Investors should also note any recent changes to analyst estimates for United Airlines. These recent revisions tend to reflect the evolving nature of short-term business trends. Hence, positive alterations in estimates signify analyst optimism regarding the business and profitability. Research indicates that these estimate revisions are directly correlated with near-term share price momentum. Investors can capitalize on this by using the Zacks Rank. This model considers these estimate changes and provides a simple, actionable rating system. The Zacks Rank system, which ranges from #1 (Strong Buy) to #5 (Strong Sell), has an impressive outside-audited track record of outperformance, with #1 stocks generating an average annual return of +25% since 1988. Over the past month, the Zacks Consensus EPS estimate has moved 1.24% higher. Right now, United Airlines possesses a Zacks Rank of #3 (Hold). Looking at valuation, United Airlines is presently trading at a Forward P/E ratio of 14.91. This represents a premium compared to its industry average Forward P/E of 11.84. Meanwhile, UAL's PEG ratio is currently 1.13. The PEG ratio is similar to the widely-used P/E ratio, but this metric also takes the company's expected earnings growth rate into account. Transportation - Airline stocks are, on average, holding a PEG ratio of 1.13 based on yesterday's closing prices. The Transportation - Airline industry is part of the Transportation sector. At present, this industry carries a Zacks Industry Rank of 175, placing it within the bottom 30% of over 250 industries. The Zacks Industry Rank assesses the strength of our separate industry groups by calculating the average Zacks Rank of the individual stocks contained within the groups. Our research shows that the top 50% rated industries outperform the bottom half by a factor of 2 to 1. Ensure to harness Zacks.com to stay updated with all these stock-shifting metrics, among others, in the next trading sessions. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report United Airlines Holdings Inc (UAL) : Free"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.555485070733288,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DAL",
+      0.86,
+      0.08065
+     ],
+     [
+      "AAL",
+      0.79,
+      0.09433
+     ],
+     [
+      "ALK",
+      0.78,
+      0.1212
+     ],
+     [
+      "ALGT",
+      0.72,
+      0.12387
+     ],
+     [
+      "LUV",
+      0.7,
+      0.0828
+     ]
+    ]
+   }
+  },
+  {
+   "t": "HP",
+   "company": "Helmerich & Payne, Inc.",
+   "move": -0.08199542603901666,
+   "z": -3.0180491566082566,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4557827715486749,
+   "parts": {
+    "surprise": 0.223,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "59 stocks moved closely with it over the year",
+    "cash covers about 1.4 quarters of losses"
+   ],
+   "attention": 0.02160478761460132,
+   "bars": 19,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "- [Yahoo on HP and Barclays](https://finance.yahoo.com/news/hp-hpq-stock-up-10-150000000.html)..."
+    },
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "- HP +11%: it beat expectations and Barclays (a bank) raised its price target. - Ingles Markets -8.5%: quarterly profit down 28%. **Unexplained:** EyePoint +27%, Zion Oil -19%, Central Garden -7.5%, National Presto +5%, Coca-Cola Consolidated +6%, PennantPark +8..."
+    },
+    {
+     "at": "2026-11-25",
+     "kind": "me",
+     "text": "...d blamed rising memory prices for customers cutting their plans. Whether that spreads to other chip stocks is untested. - **Urban Outfitters -13%, Workday and Nutanix -7% or more, HP +2%.** **Tomorrow morning** - **8:30 a.m. ET:** GDP, personal income and spending with the PCE inflation reading, durable-goods orders, and jobless claims (moved up from Thursday). This is the day's main market-wide event. - **Deere** before the open (call ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.0180491566082566,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NBR",
+      0.79,
+      -0.0598
+     ],
+     [
+      "PTEN",
+      0.78,
+      -0.08818
+     ],
+     [
+      "COP",
+      0.69,
+      -0.04416
+     ],
+     [
+      "APA",
+      0.68,
+      -0.06333
+     ],
+     [
+      "OVV",
+      0.67,
+      -0.05077
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LUV",
+   "company": "SOUTHWEST AIRLINES CO",
+   "move": 0.08280417474007962,
+   "z": 2.912198293718735,
+   "wave": 0.4455161690711975,
+   "mover": true,
+   "score": 0.44374980674696435,
+   "parts": {
+    "surprise": 0.203,
+    "unexplained": 0.753,
+    "news": 0.3,
+    "reach": 0.972,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "36 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ],
+   "attention": 0.01954345078843263,
+   "bars": 26,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.cfodive.com/news/dave-busters-taps-southwest-alum-reid-grandle-cfo-compensation/877041/?.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.4455161690711975,
+    "own": 2.912198293718735,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "AAL",
+      0.12
+     ],
+     [
+      "DAL",
+      0.11
+     ],
+     [
+      "ALK",
+      0.1
+     ],
+     [
+      "ALGT",
+      0.1
+     ]
+    ],
+    "reaches": [
+     [
+      "DAL",
+      0.73,
+      0.08065
+     ],
+     [
+      "AAL",
+      0.71,
+      0.09433
+     ],
+     [
+      "ALK",
+      0.7,
+      0.1212
+     ],
+     [
+      "UAL",
+      0.7,
+      0.10514
+     ],
+     [
+      "ALGT",
+      0.69,
+      0.12387
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "CVX",
+   "score": 0.4435786180932318,
+   "attention": 0.019515590523581313,
+   "reasons": [
+    "most of the move is its own",
+    "5 stories name it",
+    "75 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ]
+  },
+  {
+   "t": "DAL",
+   "score": 0.44107751949586077,
+   "attention": 0.01911304663662815,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "20 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ]
+  },
+  {
+   "t": "CAL",
+   "score": 0.43532274065215587,
+   "attention": 0.01821808316827787,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "36 stocks moved closely with it over the year",
+    "moved against its wave (+2.9 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "PFG",
+   "score": 0.4340551129817405,
+   "attention": 0.018026648180258526,
+   "reasons": [
+    "most of the move is its own",
+    "77 stocks moved closely with it over the year",
+    "in the last note's theme 'Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft'"
+   ]
+  },
+  {
+   "t": "ACDC",
+   "score": 0.428776306084421,
+   "attention": 0.017250843832120184,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "14 stocks moved closely with it over the year",
+    "cash covers about 0.5 quarters of losses"
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.42711458211548214,
+   "attention": 0.017013605718562228,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "moved against its wave (-2.0 usual days against a wave of +0.5)",
+    "in the last note's theme \"The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too\""
+   ]
+  },
+  {
+   "t": "AAL",
+   "score": 0.41846685840346437,
+   "attention": 0.015830666808218034,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "29 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ]
+  },
+  {
+   "t": "HBAN",
+   "score": 0.406843889487192,
+   "attention": 0.014369255964859185,
+   "reasons": [
+    "189 stocks moved closely with it over the year",
+    "in the last note's theme 'Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft'"
+   ]
+  },
+  {
+   "t": "SHOE",
+   "score": 0.37539193447608576,
+   "attention": 0.011056199337683599,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "moved against its wave (+2.5 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "RBCAA",
+   "score": 0.3723158546865081,
+   "attention": 0.010776386427043365,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "206 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "LSCC",
+   "score": 0.36683352723362905,
+   "attention": 0.010295132763617883,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "96 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "HAL",
+   "score": 0.36667404244458196,
+   "attention": 0.010281459209671535,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "62 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "CRWV",
+   "score": 0.3648585966668189,
+   "attention": 0.010127084634273371,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.4)",
+    "in the last note's theme \"The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too\""
+   ]
+  },
+  {
+   "t": "GMED",
+   "score": 0.36438830593026333,
+   "attention": 0.01008747335428343,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "moved against its wave (+2.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.36237355383774467,
+   "attention": 0.009919522562543498,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too\""
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.35119808061166463,
+   "attention": 0.009037439090411851,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "moved against its wave (-2.2 usual days against a wave of +0.4)"
+   ]
+  },
+  {
+   "t": "BKV",
+   "score": 0.3505816779575829,
+   "attention": 0.00899113560351278,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "moved against its wave (+2.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "OXY",
+   "score": 0.35040830486301733,
+   "attention": 0.008978154807913367,
+   "reasons": [
+    "78 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%'"
+   ]
+  },
+  {
+   "t": "ALK",
+   "score": 0.343910238884793,
+   "attention": 0.008504911612872822,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "47 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ALGT",
+   "score": 0.3437697785060795,
+   "attention": 0.008494962410910991,
+   "reasons": [
+    "most of the move is its own",
+    "26 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.0% against 0.3% usually"
+   ]
+  }
+ ]
+}

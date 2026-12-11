@@ -1,0 +1,749 @@
+{
+ "asof": "2026-12-10",
+ "at": "2026-12-11T18:08:10Z",
+ "calls": [],
+ "case_sha": "9cd765301f963d54",
+ "check": "2026-12-11T1808Z",
+ "claims_noted": 10,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: UAL, DAL, ALGT, ULCC, ALK, JBLU, LUV, AAL (DAL~JBLU by s25; UAL~ULCC by p:UAL~ULCC; DAL~UAL by p:DAL~UAL; DAL~LUV by p:DAL~LUV; DAL~ULCC by p:DAL~ULCC; ALGT~DAL by p:ALGT~DAL; ALGT~ALK by p:ALGT~ALK; ALGT~UAL by p:ALGT~UAL; ALGT~LUV by p:ALGT~LUV; ALGT~ULCC by p:ALGT~ULCC; ALGT~JBLU by p:ALGT~JBLU; ALK~UAL by p:ALK~UAL; ALK~DAL by p:ALK~DAL; ALK~LUV by p:ALK~LUV; ALK~ULCC by p:ALK~ULCC; JBLU~ULCC by p:JBLU~ULCC; JBLU~UAL by p:JBLU~UAL; JBLU~LUV by p:JBLU~LUV; LUV~UAL by p:L"
+  },
+  "c2": {
+   "text": "movers tied together: CVX, MTDR, EOG, FANG (CVX~EOG by p:CVX~EOG; CVX~MTDR by p:CVX~MTDR; EOG~MTDR by p:EOG~MTDR; FANG~MTDR by p:FANG~MTDR)"
+  },
+  "c3": {
+   "text": "movers tied together: HP, ACDC, HAL, PTEN (HP~PTEN by p:HP~PTEN; ACDC~PTEN by p:ACDC~PTEN; ACDC~HP by p:ACDC~HP; HAL~PTEN by p:HAL~PTEN; HAL~HP by p:HAL~HP)"
+  },
+  "c4": {
+   "text": "movers tied together: GRNT, NOG (GRNT~NOG by p:GRNT~NOG)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.05 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +0.1% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -0.1% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -5.6% since the close (its usual day: 3.7%)"
+  },
+  "f:GME:1": {
+   "text": "GME share-sale filing (424B5) at 2026-12-10T21:21Z: S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares -- S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp. Table 1: Newly Registered and Carry Forward S",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227dexfilingfees.htm"
+  },
+  "f:GME:2": {
+   "text": "GME 8-K 8.01 at 2026-12-10T21:25Z: false 0001326380 0001326380 2026-12-10 2026-12-10 -- Item 8.01 Other Events. On December 10, 2026, GameStop Corp., a Delaware corporation (the \u201cCompany\u201d), filed a prospectus supplement (the \u201cProspectus Supplement\u201d) with the Securities and Exchange Commission (the \u201cSEC\u201d) in connection with the Company\u2019s \u201cat-the-market offering\u201d program (the \u201cOffering\u201d) for the offer and sale from time to time through Jefferies LLC (the \u201cSales Agent\u201d) of up to 600,000,000 shares ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm"
+  },
+  "f:JOUT:1": {
+   "text": "JOUT results report (8-K 2.02) at 2026-12-11T12:30Z: Johnson Outdoors Reports Results for Fiscal Year 2026 -- EXHIBIT 99.1 Johnson Outdoors Reports Results for Fiscal Year 2026 RACINE, Wis., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Johnson Outdoors Inc. (Nasdaq:JOUT), a leading global innovator of outdoor recreation equipment and technology, today announced operating results for the fiscal year ending October 2, 2026. \u201cFiscal year 2026 was a year of solid progress as we delivered 6 percent sales growth",
+   "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm"
+  },
+  "f:RH:1": {
+   "text": "RH results report (8-K 2.02) at 2026-12-10T21:21Z: RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS -- Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS \u200b CORTE MADERA, Calif.--(BUSINESS WIRE)--RH (NYSE: RH) has released its financial results for the third quarter ended October 31, 2026, in a shareholder letter from Chairman and Chief Executive Officer Gary Friedman, available on the Investor Relations section of its website at ir.rh.com. \u200b RH leadership will host a live conference",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm"
+  },
+  "f:RH:2": {
+   "text": "RH results report (8-K 2.02) at 2026-12-11T11:04Z: THIRD QUARTER 2026 -- Exhibit 99.2 \u200b THIRD QUARTER 2026 FINANCIAL RESULTS AND SHAREHOLDER LETTER \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b \u200b CORRECTING AND REPLACING RH REPORTS THIRD QUARTER 2026 RESULTS \u200b In a shareholder letter released on December 10, 2026, the Fiscal 2026 outlook range for adjusted EBITDA margin was incorrect due to a miscalculation. The corrected adjusted EBITDA margin outlook for Fiscal 2026 is 12.7% to 13.0%. The miscalculation did not affect th",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-ex99d2.htm"
+  },
+  "g:1311": {
+   "text": "Crude Petroleum & Natural Gas: the median of its 46 checked stocks moved -4.5%"
+  },
+  "g:1389": {
+   "text": "Oil & Gas Field Services, NEC: the median of its 12 checked stocks moved -3.8%"
+  },
+  "g:2911": {
+   "text": "Petroleum Refining: the median of its 12 checked stocks moved -4.3%"
+  },
+  "g:3533": {
+   "text": "Oil & Gas Field Machinery & Equipment: the median of its 11 checked stocks moved -4.0%"
+  },
+  "g:4512": {
+   "text": "Air Transportation, Scheduled: the median of its 10 checked stocks moved +10.0%"
+  },
+  "h:BHF": {
+   "text": "BHF against the market, last sessions: 12-04 -1.2%, 12-07 -17.5%, 12-08 +3.8%, 12-09 -2.2%, 12-10 -9.9%; flagged before: 12-10 17:37Z -9.4%"
+  },
+  "h:GME": {
+   "text": "GME against the market, last sessions: 12-04 -0.4%, 12-07 +2.3%, 12-08 -1.4%, 12-09 -0.4%, 12-10 +0.8%; flagged before: 12-11 04:58Z -13.1%; 12-11 13:34Z -14.0%"
+  },
+  "h:MEI": {
+   "text": "MEI against the market, last sessions: 12-04 -5.3%, 12-07 -0.8%, 12-08 +1.9%, 12-09 +0.7%, 12-10 -47.0%; flagged before: 12-10 04:18Z -28.1%; 12-10 13:30Z -30.8%; 12-10 17:37Z -55.1%"
+  },
+  "h:PFG": {
+   "text": "PFG against the market, last sessions: 12-04 +1.3%, 12-07 -1.7%, 12-08 +0.8%, 12-09 -0.9%, 12-10 -6.6%; flagged before: 12-10 17:37Z -5.6%; 12-11 13:34Z -5.5%"
+  },
+  "h:RH": {
+   "text": "RH against the market, last sessions: 12-04 +2.1%, 12-07 -5.9%, 12-08 -1.8%, 12-09 +0.8%, 12-10 -2.4%; flagged before: 12-11 04:36Z -12.1%; 12-11 04:58Z -12.1%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.8%, Nasdaq 100 (QQQ) +1.6%, Russell 2000 (IWM) +0.6%, S&P 500 futures +0.7%, VIX -10.7% (in session)"
+  },
+  "m:BHF": {
+   "text": "BHF (Brighthouse Financial, Inc.; Life Insurance) -12.8% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "m:CAL": {
+   "text": "CAL (CALERES INC; Footwear, (No Rubber)) +12.1% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:CVX": {
+   "text": "CVX (CHEVRON CORP; Petroleum Refining) -5.1% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:DAL": {
+   "text": "DAL (DELTA AIR LINES, INC.; Air Transportation, Scheduled) +8.1% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:GME": {
+   "text": "GME (GameStop Corp.; Retail-Computer & Computer Software Stores) -14.8% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:INSW": {
+   "text": "INSW (International Seaways, Inc.; Water Transportation) -7.3% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:JOUT": {
+   "text": "JOUT (JOHNSON OUTDOORS INC; Sporting & Athletic Goods, NEC) -22.8% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+8%)"
+  },
+  "m:LSCC": {
+   "text": "LSCC (LATTICE SEMICONDUCTOR CORP; Semiconductors & Related Devices) +10.5% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:MEI": {
+   "text": "MEI (METHODE ELECTRONICS INC; Electronic Connectors) +25.2% since the close (in session), outside its 2-in-3 range (-15%..+19%)"
+  },
+  "m:PFG": {
+   "text": "PFG (PRINCIPAL FINANCIAL GROUP INC; Accident & Health Insurance) -6.2% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:RH": {
+   "text": "RH (RH; Retail-Furniture Stores) -18.9% since the close (in session), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "m:UAL": {
+   "text": "UAL (United Airlines Holdings, Inc.; Air Transportation, Scheduled) +10.5% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "n:BHF": {
+   "text": "BHF accounts: market value $1.8 bn; long-term debt $3.2 bn (2026-09-30); revenue $5.7 bn over the four quarters to 2026-09-30; net income $680.0 m over the four quarters to 2026-09-30"
+  },
+  "n:GME": {
+   "text": "GME accounts: market value $14.7 bn; cash and equivalents $5.1 bn (2026-10-31; investments not counted); revenue $3.5 bn over the four quarters to 2026-10-31; net income $849.5 m over the four quarters to 2026-10-31"
+  },
+  "n:JOUT": {
+   "text": "JOUT accounts: market value $437.0 m; cash and equivalents $175.2 m (2026-07-03; investments not counted); long-term debt $0 (2026-07-03); revenue $660.9 m over the four quarters to 2026-07-03; net income $-8.0 m over the four quarters to 2026-07-03; that cash alone covers about 87.7 quarters of such losses"
+  },
+  "n:RH": {
+   "text": "RH accounts: market value $1.6 bn; cash and equivalents $103.9 m (2026-10-31; investments not counted); net income $67.4 m over the four quarters to 2026-10-31"
+  },
+  "p:CAL~SHOE": {
+   "text": "CAL and SHOE: market-adjusted daily returns correlated 0.66 over the last 250 sessions; SHOE +8.4% since the close"
+  },
+  "p:INSW~LPG": {
+   "text": "INSW and LPG: market-adjusted daily returns correlated 0.72 over the last 250 sessions; LPG -6.1% since the close"
+  },
+  "p:PFG~CNO": {
+   "text": "PFG and CNO: market-adjusted daily returns correlated 0.59 over the last 250 sessions; CNO -2.0% since the close"
+  },
+  "p:PFG~LNC": {
+   "text": "PFG and LNC: market-adjusted daily returns correlated 0.57 over the last 250 sessions; LNC -2.9% since the close"
+  },
+  "p:PFG~MET": {
+   "text": "PFG and MET: market-adjusted daily returns correlated 0.68 over the last 250 sessions; MET -2.0% since the close"
+  },
+  "p:PFG~PRU": {
+   "text": "PFG and PRU: market-adjusted daily returns correlated 0.60 over the last 250 sessions; PRU -2.1% since the close"
+  },
+  "p:PFG~VOYA": {
+   "text": "PFG and VOYA: market-adjusted daily returns correlated 0.58 over the last 250 sessions; VOYA -1.5% since the close"
+  },
+  "p:RH~ARHS": {
+   "text": "RH and ARHS: market-adjusted daily returns correlated 0.51 over the last 250 sessions; ARHS +7.1% since the close"
+  },
+  "p:RH~BLDR": {
+   "text": "RH and BLDR: market-adjusted daily returns correlated 0.54 over the last 250 sessions; BLDR +6.3% since the close"
+  },
+  "p:RH~FND": {
+   "text": "RH and FND: market-adjusted daily returns correlated 0.58 over the last 250 sessions; FND +3.9% since the close"
+  },
+  "p:RH~HD": {
+   "text": "RH and HD: market-adjusted daily returns correlated 0.53 over the last 250 sessions; HD +1.4% since the close"
+  },
+  "p:RH~WSM": {
+   "text": "RH and WSM: market-adjusted daily returns correlated 0.56 over the last 250 sessions; WSM +0.7% since the close"
+  },
+  "r:oil": {
+   "text": "the stocks that moved most with oil over the year, today: CF -4.2% (its rate implies -1.2%), OXY -4.4% (its rate implies -0.9%), EGY -4.2% (its rate implies -1.2%), LXU -3.6% (its rate implies -1.4%), GTE -2.8% (its rate implies -1.8%), KOS -7.6% (its rate implies -2.3%)"
+  },
+  "s1": {
+   "text": "2026-12-11T17:20Z finance.yahoo.com: Johnson Outdoors Inc (JOUT) (Q4 2026) Earnings Call Highlights: Full-Year Sales Rise 6% and ... -- AI-generated: Johnson Outdoors Inc (JOUT) posted $629 million in fiscal 2026 sales and $8.3 million in net income, though a 22% fourth-quarter sales decline and widening quarterly operating loss tempered the",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoors-inc-jout-q4-172023033.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-11T17:17Z finance.yahoo.com: Lattice Semiconductor Called 'Top Pick' For 2027 -- Lattice Semiconductor on Friday was named a \"top pick for 2027\" by a Wall Street firm. LSCC stock rose on the news.",
+   "url": "https://finance.yahoo.com/m/15faa098-bddd-3baf-a838-a83cab3ba086/lattice-semiconductor-called.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-10T21:20Z www.tikr.com: MetLife Sinks 8%, Brighthouse Down 12% as Life Insurers Sell Off Together -- Key TakeawaysMetLife fell 8% today as life insurers sold off, led by Brighthouse Financial and Prudential Financial, with no MetLife news behind it. Apollo Global Management and Blackstone fell too, the day after the Fed\u2019s quarter-point rate hike.",
+   "url": "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together?ref=yahoofinance&tlnk=yf-261210-p4pf35cg&.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-11T15:05Z www.proactiveinvestors.com: Johnson Outdoors' steep fourth-quarter earnings miss overshadows return to annual profitability -- Johnson Outdoors (NASDAQ: JOUT) reported a fourth-quarter net loss of $12.7 million, or $1.24 per share, well below the loss of $0.60 per share analysts expected. Fourth-quarter net sales fell 23.5% to $103.9 million from $135.8 million a year earlier, below the $125.3 million analyst...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103413/johnson-outdoors-steep-fourth-quarter-earnings-miss-overshadows-return-to-annual-profitability-1103413.html?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-11T17:33Z www.fool.com: Why JetBlue Airways Stock Soared Today -- One key metric is moving in the right direction for the low-cost airline.",
+   "url": "https://www.fool.com/investing/2026/12/11/why-jetblue-airways-stock-soared-today/?.tsrc=rss"
+  },
+  "s29": {
+   "text": "2026-12-11T17:07Z finance.yahoo.com: Principal Financial locked out 11M retirement savers, and nobody knows why -- About 11 million people were locked out of their Principal Financial retirement savings accounts, with no restoration date or cause announced. Scott Melker discusses the details. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+   "url": "https://finance.yahoo.com/video/principal-financial-locked-out-11m-retirement-savers-and-nobody-knows-why-170708592.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-11T12:17Z finance.yahoo.com: Johnson Outdoor: Fiscal Q4 Earnings Snapshot -- (JOUT) on Friday reported a loss of $12.7 million in its fiscal fourth quarter.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoor-fiscal-q4-earnings-121702517.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-11T16:07Z www.cbsnews.com: Principal Financial 401(k) plan users locked out of their accounts -- Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
+   "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-11T14:38Z finance.yahoo.com: Cyberattacks hit Australia, weigh on Huntington Bank stock -- Huntington Bancshares (HBAN) stock is falling in response to a newly reported cyber incident, coming at a time when the banking sector has come under pressure. The 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian review the cyberattacks targeting both Huntington and various companies across Australia.",
+   "url": "https://finance.yahoo.com/video/cyberattacks-hit-australia-weigh-on-huntington-bank-stock-143819589.html?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-11T07:43Z www.fool.com: Methode (MEI) Q2 2027 Earnings Call Transcript -- Strong data center demand meets stubborn inflation pressure.",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/methode-mei-q2-2027-earnings-call-transcript/?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-11T17:03Z finance.yahoo.com: Stock Market Today: Nasdaq Jumps After Sell-Off; Broadcom, Shopify, Meta Lead Nasdaq-100 (Live Coverage) -- The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+   "url": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+  },
+  "s38": {
+   "text": "2026-12-11T16:03Z finance.yahoo.com: Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers -- On this episode of Stock Movers: - RH (RH) shares tumble after the upscale furniture firm reported net revenue for the third quarter that missed the average analyst estimate. - Magnum Ice Cream Company (MICC) shares rise the most since May, after Reuters reported the firm has \"attracted takeover interest,\" citing six industry specialists. - Huntington Bancshares (HBAN) f",
+   "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html?.tsrc=rss"
+  },
+  "s39": {
+   "text": "2026-12-11T14:46Z finance.yahoo.com: 3 Airline Stocks to Watch as Fuel Prices Shape the 2027 Profit Outlook -- ALGT, VLRS and ULCC face a tougher 2027 airline profit outlook. See what could help each navigate high fuel costs.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-watch-fuel-144600605.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-11T12:10Z finance.yahoo.com: Johnson Outdoor (JOUT) Reports Q4 Loss, Misses Revenue Estimates -- Johnson Outdoor (JOUT) delivered earnings and revenue surprises of -56.96% and -16.94%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoor-jout-reports-q4-121002393.html?.tsrc=rss"
+  },
+  "s41": {
+   "text": "2026-12-11T14:25Z finance.yahoo.com: Sector Update: Energy Stocks Fall Premarket Friday -- Energy stocks were falling premarket Friday, with the State Street Energy Select Sector SPDR ETF (XL",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-premarket-142507468.html?.tsrc=rss"
+  },
+  "s42": {
+   "text": "2026-12-11T14:15Z finance.yahoo.com: Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today\u2019s Market -- Dell drops after Nvidia plans a change to its chip supply model.",
+   "url": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C-planet.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-11T15:29Z www.fool.com: RH (RH) Q3 2026 Earnings Call Transcript -- Management cut full-year guidance and is weighing a real estate monetization push.",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/rh-rh-q3-2026-earnings-call-transcript/?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-11T1334Z), theme \"The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too\": Reported, with one part that only the press states. Nothing was resolved overnight. The press repeats the cause of Thursday's fall, 'the piles of debt financing' behind the data centres, and adds details: Nscale 'needs about thirty billion dollars more', expects it in early 2027 and is in talks with Nvidia about backing "
+  },
+  "t2": {
+   "text": "the last note (2026-12-11T1334Z), theme 'Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%': Reported. Brent and WTI 'fell more than 5% each' to four-month lows after the House of Representatives 'narrowly passed a resolution seeking to end' US military action against Iran without authorization from Congress, and after the International Energy Agency projected world oil demand to decline by 2.7 million barrels a day on a year earlier in the f"
+  },
+  "t3": {
+   "text": "the last note (2026-12-11T1334Z), theme 'Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft': Reported, with Principal's outage itself on the record (last note's theme 5, case 057fb29e). Principal is down a further 5.5% before the open (m:PFG), 3.9 of its usual days, after -8.7% on Thursday (my reading): about -13.7% in two days (my arithmetic), near $1.2 billion of its $21.3 billion market value this morning"
+  },
+  "t4": {
+   "text": "the last note (2026-12-11T1334Z), theme 'The household, part seven: RH the morning after: the fall narrows, and RH corrects its own outlook': Verified from RH's own filings; the reading is mine. RH is -7.5% at 13:39Z (my reading), against -12.1% after Thursday's close, about -15% early in the pre-market and -13.5% at midday in Europe (reported): the fall has roughly halved and is now inside its 2-in-3 range (-11%..+14%). At 11:04Z RH filed an amendment: its letter of Thursday miscalculated one f"
+  },
+  "x:BHF": {
+   "text": "BHF: the market carried +0.4% (beta 0.53); its industry (Life Insurance, 11 stocks) moved -1.8%; left over after the market and its drivers -13.3%"
+  },
+  "x:CAL": {
+   "text": "CAL: the market carried +1.1% (beta 1.37); 10-year yield carried +0.8% (-17.67% per point, t -3.4); left over after the market and its drivers +10.2%"
+  },
+  "x:CVX": {
+   "text": "CVX: the market carried -0.3% (beta -0.42); 10-year yield carried -0.5% (+10.31% per point, t 5.2); oil carried -0.5% (+0.08% per 1%, t 3.4); its industry (Petroleum Refining, 11 stocks) moved -4.1%; left over after the market and its drivers -3.8%"
+  },
+  "x:JOUT": {
+   "text": "JOUT: the market carried +0.5% (beta 0.60); 10-year yield carried +0.5% (-9.84% per point, t -3.5); its industry (Miscellaneous manufacturing, group 394, 9 stocks) moved +2.4%; left over after the market and its drivers -23.8%"
+  },
+  "x:LSCC": {
+   "text": "LSCC: the market carried +2.6% (beta 3.21); its industry (Semiconductors & Related Devices, 58 stocks) moved +2.7%; left over after the market and its drivers +7.9%"
+  },
+  "x:MEI": {
+   "text": "MEI: the market carried +2.8% (beta 3.47); its industry (Electronic equipment, group 367, 80 stocks) moved +2.3%; left over after the market and its drivers +22.3%"
+  },
+  "x:PFG": {
+   "text": "PFG: the market carried +0.6% (beta 0.69); its industry (Insurance carriers, group 632, 14 stocks) moved -0.6%; left over after the market and its drivers -6.8%"
+  },
+  "x:RH": {
+   "text": "RH: the market carried +1.3% (beta 1.59); 10-year yield carried +1.2% (-25.20% per point, t -5.3); left over after the market and its drivers -21.5%"
+  },
+  "z:GME": {
+   "text": "GME mosaic: at the close of 2026-12-10, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 0.6% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "At midday on Friday the market is up: the S&P 500 fund +0.8%, the Nasdaq 100 fund +1.6%, small companies +0.6%, and the fear gauge 10.7% lower (k). It gets back about a quarter of Thursday's 2.9% fall. The cause I can point to is oil: -5.6% since Thursday's close, one and a half of its usual days (d:oil), with the 10-year yield 0.05 of a point lower, a full usual day (d:10-year yield). The dollar, gold and bitcoin are quiet (d:dollar, d:gold, d:bitcoin). The press has energy as the weakest sector, -4.6%, and consumer discretionary as the strongest, +1.9% (reported). Nothing about the week's two worries was resolved: the central bank raised rates on Wednesday and the press expects 'at least two more' rises (reported), and the debt behind the data centres is still the story of the day (theme 2). What I infer: cheaper oil eases the inflation that drives the rate rises, so yields fell and stocks that suffer from high rates rose; theme 1 shows where. The count: 2,445 stocks checked, 2 outside their 9-in-10 range and 73 outside their 2-in-3 range (k); by the watch's own sorting 30 of the 73 moved with their industry, and nearly all of those are airlines (median +10.0%, g:4512) or oil companies (median -4.5%, g:1311). What changed since the note before the open: (1) a flat pre-market became a rise; (2) oil fell further, from -4.7% to -5.6%, and the airlines' gain more than doubled, from a median +4.4% to +10.0%; (3) the AI group, which rose together before the open, split in the session: chip suppliers up, the builders who borrow down (theme 2); (4) RH's fall, which had narrowed to -7.5%, widened to -18.9% after three banks cut their views of it, naming its debt (theme 3); (5) Vanda filed its defence against Bausch, so the proposal and its rejection are now first-hand (theme 5; case 1f3fd3b2); (6) the insurers fell for a third day in a rising market, Brighthouse -12.8% with no news (theme 4); (7) Principal is -6.2% on the ninth day of its outage, with a lawsuit reported and still no filing (theme 6); (8) Corcept's gain shrank from +24.6% before the open to +7.6% (single); (9) Johnson Outdoors fell 22.8% on its results (single). IDEXX, unexplained this morning, is back inside its range (+1.5%, my reading); Republic Bancorp is still -6.6% with no cause found. A note on the machine: it was replaced before this check, so the engine re-read its prices from public sources first, as its rules say; the scan's ranges come from the committed record and are unchanged. On federal funding, due to run out at midnight tonight as reported on Thursday, I found nothing newer.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "g:4512",
+   "g:1311",
+   "s37",
+   "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/?.tsrc=rss",
+   "https://finance.yahoo.com/markets/stocks/articles/pre-markets-fight-gains-big-142300088.html?.tsrc=rss",
+   "https://finance.yahoo.com/energy/articles/energy-stocks-slide-airlines-rally-145154574.html?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-11T1808Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:48:59Z",
+    "quote": "Energy is the weakest sector, down 4.6%",
+    "says": "24/7 Wall St. (Friday, 16:49Z): the S&P 500 up about 0.6% into noon a day after the indexes each fell about 3%; consumer discretionary the top sector, +1.9%; energy the weakest, -4.6%; Exxon down about 5%; Nvidia and Microsoft roughly flat",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T14:23:00Z",
+    "quote": "The outlook is expected to bring about at least two more +25 bps hikes into the new year",
+    "says": "Zacks via Yahoo (Friday, 14:23Z): the Fed raised rates by a quarter point on Wednesday to 4.00%-4.25% and at least two more rises are expected; Thursday's inflation report showed services prices rising 3.6%, the most in nearly a year and a half; Fed officials speak today",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/pre-markets-fight-gains-big-142300088.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T14:51:54Z",
+    "quote": "Brent oil fell as much as 6.2% to trade below $85 a barrel for the first time since August",
+    "says": "Bloomberg via Yahoo (Friday, 14:52Z): oil majors and oilfield service companies fell and airlines rallied as oil dropped; Brent fell as much as 6.2% to below $85 for the first time since August; oil had stayed high this year because of the war in Iran, which had lifted oil and gas stocks; airlines and cruise lines are highly sensitive to fuel prices. The page lists a Bloomberg headline: 'Stocks Halt AI-Led Rout as Oil Plunge Sinks Yields'",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/energy/articles/energy-stocks-slide-airlines-rally-145154574.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:24:14Z",
+    "quote": "said its top five customers make up about 80% of the demand it serves",
+    "says": "TIKR (Friday): IREN fell 8% after a Broadcom executive said at a bank's conference on Thursday that its top five customers make up about 80% of the demand it serves, that the share going to the 'neocloud' builders is starting to shrink, and that Broadcom is not interested in a builder's order unless one of the five owns the demand; IREN still needs to fund about $6 billion of this fiscal year's spending",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/iren-sinks-8-as-broadcom-snubs-neoclouds-we-are-not-interested?ref=yahoofinance&tlnk=yf-261211-j7fc68j2&.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:53:00Z",
+    "quote": "to spend $754.8 billion from 2027 through 2030, down from $1.27 trillion",
+    "says": "TIKR (Friday): Bloomberg Intelligence now expects the neocloud builders, CoreWeave, Nebius and IREN among them, to spend $754.8 billion from 2027 through 2030, down from $1.27 trillion; the cuts exist only in forecasts so far: CoreWeave's capital spending was $9.44 billion in the third quarter, nearly four times a year earlier; its net interest expense was more than four times its operating income last quarter",
+    "ticker": "CRWV",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/neocloud-capex-cuts-are-the-first-shoe-to-drop-per-sarah-hunt-coreweave-and-nebius-exposed?ref=yahoofinance&tlnk=yf-261211-9x4m487c&.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:02:34Z",
+    "quote": "the tenant is majority-owned by Applied Digital, which may blunt its value",
+    "says": "24/7 Wall St. (Friday): Applied Digital fell 6% despite the Dorothy 3 lease; in a filing of October 7 it carried $6.4 billion of debt against $3.7 billion of cash and restricted cash; the tenant is majority-owned by Applied Digital, which may blunt the lease's value",
+    "ticker": "APLD",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/11/applied-digital-slides-6-and-is-down-32-in-a-week-despite-a-new-1-billion-ai-data-center-lease-as-debt-worries-weigh-on-the-stock/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T15:18:07Z",
+    "quote": "has disqualified 18 proposed data center projects representing roughly 11.2 gigawatts",
+    "says": "GuruFocus via Yahoo (Friday): the Texas grid operator disqualified 18 proposed data-centre projects, about 11.2 gigawatts of demand, on Thursday; 234 of 252 under review, about 155.6 gigawatts, may proceed; developers project peak demand of 184.3 gigawatts by 2032, more than twice the grid's record of 91.1; the Financial Times reported that most prospective Texas data centres seeking power had no customer yet",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/texas-just-exposed-growing-problem-151807082.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T15:49:10Z",
+    "quote": "RH shares fell to their lowest level since September 2017",
+    "says": "Stocktwits (Friday): RH fell to its lowest since September 2017 as analysts cut it: Wells Fargo to Equal Weight with a target of $85 from $175, expecting it to move sharply lower and citing weaker demand, higher rates, possible discounting, high debt and limited free cash flow; JPMorgan to Neutral with a target of $80 from $190; TD Cowen kept Buy with a target of $100 from $190",
+    "ticker": "RH",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/rh-stock-crashes-to-over-9-year-lows-wells-fargo-flags-high-debt-cash-flow-concerns/cN58gUpR9yq?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T14:00:00Z",
+    "quote": "The Board adopted the Rights Agreement in response to an unsolicited, non-binding proposal received from Bausch Health Companies Inc.",
+    "says": "Vanda's 8-K (Dec 11): on Dec 10 its board adopted a shareholder rights plan in response to an unsolicited, non-binding proposal from Bausch Health, received Nov 30, 2026, to buy all its shares for $7.00 each in cash, and rejected the proposal; the rights dilute any holder that passes 10% of the shares (20% for a passive investor) without the board's approval; the record date is Dec 21, 2026 and the rights expire on Dec 9, 2027",
+    "ticker": "VNDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1347178/000119312526493922/d194220d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T13:55:33Z",
+    "quote": "It is still working to restore its ability to process retirement-account transactions",
+    "says": "Investing.com via Yahoo (Friday): four companies disclosed retirement-plan blackouts tied to Principal's outage; in a customer update dated Thursday Principal said outside specialists are helping its investigation, savings remain secure and invested, and it is still working to restore transactions, with no date; two savers filed a proposed class action; its retirement business served more than 42,000 plans and about 11.3 million eligible participants at the end of 2025",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/options/articles/principal-outage-escalates-triggering-401-135533572.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T13:09:13Z",
+    "quote": "But all 14 other life and health insurers with a market value of $2 billion or more fell the same day",
+    "says": "Trefis (Friday): MetLife fell 7.6% on Thursday; all 14 other life and health insurers worth $2 billion or more fell too, about 5% at the median, more than financial stocks as a whole (-2.7%); the figure to watch is income from private equity and other funds, which are valued a quarter late",
+    "ticker": "MET",
+    "tier": "opinion",
+    "url": "https://www.trefis.com/stock/met/articles/634223/why-did-metlife-stock-fall/2026-12-11?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T14:42:15Z",
+    "quote": "The delay looks like progress: Corcept and the FDA are negotiating the drug",
+    "says": "TIKR (Friday, 14:42Z): Corcept was up 7% after the FDA pushed its decision on relacorilant back 90 days to March 17, 2027; the delay looks like progress because the two sides are negotiating the label; approval would give it a patented successor to Korlym, which has faced a generic since January 2024",
+    "ticker": "CORT",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/corcept-soars-7-as-fda-extends-relacorilant-review-amid-detailed-negotiations?ref=yahoofinance&tlnk=yf-261211-pq596g6x&.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:44:36Z",
+    "quote": "GameStop stock was down 10% in Friday morning trading, paring some of its earlier losses",
+    "says": "Yahoo Finance (Friday): GameStop fell after filing to sell up to 600 million new shares, which would take it to about 1.1 billion from 504.89 million; it was down 10% in the morning, paring earlier losses; the proceeds could fund the cash part of its offer for eBay",
+    "ticker": "GME",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T17:20:23Z",
+    "quote": "still an operating loss excluding $15.6M tariff refunds",
+    "says": "GuruFocus via Yahoo (Friday), a summary of Johnson Outdoors' call: the year's operating income was $6.1 million against a loss of $16.2 million; without the $15.6 million of tariff refunds it is still an operating loss; fourth-quarter sales fell 22% to $103.9 million and the operating loss widened to $19.7 million from $8.2 million",
+    "ticker": "JOUT",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoors-inc-jout-q4-172023033.html?.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The press has it at -10% in mid-morning, 'paring some of its earlier losses', before it slid back (reported). No new fact since this morning; the reasoning of that note stands: the fall is about what the cash may be spent on, not the share count alone (my inference).",
+    "cause": "Its own filing of Thursday evening to sell up to 600,000,000 shares against 504,885,143 outstanding (f:GME:1, f:GME:2; case d17e4ba9). It is -14.8% (m:GME), outside its 9-in-10 range (-8%..+8%), about where it stood before the open (-14.0%, h:GME).",
+    "evidence": [
+     "m:GME",
+     "f:GME:1",
+     "f:GME:2",
+     "h:GME",
+     "n:GME",
+     "z:GME",
+     "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "t": "GME"
+   },
+   {
+    "beneath": "The year looked better than the quarter: sales +6% and a return to profit, but the release says the better margin was 'primarily due to $15.6 million of IEEPA tariff refunds', a one-off of the kind Costco also booked this week; the year's operating income was $6.1 million, so without the refunds the year is still an operating loss of about $9.5 million (reported; my subtraction). -22.8% is about $100 million of a $437 million market value (n:JOUT; my arithmetic); it held $175.2 million of cash in July and no long-term debt (n:JOUT), so this is a fall on trading, not on solvency. Boats, fishing motors and camping gear are things a squeezed household puts off: it fits the household theme's 'extras stay weak', though the company blames a 'dynamic' marketplace and gives no cause (my inference).",
+    "cause": "Its own results (f:JOUT:1): fourth-quarter sales of $103.9 million, 'a decrease of $31.9 million' on a year earlier, which is 23.5% (my arithmetic, and s2). The press sets the quarter's loss at $1.24 a share against the $0.60 analysts expected and sales against $125.3 million expected (reported, s2). It is -22.8% (m:JOUT), outside its 9-in-10 range (-12%..+14%).",
+    "evidence": [
+     "m:JOUT",
+     "x:JOUT",
+     "n:JOUT",
+     "f:JOUT:1",
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "https://finance.yahoo.com/markets/stocks/articles/johnson-outdoors-inc-jout-q4-172023033.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "t": "JOUT"
+   },
+   {
+    "beneath": "The first price was thin pre-market trading; the session's buyers and sellers settled much lower. The press still reads the delay as progress (an opinion). A delay is also three more months without the drug on sale while a generic competes with its older product (reported); that the fade reflects this is my inference. No 8-K yet, so the engine's FDA calendar still shows December 17.",
+    "cause": "The FDA's 90-day extension, as in this morning's note. It is +7.6% (my reading at 17:15Z) against +24.6% at the check before the open; a press page at 14:42Z, twelve minutes into the session, already had it up 7% (reported).",
+    "evidence": [
+     "t1",
+     "https://www.tikr.com/blog/corcept-soars-7-as-fda-extends-relacorilant-review-amid-detailed-negotiations?ref=yahoofinance&tlnk=yf-261211-pq596g6x&.tsrc=rss"
+    ],
+    "kind": "reported",
+    "t": "CORT"
+   },
+   {
+    "beneath": "It is still about 47% below Wednesday's close (my arithmetic on last night's reading of -57.4%): the bounce takes back under a fifth of the fall. The market's rise carried +2.8% of it (x:MEI). Inside its 9-in-10 range.",
+    "cause": "A partial rebound: +25.2% (m:MEI) after losing 47.0% against the market on Thursday (h:MEI). No filing today; its one story is the transcript of Thursday's call (s34).",
+    "evidence": [
+     "m:MEI",
+     "x:MEI",
+     "h:MEI",
+     "s34"
+    ],
+    "kind": "inferred",
+    "t": "MEI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The stocks moved far more than one day of oil explains. On a year of days Chevron moves 0.08% for each 1% in oil, so -5.6% in oil accounts for about -0.5% of its -5.1% (x:CVX); the stocks that follow oil most closely fell mostly three to five times what their own rates imply (r:oil: Occidental -4.4% where its rate implies -0.9%, Kosmos -7.6% against -2.3%). The median producer is -4.5% (g:1311) and the service companies -3.8% to -4.0% (g:1389, g:3533). My reading: the market is not pricing one cheap day but the end of a year in which, as the press puts it, oil stayed high because of the war in Iran, which had lifted oil and gas stocks. The same holds in reverse for the airlines: +10.0% at the median for a 5.6% move in fuel. In proportion to their own ranges, United (+10.5% against an edge of +11%) and Delta (+8.1% against +8.5%) are within half a point of the top of their 9-in-10 ranges after one session of five. And the demand half of the news (the forecast that the world will use less oil than a year ago) is not good news, though today's prices treat it as such.",
+    "cause": "The price move and its two causes are reported (this morning's theme 2: a House resolution seeking to end US military action against Iran, and a forecast of lower world oil demand); the link from oil to yields to the wider market is a headline's claim and my inference. Oil is -5.6% (d:oil); Brent 'fell as much as 6.2%' to under $85 'for the first time since August' (reported). Eight airlines are outside their 2-in-3 ranges, all up (c1): Frontier +17.6%, JetBlue +16.1%, Allegiant +12.4%, Alaska +12.1%, United +10.5%, American +9.4%, Southwest +8.3%, Delta +8.1%. Eleven oil names are outside theirs, all down: producers (c2, c4: Chevron -5.1%, EOG -5.0%, Diamondback -5.2%, Matador -7.2%, Granite Ridge -8.3%, Northern -8.3%, W&T -11.1%) and the service and drilling companies (c3: ProFrac -14.3%, Patterson -8.8%, Helmerich & Payne -8.2%, Halliburton -6.2%); and the tanker owner International Seaways is -7.3% (m:INSW).",
+    "evidence": [
+     "t2",
+     "d:oil",
+     "d:10-year yield",
+     "g:4512",
+     "g:1311",
+     "g:2911",
+     "g:3533",
+     "g:1389",
+     "c1",
+     "c2",
+     "c3",
+     "c4",
+     "r:oil",
+     "m:CVX",
+     "x:CVX",
+     "m:UAL",
+     "m:DAL",
+     "m:INSW",
+     "p:INSW~LPG",
+     "s25",
+     "s39",
+     "s41",
+     "https://finance.yahoo.com/energy/articles/energy-stocks-slide-airlines-rally-145154574.html?.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "Fuel is one of an airline's largest costs; the press adds that low-cost carriers, which live on the basic fare, are the most sensitive (reported, s25), and the order of today's gains matches: the low-cost names lead and the large network carriers trail. A producer's revenue is the oil price; a driller's work depends on producers' budgets, which follow the price later. Tanker owners earn more when war disrupts routes, so less war means lower rates: that one is my inference, with no source read. Yields: cheaper oil lowers expected inflation, which lowers the rate rises markets expect (my inference; a Bloomberg headline says 'Oil Plunge Sinks Yields').",
+    "members": [
+     "UAL",
+     "DAL",
+     "ALGT",
+     "ULCC",
+     "ALK",
+     "JBLU",
+     "LUV",
+     "AAL",
+     "CVX",
+     "MTDR",
+     "EOG",
+     "FANG",
+     "GRNT",
+     "NOG",
+     "WTI",
+     "HP",
+     "ACDC",
+     "HAL",
+     "PTEN",
+     "INSW"
+    ],
+    "name": "Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market",
+    "read_through": [
+     {
+      "evidence": [
+       "c1",
+       "https://finance.yahoo.com/energy/articles/energy-stocks-slide-airlines-rally-145154574.html?.tsrc=rss"
+      ],
+      "t": "CCL",
+      "why": "cruise lines burn fuel too; it is +3.0%, inside its range (c1's partners); untested"
+     },
+     {
+      "evidence": [
+       "c1"
+      ],
+      "t": "SKYW",
+      "why": "a regional airline that moves with the group; +5.3%, inside its range; untested"
+     }
+    ],
+    "watch": "Confirm: oil and yields stay lower into the close; the airlines hold their gains. Kill: the resolution stalls or fighting resumes and oil turns up; yields rise again on the Fed speakers."
+   },
+   {
+    "beneath": "The cut is about 40% of the builders' expected spending (my arithmetic: 754.8 against 1,270), but it exists 'only in forecasts': CoreWeave spent $9.44 billion in the third quarter, nearly four times a year earlier, and its interest bill was more than four times its operating income (reported). Applied Digital carried $6.4 billion of debt against $3.7 billion of cash and restricted cash in October (reported from its filing; I have not read the filing). The Texas list is small against the whole (18 of 252 projects, 11.2 of about 167 gigawatts, my sum), but the press adds a report that most Texas projects seeking power have no customer yet. How this sits with this morning's correction: the guarantees the press attributes to Broadcom are for two large 'early stage' customers, not for the builders it turns away; that figure is still press only (case b2100d96). Nvidia's small gain beside Broadcom's fits the earlier reading that it stands closer to the builders: its own quarterly report puts the most it could owe on guarantees at $118.0 billion (Thursday's notes), and this morning's note carried the report that it will keep ownership of chips it supplies to overseas cloud companies.",
+    "cause": "Reported. Before the open the whole group rose together (this morning's theme 1). In the session it split (my readings at 17:15Z): Broadcom +7.2%, Micron +7.0%, AMD +3.7%, Oracle +1.2%, Nvidia +0.9%; against CoreWeave -5.6%, Applied Digital -5.7%, TeraWulf -6.4%, and IREN -8% (reported). Lattice, a chip maker, is +10.5% after an analyst named it a top pick (m:LSCC, s16). Three things were reported against the builders today. A Broadcom executive said its top five customers are about 80% of the demand it serves, that the builders' share of that demand is starting to shrink, and that Broadcom will not take a builder's order unless one of the five stands behind it. Bloomberg Intelligence cut what it expects the builders to spend in 2027-2030 from $1.27 trillion to $754.8 billion. And the Texas grid operator disqualified 18 proposed data-centre projects, about 11.2 gigawatts. Soluna, +25.3% before the open on its lease, is +6.8% at this check (k), and its partner Applied Digital fell: the press makes the point the morning note made, that the tenant is 'majority-owned by Applied Digital, which may blunt its value'.",
+    "evidence": [
+     "t1",
+     "k",
+     "m:LSCC",
+     "x:LSCC",
+     "s16",
+     "s37",
+     "s42",
+     "https://www.tikr.com/blog/iren-sinks-8-as-broadcom-snubs-neoclouds-we-are-not-interested?ref=yahoofinance&tlnk=yf-261211-j7fc68j2&.tsrc=rss",
+     "https://www.tikr.com/blog/neocloud-capex-cuts-are-the-first-shoe-to-drop-per-sarah-hunt-coreweave-and-nebius-exposed?ref=yahoofinance&tlnk=yf-261211-9x4m487c&.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/11/applied-digital-slides-6-and-is-down-32-in-a-week-despite-a-new-1-billion-ai-data-center-lease-as-debt-worries-weigh-on-the-stock/?.tsrc=rss",
+     "https://finance.yahoo.com/technology/ai/articles/texas-just-exposed-growing-problem-151807082.html?.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "If five buyers own four fifths of the demand, a builder without one of them behind it loses twice: suppliers will not give it priority and lenders will not fund a building with no committed user. The supplier keeps its sales to the five either way. So the same news is good for the supplier's share price and bad for the builder's (my inference from the executive's statement).",
+    "members": [
+     "AVGO",
+     "MU",
+     "AMD",
+     "NVDA",
+     "ORCL",
+     "LSCC",
+     "CRWV",
+     "APLD",
+     "WULF",
+     "SLNH"
+    ],
+    "name": "The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/neocloud-capex-cuts-are-the-first-shoe-to-drop-per-sarah-hunt-coreweave-and-nebius-exposed?ref=yahoofinance&tlnk=yf-261211-9x4m487c&.tsrc=rss"
+      ],
+      "t": "ORCL",
+      "why": "it reports on Monday, December 14, and it builds with borrowed money for one large customer; untested"
+     },
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/iren-sinks-8-as-broadcom-snubs-neoclouds-we-are-not-interested?ref=yahoofinance&tlnk=yf-261211-j7fc68j2&.tsrc=rss"
+      ],
+      "t": "MU",
+      "why": "reported due December 17; it rose with the suppliers today, and what it says about orders from the five would test this split; untested"
+     }
+    ],
+    "watch": "Confirm: a builder cuts its actual spending or pays far more to borrow; another supplier says the same as Broadcom. Kill: a builder closes financing on ordinary terms; the builders recover with the suppliers."
+   },
+   {
+    "beneath": "With the market and the yield taken out, RH is -21.5% (x:RH). Its market value was $1.6 billion at Thursday's close (n:RH), so about $1.3 billion now, against net debt of $2,276 million in its own letter: the debt is now about 1.75 times the value of the shares, up from about 1.4 times last night (my arithmetic). That is the root this theme shares with theme 2 and with Wednesday's and Thursday's notes: in a week of rising rates the market marks down whoever owes most, and marks it down again when someone says so aloud. The fall is still inside RH's 9-in-10 range (-21%..+26%), which was wide because results were due.",
+    "cause": "Reported for RH; the contrast is my reading of the case file. RH is -18.9% (m:RH), after narrowing to -7.5% before the open. What came in between was three banks: Wells Fargo cut it to Equal Weight with a target of $85 from $175 and expects it to move 'sharply lower', naming weaker demand, higher rates, discounting, 'elevated debt levels and limited free cash flow'; JPMorgan cut it to Neutral with a target of $80 from $190; TD Cowen kept its rating and cut its target to $100 from $190 (reported). The stock is at its lowest since September 2017 (reported). The stocks that moved with RH over the past year rose today: Floor & Decor +3.9%, Builders FirstSource +6.3%, Arhaus +7.1%, Home Depot +1.4%, Williams-Sonoma +0.7% (p:RH~FND, p:RH~BLDR, p:RH~ARHS, p:RH~HD, p:RH~WSM). Caleres, a shoe seller, is +12.1% with no news and its partners are up 4% to 8% (m:CAL, p:CAL~SHOE).",
+    "evidence": [
+     "t4",
+     "m:RH",
+     "x:RH",
+     "n:RH",
+     "h:RH",
+     "f:RH:1",
+     "f:RH:2",
+     "s9",
+     "s38",
+     "p:RH~FND",
+     "p:RH~BLDR",
+     "p:RH~ARHS",
+     "p:RH~HD",
+     "p:RH~WSM",
+     "m:CAL",
+     "x:CAL",
+     "p:CAL~SHOE",
+     "d:10-year yield",
+     "https://stocktwits.com/news-articles/markets/equity/rh-stock-crashes-to-over-9-year-lows-wells-fargo-flags-high-debt-cash-flow-concerns/cN58gUpR9yq?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "Lower yields help whatever is bought on credit or valued on far-off profits, so the housing-linked group rose with the 10-year yield down (the engine credits +1.2% of RH's own move to the yield, x:RH, and +0.8% of Caleres', x:CAL). RH did not rise with them because the analysts' subject was not housing today but RH's ability to carry its debt through a weak housing market (my inference from the reported reasons).",
+    "members": [
+     "RH",
+     "FND",
+     "BLDR",
+     "ARHS",
+     "HD",
+     "WSM",
+     "CAL"
+    ],
+    "name": "The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt",
+    "watch": "Confirm: RH announces borrowing against its real estate, or asset sales; another indebted retailer is cut the same way. Kill: RH's fourth-quarter demand recovers; mortgage rates fall back with yields."
+   },
+   {
+    "beneath": "Brighthouse is the weakest balance sheet of the group on the engine's figures: long-term debt of $3.2 billion against a market value of $1.8 billion at Thursday's close (n:BHF), and it fell 17.5% against the market on December 7 as well (h:BHF). The market is again marking down the one that owes most, as with RH. Why it fell this much today, I do not know: no filing, no story, no statement. It stays inside its 9-in-10 range (-16%..+19%).",
+    "cause": "Inferred; no company has said anything. Brighthouse is -12.8% (m:BHF) on top of -11.9% on Thursday (my reading last night): about -23% in two sessions (my arithmetic). It has filed nothing and its newest story is Thursday's (s17). The other life insurers are down while the market is up 0.8%: Lincoln -2.9%, Prudential -2.1%, MetLife -2.0%, CNO -2.0%, Voya -1.5% (p:PFG~LNC, p:PFG~PRU, p:PFG~MET, p:PFG~CNO, p:PFG~VOYA); the median of the eleven life insurers checked is -1.8% (x:BHF). The press this morning counted all 15 life and health insurers worth $2 billion or more as down on Thursday, about 5% at the median, and points at their holdings in private funds, 'valued a quarter late' (an opinion).",
+    "evidence": [
+     "m:BHF",
+     "x:BHF",
+     "h:BHF",
+     "n:BHF",
+     "s17",
+     "p:PFG~LNC",
+     "p:PFG~PRU",
+     "p:PFG~MET",
+     "p:PFG~CNO",
+     "p:PFG~VOYA",
+     "d:10-year yield",
+     "https://www.trefis.com/stock/met/articles/634223/why-did-metlife-stock-fall/2026-12-11?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "Two readings fit, both mine. The private-assets worry of Thursday's note carries on: the builders' debt in theme 2 is the kind of asset such funds hold. And yields fell today, which trims what insurers earn on new money; that would explain a small fall, not 12.8%.",
+    "members": [
+     "BHF",
+     "MET",
+     "PRU",
+     "LNC",
+     "CNO",
+     "VOYA"
+    ],
+    "name": "The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news",
+    "watch": "Confirm: an insurer or a rating agency gives a figure for private-asset marks; a filing or a rating action on Brighthouse. Kill: the group recovers with the market; Brighthouse explains itself."
+   },
+   {
+    "beneath": "Two dates sit close together: the plan's record date is December 21, and the FDA's decision date for Vanda's drug is tomorrow, Saturday December 12, on the engine's calendar, when markets are closed. Whatever the FDA says will be priced on Monday together with whatever Bausch does next. The rights expire on December 9, 2027 unless extended.",
+    "cause": "Verified from Vanda's own 8-K, filed at 14:00Z today (case 1f3fd3b2, now first-hand in all three parts): 'The Board adopted the Rights Agreement in response to an unsolicited, non-binding proposal received from Bausch Health Companies Inc. on November 30, 2026 to acquire all of the outstanding shares of Common Stock for $7.00 per share in cash', and the company announced 'the Board's rejection' of it on December 10. Until today both facts rested on press pages. Vanda is +0.5% at this check (k) and Bausch +1.4% (my reading): the filing confirms what the price already held.",
+    "evidence": [
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1347178/000119312526493922/d194220d8k.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "The plan makes it very costly for anyone to pass 10% of the shares (20% for a passive investor) without the board's consent, so a bidder must deal with the board or win over shareholders to replace it; it does not end the bid (general knowledge of such plans, and the filing's own summary).",
+    "members": [
+     "VNDA",
+     "BHC"
+    ],
+    "name": "Vanda's defence is on the record: its board rejected Bausch's $7.00 proposal and adopted a rights plan",
+    "watch": "Confirm: Bausch raises, goes to shareholders or walks; the FDA's decision. Kill: Bausch withdraws."
+   },
+   {
+    "beneath": "The fall is the firm's own: with the market taken out it is -6.8% (x:PFG) while the other insurers are down about 2% (theme 4). Nothing I read today ties it to Huntington or to the wider warnings about encryption that this morning's note described; that link stays an open question.",
+    "cause": "Reported; the outage itself is on the record of its clients' filings (case 057fb29e). Principal is -6.2% (m:PFG) after -8.7% on Thursday (my reading): about -14.4% in two sessions (my arithmetic). New today, all reported: a customer update dated Thursday says outside specialists are helping, that savings 'remain secure and invested', and that it 'is still working to restore its ability to process retirement-account transactions', with no date; two savers filed a proposed class action; its statement, as CBS quotes it, is 'We have no firm timeline, but we do expect progress this week' (s31), and the week's trading ends today. Its retirement business served more than 42,000 plans and about 11.3 million people at the end of 2025 (its annual report, as the press cites it). It has filed no 8-K (checked at 17:20Z). Huntington, investigating a claimed data theft, is -3.1% (my reading) and has filed nothing either.",
+    "evidence": [
+     "t3",
+     "m:PFG",
+     "x:PFG",
+     "h:PFG",
+     "s29",
+     "s31",
+     "s32",
+     "https://finance.yahoo.com/markets/options/articles/principal-outage-escalates-triggering-401-135533572.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "Each day without service adds to what the firm may owe its clients and to the chance that plans move elsewhere; a lawsuit puts a first, unknown number on it (my inference).",
+    "members": [
+     "PFG",
+     "HBAN",
+     "AXP"
+    ],
+    "name": "Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing",
+    "watch": "Confirm: an 8-K from Principal; more blackout notices; clients moving plans. Kill: service restored; Principal states that no data was taken and puts a cost on it."
+   }
+  ],
+  "threads": [
+   "The close: do oil and yields stay lower; do the airlines and the chip suppliers hold; the shutdown deadline at midnight.",
+   "AI money: a builder's actual spending cut or financing; Broadcom's 10-K (case b2100d96); Oracle on Monday Dec 14; Micron reported due Dec 17.",
+   "RH: borrowing against its real estate or asset sales. Brighthouse: any filing, statement or rating action; the insurers on a fourth day.",
+   "Principal: an 8-K, a restoration date, the lawsuit's claims (case 057fb29e). Huntington: an 8-K.",
+   "Vanda: the FDA decision due Saturday Dec 12; Bausch's next step (case 1f3fd3b2, first-hand).",
+   "Corcept: an 8-K naming March 17, 2027. Johnson Outdoors and the household theme; November existing home sales.",
+   "Unexplained and still open: Republic Bancorp, VSE; from Thursday Xerox, Community Health, Icahn Enterprises, GeneDx.",
+   "Against the analysts: tonight's readout for Lululemon, Broadcom, Photronics, Adobe and Planet Labs. Nu Skin and Modexus calls (Dec 16)."
+  ],
+  "unexplained": [
+   {
+    "t": "RBCAA",
+    "tried": "-6.6% in the session, as before the open (-6.5%), so it is not a stray print. No filing since Thursday's close, no story in its feed; its bank partners are down about 1% (m:RBCAA)."
+   },
+   {
+    "t": "VSEC",
+    "tried": "+11.6%, no filing and no story (m:VSEC). It supplies aircraft parts and its aerospace partners are up 3% to 5%, perhaps with the airlines; the rest of the move has no cause I found."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-11T18:27:25Z",
+ "sourced": {
+  "CORT": "press only",
+  "GME": "the company's own filing or release",
+  "JOUT": "the company's own filing or release",
+  "MEI": "press only",
+  "Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market": "press only",
+  "Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing": "press only",
+  "The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down": "press only",
+  "The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt": "the company's own filing or release",
+  "The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news": "press only",
+  "Vanda's defence is on the record: its board rejected Bausch's $7.00 proposal and adopted a rights plan": "the company's own filing or release"
+ }
+}
