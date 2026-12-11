@@ -1,0 +1,3 @@
+('water',): block2 error +2.01e-06 at tables of 100 (+4.36e-05 at 50), 18s for both
+('n2',): block2 error +1.48e-04 at tables of 100 (+9.97e-04 at 50), 10s for both
+('chain', 20, 1.8): block2 error +6.10e-08 at tables of 100 (+5.44e-06 at 50), 24s for both

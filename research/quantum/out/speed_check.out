@@ -1,0 +1,8 @@
+water order energy start 0: +8.3e-03 +7.4e-07 +4.3e-14 +1.4e-14 +9.9e-14 +1.1e-13 -4.3e-14   block step equals plain step in all 1441 applications   15s
+water order energy start 1: +1.8e-03 +7.4e-07 +4.3e-14 +2.8e-14 +8.5e-14 +1.6e-13 -2.8e-14   block step equals plain step in all 1435 applications   14s
+water order talk   start 0: +7.5e-05 +1.8e-08 +4.3e-14 -2.8e-14 +1.4e-14 +2.8e-14 +0.0e+00   block step equals plain step in all 1456 applications   5s
+water order talk   start 1: +7.5e-05 +1.8e-08 +2.0e-13 -5.7e-14 +7.1e-14 +4.3e-14 -5.7e-14   block step equals plain step in all 1455 applications   4s
+n2 order energy start 0: +6.3e-02 +3.9e-02 +3.4e-03 +3.5e-04 +8.7e-08 +7.1e-14 -1.1e-13   43s
+n2 order energy start 1: +6.5e-02 +3.9e-02 +3.3e-03 +3.5e-04 +8.7e-08 +9.9e-14 -2.0e-13   43s
+n2 order talk   start 0: +3.5e-02 +7.3e-04 +3.7e-06 +5.5e-09 +5.7e-14 -9.9e-14 -1.8e-13   24s
+n2 order talk   start 1: +2.7e-02 +7.2e-04 +3.7e-06 +5.5e-09 -3.0e-13 -1.7e-13 -1.6e-13   25s

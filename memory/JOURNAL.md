@@ -510,3 +510,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Mistakes and stops on the way: plain sweeps got stuck on the test molecules (found by the check, fixed by the
   shake); the exact answer for stretched nitrogen was stopped after 36 minutes and replaced by block2's; a
   cross-check job was stopped once because two jobs were fighting for the processors.
+- "its so slow.": measured where the time went and cut it 3.5 to 4.6 times at unchanged accuracy (a pair of
+  tables was being solved far more exactly than the energy needs; fewer sweeps; less bookkeeping). Details in
+  MEMORY.md under "Speed". Told the person that much of the waiting was my testing and the exact answers, not
+  the solver.

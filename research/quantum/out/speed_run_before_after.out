@@ -1,0 +1,12 @@
+
+('water',): 13 orbitals
+   before error at tables (time so far)  16: +1.16e-02 (4s)   32: +1.96e-03 (9s)   64: +2.39e-04 (18s)   128: +2.31e-05 (42s)   applications 11,560
+   after  error at tables (time so far)  16: +1.17e-02 (1s)   32: +2.43e-03 (3s)   64: +2.34e-04 (6s)   128: +2.31e-05 (14s)   applications 2,099
+
+('n2',): 16 orbitals
+   before error at tables (time so far)  16: +4.29e-02 (4s)   32: +8.98e-03 (11s)   64: +2.16e-03 (28s)   128: +5.16e-04 (83s)   applications 12,030
+   after  error at tables (time so far)  16: +5.41e-02 (2s)   32: +8.87e-03 (4s)   64: +2.19e-03 (9s)   128: +5.15e-04 (28s)   applications 2,420
+
+('chain', 20, 1.8): 20 orbitals
+   before error at tables (time so far)  16: +1.46e-02 (8s)   32: +1.51e-03 (21s)   64: +5.92e-05 (56s)   128: +1.78e-06 (155s)   applications 14,501
+   after  error at tables (time so far)  16: +2.33e-02 (3s)   32: +1.51e-03 (8s)   64: +5.92e-05 (21s)   128: +1.78e-06 (64s)   applications 3,176

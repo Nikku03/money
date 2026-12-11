@@ -649,6 +649,22 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     learning from known structures (AlphaFold) and by classical simulation; the electron problem matters in the
     small working centres of some proteins (metal clusters in enzymes), where researchers use this kind of method
     at sizes far beyond what was run here.
+- Speed (2026-12-11, "its so slow"; `speed_run.py`, `speed_check.py`, `speed_pro.py`, outputs in
+  `research/quantum/out/speed_*.out`). Where the time went: each pair of tables was solved to 1e-11 with about 25
+  steps when the energy only needs about 1e-6 (its error is the square of the pair's leftover), every table size
+  got three or four sweeps, and a quarter of the time was bookkeeping (placing pieces into blocks one index at a
+  time). Now: `Molecule.tol` and `.kmax` (defaults unchanged, so experiments 13 and 14 reproduce), a lighter
+  schedule (`speed_run.after`: one shaken and one clean sweep a size, one more at the last size), and blocks
+  filled by plain slices. Same errors, less time, up to tables of 128: water 42 s to 10 s (+2.31e-5 both),
+  nitrogen 83 s to 18 s (+5.2e-4 both), the 20-atom chain 155 s to 44 s (+1.78e-6 both). Water is inside the pass
+  mark after 3 seconds. The checks still hold (block step equals plain step; exact answers reached on the small
+  molecules with the lighter schedule).
+  For scale, block2 on the same three problems (18 sweeps, its tables of 50 then 100): 18 s, 10 s and 24 s, with
+  errors 3 to 30 times smaller than ours at 128 (+2.0e-6, +1.5e-4, +6.1e-8): it is compiled and has the spin
+  rule built in, which makes each of its tables worth about three of ours. What is left to gain here is that:
+  compiled code and the spin rule. Much of the waiting on Dec 11 was not the solver: every case was run from two
+  starts in two orders at five sizes, and the exact answers for comparison took the longest (36 minutes unfinished
+  for stretched nitrogen).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

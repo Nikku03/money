@@ -217,8 +217,8 @@ class Molecule:
         s._start(win, seed); tot = int(s.ql[s.n][0])
         s.L = [None] * (s.n + 1); s.R = [None] * (s.n + 1); s.L[0] = {(0, 0): np.ones((1, 1, 1))}; s.R[s.n] = {(tot, tot): np.ones((1, 1, 1))}
         for k in range(s.n - 1, 1, -1):
-            cols = s._cols(k); s.R[k] = s._close_R(s._half_R(k, s.R[k + 1], cols), s.A[k].reshape(len(s.ql[k]), -1), cols, s.ql[k])
-        s.cut = 0.0; s.matvecs = 0; s.check = False
+            cols, cs = s._cols(k); s.R[k] = s._close_R(s._half_R(k, s.R[k + 1], cols, cs), s.A[k].reshape(len(s.ql[k]), -1), cols, s.ql[k])
+        s.cut = 0.0; s.matvecs = 0; s.check = False; s.tol = 1e-11; s.kmax = 40   # how exactly each pair is solved (the experiments used these)
     def _start(s, win, seed):
         """The start: a mix of every arrangement whose running counts of up- and down-electrons stay within `win`
         of an even spread, put in the solver's standard form count by count."""
@@ -242,15 +242,31 @@ class Molecule:
                     row = np.zeros(d * r); row[cols] = vh[j]; rows_.append(row); labs.append(c); t = np.zeros(l); t[rows] = u[:, j] * S[j]; T.append(t)
             s.A[k] = np.array(rows_).reshape(-1, d, r); s.ql[k] = np.array(labs); s.A[k - 1] = np.tensordot(s.A[k - 1], np.array(T).T, axes=(2, 0))
         s.A[0] = s.A[0] / np.linalg.norm(s.A[0])
-    # the blocks: `rows` lists, for each electron count mu to the left of the cut after atom k, the (left index, atom
-    # state) pairs that carry it; `cols` the same for (atom state, right index) pairs to the right of the cut before atom k
     def _rows(s, k):
-        rho = (s.ql[k][:, None] + s.q[k][None, :]).ravel(); return {int(m): np.flatnonzero(rho == m) for m in np.unique(rho)}
+        """For each electron count mu: the (left index, atom state) pairs that carry it, grouped by atom state so that
+        every piece of a block is one plain slice; `sl[(mu, state)]` is that slice."""
+        d = s.d; q = s.q[k]; parts = {}; rows, sl = {}, {}
+        for a in np.unique(s.ql[k]):
+            ix = np.flatnonzero(s.ql[k] == a)
+            for s1 in range(d): parts.setdefault(int(a) + int(q[s1]), []).append((s1, ix * d + s1))
+        for m, lst in parts.items():
+            pos = 0
+            for s1, arr in lst: sl[(m, s1)] = (pos, pos + len(arr)); pos += len(arr)
+            rows[m] = np.concatenate([arr for _, arr in lst])
+        return rows, sl
     def _cols(s, k):
-        gam = (s.ql[k + 1][None, :] - s.q[k][:, None]).ravel(); return {int(m): np.flatnonzero(gam == m) for m in np.unique(gam)}
-    def _half_L(s, k, L, rows):
+        q = s.q[k]; r = len(s.ql[k + 1]); parts = {}; cols, sl = {}, {}
+        for b in np.unique(s.ql[k + 1]):
+            ix = np.flatnonzero(s.ql[k + 1] == b)
+            for s2 in range(s.d): parts.setdefault(int(b) - int(q[s2]), []).append((s2, s2 * r + ix))
+        for m, lst in parts.items():
+            pos = 0
+            for s2, arr in lst: sl[(m, s2)] = (pos, pos + len(arr)); pos += len(arr)
+            cols[m] = np.concatenate([arr for _, arr in lst])
+        return cols, sl
+    def _half_L(s, k, L, rows, sl):
         """Everything left of atom k, joined with atom k's energy table: blocks (count out, count in) -> (out, table index, in)."""
-        d = s.d; q = s.q[k]; idx = {int(a): np.flatnonzero(s.ql[k] == a) for a in np.unique(s.ql[k])}; out = {}
+        q = s.q[k]; out = {}
         for (al, be), Lb in L.items():
             na, nA, nb = Lb.shape; X2 = Lb.transpose(1, 0, 2).reshape(nA, na * nb)
             for s1, t1, Qv, Wm in s.fw[k].get(be - al, ()):
@@ -258,11 +274,11 @@ class Molecule:
                 if mo not in rows or m not in rows: continue
                 blk = out.get((mo, m))
                 if blk is None: blk = out[(mo, m)] = np.zeros((len(rows[mo]), Wm.shape[0], len(rows[m])))
-                blk[np.ix_(np.searchsorted(rows[mo], idx[al] * d + s1), np.arange(Wm.shape[0]), np.searchsorted(rows[m], idx[be] * d + t1))] = (Wm @ X2).reshape(-1, na, nb).transpose(1, 0, 2)
+                r0, r1 = sl[(mo, s1)]; c0, c1 = sl[(m, t1)]; blk[r0:r1, :, c0:c1] = (Wm @ X2).reshape(-1, na, nb).transpose(1, 0, 2)
         return out
-    def _half_R(s, k, R, cols):
+    def _half_R(s, k, R, cols, sl):
         """Atom k's energy table joined with everything right of it."""
-        q = s.q[k]; r = len(s.ql[k + 1]); idx = {int(a): np.flatnonzero(s.ql[k + 1] == a) for a in np.unique(s.ql[k + 1])}; out = {}
+        q = s.q[k]; out = {}
         for (al, be), Rb in R.items():
             na, nB, nb = Rb.shape; X2 = Rb.transpose(1, 0, 2).reshape(nB, na * nb)
             for s2, t2, Qv, Wm in s.bw[k].get(be - al, ()):
@@ -270,7 +286,7 @@ class Molecule:
                 if mo not in cols or m not in cols: continue
                 blk = out.get((mo, m))
                 if blk is None: blk = out[(mo, m)] = np.zeros((len(cols[mo]), Wm.shape[0], len(cols[m])))
-                blk[np.ix_(np.searchsorted(cols[mo], s2 * r + idx[al]), np.arange(Wm.shape[0]), np.searchsorted(cols[m], t2 * r + idx[be]))] = (Wm @ X2).reshape(-1, na, nb).transpose(1, 0, 2)
+                r0, r1 = sl[(mo, s2)]; c0, c1 = sl[(m, t2)]; blk[r0:r1, :, c0:c1] = (Wm @ X2).reshape(-1, na, nb).transpose(1, 0, 2)
         return out
     def _close_L(s, half, U, rows, qnew):
         out = {}; j = {int(m): np.flatnonzero(qnew == m) for m in np.unique(qnew)}
@@ -298,10 +314,10 @@ class Molecule:
         on the table between the two atoms; every part of the energy rule moves a block to a block, so only those
         small products are done, and the split into two tables is done block by block."""
         d = s.d; l, r = len(s.ql[k]), len(s.ql[k + 2]); mat = np.tensordot(s.A[k], s.A[k + 1], axes=(2, 0)).reshape(l * d, d * r)
-        rows, cols = s._rows(k), s._cols(k + 1); mus = sorted(set(rows) & set(cols)); rows = {m: rows[m] for m in mus}; cols = {m: cols[m] for m in mus}
+        (rows, rs), (cols, cs) = s._rows(k), s._cols(k + 1); mus = sorted(set(rows) & set(cols)); rows = {m: rows[m] for m in mus}; cols = {m: cols[m] for m in mus}
         off = {}; tot = 0
         for m in mus: off[m] = (tot, len(rows[m]), len(cols[m])); tot += len(rows[m]) * len(cols[m])
-        hl, hr = s._half_L(k, s.L[k], rows), s._half_R(k + 1, s.R[k + 2], cols); blocks = []
+        hl, hr = s._half_L(k, s.L[k], rows, rs), s._half_R(k + 1, s.R[k + 2], cols, cs); blocks = []
         for (mo, m), la in hl.items():
             rb = hr.get((mo, m))
             if rb is None: continue
@@ -318,7 +334,7 @@ class Molecule:
                 for m in mus: a0, n, mm = off[m]; assert np.abs(yp[np.ix_(rows[m], cols[m])].ravel() - y[a0:a0 + n * mm]).max() < 1e-11; z[np.ix_(rows[m], cols[m])] = 0
                 assert np.abs(z).max() < 1e-11
             return y
-        E, v = lanczos(apply, np.concatenate([mat[np.ix_(rows[m], cols[m])].ravel() for m in mus]))
+        E, v = lanczos(apply, np.concatenate([mat[np.ix_(rows[m], cols[m])].ravel() for m in mus]), kmax=s.kmax, tol=s.tol)
         if noise: v = v + noise * s.rng.standard_normal(len(v)) / np.sqrt(len(v))
         parts = []
         for m in mus:
@@ -341,7 +357,7 @@ class Molecule:
         """The energy of the state as stored, recomputed from the tables alone (not taken from the solver's last step)."""
         L = s.L[0]; N = np.ones((1, 1))
         for k, a in enumerate(s.A):
-            rows = s._rows(k); L = s._close_L(s._half_L(k, L, rows), a.reshape(-1, a.shape[2]), rows, s.ql[k + 1]); N = np.einsum('ab,asc,bsd->cd', N, a, a)
+            rows, rs = s._rows(k); L = s._close_L(s._half_L(k, L, rows, rs), a.reshape(-1, a.shape[2]), rows, s.ql[k + 1]); N = np.einsum('ab,asc,bsd->cd', N, a, a)
         return next(iter(L.values()))[0, 0, 0] / N[0, 0]
     def numbers(s): return sum(int(((s.ql[k][:, None, None] + s.q[k][None, :, None]) == s.ql[k + 1][None, None, :]).sum()) for k in range(s.n))
     def numbers_plain(s): return sum(a.size for a in s.A)
