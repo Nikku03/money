@@ -595,8 +595,29 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T1334Z.json`, Friday before the open)
+## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T1808Z.json`, Friday midday)
 
+- Fri 2026-12-11, midday (watch read 18:08Z against the Dec 10 scan): up. SPY +0.8%, QQQ +1.6%, IWM +0.6%, VIX
+  -10.7%; oil -5.6%, 10-year yield -0.05 pt. 2 stocks outside their 9-in-10 range (JOUT -22.8% on results, GME
+  -14.8%), 73 outside 2-in-3 (30 with their industry: airlines median +10.0%, oil producers -4.5%). No
+  market-wide flag. Six themes: (1) oil's fall lifts airlines, sinks oil stocks 3-5 times what their usual rates
+  imply, and pulls yields down (reported; the oil-to-market link is a headline plus my inference); (2) the AI
+  group split in the session: suppliers up (AVGO +7.2%, MU +7.0%), builders down (CRWV, APLD, WULF about -6%,
+  IREN -8%) after a Broadcom executive said its top five customers are about 80% of demand and it will not
+  serve a builder without one of them behind it, a forecast cut the builders' 2027-2030 spending about 40%, and
+  Texas disqualified 18 data-centre projects (all reported); SLNH faded from +25.3% to +6.8%; (3) RH -18.9%
+  after three banks cut it naming its debt (net debt now about 1.75 times its market value) while its housing
+  partners rose with lower yields; (4) insurers down a third day, BHF -12.8% with no news (inferred); (5)
+  Vanda's rights plan and rejection of Bausch's $7.00 proposal on its own 8-K: case 1f3fd3b2 now FIRST-HAND;
+  FDA decision due Sat Dec 12; (6) Principal -6.2%, day nine, lawsuit reported, no 8-K. Singles: GME, JOUT
+  (year's profit rests on $15.6m of tariff refunds), CORT (faded to +7.6%), MEI (+25.2% after -57.4%).
+  Unexplained: RBCAA (second check), VSEC. No calls. Explorer Version 51.
+- **Machine reset on Dec 11 before the midday check.** The checkout survived; `var/` and the old scratchpad were
+  gone. Rebuilt: prices by `scan run --refresh` (no record; 2,446 stocks, same ranges as the recorded scan), the
+  memory bank from the Drive set "2026-12-11" (28,776 passages). **Not rebuilt:** accounts, prospectuses
+  (`mosaic read`), releases, episodes and promises libraries; the against-analyst readout and the mosaic need
+  them. New scratchpad: `/tmp/claude-0/s/747142970667/scratchpad` (helpers `readfind.py`, `grab.py` rewritten
+  there). fastembed's model download was rate-limited once at Hugging Face during the attention pass.
 - Fri 2026-12-11, before the open (watch read 13:34Z against the Dec 10 scan): flat. SPY +0.0%, QQQ +0.2%, IWM
   -0.1%, futures -0.1%, VIX -1.7%; Asia's and Europe's fall did not carry (futures were about -0.7%/-1.1% early,
   press). 2 stocks outside their 9-in-10 range (GME -14.0%, CORT +24.6%), 10 outside 2-in-3. No market-wide

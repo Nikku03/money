@@ -528,3 +528,16 @@ claim about Broadcom (press now reports customer guarantees; case b2100d96, pres
 opened case b412c7d4 on Soluna's lease (first-hand). Found RH's 8-K/A (corrected margin outlook) and Corcept's
 moved FDA date (March 17, 2027; no 8-K yet). Explorer Version 50 (215 strings scrubbed of prices by hand).
 Committed 7190b96. Full memory save and Drive upload left for the after-close check.
+
+## 2026-12-11 the midday check of Friday (about 19:20Z)
+
+The machine was reset before this check: `var/` and the scratchpad gone, the checkout intact at 3587cae.
+Rebuilt the prices (`scan run --refresh`, about 33 minutes), reinstalled fastembed, restored the memory bank
+from the Drive set "2026-12-11", rewrote the reading helpers. Then the scheduled check: watch (18:08Z), case
+file, attention (top six JOUT, RH, GME, UAL, HP, LUV), note `research/desk/2026-12-10/2026-12-11T1808Z.json`
+(six themes, four singles, two unexplained, no calls). Vanda's 8-K of 14:00Z confirmed all three parts of
+case 1f3fd3b2 (first-hand). Checked the note's arithmetic against prices before recording and fixed three
+slips (an oil rate I had misremembered, a count, two airlines' ranges). Explorer Version 51 (215 strings
+scrubbed by hand). Committed a8266ae. Still to rebuild after the reset: accounts, releases, episodes and
+promises (needed for tonight's against-analyst readout) and the prospectus reading for the mosaic.
+
