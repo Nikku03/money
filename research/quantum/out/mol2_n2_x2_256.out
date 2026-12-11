@@ -1,0 +1,9 @@
+
+n2, bonds x2.0: 16 orbitals (32 qubits), 10 electrons; full list 19,079,424 numbers; reference (block2, not the exact answer) -108.84770946 (4s)
+   standard methods, error: Hartree-Fock +6.30e-01, CCSD did not converge, CCSD(T) did not converge
+   order 'talk' [12, 13, 8, 9, 6, 5, 4, 3, 0, 1, 15, 11, 10, 7, 2, 14]: 43,133 terms, largest index of the energy tables between orbitals 442 (built in 2s)
+      tables up to  16: error +2.91e-01 / +2.91e-01  fail   largest table used  16   numbers    1,477 (without the rules    12,216)      8s
+      tables up to  32: error +2.70e-01 / +2.70e-01  fail   largest table used  32   numbers    4,927 (without the rules    45,264)     16s
+      tables up to  64: error +1.12e-02 / +1.10e-02  fail   largest table used  64   numbers   14,916 (without the rules   162,976)     35s
+      tables up to 128: error +1.88e-03 / +1.88e-03  fail   largest table used 128   numbers   46,628 (without the rules   593,808)    125s
+      tables up to 256: error +2.06e-04 / +2.06e-04  PASS   largest table used 256   numbers  147,613 (without the rules 2,062,880)    670s

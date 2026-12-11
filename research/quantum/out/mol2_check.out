@@ -1,0 +1,39 @@
+water sto-6g: 7 orbitals, full list 441; errors at tables up to 8, 16, 32, 64, 128, 256, 1024
+   order energy plain  start 0: +1.8e-03 +7.4e-07 -7.1e-14 -5.7e-14 -7.1e-14 -5.7e-14 -7.1e-14   largest table 29  4s
+   order energy plain  start 1: +1.8e-03 +7.4e-07 -7.1e-14 -5.7e-14 -8.5e-14 -4.3e-14 -7.1e-14   largest table 29  4s
+   order energy plain  start 2: +1.8e-03 +7.4e-07 -7.1e-14 -4.3e-14 -8.5e-14 -1.1e-13 -7.1e-14   largest table 29  4s
+   order energy shaken start 0: +1.8e-03 +7.4e-07 -4.3e-14 -4.3e-14 -1.4e-14 -1.4e-14 -4.3e-14   largest table 29  7s
+   order energy shaken start 1: +1.8e-03 +7.4e-07 -7.1e-14 -7.1e-14 -5.7e-14 -2.8e-14 -4.3e-14   largest table 29  7s
+   order energy shaken start 2: +1.8e-03 +7.4e-07 -2.8e-14 -4.3e-14 -5.7e-14 -5.7e-14 -7.1e-14   largest table 29  7s
+   order talk   plain  start 0: +7.5e-05 +6.7e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08   largest table 17  3s
+   order talk   plain  start 1: +7.5e-05 +6.7e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08   largest table 17  3s
+   order talk   plain  start 2: +9.1e-05 +6.7e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08 +5.6e-08   largest table 17  2s
+   order talk   shaken start 0: +6.9e-05 +1.8e-08 -4.3e-14 +0.0e+00 -2.8e-14 -4.3e-14 +2.8e-14   largest table 17  6s
+   order talk   shaken start 1: +7.5e-05 +1.8e-08 +2.8e-14 -4.3e-14 -8.5e-14 -2.8e-14 -1.4e-14   largest table 17  6s
+   order talk   shaken start 2: +7.5e-05 +1.8e-08 -1.4e-14 -2.8e-14 -2.8e-14 -2.8e-14 -2.8e-14   largest table 17  6s
+lih 6-31g: 11 orbitals, full list 3,025; errors at tables up to 8, 16, 32, 64, 128, 256, 1024
+   order energy plain  start 0: +5.4e-04 +1.4e-04 +1.1e-04 +1.9e-09 -2.8e-14 -2.1e-14 -2.1e-14   largest table 69  24s
+   order energy plain  start 1: +5.2e-04 +2.5e-04 +1.2e-04 +1.9e-09 -3.5e-14 -2.7e-14 -3.4e-14   largest table 69  22s
+   order energy plain  start 2: +5.4e-04 +2.5e-04 +1.1e-04 +1.9e-09 -3.3e-14 -3.3e-14 -2.7e-14   largest table 69  13s
+   order energy shaken start 0: +4.2e-04 +1.4e-04 +6.9e-06 +2.0e-09 -2.6e-14 -2.5e-14 -2.0e-14   largest table 69  23s
+   order energy shaken start 1: +4.2e-04 +2.9e-05 +4.7e-06 +1.9e-09 -3.1e-14 -3.3e-14 -3.5e-14   largest table 69  22s
+   order energy shaken start 2: +4.2e-04 +1.3e-04 +1.6e-05 +1.9e-09 -3.0e-14 -3.2e-14 -2.0e-14   largest table 69  23s
+   order talk   plain  start 0: +3.7e-04 +2.4e-04 +1.0e-04 +1.0e-09 -3.1e-14 -3.2e-14 -3.6e-14   largest table 69  14s
+   order talk   plain  start 1: +3.8e-04 +2.4e-04 +1.0e-04 +1.0e-09 -2.9e-14 -3.5e-14 -3.2e-14   largest table 69  14s
+   order talk   plain  start 2: +3.7e-04 +6.1e-05 +4.5e-06 +1.0e-09 -3.1e-14 -3.3e-14 -3.5e-14   largest table 69  13s
+   order talk   shaken start 0: +3.8e-04 +6.2e-05 +4.5e-06 +1.0e-09 -2.8e-14 -2.9e-14 -3.0e-14   largest table 69  24s
+   order talk   shaken start 1: +3.8e-04 +1.4e-04 +4.5e-06 +1.0e-09 -2.8e-14 -2.6e-14 -3.4e-14   largest table 69  23s
+   order talk   shaken start 2: +3.8e-04 +2.4e-04 +4.5e-06 +1.0e-09 -3.5e-14 -2.7e-14 -2.8e-14   largest table 69  23s
+n2 sto-6g: 10 orbitals, full list 14,400; errors at tables up to 8, 16, 32, 64, 128, 256, 1024
+   order energy plain  start 0: +5.7e-02 +1.2e-02 +3.4e-03 +2.0e-03 +2.0e-03 +2.0e-03 +2.0e-03   largest table 83  14s
+   order energy plain  start 1: +6.2e-02 +2.4e-02 +3.4e-03 +2.0e-03 +2.0e-03 +2.0e-03 +2.0e-03   largest table 83  14s
+   order energy plain  start 2: +6.1e-02 +2.4e-02 +3.4e-03 +2.0e-03 +2.0e-03 +2.0e-03 +2.0e-03   largest table 83  13s
+   order energy shaken start 0: +5.8e-02 +1.2e-02 +3.4e-03 +3.5e-04 +8.7e-08 -1.7e-13 -1.1e-13   largest table 151  56s
+   order energy shaken start 1: +5.8e-02 +2.4e-02 +3.4e-03 +3.5e-04 +8.7e-08 -1.7e-13 -1.6e-13   largest table 151  55s
+   order energy shaken start 2: +6.1e-02 +2.4e-02 +3.4e-03 +3.6e-04 +8.7e-08 -2.1e-13 -1.6e-13   largest table 151  58s
+   order talk   plain  start 0: +3.2e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.4e-13 -1.6e-13 -1.7e-13   largest table 82  13s
+   order talk   plain  start 1: +3.2e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.1e-13 -1.4e-13 -1.6e-13   largest table 82  13s
+   order talk   plain  start 2: +3.2e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.3e-13 -1.6e-13 -1.7e-13   largest table 82  13s
+   order talk   shaken start 0: +2.2e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.6e-13 -1.6e-13 -1.4e-13   largest table 82  32s
+   order talk   shaken start 1: +2.2e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.4e-13 -1.1e-13 -1.1e-13   largest table 82  31s
+   order talk   shaken start 2: +3.6e-02 +7.2e-04 +3.7e-06 +5.5e-09 -1.6e-13 -2.0e-13 -2.0e-13   largest table 82  30s

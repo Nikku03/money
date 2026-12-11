@@ -614,6 +614,41 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     case: a line, one orbital an atom. At a fixed table size the error grows with length (tables of 32: H12
     3.2e-4, H20 1.5e-3, H30 3.9e-3). A real molecule in three dimensions with a fuller description needs far
     larger tables. The reference for H20 and H30 is another program of the same kind, not an exact answer.
+- Molecules that are not a line (experiment 14, 2026-12-11, "how about a molecule or a protein folding";
+  `mol2_lib.py`, `mol2_check.py`, `mol2_run.py`, `mol2_run_cases.py`, `mol2_ref.py`; outputs in
+  `research/quantum/out/mol2_*.out`). Water (6-31G, 13 orbitals = 26 qubits, full list 1,656,369) and nitrogen
+  (6-31G, two innermost orbitals kept full, 16 orbitals = 32 qubits, full list 19,079,424), each at its normal
+  shape and with its bonds at twice their length. Orbitals from Hartree-Fock. Fixed before the runs: the pass mark
+  (0.0016 hartree), two starts with the worse one deciding, and two orders of the orbitals along the solver's
+  line: 'energy' (lowest first) and 'talk' (orbitals that interact most sit together; the Fiedler order of the
+  exchange numbers).
+  - Two things the chains did not need. (1) A shake: plain sweeps got stuck on small test molecules (N2 in STO-6G
+    stayed +2.0e-3 above the exact answer at every table size, from three starts); a small random shake of each
+    pair in the first two of four sweeps a size (the usual remedy) reached the exact answer on water, LiH and N2
+    in both orders from three starts. (2) The order: it changes the error by ten to a thousand times.
+  - Water, normal: 'talk' passes at tables of 64 (+2.4e-4, 9,717 numbers; +2.3e-5 at 128; +1.4e-6 at 256);
+    'energy' only at 256 (+2.0e-4; +1.64e-3 at 128). CCSD(T) is good here (+5.2e-4).
+    Water, stretched: 'talk' passes at 64 (+5.8e-4; +6.1e-5 at 128); 'energy' at 256 (+4.8e-4). CCSD(T) -4.8e-3,
+    three times outside the mark.
+  - Nitrogen, normal: 'talk' passes at 128 (+5.2e-4, 48,904 numbers; +2.2e-3 at 64); 'energy' fails at every
+    size run (+9.0e-3 at 128). CCSD(T) +1.8e-3, just outside.
+  - Nitrogen, stretched (breaking the triple bond): missed at the sizes first run, passed at 256 on a second run,
+    and not reproducible as built. The exact answer had not finished after 36 minutes and was stopped; the
+    reference is block2 at tables of 1,000 (-108.84770946; 1.1e-7 from its value at 500; on normal
+    nitrogen the same setting was 6.7e-7 above the exact answer).
+    First run: 'talk' +8.9e-3 at 128 (and +6.7e-2 against +2.1e-1 from the two starts at 64); 'energy' +4.8e-2.
+    'talk' was then run again up to 256 and came out differently: +1.1e-2 at 64, +1.9e-3 at 128 (just outside),
+    +2.1e-4 at 256 (147,613 numbers). Hartree-Fock's orbitals are not unique there (pairs of equal orbitals can
+    mix freely): the order and the term count changed (43,313 against 43,133), and CCSD(T) gave -0.255 in the
+    first run and did not converge in the second. Say both runs.
+  - Say it as it is. At these sizes the full list is the easier way: PySCF's exact answer for water took 11
+    seconds, the tables minutes, and the solver's own working tables are larger than the answer's numbers. The
+    runs show the design carries over to real molecules when the orbitals are put in a good order and the solver
+    is shaken; they do not show a molecule the full list cannot reach. At small tables the answer can depend on
+    the start. Protein folding is not this problem: thousands of atoms moving into shape, done in practice by
+    learning from known structures (AlphaFold) and by classical simulation; the electron problem matters in the
+    small working centres of some proteins (metal clusters in enzymes), where researchers use this kind of method
+    at sizes far beyond what was run here.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

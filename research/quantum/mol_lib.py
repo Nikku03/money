@@ -186,8 +186,8 @@ def lanczos(apply, v0, kmax=40, tol=1e-11):
 class Molecule:
     """Ws, dims: the qubit tables from build_tables. One 4-state unit per atom; `chi` caps the tables between atoms.
     Everything the solver keeps is stored in blocks, one per electron count, as the two rules allow."""
-    def __init__(s, Ws, dims, natoms, win=2, seed=0):
-        s.n = natoms; s.d = d = 4; Wa, s.dims = join_atoms(Ws, dims); s.Mf, s.Mb = to_sparse(Wa, s.dims, 4)
+    def __init__(s, Ws, dims, natoms, win=2, seed=0, nelec=None):
+        s.nel = nelec or (natoms // 2, natoms // 2); s.n = natoms; s.d = d = 4; Wa, s.dims = join_atoms(Ws, dims); s.Mf, s.Mb = to_sparse(Wa, s.dims, 4)
         s.q = [np.array([0, 1, 1000, 1001])] * s.n; q = s.q[0]; s.rng = np.random.default_rng(seed + 1000); DEAD = 10 ** 9
         s.Q = [np.zeros(1, dtype=np.int64)]              # the electron counts each index of the energy tables carries
         for k, W in enumerate(Wa):
@@ -222,10 +222,10 @@ class Molecule:
     def _start(s, win, seed):
         """The start: a mix of every arrangement whose running counts of up- and down-electrons stay within `win`
         of an even spread, put in the solver's standard form count by count."""
-        K = s.n; N = K // 2; d = s.d; rng = np.random.default_rng(seed); lab = []
+        K = s.n; Nu, Nd = s.nel; d = s.d; rng = np.random.default_rng(seed); lab = []
         for k in range(K + 1):
-            lab.append([u * 1000 + dn for u in range(min(k, N) + 1) for dn in range(min(k, N) + 1)
-                        if N - u <= K - k and N - dn <= K - k and abs(u - N * k / K) <= win and abs(dn - N * k / K) <= win])
+            lab.append([u * 1000 + dn for u in range(min(k, Nu) + 1) for dn in range(min(k, Nd) + 1)
+                        if Nu - u <= K - k and Nd - dn <= K - k and abs(u - Nu * k / K) <= win and abs(dn - Nd * k / K) <= win])
         for k in range(K): lab[k + 1] = [c for c in lab[k + 1] if any(c - a in s.q[k] for a in lab[k])]
         for k in range(K - 1, -1, -1): lab[k] = [a for a in lab[k] if any(c - a in s.q[k] for c in lab[k + 1])]
         s.ql = [np.array(x) for x in lab]; s.A = []

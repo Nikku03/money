@@ -1,0 +1,13 @@
+
+n2, bonds x1.0: 16 orbitals (32 qubits), 10 electrons; full list 19,079,424 numbers; exact -109.10298547 (283s)
+   standard methods, error: Hartree-Fock +2.35e-01, CCSD +9.38e-03, CCSD(T) +1.83e-03
+   order 'energy' [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]: 23,153 terms, largest index of the energy tables between orbitals 562 (built in 1s)
+      tables up to  16: error +8.37e-02 / +8.80e-02  fail   largest table used  16   numbers    1,406 (without the rules    11,984)      5s
+      tables up to  32: error +4.33e-02 / +4.71e-02  fail   largest table used  32   numbers    4,605 (without the rules    40,456)      8s
+      tables up to  64: error +2.05e-02 / +2.25e-02  fail   largest table used  64   numbers   15,706 (without the rules   156,112)     24s
+      tables up to 128: error +8.54e-03 / +9.01e-03  fail   largest table used 128   numbers   52,770 (without the rules   573,400)    102s
+   order 'talk' [8, 7, 14, 2, 11, 15, 0, 1, 3, 4, 6, 5, 9, 10, 12, 13]: 23,153 terms, largest index of the energy tables between orbitals 434 (built in 1s)
+      tables up to  16: error +3.62e-02 / +4.05e-02  fail   largest table used  16   numbers    1,446 (without the rules    12,112)      8s
+      tables up to  32: error +9.09e-03 / +9.09e-03  fail   largest table used  32   numbers    4,873 (without the rules    45,216)     14s
+      tables up to  64: error +2.22e-03 / +2.22e-03  fail   largest table used  64   numbers   15,370 (without the rules   162,976)     35s
+      tables up to 128: error +5.18e-04 / +5.17e-04  PASS   largest table used 128   numbers   48,904 (without the rules   586,704)    124s

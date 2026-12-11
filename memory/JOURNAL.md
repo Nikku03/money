@@ -500,3 +500,13 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - It is a known method (DMRG) built by hand, on the friendliest kind of molecule. Not built: a molecule that is
   not a line, a fuller description of each atom, anything but the lowest-energy state.
 - Saved to git only, as on Dec 10 (the local home is this session's alone; no Drive upload from here).
+- Later the same day: "how about a molecule or a protein folding". Said protein folding is a different problem
+  (thousands of atoms moving into shape; AlphaFold and classical simulation) and ran real molecules instead:
+  water and nitrogen in 6-31G, normal and stretched (experiment 14, MEMORY.md). Passed on water (tables of 64)
+  and on nitrogen at its normal shape (128) once the orbitals were put in a good order and the solver was
+  shaken; stretched nitrogen missed at 128, passed at 256 on a second run, and is not reproducible as built
+  (the starting orbitals are not unique). At these sizes the exact full-list method is the easier way; nothing
+  past the full list was shown for a molecule that is not a line.
+- Mistakes and stops on the way: plain sweeps got stuck on the test molecules (found by the check, fixed by the
+  shake); the exact answer for stretched nitrogen was stopped after 36 minutes and replaced by block2's; a
+  cross-check job was stopped once because two jobs were fighting for the processors.
