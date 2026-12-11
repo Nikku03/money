@@ -575,7 +575,45 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   cooling in small time steps, reached the same accuracy as sweeps at the same table size (100 magnets XX,
   tables 16: 1.5e-3 against 1.7e-3) but took 87 seconds against 1.9 and stored 94,760 numbers against 11,248.
   Heisenberg at 100 magnets has no exact check here: its reference is the rule solver at tables 128
-  (-44.1277398907). Next offered: a small real molecule (a short hydrogen chain).
+  (-44.1277398907).
+- A real molecule (experiment 13, 2026-12-11, "go ahead"; `mol_lib.py`, `mol_check.py`, `mol_fast_check.py`,
+  `mol_run.py`, `mol_big.py`, `mol_work.py`, `b2_lib.py`, `b2_check.py`; what they printed is in
+  `research/quantum/out/`; pyscf and block2 were pip-installed). Chains of hydrogen atoms in the standard minimal
+  description (STO-6G, one orbital an atom). Each atom is one 4-state unit (empty, down, up, both: the person's
+  4-state neuron). The molecule's whole energy rule (every term; numbers under 1e-13 count as zero) becomes one
+  table per atom, exactly. The sweep solver has two rules built in (the numbers of up- and of down-electrons) and
+  keeps everything in blocks, one per electron count. Pass mark fixed before the runs: 0.0016 hartree
+  ("chemical accuracy").
+  - Checks: the tables against the plain sum of terms, 1e-15. On H2 to H8 the solver reaches the exact answer
+    (the full list, PySCF) once its tables are as large as the chain can need, from three starts (H8: 5e-13).
+    The block-by-block step equals the plain step in every one of 4,647 applications.
+  - H4 to H12 against the exact answer: within the mark at tables of 32 for every chain and both spacings (H12:
+    +3.2e-4 at 1.8 bohr with 2,928 numbers against a full list of 853,776; +3.4e-6 at 3.6 bohr). At tables of 16
+    it fails at 1.8 bohr from H8 on (H8 +1.64e-3, H12 +5.1e-3). H8 gave the same answer from four starts.
+  - Stretched chains (3.6 bohr) are where the standard methods fail: CCSD(T) is off by -0.015 (H4) to -0.205
+    (H12) and did not converge on H8, H20 or H30; tables of 16 are within 1.3e-4 on H4 to H12, 3.3e-4 on H20
+    and 7.1e-4 on H30. At 1.8 bohr CCSD(T) is good on short chains (H12 +3.6e-4), just inside the mark on H20
+    (+1.3e-3) and outside it on H30 (+3.0e-3).
+  - Past the full list: H20 (40 qubits; the list would be 3.4e10 numbers) and H30 (60 qubits; 2.4e16). No exact
+    answer exists there, so the reference is block2 (the same kind of method, written by others, tables of 500
+    and 300, the spin rule built in too; within 4e-11 of the exact answer on H4, H6, H10 and H12).
+    H20 at 1.8: +1.5e-2, +1.5e-3 (just inside the mark), +5.9e-5, +1.8e-6, +2.6e-8 at tables of 16, 32, 64, 128,
+    256; 2,000 to 237,694 numbers (3,285,536 without the rules); 7 to 607 seconds a size.
+    H20 at 3.6: +3.3e-4, +1.9e-5, +2.5e-7, +2.8e-9, -1.7e-10.
+    H30 at 1.8: +4.4e-2 and +3.9e-3 (both fail), +2.6e-4 (35,556 numbers), +1.4e-5 at tables of 16, 32, 64, 128.
+    H30 at 3.6: +7.1e-4, +4.6e-5, +1.2e-6, +1.9e-8 at tables of 16, 32, 64, 128 (128,648 numbers at 128).
+  - What went wrong on the way. The first version (one table per qubit) got stuck: H6 stayed +2.2e-3 above the
+    exact answer at every table size, because with the rules built in a pair of qubit tables cannot bring back
+    an electron count its neighbours dropped. One unit per atom fixed it. The first exact-answer call crashed at
+    H8 (a wrong option name). The reference program at tables of 1,000 used 10 GB and was stopped; at 500 it had
+    moved 1e-10 from 250 on H20. On H30 at 3.6 its first stage (tables of 150) was 1.3e-3 above its second.
+  - Say it as it is. This is the density-matrix renormalisation group for chemistry (White and Martin 1999; Chan;
+    block2 does it better and faster), built by hand. "Numbers" counts the answer; while working the solver kept
+    more (H20, tables of 64: 21,020 for the state, 499,253 for the energy rule's tables, 3.3 million for its side
+    tables; still 10,000 times under the full list). A hydrogen chain in a minimal description is the friendliest
+    case: a line, one orbital an atom. At a fixed table size the error grows with length (tables of 32: H12
+    3.2e-4, H20 1.5e-3, H30 3.9e-3). A real molecule in three dimensions with a fuller description needs far
+    larger tables. The reference for H20 and H30 is another program of the same kind, not an exact answer.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

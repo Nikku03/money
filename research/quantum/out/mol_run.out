@@ -1,0 +1,76 @@
+
+H4, spacing 1.8: exact -2.19038422; full list 36 numbers; 361 terms, largest index of the energy tables between atoms 46 (built in 0s)
+   standard methods, error: Hartree-Fock +6.25e-02, CCSD +8.04e-06, CCSD(T) -2.93e-05
+   tables up to   8: error +6.01e-03  fail   largest table used   8   numbers      44 (without the rules       288)   largest share cut 3.5e-03      0s
+   tables up to  16: error -4.88e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+   tables up to  32: error -4.88e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+   tables up to  64: error -4.00e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+
+H6, spacing 1.8: exact -3.26674310; full list 400 numbers; 1,819 terms, largest index of the energy tables between atoms 92 (built in 0s)
+   standard methods, error: Hartree-Fock +9.30e-02, CCSD +3.57e-04, CCSD(T) -1.45e-06
+   tables up to   8: error +1.69e-02  fail   largest table used   8   numbers     108 (without the rules       800)   largest share cut 3.5e-03      1s
+   tables up to  16: error +5.37e-04  PASS   largest table used  16   numbers     320 (without the rules     2,592)   largest share cut 2.5e-04      1s
+   tables up to  32: error +1.39e-05  PASS   largest table used  32   numbers     480 (without the rules     4,640)   largest share cut 6.1e-06      1s
+   tables up to  64: error -5.33e-15  PASS   largest table used  64   numbers     880 (without the rules     8,736)   largest share cut 0.0e+00      1s
+
+H8, spacing 1.8: exact -4.34507940; full list 4,900 numbers; 5,793 terms, largest index of the energy tables between atoms 154 (built in 0s)
+   standard methods, error: Hartree-Fock +1.24e-01, CCSD +9.90e-04, CCSD(T) +7.65e-05
+   tables up to   8: error +2.95e-02  fail   largest table used   8   numbers     180 (without the rules     1,312)   largest share cut 3.5e-03      1s
+   tables up to  16: error +1.64e-03  fail   largest table used  16   numbers     560 (without the rules     4,640)   largest share cut 3.6e-04      1s
+   tables up to  32: error +6.23e-05  PASS   largest table used  32   numbers   1,296 (without the rules    12,832)   largest share cut 1.2e-05      2s
+   tables up to  64: error +1.10e-07  PASS   largest table used  64   numbers   3,680 (without the rules    41,504)   largest share cut 5.0e-08      2s
+   another start (window 1, seed 1), tables up to 64: error +1.10e-07
+   another start (window 2, seed 2), tables up to 64: error +1.10e-07
+   another start (window 8, seed 3), tables up to 64: error +1.10e-07
+
+H10, spacing 1.8: exact -5.42438538; full list 63,504 numbers; 14,251 terms, largest index of the energy tables between atoms 232 (built in 1s)
+   standard methods, error: Hartree-Fock +1.54e-01, CCSD +1.84e-03, CCSD(T) +1.97e-04
+   tables up to   8: error +4.32e-02  fail   largest table used   8   numbers     236 (without the rules     1,824)   largest share cut 3.6e-03      1s
+   tables up to  16: error +3.19e-03  fail   largest table used  16   numbers     800 (without the rules     6,688)   largest share cut 5.3e-04      2s
+   tables up to  32: error +1.62e-04  PASS   largest table used  32   numbers   2,112 (without the rules    21,024)   largest share cut 2.7e-05      3s
+   tables up to  64: error +1.11e-06  PASS   largest table used  64   numbers   6,616 (without the rules    74,272)   largest share cut 1.9e-07      5s
+
+H12, spacing 1.8: exact -6.50422696; full list 853,776 numbers; 29,669 terms, largest index of the energy tables between atoms 326 (built in 1s)
+   standard methods, error: Hartree-Fock +1.85e-01, CCSD +2.84e-03, CCSD(T) +3.56e-04
+   tables up to   8: error +5.76e-02  fail   largest table used   8   numbers     300 (without the rules     2,336)   largest share cut 4.0e-03      2s
+   tables up to  16: error +5.10e-03  fail   largest table used  16   numbers   1,040 (without the rules     8,736)   largest share cut 6.0e-04      3s
+   tables up to  32: error +3.20e-04  PASS   largest table used  32   numbers   2,928 (without the rules    29,216)   largest share cut 3.7e-05      4s
+   tables up to  64: error +4.16e-06  PASS   largest table used  64   numbers   9,552 (without the rules   107,040)   largest share cut 5.3e-07      9s
+
+H4, spacing 3.6: exact -1.92658191; full list 36 numbers; 361 terms, largest index of the energy tables between atoms 46 (built in 0s)
+   standard methods, error: Hartree-Fock +2.91e-01, CCSD -1.38e-02, CCSD(T) -1.53e-02
+   tables up to   8: error +4.44e-05  PASS   largest table used   8   numbers      44 (without the rules       288)   largest share cut 4.5e-05      0s
+   tables up to  16: error +2.22e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+   tables up to  32: error +1.78e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+   tables up to  64: error +1.78e-15  PASS   largest table used  16   numbers      80 (without the rules       544)   largest share cut 0.0e+00      0s
+
+H6, spacing 3.6: exact -2.89052088; full list 400 numbers; 1,819 terms, largest index of the energy tables between atoms 92 (built in 0s)
+   standard methods, error: Hartree-Fock +4.32e-01, CCSD -8.91e-02, CCSD(T) -9.27e-02
+   tables up to   8: error +2.37e-04  PASS   largest table used   8   numbers     108 (without the rules       800)   largest share cut 5.2e-04      1s
+   tables up to  16: error +2.02e-05  PASS   largest table used  16   numbers     288 (without the rules     2,592)   largest share cut 2.2e-05      1s
+   tables up to  32: error +5.73e-08  PASS   largest table used  32   numbers     480 (without the rules     4,640)   largest share cut 5.1e-08      1s
+   tables up to  64: error -3.11e-15  PASS   largest table used  64   numbers     880 (without the rules     8,736)   largest share cut 0.0e+00      1s
+
+H8, spacing 3.6: exact -3.85458253; full list 4,900 numbers; 5,713 terms, largest index of the energy tables between atoms 154 (built in 0s)
+   standard methods, error: Hartree-Fock +5.73e-01, CCSD did not converge, CCSD(T) did not converge
+   tables up to   8: error +5.03e-04  PASS   largest table used   8   numbers     172 (without the rules     1,312)   largest share cut 6.5e-04      1s
+   tables up to  16: error +4.72e-05  PASS   largest table used  16   numbers     512 (without the rules     4,640)   largest share cut 2.3e-05      1s
+   tables up to  32: error +4.36e-07  PASS   largest table used  32   numbers   1,248 (without the rules    12,832)   largest share cut 4.0e-07      2s
+   tables up to  64: error +3.46e-09  PASS   largest table used  64   numbers   3,756 (without the rules    41,504)   largest share cut 3.4e-09      3s
+   another start (window 1, seed 1), tables up to 64: error +3.46e-09
+   another start (window 2, seed 2), tables up to 64: error +3.46e-09
+   another start (window 8, seed 3), tables up to 64: error +3.46e-09
+
+H10, spacing 3.6: exact -4.81870081; full list 63,504 numbers; 13,195 terms, largest index of the energy tables between atoms 228 (built in 0s)
+   standard methods, error: Hartree-Fock +7.14e-01, CCSD -1.11e-01, CCSD(T) -1.48e-01
+   tables up to   8: error +8.80e-04  PASS   largest table used   8   numbers     234 (without the rules     1,824)   largest share cut 7.7e-04      1s
+   tables up to  16: error +8.54e-05  PASS   largest table used  16   numbers     752 (without the rules     6,688)   largest share cut 2.4e-05      2s
+   tables up to  32: error +1.38e-06  PASS   largest table used  32   numbers   2,030 (without the rules    21,024)   largest share cut 7.3e-07      3s
+   tables up to  64: error +1.23e-08  PASS   largest table used  64   numbers   6,646 (without the rules    74,272)   largest share cut 5.3e-09      5s
+
+H12, spacing 3.6: exact -5.78285012; full list 853,776 numbers; 24,505 terms, largest index of the energy tables between atoms 286 (built in 1s)
+   standard methods, error: Hartree-Fock +8.54e-01, CCSD -1.71e-01, CCSD(T) -2.05e-01
+   tables up to   8: error +1.64e-03  fail   largest table used   8   numbers     288 (without the rules     2,336)   largest share cut 7.4e-04      2s
+   tables up to  16: error +1.26e-04  PASS   largest table used  16   numbers     984 (without the rules     8,736)   largest share cut 2.5e-05      3s
+   tables up to  32: error +3.39e-06  PASS   largest table used  32   numbers   2,864 (without the rules    29,216)   largest share cut 1.5e-06      5s
+   tables up to  64: error +3.37e-08  PASS   largest table used  64   numbers   9,603 (without the rules   107,040)   largest share cut 1.3e-08      9s

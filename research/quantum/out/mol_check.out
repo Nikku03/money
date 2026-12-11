@@ -1,0 +1,28 @@
+H2 at 1.4: 27 terms; qubit tables vs sum of terms 1.1e-16; atom tables vs sum of terms 1.1e-16; lowest energy of the terms minus exact -2.2e-16   [exact -1.14592924, full list 4]
+   start (window 2, seed 0): error at tables 4, 8, ... 4: -6.7e-16   never below exact: True   0s
+   start (window 1, seed 1): error at tables 4, 8, ... 4: -6.7e-16   never below exact: True   0s
+   start (window 2, seed 2): error at tables 4, 8, ... 4: -8.9e-16   never below exact: True   0s
+H4 at 1.8: 361 terms; qubit tables vs sum of terms 1.3e-15; atom tables vs sum of terms 1.1e-15; lowest energy of the terms minus exact -3.6e-15   [exact -2.19038422, full list 36]
+   start (window 4, seed 0): error at tables 4, 8, ... 16: +4.7e-02 +6.0e-03 -4.9e-15   never below exact: True   1s
+   start (window 1, seed 1): error at tables 4, 8, ... 16: +4.7e-02 +6.0e-03 -4.9e-15   never below exact: True   1s
+   start (window 2, seed 2): error at tables 4, 8, ... 16: +4.7e-02 +6.0e-03 -4.4e-15   never below exact: True   1s
+H4 at 3.6: 361 terms; qubit tables vs sum of terms 6.7e-16; atom tables vs sum of terms 5.6e-16; lowest energy of the terms minus exact +6.7e-16   [exact -1.92658191, full list 36]
+   start (window 4, seed 0): error at tables 4, 8, ... 16: +1.3e-02 +4.4e-05 +1.6e-15   never below exact: True   0s
+   start (window 1, seed 1): error at tables 4, 8, ... 16: +1.3e-02 +4.4e-05 +2.0e-15   never below exact: True   0s
+   start (window 2, seed 2): error at tables 4, 8, ... 16: +1.3e-02 +4.4e-05 +1.3e-15   never below exact: True   0s
+H6 at 1.8: 1819 terms   [exact -3.26674310, full list 400]
+   start (window 6, seed 0): error at tables 4, 8, ... 64: +9.3e-02 +1.7e-02 +5.4e-04 +1.4e-05 -4.4e-15   never below exact: True   3s
+   start (window 1, seed 1): error at tables 4, 8, ... 64: +9.3e-02 +1.7e-02 +5.4e-04 +1.4e-05 -4.0e-15   never below exact: True   3s
+   start (window 2, seed 2): error at tables 4, 8, ... 64: +9.3e-02 +1.7e-02 +5.4e-04 +1.4e-05 -5.3e-15   never below exact: True   3s
+H6 at 3.6: 1819 terms   [exact -2.89052088, full list 400]
+   start (window 6, seed 0): error at tables 4, 8, ... 64: +7.3e-03 +2.4e-04 +2.0e-05 +5.7e-08 -2.7e-15   never below exact: True   3s
+   start (window 1, seed 1): error at tables 4, 8, ... 64: +7.3e-03 +2.4e-04 +2.0e-05 +5.7e-08 -4.0e-15   never below exact: True   3s
+   start (window 2, seed 2): error at tables 4, 8, ... 64: +7.3e-03 +2.4e-04 +2.0e-05 +5.7e-08 -4.0e-15   never below exact: True   3s
+H8 at 1.8: 5793 terms   [exact -4.34507940, full list 4900]
+   start (window 8, seed 0): error at tables 4, 8, ... 256: +1.4e-01 +3.0e-02 +1.6e-03 +6.2e-05 +1.1e-07 +1.7e-10 -4.8e-13   never below exact: True   35s
+   start (window 1, seed 1): error at tables 4, 8, ... 256: +1.3e-01 +3.0e-02 +1.6e-03 +6.2e-05 +1.1e-07 +1.7e-10 -4.9e-13   never below exact: True   16s
+   start (window 2, seed 2): error at tables 4, 8, ... 256: +1.4e-01 +3.0e-02 +1.6e-03 +6.2e-05 +1.1e-07 +1.7e-10 -4.9e-13   never below exact: True   16s
+H8 at 3.6: 5713 terms   [exact -3.85458253, full list 4900]
+   start (window 8, seed 0): error at tables 4, 8, ... 256: +8.6e-03 +5.0e-04 +4.7e-05 +4.4e-07 +3.5e-09 -2.9e-13 -3.6e-13   never below exact: True   16s
+   start (window 1, seed 1): error at tables 4, 8, ... 256: +8.6e-03 +5.0e-04 +4.7e-05 +4.4e-07 +3.5e-09 -2.9e-13 -3.6e-13   never below exact: True   16s
+   start (window 2, seed 2): error at tables 4, 8, ... 256: +8.6e-03 +5.0e-04 +4.7e-05 +4.4e-07 +3.5e-09 -2.9e-13 -3.6e-13   never below exact: True   16s

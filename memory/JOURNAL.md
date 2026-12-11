@@ -483,3 +483,20 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   physics simulation). Said it is the best idea so far, with one change (aim at the answer, not the quantum
   steps), and that it exists already (DMRG). "ok, do it": built the sweep solver for a chain of magnets with the
   conservation rule built in (experiment 12, results in MEMORY.md). Offered a small molecule next.
+
+## 2026-12-11 the quantum machine: a real molecule (not about markets)
+- The person: "go ahead" (to a short chain of hydrogen atoms as the next purpose-built machine). Built
+  `research/quantum/mol_lib.py`: the molecule's energy rule from PySCF, one exact table per atom, a sweep solver
+  with the counts of up- and down-electrons built in. Measures and the pass mark (0.0016 hartree) were fixed
+  before the runs; results are in `memory/MEMORY.md` under "The quantum machine" and the printed outputs in
+  `research/quantum/out/`.
+- In short: within the mark on H4 to H12 against the exact answer at tables of 32; on H20 (40 qubits) and H30
+  (60 qubits), where the full list cannot be held, within the mark against an independent program (block2) at
+  tables of 32 and 64; on stretched chains the standard chemistry method (CCSD(T)) is off by up to 0.2 hartree or
+  does not converge, and the tables are not troubled.
+- Said to the person on the way: the first version got stuck above the true answer on H6 (one table per qubit);
+  their 4-state unit per atom fixed it. The first run also crashed at H8 on a wrong option name, and the
+  reference program had to be set lighter (tables of 500, not 1,000).
+- It is a known method (DMRG) built by hand, on the friendliest kind of molecule. Not built: a molecule that is
+  not a line, a fuller description of each atom, anything but the lowest-energy state.
+- Saved to git only, as on Dec 10 (the local home is this session's alone; no Drive upload from here).

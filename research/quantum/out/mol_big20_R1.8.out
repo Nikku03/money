@@ -1,0 +1,9 @@
+
+H20, spacing 1.8: full list 3.41e+10 numbers; 196,745 terms, largest index of the energy tables between atoms 806 (built in 10s)
+   reference (block2, tables of 500): -10.82587887; at tables of 250 it was +1.0e-10 from that (145s)
+   standard methods against it: Hartree-Fock +3.08e-01, CCSD +7.85e-03, CCSD(T) +1.31e-03
+   tables up to  16: energy -10.81124950  against the reference +1.46e-02  fail   change from the size before    numbers     2,000 (without the rules     16,928)   largest share cut 7.7e-04      7s
+   tables up to  32: energy -10.82437140  against the reference +1.51e-03  PASS   change from the size before -1.3e-02   numbers     6,156 (without the rules     61,984)   largest share cut 8.1e-05     12s
+   tables up to  64: energy -10.82581964  against the reference +5.92e-05  PASS   change from the size before -1.4e-03   numbers    21,020 (without the rules    238,112)   largest share cut 3.6e-06     33s
+   tables up to 128: energy -10.82587709  against the reference +1.78e-06  PASS   change from the size before -5.7e-05   numbers    68,733 (without the rules    860,704)   largest share cut 1.5e-07    110s
+   tables up to 256: energy -10.82587884  against the reference +2.60e-08  PASS   change from the size before -1.8e-06   numbers   237,694 (without the rules  3,285,536)   largest share cut 1.7e-09    607s

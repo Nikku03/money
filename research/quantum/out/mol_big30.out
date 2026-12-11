@@ -1,0 +1,16 @@
+
+H30, spacing 1.8: full list 2.41e+16 numbers; 628,163 terms, largest index of the energy tables between atoms 1096 (built in 42s)
+   reference (block2, tables of 300): -16.22968908; at tables of 150 it was +6.5e-08 from that (587s)
+   standard methods against it: Hartree-Fock +4.63e-01, CCSD +1.52e-02, CCSD(T) +3.01e-03
+   tables up to  16: energy -16.18550233  against the reference +4.42e-02  fail   change from the size before    numbers     3,040 (without the rules     27,168)   largest share cut 7.6e-04     13s
+   tables up to  32: energy -16.22580774  against the reference +3.88e-03  fail   change from the size before -4.0e-02   numbers     9,948 (without the rules    102,944)   largest share cut 1.0e-04     26s
+   tables up to  64: energy -16.22942729  against the reference +2.62e-04  PASS   change from the size before -3.6e-03   numbers    35,556 (without the rules    401,952)   largest share cut 9.1e-06     81s
+   tables up to 128: energy -16.22967532  against the reference +1.38e-05  PASS   change from the size before -2.5e-04   numbers   122,792 (without the rules  1,516,064)   largest share cut 6.2e-07    329s
+
+H30, spacing 3.6: full list 2.41e+16 numbers; 221,643 terms, largest index of the energy tables between atoms 610 (built in 14s)
+   reference (block2, tables of 300): -14.46061138; at tables of 150 it was +1.3e-03 from that (355s)
+   standard methods against it: Hartree-Fock +2.12e+00, CCSD did not converge, CCSD(T) did not converge
+   tables up to  16: energy -14.45990042  against the reference +7.11e-04  PASS   change from the size before    numbers     3,072 (without the rules     27,168)   largest share cut 5.3e-05     13s
+   tables up to  32: energy -14.46056526  against the reference +4.61e-05  PASS   change from the size before -6.6e-04   numbers    10,086 (without the rules    102,944)   largest share cut 1.0e-05     24s
+   tables up to  64: energy -14.46061023  against the reference +1.15e-06  PASS   change from the size before -4.5e-05   numbers    37,372 (without the rules    401,952)   largest share cut 1.2e-07     68s
+   tables up to 128: energy -14.46061136  against the reference +1.85e-08  PASS   change from the size before -1.1e-06   numbers   128,648 (without the rules  1,516,064)   largest share cut 2.2e-09    260s
