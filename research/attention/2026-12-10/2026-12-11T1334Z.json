@@ -1,0 +1,722 @@
+{
+ "check": "2026-12-11T1334Z",
+ "asof": "2026-12-10",
+ "built_at": "2026-12-11T13:44:07Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 65,
+ "focus": [
+  {
+   "t": "GME",
+   "company": "GameStop Corp.",
+   "move": -0.1399128022195799,
+   "z": -5.813063872632807,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6998988537824093,
+   "parts": {
+    "surprise": 0.878,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.603
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-10T21:21Z",
+    "filed 8-K 8.01 at 2026-12-10T21:25Z",
+    "5 stories name it",
+    "in the last note's theme \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings, and Wednesday's cases held\"",
+    "chance of a sale of new shares 5.8% against 0.9% usually"
+   ],
+   "attention": 0.3344154562817014,
+   "bars": 36,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-10T21:21:56Z",
+     "title": "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227dexfilingfees.htm",
+     "key": [
+      "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp.",
+      "N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp."
+     ],
+     "text": "S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp. Table 1: Newly Registered and Carry Forward Securities \u2610Not Applicable Security Type Security Class Title Fee Calculation or Carry Forward Rule Amount Registered Proposed Maximum Offering Price Per Unit Maximum Aggregate Offering Price Fee Rate Amount of Registration Fee Carry Forward Form Type Carry Forward File Number Carry Forward Initial Effective Date Filing Fee Previously Paid in Connection with Unsold Securities to be Carried Forward Newly Registered Securities Fees to be Paid 1 Equity Class A common stock, par value $0.001 per share 457(a) 600,000,000 $ 25.22 $ 15,132,000,000.00 0.000087 $ 1,316,484.00 Fees Previously Paid Carry Forward Securities Carry Forward Securities Total Offering Amounts: $ 15,132,000,000.00 $ 1,316,484.00 Total Fees Previously Paid: $ 0.00 Total Fee Offsets: $ 0.00 Net Fee Due: $ 1,316,484.00 Offering Note 1 Estimated solely for the purpose of calculating the registration fee pursuant to Rule 457(c) under the Securities Act of 1933, as amended, based on the average of the high and low prices of our common stock on The New York Stock Exchange on December 3, 2026. The proposed maximum offering price per share of common stock will be determined from time to time in connection with, and at the time of, the sale of the shares of common stock registered hereunder. This registration fee table shall be deemed to update the \"Calculation of Filing Fee Tables\" in the Company's Registration Statement on Form S-3 (File No. 333-290695) in accordance with Rules 456(b) and 457(r) under the Securities Act of 1933, as amended. Table 2: Fee Offset Claims and Sources \u2611Not Applicable Registrant or Filer Name Form or Filing Type File Number Initial Filing Date Filing Date Fee Offset Claimed Security Type Associated with Fee Offset Claimed Security Title Associated with Fee Offset Claimed Unsold Securities Associated with Fee Offset Claimed Unsold Aggregate Offering Amount Associated with Fee Offset Claimed Fee Paid with Fee Offset Source Rules 457(b) and 0-11(a)(2) Fee Offset Claims Fee Offset Sources Rule 457(p) Fee Offset Claims Fee Offset Sources Table 3: Combined Prospectuses \u2611Not Applicable Security Type Security Class Title Amount of Securities Previously Registered Maximum Aggregate Offering Price of Securities Previously Registered Form Type File Number Initial Effective Date Narrative Disclosure The maximum aggregate offering price of the securities to which the prospectus relates is $15,132,000,000.00. The prospectus is a final prospectus for the related offering."
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-10T21:25:40Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1326380/000119312526493260 Parent Directory Name Size Last Modified 0001193125-26-493260-index-headers.html 2026-12-10 16:25:40 0001193125-26-493260-index.html 2026-12-10 16:25:40 0001193125-26-493260.txt 2026-12-10 16:25:40 0001193125-26-493260-xbrl.zip 13438 2026-12-10 16:25:40 d86160d8k.htm 33572 2026-12-10 16:25:40 d86160d8k_htm.xml 3471 2026-12-10 16:25:40 d86160dex232.htm 1668 2026-12-10 16:25:40 d86160dex51.htm 8205 2026-12-10 16:25:40 FilingSummary.xml 1708 2026-12-10 16:25:40 g86160snap5.jpg 13652 2026-12-10 16:25:40 g86160snap6.jpg 9449 2026-12-10 16:25:40 gme-20261210.xsd 3178 2026-12-10 16:25:40 gme-20261210_lab.xml 17234 2026-12-10 16:25:40 gme-20261210_pre.xml 10812 2026-12-10 16:25:40 MetaLinks.json 18763 2026-12-10 16:25:40 R1.htm 38060 2026-12-10 16:25:40 report.css 2767 2026-12-10 16:25:40 Show.js 1085 2026-12-10 16:25:40 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-gamestop-600-million-share-offering-ebay-acquisition/cN5Ft9pR9UL?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T01:40:46Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.02% SPY0.06% QQQ0.30% Trending GOOGL1.98% GME14.19% VKTX2.80% GOOG1.92% UBER0.91% CIFR3.93% RH7.08% META1.87% TRLV6.29% PL12.54% HomeNewsMarketsEquityGME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push Advertisement|Remove ads.",
+      "GameStop offered to buy eBay for $125 per share earlier this year, but eBay rejected the proposal.",
+      "GameStop stock traded nearly 13% lower overnight Thursday.",
+      "If GameStop sells all 600 million shares, its outstanding share count could reach approximately 1.105 billion. eBay Acquisition Remains A Potential Use Of Funds GameStop submitted a nonbinding proposal on May 3 to acquire eBay for $125 per share in cash and stock. eBay's board rejected the proposal on May 12.",
+      "GameStop subsequently acquired about 39 million eBay shares through settled options transactions and bought another 4.3 million shares on the open market.",
+      "GameStop\u2019s Q3 Performance The company's third-quarter sales fell 9.1% year-on-year to $746 million, mainly because of store closures and the sale of its French business."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.02% SPY0.06% QQQ0.30% Trending GOOGL1.98% GME14.19% VKTX2.80% GOOG1.92% UBER0.91% CIFR3.93% RH7.08% META1.87% TRLV6.29% PL12.54% HomeNewsMarketsEquityGME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push Advertisement|Remove ads. GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push GameStop filed to sell 600 million shares, possibly to fund its rejected eBay bid. The Gamestop logo is displayed in the background while the eBay logo is shown on a mobile phone screen. (Photo by Harun Ozalp/Anadolu via Getty Images) Shivani Kumaresan\u00b7Stocktwits Published Dec 10, 2026 | 8:40 PM EST Share \u00b7 Add us on GameStop plans to sell up to 600 million shares, raising its total outstanding shares to 1.105 billion. GameStop offered to buy eBay for $125 per share earlier this year, but eBay rejected the proposal. GameStop now owns a 9.9% stake in eBay and may use cash to fund the deal. Advertisement|Remove ads. GameStop Corp. (GME) stock slumped overnight after the video game retailer filed to sell up to 600 million additional shares. The move comes as the company weighs its proposed acquisition of eBay Inc. (EBAY), in which it has already built a 9.9% stake, with proceeds helping fund the deal. GameStop stock traded nearly 13% lower overnight Thursday. Read Next SpaceX Is Reportedly Building A Six-Story Wall Around Mississippi Power Plant To Address Mounting Noise Complaints Arnab Paul What\u2019s In The GameStop Share Offering On Thursday, GameStop filed to sell up to 600 million new shares to raise money. Advertisement|Remove ads. The company plans to sell the shares through an arrangement with Jefferies LLC, which will act as its sales agent. If GameStop sells all 600 million shares, its outstanding share count could reach approximately 1.105 billion. eBay Acquisition Remains A Potential Use Of Funds GameStop submitted a nonbinding proposal on May 3 to acquire eBay for $125 per share in cash and stock. eBay's board rejected the proposal on May 12. Advertisement|Remove ads. GameStop subsequently acquired about 39 million eBay shares through settled options transactions and bought another 4.3 million shares on the open market. As of Dec. 9, it held roughly 43.4 million shares, representing about 9.9% of eBay's outstanding stock. GameStop expects to fund the cash portion through existing cash and investments, along with third-party financing. Its cash, cash equivalents and marketable securities totaled approximately $5.2 billion as of Oct. 31. The company said proceeds from the new share offering could also contribute to the deal. GameStop\u2019s Q3 Performance The company's third-quarter sales fell 9.1% year-on-year to $746 million, mainly because of store closures and the sale of its French business. Collectibles sales jumped 47% to $376.6 million, making up more than half of total sales. Advertisement|Remove ads. Despite lower sales, operating income reached a record $163.7 million. GME Stock: Retail View On Stocktwits. Retail sentiment around the stock remained \u2018neutral\u2019. The stock recorded a 129% increase in message volume over the past week. A user said, \u201cOldest play in the RC playbook lol his best and only strategy. It\u2019s all he has ever done for $GME. It\u2019s really sad at this point.\u201d Advertisement|Remove ads. Another user said, \u201cYou can dilute 600 million and guess what? You still don\u2019t have the cash to buy EBay. This ceo, well he\u2019s not much of ceo imo. He has breached his fiduciary duty to the shareholders.\u201d A third user said, \u201cSucks that we all are going to fall, probably down below 18 per share, but once he takes over eBay, this should go to $60 per share. Anyone know how close to 50% we will be if he uses the extra $12 to $14B to buy EBay shares.\u201d Advertisement|Remove ads. GME stock has gained 25% year-to-date. Read Next: Apple And GTA 6 Maker Take-Two Are Among This Analyst\u2019s December Stocks To Sell \u2014 Here\u2019s "
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-looks-even-224109809.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T22:41:09Z",
+     "key": [
+      "U.S. sales grew 3.7%, despite an estimated 24% reduction in store count, according to StoneX \u2014 one of the few Wall Street firms to resume coverage of GME.",
+      "Meanwhile, GameStop reported an operating profit of $163.7 million, up nearly 300% year-over-year, with an operating margin of 21.9%.",
+      "With collectibles now dominating sales, GameStop's overall gross margin jumped from 33.3% to 45.9% in just one year.",
+      "In September, the company raised its adjusted EBITDA forecast for FY2026 from over $600 million to over $650 million.",
+      "Having already generated $518.1 million in the first nine months, GameStop needs just another $132 million in Q4 to surpass that threshold.",
+      "To put this into perspective, even if adjusted EBITDA fell 25% sequentially during the holiday quarter, GameStop would still exceed $650 million."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 50m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 50m S&P Futures 7,059.00 +6.00 +0.09% Dow Futures 49,159.00 -25.00 -0.05% Nasdaq Futures 26,117.25 +102.25 +0.39% Russell 2000 Futures 2,654.90 -0.20 -0.01% 10-Yr Bond 4.9050 -0.0240 -0.49% VIX 25.79 -0.44 -1.68% Gold 3,751.70 +5.90 +0.16% Bitcoin USD 46,705.32 -1,413.87 -2.94% Crude Oil Jan 27 77.89 -4.02 -4.91% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone TipRanks Thu, December 10, 2026 at 2:41 PM PST 5 min read GME31248-USD -2.11% BTC-USD -2.92% GME -14.16% BBY -0.69% BTC -1.24% GameStop (GME) has become a collectibles company, and it's now official. For the first time, collectibles accounted for more than half of the brick-and-mortar video game retailer's Q3 revenue. Despite a 9% drop in sales, operating profit nearly quadrupled. More interestingly, that improvement came from the retail business itself, not from interest earned on the billions GameStop raised during its meme stock years. The company has also abandoned its bet on Bitcoin (BTC-USD). Yet what excites me most about this turnaround is GameStop's ability to grow profits without expanding its store network. Its valuation, however, still resembles that of a traditional electronics retailer. In my view, Q3 offered even more reasons to believe GameStop deserves a higher multiple. I'm sticking with my Buy rating on GME. GameStop Has Found a Better Business What's remarkable about GameStop's shift toward collectibles is how quickly it has happened. In Q3 2025, collectibles accounted for just 31.2% of sales, while video games made up the largest share at 45.4%. In Q3 2026, those figures stand at 50.5% and 28.7%, respectively. It's true that Q3 revenue totaled $746 million, down 9% year-over-year. However, that figure deserves some context. U.S. sales grew 3.7%, despite an estimated 24% reduction in store count, according to StoneX \u2014 one of the few Wall Street firms to resume coverage of GME. GameStop's exit from Europe also skewed the year-over-year comparison, as the region contributed $93.8 million in revenue in the same quarter last year. Excluding Europe from last year's figures alone, total revenue would have grown approximately 2.6%. Meanwhile, GameStop reported an operating profit of $163.7 million, up nearly 300% year-over-year, with an operating margin of 21.9%. Perhaps more importantly, free cash flow rose nearly 50% to $159.6 million. With that in mind, the revenue decline is probably the least concerning figure in this earnings report. The irony is that the trading card craze is restoring value to the very stores that the shift to digital gaming threatened to make obsolete. With collectibles now dominating sales, GameStop's overall gross margin jumped from 33.3% to 45.9% in just one year. The Bar for Another Earnings Beat Looks Low One consequence of this shift in GameStop's product mix is that its earnings projections are quickly becoming outdated, which is great for the bull case. In September, the company raised its adjusted EBITDA forecast for FY2026 from over $600 million to over $650 million. Having already generated $518.1 million in the first nine months, GameStop needs just another $132 million in Q4 to surpass that threshold. To put this into perspective, even if adjusted EBITDA fell 25% sequentially during the holiday quarter, GameStop would still exceed $650 million. In Q4 last year, when collectibles accounted for a much smaller share of revenue, the company generated $166.4 million. This suggests that GameStop's FY2026 adjusted EBITDA guidance is now quite conservative. Not surprisingly, following Q3, StoneX raised its fourth-quarter EBITDA estimate by 16%. The firm now expects approximately $695 million for the full fiscal year"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...0 shares through Jefferies as agent on 504,885,143 outstanding, +119%; proceeds may fund part of the cash for the proposed eBay acquisition; 140m shares sold before for ~$3.5bn; n:GME market value $14.7bn; z:GME share-sale chance 5.8% vs 0.9%); RH (letter: revenue $909m +2.9% vs 5.5% guided midpoint; mortgage rates mid-6% \u2192 mid-7%; FY growth 2.7\u20133.2%, Q4 7\u20139%; net debt $2,276m = 4.6\u00d7 EBITDA \u2248 1.4\u00d7 market value; term loans due Oct 20, 20..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...APO, BX, KKR, OWL, BLK); (t3, reported) \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings\u2026\" (GME, RH, MEI, COTY, CAPL, MATW); (t4, verified) \"The..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *After-hours readings (mine, ~04:30Z):* LULU \u22127.2%, SNPS +6.5%, AVAV +17.1% (not in the watch's flags; possibly outside the scan), GME \u22125.0%, BRZE +0.2%, CASY \u22120.7%, PLAY +0.9%, CHWY \u22120.0%, CPB \u22120.3%, NVDA +0.1%, AVGO \u22120.4%, ADBE \u22120.6%, COGT \u22120.8%, ANNX +2.1%, CHTR \u22120.5%, FRHC +1.5%, AAON +4.4% (MOD's partner), NVT +0.3%, VRT \u22120.5%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.813063872632807,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "PL",
+   "company": "Planet Labs PBC",
+   "move": -0.12326860841423949,
+   "z": -2.3964860887361823,
+   "wave": 0.2661745846271515,
+   "mover": true,
+   "score": 0.6162804768242689,
+   "parts": {
+    "surprise": 0.083,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.729,
+    "against": 0.888,
+    "memory": 0.0,
+    "fragile": 0.839
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "14 stocks moved closely with it over the year",
+    "moved against its wave (-2.4 usual days against a wave of +0.3)",
+    "chance of a restructuring or a write-off 4.1% against 0.3% usually",
+    "cash covers about 2.8 quarters of losses"
+   ],
+   "attention": 0.1665947627386385,
+   "bars": 42,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:05:17Z",
+     "title": "Planet Reports Financial Results for Third Quarter of Fiscal Year 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+     "key": [
+      "Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months.",
+      "These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter.",
+      "Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein.",
+      "Navy: During the quarter, Planet was awarded a prime 7-figure contract.",
+      "Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program.",
+      "NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking."
+     ],
+     "text": "EX-99.1 2 pl-ex99_1.htm EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA \u2013 December 10, 2026 \u2013 Planet Labs PBC (NYSE: PL) (\u201cPlanet\u201d or the \u201cCompany\u201d), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. \u201cPlanet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet\u2019s history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,\u201d said Will Marshall, Planet\u2019s Co-Founder, Chief Executive Officer and Chairperson. \u201cWe also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. \u201d Ashley Johnson, Planet\u2019s President and Chief Financial Officer, added, \u201cOur robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.\u201d Ms. Johnson continued, \u201cThe exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind our core growth initiatives while continuing to drive sustainable, long-term cash flow generation.\u201d Third Quarter of Fiscal Year 2027 Financial and Key Metric Highlights: \u2022 Third quarter revenue increased 32% year-over-year to $107.1 million. \u2022 Percent of recurring annual contract value (ACV) was 98% as of the end of the third quarter. \u2022 Third quarter gross margin was 58%, compared to 57% in the third quarter of fiscal year 2026. Third quarter non-GAAP gross margin was 61%, compared to 60% in the third quarter of fiscal year 2026. \u2022 Third quarter net loss was ($16.8) million, compared to ($59.2) million in the third quarter of fiscal year 2026. \u2022 Third quarter adjusted EBITDA profit was $9.3 million, compared to $5.6 million in the third quarter of fiscal year 2026. \u2022 Third quarter GAAP net loss per share was ($0.05) and non-GAAP net income per share was $0.01. \u2022 Ended the quarter with approximately $715.4 million in Remaining Performance Obligations (RPOs), of which approximately 45% apply to the next twelve months and approximately 67% to the next 24 months. Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months. These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter. Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein. In addition, reconciliations to the most directly comparable U.S. GAAP financial measures are provided in the tables at the end of this release. Recent Business Highlights: Growing Customer and Partner Relationships \u2022 European Defense & Intelligence Customer: Last week, Planet signed a \u20ac450 million multi-year contract expansion for dedicated satellite capacity, data, and analytics to support wider European peace and security. \u2022 European Defense & Intelligence Customer: As previously announced, during the quarter Planet was awarded a contract expansion, building upon the original 7-figure, 1-year agreement signed in June. Under the original and expanded agreements, the customer will leverage monitoring and high-resolution tasking capabilities to enhance maritime and land use situational awareness and protect critical infrastructure from emerging threats. \u2022 U.S. Navy: During the quarter, Planet was awarded a prime 7-figure contract. Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program. NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking. It will evaluate the data\u2019s quality and usefulness for Earth science, including atmospheric composition, biodiversity, hydrology, geology and response to wildfires and floods. When the evaluation is done, NASA will publish a report that will help decide whether Tanager data is made available to the federally funded science community. In November, CSDA also renewed its contract for access to near-daily PlanetScope data and the RapidEye historical archive to support agriculture and vegetation dynamics, land-use and land- cover change, natural hazards, coastal monitoring and urban development. \u2022 European Space Agency: Planet's subsidiary Sinergise Solutions d.o.o. was selected by the European Space Agency to build the Slovenia Space Resilience Node. The 12-month pilot project will develop a prototype that automates the link between wide-area satellite change detection and high-resolution imaging tasking for Slovenia's Administration for Civil Protection and Disaster Relief within the Ministry of Defence. \u2022 Federal Police of Brazil: The Fed"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/0ded4166-1d65-31bc-bea2-49f88b01f0d7/planet-labs-stock-plunges..html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-shares-fall-pre-102757694.html?.tsrc=rss",
+     "refused": "the page marks itself as paywalled; not reading behind it"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.2661745846271515,
+    "own": -2.3964860887361823,
+    "how": "against its wave",
+    "from": [
+     [
+      "SLNH",
+      0.13
+     ],
+     [
+      "PFG",
+      0.1
+     ],
+     [
+      "JEF",
+      -0.05
+     ],
+     [
+      "CORT",
+      0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "BKSY",
+      0.72,
+      0.01088
+     ],
+     [
+      "RKLB",
+      0.7,
+      0.00371
+     ],
+     [
+      "LUNR",
+      0.69,
+      0.00807
+     ],
+     [
+      "FLY",
+      0.63,
+      0.00686
+     ],
+     [
+      "ASTS",
+      0.61,
+      -0.00963
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SLNH",
+   "company": "Soluna Holdings, Inc",
+   "move": 0.25312500000000004,
+   "z": 3.2478152951323773,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.46476489409633925,
+   "parts": {
+    "surprise": 0.253,
+    "unexplained": 1.0,
+    "news": 0.5,
+    "reach": 0.691,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.576
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-11T12:30Z",
+    "12 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually",
+    "chance of a sale of new shares 5.3% against 0.9% usually"
+   ],
+   "attention": 0.047131163941295316,
+   "bars": 7,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-11T12:30:18Z",
+     "title": "and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center",
+     "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+     "key": [
+      "We expect that the build will put up to approximately 1,000 people to work in Briscoe County at peak construction, and create about 21 permanent jobs once it\u2019s running.\u201d Dorothy 3 shows Soluna\u2019s model at work.",
+      "Now ChronoScale signed for 10 years,\u201d said John Belizaire, CEO of Soluna. \u201cEnergy access, not chips, is the real constraint in AI.",
+      "Soluna is working to make power available for a second 50 MW critical IT phase at the campus, including through the Spring Lane agreement it announced on December 3, 2026.",
+      "Soluna\u2019s request for that additional 50 MW remains under study and advancing.",
+      "Photo: Dorothy 3 construction near Silverton, Briscoe County, Texas For more information, visit www.solunacomputing.com.",
+      "Statements that are not historical facts, including but not limited to statements about Soluna\u2019s beliefs and expectations, are forward-looking statements."
+     ],
+     "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale for planned 52+ MW critical IT AI data center in Texas, to be powered in part by Briscoe Wind ALBANY, NY, December 11, 2026 \u2013 Soluna Holdings, Inc. (Nasdaq: SLNH) (\u201cSoluna\u201d or the \u201cCompany\u201d), a developer of green data centers for intensive computing applications, including AI and Bitcoin mining, today announced it closed its joint venture with Applied Digital Corporation (Nasdaq: APLD) (\u201cApplied\u201d) at Project Dorothy 3. At the closing, a subsidiary of the joint venture, as landlord, signed a 10-year triple-net lease with a subsidiary of ChronoScale Holdings Corporation (Nasdaq: CHRN) (\u201cChronoScale\u201d), as tenant, for the venture\u2019s planned 52+ MW critical IT data center near Silverton, Texas. The lease is the first with an AI tenant at Dorothy 3 and replaces the letter of intent announced in October, with a total contract value of approximately $1.053 billion in base rent over the initial term. ChronoScale, an AI-accelerated compute platform purpose-built to support demanding AI workloads and a publicly traded company majority-owned by Applied, is expected to use the facility to serve a U.S. hyperscaler running NVIDIA systems. \u201cCrews broke ground in October, and construction of the first building\u2019s shell is nearly complete,\u201d said Ryan Carver, Chief Development Officer of Soluna. \u201cWe\u2019re excited about the progress to date. We expect that the build will put up to approximately 1,000 people to work in Briscoe County at peak construction, and create about 21 permanent jobs once it\u2019s running.\u201d Dorothy 3 shows Soluna\u2019s model at work. The Company lined up the power and the land first, buying the 150 MW Briscoe Wind Farm in April and the 397-acre Dorothy 3 site beside it in August. It then partnered with Applied, a builder and operator of AI data centers, and now the joint venture has a signed tenant. \u201cIn April we said our power sovereignty would bring AI customers to Dorothy 3. Now ChronoScale signed for 10 years,\u201d said John Belizaire, CEO of Soluna. \u201cEnergy access, not chips, is the real constraint in AI. We put the wind power and the land in place first; Applied brings the build, and now a tenant has committed. That\u2019s the model, and Dorothy 3 has room to run it again.\u201d This is the first phase of Dorothy 3, a campus planned for up to 300 MW of capacity. Soluna is working to make power available for a second 50 MW critical IT phase at the campus, including through the Spring Lane agreement it announced on December 3, 2026. Soluna\u2019s request for that additional 50 MW remains under study and advancing. Key terms: \u25cf Ownership: Applied holds a 51% interest in the joint venture. Soluna holds the remaining 49% interest. \u25cf Lease: 10-year triple-net lease for 52.8 MW of critical IT capacity between a subsidiary of the joint venture, as landlord, and a subsidiary of ChronoScale, as tenant, with up to two (2) extension options of five (5) years each. \u25cf Power: The facility is expected to draw power from Briscoe Wind and the grid. \u25cf Warrant Issued to Applied: At closing, Soluna issued to Applied a warrant to purchase 7,644,444 shares of Soluna common stock at an exercise price of $0.74 per share. Photo: Dorothy 3 construction near Silverton, Briscoe County, Texas For more information, visit www.solunacomputing.com. Safe Harbor Statement This announcement contains forward-looking statements. These statements are made under the \u201csafe harbor\u201d provisions of the U.S. Private Securities Litigation Reform Act of 1995. These forward-looking statements include all statements, other than statements of historical fact, regarding our current views and assumptions with respect to future events regarding our business, including the development, construction, commissioning, and operation of Dorothy 3; the supply of power to the facility from Briscoe Wind and the grid; the number of jobs the project is expected to create; and the development of, and availability of power for, additional phases at Dorothy 3. These forward-looking statements can be identified by terminology such as \u201cwill,\u201d \u201cexpects,\u201d \u201canticipates,\u201d \u201cfuture,\u201d \u201cintends,\u201d \u201cplans,\u201d \u201cbelieves,\u201d \u201cestimates,\u201d \u201cconfident,\u201d and similar statements. Soluna may also make written or oral forward-looking statements in its periodic reports to the U.S. Securities and Exchange Commission (\u201cSEC\u201d), in its annual report to shareholders, in press releases and other written materials, and in oral statements made by its officers, directors, or employees to third parties. Statements that are not historical facts, including but not limited to statements about Soluna\u2019s beliefs and expectations, are forward-looking statements. Forward-looking statements involve inherent risks and uncertainties, further information regarding which is included in the Company\u2019s filings with the SEC. All information provided in this press release is as of the date of the press release, and Soluna undertakes no duty to update such information, except as required under applicable law. About Soluna Holdings, Inc. (Nasdaq: SLNH) Soluna is on a mission to make renewable energy a global superpower, using computing as a catalyst. The Company designs, develops, and operates digital infrastructure that transforms surplus renewable energy into global computing resources. Soluna\u2019s pioneering data centers are strategically co-located with wind, solar, or hydroelectric power plants to support high-performance computing applications, including Bitcoin mining, generative AI, and other compute-intensive applications. Soluna\u2019s proprietary software MaestroOS\u2122 helps energize a greener grid while delivering cost-effective and sustainable computing solutions and superior returns. To learn more, visit solunacomputing.com and follow Soluna on LinkedIn and X. Soluna regular"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "... \u2026 25 days of 10%+ in a year\" - \"ANNX 2 in 3: -14.2%.. +18.7% \u2026 20%+ day 15.3% why: moved about 16.5% a day over its last five sessions, 31% against the market on the last one\" - \"SLNH \u2026 20%+ day 15.6%\" - \"FWDI \u2026 20%+ day 12.2% \u2026 results due within eight days\" - Score: \"2026-12-01 to 2026-12-08: 2445 stocks; the 2-in-3 range held 63.6%, the 9-in-10 range 91.0%; a 20%+ day came to 0.70% (said 0.79%), and to 12% of the 25 likeliest (said ..."
+    },
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "...bank; 13 a session without trades in the last 20; 7 no price on the reading day\". Widest: NLST, AVXL, SLS, NWBO, FWDI. Moonshot list: CD 41.1%, EMAT 40.9%, CAPR 21.4%, FWDI 15.9%, SLNH 15.2%, NWBO 14.3% (recent daily moves checked: real trading, no data-error jump)...."
+    },
+    {
+     "at": "2026-11-13",
+     "kind": "me",
+     "text": "- STLN 36.0% (moved about 28.6% a day, results Nov 6) - SLNH 31.4% (results due within eight days) - CCOI 28.6% - UAMY 21.7% (it reported tonight and is \u22125.8% after hours) - **Score:** none of the four recorded scans (Nov 9\u201312) has had its five sessions close yet. As printed, \"under 30 judged scans this record says..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.2478152951323773,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CLSK",
+      0.53,
+      0.01544
+     ],
+     [
+      "KEEL",
+      0.51,
+      0.01549
+     ],
+     [
+      "CIFR",
+      0.51,
+      0.04336
+     ],
+     [
+      "MARA",
+      0.49,
+      0.02136
+     ],
+     [
+      "HUT",
+      0.49,
+      0.02499
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PRU",
+   "company": "PRUDENTIAL FINANCIAL INC",
+   "move": 0.02714,
+   "z": 1.930468263778542,
+   "wave": -0.34844207763671875,
+   "mover": false,
+   "score": 0.43683603725114256,
+   "parts": {
+    "surprise": 0.643,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.76,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "moved against its wave (+1.9 usual days against a wave of -0.3)",
+    "in the last note's theme 'The lenders: ten insurers fell four to six of their usual days more than the market, and the day brought the first reported link, a sale of private assets that failed on price'"
+   ],
+   "attention": 0.0373448106430649,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...Q \u22123.2, IWM \u22123.1, DIA \u22123.2; NVDA \u22125.5, AVGO +2.0, AMD \u22126.9, CIEN \u221211.6, CAT \u22127.8, URI \u221210.2, APLD \u221210.8, CRWV \u22126.4, IREN \u22123.8, ORCL \u22122.6, CORZ \u22126.3, MU \u22124.0, MSFT \u22123.6, ADBE \u22122.0; PRU \u22127.3, MET \u22127.6, RGA \u22126.4, BHF \u221211.9, LNC \u22127.6, BX \u22125.5, KKR \u22125.3, APO \u22125.8, JPM \u22123.0, GS \u22123.1; MEI \u221257.4, COTY \u221216.8, CAPL \u221216.4, MATW +22.6, VNDA +31.6, BHC \u22127.7, NUS +1.2, MOD +0.8, OXM +5.7, HOFT \u221214.5, LULU \u22125.5, DECK \u22124.8, TGT \u22123.9, KSS \u22123.7, COST \u22121...."
+    }
+   ],
+   "pond": {
+    "wave": -0.34844207763671875,
+    "own": 1.930468263778542,
+    "how": "against its wave",
+    "from": [
+     [
+      "PFG",
+      -0.29
+     ],
+     [
+      "RBCAA",
+      -0.15
+     ],
+     [
+      "JEF",
+      0.07
+     ],
+     [
+      "SLNH",
+      0.03
+     ]
+    ],
+    "reaches": [
+     [
+      "MET",
+      0.69,
+      0.00688
+     ],
+     [
+      "VOYA",
+      0.6,
+      0.0
+     ],
+     [
+      "PFG",
+      0.6,
+      -0.05463
+     ],
+     [
+      "CNO",
+      0.58,
+      0.0
+     ],
+     [
+      "LNC",
+      0.55,
+      0.00111
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PFG",
+   "company": "PRINCIPAL FINANCIAL GROUP INC",
+   "move": -0.054632564930867766,
+   "z": -3.9176394988944536,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4201538311112346,
+   "parts": {
+    "surprise": 0.081,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "77 stocks moved closely with it over the year",
+    "in the last note's theme \"Principal's outage is now on the record: four client companies filed that their staff retirement plans are frozen, and Principal itself has filed nothing\""
+   ],
+   "attention": 0.032497903475887574,
+   "bars": 13,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/2c20bdae-b68f-309e-8891-1ca74e38f3be/principal-financial-group%2C.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://www.barchart.com/story/news/9234249/9-day-long-401-k-outage-10-things-you-need-to-know-about-the-principal-financial-outage-blocking-millions-from-accessing-their-401-ks?.tsrc=rss",
+     "refused": "HTTP 202"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.9176394988944536,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MET",
+      0.68,
+      0.00688
+     ],
+     [
+      "PRU",
+      0.6,
+      0.02714
+     ],
+     [
+      "PRI",
+      0.59,
+      0.0
+     ],
+     [
+      "CNO",
+      0.59,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.58,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CORT",
+   "company": "CORCEPT THERAPEUTICS INC",
+   "move": 0.2456190624640524,
+   "z": 4.853690119917368,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3993276635675745,
+   "parts": {
+    "surprise": 0.619,
+    "unexplained": 0.998,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ],
+   "attention": 0.027320140641562296,
+   "bars": 5,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/corcept-receives-extension-fda-review-130000819.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T13:00:00Z",
+     "key": [
+      "Food and Drug Administration (FDA) has extended the Prescription Drug User Fee Act (PDUFA) target action date for Corcept's New Drug Application (NDA) for relacorilant to treat patients with hypercortisolism by 90 days, to March 17, 2027.",
+      "For the past several weeks, Corcept and the FDA have been engaged in detailed negotiations regarding relacorilant's product label.",
+      "In earlier communications, the FDA stated that it expected to complete its review by relacorilant's original December 17th PDUFA date.",
+      "This week, the Agency informed Corcept that it needed additional time to complete its review.",
+      "The resubmission is based on pre-clinical and clinical data submitted with the NDA, and the positive results of a global statistical test (GST) the FDA asked Corcept to perform on that data.",
+      "Corcept believes the data submitted with relacorilant's NDA, along with the positive results of the GST requested by the FDA, show that relacorilant provides meaningful, durable improvements in the signs and symptoms of Cushing's syndrome, without causing some of the serious adverse events associated with currently approved medications."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 46m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 46m S&P Futures 7,054.50 +1.50 +0.02% Dow Futures 49,144.00 -40.00 -0.08% Nasdaq Futures 26,086.00 +71.00 +0.27% Russell 2000 Futures 2,654.50 -0.60 -0.02% 10-Yr Bond 4.9070 -0.0220 -0.45% VIX 25.76 -0.47 -1.79% Gold 3,754.30 +8.50 +0.23% Bitcoin USD 46,689.45 -1,429.74 -2.97% Crude Oil Jan 27 77.43 -4.48 -5.47% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism Business Wire Fri, December 11, 2026 at 5:00 AM PST 3 min read CORT +11.90% REDWOOD CITY, Calif., December 11, 2026--(BUSINESS WIRE)--Corcept Therapeutics Incorporated (NASDAQ: CORT), a commercial-stage company engaged in the discovery and development of medications to treat severe endocrinologic, oncologic, metabolic and neurologic disorders by modulating the effects of the hormone cortisol, today announced that the U.S. Food and Drug Administration (FDA) has extended the Prescription Drug User Fee Act (PDUFA) target action date for Corcept's New Drug Application (NDA) for relacorilant to treat patients with hypercortisolism by 90 days, to March 17, 2027. For the past several weeks, Corcept and the FDA have been engaged in detailed negotiations regarding relacorilant's product label. In earlier communications, the FDA stated that it expected to complete its review by relacorilant's original December 17th PDUFA date. This week, the Agency informed Corcept that it needed additional time to complete its review. Relacorilant's NDA is based on the results of relacorilant's successful pivotal GRACE trial, data from the double-blind, placebo-controlled Phase III GRADIENT trial, relacorilant's long-term extension study and earlier-stage development data. Following receipt of a complete response letter on December 30, 2025, Corcept resubmitted relacorilant's NDA on June 17, 2026. The resubmission is based on pre-clinical and clinical data submitted with the NDA, and the positive results of a global statistical test (GST) the FDA asked Corcept to perform on that data. Corcept believes the data submitted with relacorilant's NDA, along with the positive results of the GST requested by the FDA, show that relacorilant provides meaningful, durable improvements in the signs and symptoms of Cushing's syndrome, without causing some of the serious adverse events associated with currently approved medications. About Corcept Therapeutics For over 25 years, we have focused on cortisol modulation and its potential to treat patients with a wide variety of serious disorders. We have discovered more than 1,000 proprietary selective glucocorticoid receptor antagonists. Our development activities include advanced clinical trials in patients with hypercortisolism, a variety of solid tumors, ALS and liver disease. In 2012, we introduced Korlym\u00ae, the first medication approved by the U.S. Food and Drug Administration for the treatment of patients with endogenous Cushing's syndrome. In April 2026, we introduced Lifyorli\u00ae as a treatment for patients with platinum-resistant ovarian cancer. Lifyorli is the first selective glucocorticoid receptor antagonist approved for the treatment of any disease. We are headquartered in Redwood City, California. For more information, visit Corcept.com. Forward-Looking Statements Statements in this press release, other than statements of historical fact, are forward-looking statements based on our current plans and expectations and are subject to risks and uncertainties that might cause our actual results to differ materially from any future results expressed or implied by such forward-looking statements. In this p"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "... LGMD2I | NDA | | $66.60 | | | Nov 30 | COGT | bezuclastinib + sunitinib, GIST | NDA \u2014 MarketBeat gives a conflicting date for another indication | | $31.50 | | | Dec | VNDA (12), CORT (17), CAMX (18), MLYS (22), PRAX relutrigine (27) | | | | | | **One more correction:** last turn I listed AGIO and CYTK as if they were headline binaries. Both are **supplemental** applications \u2014 label expansions for drugs already on the market. A rejecti..."
+    },
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "| Nov 30 (today) | COGT, ZLAB, VRTX* | | Dec 3 | EXEL | | Dec 12 | VNDA | | Dec 17 | CORT | | Dec 22 | MLYS | | Dec 27 | PRAX, VTRS | | Dec 30 | COGT (second drug) | | Jan 6 | IBRX | *Vertex moved its date to Feb 28 in a press release it never filed with the SEC, so the calendar still shows Nov 30. Dates can move like this, so the calendar sho..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.853690119917368,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "RH",
+   "score": 0.36261649339906954,
+   "attention": 0.02011966639950668,
+   "reasons": [
+    "33 stocks moved closely with it over the year",
+    "in the last note's theme \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings, and Wednesday's cases held\""
+   ]
+  },
+  {
+   "t": "HBAN",
+   "score": 0.35347694667664914,
+   "attention": 0.018644195701290566,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "189 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "IDXX",
+   "score": 0.33013249471653416,
+   "attention": 0.015348193434316457,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "19 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MKL",
+   "score": 0.32291177794702186,
+   "attention": 0.014451889045198882,
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "NNN",
+   "score": 0.3061268377278986,
+   "attention": 0.012565445600043957,
+   "reasons": [
+    "103 stocks moved closely with it over the year",
+    "moved against its wave (+1.7 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "ABNB",
+   "score": 0.287746817417802,
+   "attention": 0.010780983531874642,
+   "reasons": [
+    "10 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "AGO",
+   "score": 0.271710525374498,
+   "attention": 0.009432376040392107,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme 'The lenders: ten insurers fell four to six of their usual days more than the market, and the day brought the first reported link, a sale of private assets that failed on price'"
+   ]
+  },
+  {
+   "t": "WSM",
+   "score": 0.2695660912951,
+   "attention": 0.009265313970989918,
+   "reasons": [
+    "81 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part six: rates reach the house and what goes in it (RH), extras stay weak (Birkenstock, Lululemon), needs and emergency supplies sell (Costco)'"
+   ]
+  },
+  {
+   "t": "CAL",
+   "score": 0.25403481989721177,
+   "attention": 0.008140490900400183,
+   "reasons": [
+    "36 stocks moved closely with it over the year",
+    "moved against its wave (+1.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "AXP",
+   "score": 0.2422296389040731,
+   "attention": 0.007377788829314922,
+   "reasons": [
+    "31 stocks moved closely with it over the year",
+    "in the last note's theme \"Principal's outage is now on the record: four client companies filed that their staff retirement plans are frozen, and Principal itself has filed nothing\""
+   ]
+  },
+  {
+   "t": "MET",
+   "score": 0.2395378247033336,
+   "attention": 0.007214134250952984,
+   "reasons": [
+    "65 stocks moved closely with it over the year",
+    "in the last note's theme 'The lenders: ten insurers fell four to six of their usual days more than the market, and the day brought the first reported link, a sale of private assets that failed on price'"
+   ]
+  },
+  {
+   "t": "WRB",
+   "score": 0.2385831283219627,
+   "attention": 0.0071569677231024175,
+   "reasons": [
+    "45 stocks moved closely with it over the year",
+    "moved against its wave (+1.0 usual days against a wave of -0.6)"
+   ]
+  },
+  {
+   "t": "CORZ",
+   "score": 0.23686019280587634,
+   "attention": 0.007054943614111007,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI builders' money, day two: three more stalled projects, the fall reaches Asia, and the market separates the supplier that lends from the one that does not\""
+   ]
+  },
+  {
+   "t": "CENT",
+   "score": 0.2353384300060374,
+   "attention": 0.006966042244275845,
+   "reasons": [
+    "moved against its wave (+1.4 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "UFPT",
+   "score": 0.23467371122408123,
+   "attention": 0.006927561761289211,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.2328632007606386,
+   "attention": 0.006823826097418847,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI builders' money, day two: three more stalled projects, the fall reaches Asia, and the market separates the supplier that lends from the one that does not\""
+   ]
+  },
+  {
+   "t": "FND",
+   "score": 0.22687901047949213,
+   "attention": 0.006491879405103816,
+   "reasons": [
+    "122 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part six: rates reach the house and what goes in it (RH), extras stay weak (Birkenstock, Lululemon), needs and emergency supplies sell (Costco)'"
+   ]
+  },
+  {
+   "t": "DECK",
+   "score": 0.22534261497091315,
+   "attention": 0.006409291777195033,
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part six: rates reach the house and what goes in it (RH), extras stay weak (Birkenstock, Lululemon), needs and emergency supplies sell (Costco)'"
+   ]
+  },
+  {
+   "t": "JEF",
+   "score": 0.2198924471717125,
+   "attention": 0.0061247057389605414,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B2) at 2026-12-10T21:25Z",
+    "1 story names it",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.21750108722428005,
+   "attention": 0.006003860704762387,
+   "reasons": [
+    "57 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI builders' money, day two: three more stalled projects, the fall reaches Asia, and the market separates the supplier that lends from the one that does not\""
+   ]
+  }
+ ]
+}

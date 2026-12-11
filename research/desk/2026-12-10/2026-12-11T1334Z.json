@@ -1,0 +1,621 @@
+{
+ "asof": "2026-12-10",
+ "at": "2026-12-11T13:34:08Z",
+ "calls": [],
+ "case_sha": "d26a777b79329952",
+ "check": "2026-12-11T1334Z",
+ "claims_noted": 8,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -0.5% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.4% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +0.1% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -4.7% since the close (its usual day: 3.7%)"
+  },
+  "e:PL": {
+   "text": "PL expected: before the report: into the report it kept close to the market: -0.4 of its usual months against the market over 21 sessions (+0.6 over 5, -0.5 over 63); 76% below its 52-week high; its usual report move 29.5%, last 11.0%; at its last eight reports it rose 50% of the time, mean +0.52 of its usual move; VIX 26.2, the market -6.2% over the last month. Of the 100 most similar past setups, 53% rose on the report session (all reports 51%), mean +3.03%; their kinds: surprise up 35, surpri"
+  },
+  "f:GME:1": {
+   "text": "GME share-sale filing (424B5) at 2026-12-10T21:21Z: S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares -- S-3 424B5 EX-FILING FEES 333-290695 0001326380 GameStop Corp. N/A N/A 0001326380 2026-12-10 2026-12-10 0001326380 1 2026-12-10 2026-12-10 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 GameStop Corp. Table 1: Newly Registered and Carry Forward S",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227dexfilingfees.htm"
+  },
+  "f:GME:2": {
+   "text": "GME 8-K 8.01 at 2026-12-10T21:25Z: false 0001326380 0001326380 2026-12-10 2026-12-10 -- Item 8.01 Other Events. On December 10, 2026, GameStop Corp., a Delaware corporation (the \u201cCompany\u201d), filed a prospectus supplement (the \u201cProspectus Supplement\u201d) with the Securities and Exchange Commission (the \u201cSEC\u201d) in connection with the Company\u2019s \u201cat-the-market offering\u201d program (the \u201cOffering\u201d) for the offer and sale from time to time through Jefferies LLC (the \u201cSales Agent\u201d) of up to 600,000,000 shares ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/d86160d8k.htm"
+  },
+  "f:JEF:1": {
+   "text": "JEF share-sale filing (424B2) at 2026-12-10T21:25Z: Calculation of Filing Fee Tables -- 424B2 EX-FILING FEES 0000096223 333-295759 S-3 0000096223 1 2026-12-10 2026-12-10 0000096223 2026-12-10 2026-12-10 iso4217:USD xbrli:shares iso4217:USD xbrli:shares xbrli:pure Exhibit 107 Calculation of Filing Fee Tables 424(b)(2)333-295759 (Form Type) S-3 Jefferies Financial Group Inc. (Exact Name of Registrant as Specified in its Charter) Table 1 - Newly Registered and Carry Forward Securities Security Type",
+   "url": "https://www.sec.gov/Archives/edgar/data/96223/000191870426038974/exfilingfees.htm"
+  },
+  "f:PL:1": {
+   "text": "PL results report (8-K 2.02) at 2026-12-10T21:05Z: Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 -- Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA \u2013 December 10, 2026 \u2013 Planet Labs PBC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+  },
+  "f:SLNH:1": {
+   "text": "SLNH 8-K 7.01 at 2026-12-11T12:30Z: and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center -- Exhibit 99.1 Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale for planned 52+ MW critical IT AI data center in Texas, to be powered in part by Briscoe Wind ALBANY, NY, Decemb",
+   "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+  },
+  "g:4512": {
+   "text": "Air Transportation, Scheduled: the median of its 10 checked stocks moved +4.4%"
+  },
+  "g:PL": {
+   "text": "PL promised: for the quarter it has just reported it had promised revenue of $101.0 million to $105.0 million (on 2026-09-03); its record over its last 8 quarterly promises: kept 100%, beat 75%; its new promise for the next quarter is $113.0 million to $118.0 million, which asks for +33% over the year-ago quarter after +32% in its last quarter on file; its promise for the year is $430.0 million to $435.0 million (held -0.7% against its last promise for the same year). Read by fixed rules from it"
+  },
+  "h:GME": {
+   "text": "GME against the market, last sessions: 12-04 -0.4%, 12-07 +2.3%, 12-08 -1.4%, 12-09 -0.4%, 12-10 +0.8%; flagged before: 12-11 04:58Z -13.1%"
+  },
+  "h:JEF": {
+   "text": "JEF against the market, last sessions: 12-04 +2.8%, 12-07 -0.6%, 12-08 -0.2%, 12-09 -1.9%, 12-10 -1.3%; flagged before: 12-11 04:36Z +10.4%; 12-11 04:58Z +10.4%"
+  },
+  "h:PFG": {
+   "text": "PFG against the market, last sessions: 12-04 +1.3%, 12-07 -1.7%, 12-08 +0.8%, 12-09 -0.9%, 12-10 -6.6%; flagged before: 12-10 17:37Z -5.6%"
+  },
+  "h:PL": {
+   "text": "PL against the market, last sessions: 12-04 -3.6%, 12-07 -2.6%, 12-08 -0.6%, 12-09 +9.3%, 12-10 +11.6%; flagged before: 12-11 04:36Z -16.7%; 12-11 04:58Z -16.7%"
+  },
+  "h:UFPT": {
+   "text": "UFPT against the market, last sessions: 12-04 +5.5%, 12-07 -1.4%, 12-08 +1.0%, 12-09 +1.8%, 12-10 +0.2%; flagged before: 12-11 04:36Z +5.4%; 12-11 04:58Z +5.4%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.0%, Nasdaq 100 (QQQ) +0.2%, Russell 2000 (IWM) -0.1%, S&P 500 futures -0.1%, VIX -1.7% (before the open)"
+  },
+  "m:CORT": {
+   "text": "CORT (CORCEPT THERAPEUTICS INC; Pharmaceutical Preparations) +24.6% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:GME": {
+   "text": "GME (GameStop Corp.; Retail-Computer & Computer Software Stores) -14.0% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:HBAN": {
+   "text": "HBAN (HUNTINGTON BANCSHARES INC /MD/; National Commercial Banks) -4.1% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:JEF": {
+   "text": "JEF (Jefferies Financial Group Inc.; Security Brokers, Dealers & Flotation Companies) +10.4% since the close (overnight), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:PFG": {
+   "text": "PFG (PRINCIPAL FINANCIAL GROUP INC; Accident & Health Insurance) -5.5% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:PL": {
+   "text": "PL (Planet Labs PBC; Radio & Tv Broadcasting & Communications Equipment) -12.3% since the close (before the open), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "m:SLNH": {
+   "text": "SLNH (Soluna Holdings, Inc; Finance Services) +25.3% since the close (before the open), outside its 2-in-3 range (-12%..+16%)"
+  },
+  "m:UFPT": {
+   "text": "UFPT (UFP TECHNOLOGIES INC; Surgical & Medical Instruments & Apparatus) +5.4% since the close (overnight), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "n:CORT": {
+   "text": "CORT accounts: market value $8.5 bn; cash and equivalents $98.7 m (2026-09-30; investments not counted); revenue $963.6 m over the four quarters to 2026-09-30; net income $162.3 m over the four quarters to 2026-09-30"
+  },
+  "n:GME": {
+   "text": "GME accounts: market value $14.7 bn; cash and equivalents $5.1 bn (2026-10-31; investments not counted); revenue $3.5 bn over the four quarters to 2026-10-31; net income $849.5 m over the four quarters to 2026-10-31"
+  },
+  "n:HBAN": {
+   "text": "HBAN accounts: market value $27.7 bn; long-term debt $17.3 bn (2026-09-30); revenue $1.9 bn over the four quarters to 2026-09-30; net income $2.5 bn over the four quarters to 2026-09-30"
+  },
+  "n:PFG": {
+   "text": "PFG accounts: market value $21.3 bn; cash and equivalents $4.5 bn (2026-09-30; investments not counted); long-term debt $4.3 bn (2026-09-30); revenue $16.6 bn over the four quarters to 2026-09-30; net income $2.0 bn over the four quarters to 2026-09-30"
+  },
+  "n:SLNH": {
+   "text": "SLNH accounts: market value $62.8 m; long-term debt $2.3 m (2026-09-30); net income $-81.4 m over the four quarters to 2026-09-30"
+  },
+  "p:HBAN~FITB": {
+   "text": "HBAN and FITB: market-adjusted daily returns correlated 0.87 over the last 250 sessions; FITB +0.0% since the close"
+  },
+  "p:HBAN~KEY": {
+   "text": "HBAN and KEY: market-adjusted daily returns correlated 0.84 over the last 250 sessions; KEY -0.3% since the close"
+  },
+  "p:JEF~EVR": {
+   "text": "JEF and EVR: market-adjusted daily returns correlated 0.59 over the last 250 sessions; EVR +0.0% since the close"
+  },
+  "p:JEF~SF": {
+   "text": "JEF and SF: market-adjusted daily returns correlated 0.57 over the last 250 sessions; SF +0.1% since the close"
+  },
+  "p:PFG~MET": {
+   "text": "PFG and MET: market-adjusted daily returns correlated 0.68 over the last 250 sessions; MET +0.7% since the close"
+  },
+  "p:PFG~PRU": {
+   "text": "PFG and PRU: market-adjusted daily returns correlated 0.60 over the last 250 sessions; PRU +2.7% since the close"
+  },
+  "p:PL~BKSY": {
+   "text": "PL and BKSY: market-adjusted daily returns correlated 0.72 over the last 250 sessions; BKSY +1.1% since the close"
+  },
+  "p:PL~RKLB": {
+   "text": "PL and RKLB: market-adjusted daily returns correlated 0.70 over the last 250 sessions; RKLB +0.4% since the close"
+  },
+  "p:SLNH~APLD": {
+   "text": "SLNH and APLD: market-adjusted daily returns correlated 0.49 over the last 250 sessions; APLD +2.0% since the close"
+  },
+  "p:SLNH~CIFR": {
+   "text": "SLNH and CIFR: market-adjusted daily returns correlated 0.51 over the last 250 sessions; CIFR +4.3% since the close"
+  },
+  "p:SLNH~WULF": {
+   "text": "SLNH and WULF: market-adjusted daily returns correlated 0.48 over the last 250 sessions; WULF +2.7% since the close"
+  },
+  "p:UFPT~ICUI": {
+   "text": "UFPT and ICUI: market-adjusted daily returns correlated 0.47 over the last 250 sessions; ICUI +0.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-11T01:40Z stocktwits.com: GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push -- GameStop filed to sell 600 million shares, possibly to fund its rejected eBay bid.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-gamestop-600-million-share-offering-ebay-acquisition/cN5Ft9pR9UL?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-11T09:10Z finance.yahoo.com: Market Chatter: Huntington Bancshares Investigating Cybersecurity Breach -- Huntington Bancshares (HBAN) may have suffered a \"Tier 1\" data breach, and the bank is investigating",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-huntington-bancshares-investigating-091021016.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-11T04:02Z finance.yahoo.com: Huntington shares fall overnight after report of alleged \u2019Tier-1\u2019 cyber breach -- Investing.com -- Huntington Bancshares shares fell overnight after a local U.S. news outlet reported that a hacking group had claimed access to the bank\u2019s internal systems and sensitive corporate and customer information, prompting the lender to launch an investigation with outside cybersecurity experts.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-11T12:27Z finance.yahoo.com: Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds -- Investing.com - U.S. stock futures edged higher on Friday as a rebound in Nvidia shares helped technology stocks regain some ground, lifting semiconductor peers despite lingering concerns over the financing of artificial intelligence infrastructure.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-11T10:56Z stocktwits.com: Stock Futures Fall As AI Spending Concerns Rattle Markets \u2014 PANW, ORCL, GME, RBLX In Focus -- Oil futures tumbled as hopes of easing tensions in the Iran conflict reduced concerns over supply disruptions.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-11T13:00Z finance.yahoo.com: Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism -- REDWOOD CITY, Calif., December 11, 2026--Corcept Therapeutics Incorporated (NASDAQ: CORT), a commercial-stage company engaged in the discovery and development of medications to treat severe endocrinologic, oncologic, metabolic and neurologic disorders by modulating the effects of the hormone cortisol, today announced that th",
+   "url": "https://finance.yahoo.com/healthcare/articles/corcept-receives-extension-fda-review-130000819.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-10T23:03Z finance.yahoo.com: Principal Financial Group, American Express Reporting Outages -- Principal Financial Group has been experiencing issues since Dec. 2, when it told customers that it had identified \u201csuspicious activity in our technology environment.\u201d",
+   "url": "https://finance.yahoo.com/m/2c20bdae-b68f-309e-8891-1ca74e38f3be/principal-financial-group%2C.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-10T21:19Z www.barchart.com: 9-Day-Long 401(K) Outage: 10 Things You Need to Know About the Principal Financial Outage Blocking Millions from Accessing Their 401(Ks) -- A tech outage at Principal Financial Group has stretched into its ninth day, leaving many retirement savers unable to access online accounts.",
+   "url": "https://www.barchart.com/story/news/9234249/9-day-long-401-k-outage-10-things-you-need-to-know-about-the-principal-financial-outage-blocking-millions-from-accessing-their-401-ks?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-11T0458Z), theme \"The AI builders' money, day two: three more stalled projects, the fall reaches Asia, and the market separates the supplier that lends from the one that does not\": The press reports the cause; the sorting of suppliers is my inference. Reported: Thursday's fall and Friday's in Asia are put on 'concerns over the financing of artificial intelligence infrastructure projects' and on more rate rises. Beside Nscale's pause (the last note's theme, t1), two more ev"
+  },
+  "t3": {
+   "text": "the last note (2026-12-11T0458Z), theme \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings, and Wednesday's cases held\": The press states the pattern: Thursday's losses were heaviest in 'companies with greater financing needs'. The company facts are first-hand from filings (case d17e4ba9 for GameStop). GameStop (-13.1% after hours, m:GME, the one stock outside its 9-in-10 range; -0.4% in the session): at 21:21Z"
+  },
+  "t4": {
+   "text": "the last note (2026-12-11T0458Z), theme 'The household, part six: rates reach the house and what goes in it (RH), extras stay weak (Birkenstock, Lululemon), needs and emergency supplies sell (Costco)': Verified from the companies' own filings; that they are sides of one squeeze is my inference. RH's letter: its slowdown in demand 'corresponded with mortgage rates rising from the mid-six percent range in late August, to the mid-seven percent range by mid-October', with mortgage purchase applicati"
+  },
+  "t5": {
+   "text": "the last note (2026-12-11T0458Z), theme \"Principal's outage is now on the record: four client companies filed that their staff retirement plans are frozen, and Principal itself has filed nothing\": Verified from the filings of companies that are not party to it (case 057fb29e, two of three parts on record). McCormick's 8-K: 'Principal Financial Group, the Plan's recordkeeper', detected suspicious activity on December 2 and on December 3 'took such systems offline while it investigates the inciden"
+  },
+  "x:CORT": {
+   "text": "CORT: the market carried +0.0% (beta 1.42); its industry (Pharmaceutical Preparations, 146 stocks) moved +0.0%; left over after the market and its drivers +24.5%"
+  },
+  "x:HBAN": {
+   "text": "HBAN: the market carried +0.0% (beta 0.84); its industry (National Commercial Banks, 66 stocks) moved +0.0%; left over after the market and its drivers -4.1%"
+  },
+  "x:JEF": {
+   "text": "JEF: the market carried +0.0% (beta 1.41); its industry (Security Brokers, Dealers & Flotation Companies, 18 stocks) moved +0.0%; left over after the market and its drivers +10.4%"
+  },
+  "x:PFG": {
+   "text": "PFG: the market carried +0.0% (beta 0.69); its industry (Insurance carriers, group 632, 14 stocks) moved +0.0%; left over after the market and its drivers -5.5%"
+  },
+  "x:SLNH": {
+   "text": "SLNH: the market carried +0.1% (beta 2.50); bitcoin carried -0.4% (+0.83% per 1%, t 4.7); its industry (Finance Services, 33 stocks) moved +0.0%; left over after the market and its drivers +25.6%"
+  },
+  "x:UFPT": {
+   "text": "UFPT: the market carried +0.0% (beta 1.26); its industry (Surgical & Medical Instruments & Apparatus, 44 stocks) moved +0.0%; left over after the market and its drivers +5.4%"
+  },
+  "z:GME": {
+   "text": "GME mosaic: at the close of 2026-12-10, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 5.8% (the usual stock: 0.9%; raised most by 3 sales of new shares opened in three years, a registration to sell securities on file). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Before Friday's open the US market is flat: the S&P 500 fund +0.0%, the Nasdaq 100 fund +0.2%, small companies -0.1%, S&P 500 futures -0.1%, and the fear gauge 1.7% lower than Thursday's close of 26.2 (k). That answers the last note's first open question: Asia's fall did not carry into the US pre-market. It tried to: early in the morning (a story published at 10:56Z) futures were down, the S&P 500's about 0.7% and the Nasdaq 100's about 1.1%, as 'concerns over funding for the artificial intelligence buildout triggered a sell-off across Asian and European markets' (reported, s16); by 12:27Z they were slightly up as 'Nvidia rose in premarket trading, supporting gains in chipmakers' (reported, s14). No source gives a reason for the turn; I read it as a pause after a 2.9% fall, not as news (my inference). Nothing about the two causes of Thursday's fall changed overnight: the press still names the debt that pays for the data centres and more rate rises to come (reported). The one large move is oil, -4.7% against a usual day of 3.7% (d:oil), to four-month lows (reported; theme 2). The dollar is 0.4% lower, a little more than its usual day (d:dollar); gold and bitcoin are quiet (d:gold, d:bitcoin); the 10-year yield has no new print (d:10-year yield). A note on the engine's lines: this check's futures and drivers are measured from Thursday's close, as they should be; the after-close check's were not, because Thursday's bar was not posted yet, as the last note said. Federal funding still runs out at midnight tonight as far as I know: that was reported on Thursday and I found nothing newer this morning. What changed since the last note: (1) the market steadied, as above; (2) oil fell on a vote in the House and on a demand forecast, lifting airlines about 4% and pressing oil producers about 3% (theme 2); (3) a correction to my own last note: I called Broadcom 'the supplier that does not lend', and the press now says Broadcom also backs customers' borrowing, a figure I could not find in any Broadcom filing (theme 1; case b2100d96); (4) a small builder, Soluna, signed a ten-year lease this morning, with a tenant that its partner controls (theme 1; case b412c7d4); (5) Huntington is investigating a claimed data theft and Principal fell another 5.5% with nothing new published that I could read and still no filing of its own (theme 3); (6) RH filed a correction to its own outlook and its fall narrowed to 7.5% (theme 4); (7) Corcept's FDA date moved from December 17 to March 17, 2027 and it rose 24.6% (single); (8) GameStop holds its fall at -14.0% (single). What did not change: the insurers show no third day so far (MetLife +0.0%, Prudential +2.7%, Brighthouse -2.8% before the open; my readings) and none has said anything about private assets that I found; Vanda and Bausch have filed nothing; Xerox, Community Health, Icahn Enterprises and GeneDx are quiet and still unexplained. 2,445 stocks were checked: 2 are outside their 9-in-10 range and 10 outside their 2-in-3 range (k), a thin count that is normal for a pre-market reading.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "d:10-year yield",
+   "g:4512",
+   "s14",
+   "s16",
+   "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss",
+   "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss",
+   "https://stocktwits.com/news-articles/markets/equity/oil-falls-after-us-house-vote-indicates-potential-iran-war-de-escalation-iea-sees-demand-declining-in-q4/cN58Ba5R9yi?.tsrc=rss",
+   "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-11T1334Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-11T10:56:00Z",
+    "quote": "concerns over funding for the artificial intelligence buildout triggered a sell-off across Asian and European markets",
+    "says": "Stocktwits (Friday, 10:56Z): stock futures fell as concerns over funding for the AI build-out set off selling in Asia and Europe; Oracle reports its fiscal second quarter on Monday with investors watching its debt and its commitments tied to a $300-billion deal with OpenAI; a recent report that OpenAI's revenue fell short of an internal target weighed on AI-linked stocks; Palo Alto Networks' chief executive said existing encryption protocols could face risks within six to nine months; GameStop fell nearly 14%",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:27:38Z",
+    "quote": "Nvidia rose in premarket trading, supporting gains in chipmakers",
+    "says": "Investing.com via Yahoo (Friday, 12:27Z): futures edged higher as Nvidia rebounded and lifted chipmakers; Planet Labs -16.7% on a fourth-quarter revenue forecast of $113 million to $118 million against analysts' roughly $123.5 million; RH -13.5% after cutting its year's outlook; GameStop under pressure after filing to sell up to 600 million shares through Jefferies",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:55:47Z",
+    "quote": "narrowly passed a resolution seeking to end",
+    "says": "Stocktwits (Friday, 12:55Z): Brent and WTI fell more than 5% each to four-month lows after the House of Representatives narrowly passed a resolution seeking to end US military action against Iran without congressional authorization; the International Energy Agency projected world oil demand to decline by 2.7 million barrels a day year over year in the fourth quarter and in the full year 2026",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/oil-falls-after-us-house-vote-indicates-potential-iran-war-de-escalation-iea-sees-demand-declining-in-q4/cN58Ba5R9yi?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:55:24Z",
+    "quote": "Southwest Airlines (NYSE:LUV) climbed 4%",
+    "says": "Investing.com via Yahoo (Friday, 12:55Z): airline shares rose before the open as oil fell: United and American about 5%, Southwest and Delta about 4%; oil fell after the House backed a resolution to stop military action against Iran unless Congress authorizes it",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T09:59:00Z",
+    "quote": "mostly through residual value guarantees, plus some direct loans and leases",
+    "says": "Trefis (Dec 11), citing company figures: Broadcom has extended financing to two customers, mostly through residual value guarantees plus some direct loans and leases; guarantee exposure was $1.5 billion at Nov 1, 2026 and the company expects about $50 billion by the end of its 2027 fiscal year, about 40% of the $125 billion of AI sales it aims for that year; free cash flow was $45.3 billion in the year ended Nov 1, 2026; its chief executive called the two buyers 'relatively still early stage' and named one as Anthropic; each guarantee shrinks over a five-year lease",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://www.trefis.com/stock/avgo/articles/634025/are-broadcom-s-50-billion-guarantees-an-ai-bubble-risk/2026-12-11?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:12:41Z",
+    "quote": "Broadcom is not immune to these funding challenges",
+    "says": "GuruFocus via Yahoo (Dec 11): Broadcom 'has arranged financing vehicles to help Anthropic pay for chips'; Nscale paused its West Virginia campus, meant to support a $45 billion computing agreement with Anthropic, while it seeks financing, which it expects in the first quarter of 2027",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:40:37Z",
+    "quote": "Nvidia would keep ownership of some of the chips it supplies to overseas cloud companies",
+    "says": "GuruFocus via Yahoo (Dec 11): under a plan its chief executive announced, Nvidia would keep ownership of some of the chips it supplies to overseas cloud companies and inspect them regularly, as US and Singapore authorities investigate whether a former customer illegally shipped chips to China; an analyst notes Nvidia would have to keep the equipment on its books, exposed to a fall in the value of older chips",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-pressure-over-124037795.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T11:00:00Z",
+    "quote": "Investors have renewed skepticism over the piles of debt financing",
+    "says": "Yahoo Finance (Dec 11): the Federal Reserve's rate rise came as investors renewed their doubts about the debt financing the data-centre build-out; the two together sent the main indexes down about 3%",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T07:47:43Z",
+    "quote": "is pausing its West Virginia campus for Anthropic until its financing closes",
+    "says": "Trefis (Dec 11): Nscale said on Dec 9 it is pausing its West Virginia campus until its financing closes; it needs about thirty billion dollars more, expects it in early 2027 and is in talks with Nvidia about backing its debt; builders such as CoreWeave, Nebius, Oracle and Nscale run on loans",
+    "tier": "reported",
+    "url": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:30:00Z",
+    "quote": "with a total contract value of approximately $1.053 billion in base rent over the initial term",
+    "says": "Soluna's 8-K exhibit (Dec 11): Soluna and Applied Digital closed their Dorothy 3 joint venture, owned 51% by Applied and 49% by Soluna; a subsidiary of the venture signed a 10-year triple-net lease with a subsidiary of ChronoScale, 'a publicly traded company majority-owned by Applied', for a planned 52+ MW data centre in Texas, about $1.053 billion of base rent over the term; ChronoScale is expected to serve a US hyperscaler running Nvidia systems; the lease replaces a letter of intent of October",
+    "ticker": "SLNH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T11:04:00Z",
+    "quote": "The corrected adjusted EBITDA margin outlook for fiscal 2026 is 12.7% to 13.0%",
+    "says": "RH's amended 8-K (Dec 11): the shareholder letter of Dec 10 miscalculated one figure; the corrected adjusted EBITDA margin outlook for fiscal 2026 is 12.7% to 13.0%, not 12.7% to 13.2%; the fourth quarter's outlook and the rest of the year's outlook are unchanged",
+    "ticker": "RH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-20261210x8ka.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T09:49:20Z",
+    "quote": "that the housing market could fall off so quickly",
+    "says": "Stocktwits (Dec 11) on RH's call: its chief executive said the company did not predict the housing market could fall off so quickly; mortgage rates moved from the mid-6% range to the mid-7% range; he estimated refinancing applications fell 50% to 60%; the stock traded 15% lower early in the pre-market",
+    "ticker": "RH",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/rh-stock-slumps-premarket-housing-market-interest-rate-us-mortgage-rate/cN58dfdR9yT?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T13:00:00Z",
+    "quote": "by 90 days, to March 17, 2027",
+    "says": "Corcept's release on Business Wire, via Yahoo (Dec 11): the FDA extended the target date for its decision on relacorilant by 90 days, to March 17, 2027; for several weeks the company and the FDA have been in detailed negotiations on the drug's label; this week the agency said it needed more time; the application was resubmitted on June 17, 2026 after a complete response letter of Dec 30, 2025",
+    "ticker": "CORT",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/corcept-receives-extension-fda-review-130000819.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T04:02:54Z",
+    "quote": "had begun investigating the matter with external experts",
+    "says": "Investing.com via Yahoo (Dec 11): a Cleveland television station reported an email from a hacking group to Huntington claiming it had taken more than one terabyte of data, including commercial loan and lease records; Huntington told the station it was aware of a report of a cyber incident and had begun investigating with outside experts; Thursday was the stock's ninth losing session in a row",
+    "ticker": "HBAN",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:15:00Z",
+    "quote": "the move to post-quantum cryptography (PQC)",
+    "says": "Yahoo (Dec 11): on Dec 2 the National Security Agency told operators of national security systems to 'immediately accelerate' the move to post-quantum cryptography, saying AI companies had shared discoveries that affect the safety of some encryption in use; Apple, Google, Microsoft, Amazon, Anthropic, Cloudflare, OpenAI, Oracle and Meta backed it in a joint statement; OpenAI's statement said researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-raises-red-flag-121500930.html?.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "-14.0% is about $2.1 billion of a $14.7 billion market value (n:GME; my arithmetic). Selling shares at the market price brings in cash equal to what is sold, so dilution alone does not explain a fall; the fall says buyers expect the cash to be spent on something worth less than it costs, or the shares to be sold below today's price. The filing says the money may fund part of the cash for its proposed purchase of eBay, a proposal eBay's board rejected (reported, s1). That reading is my inference. The engine's chance of a share-sale filing was 5.8% against 0.9% for the usual stock before this (z:GME).",
+    "cause": "Its own filing, as in the last note (case d17e4ba9): on Thursday at 21:21Z it filed to sell up to 600,000,000 shares from time to time, with 504,885,143 outstanding (f:GME:1, f:GME:2). It is -14.0% before the open (m:GME), outside its 9-in-10 range (-8%..+8%), a touch lower than the -13.1% of the after-close check (h:GME).",
+    "evidence": [
+     "m:GME",
+     "f:GME:1",
+     "f:GME:2",
+     "n:GME",
+     "z:GME",
+     "h:GME",
+     "s1",
+     "t3"
+    ],
+    "kind": "verified",
+    "t": "GME"
+   },
+   {
+    "beneath": "A delay that lifts a stock by a quarter needs explaining. The application was refused once (a complete response letter on December 30, 2025) and resubmitted on June 17, 2026. An agency that negotiates the wording of a label is usually past the question of whether the drug works; the market reads the delay as a sign of approval to come. That is the market's reading and my inference: the FDA has decided nothing, and the release is the company's account. +24.6% is about $2.1 billion on a market value of $8.5 billion (n:CORT; my arithmetic) and 4.9 of its usual days. No 8-K had been filed by 13:45Z, so the engine's FDA calendar still shows December 17 and is out of date for this stock.",
+    "cause": "Its own release (s4): the FDA 'has extended' the target date for its decision on relacorilant, its drug for hypercortisolism, 'by 90 days, to March 17, 2027'; for several weeks the company and the FDA 'have been engaged in detailed negotiations regarding relacorilant's product label'. It is +24.6% before the open (m:CORT), outside its 9-in-10 range (-14%..+17%).",
+    "evidence": [
+     "m:CORT",
+     "x:CORT",
+     "n:CORT",
+     "s4",
+     "https://finance.yahoo.com/healthcare/articles/corcept-receives-extension-fda-review-130000819.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "t": "CORT"
+   },
+   {
+    "beneath": "The press now measures the shortfall on the next quarter: a forecast of $113 million to $118 million against analysts' roughly $123.5 million (reported), a midpoint 6.5% below (my arithmetic). Last night's press measured the year and found 1.1%. The two do not agree exactly (different analyst counts, I assume); both say the outlook is below expectations. -12.3% is well under half its usual report move of 29.5% (e:PL), and it had risen 9.3% and 11.6% against the market in the two sessions before (h:PL). Partners are flat to up (p:PL~BKSY, p:PL~RKLB).",
+    "cause": "Its own results of Thursday evening (f:PL:1), as in the last note: the quarter beat its promise, and the outlook disappointed. It is -12.3% before the open (m:PL) against -16.7% after the close (h:PL).",
+    "evidence": [
+     "m:PL",
+     "f:PL:1",
+     "g:PL",
+     "e:PL",
+     "h:PL",
+     "p:PL~BKSY",
+     "p:PL~RKLB",
+     "s14",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "t": "PL"
+   },
+   {
+    "beneath": "Its partners are flat (p:JEF~EVR, p:JEF~SF). I treat it as a stray print until the session trades.",
+    "cause": "The same late print as in both checks after Thursday's close: +10.4% 'overnight' (m:JEF, h:JEF), with no newer trade. Its one filing is a routine note prospectus (f:JEF:1). It is the named sales agent for GameStop's share sale, which earns fees but not on this scale.",
+    "evidence": [
+     "m:JEF",
+     "h:JEF",
+     "f:JEF:1",
+     "x:JEF",
+     "p:JEF~EVR",
+     "p:JEF~SF"
+    ],
+    "kind": "inferred",
+    "t": "JEF"
+   },
+   {
+    "beneath": "Its partners did not move (p:UFPT~ICUI). A stray print until the session trades.",
+    "cause": "The same late print as last night: +5.4% 'overnight' (m:UFPT, h:UFPT), no filing and no story.",
+    "evidence": [
+     "m:UFPT",
+     "h:UFPT",
+     "x:UFPT",
+     "p:UFPT~ICUI"
+    ],
+    "kind": "inferred",
+    "t": "UFPT"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion (my arithmetic on the press figures): $50 billion would be about 40% of the $125 billion of AI sales Broadcom aims for in fiscal 2027, and about 1.1 times its last year's free cash flow of $45.3 billion; today's $1.5 billion is small. The engine's card sets $50 billion at 56% of Broadcom's revenue over its last four quarters on file and 3% of its market value. Nvidia's maximum is $118.0 billion with nothing paid so far (its 10-Q, last note). So the two differ in size today and in how well the fact is sourced, not in kind: both sell to builders who depend on outside money, and both now stand behind part of it. Separately, the press says Nvidia will keep ownership of some chips it supplies to overseas cloud companies, an export-control measure that an analyst notes leaves the equipment on Nvidia's own books (reported). On Soluna: the tenant, ChronoScale, is 'majority-owned by Applied', and Applied owns 51% of the landlord, so landlord and tenant share an owner; the end customer is an unnamed 'U.S. hyperscaler'; the data centre is planned, not built. Soluna's 49% of the base rent is about $516 million over ten years, about $52 million a year, against a market value of $62.8 million (n:SLNH) and before any cost of building or borrowing (my arithmetic). Its rise of 25.3% is 3.2 of its usual days and inside its 9-in-10 range (-22%..+29%). It shows that a small builder can still sign a lease this week; it does not show that outside money is available, because no financing was announced. Its partners rose 1.5% to 4.3% before the open (p:SLNH~APLD, p:SLNH~WULF, p:SLNH~CIFR), in line with the chip stocks.",
+    "cause": "Reported, with one part that only the press states. Nothing was resolved overnight. The press repeats the cause of Thursday's fall, 'the piles of debt financing' behind the data centres, and adds details: Nscale 'needs about thirty billion dollars more', expects it in early 2027 and is in talks with Nvidia about backing its debt (reported); Oracle reports on Monday, December 14, with its own debt and its commitments tied to a $300-billion deal with OpenAI in question (reported); a report says OpenAI's revenue fell short of an internal target (reported at second hand; I have not seen the report). Against that, the chip stocks rose a little before the open: Nvidia +0.5%, Broadcom +1.1%, AMD +1.0%, Micron +2.6%, CoreWeave +2.2%, Applied Digital +2.1%, TeraWulf +2.4%, Caterpillar +0.6%, Oracle +0.3% (my readings at about 13:40Z). The correction: the last note's first theme said the market was separating 'the supplier that lends from the one that does not', Nvidia from Broadcom. That was my inference and it was too clean. The press says Broadcom has extended financing to two customers, 'mostly through residual value guarantees, plus some direct loans and leases': $1.5 billion of exposure at November 1, expected to reach about $50 billion by the end of its 2027 fiscal year, with Anthropic named as one of the two. I looked for this in Broadcom's own 8-K of December 9 and its results release and found no mention; its annual report is not filed yet. So it stands as press only (case b2100d96), while Nvidia's figure, up to $118.0 billion, is first-hand from its 10-Q. And one builder signed a tenant this morning: Soluna (+25.3%, m:SLNH) and Applied Digital closed a joint venture whose first lease is for ten years and about $1.053 billion of base rent (first-hand, f:SLNH:1; case b412c7d4).",
+    "evidence": [
+     "t1",
+     "k",
+     "s14",
+     "s16",
+     "m:SLNH",
+     "x:SLNH",
+     "n:SLNH",
+     "f:SLNH:1",
+     "p:SLNH~APLD",
+     "p:SLNH~WULF",
+     "p:SLNH~CIFR",
+     "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss",
+     "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html?.tsrc=rss",
+     "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11?.tsrc=rss",
+     "https://www.trefis.com/stock/avgo/articles/634025/are-broadcom-s-50-billion-guarantees-an-ai-bubble-risk/2026-12-11?.tsrc=rss",
+     "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html?.tsrc=rss",
+     "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-fresh-pressure-over-124037795.html?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "A supplier that guarantees what its customer's equipment will be worth, or lends to the customer, books the sale today and carries the customer's risk afterwards. If the customer cannot pay or the equipment loses value, the loss comes back to the supplier. So the supplier's sales and its customers' ability to borrow are one position, not two (my inference from how such guarantees work).",
+    "members": [
+     "NVDA",
+     "AVGO",
+     "AMD",
+     "MU",
+     "CRWV",
+     "APLD",
+     "WULF",
+     "CAT",
+     "ORCL",
+     "SLNH"
+    ],
+    "name": "The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too",
+    "read_through": [
+     {
+      "evidence": [
+       "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss"
+      ],
+      "t": "ORCL",
+      "why": "it reports on Monday, December 14, and the press ties it to the same question: debt raised to build for one large customer; untested"
+     },
+     {
+      "evidence": [
+       "https://www.trefis.com/stock/avgo/articles/634025/are-broadcom-s-50-billion-guarantees-an-ai-bubble-risk/2026-12-11?.tsrc=rss",
+       "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html?.tsrc=rss"
+      ],
+      "t": "AVGO",
+      "why": "if its annual report confirms the guarantees, part of the reason it rose on Thursday while Nvidia fell would be gone; untested, and the figure is press only so far"
+     }
+    ],
+    "watch": "Confirm: Broadcom's 10-K states the guarantees; a builder's financing priced far higher or pulled; Oracle on Monday speaks of its debt. Kill: Nscale's financing closes; a large builder borrows at ordinary rates; the chip stocks hold their pre-market gains through the session."
+   },
+   {
+    "beneath": "Two different causes sit under one price move, and they mean different things. The vote is about supply: less risk of fighting that interrupts oil. A resolution passed by one chamber is not an end to the action; what follows it I have not read, so its weight is uncertain. The forecast is about demand: the world using less oil than a year ago, which is not good news about the economy and fits the squeeze on households that the last notes follow (my inference). The stocks' moves are in proportion: about one usual day of oil, about one 2-in-3 range of an airline (Delta's is -4%..+5%), and Chevron at the edge of its own (-3%..+4%). The watch says the airlines' ranges 'are likely too narrow until the next scan' (k).",
+    "cause": "Reported. Brent and WTI 'fell more than 5% each' to four-month lows after the House of Representatives 'narrowly passed a resolution seeking to end' US military action against Iran without authorization from Congress, and after the International Energy Agency projected world oil demand to decline by 2.7 million barrels a day on a year earlier in the fourth quarter and in 2026 as a whole. The engine has oil -4.7% since Thursday's close, 1.3 of its usual days (d:oil). Before the open the airlines rose: the median of the ten checked is +4.4% (g:4512); Delta +4.0%, United +4.7%, American +5.0%, Southwest +3.4% (my readings); the cruise line Carnival +3.2%. Oil producers fell: Chevron -3.2%, Occidental -3.8%, Exxon -3.3% (my readings).",
+    "evidence": [
+     "d:oil",
+     "g:4512",
+     "k",
+     "s16",
+     "https://stocktwits.com/news-articles/markets/equity/oil-falls-after-us-house-vote-indicates-potential-iran-war-de-escalation-iea-sees-demand-declining-in-q4/cN58Ba5R9yi?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "Fuel is one of an airline's largest costs, so a lower oil price raises its profit if fares hold; a producer sells the oil, so its revenue falls with the price (general knowledge, not from a page read today).",
+    "members": [
+     "DAL",
+     "UAL",
+     "AAL",
+     "LUV",
+     "CCL",
+     "CVX",
+     "OXY"
+    ],
+    "name": "Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html?.tsrc=rss"
+      ],
+      "t": "CCL",
+      "why": "cruise lines burn fuel too; it rose 3.2% before the open (my reading); untested"
+     }
+    ],
+    "watch": "Confirm: oil holds its fall through the session; airlines keep their gains at the close. Kill: the resolution is blocked or events reverse the price; oil recovers and the airlines give the move back."
+   },
+   {
+    "beneath": "Each has a cause of its own; nothing I read links the two incidents, and I do not claim a link. What they share is the setting, which is reported: on December 2 the National Security Agency told operators of sensitive systems to 'immediately accelerate' the move to post-quantum cryptography, saying AI companies had found weaknesses in some encryption in use, and nine large technology companies backed it; Palo Alto Networks' chief executive said this week that existing protocols could face risks within six to nine months (reported, s16). Principal detected its suspicious activity on December 2, the day of that notice: a coincidence of dates as far as anything I read shows, and an open question, not a finding. Proportion: Huntington's 4.1% is about $1.1 billion of a $27.7 billion market value (n:HBAN; my arithmetic); its partners among regional banks are flat (p:HBAN~FITB, p:HBAN~KEY), and Principal's insurer partners are flat to up (p:PFG~MET, p:PFG~PRU): both moves are the firms' own. American Express, whose staff plan is frozen by the Principal outage (last note), is +0.5% (my reading).",
+    "cause": "Reported, with Principal's outage itself on the record (last note's theme 5, case 057fb29e). Principal is down a further 5.5% before the open (m:PFG), 3.9 of its usual days, after -8.7% on Thursday (my reading): about -13.7% in two days (my arithmetic), near $1.2 billion of its $21.3 billion market value this morning alone (n:PFG). Its systems went offline on December 3, so this is the ninth day. It has still filed nothing of its own: its EDGAR list shows nothing since Thursday's close (checked at 13:45Z). The two newest stories in its feed (s6, s7) could not be read: one is closed to automated readers and the other did not load. So I can name no new fact behind this morning's fall; the outage continuing with no word from the company is the only cause in view, and that part is my inference. Huntington is down 4.1% (m:HBAN), just outside its 2-in-3 range: a Cleveland television station reported an email from a hacking group claiming it took more than one terabyte of data, including commercial loan and lease records; Huntington told the station it was aware of a report of an incident and 'had begun investigating the matter with external experts' (reported; s13). The theft is the attackers' claim and is unverified; Huntington has filed nothing (checked at 13:45Z).",
+    "evidence": [
+     "t5",
+     "m:PFG",
+     "x:PFG",
+     "h:PFG",
+     "n:PFG",
+     "s6",
+     "s7",
+     "p:PFG~MET",
+     "p:PFG~PRU",
+     "m:HBAN",
+     "x:HBAN",
+     "n:HBAN",
+     "s12",
+     "s13",
+     "p:HBAN~FITB",
+     "p:HBAN~KEY",
+     "s16",
+     "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html?.tsrc=rss",
+     "https://finance.yahoo.com/technology/ai/articles/elon-musk-raises-red-flag-121500930.html?.tsrc=rss",
+     "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-as-ai-spending-concerns-rattle-markets-panw-orcl-gme-rblx-in-focus/cN5845GR9yI?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "An outage or a theft costs a financial firm directly (repair, claims, clients who leave) and through trust, and the size is unknown until the firm says what happened. Until then the price carries the uncertainty (my inference).",
+    "members": [
+     "PFG",
+     "HBAN",
+     "AXP"
+    ],
+    "name": "Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft",
+    "watch": "Confirm: an 8-K from Principal or from Huntington (a material incident must be reported within four business days of the firm judging it material: general knowledge); more client blackout notices naming Principal; a third firm. Kill: Principal restores service; Huntington says no customer data was taken."
+   },
+   {
+    "beneath": "The correction is small, 0.2 of a point off the top of one range, but it is the second change to the same outlook in a day, and it goes the same way as the first. The narrowing of the fall has no news behind it that I found; it came as the whole market steadied. Williams-Sonoma is -1.7% on a late print and Home Depot +0.9% (my readings): no read-through shows this morning.",
+    "cause": "Verified from RH's own filings; the reading is mine. RH is -7.5% at 13:39Z (my reading), against -12.1% after Thursday's close, about -15% early in the pre-market and -13.5% at midday in Europe (reported): the fall has roughly halved and is now inside its 2-in-3 range (-11%..+14%). At 11:04Z RH filed an amendment: its letter of Thursday miscalculated one figure, and 'the corrected adjusted EBITDA margin outlook for fiscal 2026 is 12.7% to 13.0%', not 12.7% to 13.2%; nothing else changed. Press pages written before the correction still quote 13.2% (s14). On the call its chief executive said the company 'obviously didn't predict that the housing market could fall off so quickly' and put the fall in refinancing applications at 50% to 60% (reported). Costco, the other side of this theme, is +0.3% (my reading); the press does the same sum on its one-off gains that the last note did.",
+    "evidence": [
+     "t4",
+     "s14",
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-20261210x8ka.htm",
+     "https://stocktwits.com/news-articles/markets/equity/rh-stock-slumps-premarket-housing-market-interest-rate-us-mortgage-rate/cN58dfdR9yT?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "mechanism": "As in the last note: higher mortgage rates cut home sales, and a home sale is what starts the spending on furniture; RH's letter names the link itself (verified last night).",
+    "members": [
+     "RH",
+     "COST",
+     "WSM",
+     "HD"
+    ],
+    "name": "The household, part seven: RH the morning after: the fall narrows, and RH corrects its own outlook",
+    "watch": "Confirm: the official figure for November existing home sales; another home seller cuts its outlook. Kill: mortgage rates fall back; RH's fourth-quarter demand recovers."
+   }
+  ],
+  "threads": [
+   "Friday's session: do the chip stocks hold their pre-market gains; the shutdown deadline at midnight; the fear gauge against 26.",
+   "AI build-out money: Broadcom's 10-K for the guarantees (case b2100d96); Oracle's report on Monday Dec 14; Nscale's financing; Micron reported due Dec 17.",
+   "Oil: what follows the House resolution; whether airlines keep the gain and producers the loss at the close.",
+   "Principal: an 8-K of its own, a restoration date (case 057fb29e). Huntington: an 8-K or a statement on what was taken.",
+   "Corcept: an 8-K naming March 17, 2027, so the FDA calendar can be corrected. Vanda: the FDA decision due Saturday Dec 12; any filing by Vanda or Bausch.",
+   "RH and Williams-Sonoma, Home Depot; November existing home sales (official). Insurers: any statement on private assets; a third day.",
+   "GameStop: actual sales under the programme. Soluna: financing for the building (case b412c7d4).",
+   "Unexplained and still open: IDEXX, Republic Bancorp; from Thursday Xerox, Community Health, Icahn Enterprises, GeneDx.",
+   "Against the analysts: the readout due today for Lululemon, Broadcom, Photronics, Adobe and Planet Labs. Nu Skin and Modexus calls (Dec 16)."
+  ],
+  "unexplained": [
+   {
+    "t": "IDXX",
+    "tried": "+5.6% before the open, outside its 2-in-3 range. No filing since Thursday's close and no story in its feed (m:IDXX); its partners are flat. Possibly a thin pre-market print; not known."
+   },
+   {
+    "t": "RBCAA",
+    "tried": "-6.5% before the open, outside its 2-in-3 range. No filing and no story (m:RBCAA); its bank partners are flat. Possibly a thin pre-market print; not known."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-11T13:54:06Z",
+ "sourced": {
+  "CORT": "press only",
+  "GME": "the company's own filing or release",
+  "JEF": "the company's own filing or release",
+  "Oil falls 4.7% on a House vote and a demand forecast: airlines up about 4%, oil producers down about 3%": "press only",
+  "PL": "the company's own filing or release",
+  "The AI builders' money, day three: the market steadies, and a correction to the last note: Broadcom backs its customers' borrowing too": "the company's own filing or release",
+  "The household, part seven: RH the morning after: the fall narrows, and RH corrects its own outlook": "the company's own filing or release",
+  "Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft": "press only",
+  "UFPT": "no source: the reasoner's own"
+ }
+}
