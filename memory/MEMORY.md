@@ -154,6 +154,15 @@ idea at a time, checked against the memory bank first.
   1.23% against the analysts' 1.55%; says nothing under 30. Zscaler void: it had reported on Nov 23, before the
   line was written (my error). Before `against add`, check EDGAR for an 8-K item 2.02 since the quarter's end.
   Veeva, UiPath, Samsara by hand: the habit closer in all three (official judging waits for the library).
+  Readout 2 (Dec 11, reports Dec 8-10; after the machine reset the 24 companies' accounts, filings and releases
+  were read again and the promises and episode libraries rebuilt): as printed, "Recorded 24, judged 17, void 2
+  ... closer in 65%, the analysts in 35%; median miss 1.23% against 1.80% ... Under 30 judged lines this says
+  nothing yet." Official: brain closer 11 (BOX, OKTA, NTAP, FIVE, LULU, RBRK, ASAN, CRM, VSXY, PATH, IOT),
+  analysts 6 (MRVL, NCNO, CRDO, CXM, SIG, PL). By hand from releases (accounts not filed): AVGO $35,442M and
+  PLAB $220.3M the brain closer, ADBE $6,866M the analysts closer. With those: 13 to 7. **Veeva is now void by
+  the engine, wrongly in my view:** it takes Veeva's investor-day 8-K of Nov 5 (item 2.02; the CFO said results
+  would "meet or exceed" guidance, no revenue given) for the results report. Left as recorded; a fix to the
+  judge's rule is a code change to ask the person about. Readout 3 on Dec 18 (JBL, MU).
 - S1 calls (`research/s1_calls.jsonl`, 27), predictions (`research/predictions.jsonl`, 31), M1 calls (99).
 
 ## The neuron ladder (2026-11-20, at the person's request; `docs/NEURONS.md`)
@@ -614,9 +623,12 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   Unexplained: RBCAA (second check), VSEC. No calls. Explorer Version 51.
 - **Machine reset on Dec 11 before the midday check.** The checkout survived; `var/` and the old scratchpad were
   gone. Rebuilt: prices by `scan run --refresh` (no record; 2,446 stocks, same ranges as the recorded scan), the
-  memory bank from the Drive set "2026-12-11" (28,776 passages). **Not rebuilt:** accounts, prospectuses
-  (`mosaic read`), releases, episodes and promises libraries; the against-analyst readout and the mosaic need
-  them. New scratchpad: `/tmp/claude-0/s/747142970667/scratchpad` (helpers `readfind.py`, `grab.py` rewritten
+  memory bank from the Drive set "2026-12-11" (28,776 passages). At the 21:47Z readout: accounts, filings and
+  releases read again for the 24 against-analyst companies only; `promises build` (1,273 promises of those 24
+  companies: the library is NOT the full one) and `expect build` (107,105 episodes from the filings the bank
+  holds; may be thinner than before). **Still not rebuilt:** the other companies' accounts and releases (so
+  `promises show`, the desk's `[g:T]` lines and the company file are empty for them), prospectuses
+  (`mosaic read`). New scratchpad: `/tmp/claude-0/s/747142970667/scratchpad` (helpers `readfind.py`, `grab.py` rewritten
   there). fastembed's model download was rate-limited once at Hugging Face during the attention pass.
 - Fri 2026-12-11, before the open (watch read 13:34Z against the Dec 10 scan): flat. SPY +0.0%, QQQ +0.2%, IWM
   -0.1%, futures -0.1%, VIX -1.7%; Asia's and Europe's fall did not carry (futures were about -0.7%/-1.1% early,
