@@ -595,8 +595,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T0458Z.json`, Thursday after the close)
+## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T1334Z.json`, Friday before the open)
 
+- Fri 2026-12-11, before the open (watch read 13:34Z against the Dec 10 scan): flat. SPY +0.0%, QQQ +0.2%, IWM
+  -0.1%, futures -0.1%, VIX -1.7%; Asia's and Europe's fall did not carry (futures were about -0.7%/-1.1% early,
+  press). 2 stocks outside their 9-in-10 range (GME -14.0%, CORT +24.6%), 10 outside 2-in-3. No market-wide
+  flag. Themes: (1) AI builders' money, day three, with a **correction**: the last note called Broadcom 'the
+  supplier that does not lend'; the press says Broadcom guarantees two customers' borrowing ($1.5bn at Nov 1,
+  about $50bn expected by end of fiscal 2027, one named as Anthropic). Not in Broadcom's 8-K or release; its 10-K
+  is not filed: press only (case b2100d96). Soluna +25.3% on a 10-year, $1.053bn lease signed by its venture with
+  Applied Digital; the tenant is majority-owned by Applied (first-hand, case b412c7d4). Oracle reports Mon Dec 14.
+  (2) Oil -4.7% (House resolution on Iran; IEA sees demand down 2.7 mb/d): airlines about +4%, producers about
+  -3%. (3) Principal -5.5% more with no filing of its own and no readable new story; Huntington -4.1%,
+  investigating a claimed data theft (press); NSA's Dec 2 push to post-quantum cryptography is the reported
+  setting, not a link. (4) RH's fall narrowed to -7.5%; RH filed an 8-K/A correcting its fiscal 2026 adjusted
+  EBITDA margin outlook to 12.7%-13.0% (was 12.7%-13.2%). Singles: GME (filing), CORT (**FDA date moved from
+  Dec 17 to March 17, 2027**, label talks; the engine's FDA calendar is stale until an 8-K names it), PL -12.3%,
+  JEF and UFPT stray prints. Unexplained: IDXX +5.6%, RBCAA -6.5%. No calls. Desk score unchanged (5 of 5
+  judged; says nothing under 30). Explorer Version 50. Commit 7190b96.
 - Thu 2026-12-10, after the close (scan of Dec 10; watch read 04:58Z Dec 11): the worst session of the week. S&P
   500 -2.9%, Dow -3.1%, Nasdaq Composite -3.0%; every sector down at least 1.6%, 28 S&P stocks up (press); VIX
   26.2 (+26.5%); SPY -4.8% over five sessions. Dollar about +1%, gold about -3.5%, bitcoin about -7% and under

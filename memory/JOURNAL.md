@@ -519,3 +519,12 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Note recorded with six themes and no calls. MBX call judged right (5 of 5; says nothing under 30).
 - Ripple record (29 against their waves), reporters' cards for Dec 11 and Dec 14 (none new), FDA dates (Vanda
   Dec 12, Corcept Dec 17). Explorer Version 49. Full memory save and a new Drive set.
+
+## 2026-12-11 the before-open check of Friday (about 14:10Z)
+
+Scheduled check. Watch (13:34Z), case file, attention, note `research/desk/2026-12-10/2026-12-11T1334Z.json`
+(four themes, six singles, two unexplained, no calls). Read the overnight pages; corrected the last note's
+claim about Broadcom (press now reports customer guarantees; case b2100d96, press only, 10-K is the lead);
+opened case b412c7d4 on Soluna's lease (first-hand). Found RH's 8-K/A (corrected margin outlook) and Corcept's
+moved FDA date (March 17, 2027; no 8-K yet). Explorer Version 50 (215 strings scrubbed of prices by hand).
+Committed 7190b96. Full memory save and Drive upload left for the after-close check.
