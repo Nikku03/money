@@ -595,8 +595,39 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-09/2026-12-10T1737Z.json`, Thursday midday)
+## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T0458Z.json`, Thursday after the close)
 
+- Thu 2026-12-10, after the close (scan of Dec 10; watch read 04:58Z Dec 11): the worst session of the week. S&P
+  500 -2.9%, Dow -3.1%, Nasdaq Composite -3.0%; every sector down at least 1.6%, 28 S&P stocks up (press); VIX
+  26.2 (+26.5%); SPY -4.8% over five sessions. Dollar about +1%, gold about -3.5%, bitcoin about -7% and under
+  $50,000, 10-year 4.93%, bonds bought: cash and safety (inference). Asia followed Friday: Taiwan -5.5%, Korea up
+  to -5%, Nikkei -3.3% (press). **Careful: after the close the watch's futures line and its drivers are measured
+  from WEDNESDAY's close** (Thursday's daily bar for futures, oil, gold, the dollar and bitcoin is not posted
+  yet), so 'futures -3.2%' and the market-wide flag were an artefact; real futures about -0.2%.
+  Scan: 2,446 stocks, 91 left out; typical 2-in-3 range ±5.7%. Scan score: Dec 3 to Dec 10 held 49.5% and 82.2%
+  (weakest since the week to Nov 20); 18 judged, mean 65.1% and 90.1%. Watch: 2,445 checked, 1 outside 9-in-10
+  (GameStop -13.1%), 6 outside 2-in-3 (PL -16.7%, RH -12.1%; JEF, BEN, UFPT were single late prints).
+  Six themes, the thread being 'companies with greater financing needs' (press): (1) AI builders' money, day two:
+  beside Nscale, Blue Owl's $20-25bn data-centre sale to a BlackRock-led group failed on valuation and Rowan
+  paused a Texas project (grid); Broadcom +2.0% (results; takes neocloud business only with a top customer behind
+  it) against Nvidia -5.5% ($118.0bn of guarantees). Caterpillar's Nscale order: $3.4bn (TIKR) or $1.4bn of
+  $78.1bn (Baird): unverified. (2) Ten insurers fell 4-6 usual days more than the market (BHF, PFG, PRI, MET,
+  RGA, PRU, AFL, HMN, CNO, AGO); first reported link is the failed Blue Owl sale; no insurer has said anything.
+  (3) Who must ask for money pays: GameStop filed to sell up to 600m shares on 504.9m outstanding, partly for
+  its eBay bid (case d17e4ba9, first-hand); RH net debt $2,276m, 4.6x EBITDA, about 1.4x market value, loans due
+  Oct 20, 2028, exploring borrowing against real estate. (4) Household, part six: RH's letter ties its slowdown
+  to mortgage rates going mid-6% to mid-7% (the press misread its home-sales figures, -8.8% Oct and -14.7% Nov,
+  as RH's demand); Costco comps +7.7% ex petrol and currency, EPS $5.66 with $0.73 of one-offs, members
+  stocking up after November outages. (5) Principal's outage on the record: McCormick's and First Community's
+  8-Ks name Principal (suspicious activity Dec 2, systems offline Dec 3), American Express and Casey's filed the
+  same without naming it; Principal has filed nothing (case 057fb29e, 2 of 3 parts on record). (6) Deals: Vanda
+  +31.6%, Bausch -7.7%, no filings; FDA date Sat Dec 12; Viking +15.6% on an unconfirmed rumour. Unexplained:
+  Xerox -17.3%, Community Health +17.3%, Icahn Enterprises +13.6%, GeneDx -16.5% (its 8-K came after the
+  close). No calls. MBX call judged right: desk 5 of 5, 2 open (NUS, MOD on Dec 16). Shutdown deadline: midnight
+  Fri Dec 11. Explorer Version 49.
+  Housekeeping: the disk filled during the watch (the price cache keeps one stale Yahoo chart copy per symbol
+  per day, about 0.4 GB a day). Freed 5.5 GB by deleting chart cache entries older than three days in
+  `var/cache` (regenerable), pip's cache and old scratch arrays. A permanent fix is a code change: ask first.
 - Thu 2026-12-10, midday (read 17:37Z): a market-wide fall and rising fear both flagged. S&P 500 -2.1%, Nasdaq
   100 -2.2%, Russell 2000 -2.2%, VIX +15.0%; dollar +0.7%, bitcoin -5.7%, gold -1.4%, 10-year yield -0.02 pt.
   7 of 2,443 outside their 9-in-10 range, 131 outside 2-in-3. Not the inflation report (as expected) and not long

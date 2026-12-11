@@ -501,3 +501,21 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   hardest (inferred from first-hand facts); Vanda's board says no; household extras, part five. No calls.
 - A draft said Lululemon reports tonight; I could not confirm it and removed it before recording.
 - Explorer Version 48. Full memory save still left for the after-close check.
+
+## 2026-12-10 the after-close check of Thursday (written 2026-12-11, about 05:20Z)
+- Scan of the Dec 10 close recorded and pushed before anything else (26c8c41). Scan score read.
+- The disk filled during the first after-hours watch (it checked 2,367 of 2,446). Freed 5.5 GB of stale chart
+  cache and ran the watch again: 2,445 checked, GameStop the one stock outside its 9-in-10 range. Both records kept.
+- Found the watch's futures and driver lines count from Wednesday's close after the close (Thursday's bar not
+  posted): said so in the note instead of reporting a second 3% fall.
+- Read first-hand: Costco's release, Planet Labs' release, RH's letter and 10-Q, GameStop's 8-K and prospectus
+  supplement, the blackout 8-Ks of McCormick, American Express, Casey's and First Community, GeneDx's 8-K,
+  Nvidia's 10-Q again. Press: Kiplinger's wrap, the futures and Asia stories, the insurers, Broadcom, TeraWulf,
+  Principal's outage, the Viking rumour. Refused and left alone: CNN (paywall mark), two Yahoo round-ups (robots),
+  Barchart, a crypto site.
+- RH: the press summary gave 'down 14.7% in November' as RH's demand; RH's letter says existing home sales.
+- Cases: 057fb29e (Principal's outage, on the record of its clients' filings; its own filing is a lead),
+  d17e4ba9 (GameStop's share sale, first-hand).
+- Note recorded with six themes and no calls. MBX call judged right (5 of 5; says nothing under 30).
+- Ripple record (29 against their waves), reporters' cards for Dec 11 and Dec 14 (none new), FDA dates (Vanda
+  Dec 12, Corcept Dec 17). Explorer Version 49. Full memory save and a new Drive set.
