@@ -1,0 +1,724 @@
+{
+ "check": "2026-12-11T0458Z",
+ "asof": "2026-12-10",
+ "built_at": "2026-12-11T05:13:03Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 34,
+ "focus": [
+  {
+   "t": "GME",
+   "company": "GameStop Corp.",
+   "move": -0.13135156559651207,
+   "z": -5.435339697126541,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5806808181175378,
+   "parts": {
+    "surprise": 0.804,
+    "unexplained": 0.997,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.603
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-10T21:21Z",
+    "filed 8-K 8.01 at 2026-12-10T21:25Z",
+    "3 stories name it",
+    "chance of a sale of new shares 5.8% against 0.9% usually"
+   ],
+   "attention": 0.31142170011455533,
+   "bars": 28,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-10T21:21:56Z",
+     "title": "Table of Contents",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/d76227d424b5.htm",
+     "key": [
+      "Our common stock is listed on the New York Stock Exchange, or the NYSE, under the symbol \u201cGME.\u201d On December 9, 2026, the last reported sale price of our common stock on the NYSE was $25.33 per share.",
+      "The Sales Agent will be entitled to compensation at a commission rate of up to 1.5% of the gross sales price per share of common stock sold through them as sales agent pursuant to the Sales Agreement."
+     ],
+     "text": "424B5 1 d76227d424b5.htm 424B5 Table of Contents Filed Pursuant to Rule 424(b)(5) Registration No. 333-290695 PROSPECTUS SUPPLEMENT (To Prospectus dated October 3, 2025) Up to 600,000,000 Shares Class A Common Stock We previously entered into an Open Market Sale AgreementSM (the \u201cSales Agreement\u201d) with Jefferies LLC (\u201cJefferies\u201d or the \u201cSales Agent\u201d) on May 17, 2024 relating to shares of our Class A common stock, par value $0.001 per share (the \u201ccommon stock\u201d). In accordance with the terms of the Sales Agreement, pursuant to this prospectus supplement and the accompanying prospectus, we may offer and sell up to 600,000,000 shares of our common stock from time to time through or to Jefferies acting as our sales agent. Our common stock is listed on the New York Stock Exchange, or the NYSE, under the symbol \u201cGME.\u201d On December 9, 2026, the last reported sale price of our common stock on the NYSE was $25.33 per share. Our common stock has previously experienced extreme volatility in price and trading volume that do not always appear to be based on the underlying fundamentals of our business or results of operations. Investors that purchase shares of our common stock in this offering may lose a significant portion of their investments if the price of our common stock subsequently declines. Please see the section of this prospectus supplement titled \u201cRisk Factors.\u201d Sales of our common stock, if any, under this prospectus supplement and the accompanying prospectus will be made by any method permitted by law, including, without limitation an \u201cat the market offering\u201d as defined in Rule 415(a)(4) promulgated under the Securities Act of 1933, as amended, or the Securities Act. Jefferies is not required to sell any specific amount of securities, but will act as our sales agent using commercially reasonable efforts consistent with its normal trading and sales practices, on mutually agreed terms between Jefferies and us. There is no arrangement for funds to be received in any escrow, trust or similar arrangement. The Sales Agent will be entitled to compensation at a commission rate of up to 1.5% of the gross sales price per share of common stock sold through them as sales agent pursuant to the Sales Agreement. In connection with the sale of shares of our common stock on our behalf, Jefferies may be deemed to be an \u201cunderwriter\u201d within the meaning of the Securities Act and the compensation of Jefferies may be deemed to be underwriting commissions or discounts. We have also agreed to provide indemnification and contribution to Jefferies with respect to certain liabilities, including liabilities under the Securities Act or the Exchange Act of 1934, as amended. See \u201cPlan of Distribution\u201d beginning on page S-13 regarding the compensation to be paid to the Sales Agent. Investing in our common stock involves risks. Before making an investment decision, please carefully read the information under the heading \u201cRisk Factors\u201d on page S-8 of this prospectus supplement and on page 5 of the accompanying prospectus, as well as the information under the heading \u201cRisk Factors\u201d in our Annual Report on Form 10-K for the fiscal year ended January 31, 2026, filed with the Securities and Exchange Commission on March 24, 2026, as updated and restated in our Quarterly Report on Form 10-Q for the quarterly period ended October 31, 2026, filed with the Securities and Exchange Commission on December 8, 2026 and in other filings that we make from time to time after the date hereof that are incorporated by reference into this prospectus supplement and the accompanying prospectus. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or passed upon the accuracy or adequacy of this prospectus. Any representation to the contrary is a criminal offense. Jefferies The date of this prospectus supplement is December 10, 2026. Table of Contents TABLE OF CONTENTS Prospectus Supplement ABOUT THIS PROSPECTUS SUPPLEMENT S-1 CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING STATEMENTS S-3 PROSPECTUS SUPPLEMENT SUMMARY S-6 THE OFFERING S-7 RISK FACTORS S-8 USE OF PROCEEDS S-12 PLAN OF DISTRIBUTION S-13 LEGAL MATTERS S-15 EXPERTS S-16 WHERE YOU CAN FIND MORE INFORMATION S-17 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE S-18 Prospectus ABOUT THIS PROSPECTUS 1 TRADEMARKS AND SERVICE MARKS 1 WHERE YOU CAN FIND MORE INFORMATION 1 INCORPORATION OF CERTAIN INFORMATION BY REFERENCE 2 GAMESTOP CORP 4 RISK FACTORS 5 CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING STATEMENTS 6 USE OF PROCEEDS 9 DESCRIPTION OF SECURITIES WE MAY OFFER 10 CAPITAL STOCK 10 DEBT SECURITIES 12 DEPOSITARY SHARES 22 WARRANTS 26 PURCHASE CONTRACTS 28 UNITS 29 SUBSCRIPTION RIGHTS 30 BOOK-ENTRY SECURITIES 31 SELLING SECURITY HOLDERS 33 PLAN OF DISTRIBUTION 34 LEGAL MATTERS 37 EXPERTS 37 You should rely only on the information contained or incorporated by reference in this prospectus supplement, the accompanying prospectus or any applicable free writing prospectus filed with the Securities and Exchange Commission, or the SEC, in connection with this offering. We have not, and the Sales Agent has not, authorized anyone to provide you with additional or different information. If any person provides you with additional or different information, you should not rely on it. Neither we nor the Sales Agent are making an offer to sell shares of common stock in any jurisdiction where the offer or sale is not permitted. You should assume that the information appearing in this prospectus supplement, the accompanying prospectus, any such free writing prospectus and the documents incorporated by reference herein and therein is accurate only as of their respective dates or on the date or dates which are specified in these documents. Our business, financial condition, results of operations and prospects may have changed since those dates. S-i Table of Contents ABOUT THIS PROSPECTUS SUPPLEMENT This document is in two parts. "
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-10T21:25:40Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326380/000119312526493260/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1326380/000119312526493260 Parent Directory Name Size Last Modified 0001193125-26-493260-index-headers.html 2026-12-10 16:25:40 0001193125-26-493260-index.html 2026-12-10 16:25:40 0001193125-26-493260.txt 2026-12-10 16:25:40 0001193125-26-493260-xbrl.zip 13438 2026-12-10 16:25:40 d86160d8k.htm 33572 2026-12-10 16:25:40 d86160d8k_htm.xml 3471 2026-12-10 16:25:40 d86160dex232.htm 1668 2026-12-10 16:25:40 d86160dex51.htm 8205 2026-12-10 16:25:40 FilingSummary.xml 1708 2026-12-10 16:25:40 g86160snap5.jpg 13652 2026-12-10 16:25:40 g86160snap6.jpg 9449 2026-12-10 16:25:40 gme-20261210.xsd 3178 2026-12-10 16:25:40 gme-20261210_lab.xml 17234 2026-12-10 16:25:40 gme-20261210_pre.xml 10812 2026-12-10 16:25:40 MetaLinks.json 18763 2026-12-10 16:25:40 R1.htm 38060 2026-12-10 16:25:40 report.css 2767 2026-12-10 16:25:40 Show.js 1085 2026-12-10 16:25:40 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-gamestop-600-million-share-offering-ebay-acquisition/cN5Ft9pR9UL?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T01:40:46Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.13% SPY0.28% QQQ0.64% Trending GME12.88% WULF2.35% SPY0.28% AEHR1.81% APLD1.29% AVGO1.44% GOOGL1.02% RH12.17% SMMT3.62% VNDA0.09% HomeNewsMarketsEquityGME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push Advertisement|Remove ads.",
+      "GameStop offered to buy eBay for $125 per share earlier this year, but eBay rejected the proposal.",
+      "GameStop stock traded nearly 13% lower overnight Thursday.",
+      "If GameStop sells all 600 million shares, its outstanding share count could reach approximately 1.105 billion. eBay Acquisition Remains A Potential Use Of Funds GameStop submitted a nonbinding proposal on May 3 to acquire eBay for $125 per share in cash and stock. eBay's board rejected the proposal on May 12.",
+      "GameStop subsequently acquired about 39 million eBay shares through settled options transactions and bought another 4.3 million shares on the open market.",
+      "GameStop\u2019s Q3 Performance The company's third-quarter sales fell 9.1% year-on-year to $746 million, mainly because of store closures and the sale of its French business."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.13% SPY0.28% QQQ0.64% Trending GME12.88% WULF2.35% SPY0.28% AEHR1.81% APLD1.29% AVGO1.44% GOOGL1.02% RH12.17% SMMT3.62% VNDA0.09% HomeNewsMarketsEquityGME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push Advertisement|Remove ads. GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push GameStop filed to sell 600 million shares, possibly to fund its rejected eBay bid. The Gamestop logo is displayed in the background while the eBay logo is shown on a mobile phone screen. (Photo by Harun Ozalp/Anadolu via Getty Images) Shivani Kumaresan\u00b7Stocktwits Published Dec 10, 2026 | 8:40 PM EST Share \u00b7 Add us on GameStop plans to sell up to 600 million shares, raising its total outstanding shares to 1.105 billion. GameStop offered to buy eBay for $125 per share earlier this year, but eBay rejected the proposal. GameStop now owns a 9.9% stake in eBay and may use cash to fund the deal. Advertisement|Remove ads. GameStop Corp. (GME) stock slumped overnight after the video game retailer filed to sell up to 600 million additional shares. The move comes as the company weighs its proposed acquisition of eBay Inc. (EBAY), in which it has already built a 9.9% stake, with proceeds helping fund the deal. GameStop stock traded nearly 13% lower overnight Thursday. Read Next CRWV, NBIS, IREN In Focus: Broadcom Says It Won\u2019t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand Yuvraj Malik What\u2019s In The GameStop Share Offering On Thursday, GameStop filed to sell up to 600 million new shares to raise money. Advertisement|Remove ads. The company plans to sell the shares through an arrangement with Jefferies LLC, which will act as its sales agent. If GameStop sells all 600 million shares, its outstanding share count could reach approximately 1.105 billion. eBay Acquisition Remains A Potential Use Of Funds GameStop submitted a nonbinding proposal on May 3 to acquire eBay for $125 per share in cash and stock. eBay's board rejected the proposal on May 12. Advertisement|Remove ads. GameStop subsequently acquired about 39 million eBay shares through settled options transactions and bought another 4.3 million shares on the open market. As of Dec. 9, it held roughly 43.4 million shares, representing about 9.9% of eBay's outstanding stock. GameStop expects to fund the cash portion through existing cash and investments, along with third-party financing. Its cash, cash equivalents and marketable securities totaled approximately $5.2 billion as of Oct. 31. The company said proceeds from the new share offering could also contribute to the deal. GameStop\u2019s Q3 Performance The company's third-quarter sales fell 9.1% year-on-year to $746 million, mainly because of store closures and the sale of its French business. Collectibles sales jumped 47% to $376.6 million, making up more than half of total sales. Advertisement|Remove ads. Despite lower sales, operating income reached a record $163.7 million. GME Stock: Retail View On Stocktwits. Retail sentiment around the stock remained \u2018neutral\u2019. The stock recorded a 129% increase in message volume over the past week. A user said, \u201cOldest play in the RC playbook lol his best and only strategy. It\u2019s all he has ever done for $GME. It\u2019s really sad at this point.\u201d Advertisement|Remove ads. Another user said, \u201cYou can dilute 600 million and guess what? You still don\u2019t have the cash to buy EBay. This ceo, well he\u2019s not much of ceo imo. He has breached his fiduciary duty to the shareholders.\u201d A third user said, \u201cSucks that we all are going to fall, probably down below 18 per share, but once he takes over eBay, this should go to $60 per share. Anyone know how close to 50% we will be if he uses the extra $12 to $14B to buy EBay shares.\u201d Advertisement|Remove ads. GME stock has gained 25% year-to-date. Read Next: Apple And GTA 6 Maker Take-Two Are Among This Analyst\u2019s December Stocks "
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-gme-looks-even-224109809.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T22:41:09Z",
+     "key": [
+      "U.S. sales grew 3.7%, despite an estimated 24% reduction in store count, according to StoneX \u2014 one of the few Wall Street firms to resume coverage of GME.",
+      "Meanwhile, GameStop reported an operating profit of $163.7 million, up nearly 300% year-over-year, with an operating margin of 21.9%.",
+      "With collectibles now dominating sales, GameStop's overall gross margin jumped from 33.3% to 45.9% in just one year.",
+      "In September, the company raised its adjusted EBITDA forecast for FY2026 from over $600 million to over $650 million.",
+      "Having already generated $518.1 million in the first nine months, GameStop needs just another $132 million in Q4 to surpass that threshold.",
+      "To put this into perspective, even if adjusted EBITDA fell 25% sequentially during the holiday quarter, GameStop would still exceed $650 million."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 9h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 9h 22m S&P Futures 7,028.50 -24.50 -0.35% Dow Futures 49,076.00 -108.00 -0.22% Nasdaq Futures 25,822.25 -192.75 -0.74% Russell 2000 Futures 2,644.50 -10.60 -0.40% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,672.20 -73.60 -1.96% Bitcoin USD 46,720.89 -1,916.85 -3.94% Crude Oil Jan 27 79.84 -2.07 -2.53% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT GameStop Stock (GME) Looks Like an Even Better Buy After Q3 Collectibles Milestone TipRanks Thu, December 10, 2026 at 2:41 PM PST 5 min read GME31248-USD -2.23% BTC-USD -3.95% GME -12.87% BBY -2.20% BTC -6.63% GameStop (GME) has become a collectibles company, and it's now official. For the first time, collectibles accounted for more than half of the brick-and-mortar video game retailer's Q3 revenue. Despite a 9% drop in sales, operating profit nearly quadrupled. More interestingly, that improvement came from the retail business itself, not from interest earned on the billions GameStop raised during its meme stock years. The company has also abandoned its bet on Bitcoin (BTC-USD). Yet what excites me most about this turnaround is GameStop's ability to grow profits without expanding its store network. Its valuation, however, still resembles that of a traditional electronics retailer. In my view, Q3 offered even more reasons to believe GameStop deserves a higher multiple. I'm sticking with my Buy rating on GME. GameStop Has Found a Better Business What's remarkable about GameStop's shift toward collectibles is how quickly it has happened. In Q3 2025, collectibles accounted for just 31.2% of sales, while video games made up the largest share at 45.4%. In Q3 2026, those figures stand at 50.5% and 28.7%, respectively. It's true that Q3 revenue totaled $746 million, down 9% year-over-year. However, that figure deserves some context. U.S. sales grew 3.7%, despite an estimated 24% reduction in store count, according to StoneX \u2014 one of the few Wall Street firms to resume coverage of GME. GameStop's exit from Europe also skewed the year-over-year comparison, as the region contributed $93.8 million in revenue in the same quarter last year. Excluding Europe from last year's figures alone, total revenue would have grown approximately 2.6%. Meanwhile, GameStop reported an operating profit of $163.7 million, up nearly 300% year-over-year, with an operating margin of 21.9%. Perhaps more importantly, free cash flow rose nearly 50% to $159.6 million. With that in mind, the revenue decline is probably the least concerning figure in this earnings report. The irony is that the trading card craze is restoring value to the very stores that the shift to digital gaming threatened to make obsolete. With collectibles now dominating sales, GameStop's overall gross margin jumped from 33.3% to 45.9% in just one year. The Bar for Another Earnings Beat Looks Low One consequence of this shift in GameStop's product mix is that its earnings projections are quickly becoming outdated, which is great for the bull case. In September, the company raised its adjusted EBITDA forecast for FY2026 from over $600 million to over $650 million. Having already generated $518.1 million in the first nine months, GameStop needs just another $132 million in Q4 to surpass that threshold. To put this into perspective, even if adjusted EBITDA fell 25% sequentially during the holiday quarter, GameStop would still exceed $650 million. In Q4 last year, when collectibles accounted for a much smaller share of revenue, the company generated $166.4 million. This suggests that GameStop's FY2026 adjusted EBITDA guidance is now quite conservative. Not surprisingly, following Q3, StoneX raised its fourth-quarter EBITDA estimate by 16%. The firm now expects approximately $695 million for the full "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- *After-hours readings (mine, ~04:30Z):* LULU \u22127.2%, SNPS +6.5%, AVAV +17.1% (not in the watch's flags; possibly outside the scan), GME \u22125.0%, BRZE +0.2%, CASY \u22120.7%, PLAY +0.9%, CHWY \u22120.0%, CPB \u22120.3%, NVDA +0.1%, AVGO \u22120.4%, ADBE \u22120.6%, COGT \u22120.8%, ANNX +2.1%, CHTR \u22120.5%, FRHC +1.5%, AAON +4.4% (MOD's partner), NVT +0.3%, VRT \u22120.5%...."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "- `sec.filings_for` returned 0 recent filings for several companies before the scan's refresh (stale cache); after the refresh `desk.filing_text` found LULU, SNPS, AVAV, GME, BRZE, CASY results 8-Ks. SAIL, NVDA, COGT, ANNX, MOD still show no new filings as of ~04:30Z Dec 9. - WebSearch found no cause for Annexon (\"no company news\") or Jack Henry; O-I Glass put down by press to sector-wide weakness in materials and packaging. S..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.435339697126541,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": []
+   }
+  },
+  {
+   "t": "PL",
+   "company": "Planet Labs PBC",
+   "move": -0.16747572815533984,
+   "z": -3.1914944950823796,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5625124985002131,
+   "parts": {
+    "surprise": 0.232,
+    "unexplained": 0.988,
+    "news": 1.0,
+    "reach": 0.729,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.839
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "14 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 4.1% against 0.3% usually",
+    "cash covers about 2.8 quarters of losses"
+   ],
+   "attention": 0.2676674305551546,
+   "bars": 20,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:05:17Z",
+     "title": "Planet Reports Financial Results for Third Quarter of Fiscal Year 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+     "key": [
+      "Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months.",
+      "These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter.",
+      "Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein.",
+      "Navy: During the quarter, Planet was awarded a prime 7-figure contract.",
+      "Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program.",
+      "NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking."
+     ],
+     "text": "EX-99.1 2 pl-ex99_1.htm EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA \u2013 December 10, 2026 \u2013 Planet Labs PBC (NYSE: PL) (\u201cPlanet\u201d or the \u201cCompany\u201d), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. \u201cPlanet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet\u2019s history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,\u201d said Will Marshall, Planet\u2019s Co-Founder, Chief Executive Officer and Chairperson. \u201cWe also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. \u201d Ashley Johnson, Planet\u2019s President and Chief Financial Officer, added, \u201cOur robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.\u201d Ms. Johnson continued, \u201cThe exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind our core growth initiatives while continuing to drive sustainable, long-term cash flow generation.\u201d Third Quarter of Fiscal Year 2027 Financial and Key Metric Highlights: \u2022 Third quarter revenue increased 32% year-over-year to $107.1 million. \u2022 Percent of recurring annual contract value (ACV) was 98% as of the end of the third quarter. \u2022 Third quarter gross margin was 58%, compared to 57% in the third quarter of fiscal year 2026. Third quarter non-GAAP gross margin was 61%, compared to 60% in the third quarter of fiscal year 2026. \u2022 Third quarter net loss was ($16.8) million, compared to ($59.2) million in the third quarter of fiscal year 2026. \u2022 Third quarter adjusted EBITDA profit was $9.3 million, compared to $5.6 million in the third quarter of fiscal year 2026. \u2022 Third quarter GAAP net loss per share was ($0.05) and non-GAAP net income per share was $0.01. \u2022 Ended the quarter with approximately $715.4 million in Remaining Performance Obligations (RPOs), of which approximately 45% apply to the next twelve months and approximately 67% to the next 24 months. Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months. These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter. Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein. In addition, reconciliations to the most directly comparable U.S. GAAP financial measures are provided in the tables at the end of this release. Recent Business Highlights: Growing Customer and Partner Relationships \u2022 European Defense & Intelligence Customer: Last week, Planet signed a \u20ac450 million multi-year contract expansion for dedicated satellite capacity, data, and analytics to support wider European peace and security. \u2022 European Defense & Intelligence Customer: As previously announced, during the quarter Planet was awarded a contract expansion, building upon the original 7-figure, 1-year agreement signed in June. Under the original and expanded agreements, the customer will leverage monitoring and high-resolution tasking capabilities to enhance maritime and land use situational awareness and protect critical infrastructure from emerging threats. \u2022 U.S. Navy: During the quarter, Planet was awarded a prime 7-figure contract. Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program. NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking. It will evaluate the data\u2019s quality and usefulness for Earth science, including atmospheric composition, biodiversity, hydrology, geology and response to wildfires and floods. When the evaluation is done, NASA will publish a report that will help decide whether Tanager data is made available to the federally funded science community. In November, CSDA also renewed its contract for access to near-daily PlanetScope data and the RapidEye historical archive to support agriculture and vegetation dynamics, land-use and land- cover change, natural hazards, coastal monitoring and urban development. \u2022 European Space Agency: Planet's subsidiary Sinergise Solutions d.o.o. was selected by the European Space Agency to build the Slovenia Space Resilience Node. The 12-month pilot project will develop a prototype that automates the link between wide-area satellite change detection and high-resolution imaging tasking for Slovenia's Administration for Civil Protection and Disaster Relief within the Ministry of Defence. \u2022 Federal Police of Brazil: The Fed"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-planet-labs-pbc-032040243.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T03:20:40Z",
+     "key": [
+      "Mitch Lawler Thu, December 10, 2026 at 7:20 PM PST 5 min read PL -12.44% Planet Labs PBC (PL) just landed a \u20ac450 million multiyear contract expansion with a European defense and intelligence customer, alongside Q3 results showing a 32% revenue increase and a higher profitability outlook.",
+      "Planet Labs PBC's recent headlines sit against a choppy share price backdrop, with the stock down 13.38% over the past 30 days and 24.86% over 90 days, even after a 4.57% one day gain that hints at improving short term momentum.",
+      "Most Popular Narrative: 60% Undervalued Planet Labs PBC closed at $12.36, while the most followed narrative on Simply Wall St pegs fair value near $31, which is a wide gap between story and screen.",
+      "See why 69 investors see Planet Labs PBC as 60% undervalued.",
+      "That narrative uses a discount rate of 7.53% and points to a fair value of $31.00, which implies the market is pricing Planet Labs PBC at a steep reduction to the cash flows and terminal value John_Eric thinks its Earth memory archive could justify if it keeps converting satellites and data into long term contracts.",
+      "The key tension for readers is whether current losses and forecast unprofitability outweigh that archive, its 21.3% expected annual revenue growth, and a balance sheet with more cash than debt."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 9h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 9h 21m S&P Futures 7,028.75 -24.25 -0.34% Dow Futures 49,075.00 -109.00 -0.22% Nasdaq Futures 25,822.50 -192.50 -0.74% Russell 2000 Futures 2,644.60 -10.50 -0.40% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,672.50 -73.30 -1.96% Bitcoin USD 46,699.99 -1,937.75 -3.98% Crude Oil Jan 27 79.81 -2.10 -2.56% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT What Just Happened With Planet Labs PBC (PL)? Mitch Lawler Thu, December 10, 2026 at 7:20 PM PST 5 min read PL -12.44% Planet Labs PBC (PL) just landed a \u20ac450 million multiyear contract expansion with a European defense and intelligence customer, alongside Q3 results showing a 32% revenue increase and a higher profitability outlook. Planet Labs PBC's recent headlines sit against a choppy share price backdrop, with the stock down 13.38% over the past 30 days and 24.86% over 90 days, even after a 4.57% one day gain that hints at improving short term momentum. Over a longer window, the picture looks very different, with a multi year total shareholder return more than eight times that shorter term slide. Recent selling pressure appears more about shifting risk appetite and reactions to guidance tweaks than a clean verdict on the business winning a \u20ac450 million defense deal and posting stronger profitability signals. Scan how Planet Labs PBC compares with other geospatial and defense-linked plays by reviewing the hand picked 22 high quality undiscovered gems that are also turning contract momentum into investor attention. Planet Labs now pairs a record \u20ac450 million defense contract with a stock that has dropped sharply this year. Do you treat this pullback as an entry point, or wait for an even cheaper tag before running the numbers? Most Popular Narrative: 60% Undervalued Planet Labs PBC closed at $12.36, while the most followed narrative on Simply Wall St pegs fair value near $31, which is a wide gap between story and screen. According to John_Eric, an investor in the Simply Wall St Community who wrote the narrative, that gap rests on how you think about what this business really owns. Nobody, at any price, can launch a satellite into 2017. Imagine standing above the Earth with a slider marked 2017 on one end and today on the other. Pull it left. A forest grows back into cleared land. A mine disappears. A military base loses its buildings one at a time. A port empties out. A road unbuilds itself back into bare earth. Ships sail backward into yesterday. See why 69 investors see Planet Labs PBC as 60% undervalued. That narrative uses a discount rate of 7.53% and points to a fair value of $31.00, which implies the market is pricing Planet Labs PBC at a steep reduction to the cash flows and terminal value John_Eric thinks its Earth memory archive could justify if it keeps converting satellites and data into long term contracts. The key tension for readers is whether current losses and forecast unprofitability outweigh that archive, its 21.3% expected annual revenue growth, and a balance sheet with more cash than debt. Result: Fair Value of $31.00 (UNDERVALUED) Still, Planet Labs PBC faces clear swing factors, including contract concentration in defense customers and the risk that AI platforms treat its imagery as a low-margin commodity input. Find out about the key risks to this Planet Labs PBC narrative. Another View: Market Pricing Says Planet Labs PBC Is Expensive The story so far leans on a fair value close to $31, yet the market is currently valuing Planet Labs PBC on a rich P/S of 11.9x. Similar US Professional Services stocks trade around 1x, while the fair ratio points closer to 4x. That gap suggests real valuation risk if sentiment cools. Investors weighing that kind of premium against the business story may want to see what th"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-planet-labs-pbc-q3-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.1914944950823796,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BKSY",
+      0.72,
+      -0.02964
+     ],
+     [
+      "RKLB",
+      0.7,
+      -0.01163
+     ],
+     [
+      "LUNR",
+      0.69,
+      -0.00101
+     ],
+     [
+      "FLY",
+      0.63,
+      0.00343
+     ],
+     [
+      "ASTS",
+      0.61,
+      -0.00923
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RH",
+   "company": "RH",
+   "move": -0.12136391978191952,
+   "z": -3.2732010768682045,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4575525451682419,
+   "parts": {
+    "surprise": 0.061,
+    "unexplained": 0.987,
+    "news": 1.0,
+    "reach": 0.95,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "33 stocks moved closely with it over the year"
+   ],
+   "attention": 0.11161762877299303,
+   "bars": 24,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:21:17Z",
+     "title": "RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
+     "key": [
+      "The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market."
+     ],
+     "text": "EX-99.1 2 rh-ex99d1.htm EX-99.1 Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS \u200b CORTE MADERA, Calif.--(BUSINESS WIRE)--RH (NYSE: RH) has released its financial results for the third quarter ended October 31, 2026, in a shareholder letter from Chairman and Chief Executive Officer Gary Friedman, available on the Investor Relations section of its website at ir.rh.com. \u200b RH leadership will host a live conference call and audio webcast at 2:00 pm Pacific Time (5:00 pm Eastern Time) today. The live conference call may be accessed by dialing 833.461.5787 or 585.542.9983 for international callers (meeting ID: 999 257 734). The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market. Operating across the United States, Canada, the United Kingdom and Europe, the Company offers collections through its retail galleries, sourcebooks and online at RH.com, with integrated hospitality experiences in galleries throughout the United States and internationally. \u200b \u200b CONTACTS \u200b PRESS CONTACT truthgroup@RH.com \u200b INVESTOR RELATIONS CONTACT Allison Malkin, 203.682.8225, allison.malkin@icrinc.com 1 \u200b \u200b"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/real-estate/articles/rh-rh-q3-2026-earnings-002029568.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T00:20:29Z",
+     "key": [
+      "Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall.",
+      "RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029.",
+      "RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027.",
+      "Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown.",
+      "RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment.",
+      "RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 9h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 9h 21m S&P Futures 7,027.50 -25.50 -0.36% Dow Futures 49,071.00 -113.00 -0.23% Nasdaq Futures 25,812.50 -202.50 -0.78% Russell 2000 Futures 2,644.20 -10.90 -0.41% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,672.60 -73.20 -1.95% Bitcoin USD 46,727.31 -1,910.43 -3.93% Crude Oil Jan 27 79.80 -2.11 -2.58% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT RH (RH) (Q3 2026) Earnings Call Highlights: Navigating a Housing Downturn with Cost Cuts and ... GuruFocus News Thu, December 10, 2026 at 4:20 PM PST 7 min read RH -17.40% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 10, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall. RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029. RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027. RH (NYSE:RH) is monetizing its real estate assets, having already generated $63 million from Aspen investments, and is exploring secured borrowings to pay down debt while retaining upside. RH (NYSE:RH) is launching new capital-light real estate concepts (e.g., RH Naples, RH Miami) with expected returns on capital of 12-24 months, and is expanding its RH Estates and RH Outdoor Gallery formats. Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown. RH (NYSE:RH) experienced a significant drop in mortgage purchase applications and housing sales, with year-over-year demand declining from down 1.2% in August to down 14.7% in November. RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment. RH (NYSE:RH) faces a highly promotional furniture market, with 99-100% of furniture sold on sale, forcing the company to increase discounts and potentially impacting margins. RH (NYSE:RH) anticipates tariff and ocean rate headwinds in 2027, which may require price increases and could further pressure demand. Q & A Highlights Warning! GuruFocus has detected 7 Warning Signs with RH. Is RH fairly valued? Test your thesis with our free DCF calculator. Q: Given the holiday sale and the recent inclusion of the RH Estates collection, what early learnings are you seeing around elasticity and pricing, and how is the consumer responding?A: CEO Gary Friedman said the biggest headline is that consumers are drawing a hard line on interest ratesmortgage purchase applications fell sharply as rates moved from the mid-6% range to the mid-7% range, and housing sales followed. He noted that roughly 95% of furniture in the U.S. is sold on sale, so RH decided it was not the right time to hold back on promoting Estates. RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns. Friedman said RH will \"pray for peace and plan for war,\" fighting for market share and optimizing profitability. Q: With housing turnover expected to remain depressed through 2027, what specific levers can produce meaningful earnings growth, and to what degree are they constrained by balance sheet leverage?A: Friedman"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rh-rh-q3-earnings-taking-230001472.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T23:00:01Z",
+     "key": [
+      "EPS came in at -$0.16, compared to $1.71 in the year-ago quarter.",
+      "The reported revenue compares to the Zacks Consensus Estimate of $932.39 million, representing a surprise of -2.5%.",
+      "The company delivered an EPS surprise of -123.88%, with the consensus EPS estimate being $0.67.",
+      "Here is how RH performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Number of locations - RH - North America - Legacy Galleries: 25 compared to the 25 average estimate based on two analysts.",
+      "Number of locations - RH - North America - Modern Gallery: 1 versus 1 estimated by two analysts on average.",
+      "View all Key Company Metrics for RH here>>> Shares of RH have returned -33.9% over the past month versus the Zacks S&P 500 composite's -3.7% change."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 9h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 9h 21m S&P Futures 7,027.50 -25.50 -0.36% Dow Futures 49,071.00 -113.00 -0.23% Nasdaq Futures 25,812.50 -202.50 -0.78% Russell 2000 Futures 2,644.20 -10.90 -0.41% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,672.60 -73.20 -1.95% Bitcoin USD 46,727.31 -1,910.43 -3.93% Crude Oil Jan 27 79.80 -2.11 -2.58% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT RH (RH) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates Zacks Equity Research Thu, December 10, 2026 at 3:00 PM PST 2 min read RH -17.40% For the quarter ended October 2026, RH (RH) reported revenue of $909.12 million, up 2.9% over the same period last year. EPS came in at -$0.16, compared to $1.71 in the year-ago quarter. The reported revenue compares to the Zacks Consensus Estimate of $932.39 million, representing a surprise of -2.5%. The company delivered an EPS surprise of -123.88%, with the consensus EPS estimate being $0.67. While investors closely watch year-over-year changes in headline numbers -- revenue and earnings -- and how they compare to Wall Street expectations to determine their next course of action, some key metrics always provide a better insight into a company's underlying performance. As these metrics influence top- and bottom-line performance, comparing them to the year-ago numbers and what analysts estimated helps investors project a stock's price performance more accurately. Here is how RH performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Number of locations - RH - North America - Legacy Galleries: 25 compared to the 25 average estimate based on two analysts. Number of locations - RH - North America - Modern Gallery: 1 versus 1 estimated by two analysts on average. Number of locations - Waterworks Showrooms: 15 versus the two-analyst average estimate of 15. Number of locations - RH - Total Galleries: 79 versus the two-analyst average estimate of 80. Number of locations - Outlets: 45 versus the two-analyst average estimate of 44. Number of locations - RH - North America - Design Galleries: 40 versus 42 estimated by two analysts on average. Stores Count - End of period: 94 versus the two-analyst average estimate of 93. Total selling square footage - End of period: 1,782.00 Ksq ft versus 1,742.75 Ksq ft estimated by two analysts on average. View all Key Company Metrics for RH here>>> Shares of RH have returned -33.9% over the past month versus the Zacks S&P 500 composite's -3.7% change. The stock currently has a Zacks Rank #3 (Hold), indicating that it could perform in line with the broader market in the near term. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report RH (RH) : Free Stock Analysis Report This article originally published on Zacks Investment Research (zacks.com). Zacks Investment Research Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...da-1210-close.txt`) and **`bqk6uv32c`** (the second, clean `scan watch --record`, output `$S/watch2-1210-close.txt`, started about 04:37Z, ~25 min). I was in the middle of reading RH's 10-Q (total debt $2,380.3m vs market value $1.6bn) to place RH in the \"debt decides who is hit hardest\" and \"household extras\" themes. The last status line to the user said the watch was being re-run for a clean record while I read the first pass. The wor..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "- *RH (10-Q first-hand, https://www.sec.gov/Archives/edgar/data/1528849/000110465926136289/rh-20261031x10q.htm):* total debt $2,380.3m (Term loan B $1,900m, B-2 $480m), cash $103.9m, net debt $2,276.4m, against a market value of $1.6bn (n:RH). Press (call highlig..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "me",
+     "text": "Reading RH's own shareholder letter now (it corrects a press summary: the \"down 14.7% in November\" figure is existing home sales, not RH's demand); the clean after-hours watch is still running...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.2732010768682045,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.58,
+      -0.00671
+     ],
+     [
+      "WSM",
+      0.56,
+      -0.0172
+     ],
+     [
+      "BLDR",
+      0.54,
+      0.0032
+     ],
+     [
+      "SWK",
+      0.53,
+      0.0003
+     ],
+     [
+      "HD",
+      0.53,
+      0.0018
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": 0.03731,
+   "z": 1.115800779332372,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.27621976471508125,
+   "parts": {
+    "surprise": 0.372,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.024630179442005067,
+   "bars": 8,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "**To watch:** Nvidia's report and the Fed, both Wednesday; the price of BKV's share sale; any word from Samsung on Modexus. Everything is committed and pushed. Sources: - [Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision (finwire)](https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvi..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "The note is recorded. Checking the attention read-out on BKV, then committing...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Not yet understood (to look into or list as unexplained): why BKV fell 30% (far beyond a share-sale discount; SM Energy +8.7% suggests the market thinks BKV overpaid; BKV's release also said its cost reimbursement agreement was extended to Dec 21 and a power purchase agreement is still under discussion); why security sof..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.115800779332372,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AR",
+      0.63,
+      -0.0137
+     ],
+     [
+      "GPOR",
+      0.63,
+      0.0
+     ],
+     [
+      "CRK",
+      0.62,
+      -0.02739
+     ],
+     [
+      "EXE",
+      0.58,
+      -0.01961
+     ],
+     [
+      "EQT",
+      0.57,
+      0.0002
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PFG",
+   "company": "PRINCIPAL FINANCIAL GROUP INC",
+   "move": -0.01641,
+   "z": -1.1214835006865178,
+   "wave": 0.3997919261455536,
+   "mover": false,
+   "score": 0.24416614041454524,
+   "parts": {
+    "surprise": 0.374,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.507,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "77 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.4)"
+   ],
+   "attention": 0.018856524131299544,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.3997919261455536,
+    "own": -1.1214835006865178,
+    "how": "against its wave",
+    "from": [
+     [
+      "BEN",
+      0.2
+     ],
+     [
+      "JEF",
+      0.12
+     ],
+     [
+      "PL",
+      0.1
+     ],
+     [
+      "RH",
+      -0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "MET",
+      0.68,
+      -0.00284
+     ],
+     [
+      "PRU",
+      0.6,
+      0.01476
+     ],
+     [
+      "PRI",
+      0.59,
+      0.0
+     ],
+     [
+      "CNO",
+      0.59,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.58,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CAT",
+   "company": "CATERPILLAR INC",
+   "move": 0.00057,
+   "z": 0.1122744482367359,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20935620401972801,
+   "parts": {
+    "surprise": 0.037,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "123 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ],
+   "attention": 0.014108481741542445,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...ch dead filing back to a ticker via the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.1122744482367359,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "CMI",
+      0.71,
+      -0.00383
+     ],
+     [
+      "TER",
+      0.66,
+      -0.01154
+     ],
+     [
+      "BHE",
+      0.64,
+      0.0
+     ],
+     [
+      "ETN",
+      0.64,
+      0.01214
+     ],
+     [
+      "TT",
+      0.63,
+      0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "DECK",
+   "score": 0.20861412212879585,
+   "attention": 0.014021503881547092,
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "O",
+   "score": 0.20033916060200457,
+   "attention": 0.013087193151532821,
+   "reasons": [
+    "132 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "RGA",
+   "score": 0.19853219300749242,
+   "attention": 0.012891601678959044,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "JEF",
+   "score": 0.1978159567653972,
+   "attention": 0.01281488558240088,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B2) at 2026-12-10T21:25Z",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CRWV",
+   "score": 0.19460179809388653,
+   "attention": 0.012476199330928164,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "MATW",
+   "score": 0.1893663077146754,
+   "attention": 0.011943577536701265,
+   "reasons": [
+    "in the last note's theme \"Debt decides who is hit hardest: Methode's lenders tightened two days before its report, CrossAmerica cuts its payout, Coty is marked down for its debt, and Matthews is the mirror\""
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.18341042335650126,
+   "attention": 0.011365259833224726,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "COST",
+   "score": 0.1799959430238195,
+   "attention": 0.011046430198957114,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "MOD",
+   "score": 0.17662591808299485,
+   "attention": 0.010740522906779048,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "AI",
+   "score": 0.1679328549479791,
+   "attention": 0.009989969932395806,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "TGT",
+   "score": 0.1566169920896321,
+   "attention": 0.009090980114305897,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "LULU",
+   "score": 0.15354634471677847,
+   "attention": 0.00886130458049381,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "BHC",
+   "score": 0.14783069382809444,
+   "attention": 0.008449130811663758,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "URI",
+   "score": 0.14771690906411153,
+   "attention": 0.008441123089123263,
+   "reasons": [
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.14604963282473793,
+   "attention": 0.008324653376351573,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "OXM",
+   "score": 0.14499761513358309,
+   "attention": 0.008251991659076027,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "COTY",
+   "score": 0.14203013137923853,
+   "attention": 0.0080504303783162,
+   "reasons": [
+    "in the last note's theme \"Debt decides who is hit hardest: Methode's lenders tightened two days before its report, CrossAmerica cuts its payout, Coty is marked down for its debt, and Matthews is the mirror\""
+   ]
+  },
+  {
+   "t": "VNDA",
+   "score": 0.1363363018499616,
+   "attention": 0.0076773694867015045,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "BEN",
+   "score": 0.13546268133084288,
+   "attention": 0.007621679884942499,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "NUS",
+   "score": 0.13370992074210383,
+   "attention": 0.007511164130659876,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  }
+ ]
+}

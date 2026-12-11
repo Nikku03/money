@@ -1,0 +1,702 @@
+{
+ "check": "2026-12-11T0436Z",
+ "asof": "2026-12-10",
+ "built_at": "2026-12-11T04:42:50Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 33,
+ "focus": [
+  {
+   "t": "PL",
+   "company": "Planet Labs PBC",
+   "move": -0.16747572815533984,
+   "z": -3.1914944950823796,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.560654641153534,
+   "parts": {
+    "surprise": 0.232,
+    "unexplained": 0.988,
+    "news": 1.0,
+    "reach": 0.711,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.839
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "13 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 4.1% against 0.3% usually",
+    "cash covers about 2.8 quarters of losses"
+   ],
+   "attention": 0.38742766145995616,
+   "bars": 20,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:05:17Z",
+     "title": "Planet Reports Financial Results for Third Quarter of Fiscal Year 2027",
+     "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+     "key": [
+      "Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months.",
+      "These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter.",
+      "Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein.",
+      "Navy: During the quarter, Planet was awarded a prime 7-figure contract.",
+      "Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program.",
+      "NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking."
+     ],
+     "text": "EX-99.1 2 pl-ex99_1.htm EX-99.1 Exhibit 99.1 Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 Delivered Third Quarter Revenue of $107 Million, up 32% YoY Successfully Launched Suncatcher, Tanager, Pelican, and SuperDove Satellites End of Period Cash, Cash Equivalents, and Short-Term Investments Increased 16% YoY to $785 Million San Francisco, CA \u2013 December 10, 2026 \u2013 Planet Labs PBC (NYSE: PL) (\u201cPlanet\u201d or the \u201cCompany\u201d), a leading provider of daily data and insights about change on Earth, today announced financial results for the period ended October 31, 2026. \u201cPlanet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet\u2019s history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,\u201d said Will Marshall, Planet\u2019s Co-Founder, Chief Executive Officer and Chairperson. \u201cWe also launched 20 satellites of 4 different kinds across 2 launches, announced 2 launch partnerships, and opened our Planet AI app up to the world. \u201d Ashley Johnson, Planet\u2019s President and Chief Financial Officer, added, \u201cOur robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth.\u201d Ms. Johnson continued, \u201cThe exceptional execution of our teams combined with our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind our core growth initiatives while continuing to drive sustainable, long-term cash flow generation.\u201d Third Quarter of Fiscal Year 2027 Financial and Key Metric Highlights: \u2022 Third quarter revenue increased 32% year-over-year to $107.1 million. \u2022 Percent of recurring annual contract value (ACV) was 98% as of the end of the third quarter. \u2022 Third quarter gross margin was 58%, compared to 57% in the third quarter of fiscal year 2026. Third quarter non-GAAP gross margin was 61%, compared to 60% in the third quarter of fiscal year 2026. \u2022 Third quarter net loss was ($16.8) million, compared to ($59.2) million in the third quarter of fiscal year 2026. \u2022 Third quarter adjusted EBITDA profit was $9.3 million, compared to $5.6 million in the third quarter of fiscal year 2026. \u2022 Third quarter GAAP net loss per share was ($0.05) and non-GAAP net income per share was $0.01. \u2022 Ended the quarter with approximately $715.4 million in Remaining Performance Obligations (RPOs), of which approximately 45% apply to the next twelve months and approximately 67% to the next 24 months. Third quarter backlog was approximately $778.1 million, of which approximately 49% apply to the next twelve months and approximately 70% to the next 24 months. These metrics do not include the \u20ac450.8 million multi-year contract expansion Planet announced today, which closed after the end of the third quarter. \u2022 Year-to-date net cash provided by operating activities was $27.1 million and year-to-date adjusted free cash flow was ($34.7) million. \u2022 Cash, cash equivalents and short-term investments were $784.6 million at the end of the third quarter. Please see \u201cPlanet\u2019s Use of Non-GAAP Financial Measures\u201d below for a discussion on how Planet calculates the non-GAAP financial measures presented herein. In addition, reconciliations to the most directly comparable U.S. GAAP financial measures are provided in the tables at the end of this release. Recent Business Highlights: Growing Customer and Partner Relationships \u2022 European Defense & Intelligence Customer: Last week, Planet signed a \u20ac450 million multi-year contract expansion for dedicated satellite capacity, data, and analytics to support wider European peace and security. \u2022 European Defense & Intelligence Customer: As previously announced, during the quarter Planet was awarded a contract expansion, building upon the original 7-figure, 1-year agreement signed in June. Under the original and expanded agreements, the customer will leverage monitoring and high-resolution tasking capabilities to enhance maritime and land use situational awareness and protect critical infrastructure from emerging threats. \u2022 U.S. Navy: During the quarter, Planet was awarded a prime 7-figure contract. Under the contract, the Navy will access and download Planet satellite data over open-ocean areas of interest in the Pacific, extending its Maritime Domain Awareness capabilities. \u2022 NASA: As previously announced, in October Planet\u2019s subsidiary Planet Labs Federal was awarded an evaluation task order under NASA\u2019s Commercial Satellite Data Acquisition (CSDA) program. NASA will acquire more than 250,000 square kilometers of Tanager hyperspectral data, from both the archive and new tasking. It will evaluate the data\u2019s quality and usefulness for Earth science, including atmospheric composition, biodiversity, hydrology, geology and response to wildfires and floods. When the evaluation is done, NASA will publish a report that will help decide whether Tanager data is made available to the federally funded science community. In November, CSDA also renewed its contract for access to near-daily PlanetScope data and the RapidEye historical archive to support agriculture and vegetation dynamics, land-use and land- cover change, natural hazards, coastal monitoring and urban development. \u2022 European Space Agency: Planet's subsidiary Sinergise Solutions d.o.o. was selected by the European Space Agency to build the Slovenia Space Resilience Node. The 12-month pilot project will develop a prototype that automates the link between wide-area satellite change detection and high-resolution imaging tasking for Slovenia's Administration for Civil Protection and Disaster Relief within the Ministry of Defence. \u2022 Federal Police of Brazil: The Fed"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/just-happened-planet-labs-pbc-032040243.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T03:20:40Z",
+     "key": [
+      "Mitch Lawler Thu, December 10, 2026 at 7:20 PM PST 5 min read PL -12.10% Planet Labs PBC (PL) just landed a \u20ac450 million multiyear contract expansion with a European defense and intelligence customer, alongside Q3 results showing a 32% revenue increase and a higher profitability outlook.",
+      "Planet Labs PBC's recent headlines sit against a choppy share price backdrop, with the stock down 13.38% over the past 30 days and 24.86% over 90 days, even after a 4.57% one day gain that hints at improving short term momentum.",
+      "Most Popular Narrative: 60% Undervalued Planet Labs PBC closed at $12.36, while the most followed narrative on Simply Wall St pegs fair value near $31, which is a wide gap between story and screen.",
+      "See why 69 investors see Planet Labs PBC as 60% undervalued.",
+      "That narrative uses a discount rate of 7.53% and points to a fair value of $31.00, which implies the market is pricing Planet Labs PBC at a steep reduction to the cash flows and terminal value John_Eric thinks its Earth memory archive could justify if it keeps converting satellites and data into long term contracts.",
+      "The key tension for readers is whether current losses and forecast unprofitability outweigh that archive, its 21.3% expected annual revenue growth, and a balance sheet with more cash than debt."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,034.50 -18.50 -0.26% Dow Futures 49,100.00 -84.00 -0.17% Nasdaq Futures 25,868.00 -147.00 -0.57% Russell 2000 Futures 2,645.50 -9.60 -0.36% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,667.00 -78.80 -2.10% Bitcoin USD 46,917.46 -1,870.78 -3.83% Crude Oil Jan 27 79.88 -2.03 -2.48% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT What Just Happened With Planet Labs PBC (PL)? Mitch Lawler Thu, December 10, 2026 at 7:20 PM PST 5 min read PL -12.10% Planet Labs PBC (PL) just landed a \u20ac450 million multiyear contract expansion with a European defense and intelligence customer, alongside Q3 results showing a 32% revenue increase and a higher profitability outlook. Planet Labs PBC's recent headlines sit against a choppy share price backdrop, with the stock down 13.38% over the past 30 days and 24.86% over 90 days, even after a 4.57% one day gain that hints at improving short term momentum. Over a longer window, the picture looks very different, with a multi year total shareholder return more than eight times that shorter term slide. Recent selling pressure appears more about shifting risk appetite and reactions to guidance tweaks than a clean verdict on the business winning a \u20ac450 million defense deal and posting stronger profitability signals. Scan how Planet Labs PBC compares with other geospatial and defense-linked plays by reviewing the hand picked 22 high quality undiscovered gems that are also turning contract momentum into investor attention. Planet Labs now pairs a record \u20ac450 million defense contract with a stock that has dropped sharply this year. Do you treat this pullback as an entry point, or wait for an even cheaper tag before running the numbers? Most Popular Narrative: 60% Undervalued Planet Labs PBC closed at $12.36, while the most followed narrative on Simply Wall St pegs fair value near $31, which is a wide gap between story and screen. According to John_Eric, an investor in the Simply Wall St Community who wrote the narrative, that gap rests on how you think about what this business really owns. Nobody, at any price, can launch a satellite into 2017. Imagine standing above the Earth with a slider marked 2017 on one end and today on the other. Pull it left. A forest grows back into cleared land. A mine disappears. A military base loses its buildings one at a time. A port empties out. A road unbuilds itself back into bare earth. Ships sail backward into yesterday. See why 69 investors see Planet Labs PBC as 60% undervalued. That narrative uses a discount rate of 7.53% and points to a fair value of $31.00, which implies the market is pricing Planet Labs PBC at a steep reduction to the cash flows and terminal value John_Eric thinks its Earth memory archive could justify if it keeps converting satellites and data into long term contracts. The key tension for readers is whether current losses and forecast unprofitability outweigh that archive, its 21.3% expected annual revenue growth, and a balance sheet with more cash than debt. Result: Fair Value of $31.00 (UNDERVALUED) Still, Planet Labs PBC faces clear swing factors, including contract concentration in defense customers and the risk that AI platforms treat its imagery as a low-margin commodity input. Find out about the key risks to this Planet Labs PBC narrative. Another View: Market Pricing Says Planet Labs PBC Is Expensive The story so far leans on a fair value close to $31, yet the market is currently valuing Planet Labs PBC on a rich P/S of 11.9x. Similar US Professional Services stocks trade around 1x, while the fair ratio points closer to 4x. That gap suggests real valuation risk if sentiment cools. Investors weighing that kind of premium against the business story may want to see what the numbers say abou"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-planet-labs-pbc-q3-earnings-call-highlights-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.1914944950823796,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BKSY",
+      0.72,
+      -0.02964
+     ],
+     [
+      "RKLB",
+      0.7,
+      -0.01163
+     ],
+     [
+      "LUNR",
+      0.69,
+      -0.0010131712259371373
+     ],
+     [
+      "FLY",
+      0.63,
+      0.00343
+     ],
+     [
+      "ASTS",
+      0.61,
+      -0.00923
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RH",
+   "company": "RH",
+   "move": -0.12136391978191952,
+   "z": -3.2732010768682045,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4567486570889835,
+   "parts": {
+    "surprise": 0.061,
+    "unexplained": 0.987,
+    "news": 1.0,
+    "reach": 0.942,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it",
+    "32 stocks moved closely with it over the year"
+   ],
+   "attention": 0.1629830081224299,
+   "bars": 24,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-10T21:21:17Z",
+     "title": "RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
+     "key": [
+      "The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market."
+     ],
+     "text": "EX-99.1 2 rh-ex99d1.htm EX-99.1 Exhibit 99.1 \u200b \u200b \u200b \u200b \u200b RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS \u200b CORTE MADERA, Calif.--(BUSINESS WIRE)--RH (NYSE: RH) has released its financial results for the third quarter ended October 31, 2026, in a shareholder letter from Chairman and Chief Executive Officer Gary Friedman, available on the Investor Relations section of its website at ir.rh.com. \u200b RH leadership will host a live conference call and audio webcast at 2:00 pm Pacific Time (5:00 pm Eastern Time) today. The live conference call may be accessed by dialing 833.461.5787 or 585.542.9983 for international callers (meeting ID: 999 257 734). The call and replay can also be accessed via audio webcast at ir.rh.com. \u200b ABOUT RH \u200b RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market. Operating across the United States, Canada, the United Kingdom and Europe, the Company offers collections through its retail galleries, sourcebooks and online at RH.com, with integrated hospitality experiences in galleries throughout the United States and internationally. \u200b \u200b CONTACTS \u200b PRESS CONTACT truthgroup@RH.com \u200b INVESTOR RELATIONS CONTACT Allison Malkin, 203.682.8225, allison.malkin@icrinc.com 1 \u200b \u200b"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/real-estate/articles/rh-rh-q3-2026-earnings-002029568.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T00:20:29Z",
+     "key": [
+      "Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall.",
+      "RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029.",
+      "RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027.",
+      "Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown.",
+      "RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment.",
+      "RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,036.25 -16.75 -0.24% Dow Futures 49,104.00 -80.00 -0.16% Nasdaq Futures 25,875.75 -139.25 -0.54% Russell 2000 Futures 2,646.00 -9.10 -0.34% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,667.50 -78.30 -2.09% Bitcoin USD 46,919.33 -1,868.91 -3.83% Crude Oil Jan 27 79.87 -2.04 -2.49% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT RH (RH) (Q3 2026) Earnings Call Highlights: Navigating a Housing Downturn with Cost Cuts and ... GuruFocus News Thu, December 10, 2026 at 4:20 PM PST 7 min read RH -17.40% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 10, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points RH (NYSE:RH) achieved adjusted EBITDA margin of 12.7%, reaching the low end of its guidance despite a revenue shortfall. RH (NYSE:RH) is significantly reducing capital expenditures from approximately $260 million in 2026 to $100-$120 million in 2027, with further reductions planned for 2028 and 2029. RH (NYSE:RH) has identified $40-$60 million in cost savings opportunities, with potential for more, and expects gallery opening costs to decrease from $45 million in 2026 to $18 million in 2027. RH (NYSE:RH) is monetizing its real estate assets, having already generated $63 million from Aspen investments, and is exploring secured borrowings to pay down debt while retaining upside. RH (NYSE:RH) is launching new capital-light real estate concepts (e.g., RH Naples, RH Miami) with expected returns on capital of 12-24 months, and is expanding its RH Estates and RH Outdoor Gallery formats. Negative Points RH (NYSE:RH) reported third quarter net revenues of $909 million, up 2.9% year-over-year but below the 5.5% midpoint of guidance due to a sharp demand slowdown. RH (NYSE:RH) experienced a significant drop in mortgage purchase applications and housing sales, with year-over-year demand declining from down 1.2% in August to down 14.7% in November. RH (NYSE:RH) lowered its fiscal 2026 revenue growth outlook to 2.7-3.2% and adjusted EBITDA margin to 12.7-13.2%, citing a challenging housing market and promotional environment. RH (NYSE:RH) faces a highly promotional furniture market, with 99-100% of furniture sold on sale, forcing the company to increase discounts and potentially impacting margins. RH (NYSE:RH) anticipates tariff and ocean rate headwinds in 2027, which may require price increases and could further pressure demand. Q & A Highlights Warning! GuruFocus has detected 7 Warning Signs with RH. Is RH fairly valued? Test your thesis with our free DCF calculator. Q: Given the holiday sale and the recent inclusion of the RH Estates collection, what early learnings are you seeing around elasticity and pricing, and how is the consumer responding?A: CEO Gary Friedman said the biggest headline is that consumers are drawing a hard line on interest ratesmortgage purchase applications fell sharply as rates moved from the mid-6% range to the mid-7% range, and housing sales followed. He noted that roughly 95% of furniture in the U.S. is sold on sale, so RH decided it was not the right time to hold back on promoting Estates. RH is now offering members an incremental 10% off on 74% of its assortment, with the remaining 26% carrying deeper markdowns. Friedman said RH will \"pray for peace and plan for war,\" fighting for market share and optimizing profitability. Q: With housing turnover expected to remain depressed through 2027, what specific levers can produce meaningful earnings growth, and to what degree are they constrained by balance sheet leverage?A: Friedman said the last 810"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rh-rh-q3-earnings-taking-230001472.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-10T23:00:01Z",
+     "key": [
+      "EPS came in at -$0.16, compared to $1.71 in the year-ago quarter.",
+      "The reported revenue compares to the Zacks Consensus Estimate of $932.39 million, representing a surprise of -2.5%.",
+      "The company delivered an EPS surprise of -123.88%, with the consensus EPS estimate being $0.67.",
+      "Here is how RH performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Number of locations - RH - North America - Legacy Galleries: 25 compared to the 25 average estimate based on two analysts.",
+      "Number of locations - RH - North America - Modern Gallery: 1 versus 1 estimated by two analysts on average.",
+      "View all Key Company Metrics for RH here>>> Shares of RH have returned -33.9% over the past month versus the Zacks S&P 500 composite's -3.7% change."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,036.25 -16.75 -0.24% Dow Futures 49,104.00 -80.00 -0.16% Nasdaq Futures 25,875.75 -139.25 -0.54% Russell 2000 Futures 2,646.00 -9.10 -0.34% 10-Yr Bond 4.9290 -0.0080 -0.16% VIX 26.23 +5.50 +26.53% Gold 3,667.50 -78.30 -2.09% Bitcoin USD 46,919.33 -1,868.91 -3.83% Crude Oil Jan 27 79.87 -2.04 -2.49% US Private Equity 10,555.52 -82.29 -0.77% ADVERTISEMENT RH (RH) Q3 Earnings: Taking a Look at Key Metrics Versus Estimates Zacks Equity Research Thu, December 10, 2026 at 3:00 PM PST 2 min read RH -17.40% For the quarter ended October 2026, RH (RH) reported revenue of $909.12 million, up 2.9% over the same period last year. EPS came in at -$0.16, compared to $1.71 in the year-ago quarter. The reported revenue compares to the Zacks Consensus Estimate of $932.39 million, representing a surprise of -2.5%. The company delivered an EPS surprise of -123.88%, with the consensus EPS estimate being $0.67. While investors closely watch year-over-year changes in headline numbers -- revenue and earnings -- and how they compare to Wall Street expectations to determine their next course of action, some key metrics always provide a better insight into a company's underlying performance. As these metrics influence top- and bottom-line performance, comparing them to the year-ago numbers and what analysts estimated helps investors project a stock's price performance more accurately. Here is how RH performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Number of locations - RH - North America - Legacy Galleries: 25 compared to the 25 average estimate based on two analysts. Number of locations - RH - North America - Modern Gallery: 1 versus 1 estimated by two analysts on average. Number of locations - Waterworks Showrooms: 15 versus the two-analyst average estimate of 15. Number of locations - RH - Total Galleries: 79 versus the two-analyst average estimate of 80. Number of locations - Outlets: 45 versus the two-analyst average estimate of 44. Number of locations - RH - North America - Design Galleries: 40 versus 42 estimated by two analysts on average. Stores Count - End of period: 94 versus the two-analyst average estimate of 93. Total selling square footage - End of period: 1,782.00 Ksq ft versus 1,742.75 Ksq ft estimated by two analysts on average. View all Key Company Metrics for RH here>>> Shares of RH have returned -33.9% over the past month versus the Zacks S&P 500 composite's -3.7% change. The stock currently has a Zacks Rank #3 (Hold), indicating that it could perform in line with the broader market in the near term. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report RH (RH) : Free Stock Analysis Report This article originally published on Zacks Investment Research (zacks.com). Zacks Investment Research Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "me",
+     "text": "Still waiting on the scan (it is re-reading every stock's prices). The evening's results are read: Costco, Planet Labs, RH...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.2732010768682045,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FND",
+      0.58,
+      -0.00671
+     ],
+     [
+      "WSM",
+      0.56,
+      -0.0172
+     ],
+     [
+      "BLDR",
+      0.54,
+      0.0032
+     ],
+     [
+      "SWK",
+      0.53,
+      0.0003
+     ],
+     [
+      "HD",
+      0.53,
+      0.001796337855361374
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BKV",
+   "company": "BKV Corp",
+   "move": 0.03731,
+   "z": 1.115800779332372,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.27621976471508125,
+   "parts": {
+    "surprise": 0.372,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.832,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.03620649469762697,
+   "bars": 8,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "**To watch:** Nvidia's report and the Fed, both Wednesday; the price of BKV's share sale; any word from Samsung on Modexus. Everything is committed and pushed. Sources: - [Nasdaq falls 1.5% as Tesla and Nvidia extend losses ahead of Fed decision (finwire)](https://finwire.io/news/stock-markets-news/nasdaq-falls-15-as-tesla-and-nvi..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "me",
+     "text": "The note is recorded. Checking the attention read-out on BKV, then committing...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Not yet understood (to look into or list as unexplained): why BKV fell 30% (far beyond a share-sale discount; SM Energy +8.7% suggests the market thinks BKV overpaid; BKV's release also said its cost reimbursement agreement was extended to Dec 21 and a power purchase agreement is still under discussion); why security sof..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.115800779332372,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AR",
+      0.63,
+      -0.0137
+     ],
+     [
+      "GPOR",
+      0.63,
+      0.0
+     ],
+     [
+      "CRK",
+      0.62,
+      -0.02739
+     ],
+     [
+      "EXE",
+      0.58,
+      -0.01961
+     ],
+     [
+      "EQT",
+      0.57,
+      0.0002
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PFG",
+   "company": "PRINCIPAL FINANCIAL GROUP INC",
+   "move": -0.01641,
+   "z": -1.1214835006865178,
+   "wave": 0.41462671756744385,
+   "mover": false,
+   "score": 0.24466063246853081,
+   "parts": {
+    "surprise": 0.374,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.512,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "76 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.4)"
+   ],
+   "attention": 0.027833650700999236,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.41462671756744385,
+    "own": -1.1214835006865178,
+    "how": "against its wave",
+    "from": [
+     [
+      "BEN",
+      0.2
+     ],
+     [
+      "JEF",
+      0.12
+     ],
+     [
+      "PL",
+      0.1
+     ],
+     [
+      "RH",
+      -0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "MET",
+      0.68,
+      -0.00284
+     ],
+     [
+      "PRU",
+      0.6,
+      0.01476
+     ],
+     [
+      "PRI",
+      0.59,
+      0.0
+     ],
+     [
+      "CNO",
+      0.59,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.58,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CAT",
+   "company": "CATERPILLAR INC",
+   "move": 0.00057,
+   "z": 0.1122744482367359,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20935620401972801,
+   "parts": {
+    "surprise": 0.037,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "114 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ],
+   "attention": 0.02073954315150288,
+   "bars": 6,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...ch dead filing back to a ticker via the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.1122744482367359,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "CMI",
+      0.71,
+      -0.00383
+     ],
+     [
+      "TER",
+      0.66,
+      -0.01154
+     ],
+     [
+      "BHE",
+      0.64,
+      0.0
+     ],
+     [
+      "TT",
+      0.63,
+      0.0
+     ],
+     [
+      "WCC",
+      0.62,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DECK",
+   "company": "DECKERS OUTDOOR CORP",
+   "move": 0.00198,
+   "z": 0.11952978332358988,
+   "wave": -0.019106125459074974,
+   "mover": false,
+   "score": 0.2079146477161096,
+   "parts": {
+    "surprise": 0.04,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.98,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "37 stocks moved closely with it over the year",
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ],
+   "attention": 0.02049189016059929,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...\u22124.5%, ORCL \u22121.0%, CRWV \u22123.3%, IREN \u22121.1%, APLD \u22125.9%, CORZ \u22123.0%, MU \u22120.1%, PLAB +2.2%, MBX +3.1%, NUS +0.2%, MOD +0.5%, MGEE \u22120.2%, CHRN +1.3%, CD \u22125.2%, COST \u22121.0%, LULU \u22125.7%, DECK \u22125.4%, KSS \u22124.0%, TGT \u22123.9%, **OXM +1.8% (reversed from \u221219%)**, **MEI \u221254.8%**, DAKT \u221216.3%, FEIM +31.1%, VNDA +34.8% (17.8% under $7.00), BHC \u22122.1%, UROY \u22127.4%, NSC \u22121.3%, CERS \u22123.3%, HP \u22122.2%, MSCI \u22121.3%, VIR \u22121.1%, COTY \u221212.2%, MATW +19.8%, FWDI \u22125.8%..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...LNC \u22127.6, BX \u22125.5, KKR \u22125.3, APO \u22125.8, JPM \u22123.0, GS \u22123.1; MEI \u221257.4, COTY \u221216.8, CAPL \u221216.4, MATW +22.6, VNDA +31.6, BHC \u22127.7, NUS +1.2, MOD +0.8, OXM +5.7, HOFT \u221214.5, LULU \u22125.5, DECK \u22124.8, TGT \u22123.9, KSS \u22123.7, COST \u22121.4, PL +4.6, MBX +3.2, UEC \u221215.8, UROY \u221210.4, CHRN +2.1, ALMS \u221221.1, KNSA \u22128.8, DAKT \u221212.8, FEIM +29.5, CD \u221214.2, MSTR \u22128.2, COIN \u22126.3, TOST \u22127.6, CHYM \u22129.0, GPN \u22126.4, WGS \u221216.5, GRAL \u22129.0, GLUE +15.0. After hours (>1.2%):..."
+    }
+   ],
+   "pond": {
+    "wave": -0.019106125459074974,
+    "own": 0.11952978332358988,
+    "how": "with the water",
+    "from": [
+     [
+      "RH",
+      -0.2
+     ],
+     [
+      "PL",
+      0.09
+     ],
+     [
+      "BEN",
+      0.07
+     ],
+     [
+      "JEF",
+      0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "COLM",
+      0.56,
+      -0.0
+     ],
+     [
+      "UAA",
+      0.55,
+      2e-05
+     ],
+     [
+      "WWW",
+      0.55,
+      -0.0
+     ],
+     [
+      "GIII",
+      0.54,
+      0.0
+     ],
+     [
+      "CPRI",
+      0.54,
+      -0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "O",
+   "score": 0.20033916060200457,
+   "attention": 0.01923824349568843,
+   "reasons": [
+    "129 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "RGA",
+   "score": 0.19853219300749242,
+   "attention": 0.018950722991369,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "JEF",
+   "score": 0.1978159567653972,
+   "attention": 0.018837949921656043,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B2) at 2026-12-10T21:25Z",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MATW",
+   "score": 0.1893663077146754,
+   "attention": 0.01755712246317551,
+   "reasons": [
+    "in the last note's theme \"Debt decides who is hit hardest: Methode's lenders tightened two days before its report, CrossAmerica cuts its payout, Coty is marked down for its debt, and Matthews is the mirror\""
+   ]
+  },
+  {
+   "t": "CRWV",
+   "score": 0.18753678737765903,
+   "attention": 0.017291476688459005,
+   "reasons": [
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.1774015578408727,
+   "attention": 0.015891008672682252,
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "COST",
+   "score": 0.17640017619269327,
+   "attention": 0.01575895239659095,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "MOD",
+   "score": 0.17139763623055015,
+   "attention": 0.015115501050505135,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "AI",
+   "score": 0.16018607994848139,
+   "attention": 0.013767230146793537,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "TGT",
+   "score": 0.1566169920896321,
+   "attention": 0.013363789089717379,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "BHC",
+   "score": 0.14783069382809444,
+   "attention": 0.012420267203183514,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "URI",
+   "score": 0.14771690906411153,
+   "attention": 0.012408495808485185,
+   "reasons": [
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.14604963282473793,
+   "attention": 0.012237284711634199,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "in the last note's theme 'Money that was promised and did not arrive: the third case in four days turns a worry about AI builders into a market-wide fall'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "OXM",
+   "score": 0.14499761513358309,
+   "attention": 0.012130471601017113,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "LULU",
+   "score": 0.14262787859238188,
+   "attention": 0.01189327122107594,
+   "reasons": [
+    "in the last note's theme \"The household's extras, part five: Hooker names 'sluggish' demand and falls, while Oxford's fall of this morning reversed with no reason given\""
+   ]
+  },
+  {
+   "t": "COTY",
+   "score": 0.14203013137923853,
+   "attention": 0.011834175446932597,
+   "reasons": [
+    "in the last note's theme \"Debt decides who is hit hardest: Methode's lenders tightened two days before its report, CrossAmerica cuts its payout, Coty is marked down for its debt, and Matthews is the mirror\""
+   ]
+  },
+  {
+   "t": "VNDA",
+   "score": 0.1363363018499616,
+   "attention": 0.011285773953311984,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "BEN",
+   "score": 0.13546268133084288,
+   "attention": 0.011203909942716842,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "NUS",
+   "score": 0.13370992074210383,
+   "attention": 0.011041451196492124,
+   "reasons": [
+    "in the last note's theme \"Vanda's board says no and puts up a defence: the stock keeps a bit over half of the gap to Bausch's $7.00\""
+   ]
+  },
+  {
+   "t": "MEI",
+   "score": 0.1309783282728883,
+   "attention": 0.010792950727346623,
+   "reasons": [
+    "in the last note's theme \"Debt decides who is hit hardest: Methode's lenders tightened two days before its report, CrossAmerica cuts its payout, Coty is marked down for its debt, and Matthews is the mirror\""
+   ]
+  }
+ ]
+}
