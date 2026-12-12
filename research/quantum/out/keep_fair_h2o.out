@@ -1,0 +1,7 @@
+h2o: 26 qubits; block machine (counts kept), worse of two starts
+   table    8: error +4.90e-02   numbers stored     347
+   table   16: error +2.52e-02   numbers stored     970
+   table   32: error +2.97e-03   numbers stored    3411
+   table   64: error +2.34e-04   numbers stored    9967
+   table  128: error +2.31e-05   numbers stored   29731
+   no blocks, numbers stored at table size M: 8: 2728, 16: 9896, 32: 35496, 64: 125608
