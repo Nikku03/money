@@ -548,3 +548,23 @@ promises (needed for tonight's against-analyst readout) and the prospectus readi
 - From readout 1's by-hand lines: UiPath ($461.4M) and Samsara ($541.2M) are now official, the brain closer in both. Veeva ($953.4M; the brain 0.74% off, the analysts 1.95%) is void by the engine: it reads Veeva's investor-day 8-K of 2026-11-06T00:16Z (item 2.02) as the results report. That filing gave no revenue; the CFO said the quarter would "meet or exceed the previously announced guidance". A misread of the rule, in my view; left as recorded, no code changed.
 - Running count: official 11 to 6 (17 judged, 2 void); with the three by hand 13 to 7. Next: readout 3 on Dec 18 (JBL, MU).
 
+
+## 2026-12-11 the after-close check of Friday (fired 03:23Z Dec 12)
+
+Scheduled check. Scan of Dec 11 recorded (2,448 stocks, 89 left out; c6707cd), scan score (19 judged scans:
+64.3% and 89.8%), after-hours watch (04:17Z: 0 outside 9-in-10, 3 outside 2-in-3), case file, attention (top
+six VNDA, PFG, RDNT, HBAN, CVX, WTI), note `research/desk/2026-12-11/2026-12-12T0417Z.json` (six themes, three
+singles, four unexplained, no calls).
+- Read first-hand: Principal's two 8-Ks (the incident; the credit line and a $450m commercial paper program),
+  RadNet's 8-K (three incidents, "AI-driven" attempts), ChronoScale's prospectus supplement and 8-K (up to
+  $200m of 8% preferred sold to small investors), Soluna's lease exhibit again. Press: Kiplinger's and the
+  Fool's wraps, Nasdaq's index release, Vanda's release on a press page, the Icahn bondholder story, a
+  senator's "no cash bailout" remark, a bank's note on Broadcom.
+- Cases: 057fb29e (Principal) now first-hand; 7f1e7cf9 (Vanda's FDA letter) press only, its 8-K is the lead;
+  c486a251 (ChronoScale's offering) first-hand, tied to APLD and SLNH.
+- The close note corrects the midday note's headline: oil did not lift the whole market (five of eleven
+  sectors fell); the index's gain was the chip suppliers.
+- A slip of my own while waiting: `pgrep -f 'brain explorer build'` inside a `python -c` loop matches the
+  loop itself, so it waited the full nine minutes. Poll on the output file instead.
+- Ripple record (65), reporters' cards for Dec 14 (none) and Dec 15 (ORCL), FDA dates, moonshots score (first
+  weekly reading). Explorer Version 52. Committed a173bd6. Full memory save and a new Drive set.

@@ -604,7 +604,40 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-10/2026-12-11T1808Z.json`, Friday midday)
+## The market thread (last desk note: `research/desk/2026-12-11/2026-12-12T0417Z.json`, Friday's close)
+
+- Fri 2026-12-11, after the close (scan of Dec 11: 2,448 stocks, 89 left out; watch read 04:17Z Dec 12): mixed
+  and weaker than at midday. S&P 500 +0.3% (7,066), Nasdaq +1.1%, Dow -0.3%, small companies -0.3%; the week
+  -3.2%, -2.5%, -3.5%; S&P 500 under its 200-day average; VIX 23.43. Oil -5.8% to $77.14. The midday note's
+  headline ("oil lifted the market") was too wide and the close note says so: five of eleven sectors fell; the
+  index's gain was the chip suppliers. Friday's session alone: 119 of 2,446 outside Thursday's 2-in-3 ranges,
+  six outside 9-in-10 (JOUT -27.8%, RH -22.6%, GME -17.6%, BHF -15.9%, WTI -13.9%, SEVN +11.4%). After hours:
+  SPY +0.4%, QQQ +0.3%, IWM +0.3%; 0 outside the new 9-in-10, 3 outside 2-in-3 (RDNT -5.6%, VNDA -8.2%, CCSI
+  -5.5%). Six themes: (1) oil and the airlines held (UAL +10.8%, JBLU +14.7%; CVX -5.5%, HAL -8.0%) but the
+  relief did not spread; the oil move rests on a House vote the press calls unlikely to pass the Senate; (2)
+  AI money: suppliers up (AVGO +8.7%, LSCC +9.0%, MU +6.6%), builders down (IREN -12.2%, WULF -9.4%, SLNH
+  -9.4%, APLD -8.4%, CRWV -7.2%); **ChronoScale (CHRN), Applied Digital's majority-owned subsidiary and the
+  tenant of Soluna's $1.053bn lease, filed to sell up to $200m of 8% redeemable preferred to small investors
+  ($184m after fees; case c486a251, first-hand)**; Nasdaq drops CoreWeave from the Nasdaq-100 on Mon Dec 21;
+  (3) who owes most: RH and Brighthouse outside their 9-in-10 ranges (BHF about -25.9% in two sessions, still
+  no filing or story), Icahn Enterprises +16.7% on reported bondholder groups (inferred for the group); (4)
+  **Principal filed its 8-K at last**: suspicious activity found Dec 2, systems taken offline, "not material"
+  (case 057fb29e now first-hand); a second 8-K the same evening: credit line reshaped Dec 9, a new $450m
+  commercial paper program Dec 11, none issued; +5.3% after hours. **RadNet's 8-K**: three incidents at
+  DeepHealth (Oct, Nov, Dec), "AI-driven attempted cybersecurity intrusions". Huntington: no filing. (5)
+  **Vanda got a Complete Response Letter a day early** (two issues at a third-party manufacturer, no efficacy
+  or safety deficiency; from its release on a press page, no 8-K yet: case 7f1e7cf9 press only); (6) the
+  Nasdaq-100's yearly changes (in: Anthropic, GM, Hilton, Kimberly-Clark, Medline; out: Alnylam, CoreWeave,
+  DexCom, Microchip, Old Dominion; effective before the open Dec 21). Singles: JOUT, GME, CORT. Unexplained:
+  SEVN, CCSI, RBCAA, VSEC. No calls. Not known: whether federal funding lapsed at midnight Thursday.
+  Records: scan score at 19 judged scans 64.3% and 89.8% (the Dec 3 and Dec 4 scans held 49.5%/82.2% and
+  50.7%/84.1%, the weakest so far); desk 5 of 5 judged, 2 open (NUS, MOD, judged at Wednesday Dec 16's close),
+  says nothing under 30; moonshots: first weekly reading (Dec 4) top 5% -5.78% against SPY, says nothing under
+  30; S1 calls: none open. Ripple record: 65 against their waves. Reporters' cards: Dec 14 none listed, Dec 15
+  ORCL (after Monday's close). FDA calendar: VNDA Dec 12 (the answer is already out), CORT Dec 17 (stale: now
+  March 17, 2027), MLYS Dec 22. Explorer Version 52 (216 strings scrubbed by hand). Commit a173bd6.
+  Next week: Oracle Mon Dec 14 after the close; producer prices Tue Dec 15; retail sales Wed Dec 16; Micron
+  Thu Dec 17; readout 3 on Fri Dec 18.
 
 - Fri 2026-12-11, midday (watch read 18:08Z against the Dec 10 scan): up. SPY +0.8%, QQQ +1.6%, IWM +0.6%, VIX
   -10.7%; oil -5.6%, 10-year yield -0.05 pt. 2 stocks outside their 9-in-10 range (JOUT -22.8% on results, GME
