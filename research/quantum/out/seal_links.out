@@ -1,0 +1,15 @@
+E1 the same public links (12 neurons, 20 links) through the links-only box and through the full list in the open; 200,000 measurements each way of measuring
+   mixed neurons none: outcomes the full list allows  4096; spread 0.99; forbidden outcomes seen 0  ok
+   mixed neurons [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]: outcomes the full list allows  1024; spread 1.07; forbidden outcomes seen 0  ok
+   mixed neurons [0, 1, 3, 4, 9, 11]: outcomes the full list allows  1024; spread 1.11; forbidden outcomes seen 0  ok
+   mixed neurons [0, 3, 4, 6, 9, 11]: outcomes the full list allows  4096; spread 0.98; forbidden outcomes seen 0  ok
+   mixed neurons [1, 2, 4, 6, 10, 11]: outcomes the full list allows  1024; spread 1.05; forbidden outcomes seen 0  ok
+   mixed neurons [1, 2, 3, 4, 8, 9]: outcomes the full list allows  4096; spread 0.99; forbidden outcomes seen 0  ok
+   a step outside the family (a small turn of one neuron): refused (this inside only knows links and how each neuron is measured; that step needs the full list of amplitudes)
+   D4 same thing from outside: holds
+E2 secret links on sealed neurons: learn them from outside, then the sign of any arrangement follows
+      64 neurons: 126 links, wrong 0; delivered sign wrong in 0 of 1000 random arrangements; measurements used 5,312; entanglement across a half cut 28 of at most 32 (87.5%); inside: 64 rows of 64 bits; a full list would be 2^64 numbers  (0s)
+     256 neurons: 506 links, wrong 0; delivered sign wrong in 0 of 1000 random arrangements; measurements used 70,400; entanglement across a half cut 113 of at most 128 (88.3%); inside: 256 rows of 256 bits; a full list would be 2^256 numbers  (1s)
+    1000 neurons: 2000 links, wrong 0; delivered sign wrong in 0 of 1000 random arrangements; measurements used 1,019,000; entanglement across a half cut 438 of at most 500 (87.6%); inside: 1000 rows of 1000 bits; a full list would be 2^1000 numbers  (32s)
+   D5 sign and amplitude of every arrangement delivered: holds
+RESULT {"D4": true, "D5": true, "sizes": {"64": {"links": 126, "wrong_links": 0, "signs_checked": 1000, "wrong_signs": 0, "cut_entanglement": 28, "cut_most": 32, "shots": 5312}, "256": {"links": 506, "wrong_links": 0, "signs_checked": 1000, "wrong_signs": 0, "cut_entanglement": 113, "cut_most": 128, "shots": 70400}, "1000": {"links": 2000, "wrong_links": 0, "signs_checked": 1000, "wrong_signs": 0, "cut_entanglement": 438, "cut_most": 500, "shots": 1019000}}}

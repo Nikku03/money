@@ -1,0 +1,23 @@
+A. a big neuron delivers its answer (secret states; the box only says how far off the delivered answer is)
+   A1 one big neuron (4 sub-neurons),       100 measurements per read-out, 5 secrets: worst error 0.0955, typical 0.0455; wrong signs 1 of 20
+   A1 one big neuron (4 sub-neurons),    10,000 measurements per read-out, 5 secrets: worst error 0.0141, typical 0.0045; wrong signs 0 of 20
+   A1 one big neuron (4 sub-neurons), 1,000,000 measurements per read-out, 5 secrets: worst error 0.0006, typical 0.0003; wrong signs 0 of 20
+      measurements used: 20,202,000
+   A2 three big neurons (64 arrangements),    10,000 measurements per read-out, 3 secrets: worst error 0.0162, typical 0.0061; wrong signs 0 of 184
+   A2 three big neurons (64 arrangements), 1,000,000 measurements per read-out, 3 secrets: worst error 0.0018, typical 0.0006; wrong signs 0 of 184
+      measurements used: 193,920,000
+B. known steps: the search on 8 units after 6 rounds and the marking flip (helper read-out)
+      10,000 measurements per read-out: marked arrangement delivered -0.7168 (truth -0.7264), another +0.0344 (truth +0.0430); worst error of the six 0.0104; wrong signs 0
+   1,000,000 measurements per read-out: marked arrangement delivered -0.7256 (truth -0.7264), another +0.0421 (truth +0.0430); worst error of the six 0.0011; wrong signs 0
+C. small water: the ground state is worked out inside the box and never leaves it
+   C1    10,000 measurements per read-out: 12 arrangements delivered, worst error 0.0090, wrong signs 0 of 12; largest amplitude not delivered 0.033
+   C1 1,000,000 measurements per read-out: 12 arrangements delivered, worst error 0.0010, wrong signs 0 of 12; largest amplitude not delivered 0.031
+      the six largest as delivered: +0.9865, -0.0776, -0.0465, -0.0462, -0.0458, -0.0434
+   C2 energy from      10,000 measurements, three repeats: error -0.14743, +0.05155, -0.04581
+   C2 energy from   1,000,000 measurements, three repeats: error +0.00958, +0.01471, +0.01119
+   C2 energy from 100,000,000 measurements, three repeats: error +0.00498, +0.00229, +0.00197
+readings
+   D2 sign and amplitude delivered: holds   (worst error at 10,000 -> 1,000,000 measurements: A1 0.0141 -> 0.0006, A2 0.0162 -> 0.0018, B 0.0104 -> 0.0011, C1 0.0090 -> 0.0010)
+   D3 sealing is free: fails; measurements needed for the energy to 0.0016, from the error at 1,000,000 (0.01202): about 56,433,531
+   inside the box the state is still 2^14 = 16,384 numbers for water; sealing hides them, it does not shrink them   (44s)
+RESULT {"res": {"A1 100": [0.09551741021340951, 1], "A1 10000": [0.014076201347727923, 0], "A1 1000000": [0.0006294960415085815, 0], "A2 10000": [0.01624138704644451, 0], "A2 1000000": [0.001802513962772763, 0], "B 10000": [0.010440442572418718, 0], "B 1000000": [0.0010624425724187272, 0], "C1 10000": [0.00895466066565482, 0], "C1 1000000": [0.0010324037787909843, 0]}, "energy": {"10000": [-0.14742692617244302, 0.05155434426669103, -0.045808449614540336], "1000000": [0.009580468731002156, 0.014710764436230761, 0.011190064778020314], "100000000": [0.004977515145313305, 0.002288571692886876, 0.0019672039750133763]}, "need": 56433531.398472995, "D2": true, "D3": false}

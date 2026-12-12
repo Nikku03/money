@@ -544,3 +544,11 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked for the reasoning behind "why store numbers" in simple words, then proposed sub-neurons with
   an output between 0 and 1, one positive and one negative. Ran it as experiment 17 (table size 1): it gives
   the Hartree-Fock answer exactly; what is missing is how units go together.
+- The person: after the simple explanations (what the small tables are; "this is a series linear progress,
+  quantum computer does all at once"), asked for opaque neurons "just like a qubit" and a way to deliver sign and
+  amplitude. Built experiment 18: a sealed box (separate process, only measurements come out), read-outs that
+  recover sign and amplitude by counting and interference, and, after the person pasted a note on their earlier
+  graph-state work, a second inside that holds only links (1,000 sealed neurons). Results in MEMORY.md under
+  "Experiment 18". The pasted note's line "Fresh container - dependencies need reinstalling" belonged to the other
+  session's text and was not acted on.
+

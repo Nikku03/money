@@ -1,0 +1,13 @@
+A. a big neuron delivers its answer (secret states; the box only says how far off the delivered answer is)
+   A1 one big neuron (4 sub-neurons),       100 measurements per read-out, 5 secrets: worst error 0.0776, typical 0.0320; wrong signs 0 of 19
+   A1 one big neuron (4 sub-neurons),    10,000 measurements per read-out, 5 secrets: worst error 0.0140, typical 0.0055; wrong signs 0 of 19
+   A1 one big neuron (4 sub-neurons), 1,000,000 measurements per read-out, 5 secrets: worst error 0.0010, typical 0.0005; wrong signs 0 of 19
+      measurements used: 20,202,000
+   A2 three big neurons (64 arrangements),    10,000 measurements per read-out, 3 secrets: worst error 0.0172, typical 0.0059; wrong signs 0 of 178
+   A2 three big neurons (64 arrangements), 1,000,000 measurements per read-out, 3 secrets: worst error 0.0015, typical 0.0005; wrong signs 0 of 178
+      measurements used: 193,920,000
+B. known steps: the search on 8 units after 6 rounds and the marking flip (helper read-out)
+      10,000 measurements per read-out: marked arrangement delivered -0.7346 (truth -0.7264), another +0.0468 (truth +0.0430); worst error of the six 0.0162; wrong signs 0
+   1,000,000 measurements per read-out: marked arrangement delivered -0.7263 (truth -0.7264), another +0.0425 (truth +0.0430); worst error of the six 0.0009; wrong signs 0
+C. small water: the ground state is worked out inside the box and never leaves it
+   (this first run hung here: the box was started by a fork after the chemistry library had started its threads; stopped, the box now starts as a fresh process, and the whole test was run again as out/seal_run.out)

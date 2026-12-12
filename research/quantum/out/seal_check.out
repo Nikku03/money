@@ -1,0 +1,8 @@
+ok   sealed: requests for the state, a copy, an amplitude, the secret, the random seed: ['refused']; the handle outside holds ['_door', '_p', 'shots', 'units']
+ok   frequencies: a public random recipe on 8 units, 1,000,000 measurements: spread of the counts around amplitude squared = 0.89 of what chance alone gives (1 is right)
+ok   collapse: one unit mixed, then measured three times in a row, 2,000 tries: the three answers agreed every time: True; answer 1 in 1004
+ok   linked: three linked units, 10,000 measurements: outcomes {0: 4992, 7: 5008} (only all-0 and all-1)
+ok   hidden sign: plus-plus and plus-minus measured directly: answer 1 in 4993 and 5005 of 10,000 (they look the same); after one mixing step: {0: 10000} and {1: 10000}
+ok   read-out arithmetic: with exact expected counts: interference read-out of all 16 arrangements off by 1e-16; helper read-out of the search state off by 2e-16 (marked one -0.953, others +0.078)
+ok   energy arithmetic: small water, 1086 strings on 14 units: energy from exact expected counts -75.012403659, exact -75.012403659, difference -1.1e-12
+PASS

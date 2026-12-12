@@ -771,6 +771,50 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   0.032 on nitrogen. Two units that always agree (00 + 11): the best each-unit-on-its-own state overlaps it by
   0.5. How to say it: the idea does hold strength and sign for each unit (2 numbers a unit); what the tables'
   numbers hold is the linking between units, and the sign belongs to a combination, not to a sub-neuron.
+- Experiment 18 (2026-12-12; the person: "change the neuron to opaque, no one can know what is going on, just
+  like a qubit, neither you, nor computer, no one. make it happen and also make a way for big neuron to deliver
+  the answer with sign and amplitude"). `seal_lib.py`, `seal_check.py`, `seal_run.py`, `seal_links.py`, outputs
+  `out/seal_*.out`.
+  - What it is: the state lives in a separate process; the outside holds only a pipe. Two requests are served:
+    run (steps, then measure: random, chance = amplitude squared, the state is used up) and judge (how far a
+    delivered answer is from the truth, as three summary numbers; the truth never leaves). Everything else is
+    refused. Secret states are drawn inside from the operating system's randomness. Said plainly to the person:
+    on a normal computer the numbers must exist somewhere; sealing hides them from every other program and from
+    me, it does not make them free or smaller. A real qubit's are held by nature.
+  - Checks (`seal_check.py`, PASS): refusals; outcome frequencies right (spread 1.15 of chance); the first look
+    fixes the answer; three linked units give only 000 and 111; plus-plus and plus-minus look the same measured
+    directly (answer 1 in 5,084 and 4,963 of 10,000) and give 10,000 to 0 and 0 to 10,000 after one mixing step.
+  - Delivery from measurements alone, declared (`seal_run.py`): size by counting, sign by interference (`pair`:
+    two arrangements made to differ in one unit, then mixed; `signed`: a helper unit, the Hadamard test; both
+    standard). Worst error at 10,000 and at 1,000,000 measurements per read-out: one big neuron, 5 secret states
+    0.014, 0.0006; three big neurons (64 arrangements), 3 secrets 0.016, 0.0018; the search state after the
+    marking flip 0.010, 0.0011 (marked one delivered -0.7256, truth -0.7264); small water's 12 most frequent
+    arrangements 0.009, 0.0010. No wrong sign at 1,000,000 (one of 20 at 100 measurements). D2 holds: error
+    falls as one over the square root of the measurements. Water's energy from measurements alone: off by about
+    0.1 at 10,000, 0.012 at 1,000,000, 0.002 at 100,000,000 (12 repeats, no bias). D3 fails: about 60 million
+    measurements for 0.0016 with this plain estimator, where the open tables read the energy off with none.
+  - The person's note, sent mid-run (their earlier work in another project, `rem/quantum/entanglement.py`, not
+    in this repo): graph states (a node a qubit, an edge a controlled-Z; "No amplitudes stored, just the
+    graph"); entanglement across a cut = the GF(2) rank of the adjacency block, checked against a state vector;
+    "K4,4 has 16 edges crossing the cut and exactly 1 ebit"; "97.2% of maximal entanglement"; "Massively
+    entangled, zero computational advantage" (Gottesman-Knill); that finding moved that project to routing and
+    reach. Built here as a second inside (`seal_links.py`): only links, one row of bits a neuron; measuring by
+    bit arithmetic (the rule is in its docstring). Declared and run once: E1 the same statistics as the full
+    list in six ways of measuring 12 neurons (spread 0.98 to 1.11, no forbidden outcome); E2 secret links on 64,
+    256 and 1,000 sealed neurons learned from outside with 5,312, 70,400 and 1,019,000 measurements: no wrong
+    link, no wrong sign in 1,000 random arrangements each; entanglement across a half cut 87.5% to 88.3% of the
+    most possible; 1,000 neurons took 32 seconds. D4 and D5 hold. A step outside the family (a small turn of one
+    neuron) is refused: it needs the full list.
+  - Caught on the way: the chemistry program gave orbitals with different signs from run to run, so the box and
+    the reader held different versions of the rule (energy off by 0.079 in about half the runs; fixed with a
+    tie-proof sign convention in `water_rule`); the eigen-solver from a random start returned a wrong state (it
+    now starts from the Hartree-Fock arrangement and checks its energy); a box started by fork after the
+    chemistry library's threads hung (it now starts as a fresh process; the first run's partial output is
+    `out/seal_run_first.out`); three positive energy errors looked like a bias and were chance.
+  - How to say it: being opaque is not where a quantum computer's power comes from; it is a restriction that
+    comes with it. Sealing changes nothing inside (same memory) and makes every answer cost repeats. The
+    links-only box is the other side: 1,000 sealed, strongly entangled neurons whose every arrangement's sign
+    and amplitude can be delivered, but only in the family a normal computer handles anyway.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
