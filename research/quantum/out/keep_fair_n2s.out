@@ -1,0 +1,7 @@
+n2s: 20 qubits; block machine (counts kept), worse of two starts
+   table    4: error +3.76e-01   numbers stored      82
+   table    8: error +3.44e-02   numbers stored     253
+   table   16: error +6.94e-04   numbers stored     680
+   table   32: error +3.61e-06   numbers stored    2097
+   table   64: error +5.26e-09   numbers stored    5839
+   no blocks, numbers stored at table size M: 8: 1960, 16: 6824, 32: 23208, 64: 76456

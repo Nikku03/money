@@ -1,0 +1,15 @@
+h12: 24 qubits, 29641 strings, exact -5.8499933553 (26s)
+  size 16 start 0: plain +3.702e-01 (30 sweeps, rule table 326, top entropy 2.695, 281s)
+      reorder  +3.371e-01  gain     1.10  gates   30 {'fswap': 30}  rule table 326, top entropy 2.129, 31s
+      keep     +3.371e-01  gain     1.10  gates   30 {'fswap': 30}  rule table 326, top entropy 2.129, 33s
+      parity   +2.232e-01  gain     1.66  gates  136 {'breaks the count': 72, 'fswap': 21, 'swap': 42, 'sign': 1}  rule table 527, top entropy 1.749, 66s  in blocks 7850 of 7852 numbers (rules off by 5e-15)
+      all      +2.232e-01  gain     1.66  gates  137 {'breaks the count': 70, 'fswap': 18, 'sign': 3, 'swap': 46}  rule table 527, top entropy 1.749, 67s
+  size 16 start 1: plain +3.705e-01 (30 sweeps, rule table 326, top entropy 2.696, 294s)
+      reorder  +3.371e-01  gain     1.10  gates   30 {'fswap': 30}  rule table 326, top entropy 2.129, 55s
+      keep     +3.371e-01  gain     1.10  gates   30 {'fswap': 30}  rule table 326, top entropy 2.129, 26s
+      parity   +2.234e-01  gain     1.66  gates  156 {'breaks the count': 86, 'fswap': 20, 'swap': 48, 'sign': 2}  rule table 609, top entropy 1.746, 83s  in blocks 7850 of 7852 numbers (rules off by 4e-15)
+      all      +2.234e-01  gain     1.66  gates  157 {'breaks the count': 84, 'fswap': 17, 'sign': 6, 'swap': 50}  rule table 655, top entropy 1.746, 84s
+RESULT {"case": "h12", "M": 16, "qubits": 24, "plain": 0.3701933887579507, "reorder": 0.3371209223378129, "keep": 0.3371209223378129, "parity": 0.22318674374119674, "all": 0.22318673865770755}
+  size 32 start 0: plain +2.572e-01 (30 sweeps, rule table 326, top entropy 3.046, 314s)
+      reorder  +2.113e-01  gain     1.22  gates   36 {'fswap': 36}  rule table 326, top entropy 2.735, 514s
+  (stopped here on 2026-12-12 for time: the size-32 run of the first start had given plain and reorder only; the size-16 results from two starts stand; the larger water, h2o, was not run)

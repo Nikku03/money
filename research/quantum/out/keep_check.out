@@ -1,0 +1,15 @@
+ok   gates: 720 gates up to Pauli gates, 20 kinds (the paper: 720 and 20)
+ok   keepers: 16 of 720 gates keep the count; they fall in 4 of the 20 kinds, and those are exactly none / sign / swap / fswap: True
+     kinds with a real gate to stand for them: 18 of 20
+ok   relabel only: each of the 16 count-keeping gates sends every arrangement of the two seats to ONE arrangement (it relabels and at most changes a phase; it never mixes); gates of that relabelling type among all 720: 48
+ok   tables: tables = sum of the 361 strings to 1.1e-15
+ok   strings: lowest energy of the strings over every electron count -2.1903842188, exact for the neutral molecule -2.1903842188
+ok   solver H4: tables as large as needed: -5.8e-15 from exact; energy recomputed from the full list differs by 0.0e+00
+     water STO-3G: 1086 strings on 14 qubits, exact -75.0124036588
+ok   solver water: full-size tables: -1.1e-12 from exact (3 sweeps, 2s)
+ok   gate list (keep): table size 8: plain +1.20e-04, with gates +1.14e-04 (8 gates); energy of the un-gated full list differs from the solver's by 1.6e-13; up/down electrons 5.000000/5.000000, spread of the up count -2.1e-14
+ok   gate list (all): table size 8: plain +1.20e-04, with gates +5.36e-05 (34 gates); energy of the un-gated full list differs from the solver's by 1.3e-13; up/down electrons 5.000000/5.000000, spread of the up count 8.7e-11
+ok   even/odd kinds: kinds allowed at a bond: 20 of 20 when the two seats carry the same label, 20 when one carries none, 12 when they carry different ones
+ok   rules kept (parity): 2 yes/no rules; every string of the folded energy rule respects them; their values in the solved state (full list): [-1.  1.]; 35 gates; in blocks 375 of 742 numbers
+ok   rules kept (sym): 4 yes/no rules; every string of the folded energy rule respects them; their values in the solved state (full list): [-1.  1. -1.  1.]; 35 gates; in blocks 375 of 742 numbers
+PASS

@@ -519,3 +519,23 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person: "so what can it do now?" (answered from the record) and "need to come up with something new".
   Searched the three nearest ideas before proposing any: all three are published (links in MEMORY.md under "What
   is already taken"). Told the person so, and what could still be new.
+
+## 2026-12-12 the quantum machine: experiment 15 ("new to science") and experiment 16 (three tweaks)
+- The person: "new to science". Treated as a search: read what the newest papers say they could not do, picked a
+  gap small enough to test (arXiv 2606.12056: the gate trick loses the electron-count rule; "future work" was to
+  try only count-keeping gates), tested it. Result, a small "no": count-keeping gates can only relabel (worked
+  out, checked on all 720 gates) and gained 1.02x where all gates gained 10.3x; keeping even/odd rules instead
+  keeps the gain but saves almost no memory; at equal memory the plain block machine wins. Details and caveats in
+  MEMORY.md under "Experiment 15". My first candidate test (does the gain survive a good order?) turned out to
+  be done already in that paper: found by reading it in full, not the abstract.
+- Mistakes and stops on the way: random starts at small tables were trapped (start rule changed, recorded in the
+  declaration); a block counter classified directions the state does not use (fixed); `keep_fair.py` joined the
+  seats twice (fixed); one run died on "SVD did not converge" (fallback added, rerun); a watcher meant to stop
+  the queued larger-water run matched the queue's own command line and stopped the queue, which was the wanted
+  end result but by accident; the hydrogen sheet at size 32 and the larger water were stopped for time.
+- The person, mid-run: three tweaks (2-state units; "why need to store number"; "solve the interferce part").
+  Built experiment 16: the 2-state against 4-state comparison from runs already made, a machine with no stored
+  tables (signed walkers on lit arrangements, the published FCIQMC method) with the cancelling step switched on
+  and off, and the search algorithm run with walkers under a budget. Results in MEMORY.md under "Experiment 16".
+  Two long runs (water at 100,000 walkers, nitrogen 6-31G) were still going when this entry was written.
+

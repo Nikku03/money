@@ -1,0 +1,40 @@
+orbital labels along the line: [3, 3, 0, 0, 2, 0, 0]
+h2os: 14 qubits, 1086 strings, exact -75.0124036588 (0s)
+  size 8 start 0: plain +1.171e-04 (2 sweeps, rule table 63, top entropy 0.605, 4s)
+      reorder  +1.171e-04  gain     1.00  gates    8 {'fswap': 8}  rule table 59, top entropy 0.605, 0s
+      keep     +1.167e-04  gain     1.00  gates   15 {'swap': 9, 'sign': 3, 'fswap': 3}  rule table 120, top entropy 0.605, 0s
+      parity   +5.371e-05  gain     2.18  gates   36 {'breaks the count': 25, 'sign': 2, 'fswap': 9}  rule table 86, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 2e-10)
+      sym      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 25, 'sign': 2, 'fswap': 9}  rule table 86, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 2e-10)
+      all      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 19, 'sign': 3, 'swap': 12, 'fswap': 2}  rule table 78, top entropy 0.440, 0s
+  size 8 start 1: plain +1.171e-04 (2 sweeps, rule table 63, top entropy 0.605, 4s)
+      reorder  +1.171e-04  gain     1.00  gates    8 {'fswap': 8}  rule table 59, top entropy 0.605, 0s
+      keep     +1.167e-04  gain     1.00  gates   15 {'swap': 9, 'sign': 3, 'fswap': 3}  rule table 120, top entropy 0.605, 0s
+      parity   +5.371e-05  gain     2.18  gates   36 {'breaks the count': 29, 'sign': 2, 'fswap': 5}  rule table 91, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 4e-12)
+      sym      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 29, 'sign': 2, 'fswap': 5}  rule table 91, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 4e-12)
+      all      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 27, 'sign': 3, 'fswap': 3, 'swap': 3}  rule table 91, top entropy 0.440, 0s
+  size 8 start 2: plain +1.171e-04 (2 sweeps, rule table 63, top entropy 0.605, 4s)
+      reorder  +1.171e-04  gain     1.00  gates    8 {'fswap': 8}  rule table 59, top entropy 0.605, 0s
+      keep     +1.167e-04  gain     1.00  gates   15 {'swap': 9, 'sign': 3, 'fswap': 3}  rule table 120, top entropy 0.605, 0s
+      parity   +5.371e-05  gain     2.18  gates   36 {'breaks the count': 29, 'sign': 2, 'fswap': 5}  rule table 91, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 4e-09)
+      sym      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 29, 'sign': 2, 'fswap': 5}  rule table 91, top entropy 0.440, 0s  in blocks 375 of 742 numbers (rules off by 4e-09)
+      all      +5.371e-05  gain     2.18  gates   36 {'breaks the count': 27, 'sign': 3, 'fswap': 3, 'swap': 3}  rule table 91, top entropy 0.440, 0s
+RESULT {"case": "h2os", "M": 8, "qubits": 14, "plain": 0.0001171326433819786, "reorder": 0.00011710538417730731, "keep": 0.00011672098874271342, "parity": 5.370519686209718e-05, "sym": 5.370519686209718e-05, "all": 5.370519689051889e-05}
+  size 16 start 0: plain +7.298e-08 (2 sweeps, rule table 63, top entropy 0.622, 4s)
+      reorder  +2.201e-08  gain     3.32  gates    9 {'fswap': 9}  rule table 59, top entropy 0.622, 0s
+      keep     +2.201e-08  gain     3.32  gates    9 {'swap': 8, 'fswap': 1}  rule table 69, top entropy 0.622, 0s
+      parity   -2.700e-13  gain    72.98  gates   55 {'breaks the count': 45, 'sign': 1, 'swap': 7, 'fswap': 2}  rule table 160, top entropy 0.286, 1s  in blocks 1322 of 1326 numbers (rules off by 3e-15)
+      sym      -2.700e-13  gain    72.98  gates   55 {'breaks the count': 45, 'sign': 1, 'swap': 7, 'fswap': 2}  rule table 160, top entropy 0.286, 1s  in blocks 1322 of 1326 numbers (rules off by 4e-15)
+      all      -1.705e-13  gain    72.98  gates   54 {'breaks the count': 36, 'sign': 5, 'fswap': 2, 'swap': 11}  rule table 152, top entropy 0.286, 0s
+  size 16 start 1: plain +7.309e-08 (2 sweeps, rule table 63, top entropy 0.622, 5s)
+      reorder  +2.201e-08  gain     3.32  gates    9 {'fswap': 9}  rule table 59, top entropy 0.622, 0s
+      keep     +2.201e-08  gain     3.32  gates    9 {'swap': 8, 'fswap': 1}  rule table 69, top entropy 0.622, 0s
+      parity   +0.000e+00  gain    73.09  gates   55 {'breaks the count': 42, 'sign': 2, 'swap': 7, 'fswap': 4}  rule table 146, top entropy 0.286, 0s  in blocks 1322 of 1326 numbers (rules off by 2e-15)
+      sym      +0.000e+00  gain    73.09  gates   55 {'breaks the count': 42, 'sign': 2, 'swap': 7, 'fswap': 4}  rule table 146, top entropy 0.286, 0s  in blocks 1322 of 1326 numbers (rules off by 2e-15)
+      all      -1.421e-14  gain    73.09  gates   55 {'breaks the count': 40, 'sign': 3, 'fswap': 5, 'swap': 7}  rule table 146, top entropy 0.286, 0s
+  size 16 start 2: plain +7.312e-08 (2 sweeps, rule table 63, top entropy 0.622, 3s)
+      reorder  +2.201e-08  gain     3.32  gates    9 {'fswap': 9}  rule table 59, top entropy 0.622, 0s
+      keep     +2.201e-08  gain     3.32  gates    9 {'swap': 8, 'fswap': 1}  rule table 69, top entropy 0.622, 0s
+      parity   -7.105e-14  gain    73.12  gates   54 {'breaks the count': 43, 'sign': 1, 'swap': 7, 'fswap': 3}  rule table 160, top entropy 0.286, 1s  in blocks 1322 of 1326 numbers (rules off by 2e-15)
+      sym      -7.105e-14  gain    73.12  gates   54 {'breaks the count': 43, 'sign': 1, 'swap': 7, 'fswap': 3}  rule table 160, top entropy 0.286, 1s  in blocks 1322 of 1326 numbers (rules off by 4e-15)
+      all      -4.263e-14  gain    73.12  gates   54 {'breaks the count': 39, 'sign': 5, 'fswap': 3, 'swap': 7}  rule table 160, top entropy 0.286, 1s
+RESULT {"case": "h2os", "M": 16, "qubits": 14, "plain": 7.297616377854865e-08, "reorder": 2.200981441546901e-08, "keep": 2.2008791233929514e-08, "parity": -2.7000623958883807e-13, "sym": -2.7000623958883807e-13, "all": -1.7053025658242404e-13}

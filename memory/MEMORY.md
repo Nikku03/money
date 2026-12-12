@@ -674,6 +674,83 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   optimization of tree tensor networks", arXiv 2209.03196 (2023); chemistry uses since arXiv 1008.4607 (2010);
   arXiv 2103.01111 (2021) says pair information alone does not settle a tree's shape. Check an idea against the
   literature before building it.
+- Experiment 15 (2026-12-12, "new to science"; `keep_lib.py`, `keep_check.py`, `keep_run.py`, `keep_fair.py`,
+  `keep_sum.py`, outputs `out/keep_*.out`). The gap was taken from arXiv 2606.12056 (June 2026, read in full: it
+  already has the good-order baselines, the 20 kinds of two-qubit Clifford gate, and "the trick is worth about
+  twice the table size"). Its own words: "due to the loss of U(1) symmetry, it is more expensive in practice.
+  Future work needs to investigate the possibility of restoring U(1) symmetry, e.g., by only considering U(1)
+  preserving Clifford disentanglers." That was tested.
+  - Worked out, and checked by listing all 720 gates: a Clifford gate that keeps the electron count can only
+    relabel seats and change signs (16 of the 720 gates, 4 of the 20 kinds: none, sign, swap, swap-with-sign). It
+    never mixes arrangements, so it cannot untangle.
+  - Declared test (the docstring of `keep_run.py`; amended once with the reason: random starts at small tables
+    got trapped, so every run starts at table size max(M, 32) and is cut down). Nitrogen and water in the small
+    basis and a 3x4 hydrogen sheet; gate sets: none, reorder, count-keeping, parity and sym (my extension: keep
+    the even/odd rules of up and down electrons and the mirror labels instead of the counts; 20 or 12 of the 20
+    kinds are then allowed at a bond), all 20. Result (`python keep_sum.py`): all 20 kinds gained 10.3x on average
+    over 5 cases (nitrogen 23x, 272x, 5x at sizes 8, 16, 32; water 2.2x; the sheet 1.7x), so the program
+    reproduces the published trick (their nitrogen figure to within 2x at sizes 8 and 16, not at 32: mine 1.2e-6,
+    theirs about 3e-8). Count-keeping gates gained 1.02x (share of the gain kept 0.01: it gives the gain up).
+    Parity-keeping gates gained 11.1x (all of it), but the blocks saved little memory (numbers stored on
+    nitrogen 1,219 of 1,456, 4,525 of 4,784, 7,906 of 14,448; water 375 of 742; the sheet 7,850 of 7,852),
+    because the gate search spends the labels.
+  - Equal memory (`keep_fair.py`, declared): the plain block machine of experiments 13-14, with no gates, was
+    better everywhere. Nitrogen: the trick at size 16 holds 6,824 numbers for an error of 1.4e-5; the block
+    machine holds 5,839 for 5e-9. Water: 1,192 numbers for 5.4e-5 against 738 for 3e-14. The sheet (both far
+    from the answer): 8,872 numbers for 0.22 against 8,673 for 0.17.
+  - Stopped for time, say so: the sheet at size 32 (after two of five gate sets of the first start) and water in
+    the larger basis (never started). A first nitrogen run on unsymmetrised orbitals from random starts is kept
+    as `out/keep_n2s.out` (trapped at size 8; count-keeping looked like 3x at size 16; with symmetric orbitals
+    that vanished). One run stopped on "SVD did not converge"; `keep_lib.svd` now falls back to the sturdier
+    routine and nitrogen at size 32 was run again (`out/keep_n2s_32.out`).
+  - How to say it: a small negative result that I could not find published (one search each, not conclusive;
+    not peer reviewed; small molecules; my own gate search, which gains less than the paper's at size 32). The
+    fix the paper suggests cannot work and here is why; keeping yes/no rules instead keeps the gain but not the
+    memory saving; at equal memory the plain block machine is better at these sizes.
+- Experiment 16 (2026-12-12; the person's three tweaks: "change complex neurons from 4 neurons in it, to just 2
+  so it makes up one qubit, and also ... one qubit but with 4 possible states"; "sub neuron exisitng is itself a
+  number, so why need to store number"; "solve the interferce part ... if algorithm provides it then best, if
+  not learn how it is done and recognise the pattern and apply it here"). `walk_lib.py`, `walk_check.py`,
+  `walk_run.py`, `walk_grover.py`, `walk_sum.py`, outputs `out/walk_*.out`.
+  - Units. A 4-state unit holds exactly what two 2-state units hold. Tables at equal size (the same memory
+    when no blocks are used), 2-state units (`keep_lib.Dense`) against 4-state units (`Molecule`): nitrogen
+    0.032, 0.0038, 6.2e-6 against 0.034, 0.00069, 3.6e-6 at sizes 8, 16, 32; water 1.2e-4, 7.3e-8 against
+    7.6e-5, 1.5e-8 at sizes 8, 16. The 4-state unit is equal or up to 5 times better. (The 4-state runs used
+    the fast schedule and the worse of two starts, the 2-state runs the best of three: a handicap for the
+    4-state side.) The 4-state unit stays.
+  - No stored tables. One lit sub-neuron per unit is one arrangement; a quantum state is many arrangements at
+    once, each with a size and a sign, and those are the numbers. Taken literally, the person's idea is: keep
+    only the lit arrangements and a whole number of signed "walkers" on each. That is a published method
+    (FCIQMC: Booth, Thom, Alavi, J. Chem. Phys. 131, 054106, 2009; the "initiator" rule: Cleland, Booth, Alavi,
+    J. Chem. Phys. 132, 041103, 2010); nothing here is new to science. One step: every walker tries one move
+    and may leave a child, walkers on high-energy arrangements die, and a plus and a minus walker on the same
+    arrangement delete each other (the interference). Checks pass (`walk_check.py`: the rule between
+    arrangements gives the exact energy on H4 and water; the random moves are fair; without signs the lowest
+    energy is 0.074 below the true one on water, which is where a walk without cancelling heads).
+  - Declared test (the docstring of `walk_run.py`; R1 = mean error under 0.001 and every start within 0.002).
+    `python walk_sum.py`:
+      water, small basis (441 arrangements), 5,000 walkers: off +-0.02 (noise), on +0.0001, 99 lit
+      nitrogen, small basis (14,400), 20,000 walkers: off +0.1 to +0.4, on +0.00004, 1,162 lit
+      water, 6-31G (1,656,369), 10,000 walkers: off +-0.2, on (plain) -10.6 to +1.2 (each walker alone on its
+        arrangement, nothing meets, nothing cancels), on with the initiator rule -0.0007, 4,646 lit
+    R1 and R2 (cancelling is what does it) hold on all three. R3 (no tables pays): by the declared rule it
+    pays on water (4,646 lit arrangements against the block machine's 9,717 numbers at table 64), which I had
+    expected to fail. Say it with its caveats: a lit arrangement costs two whole numbers (which one, how many
+    walkers), so the memory is about equal; the walk's error is a noisy average over 5,000 steps (starts
+    spread 0.0015) while the tables gave 0.00023 with no noise.
+    STILL RUNNING when this was written: water at 100,000 walkers and nitrogen 6-31G (19 million arrangements).
+  - Interference at the end of an algorithm (`walk_grover.py`, declared): the search of experiments 1-5 with
+    walkers and a budget (thinned at random, fairly, when over it). With no budget it is exact (checked).
+    Chance that the read-out gives the marked arrangement, by budget as a multiple of the 2^n arrangements:
+      n=8: 0.39 at 4x, 0.95 at 16x; n=10: 0.09, 0.93; n=12: 0.001, 0.84; n=14: 0.000, 0.62 (0.985 at 64x);
+      n=16: 0.22 at 16x, 0.97 at 64x. At 1x or less: 0.00 everywhere. Cancelling off: 0.00 at every budget.
+    Declared reading: interference does not survive with few walkers; the budget needed is 16 times 2^n up to
+    n=14 and 64 times at n=16, and the multiple grows with n. Counting walkers costs more than storing the
+    2^n numbers there. Why: to cancel, both partners must be in memory; a molecule's answer sits on few
+    arrangements, a search uses all of them equally.
+  - How to say it: interference is already inside the tables (the numbers carry the signs; that is what they
+    are for) and inside the ledger (exactly, for its special steps); the walkers need it as an explicit step,
+    and it works only when plus and minus walkers can meet.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

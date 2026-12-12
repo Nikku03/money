@@ -1,0 +1,74 @@
+orbital labels along the line: [6, 7, 2, 3, 0, 5, 0, 5, 5, 0]
+n2s: 20 qubits, 2239 strings, exact -107.6512556823 (0s)
+  size 8 start 0: plain +3.202e-02 (30 sweeps, rule table 111, top entropy 0.965, 29s)
+      reorder  +3.200e-02  gain     1.00  gates   14 {'fswap': 14}  rule table 111, top entropy 0.965, 1s
+      keep     +3.200e-02  gain     1.00  gates   14 {'swap': 11, 'fswap': 3}  rule table 214, top entropy 0.965, 2s
+      parity   +1.136e-03  gain    28.19  gates  131 {'breaks the count': 86, 'fswap': 25, 'swap': 11, 'sign': 9}  rule table 527, top entropy 0.560, 5s  in blocks 1219 of 1456 numbers (rules off by 4e-11)
+      sym      +1.136e-03  gain    28.19  gates  131 {'breaks the count': 86, 'fswap': 26, 'swap': 11, 'sign': 8}  rule table 527, top entropy 0.560, 5s  in blocks 1218 of 1456 numbers (rules off by 4e-11)
+      all      +1.958e-03  gain    16.35  gates  123 {'breaks the count': 79, 'swap': 29, 'sign': 6, 'fswap': 9}  rule table 479, top entropy 0.534, 8s
+  size 8 start 1: plain +3.202e-02 (12 sweeps, rule table 111, top entropy 0.965, 27s)
+      reorder  +3.202e-02  gain     1.00  gates   14 {'fswap': 14}  rule table 111, top entropy 0.965, 1s
+      keep     +3.202e-02  gain     1.00  gates   15 {'swap': 13, 'fswap': 1, 'sign': 1}  rule table 208, top entropy 0.965, 1s
+      parity   +1.555e-03  gain    20.59  gates  127 {'breaks the count': 83, 'fswap': 31, 'swap': 6, 'sign': 7}  rule table 438, top entropy 0.555, 5s  in blocks 1219 of 1456 numbers (rules off by 5e-12)
+      sym      +1.555e-03  gain    20.59  gates  127 {'breaks the count': 78, 'fswap': 34, 'swap': 6, 'sign': 9}  rule table 438, top entropy 0.555, 5s  in blocks 1218 of 1456 numbers (rules off by 5e-12)
+      all      +1.414e-03  gain    22.65  gates  126 {'breaks the count': 86, 'swap': 20, 'fswap': 15, 'sign': 5}  rule table 408, top entropy 0.560, 4s
+  size 8 start 2: plain +3.202e-02 (30 sweeps, rule table 111, top entropy 0.965, 24s)
+      reorder  +3.202e-02  gain     1.00  gates   14 {'fswap': 14}  rule table 111, top entropy 0.965, 1s
+      keep     +3.202e-02  gain     1.00  gates   15 {'swap': 13, 'fswap': 1, 'sign': 1}  rule table 208, top entropy 0.965, 1s
+      parity   +2.058e-03  gain    15.56  gates  109 {'breaks the count': 79, 'fswap': 17, 'swap': 10, 'sign': 3}  rule table 786, top entropy 0.551, 4s  in blocks 1027 of 1308 numbers (rules off by 3e-12)
+      sym      +2.058e-03  gain    15.56  gates  109 {'breaks the count': 81, 'fswap': 20, 'swap': 3, 'sign': 5}  rule table 787, top entropy 0.551, 4s  in blocks 838 of 1078 numbers (rules off by 3e-12)
+      all      +1.934e-03  gain    16.56  gates  108 {'breaks the count': 68, 'swap': 31, 'fswap': 5, 'sign': 4}  rule table 718, top entropy 0.555, 3s
+RESULT {"case": "n2s", "M": 8, "qubits": 20, "plain": 0.03202140252896868, "reorder": 0.03200154618360784, "keep": 0.03200248653830329, "parity": 0.0011359751798778461, "sym": 0.0011359751799062678, "all": 0.0014139151837326835}
+  size 16 start 0: plain +3.839e-03 (5 sweeps, rule table 111, top entropy 1.253, 30s)
+      reorder  +3.628e-03  gain     1.06  gates   18 {'fswap': 18}  rule table 106, top entropy 1.254, 1s
+      keep     +3.748e-03  gain     1.02  gates   23 {'swap': 13, 'fswap': 7, 'sign': 3}  rule table 231, top entropy 1.254, 2s
+      parity   +1.425e-05  gain   269.31  gates   88 {'breaks the count': 68, 'swap': 13, 'fswap': 4, 'sign': 3}  rule table 276, top entropy 0.465, 7s  in blocks 4525 of 4784 numbers (rules off by 9e-11)
+      sym      +1.425e-05  gain   269.31  gates   88 {'breaks the count': 67, 'swap': 13, 'fswap': 6, 'sign': 2}  rule table 276, top entropy 0.465, 7s  in blocks 4524 of 4784 numbers (rules off by 1e-10)
+      all      +1.409e-05  gain   272.48  gates   90 {'breaks the count': 70, 'swap': 14, 'fswap': 2, 'sign': 4}  rule table 276, top entropy 0.465, 12s
+  size 16 start 1: plain +3.839e-03 (5 sweeps, rule table 111, top entropy 1.253, 27s)
+      reorder  +3.628e-03  gain     1.06  gates   18 {'fswap': 18}  rule table 106, top entropy 1.254, 2s
+      keep     +3.748e-03  gain     1.02  gates   23 {'swap': 13, 'fswap': 7, 'sign': 3}  rule table 231, top entropy 1.254, 2s
+      parity   +1.443e-05  gain   265.96  gates   87 {'breaks the count': 70, 'swap': 11, 'fswap': 5, 'sign': 1}  rule table 308, top entropy 0.465, 9s  in blocks 4525 of 4784 numbers (rules off by 3e-09)
+      sym      +1.443e-05  gain   265.96  gates   87 {'breaks the count': 70, 'swap': 11, 'fswap': 5, 'sign': 1}  rule table 308, top entropy 0.465, 9s  in blocks 4524 of 4784 numbers (rules off by 8e-12)
+      all      +1.482e-05  gain   259.06  gates   87 {'breaks the count': 68, 'sign': 3, 'swap': 12, 'fswap': 4}  rule table 308, top entropy 0.465, 14s
+  size 16 start 2: plain +3.839e-03 (5 sweeps, rule table 111, top entropy 1.253, 23s)
+      reorder  +3.628e-03  gain     1.06  gates   18 {'fswap': 18}  rule table 106, top entropy 1.254, 1s
+      keep     +3.748e-03  gain     1.02  gates   23 {'swap': 13, 'fswap': 7, 'sign': 3}  rule table 231, top entropy 1.254, 2s
+      parity   +1.443e-05  gain   265.96  gates   88 {'breaks the count': 71, 'swap': 11, 'fswap': 5, 'sign': 1}  rule table 308, top entropy 0.466, 10s  in blocks 4525 of 4784 numbers (rules off by 8e-11)
+      sym      +1.443e-05  gain   265.96  gates   88 {'breaks the count': 71, 'swap': 11, 'fswap': 5, 'sign': 1}  rule table 308, top entropy 0.466, 11s  in blocks 4524 of 4784 numbers (rules off by 8e-11)
+      all      +1.482e-05  gain   259.06  gates   88 {'breaks the count': 70, 'swap': 12, 'fswap': 4, 'sign': 2}  rule table 308, top entropy 0.465, 17s
+RESULT {"case": "n2s", "M": 16, "qubits": 20, "plain": 0.0038386915515928877, "reorder": 0.0036282036405168583, "keep": 0.0037484423666711564, "parity": 1.4253951789555686e-05, "sym": 1.425395210219449e-05, "all": 1.408820307347014e-05}
+  size 32 start 0: plain +7.319e-06 (5 sweeps, rule table 111, top entropy 1.374, 25s)
+      reorder  +5.988e-06  gain     1.22  gates   18 {'fswap': 18}  rule table 106, top entropy 1.374, 19s
+      keep     +6.409e-06  gain     1.14  gates   25 {'swap': 11, 'fswap': 11, 'sign': 3}  rule table 231, top entropy 1.374, 9s
+      parity   +1.492e-06  gain     4.90  gates   85 {'breaks the count': 65, 'fswap': 7, 'sign': 3, 'swap': 10}  rule table 389, top entropy 0.458, 14s  in blocks 8112 of 14352 numbers (rules off by 6e-09)
+      sym      +1.492e-06  gain     4.90  gates   85 {'breaks the count': 65, 'fswap': 7, 'sign': 3, 'swap': 10}  rule table 389, top entropy 0.458, 17s  in blocks 8112 of 14352 numbers (rules off by 6e-09)
+      all      +1.492e-06  gain     4.90  gates   85 {'breaks the count': 66, 'sign': 2, 'fswap': 7, 'swap': 10}  rule table 389, top entropy 0.458, 15s
+  size 32 start 1: plain +7.336e-06 (5 sweeps, rule table 111, top entropy 1.374, 5s)
+      reorder  +5.988e-06  gain     1.23  gates   18 {'fswap': 18}  rule table 106, top entropy 1.374, 4s
+      keep     +6.409e-06  gain     1.14  gates   25 {'swap': 11, 'fswap': 11, 'sign': 3}  rule table 231, top entropy 1.374, 5s
+      parity   +1.492e-06  gain     4.92  gates   86 {'breaks the count': 66, 'fswap': 7, 'sign': 3, 'swap': 10}  rule table 389, top entropy 0.458, 26s  in blocks 8112 of 14352 numbers (rules off by 8e-10)
+      sym      +1.492e-06  gain     4.92  gates   86 {'breaks the count': 66, 'fswap': 7, 'sign': 3, 'swap': 10}  rule table 389, top entropy 0.458, 23s  in blocks 8112 of 14352 numbers (rules off by 6e-10)
+      all      +1.492e-06  gain     4.92  gates   86 {'breaks the count': 65, 'sign': 4, 'fswap': 7, 'swap': 10}  rule table 389, top entropy 0.458, 25s
+  size 32 start 2: plain +6.209e-06 (4 sweeps, rule table 111, top entropy 1.374, 4s)
+      reorder  +5.988e-06  gain     1.04  gates   18 {'fswap': 18}  rule table 106, top entropy 1.374, 2s
+      keep     +6.209e-06  gain     1.00  gates   24 {'swap': 9, 'fswap': 11, 'sign': 4}  rule table 231, top entropy 1.374, 2s
+Traceback (most recent call last):
+  File "/home/user/money/research/quantum/keep_run.py", line 84, in <module>
+    if which in lab: m.q = list(lab[which]); assert m.rules_hold(); best = camps(m, None); wb, wo, off = m.blocks(); extra = f"  in blocks {wb} of {wo} numbers (rules off by {off:.0e})"
+                                                                           ~~~~~^^^^^^^^^
+  File "/home/user/money/research/quantum/keep_lib.py", line 302, in camps
+    if not m.untangle(cands, room=room): break
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/user/money/research/quantum/keep_lib.py", line 241, in untangle
+    s.A[k], s.A[k + 1], _ = s.split(best[2].reshape(ml, 2, 2, mr), right, s.M * room)
+                            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/money/research/quantum/keep_lib.py", line 203, in split
+    ml, _, _, mr = th.shape; U, sv, Vh = np.linalg.svd(th.reshape(ml * 2, 2 * mr), full_matrices=False); m = min(M, int((sv > 1e-14 * sv[0]).sum()))
+                                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 1840, in svd
+    u, s, vh = gufunc(a, signature=signature)
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 153, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge

@@ -1,0 +1,8 @@
+H4 chain: 36 arrangements; lowest energy from the rule -2.1663874486, exact -2.1663874486, difference -3.6e-15, rule symmetric to 3e-16  PASS
+     without signs (what a walk with no cancelling heads for): -2.317021, which is -0.1506 from the exact energy
+     fair moves: 400000 walkers on one arrangement, one step: children on 13 arrangements, wanted on 14; largest miss 38 walkers where 383 were due  PASS
+water: 441 arrangements; lowest energy from the rule -75.0125782411, exact -75.0125782411, difference -7.1e-14, rule symmetric to 2e-15  PASS
+     without signs (what a walk with no cancelling heads for): -75.086131, which is -0.0736 from the exact energy
+     fair moves: 400000 walkers on one arrangement, one step: children on 46 arrangements, wanted on 48; largest miss 34 walkers where 408 were due  PASS
+nitrogen: 14400 arrangements, exact -107.65125568 (full matrix skipped)
+ALL PASS
