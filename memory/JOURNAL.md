@@ -555,4 +555,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   nothing disturbs the numbers by accident), then asked to remove the lock and what else is needed beside
   superposition, entanglement and an algorithm. Experiment 19 (`open_run.py`): the open machine checked, looking
   against measuring shown, and the price measured. In MEMORY.md under "Experiment 19".
+- The person asked: what if the numbers are neither read nor stored and only the final answer is taken at the
+  last step. Built experiment 20 (`path_run.py`), the sum over paths: it works with no list (60 units in 60 MB)
+  and the cost moves from room to time (the search at 5 units would take days). In MEMORY.md under
+  "Experiment 20".
 

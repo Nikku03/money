@@ -832,6 +832,25 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   first, growing without the cost doubling). What is missing is not an ingredient but room: one more unit
   doubles the list (50 units: 9 million GB). Two known ways round it: hardware where nature holds the list, or
   problems with structure that lets most of it be skipped (experiments 6 to 18).
+- Experiment 20 (2026-12-12; the person: "what if we dont read and dont store the numbers but extend it to last
+  step where we get only the final answer?"). `path_run.py`, `out/path_run.out`: the path machine, Feynman's sum
+  over paths (known science). A path is one definite arrangement after every step; a mixing step or small turn
+  forks it; the amplitude of a named final arrangement is the sum of the signed weights of the paths that end
+  there. No list is kept: a million paths at a time, 60 MB whatever the number of units. It answers the
+  amplitude of ONE named arrangement; it does not say which one to ask about. Declared readings: P1 holds (180
+  amplitudes on random steps of 10 to 14 units and the search at 2 to 4 units equal the list's, 1e-16). P2 holds
+  (60 units, 148 links, 20 forking steps, a small turn on every unit to close so all 2^60 arrangements are lit:
+  1,048,576 paths, 1.3 seconds a named arrangement, three amplitudes equal to a second way to nine digits; a
+  list would be 9.2e18 bytes). P3, the price: paths double with every forking step: the search needs 16 paths
+  at 2 units, 4,096 at 3, 16,777,216 at 4 (4.8 seconds, where the list holds 16 numbers), 1.1e12 at 5 (about 4
+  days, not run), 3.3e150 at 10. P4 holds: the answer is the small difference of plus and minus paths (4 units:
+  8,396,640 against 8,380,576), so 10 million random paths of the 5-unit search gave -65.8, -12.3, +61.9 for a
+  truth of +0.9996 (the sign problem of experiment 16 again). First run (`out/path_run_first.out`): P2's one
+  named amplitude was exactly zero in both ways, which checks nothing; the closing step was changed from mixing
+  steps to small turns and three arrangements named before P2 was read. How to say it: not storing is
+  possible; it swaps room for time. The list doubles with every unit, the paths with every forking step: wide
+  and short work suits paths, narrow and long work suits the list, and no way is known that keeps both small for
+  every task. A quantum computer walks every path at once.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
