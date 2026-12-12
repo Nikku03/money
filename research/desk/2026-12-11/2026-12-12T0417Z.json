@@ -1,0 +1,491 @@
+{
+ "asof": "2026-12-11",
+ "at": "2026-12-12T04:17:54Z",
+ "calls": [],
+ "case_sha": "b16bc787f5ee8733",
+ "check": "2026-12-12T0417Z",
+ "claims_noted": 13,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +1.2% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.2% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +0.2% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -6.1% since the close (its usual day: 3.7%)"
+  },
+  "f:RDNT:1": {
+   "text": "RDNT 8-K 8.01 at 2026-12-11T21:15Z: AND EXCHANGE COMMISSION -- Item 8.01 Other Events. Like many other U.S. healthcare companies, RadNet, Inc. (the \u201cCompany\u201d), is experiencing a recent increase in AI-driven attempted cybersecurity intrusions. In October 2026, the Company became aware of cybersecurity incidents affecting a customer of DeepHealth, Inc., a Company wholly-owned subsidiary (\u201cDeepHealth\u201d), which exploited a vulnerability in older versions of eRAD software to access data for a single c",
+   "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+  },
+  "h:VNDA": {
+   "text": "VNDA against the market, last sessions: 12-07 -2.2%, 12-08 -5.7%, 12-09 +6.1%, 12-10 +32.7%, 12-11 +3.4%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.4%, Nasdaq 100 (QQQ) +0.3%, Russell 2000 (IWM) +0.3%, S&P 500 futures +0.2%, VIX +0.0% (after the close)"
+  },
+  "m:RDNT": {
+   "text": "RDNT (RadNet, Inc.; Services-Medical Laboratories) -5.6% since the close (after the close), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:VNDA": {
+   "text": "VNDA (Vanda Pharmaceuticals Inc.; Pharmaceutical Preparations) -8.2% since the close (after the close), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "n:RDNT": {
+   "text": "RDNT accounts: market value $5.5 bn; cash and equivalents $750.6 m (2026-09-30; investments not counted); long-term debt $1.3 bn (2026-09-30); revenue $2.4 bn over the four quarters to 2026-09-30; net income $-22.4 m over the four quarters to 2026-09-30; that cash alone covers about 134.2 quarters of such losses"
+  },
+  "n:VNDA": {
+   "text": "VNDA accounts: market value $351.9 m; cash and equivalents $61.9 m (2026-09-30; investments not counted); revenue $229.3 m over the four quarters to 2026-09-30; net income $-274.8 m over the four quarters to 2026-09-30; that cash alone covers about 0.9 quarters of such losses"
+  },
+  "r:oil": {
+   "text": "the stocks that moved most with oil over the year, today: CF +0.5% (its rate implies -1.3%), OXY +0.4% (its rate implies -1.0%), EGY +0.9% (its rate implies -1.3%), LXU +0.4% (its rate implies -1.5%), GTE -0.4% (its rate implies -1.9%), KOS +0.8% (its rate implies -2.5%)"
+  },
+  "s1": {
+   "text": "2026-12-11T22:30Z finance.yahoo.com: Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA\u2122 Citing Third-Party Manufacturing Issues -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab), an investigational monoclonal antibody for the treatment of generalized pu",
+   "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-receives-fda-complete-223000876.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-11T1808Z), theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\": The price move and its two causes are reported (this morning's theme 2: a House resolution seeking to end US military action against Iran, and a forecast of lower world oil demand); the link from oil to yields to the wider market is a headline's claim and my inference. Oil is -5.6% (d:oil); Brent 'fell as much as 6.2%' to"
+  },
+  "t2": {
+   "text": "the last note (2026-12-11T1808Z), theme 'The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down': Reported. Before the open the whole group rose together (this morning's theme 1). In the session it split (my readings at 17:15Z): Broadcom +7.2%, Micron +7.0%, AMD +3.7%, Oracle +1.2%, Nvidia +0.9%; against CoreWeave -5.6%, Applied Digital -5.7%, TeraWulf -6.4%, and IREN -8% (reported). Lattice, a chip maker, is +10.5% after an analyst name"
+  },
+  "t3": {
+   "text": "the last note (2026-12-11T1808Z), theme 'The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt': Reported for RH; the contrast is my reading of the case file. RH is -18.9% (m:RH), after narrowing to -7.5% before the open. What came in between was three banks: Wells Fargo cut it to Equal Weight with a target of $85 from $175 and expects it to move 'sharply lower', naming weaker demand, higher rates, discounting, 'elevated debt le"
+  },
+  "t4": {
+   "text": "the last note (2026-12-11T1808Z), theme 'The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news': Inferred; no company has said anything. Brighthouse is -12.8% (m:BHF) on top of -11.9% on Thursday (my reading last night): about -23% in two sessions (my arithmetic). It has filed nothing and its newest story is Thursday's (s17). The other life insurers are down while the market is up 0.8%: Lincoln -2.9%, Prudential -2.1%, MetLife -2.0%, CNO -2.0%, Voya -1.5%"
+  },
+  "t5": {
+   "text": "the last note (2026-12-11T1808Z), theme \"Vanda's defence is on the record: its board rejected Bausch's $7.00 proposal and adopted a rights plan\": Verified from Vanda's own 8-K, filed at 14:00Z today (case 1f3fd3b2, now first-hand in all three parts): 'The Board adopted the Rights Agreement in response to an unsolicited, non-binding proposal received from Bausch Health Companies Inc. on November 30, 2026 to acquire all of the outstanding shares of Common Stock for $7.00 per share in cash', and th"
+  },
+  "t6": {
+   "text": "the last note (2026-12-11T1808Z), theme \"Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing\": Reported; the outage itself is on the record of its clients' filings (case 057fb29e). Principal is -6.2% (m:PFG) after -8.7% on Thursday (my reading): about -14.4% in two sessions (my arithmetic). New today, all reported: a customer update dated Thursday says outside specialists are helping, that savings 'remain secure and invested', and that it 'is still working to restor"
+  },
+  "x:RDNT": {
+   "text": "RDNT: the market carried +0.3% (beta 0.69); its industry (Services-Medical Laboratories, 13 stocks) moved -0.0%; left over after the market and its drivers -5.9%"
+  },
+  "x:VNDA": {
+   "text": "VNDA: the market carried +0.3% (beta 0.66); its industry (Pharmaceutical Preparations, 145 stocks) moved +0.0%; left over after the market and its drivers -8.4%"
+  }
+ },
+ "note": {
+  "backdrop": "Friday ended mixed, and weaker than it stood at midday. The S&P 500 closed +0.3% at 7,066, the Nasdaq +1.1%, the Dow -0.3% and small companies -0.3% (reported; my readings agree). At midday the S&P 500 fund was +0.8%: 'risk-on momentum ebbed in the final hour on questions about price stability and the AI trade' (reported). What the midday note watched for did happen: oil stayed down (-5.8% to $77.14, under $80 for the first time since August 7; reported), the 10-year yield ended about 0.05 of a point lower (my reading of the quote page), the airlines held their gains and the chip suppliers held theirs. But the wider market did not follow: five of the eleven sectors fell, energy, utilities, staples, health care and financials (reported). So the midday note's headline, that oil's fall is 'what lifted the market', was too wide. Oil lifted the airlines and eased yields; the index's small gain is the chip suppliers (theme 2). For the week the S&P 500 is -3.2%, the Dow -3.5% and the Nasdaq -2.5%; the S&P 500 is back under its 200-day average, and the fear gauge ended at 23.43 after touching 27.95 early on Friday (reported). The scan's own record shows the same storm: the ranges written at the closes of December 3 and December 4 held 49.5% and 50.7% of stocks at 2-in-3 and 82.2% and 84.1% at 9-in-10, the two weakest of the nineteen readings judged so far. By my count from the engine's prices, Friday's session alone left 119 of 2,446 stocks (4.9%) outside the 2-in-3 ranges of Thursday's scan and six outside the 9-in-10: Johnson Outdoors -27.8%, RH -22.6%, GameStop -17.6%, Brighthouse -15.9%, W&T Offshore -13.9% and Seven Hills Realty +11.4%. After the close (k): the S&P 500 fund +0.4%, the Nasdaq 100 fund +0.3%, small companies +0.3%; none of 2,447 stocks is outside its new 9-in-10 range and three are outside their 2-in-3. The watch's line 'oil -6.1% since the close' (d:oil) is Friday's own fall, counted from Thursday because Friday's bar for the oil future was not posted yet; it is not a second fall. What changed since the midday note: (1) the market gave back most of its gain in the last hour; (2) the fall of the companies that build data centres on borrowed money deepened, and after the close Nasdaq said CoreWeave leaves the Nasdaq-100 on December 21 (theme 2); (3) ChronoScale, the tenant of Soluna's billion-dollar lease, filed to raise up to $200 million from small investors at 8% (theme 2, verified, case c486a251); (4) RH and Brighthouse ended outside their 9-in-10 ranges (theme 3); (5) Principal at last filed its own report of the incident, and RadNet filed one of its own (theme 4; case 057fb29e is now first-hand); (6) the FDA's answer to Vanda came a day early and it is no for now, for manufacturing reasons (theme 5); (7) Icahn Enterprises, unexplained since Thursday, has a reported cause (theme 3). On federal funding, reported on Thursday as running out at midnight, I found nothing today either way: I do not know whether it lapsed.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "r:oil",
+   "t1",
+   "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-12T0417Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:14:28Z",
+    "quote": "risk-on momentum ebbed in the final hour on questions about price stability and the AI trade",
+    "says": "Kiplinger (Friday's close): the S&P 500 +0.3% to 7,066 (-3.2% for the week), the Nasdaq +1.1% (-2.5%), the Dow -0.3% to 48,993 (-3.5%, back under 50,000); momentum ebbed in the final hour; WTI -5.8% to $77.14, below $80 for the first time since August 7, -7.2% for the week; the House passed a war powers resolution on Thursday that is unlikely to pass the Senate by the end of the year; energy, utilities, staples, health care and financials fell; the VIX touched 27.95 and ended at 23.43; the S&P 500 is back below its 200-day average; Chevron -5.5% but still up more than 40% for the year; producer prices are due Tuesday and retail sales Wednesday; Micron reports next Thursday",
+    "tier": "reported",
+    "url": "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T22:05:17Z",
+    "quote": "investors are increasingly distinguishing between companies supplying critical AI infrastructure and those spending heavily to build it",
+    "says": "Motley Fool (Friday's close): Broadcom +8.72%, United Airlines +10.81%; Dell -8.85% following reports of supply-chain changes; Chevron -5.53%; investors are separating the companies that supply AI equipment from those spending heavily to build with it",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-12T01:00:00Z",
+    "quote": "As a result of the reconstitution, the following five companies will be removed from the index",
+    "says": "Nasdaq's release (Friday evening): the yearly changes to the Nasdaq-100 take effect before the open on Monday, December 21, 2026. Added: Anthropic (under the fast-entry rule, as announced December 3), General Motors, Hilton, Kimberly-Clark and Medline. Removed: Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T20:21:23Z",
+    "quote": "There is going to be no cash bailout of this industry",
+    "says": "TIKR (Friday): a US senator said on television there will be no cash bailout of the AI industry, cloud companies included; Oracle's free cash flow was negative $23.7 billion in fiscal 2026 and its total debt reached $167 billion; Oracle reports on December 14",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/no-cash-bailout-for-ai-says-senator-schiff-oracles-bondholders-should-listen?ref=yahoofinance&tlnk=yf-261211-xfvf5fj4&.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T18:08:37Z",
+    "quote": "We believe Google demand is increasing",
+    "says": "24/7 Wall St. (Friday): Broadcom rose after Citi, in a note of December 10, wrote that Google's demand is increasing and kept its Buy rating, a month after a report that Google had cut its 2027 chip orders sent Broadcom to a 52-week low",
+    "ticker": "AVGO",
+    "tier": "opinion",
+    "url": "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:42:00Z",
+    "quote": "We are a majority-owned subsidiary of Applied Digital Corporation",
+    "says": "ChronoScale Holdings' prospectus supplement (Dec 11): it is a majority-owned subsidiary of Applied Digital; it offers up to 200,000 shares of Series D Redeemable Preferred Stock at $1,000 a share ($200 million at most) through a dealer manager; the preferred pays a cumulative 8.0% a year, is not listed, and a holder may ask for redemption subject to fees; selling commission and dealer manager fee take $80 of each $1,000, leaving $184 million at most; the minimum purchase is generally $5,000; the proceeds are for working capital and general corporate purposes",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056439/form424b5.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:30:00Z",
+    "quote": "with a total contract value of approximately $1.053 billion in base rent over the initial term",
+    "says": "Soluna's release (8-K exhibit, Dec 11): the venture owned 51% by Applied Digital and 49% by Soluna signed a 10-year lease with ChronoScale, a listed company majority-owned by Applied, worth about $1.053 billion in base rent over the initial term",
+    "ticker": "SLNH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:56:00Z",
+    "quote": "identified suspicious activity in the Company",
+    "says": "Principal's 8-K (Dec 11, after the close): on December 2 it identified suspicious activity in its technology environment and took certain systems offline to protect customer information; it believes the activity is contained; certain systems are already being restored; it does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results; the investigation of scope and impact continues",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T22:21:00Z",
+    "quote": "to establish a $450 million commercial paper program",
+    "says": "Principal's second 8-K (Dec 11): on December 9 it amended its $900 million credit facility, splitting it into two $450 million tranches and adding the parent and a subsidiary as borrowers; on December 11 the subsidiary set up a $450 million commercial paper program, backed by one tranche, for general corporate purposes; no notes have been issued",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/tm2631756d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:35:00Z",
+    "quote": "as an outage remains unresolved for a ninth consecutive day",
+    "says": "CBS News (Friday): Principal's retirement accounts were inaccessible for a ninth straight day; two customers are suing, saying the outage stopped them from withdrawing or moving money; Principal says savings are secure and remain invested",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:15:00Z",
+    "quote": "is experiencing a recent increase in AI-driven attempted cybersecurity intrusions",
+    "says": "RadNet's 8-K (Dec 11, after the close): it reports a recent increase in AI-driven attempted intrusions and three incidents at its DeepHealth software unit: in October (one customer's data reached through older software), in November (a third-party integration server) and in December (DeepHealth's cloud environment, where taking services offline interrupted some customers and some of RadNet's own centres); patient data may have been exposed; outside experts are engaged; it has incurred and expects more expenses",
+    "ticker": "RDNT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T22:30:00Z",
+    "quote": "the CRL does not identify any deficiencies relating to the clinical efficacy or safety",
+    "says": "Vanda's release (Friday, 22:30Z, as carried on Yahoo): the FDA issued a Complete Response Letter for QUIMILZA (imsidolimab), naming two manufacturing matters at a third-party facility: deficiencies found at an inspection, and more validation of how vials are capped; no deficiency in efficacy or safety is named, and the label text is agreed; Vanda will work with the manufacturer and the FDA",
+    "ticker": "VNDA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-receives-fda-complete-223000876.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-12T02:22:36Z",
+    "quote": "following reports that bondholders have split into two rival factions amid an ongoing debt fight",
+    "says": "Insider Monkey via Yahoo (Friday night): Icahn Enterprises rose 16.67% after a newspaper reported that its bondholders have formed two groups, each with its own law firm, to prepare for talks with the company about its debt; as much as $1.4 billion of bonds fall due in May 2027; both groups are weighing new financing with bond exchanges",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-iep-just-pulled-022236956.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T12:30:00Z",
+    "quote": "a decrease of $31.9 million",
+    "says": "Johnson Outdoors' results (Dec 11): fourth-quarter sales $103.9 million, $31.9 million less than a year earlier; the year's sales $629.0 million, up 6%",
+    "ticker": "JOUT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T16:44:36Z",
+    "quote": "GameStop stock was down 10% in Friday morning trading, paring some of its earlier losses",
+    "says": "Yahoo Finance (Friday): GameStop fell after filing to sell up to 600 million new shares; the proceeds could fund the cash part of its offer for eBay",
+    "ticker": "GME",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T14:42:15Z",
+    "quote": "The delay looks like progress: Corcept and the FDA are negotiating the drug",
+    "says": "TIKR (Friday): Corcept rose after the FDA moved its decision on relacorilant to March 17, 2027 while the two sides negotiate the label",
+    "ticker": "CORT",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/corcept-soars-7-as-fda-extends-relacorilant-review-amid-detailed-negotiations?ref=yahoofinance&tlnk=yf-261211-pq596g6x&.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "It kept falling through the afternoon with nothing new but its annual report, filed at 18:12Z, which I have not read. The midday reasoning stands: the year's profit rested on one-off tariff refunds and the quarter was the weak part.",
+    "cause": "Its own results, as in the midday note: fourth-quarter sales of $103.9 million, 'a decrease of $31.9 million'. It closed -27.8% (my reading), from -22.8% at midday: the largest fall of the session in the scan and far outside its 9-in-10 range (-12%..+14%).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/788329/000117184326008002/exh_991.htm"
+    ],
+    "kind": "verified",
+    "t": "JOUT"
+   },
+   {
+    "beneath": "Nothing new was filed on Friday; the fall widened with the market's last hour. The question is still what the cash is for (the offer for eBay), not the share count alone.",
+    "cause": "Its filing on Thursday evening to sell up to 600 million new shares (reported here; first-hand in case d17e4ba9). It closed -17.6% (my reading), from -14.8% at midday, outside its 9-in-10 range (-8%..+8%).",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/article/gamestop-stock-drops-on-new-fundraising-effort-investors-dont-seem-to-love-the-idea-165928123.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "t": "GME"
+   },
+   {
+    "beneath": "Still no 8-K naming March 17, 2027, only a notice of a proposed sale of shares, so the engine's FDA calendar still shows December 17 for Corcept: that entry is stale.",
+    "cause": "The FDA's 90-day extension of its review. It closed +8.0% (my reading), where it stood at midday, against +24.6% before Friday's open.",
+    "evidence": [
+     "https://www.tikr.com/blog/corcept-soars-7-as-fda-extends-relacorilant-review-amid-detailed-negotiations?ref=yahoofinance&tlnk=yf-261211-pq596g6x&.tsrc=rss"
+    ],
+    "kind": "reported",
+    "t": "CORT"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Two things. First, what moved oil is thin: a vote in the House that the press itself calls 'unlikely to pass the Senate by the end of the year', plus a demand forecast. The stocks moved as if a year's war premium were ending (Chevron is 'still up more than 40% for the year'; reported), on news that may not survive the Senate: my inference is that the airlines' and oil stocks' moves are the most exposed of Friday's to being taken back. Second, why the relief did not spread: the week's two worries are the central bank and the debt behind the data centres, and cheaper fuel settles neither. A wrap called Friday's mood 'easing inflation at the headline level, i.e. fuel costs' (opinion); the last hour says the market did not take that as enough.",
+    "cause": "Reported. Oil ended -5.8% at $77.14, 'holding below $80 for the first time since August 7', and -7.2% for the week. The closes (my readings): United +10.8%, JetBlue +14.7%, Frontier +13.9%, American +9.3%, Delta +6.8%, Southwest +6.8%; Chevron -5.5%, Exxon -5.3% (my reading; Exxon is not a stock of this scan), Occidental -4.7%, Halliburton -8.0%, and W&T Offshore -13.9%, outside its 9-in-10 range (-12%..+15%) with no filing and no story. After the close the oil stocks are flat to slightly up (r:oil).",
+    "evidence": [
+     "t1",
+     "d:oil",
+     "r:oil",
+     "d:10-year yield",
+     "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "As at midday: fuel is a large cost for an airline and the whole of a producer's revenue. What did not work is the third link the midday note leaned on, from oil to yields to the whole market: yields did end lower, yet staples, utilities, health care and financials fell anyway (reported).",
+    "members": [
+     "UAL",
+     "DAL",
+     "AAL",
+     "LUV",
+     "JBLU",
+     "ULCC",
+     "CVX",
+     "OXY",
+     "HAL",
+     "WTI"
+    ],
+    "name": "Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide",
+    "watch": "Confirm: the Senate takes up the resolution; oil stays under $80; producer prices on Tuesday, December 15, come in soft. Kill: the resolution dies or fighting resumes and oil turns up; the airlines give back Friday's gain."
+   },
+   {
+    "beneath": "The numbers of that chain, from the two filings. The lease is about $105 million of base rent a year (case b412c7d4). The offering can bring at most $200 million, of which $80 in every $1,000 goes in selling commission and dealer fee, so $184 million reaches the company: less than two years of that rent (my arithmetic). It then owes 8.0% a year on the full $1,000, which is about 8.7% on what it received (8.0 / 0.92, my arithmetic), and holders may ask for their money back. The stated use is 'working capital and general corporate purposes'; the filing does not mention the lease, so the tie between the two is the same-day timing and my inference, not a stated fact. What it shows either way: a company in this chain is raising money a few thousand dollars at a time from individuals, at a cost near 9% plus 8% up front, in the week its lenders' doubts became the market's story. That is one of the signs the midday note said would confirm the theme ('pays far more to borrow'), though I have no figure for what a bank would have charged it. Soluna's round trip, +25.3% before the open to -9.4% at the close, is the market working out that the lease is a promise from its own partner's subsidiary (my inference; the press made the same point at midday). In proportion: $200 million is 15% of ChronoScale's market value and 3.5 times Soluna's (the case card). CoreWeave's removal adds forced selling to a stock already down on the same worry; the effect of an index change on a price is untested here.",
+    "cause": "Three layers. Verified from ChronoScale Holdings' own prospectus supplement, filed Friday at 21:42Z (case c486a251, first-hand): 'We are a majority-owned subsidiary of Applied Digital Corporation'; it offers up to 200,000 shares of redeemable preferred stock at $1,000 each, $200 million at most, paying 8.0% a year, sold through a dealer manager with a minimum purchase of generally $5,000. ChronoScale is the tenant that signed the 10-year lease 'with a total contract value of approximately $1.053 billion in base rent' which lifted Soluna 25.3% before Friday's open (Soluna's own release; case b412c7d4). Reported: the closes split further than at midday (my readings): Broadcom +8.7%, Lattice +9.0%, Micron +6.6%, AMD +3.1%, Nvidia +1.6%; against IREN -12.2%, TeraWulf -9.4%, Soluna -9.4%, Applied Digital -8.4%, CoreWeave -7.2%, and Dell -8.85% 'following reports of supply-chain changes' (reported). Reported, after the close: Nasdaq removes CoreWeave from the Nasdaq-100 before the open on Monday, December 21. Also reported: a senator said 'There is going to be no cash bailout of this industry', cloud companies included; and a bank's note that Google's demand 'is increasing' helped Broadcom (opinion).",
+    "evidence": [
+     "t2",
+     "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056439/form424b5.htm",
+     "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+     "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html?.tsrc=rss",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss",
+     "https://www.tikr.com/blog/no-cash-bailout-for-ai-says-senator-schiff-oracles-bondholders-should-listen?ref=yahoofinance&tlnk=yf-261211-xfvf5fj4&.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/?.tsrc=rss",
+     "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "mechanism": "For the split: the press now says it in so many words, that investors are 'distinguishing between companies supplying critical AI infrastructure and those spending heavily to build it'. For the index: funds that copy the Nasdaq-100 must sell a stock that leaves it by the day the change takes effect (how such funds work; the size of that selling I have not measured). For ChronoScale: the money runs in a chain, from small investors to ChronoScale, from ChronoScale as rent to the venture that owns the building (Applied Digital 51%, Soluna 49%), and from the venture to whoever lends against the building.",
+    "members": [
+     "CHRN",
+     "APLD",
+     "SLNH",
+     "CRWV",
+     "IREN",
+     "WULF",
+     "AVGO",
+     "MU",
+     "NVDA",
+     "AMD",
+     "LSCC",
+     "ORCL"
+    ],
+    "name": "The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/no-cash-bailout-for-ai-says-senator-schiff-oracles-bondholders-should-listen?ref=yahoofinance&tlnk=yf-261211-xfvf5fj4&.tsrc=rss"
+      ],
+      "t": "ORCL",
+      "why": "it reports after the close on Monday, December 14, with $167 billion of debt and negative free cash flow (reported); the first builder to speak after this week; untested"
+     },
+     {
+      "evidence": [
+       "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss"
+      ],
+      "t": "MU",
+      "why": "reported as due Thursday, December 17; it rose with the suppliers and what it says about who is ordering would test the split; untested"
+     },
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056439/form424b5.htm",
+       "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm"
+      ],
+      "t": "APLD",
+      "why": "it owns most of ChronoScale and 51% of the venture, so it sits on both sides of the lease; how much of the preferred is sold will show in later filings; untested"
+     }
+    ],
+    "watch": "Confirm: ChronoScale's later filings show the preferred selling slowly or the rate raised; a builder cuts actual spending; Oracle on Monday speaks of slowing its building. Kill: a builder closes ordinary bank or bond financing; the builders recover with the suppliers."
+   },
+   {
+    "beneath": "RH's net debt of $2,276 million now stands against a market value of about $1.24 billion ($1.6 billion at Thursday's close less 22.6%): about 1.8 times, against 1.4 times on Thursday night (my arithmetic). Brighthouse's fall has no fact under it that I can find, and that is the point to hold on to: a move this size with nothing published is either ahead of news or a forced seller, and I cannot tell which. It is the one name in this theme I would not explain as 'debt' with any confidence.",
+    "cause": "Inferred for the group; one part is reported. RH closed -22.6% (my reading), outside the 9-in-10 range of Thursday's scan (-21%..+26%), with nothing filed since its corrected outlook on Friday morning. Brighthouse closed -15.9%, just outside its 9-in-10 range (-16%..+19%, before rounding -15.5%), with no filing and no story for a second day: about -25.9% in two sessions (my arithmetic on -11.9% and -15.9%). The other life insurers fell again: Lincoln -4.8%, MetLife -3.1%, Prudential -2.9% (my readings), and financials were one of the five sectors that fell (reported). Reported: Icahn Enterprises rose 16.67% 'following reports that bondholders have split into two rival factions amid an ongoing debt fight', each with a law firm, ahead of as much as $1.4 billion of bonds due in May 2027.",
+    "evidence": [
+     "t3",
+     "t4",
+     "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-iep-just-pulled-022236956.html?.tsrc=rss",
+     "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "The central bank raised rates on Wednesday and more rises are expected (this morning's note). A company that must refinance soon pays the new rate; the market marks its shares down first and hardest. For RH that was said aloud by three banks on Friday (the midday note). For Brighthouse nobody has said anything: I infer it from its debt against its value (the midday note) and from the group falling together. Icahn Enterprises is the same root turned round: its units rose because creditors getting organised makes a negotiated exchange likelier than a disorderly one (my inference; the report does not say why the units rose).",
+    "members": [
+     "RH",
+     "BHF",
+     "MET",
+     "PRU",
+     "LNC",
+     "IEP"
+    ],
+    "name": "Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise",
+    "watch": "Confirm: a rating action or a filing from Brighthouse; RH borrowing against its real estate; an exchange offer from Icahn Enterprises. Kill: Brighthouse explains itself and recovers; the insurers rise with the market on Monday."
+   },
+   {
+    "beneath": "Three things lie under this. One: Principal's shares lost about a sixth in two sessions over an incident its own filing now calls not material; if the company is right, most of that fall priced silence, not damage. But 'not material' is its present belief, the investigation 'continues', and only 'certain systems' are back on the ninth day. Two: the same evening Principal filed a second 8-K: its credit line was reshaped on December 9 and a new $450 million commercial paper program set up on December 11, with no notes issued and 'general corporate purposes' given. It may be ordinary treasury work that happens to fall in the outage; a firm wanting more cash within reach during one would file the same words. I do not know which, and say so. Three: RadNet is the first company in this thread to name a cause on the record, 'AI-driven' attempts, and to say it is 'like many other U.S. healthcare companies'. That makes three listed companies in one week with security trouble (Principal, Huntington by claim, RadNet). Nothing I read ties them to one attacker or one method; the common thread is RadNet's own sentence, and it is a company's claim.",
+    "cause": "Verified from the two companies' own 8-Ks, both filed after Friday's close. Principal (case 057fb29e, now first-hand): on December 2 it 'identified suspicious activity in the Company's technology environment' and took certain systems offline; it believes the activity is contained, has 'certain systems already being restored', and does not believe the incident has had or is likely to have a material impact on its finances. RadNet (f:RDNT:1): it 'is experiencing a recent increase in AI-driven attempted cybersecurity intrusions' and lists three incidents at its DeepHealth software unit, in October, November and December; the December one interrupted some customers and some of RadNet's own centres, and patient data may have been exposed. Principal closed -8.6% (my reading), about -16.6% in two sessions (my arithmetic), and was about 5% above that close in late trading (my reading at 00:27Z). RadNet is -5.6% after the close (m:RDNT). Huntington closed -6.6% (my reading) and has still filed nothing on the breach a group claims; the one new article on it is behind a paywall and I did not read it.",
+    "evidence": [
+     "t6",
+     "m:RDNT",
+     "x:RDNT",
+     "f:RDNT:1",
+     "n:RDNT",
+     "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
+     "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/tm2631756d1_8k.htm",
+     "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "An outage costs a record-keeper in three ways: what it owes clients for the days lost, clients who leave, and lawsuits (two customers are suing; reported). A statement on the record that the damage is not material removes the worst case from the price, which fits the rise in late trading (my inference).",
+    "members": [
+     "PFG",
+     "RDNT",
+     "HBAN"
+    ],
+    "name": "Security incidents go on the record: Principal files at last and says 'not material'; RadNet files three incidents and names AI-driven attacks",
+    "watch": "Confirm: Principal restores transactions and repeats 'not material' with a cost; commercial paper stays unissued. Kill: Principal says customer data was taken, or issues notes at once; an 8-K from Huntington; more companies name AI-driven intrusions."
+   },
+   {
+    "beneath": "The fall is small for a refusal because another price sits under the stock: Bausch's unsolicited $7.00 a share, which Vanda's board rejected on Thursday while adopting a rights plan (case 1f3fd3b2, first-hand). The stock rose 32.7% against the market on that proposal (h:VNDA). My inference: the letter weakens the board's case that $7.00 is too low, since the approval it could have pointed to is now months away, and it leaves Bausch free to hold, raise or walk. The engine's note on Vanda's cash (n:VNDA, about 0.9 quarters of losses) leaves out its investments, so I do not lean on it. The engine's record for thinly traded stocks across an FDA decision (2024-2026, 41 decisions: median -6.8%, 27% rose; U3a PASS) is a group's record, not a call on Vanda; this decision joins the forward record, from Friday's close to Monday's.",
+    "cause": "Reported, from Vanda's own release as carried on a press page (case 7f1e7cf9: press only until Vanda files it). The FDA issued a Complete Response Letter for QUIMILZA, the drug whose decision date was Saturday, December 12. It names two matters at a third-party manufacturer; 'the CRL does not identify any deficiencies relating to the clinical efficacy or safety', and the label text is agreed. Vanda is -8.2% after the close (m:VNDA), after rising 3.6% in the session: about -4.9% against Thursday's close (my arithmetic).",
+    "evidence": [
+     "t5",
+     "m:VNDA",
+     "x:VNDA",
+     "h:VNDA",
+     "n:VNDA",
+     "s1",
+     "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-receives-fda-complete-223000876.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "The drug cannot be sold until the factory's problems are fixed and the FDA looks again; that is delay, with its cost, not a finding against the drug.",
+    "members": [
+     "VNDA",
+     "BHC"
+    ],
+    "name": "Vanda: the FDA's answer came a day early, and it is no for now, over a contractor's factory",
+    "watch": "Confirm: an 8-K from Vanda; a date for answering the FDA; Bausch's next step. Kill: Bausch withdraws; the factory's problems prove larger than two items."
+   },
+   {
+    "beneath": "The list says something about the year: a truck line, a chip maker and a company that rents out AI computers leave; a car maker, a hotel company and a maker of household paper goods enter beside the AI company. Size, not fashion, decides the list. For this desk the one that matters is CoreWeave, because it joins theme 2: a stock sold all week on doubts about its debt now has a date by which index funds must sell it too.",
+    "cause": "Reported from Nasdaq's release on Friday evening. In: Anthropic (under the index's fast-entry rule, as announced December 3), General Motors, Hilton, Kimberly-Clark and Medline. Out: Alnylam, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line. The changes 'become effective prior to market open on Monday, December 21, 2026'. The release came after late trading ended, so no price has answered it yet.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "Funds that copy the index buy the five that enter and sell the five that leave by the effective date. That is how such funds work; whether it moves these prices beyond their usual ranges is not tested in this repo.",
+    "members": [
+     "CRWV",
+     "MCHP",
+     "ODFL",
+     "DXCM",
+     "ALNY",
+     "GM",
+     "HLT",
+     "KMB"
+    ],
+    "name": "The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html?.tsrc=rss"
+      ],
+      "t": "CRWV",
+      "why": "index funds must sell by December 21 on top of the week's selling; whether that shows in the price is untested"
+     }
+    ],
+    "watch": "Confirm or kill is simply Monday's trading in the ten names and the days into December 21; the scan's ranges are the baseline."
+   }
+  ],
+  "threads": [
+   "Monday Dec 14: Vanda and Principal at the open; the ten Nasdaq-100 names; Oracle reports after the close.",
+   "The week: producer prices Tuesday Dec 15, retail sales Wednesday Dec 16, Micron Thursday Dec 17; the Senate on the war powers resolution; federal funding (status unknown to me).",
+   "AI money: how ChronoScale's preferred sells (case c486a251); CoreWeave into Dec 21; Broadcom's 10-K (case b2100d96).",
+   "Debt: Brighthouse (any filing, statement or rating action); RH; Icahn Enterprises' bondholder talks.",
+   "Security: Principal's restoration and whether commercial paper is issued; Huntington's 8-K; RadNet; who else names AI-driven intrusions.",
+   "Vanda: its 8-K, Bausch's next step (cases 7f1e7cf9, 1f3fd3b2). Corcept: an 8-K naming March 17, 2027.",
+   "Unexplained and still open: Seven Hills, Consensus Cloud, Republic Bancorp, VSE; W&T Offshore's size; from Thursday Xerox, Community Health, GeneDx.",
+   "Nu Skin and Modexus calls (judged at the close of Wednesday Dec 16). Against the analysts: readout 3 on Dec 18."
+  ],
+  "unexplained": [
+   {
+    "t": "SEVN",
+    "tried": "Seven Hills Realty closed +11.4%, outside its 9-in-10 range (-9%..+10%) for the session. No filing since December 9 and no story in its feed."
+   },
+   {
+    "t": "CCSI",
+    "tried": "-5.5% after the close, outside its 2-in-3 range. No filing since the close and no story (m:CCSI); it may be a thin late print."
+   },
+   {
+    "t": "RBCAA",
+    "tried": "Republic Bancorp closed -6.6%, as at both earlier checks on Friday. No filing, no story; third check without a cause."
+   },
+   {
+    "t": "VSEC",
+    "tried": "VSE closed +8.8% (from +11.6% at midday). No filing, no story; its aerospace partners rose with the airlines, which may be part of it."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-12T04:30:27Z",
+ "sourced": {
+  "CORT": "press only",
+  "GME": "press only",
+  "JOUT": "the company's own filing or release",
+  "Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide": "press only",
+  "Security incidents go on the record: Principal files at last and says 'not material'; RadNet files three incidents and names AI-driven attacks": "the company's own filing or release",
+  "The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash": "the company's own filing or release",
+  "The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21": "press only",
+  "Vanda: the FDA's answer came a day early, and it is no for now, over a contractor's factory": "press only",
+  "Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise": "press only"
+ }
+}

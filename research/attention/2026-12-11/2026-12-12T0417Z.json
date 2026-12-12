@@ -1,0 +1,657 @@
+{
+ "check": "2026-12-12T0417Z",
+ "asof": "2026-12-11",
+ "built_at": "2026-12-12T04:24:17Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 53,
+ "focus": [
+  {
+   "t": "VNDA",
+   "company": "Vanda Pharmaceuticals Inc.",
+   "move": -0.08173539518900352,
+   "z": -1.6125345686550265,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.47831217276608845,
+   "parts": {
+    "surprise": 0.059,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "in the last note's theme \"Vanda's defence is on the record: its board rejected Bausch's $7.00 proposal and adopted a rights plan\"",
+    "cash covers about 0.9 quarters of losses"
+   ],
+   "attention": 0.14870718164196906,
+   "bars": 19,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-receives-fda-complete-223000876.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T22:30:00Z",
+     "key": [
+      "Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab), an investigational monoclonal antibody for the treatment of generalized pustular psoriasis (GPP).",
+      "Vanda Logo The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved.",
+      "Vanda intends to work closely with its manufacturing partner and the FDA to address the identified deficiencies and pursue approval of QUIMILZA\u2122 as expeditiously as possible. \"Patients living with generalized pustular psoriasis need new treatment options,\" said Mihael H.",
+      "Vanda holds an exclusive global license for the development and commercialization of QUIMILZA\u2122.",
+      "About Vanda Pharmaceuticals Inc.",
+      "Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P 500 7,066.17 +19.60 +0.28% Dow 30 48,993.90 -154.70 -0.31% Nasdaq 23,587.96 +253.66 +1.09% Russell 2000 2,646.16 -6.87 -0.26% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.25 -2.98 -11.36% Gold 3,753.40 +7.60 +0.20% Bitcoin USD 47,452.13 +796.68 +1.71% Crude Oil Jan 27 76.95 -4.96 -6.06% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA\u2122 Citing Third-Party Manufacturing Issues PR Newswire Fri, December 11, 2026 at 2:30 PM PST 4 min read VNDA -4.82% No deficiencies cited regarding clinical efficacy or safety Agreement reached on prescribing information and product labeling WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab), an investigational monoclonal antibody for the treatment of generalized pustular psoriasis (GPP). Vanda Logo The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved. The first relates to deficiencies identified during an FDA inspection of a third-party manufacturing facility. The second concerns additional validation of the vial capping and crimping process at the same facility to demonstrate container closure integrity. Importantly, the CRL does not identify any deficiencies relating to the clinical efficacy or safety of QUIMILZA\u2122. The FDA also acknowledged agreement on the proposed prescribing information and carton and container labeling. Vanda intends to work closely with its manufacturing partner and the FDA to address the identified deficiencies and pursue approval of QUIMILZA\u2122 as expeditiously as possible. \"Patients living with generalized pustular psoriasis need new treatment options,\" said Mihael H. Polymeropoulos, M.D., President, Chief Executive Officer and Chairman of the Board of Vanda. \"We remain committed to bringing this important therapy to these patients and we are confident that we can address the FDA's comments expeditiously.\" About QUIMILZA\u2122 QUIMILZA\u2122 is a fully humanized IgG4 monoclonal antibody that inhibits IL-36 receptor signaling and is being developed for GPP, a rare orphan indication. Regulatory and patent exclusivity for QUIMILZA\u2122 is expected to extend into the late 2030s. Vanda holds an exclusive global license for the development and commercialization of QUIMILZA\u2122. About Vanda Pharmaceuticals Inc. Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients. For more on Vanda Pharmaceuticals Inc., please visit www.vandapharma.com and follow us on X @vandapharma. CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS Various statements in this press release, including but not limited to statements regarding Vanda's plans and required timing to address the deficiencies identified in the CRL, the potential approval of QUIMILZA\u2122, and Vanda's expectation that regulatory and patent exclusivity for QUIMILZA\u2122 will extend to the late 2030s, are \"forward-looking statements\" under the securities laws. All statements other than statements of historical fact are statements that could be deemed forward-looking statements. Forward-looking statements are based upon current expectations and assumptions that involve risks, changes in circumstances and uncertainties. Important factors that could cause actual results to differ materially from those reflected in Vanda"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...bout $264m to about $140m and Fanapt loses exclusivity Nov 2027; could offer more after diligence. Vanda's Dec 12 PDUFA date is for imsidolimab (generalized pustular psoriasis); n:VNDA market value $258.2m, revenue $229.3m, net loss $274.8m (four quarters); at $7.00 \u2248 $423m \u2248 1.8\u00d7 revenue (my arithmetic)...."
+    },
+    {
+     "at": "2026-11-30",
+     "kind": "me",
+     "text": "... So I won't quote a size range for any decision. I'll only show each stock's normal two-day move, as a floor. **What it says about the coming decisions (next 45 days)** - **Vanda (VNDA), Dec 12** is the only one in the thin group. It trades about $4.2M a day and its normal two-day move is 6.5%. Its group's record is the one above: most fell, but about 1 in 4 rose. - Exelixis, Corcept, Praxis, Viatris, Cogent, ImmunityBio, Mineralys and ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -1.6125345686550265,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.48,
+      0.02982
+     ],
+     [
+      "RCUS",
+      0.44,
+      0.0
+     ],
+     [
+      "XNCR",
+      0.43,
+      -0.01082
+     ],
+     [
+      "DNTH",
+      0.43,
+      0.0
+     ],
+     [
+      "STOK",
+      0.42,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PFG",
+   "company": "PRINCIPAL FINANCIAL GROUP INC",
+   "move": 0.05337,
+   "z": 3.35234640489638,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.45,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "81 stocks moved closely with it over the year",
+    "in the last note's theme \"Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing\""
+   ],
+   "attention": 0.11745371903376298,
+   "bars": 10,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-11T21:56:38Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1126328/000110465926136587 Parent Directory Name Size Last Modified 0001104659-26-136587-index-headers.html 2026-12-11 16:56:38 0001104659-26-136587-index.html 2026-12-11 16:56:38 0001104659-26-136587.txt 2026-12-11 16:56:38 0001104659-26-136587-xbrl.zip 10801 2026-12-11 16:56:38 FilingSummary.xml 1636 2026-12-11 16:56:38 MetaLinks.json 39325 2026-12-11 16:56:38 pfg-20261202.xsd 3014 2026-12-11 16:56:38 pfg-20261202_lab.xml 34239 2026-12-11 16:56:38 pfg-20261202_pre.xml 22359 2026-12-11 16:56:38 R1.htm 38049 2026-12-11 16:56:38 report.css 2766 2026-12-11 16:56:38 Show.js 1084 2026-12-11 16:56:38 tm2631756d2_8k.htm 26637 2026-12-11 16:56:38 tm2631756d2_8k_htm.xml 3069 2026-12-11 16:56:38 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-11T22:21:02Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1126328/000110465926136606 Parent Directory Name Size Last Modified 0001104659-26-136606-index-headers.html 2026-12-11 17:21:02 0001104659-26-136606-index.html 2026-12-11 17:21:02 0001104659-26-136606.txt 2026-12-11 17:21:02 0001104659-26-136606-xbrl.zip 11877 2026-12-11 17:21:02 FilingSummary.xml 1636 2026-12-11 17:21:02 MetaLinks.json 39325 2026-12-11 17:21:02 pfg-20261209.xsd 3014 2026-12-11 17:21:02 pfg-20261209_lab.xml 34239 2026-12-11 17:21:02 pfg-20261209_pre.xml 22359 2026-12-11 17:21:02 R1.htm 38049 2026-12-11 17:21:02 report.css 2766 2026-12-11 17:21:02 Show.js 1084 2026-12-11 17:21:02 tm2631756d1_8k.htm 32118 2026-12-11 17:21:02 tm2631756d1_8k_htm.xml 3069 2026-12-11 17:21:02 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...pact to customer data or customer accounts\". Yahoo video 14:38Z: Huntington aware of a cyber incident; KBW bank index in a bear market; attacks reported in Australia. No filing by PFG or HBAN since 11:00Z...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.35234640489638,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MET",
+      0.69,
+      0.00203
+     ],
+     [
+      "PRU",
+      0.61,
+      0.00529
+     ],
+     [
+      "CNO",
+      0.6,
+      0.0
+     ],
+     [
+      "PRI",
+      0.59,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.59,
+      -0.00511
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RDNT",
+   "company": "RadNet, Inc.",
+   "move": -0.05592910565417797,
+   "z": -2.3121099168800896,
+   "wave": 0.1163230687379837,
+   "mover": true,
+   "score": 0.29037138209607655,
+   "parts": {
+    "surprise": 0.061,
+    "unexplained": 1.0,
+    "news": 0.5,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-11T21:15Z"
+   ],
+   "attention": 0.03105643064007245,
+   "bars": 4,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-11T21:15:15Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/790526/000168316826009451 Parent Directory Name Size Last Modified 0001683168-26-009451-index-headers.html 2026-12-11 16:15:15 0001683168-26-009451-index.html 2026-12-11 16:15:15 0001683168-26-009451.txt 2026-12-11 16:15:15 0001683168-26-009451-xbrl.zip 12665 2026-12-11 16:15:15 FilingSummary.xml 1621 2026-12-11 16:15:15 MetaLinks.json 39099 2026-12-11 16:15:15 R1.htm 38057 2026-12-11 16:15:15 radnet_8k.htm 37565 2026-12-11 16:15:15 radnet_8k_htm.xml 3079 2026-12-11 16:15:15 rdnt-20261211.xsd 3008 2026-12-11 16:15:15 rdnt-20261211_lab.xml 34239 2026-12-11 16:15:15 rdnt-20261211_pre.xml 22354 2026-12-11 16:15:15 report.css 2766 2026-12-11 16:15:15 Show.js 1084 2026-12-11 16:15:15 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.1163230687379837,
+    "own": -2.3121099168800896,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "PFG",
+      0.12
+     ]
+    ],
+    "reaches": [
+     [
+      "ADUS",
+      0.38,
+      -7e-05
+     ],
+     [
+      "ASTH",
+      0.38,
+      0.0
+     ],
+     [
+      "STE",
+      0.37,
+      -0.0
+     ],
+     [
+      "FIBK",
+      0.36,
+      0.0
+     ],
+     [
+      "BKU",
+      0.36,
+      3e-05
+     ]
+    ]
+   }
+  },
+  {
+   "t": "HBAN",
+   "company": "HUNTINGTON BANCSHARES INC /MD/",
+   "move": 0.01659,
+   "z": 0.8920122842197354,
+   "wave": 0.24957549571990967,
+   "mover": false,
+   "score": 0.2743343570183113,
+   "parts": {
+    "surprise": 0.297,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "191 stocks moved closely with it over the year",
+    "in the last note's theme \"Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing\""
+   ],
+   "attention": 0.027171374668597006,
+   "bars": 8,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "... customer data or customer accounts\". Yahoo video 14:38Z: Huntington aware of a cyber incident; KBW bank index in a bear market; attacks reported in Australia. No filing by PFG or HBAN since 11:00Z...."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "..., CCL, CVX, OXY); (t3, reported) \"Two financial firms with computer-security trouble: Principal falls again with nothing filed, Huntington investigates a claimed data theft\" (PFG, HBAN, AXP); (t4, verified) \"The household, part seven: RH the morning after: the fall narrows, and RH corrects its own outlook\" (RH, COST, WSM, HD). Singles: GME (verified), CORT (reported), PL (verified), JEF, UFPT (inferred stray..."
+    }
+   ],
+   "pond": {
+    "wave": 0.24957549571990967,
+    "own": 0.8920122842197354,
+    "how": "with the water",
+    "from": [
+     [
+      "PFG",
+      0.25
+     ]
+    ],
+    "reaches": [
+     [
+      "FITB",
+      0.87,
+      0.00497
+     ],
+     [
+      "ZION",
+      0.84,
+      0.0
+     ],
+     [
+      "KEY",
+      0.84,
+      0.0
+     ],
+     [
+      "CFG",
+      0.83,
+      0.00981
+     ],
+     [
+      "RF",
+      0.82,
+      0.0082
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CVX",
+   "company": "CHEVRON CORP",
+   "move": 0.00406,
+   "z": 0.38094188780293525,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.23174515731691128,
+   "parts": {
+    "surprise": 0.127,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "79 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ],
+   "attention": 0.01905356112383422,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "....6 pre-market; press said +30% at ~13:45Z), RH \u221217.4, PL \u22124.9, PFG \u22126.2, HBAN \u22123.1, IDXX +1.5, RBCAA \u22126.2, JEF +1.9, UFPT +6.3, DAL +8.3, UAL +11.2, AAL +10.1, LUV +9.2, CCL +3.6, CVX \u22125.2, OXY \u22124.4, XOM \u22125.2, MET \u22121.9, PRU \u22122.2, BHF \u221212.2, COST \u22120.5, LULU +5.9, ADBE +0.5, VNDA +0.7, BHC +1.4, XRX +2.1, CYH \u22124.1, IEP +12.0, WGS \u22125.4, TSLA \u22120.2, WSM +1.2, HD +1.6, AXP 0.0. - **Pages read at midday (with exact ASCII phrases usable as quot..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "... the case file): RH \u221218.9% (2-in-3 \u221211..+14, 9-in-10 \u221221..+26), RBCAA \u22126.6%, WTI \u221211.1%, UAL +10.5%, DAL +8.1%, LSCC +10.5%, HP \u22128.2%, ACDC \u221214.3%, BHF \u221212.8% (\u22129..+11; \u221216..+19), CVX \u22125.1%, ALGT +12.4%, GRNT \u22128.3%, ULCC +17.6%, NOG \u22128.3%, ALK +12.1%, INSW \u22127.3%, JBLU +16.1%, MTDR \u22127.2%, LUV +8.3%, AAL +9.4%, EOG \u22125.0%, PFG \u22126.2%, FANG \u22125.2%, VSEC +11.6%, MEI +25.2%, CAL +12.1%, HAL \u22126.2%, PTEN \u22128.8%. \"Among the scan's likeliest 20%+ da..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.38094188780293525,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "COP",
+      0.85,
+      0.0088
+     ],
+     [
+      "EOG",
+      0.81,
+      0.00193
+     ],
+     [
+      "OVV",
+      0.77,
+      0.00396
+     ],
+     [
+      "APA",
+      0.77,
+      0.00091
+     ],
+     [
+      "OXY",
+      0.77,
+      0.00359
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WTI",
+   "company": "W&T OFFSHORE INC",
+   "move": 0.01581,
+   "z": 0.38085701257926546,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.23173808438160548,
+   "parts": {
+    "surprise": 0.127,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ],
+   "attention": 0.019052438118553693,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "- **Oil (Stocktwits, 12:55Z, read):** Brent and WTI \"fell more than 5% each on Friday\" to four-month lows; \"House of Representatives narrowly passed a resolution seeking to end U.S. military action against Iran without congressional authorization\"; the IEA projected global oil demand to decline by 2.7 milli..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.38085701257926546,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "OXY",
+      0.73,
+      0.00359
+     ],
+     [
+      "TALO",
+      0.71,
+      0.00075
+     ],
+     [
+      "CHRD",
+      0.69,
+      0.01209
+     ],
+     [
+      "APA",
+      0.69,
+      0.00091
+     ],
+     [
+      "MTDR",
+      0.68,
+      0.00258
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "NOG",
+   "score": 0.2271681571175777,
+   "attention": 0.0183405114103396,
+   "reasons": [
+    "74 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "ALK",
+   "score": 0.2269990570432351,
+   "attention": 0.01831468476295526,
+   "reasons": [
+    "47 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "PTEN",
+   "score": 0.2246429529689213,
+   "attention": 0.01795859774924925,
+   "reasons": [
+    "90 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.22241528761652454,
+   "attention": 0.017628291897190694,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "in the last note's theme 'The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down'"
+   ]
+  },
+  {
+   "t": "LSCC",
+   "score": 0.22086506384795884,
+   "attention": 0.01740202492000078,
+   "reasons": [
+    "94 stocks moved closely with it over the year",
+    "in the last note's theme 'The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down'"
+   ]
+  },
+  {
+   "t": "HAL",
+   "score": 0.22009227378508592,
+   "attention": 0.01729031740022145,
+   "reasons": [
+    "67 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "EOG",
+   "score": 0.21805916201375386,
+   "attention": 0.016999842152688165,
+   "reasons": [
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "UAL",
+   "score": 0.21607561301426859,
+   "attention": 0.016721151650139737,
+   "reasons": [
+    "46 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "FND",
+   "score": 0.21534317016170576,
+   "attention": 0.016619401757514512,
+   "reasons": [
+    "123 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt'"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.21525069870232896,
+   "attention": 0.016606599854571663,
+   "reasons": [
+    "52 stocks moved closely with it over the year",
+    "in the last note's theme 'The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news'"
+   ]
+  },
+  {
+   "t": "MTDR",
+   "score": 0.21439266911176605,
+   "attention": 0.016488282075364097,
+   "reasons": [
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "BLDR",
+   "score": 0.21414092944854732,
+   "attention": 0.016453728710115877,
+   "reasons": [
+    "126 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt'"
+   ]
+  },
+  {
+   "t": "CCSI",
+   "score": 0.21269239061763315,
+   "attention": 0.016256307119598544,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "CNO",
+   "score": 0.21260495964136436,
+   "attention": 0.016244467226661525,
+   "reasons": [
+    "121 stocks moved closely with it over the year",
+    "in the last note's theme 'The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news'"
+   ]
+  },
+  {
+   "t": "HD",
+   "score": 0.2114346189168425,
+   "attention": 0.01608680761126961,
+   "reasons": [
+    "181 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt'"
+   ]
+  },
+  {
+   "t": "AXP",
+   "score": 0.2086414738131929,
+   "attention": 0.015716691867750297,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme \"Principal, day nine: -6.2%, a lawsuit reported, 'no firm timeline', and no filing\""
+   ]
+  },
+  {
+   "t": "HP",
+   "score": 0.20752722530490178,
+   "attention": 0.015571431474921864,
+   "reasons": [
+    "66 stocks moved closely with it over the year",
+    "in the last note's theme \"Oil's fall does three things at once: airlines up 10%, oil companies down 4.5%, and bond yields down, which is what lifted the market\""
+   ]
+  },
+  {
+   "t": "WSM",
+   "score": 0.20614773572270864,
+   "attention": 0.015393451213778895,
+   "reasons": [
+    "80 stocks moved closely with it over the year",
+    "in the last note's theme 'The household, part eight: yields fall and the stocks tied to housing and shopping rise, while RH falls alone on its debt'"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.20493108651179046,
+   "attention": 0.015238169472542584,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme 'The AI money, in the session: the market now splits the group, chip suppliers up and the builders who borrow down'"
+   ]
+  },
+  {
+   "t": "MET",
+   "score": 0.20450645362385217,
+   "attention": 0.015184342865075069,
+   "reasons": [
+    "74 stocks moved closely with it over the year",
+    "in the last note's theme 'The insurers, day three: down about 2% in a rising market, and Brighthouse -12.8% with no news'"
+   ]
+  }
+ ]
+}
