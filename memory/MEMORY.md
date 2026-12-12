@@ -23,8 +23,8 @@ Updated 2026-11-16 (three sessions in the memory bank; the diagnosis; step 2 tes
   a Markov chain as a mass-emotion detector; trial results calendars). `memory recall` searches all three.
 - Copies live in the Google Drive folder `money-brain memory`, one file per save, named with the date; the newest
   is current. One upload from here carries about 3 MB, so `save` writes larger files in parts. Newest full set
-  (named `2026-12-10`): `MEMORY`, `JOURNAL`, `claims`, `notes`, `talk 2026-12-10
-  1of3..3of3.jsonl.gz` and `vectors 2026-12-10 1of9..9of9.npz`, all uploaded by file reference. After a reset, download the newest `talk` and every `vectors`
+  (named `2026-12-12`): `MEMORY`, `JOURNAL`, `claims`, `notes`, `talk 2026-12-12
+  1of3..3of3.jsonl.gz` and `vectors 2026-12-12 1of10..10of10.npz`, all uploaded by file reference. After a reset, download the newest `talk` and every `vectors`
   part of the same date and run `memory load --talk FILE ... --vectors FILE ...`; whatever has no vector is
   embedded again by `memory index` (about two hours for everything), and recall
   by words works meanwhile.
