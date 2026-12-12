@@ -1,0 +1,43 @@
+THE OPEN MACHINE (experiment 19): the lock is off; every number can be read at any time
+
+O1  superposition without the lock (amplitudes read directly, nothing measured)
+    plus-plus    0: +0.7071,  1: +0.7071    after one mixing step  0: +1.0000
+    plus-minus   0: +0.7071,  1: -0.7071    after one mixing step  1: +1.0000
+    three linked units   000: +0.7071,  111: +0.7071
+    O1 holds
+
+O2  looking against measuring: a search on 10 units (1,024 arrangements), 25 rounds
+    the marked arrangement's amplitude as read while it ran: round 1: +0.094,  round 5: +0.337,  round 10: +0.610,  round 15: +0.824,  round 20: +0.958,  round 25: +1.000
+    looked at every round:  chance of the right answer 0.9995;  largest difference from a run nobody looked at: 0.0e+00
+    measured once after round 12, then carried on:  chance of the right answer 0.2347
+    (the short way of writing a round gives the same state as the steps: largest difference 4.4e-14)
+    O2 holds: reading the numbers changes nothing; measuring is what ends a superposition
+
+O3  small water in the open (16,384 numbers): the answer read off, no measurements
+    six largest amplitudes with their signs: +0.9867,  -0.0769,  -0.0466,  -0.0466,  -0.0456,  -0.0432
+    energy read off: -75.012404   (the sealed box: off by about 0.002 after 100,000,000 measurements)
+
+O4  the price: the same search, more units (each one doubles the list)
+    units   numbers held     memory  rounds   numbers touched  plain looks  seconds  chance right
+       10          1,024      0.0MB      25            25,600          512     0.00        0.9995
+       12          4,096      0.0MB      50           204,800        2,048     0.00        0.9999
+       14         16,384      0.1MB     100         1,638,400        8,192     0.00        1.0000
+       16         65,536      0.5MB     201        13,172,736       32,768     0.01        1.0000
+       18        262,144      2.1MB     402       105,381,888      131,072     0.06        1.0000
+       20      1,048,576      8.4MB     804       843,055,104      524,288     0.74        1.0000
+       22      4,194,304     33.6MB   1,608     6,744,440,832    2,097,152     5.81        1.0000
+       24     16,777,216    134.2MB   3,216    53,955,526,656    8,388,608    81.24        1.0000
+    'numbers touched' is what this machine did; 'plain looks' is what checking the list one by one needs on average.
+    A quantum computer does a round with a few steps for each unit, however long the list; this machine touches every number.
+
+    by arithmetic (8 bytes a number), not run:
+       30 units: 1.1e+09 numbers, 8.6e+09 bytes
+       40 units: 1.1e+12 numbers, 8.8e+12 bytes
+       50 units: 1.1e+15 numbers, 9.0e+15 bytes
+      300 units: 2.0e+90 numbers, 1.6e+91 bytes   (about 1e80 atoms in the visible universe)
+
+    what 1,000 units need, by what the state contains (arithmetic; the experiments named ran each kind):
+      superposition, no links (experiment 17)                    2,000 numbers
+      links of the easy kind, no small turns (experiment 18 E)   1,000,000 bits (ran: 32 seconds)
+      few links, small turns (the tables, size 64)               about 8,000,000 numbers
+      many links AND small turns, all together                   1e+301 numbers

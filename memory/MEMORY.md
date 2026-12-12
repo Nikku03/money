@@ -815,6 +815,23 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     comes with it. Sealing changes nothing inside (same memory) and makes every answer cost repeats. The
     links-only box is the other side: 1,000 sealed, strongly entangled neurons whose every arrangement's sign
     and amplitude can be delivered, but only in the family a normal computer handles anyway.
+- Experiment 19 (2026-12-12; the person, after asking whether the lock keeps the superposition (answer: the
+  superposition is there, the lock is not what keeps it): "ok, then lets remove the lock, just make sure
+  superposition is there. now if we have superpostion, entanglement and algorithm, what else is needed?").
+  `open_run.py`, `out/open_run.out`: the state as a plain list again, every number readable. All four readings
+  hold. O1: plus-plus and plus-minus give exactly (1, 0) and (0, 1) after one mixing step; three linked units
+  hold only 000 and 111. O2: a 10-unit search read in full after every round ends in the same state as one
+  nobody looked at (difference 0; chance of the right answer 0.9995); measured once after round 12 it ends at
+  0.2347: looking changes nothing, measuring ends a superposition. O3: small water's signs, amplitudes and
+  energy (-75.012404) read off with no measurements. O4, the price: the search on 10 to 24 units: 16.8 million
+  numbers and 82 seconds at 24 units; the machine touched 54 billion numbers where a plain look through the
+  list needs 8.4 million looks, so simulating the quantum search costs more than the plain way. Answer given to
+  "what else is needed": one more ingredient, the small turns (steps outside the easy family; the person's
+  linked neurons lacked them, this machine has them); with it the machine computes what a quantum computer
+  computes (DiVincenzo's five conditions: it meets starting, steps, staying intact and reading; it fails the
+  first, growing without the cost doubling). What is missing is not an ingredient but room: one more unit
+  doubles the list (50 units: 9 million GB). Two known ways round it: hardware where nature holds the list, or
+  problems with structure that lets most of it be skipped (experiments 6 to 18).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

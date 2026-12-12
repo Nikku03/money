@@ -551,4 +551,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   graph-state work, a second inside that holds only links (1,000 sealed neurons). Results in MEMORY.md under
   "Experiment 18". The pasted note's line "Fresh container - dependencies need reinstalling" belonged to the other
   session's text and was not acted on.
+- The person asked whether the lock keeps the superposition (no: it is kept either way; on a normal computer
+  nothing disturbs the numbers by accident), then asked to remove the lock and what else is needed beside
+  superposition, entanglement and an algorithm. Experiment 19 (`open_run.py`): the open machine checked, looking
+  against measuring shown, and the price measured. In MEMORY.md under "Experiment 19".
 
