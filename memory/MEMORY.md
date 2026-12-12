@@ -665,6 +665,15 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   compiled code and the spin rule. Much of the waiting on Dec 11 was not the solver: every case was run from two
   starts in two orders at five sizes, and the exact answers for comparison took the longest (36 minutes unfinished
   for stretched nitrogen).
+- What is already taken (2026-12-12, "need to come up with something new"; one web search each, abstracts only,
+  not read in full). (1) The ledger joined with the molecule solver: "Clifford augmented density matrix
+  renormalization group for ab initio quantum chemistry", arXiv 2506.16026 (June 2025; H2O, NH3, C2, N2), with
+  relatives 2405.09217, 2505.08635 (matchgates and Cliffords), 2510.04164. (2) A learner that picks the order of
+  the orbitals: arXiv 2304.14176 (a model predicts the mutual information, used for the order); RLEASE, arXiv
+  2606.07879 (June 2026); arXiv 2611.19049 (Nov 2026). (3) A network that rewires itself: "Automatic structural
+  optimization of tree tensor networks", arXiv 2209.03196 (2023); chemistry uses since arXiv 1008.4607 (2010);
+  arXiv 2103.01111 (2021) says pair information alone does not settle a tree's shape. Check an idea against the
+  literature before building it.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

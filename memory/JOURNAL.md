@@ -514,3 +514,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   tables was being solved far more exactly than the energy needs; fewer sweeps; less bookkeeping). Details in
   MEMORY.md under "Speed". Told the person that much of the waiting was my testing and the exact answers, not
   the solver.
+
+## 2026-12-12 the quantum machine: what is already taken
+- The person: "so what can it do now?" (answered from the record) and "need to come up with something new".
+  Searched the three nearest ideas before proposing any: all three are published (links in MEMORY.md under "What
+  is already taken"). Told the person so, and what could still be new.
