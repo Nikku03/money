@@ -762,6 +762,15 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   - How to say it: interference is already inside the tables (the numbers carry the signs; that is what they
     are for) and inside the ledger (exactly, for its special steps); the walkers need it as an explicit step,
     and it works only when plus and minus walkers can meet.
+- Experiment 17 (2026-12-12; the person: "subneurons can give output in between 0 and 1. what if we keep one
+  subneuron as negative and other positive and intensity decided by output between 0 and 1. so we solve both
+  problems"). `solo_run.py`, `out/solo_run.out`. That design gives every unit its own strength and sign and
+  keeps nothing about how units go together: it is table size 1. Measured with the experiment-15 program: water
+  (small basis) +0.04948 and nitrogen +0.15613 from exact, the same as the Hartree-Fock starting arrangement
+  to five digits (target 0.001); table sizes 2, 4, 8 gave 0.031, 0.013, 0.00012 on water and 0.117, 0.064,
+  0.032 on nitrogen. Two units that always agree (00 + 11): the best each-unit-on-its-own state overlaps it by
+  0.5. How to say it: the idea does hold strength and sign for each unit (2 numbers a unit); what the tables'
+  numbers hold is the linking between units, and the sign belongs to a combination, not to a sub-neuron.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

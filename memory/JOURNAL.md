@@ -541,3 +541,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Later the same day the two long walker runs ended (numbers in MEMORY.md): plain cancelling was exact to 0.00004
   on the larger water at 100,000 walkers and garbage on the larger nitrogen; the initiator rule held both under
   0.001. An identical lit count in two starts looked wrong, was re-run with a trace, and is a coincidence.
+- The person asked for the reasoning behind "why store numbers" in simple words, then proposed sub-neurons with
+  an output between 0 and 1, one positive and one negative. Ran it as experiment 17 (table size 1): it gives
+  the Hartree-Fock answer exactly; what is missing is how units go together.
