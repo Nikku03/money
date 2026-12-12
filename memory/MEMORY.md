@@ -738,7 +738,18 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     expected to fail. Say it with its caveats: a lit arrangement costs two whole numbers (which one, how many
     walkers), so the memory is about equal; the walk's error is a noisy average over 5,000 steps (starts
     spread 0.0015) while the tables gave 0.00023 with no noise.
-    STILL RUNNING when this was written: water at 100,000 walkers and nitrogen 6-31G (19 million arrangements).
+    The two long runs (two starts each, 100,000 walkers):
+      water, 6-31G: off -0.22 and -0.34; on (plain) -0.00001 and -0.00004, 41,862 lit; with the initiator rule
+        -0.0003 and +0.0002, 23,217 lit
+      nitrogen, 6-31G, 2 frozen (19,079,424 arrangements): on (plain) +1.8 and -0.4 (each walker alone again);
+        with the initiator rule -0.0005 and -0.0002, 60,148 lit
+    So plain cancelling works once there are enough walkers for plus and minus to meet: a traced re-run on
+    water shows the walk stalling near 32,000 walkers while the signs sort out, then growing again (the
+    published "plateau"); 10,000 walkers were below it, 100,000 above. Below it the initiator rule is what
+    saves it. R3 on nitrogen: does not pay (60,148 lit arrangements against the block machine's 48,904 numbers
+    at table 128, error 0.00052). So R3 is one each; in memory the walkers and the tables are about level at
+    these sizes, and the tables are steadier. My written guess (water fails, nitrogen close) was wrong on water.
+    The equal 41,862 in two starts was checked and is a coincidence (the count moves between 40,800 and 42,400).
   - Interference at the end of an algorithm (`walk_grover.py`, declared): the search of experiments 1-5 with
     walkers and a budget (thinned at random, fairly, when over it). With no budget it is exact (checked).
     Chance that the read-out gives the marked arrangement, by budget as a multiple of the 2^n arrangements:

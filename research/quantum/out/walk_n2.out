@@ -1,0 +1,9 @@
+n2: 16 orbitals, 19,079,424 arrangements, exact -109.10298547, Hartree-Fock +0.2352 from it
+    100000 walkers  on   start 0: error +1.77404  (fade level -9.58013)  lit   99197  signal 1.00  walkers on the starting arrangement 0.000  (1105s)
+RESULT {"E": -107.32895021155927, "shift": -118.68311523229899, "walkers": 101429, "lit": 99197, "ref": 1.5239555084890807e-06, "signal": 1.0, "grown": 194, "case": "n2", "target": 100000, "mode": "on", "seed": 0, "secs": 1105, "exact": -109.10298547}
+    100000 walkers  on   start 1: error -0.38246  (fade level -9.57615)  lit   99846  signal 1.00  walkers on the starting arrangement 0.000  (1108s)
+RESULT {"E": -109.4854436693203, "shift": -118.6791365092667, "walkers": 102203, "lit": 99846, "ref": 2.1513296064511807e-06, "signal": 1.0, "grown": 199, "case": "n2", "target": 100000, "mode": "on", "seed": 1, "secs": 1108, "exact": -109.10298547}
+    100000 walkers  on+  start 0: error -0.00048  (fade level -0.00336)  lit   60148  signal 1.00  walkers on the starting arrangement 0.024  (818s)
+RESULT {"E": -109.10346738804529, "shift": -109.1063495410523, "walkers": 102080, "lit": 60148, "ref": 0.024375628162795433, "signal": 1.0, "grown": 3210, "case": "n2", "target": 100000, "mode": "on+", "seed": 0, "secs": 818, "exact": -109.10298547}
+    100000 walkers  on+  start 1: error -0.00018  (fade level +0.00214)  lit   59779  signal 1.00  walkers on the starting arrangement 0.024  (746s)
+RESULT {"E": -109.10316226007586, "shift": -109.10084842734254, "walkers": 101524, "lit": 59779, "ref": 0.02437426822947561, "signal": 1.0, "grown": 3033, "case": "n2", "target": 100000, "mode": "on+", "seed": 1, "secs": 746, "exact": -109.10298547}

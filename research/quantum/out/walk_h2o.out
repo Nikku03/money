@@ -17,3 +17,15 @@ RESULT {"E": -76.12182747018701, "shift": -76.11407804528683, "walkers": 10317, 
 RESULT {"E": -76.12068299691373, "shift": -76.1171950261674, "walkers": 10444, "lit": 4636, "ref": 0.10578619401443588, "signal": 1.0, "grown": 3133, "case": "h2o", "target": 10000, "mode": "on+", "seed": 1, "secs": 132, "exact": -76.1208374846602}
      10000 walkers  on+  start 2: error -0.00132  (fade level +0.00496)  lit    4646  signal 1.00  walkers on the starting arrangement 0.105  (138s)
 RESULT {"E": -76.12216214183678, "shift": -76.1158768331377, "walkers": 10430, "lit": 4646, "ref": 0.10487577942646183, "signal": 1.0, "grown": 3082, "case": "h2o", "target": 10000, "mode": "on+", "seed": 2, "secs": 138, "exact": -76.1208374846602}
+    100000 walkers  off  start 0: error -0.21687  (fade level -4.58219)  lit   68587  signal 0.59  walkers on the starting arrangement 0.000  (902s)
+RESULT {"E": -76.3377062162532, "shift": -80.70302342222112, "walkers": 101683, "lit": 68587, "ref": 2.308148927621676e-05, "signal": 0.5899292809058446, "grown": 413, "case": "h2o", "target": 100000, "mode": "off", "seed": 0, "secs": 902, "exact": -76.1208374846602}
+    100000 walkers  off  start 1: error -0.33843  (fade level -4.58678)  lit   68775  signal 0.59  walkers on the starting arrangement 0.000  (894s)
+RESULT {"E": -76.45926439223088, "shift": -80.70761277163025, "walkers": 101960, "lit": 68775, "ref": 2.060172712789806e-05, "signal": 0.594281321446043, "grown": 400, "case": "h2o", "target": 100000, "mode": "off", "seed": 1, "secs": 894, "exact": -76.1208374846602}
+    100000 walkers  on   start 0: error -0.00001  (fade level +0.00083)  lit   41862  signal 1.00  walkers on the starting arrangement 0.083  (947s)
+RESULT {"E": -76.12085139747525, "shift": -76.1200033408124, "walkers": 101445, "lit": 41862, "ref": 0.0833157784305805, "signal": 1.0, "grown": 5061, "case": "h2o", "target": 100000, "mode": "on", "seed": 0, "secs": 947, "exact": -76.1208374846602}
+    100000 walkers  on   start 1: error -0.00004  (fade level +0.00040)  lit   41862  signal 1.00  walkers on the starting arrangement 0.083  (676s)
+RESULT {"E": -76.12087835527205, "shift": -76.12043869016892, "walkers": 100894, "lit": 41862, "ref": 0.0831993049558585, "signal": 1.0, "grown": 4952, "case": "h2o", "target": 100000, "mode": "on", "seed": 1, "secs": 676, "exact": -76.1208374846602}
+    100000 walkers  on+  start 0: error -0.00032  (fade level -0.00046)  lit   23217  signal 1.00  walkers on the starting arrangement 0.117  (563s)
+RESULT {"E": -76.12115447500095, "shift": -76.12130129633762, "walkers": 101004, "lit": 23217, "ref": 0.11654722249250475, "signal": 1.0, "grown": 5389, "case": "h2o", "target": 100000, "mode": "on+", "seed": 0, "secs": 563, "exact": -76.1208374846602}
+    100000 walkers  on+  start 1: error +0.00024  (fade level -0.00096)  lit   23131  signal 1.00  walkers on the starting arrangement 0.117  (564s)
+RESULT {"E": -76.1205965312987, "shift": -76.12180246307655, "walkers": 101266, "lit": 23131, "ref": 0.11669301051274424, "signal": 1.0, "grown": 5514, "case": "h2o", "target": 100000, "mode": "on+", "seed": 1, "secs": 564, "exact": -76.1208374846602}

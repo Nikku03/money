@@ -538,4 +538,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   tables (signed walkers on lit arrangements, the published FCIQMC method) with the cancelling step switched on
   and off, and the search algorithm run with walkers under a budget. Results in MEMORY.md under "Experiment 16".
   Two long runs (water at 100,000 walkers, nitrogen 6-31G) were still going when this entry was written.
-
+- Later the same day the two long walker runs ended (numbers in MEMORY.md): plain cancelling was exact to 0.00004
+  on the larger water at 100,000 walkers and garbage on the larger nitrogen; the initiator rule held both under
+  0.001. An identical lit count in two starts looked wrong, was re-run with a trace, and is a coincidence.
