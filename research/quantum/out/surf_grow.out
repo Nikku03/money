@@ -1,0 +1,31 @@
+HOW MANY UNITS A SURFACE CAN HOLD (experiment 30)
+
+1. Do the waves grow with the number of units? (waves that hold 99% / 99.9%)
+    units          points    like the picture    the particle
+       10           1,024              9 / 16         17 / 27
+       14          16,384              9 / 17         17 / 26
+       18         262,144              9 / 17         17 / 26
+       22       4,194,304              9 / 17  not worked out
+   100 units: 2^100 = 1,267,650,600,228,229,401,496,703,205,376 points. The nine waves of the 22-unit surface (they hold 99.0695% of it)
+   hold 99.0678% of the 100-unit surface, judged at 1,000,000 points drawn at random.
+B1  9 waves (give or take 2) at 10, 14, 18, 22 units: [9, 9, 9, 9]; over 99% at 100 units: 0.9907  -> holds
+
+2. Does the surface stay smooth when the machine works on it? The particle on 18 units, then layers of turns and links:
+    layers  roughness  waves for 99%  share of the list
+         0     0.0001             17             0.0001
+         1     0.8446        141,917             0.5414
+         2     0.7678        112,030             0.4274
+         3     0.8965        151,826             0.5792
+         4     0.9269        156,478             0.5969
+         5     0.9999        160,099             0.6107
+         6     0.8351        170,233             0.6494
+        12     1.0104        184,481             0.7037
+B2  after 6 layers waves need 170,233 of 262,144 (0.6494 of the list)  -> holds
+
+3. Arithmetic: what it takes to store (8 bytes a number)
+   a smooth surface as waves: 9 waves = 18 numbers, at 10 units and at 100 alike.
+   the plain list at 100 units: 2^100 numbers = 1.0e+19 terabytes.
+   this computer (15 GB = 1,875,000,000 numbers): a plain list of 30 units. A jagged surface in waves needs
+   0.73 of the list in waves (experiment 29), two numbers each: 1.47 lists, so 30 units at most, and only 99% of it.
+
+14 s in all.

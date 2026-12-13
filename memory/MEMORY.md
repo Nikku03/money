@@ -1043,6 +1043,17 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   bigger mode, a table of waves and roughness. Nothing new measured; at 14 units the waves for 99% are 9, 17,
   1,397 (magnets), 10,658 (search), 12,060 (linked), 6 (sorted). To change it: edit the two files, run
   `python surf_page.py`, republish the folder's files to that slug with the latest version as base.
+- Experiment 30, how many units a surface can hold (2026-12-13; `research/quantum/surf_grow.py`,
+  `out/surf_grow.out`; 15 s). The person: "but how many qubits number can we store this way." Both readings
+  hold. B1: the waves do not grow with the units: the surface like the picture takes 9 waves for 99% at 10, 14,
+  18 and 22 units (the particle 17 at 10, 14, 18), and the nine waves of the 22-unit surface hold 99.07% of the
+  100-unit surface, judged against its formula at a million random points of the 2^100 (the list there would
+  be 1.0e19 terabytes; the waves are 18 numbers). B2: smoothness does not survive the machine's steps: the
+  particle on 18 units (17 waves) after 1, 2, 3, 4, 5, 6, 12 layers of the line's turns and links needs 141,917,
+  112,030, 151,826, 156,478, 160,099, 170,233, 184,481 waves of 262,144 (0.54 after ONE layer, 0.65 after six).
+  Arithmetic: a jagged surface in waves is 1.47 lists, so this computer (15 GB) holds 30 units either way.
+  Said: a smooth surface, any number of qubits (100 checked); a jagged one, about 30, no gain; and one round of
+  the machine's own steps turns smooth into jagged, so the surface can hold the start but not the work.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
