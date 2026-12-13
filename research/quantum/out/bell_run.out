@@ -1,0 +1,21 @@
+CAN EACH NEURON CARRY ITS OWN OUTPUT? (experiment 25)
+
+Q1  the pair game with neurons that each carry their own output
+    all 16 fixed rules: best 0.7500, worst 0.2500; 8 of them reach the best
+    each neuron its own arrow (its chance of answering 1 set freely for each question; 194,481 settings): best 0.7500
+    Q1 holds: 3 in 4 is the ceiling
+
+Q2  the pair game with a linked pair held as one state (four numbers for the two neurons together)
+    the state before any question: +0.7071, +0.0000, +0.0000, +0.7071  (for 00, 01, 10, 11: the two always agree, and neither has a state of its own)
+    worked out exactly: 0.8536 for each pair of questions [0.8536, 0.8536, 0.8536, 0.8536];  known value 0.8536
+    played 1,000,000 times by measuring: won 0.8536
+    Q2 holds: above the ceiling of 0.75
+
+Q3  the three game
+    own outputs, all 64 fixed rules: best 0.7500
+    three linked neurons held as one state (eight numbers): exactly 1.0000; played 100,000 times: won 100,000
+    Q3 holds
+
+Reading: Q1 holds, Q2 holds, Q3 holds.
+Neurons that each carry their own output cannot behave as linked neurons do. The link is not inside either neuron:
+something has to hold it for the group. In a normal computer that is memory (the numbers); in a quantum computer it is nature.

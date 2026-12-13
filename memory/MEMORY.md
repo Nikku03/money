@@ -928,6 +928,21 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   hold 0.96, 0.78, 0.53, 0.14, 0.09, 0.05 of the state at 2 to 12 units. How to say it: an arrow is the whole
   of one unit; an arrow for every arrangement holds links too and is the full list drawn as arrows (Feynman's
   picture of amplitudes as arrows that add).
+- Experiment 25 (2026-12-13; the person, told the missing thing is a cheap way to hold the links: "thats the
+  thing i asked to solve, why do we need to store the numbers when the output of that one neurons is gonna be
+  the output of it, we need to make a way that the instant engtanglement establishes and algorithm is run we
+  dont read the output, but only after interference can run, so we just get one answer"). `bell_run.py`,
+  `out/bell_run.out`: Bell's test (CHSH and the three-party GHZ game; known science, Nobel Prize 2022). All
+  three readings hold. Q1: neurons that each carry their own output win the pair game at most 0.75 (all 16
+  fixed rules; own arrows over 194,481 settings). Q2: a linked pair held as one state of four numbers wins
+  0.8536 exactly and over 1,000,000 measured games. Q3: three neurons: own outputs at most 0.75 (64 rules),
+  three linked neurons 100,000 of 100,000. Told the person: what they describe (link, run, do not look, let the
+  interference finish, read one answer) is how a quantum computer works; the one part a normal computer cannot
+  supply is neurons that carry their own output yet act linked: that is proven impossible, so the link has to
+  be held for the group, in memory (the numbers) or by nature. The way to do it as described is real quantum
+  hardware. IBM's Open Plan is free (10 minutes of runtime per 28-day window, real devices; checked on the web
+  2026-12-13); offered to prepare the tests to run there; it needs the person's own free account and its key
+  entered through the secure form (never in chat or files). Not started.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

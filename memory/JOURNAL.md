@@ -582,4 +582,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person proposed arrows (up plus, down minus, the angle the amplitude). Experiment 24 (`arrow_run.py`): an
   arrow is exactly one unit; a million unlinked units cost a million numbers; with links the best arrows hold
   5% of the state at 12 units. In MEMORY.md under "Experiment 24".
+- The person asked for the one thing missing (a cheap way to hold the links) and then said that is what they
+  asked to be solved: neurons that hold their own output, linked at once, read only after the interference.
+  Experiment 25 (`bell_run.py`): Bell's test: own-output neurons win 75% at most, linked ones 85% and 100%.
+  Offered real quantum hardware (IBM's free plan) as the way to do it as described; waiting for the person.
 
