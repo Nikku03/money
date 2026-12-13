@@ -1054,6 +1054,13 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   Arithmetic: a jagged surface in waves is 1.47 lists, so this computer (15 GB) holds 30 units either way.
   Said: a smooth surface, any number of qubits (100 checked); a jagged one, about 30, no gain; and one round of
   the machine's own steps turns smooth into jagged, so the surface can hold the start but not the work.
+- A 1 GB file of the graph (2026-12-13; the person: "how many heavily linked qubit numbers can it store in 1 gb
+  file of graph?"; a scratch sum on the 18-unit line after 108 layers, nothing declared). Plain list at 8 bytes
+  a number: 2,097,152 bytes at 18 units, so 27 units fill 1,073,741,824 bytes exactly (26 in 1,000,000,000).
+  As waves for 99% (192,565 waves): 2,310,780 bytes at 12 bytes a wave, 1,540,520 at 8: 26 or 27 units, no
+  gain. What does gain is rougher numbers, with or without the graph: 8 bits a number holds 0.99992 of the state
+  (30 units in the file), 4 bits holds 0.988 (31 units). Every unit more doubles the file: 1,000 GB about 37,
+  50 units about 9 million GB. Said: about 27; the graph adds none; rough numbers reach about 30.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

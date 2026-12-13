@@ -611,3 +611,5 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Experiment 30 (how many qubits a surface can hold): smooth, any number (9 waves at 10 to 22 units, and they
   hold 99% at 100 units); jagged, no gain (30 on this computer); one layer of the machine's steps takes the
   smooth particle from 17 waves to 141,917 of 262,144. Both readings hold. In MEMORY.md after the page note.
+- The person asked how many heavily linked qubits fit a 1 GB graph file: a sum only. About 27 as a plain
+  list, 26 to 27 as waves (no gain), about 30 with one byte a number. In MEMORY.md after "Experiment 30".
