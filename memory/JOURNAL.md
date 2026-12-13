@@ -595,4 +595,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   is sent), what numbers are stored (one for every arrangement), and how I would solve it (not in general;
   shape the machine to a problem; offered the tree version). Then asked to look at DNA storage companies: web
   search and arithmetic only; DNA gives room, not a shorter list. In MEMORY.md after "Experiment 27".
+- The person asked about stars as storage: sums only; one number a star in the whole visible universe holds
+  77 neurons, and the universe's own limit is about 300 to 400. In MEMORY.md after the DNA note.
 

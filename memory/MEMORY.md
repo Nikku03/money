@@ -992,6 +992,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   slow to rewrite at every step; the one thought worth keeping, as a speculation and not a finding: a test
   tube as walkers (1e19 molecules against our 100,000), with no known way to make chemistry follow a
   molecule's rule.
+- Stars as storage (2026-12-13; the person: "what if we used stars as our info storage?"; arithmetic and two
+  web searches, nothing run). One number a star: the Milky Way's 100 to 400 billion stars hold 37 to 38
+  neurons; about 2e23 stars in the visible universe (one estimate, Sky and Telescope) hold 77; one number an
+  atom (about 1e80) 266. The limit of physics (Lloyd, Physical Review Letters 2002: about 1e90 bits in all
+  matter, 1e120 with gravity), at 64 bits a number: about 293 and 392 neurons. And a step must touch every
+  number: the nearest star is over four light-years away and the galaxy about 100,000 across. Said: the list
+  outgrows the universe at about 300 to 400 neurons, so no storage of any kind is the answer; a quantum
+  computer of 300 qubits does not store that list anywhere, which is the whole point of it.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
