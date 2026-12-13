@@ -586,4 +586,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   asked to be solved: neurons that hold their own output, linked at once, read only after the interference.
   Experiment 25 (`bell_run.py`): Bell's test: own-output neurons win 75% at most, linked ones 85% and 100%.
   Offered real quantum hardware (IBM's free plan) as the way to do it as described; waiting for the person.
+- The person asked for arrows on the links too. Experiment 26 (`group_run.py`): link arrows hold the links-only
+  states exactly and more of a general state than neuron arrows (12 neurons: 22% against 5%), but all of it
+  only with an arrow for every group of every size, the list again. In MEMORY.md under "Experiment 26".
 

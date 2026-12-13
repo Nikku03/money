@@ -1,0 +1,43 @@
+ARROWS ON LINKS, AND ON LARGER GROUPS (experiment 26)
+
+L1  the links-only state: 12 neurons, 20 links
+    a neuron arrow of 1 on every neuron and a link arrow of -1 on every link: 32 arrows hold a share of 1.0000000000 (the list: 4,096 numbers)
+    L1 holds
+
+L2  a line with turns and links (the states of experiment 24): share held
+    neurons  neuron arrows only  with link arrows  arrows  the list
+          2              0.9628            1.0000       3         4
+          4              0.7813            0.9670      10        16
+          6              0.5348            0.9161      21        64
+          8              0.1431            0.4864      36       256
+         10              0.0902            0.2832      55     1,024
+         12              0.0515            0.2178      78     4,096
+    L2 holds
+
+L3  arrows on groups of every size, 10 neurons (the same line state)
+    groups up to  arrows  share held
+               1      10      0.0762
+               2      55      0.2658
+               3     175      0.3242
+               4     385      0.3572
+               5     637      0.4452
+               6     847      0.5793
+               7     967      0.6177
+               8   1,012      0.9520
+               9   1,022      0.9639
+              10   1,023      1.0000
+    L3 holds
+
+L4  the links-only state of L1 after ONE small turn of neuron 0 (it has 4 links)
+    groups up to  arrows  share held
+               1      12      0.0156
+               2      78      0.9127
+               3     298      0.9127
+               4     793      0.9511
+               5   1,585      1.0000
+    L4 holds
+
+Reading: L1 holds, L2 holds, L3 holds, L4 holds.
+A link arrow ties two neurons. Linking also ties three, four, and all of them at once; an arrow for every group is the list.
+
+NOTE: the 10-neuron shares in L2 (0.0902, 0.2832) and in the first two rows of L3 (0.0762, 0.2658) are for the same state; they differ because the fits began from different starts. Every share here is what the best arrows FOUND hold, so the true best is at least the larger figure.

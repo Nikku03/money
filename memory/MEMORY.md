@@ -943,6 +943,21 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   hardware. IBM's Open Plan is free (10 minutes of runtime per 28-day window, real devices; checked on the web
   2026-12-13); offered to prepare the tests to run there; it needs the person's own free account and its key
   entered through the secure form (never in chat or files). Not started.
+- Experiment 26 (2026-12-13; the person, not taking up the hardware offer: "so what if we apply arrow for link of
+  neurons?"). `group_run.py`, `out/group_run.out`. An arrow (one signed number; 1 = no effect) for every neuron
+  and one for every pair, applied when both its neurons are 1; then for groups of three, four and so on
+  (Jastrow / correlator product states; known science). Measured: the share of a state the best arrows found
+  hold (a fit, one arrow at a time set to its best value, several starts: 'at least'). All four readings hold.
+  L1: the links-only state of experiment 18 (12 neurons, 20 links) is held exactly by 32 arrows (link arrows of
+  -1). L2: on the lines of experiment 24, neuron arrows alone against neuron and link arrows: 0.96/1.00,
+  0.78/0.97, 0.53/0.92, 0.14/0.49, 0.09/0.28, 0.05/0.22 at 2 to 12 neurons. L3: 10 neurons, groups up to size
+  1 to 10: 0.08, 0.27, 0.32, 0.36, 0.45, 0.58, 0.62, 0.95, 0.96, 1.0000, with 10, 55, 175, 385, 637, 847, 967,
+  1,012, 1,022, 1,023 arrows: all of the state only when every group has its arrow, which is the list's size.
+  L4: the state of L1 after one small turn of a neuron with 4 links: neuron and link arrows hold 0.91; exact
+  only with groups of 5 (1,585 arrows). How to say it: a link arrow ties two neurons, and that covers the easy
+  kind of link exactly; real linking also ties three, four and all at once, and a single small turn spreads a
+  neuron's links into a group. A first fitter (L-BFGS from the cut-off expansion) understated the shares and
+  was replaced before any reading was taken.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
