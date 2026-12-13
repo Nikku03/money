@@ -575,4 +575,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person pasted a note from their other project on variable elimination and asked for a view. Checked it in
   a scratch script (right and exact; also with signs) and said how it meets the window machine and where it
   stops. In MEMORY.md after "Experiment 22".
+- The person asked whether the repo's memory bank can help the quantum machine. Experiment 23 (`once_run.py`):
+  of its three ideas, keeping each piece once was new here and runs the search at 40 units with 79 pieces; it
+  saves nothing on random turns and links. The first run failed at 40 units on a rounding rule (kept, noted,
+  fixed, rerun). In MEMORY.md under "Experiment 23".
 

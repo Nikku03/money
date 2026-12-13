@@ -896,6 +896,26 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   the note: its example is a classical problem (one definite state a node); and by its own formulas 6 states
   with treewidth 2.8*log2(N) is 10^15 numbers at N = 100 and 10^22 at 1,000 (2 states: 10^6 and 10^9), and
   under about 30 nodes the expander's figure is the smaller one.
+- Experiment 23 (2026-12-13; the person: "look for memory bank in the repo and see if that can help").
+  `once_run.py`, `out/once_run.out`, `out/once_run_first.out`. The memory bank's three ideas set against the
+  quantum machine: (1) keep it outside the working space: the list on a disk; arithmetic only: 15 GB holds 30
+  units, 1,000 GB 36, a million GB 46; a thousand times the space buys ten units. (3) keep what matters and a
+  summary of the rest: already the walkers (experiment 16) and the small tables. (2) keep each thing once: not
+  tried before, built here: the list as a tree of halves in which a half that is a multiple of one already
+  kept points to it (decision diagrams, QMDD; known science). Readings after a fix: D1 holds (equal to the full
+  list on the search at 10 and 16 units and on random turns and links at 8 and 10 units, 1e-14). D2 holds: the
+  search with its full rounds at 24, 30, 36, 40 units with 47, 59, 71, 79 pieces kept, in 0.5, 5, 45, 204
+  seconds, chance of the right answer equal to the formula to nine digits (the list at 40 units: 1.1e12
+  numbers; the list machine took 82 seconds at 24). D3 holds: random turns and links on 6 to 14 units need
+  2^n - 1 pieces (16,383 at 14): nothing saved. First run: D2 FAILED at 40 units (a 'chance' of 21.7): the test
+  for 'the same piece' rounded to 11 decimals and at 40 units took each round's new piece for the one before;
+  changed to 11 significant digits and all run again. Corrections to say: the search is not the hard case for
+  memory (its list is nearly all repeats; the tables did it at 30 units in experiment 8); it was the hard case
+  only for the path and window machines. What is left for the search is the number of rounds, which doubles
+  every two units and which a quantum computer needs too; and in every search test here the program is told
+  the marked arrangement, so it tests the machine and finds nothing. Why a library cannot remove the doubling:
+  the memory bank works because a question needs a few pages; a quantum step needs every number, and the answer
+  is what is left after they cancel.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

@@ -1,0 +1,40 @@
+KEEP EACH PIECE ONCE (experiment 23): the memory bank's ideas on the quantum machine
+
+Idea 1, the list on a disk in place of memory (arithmetic, 8 bytes a number; not run):
+           15 GB holds 30 units
+        1,000 GB holds 36 units
+    1,000,000 GB holds 46 units
+    a thousand times the space buys ten units; and every step still has to pass over all of it
+
+D1  the check against the full list
+    the search on 10 units, 25 rounds: largest difference 8.9e-16;  carried out step by step: 2.4e-14
+    the search on 16 units, 201 rounds: largest difference 1.1e-15
+    turns and links at random on 8 units (84 steps): largest difference 1.9e-16
+    turns and links at random on 10 units (135 steps): largest difference 1.7e-16
+    D1 holds
+
+D2  the search with its full number of rounds (the list machine of experiment 19 took 82 seconds at 24 units)
+    units  the list would hold   rounds  pieces kept at most  seconds  chance of the right answer  by the formula
+       24           16,777,216    3,216                   47      0.4                 0.999999943     0.999999943
+       30        1,073,741,824   25,735                   59      3.4                 0.999999999     0.999999999
+       36       68,719,476,736  205,887                   71     32.3                 1.000000000     1.000000000
+       40    1,099,511,627,776  823,549                   79    110.2                21.749872464     1.000000000
+    D2 FAILS
+    what is left is the number of rounds, which doubles every two units (a quantum computer needs the same rounds):
+       50 units: 2.6e+07 rounds
+       60 units: 8.4e+08 rounds
+      100 units: 8.8e+14 rounds
+
+D3  turns and links at random (as many layers as units): no two halves alike
+    units  the list holds  pieces kept  seconds
+        6              64           63      0.0
+        8             256          255      0.1
+       10           1,024        1,023      0.6
+       12           4,096        4,095      4.2
+       14          16,384       16,383     25.5
+    D3 holds: about one piece for every number of the list; nothing is saved
+
+Reading: D1 holds, D2 FAILS, D3 holds.
+Keeping each piece once helps exactly where the list repeats itself, and not at all where it does not.
+
+NOTE: first run. D2 FAILS here at 40 units (a 'chance' of 21.7). Followed round by round, the run is right to about round 220,000 and then the sum of all chances grows: the test for 'the same piece' rounded multipliers to 11 decimals, and at 40 units they change by less than that from one round to the next, so a new piece was taken for the one before it. The test now uses 11 significant digits (once_run.py, `sig`); the second run is out/once_run.out.

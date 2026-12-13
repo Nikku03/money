@@ -1,0 +1,38 @@
+KEEP EACH PIECE ONCE (experiment 23): the memory bank's ideas on the quantum machine
+
+Idea 1, the list on a disk in place of memory (arithmetic, 8 bytes a number; not run):
+           15 GB holds 30 units
+        1,000 GB holds 36 units
+    1,000,000 GB holds 46 units
+    a thousand times the space buys ten units; and every step still has to pass over all of it
+
+D1  the check against the full list
+    the search on 10 units, 25 rounds: largest difference 8.9e-16;  carried out step by step: 2.5e-14
+    the search on 16 units, 201 rounds: largest difference 1.1e-15
+    turns and links at random on 8 units (84 steps): largest difference 1.9e-16
+    turns and links at random on 10 units (135 steps): largest difference 1.7e-16
+    D1 holds
+
+D2  the search with its full number of rounds (the list machine of experiment 19 took 82 seconds at 24 units)
+    units  the list would hold   rounds  pieces kept at most  seconds  chance of the right answer  by the formula
+       24           16,777,216    3,216                   47      0.5                 0.999999943     0.999999943
+       30        1,073,741,824   25,735                   59      5.1                 0.999999999     0.999999999
+       36       68,719,476,736  205,887                   71     44.8                 1.000000000     1.000000000
+       40    1,099,511,627,776  823,549                   79    203.7                 1.000000000     1.000000000
+    D2 holds
+    what is left is the number of rounds, which doubles every two units (a quantum computer needs the same rounds):
+       50 units: 2.6e+07 rounds
+       60 units: 8.4e+08 rounds
+      100 units: 8.8e+14 rounds
+
+D3  turns and links at random (as many layers as units): no two halves alike
+    units  the list holds  pieces kept  seconds
+        6              64           63      0.0
+        8             256          255      0.0
+       10           1,024        1,023      0.3
+       12           4,096        4,095      2.1
+       14          16,384       16,383     13.1
+    D3 holds: about one piece for every number of the list; nothing is saved
+
+Reading: D1 holds, D2 holds, D3 holds.
+Keeping each piece once helps exactly where the list repeats itself, and not at all where it does not.
