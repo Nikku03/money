@@ -617,3 +617,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   where the spike is); a heavily linked run on a graph kept simple loses the answer layer by layer (10% of
   the list: 0.004 left after 36 layers; 50%: 0.2 to 0.3; 90%: 0.99). All four readings hold. In MEMORY.md
   after the 1 GB note.
+- Experiment 32 (compressing the list): lossless shrinks the heavily linked list 13% (the search's 99.99%);
+  lossy at 99% takes 3.73 bits a number, 17 times smaller, about 4 qubits more (30 to 34 on this computer).
+  All three readings hold. In MEMORY.md after "Experiment 31".

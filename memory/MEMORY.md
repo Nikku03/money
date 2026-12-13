@@ -1077,6 +1077,20 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   0.05, 0.004 after 1, 4, 12, 18, 24, 36 layers). Said: yes, interference can be run on the graph; for a
   simple problem a tiny graph is enough at any size; for a heavily linked one the graph must be nearly the
   whole list or the answer drains away step by step.
+- Experiment 32, compressing the list (2026-12-13; `research/quantum/zip_run.py`, `out/zip_run.out`; 45 s). The
+  person: "can we compress it?" Real compressors on the real bytes (zip, bzip2, xz, xz after regrouping the
+  bytes), 18 units = 2,097,152 bytes. All three readings hold. Z1: lossless, the heavily linked list (108
+  layers) shrinks 12.7% at best (0.2 units more). Z2: the search's list shrinks 99.99%. As measured, lossless:
+  water to 0.07, magnets 0.44, the particle 0.55, the surface like the picture 0.74. Z3: lossy (round to steps,
+  then compress) the heavily linked list takes 3.73 bits a number for 99% held (theory's floor for random
+  numbers 3.32; plain 64), 5.38 for 99.9%, 6.97 for 99.99%: 17, 12 and 9 times smaller, 4.1, 3.6 and 3.2 units
+  more (15 GB: 34 units against 30; a file of 2^30 bytes: 31 or 30 against 27). The printed lossless '31 units
+  on 15 GB' is by a hair and counts no working room: lossless adds no unit in practice. Looked up: Wu, Di,
+  Chong and others (Argonne, SC19, arXiv 1911.04034) compress the list during the run with lossy compression:
+  2 to 16 qubits more at 0.976 fidelity on average, and their 61-qubit example (32 exabytes down to 768
+  terabytes) is Grover's search, the list that is nearly all repeats. Said: yes, a little; about 4 more qubits
+  if 99% is enough, none if every number must come back exactly; a heavily tangled list has no repeats for a
+  compressor to find.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

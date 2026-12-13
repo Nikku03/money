@@ -1,0 +1,29 @@
+COMPRESSING THE LIST (experiment 32)
+
+1. Lossless: every number comes back exactly. Size after compressing, as a share of the plain file (8 bytes a number).
+   list                  plain bytes      zip    bzip2       xz   regrouped + xz     best
+   heavily linked          2,097,152   0.9584   0.9741   0.9457           0.8730   0.8730
+   search                  2,097,152   0.0015   0.0001   0.0002           0.0002   0.0001
+   smooth (picture)        2,097,152   0.9500   0.9690   0.8160           0.7371   0.7371
+   smooth (particle)       2,097,152   0.9419   0.8675   0.5485           0.7637   0.5485
+   magnets                 2,097,152   0.9280   0.8199   0.4436           0.7823   0.4436
+   water                     131,072   0.0780   0.0721   0.0721           0.0880   0.0721
+Z1  the heavily linked list shrinks by 12.70% at best  -> holds
+Z2  the search's list shrinks by 99.9892% at best  -> holds
+
+2. Lossy: round the heavily linked list to steps, then compress. Bits a number after compressing (plain: 64).
+     share held  step, usual sizes  levels used     zip   bzip2      xz    best  times smaller   floor
+       0.990000             0.3481           25    4.14    3.91    3.73    3.73           17.2    3.32
+       0.999000             0.1096           76    5.51    5.55    5.38    5.38           11.9    4.98
+       0.999900             0.0346          237    6.97    7.22    7.02    6.97            9.2    6.64
+Z3  for 99% held (0.9900): 3.73 bits a number  -> holds
+
+3. What that buys, in units (each unit more doubles the list):
+   lossless       1.15 times smaller = 0.2 units more   (15 GB: 31 units; a file of 2^30 bytes: 27)
+   99% held      17.16 times smaller = 4.1 units more   (15 GB: 34 units; a file of 2^30 bytes: 31)
+   99.9% held    11.91 times smaller = 3.6 units more   (15 GB: 34 units; a file of 2^30 bytes: 30)
+   99.99% held    9.18 times smaller = 3.2 units more   (15 GB: 34 units; a file of 2^30 bytes: 30)
+   (15 GB is taken as 15,000,000,000 bytes with no working room. The lossless 31 is by a hair: 1.146 x 1.875e9 numbers
+    against 2^31 = 2.147e9. In practice lossless compressing does not add a unit.)
+
+43 s in all.
