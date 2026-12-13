@@ -567,4 +567,9 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   for: each one doubles the work (5 links: 316 seconds; 24 links: about five years). In MEMORY.md under
   "Experiment 21". One printed line ("about 0 days" for 2.8 hours) was corrected by hand in the output, with a
   note there.
+- The person asked what the 25-neuron machine can do (a small perfect quantum computer: learning, testing,
+  small molecules; nothing a normal program cannot do faster), how far an A100 would take it (about 32 units,
+  33 at a squeeze; faster, hardly bigger; not run, no GPU here), and what the problem is (the doubling). Then:
+  store 20 neurons, scratch, move on. Built experiment 22 (`window_run.py`): works for finished units; 1,000
+  units with 20 in play. In MEMORY.md under "Experiment 22".
 

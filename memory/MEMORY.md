@@ -866,6 +866,23 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   links 16.8 million leaves, about 1,920 days: the full 48-unit cost again. How to say it: the join is the same
   thing as the small tables' note between neighbours (table size 2^links); it pays when a problem falls into
   two parts that talk little.
+- Experiment 22 (2026-12-13; the person, after being told the one problem is the doubling: "what if we store
+  something but not everything, like take 20 neurons data we store it, and then scratch it before moving to next
+  neurons, is it right? can it work?"). `window_run.py`, `out/window_run.out`: the window machine. Answer: right,
+  and it works, when the scratched unit is finished (no later step touches it): it is measured there and then,
+  its outcome written down, its half of the list thrown away; a unit not yet touched needs no room. Known
+  science (qubit reuse; sweeping a line with a window). The steps: units on a line, layers of small turns and
+  links on neighbouring pairs, carried out along a diagonal so units finish early. All three readings hold.
+  W1: 14 units, 6 layers: the chance the machine gives each outcome equals the full list's (200 outcomes,
+  3e-14), 7 units in play. W2: 1,000 units, 19 layers, 28,473 steps: never more than 20 units in play
+  (1,048,576 numbers, 8 MB), 69 seconds, an outcome for all 1,000 units (chance 10^-294.730); the same steps
+  from the other end of the line give the same chance for the same outcome (2e-13). W3, the limit: units in
+  play = layers + 1 whatever the number of units, so the list doubles with every layer (29 layers: 8.6 GB; 49:
+  9e15 bytes); in the search all 10 units are in play to the end, and measuring five of them after round 12
+  drops the chance of the right answer from 0.9995 to 0.2579. How to say it: the cost follows how many neurons
+  are in play at once, not how many there are; the hard problems are the ones where every neuron stays in play.
+  Unlike the path machine it gives a whole outcome for every unit, as a quantum computer would, not one
+  amplitude. Same family as the small tables (a line with limited linking across any cut).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

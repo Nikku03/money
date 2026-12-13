@@ -1,0 +1,27 @@
+THE WINDOW MACHINE (experiment 22): hold only the units in play; scratch a unit once it is finished
+
+W1  the check on 14 units, 6 layers, against the full list (16,384 numbers)
+    200 outcomes: the window machine's chance against the list's, largest difference 3.1e-14 of the value; most units in play: 7 of 14
+    W1 holds
+
+W2  1,000 units, 19 layers (a full list would be 2^1000 = 1e+301 numbers)
+    steps: 28,473 (18,982 small turns, 9,491 links)
+    most units in play: 20;  numbers held at most: 1,048,576 (8 MB);  69 seconds
+    outcome of all 1,000 units written down: 491 ones, 509 zeros; it begins 0101111000101110001011001000010100101001...
+    the chance of exactly this outcome: 10^-294.730
+    the same steps from the other end of the line, the same outcome asked for: 10^-294.730   (difference 2.3e-13 in the natural log; 20 units in play; 68 seconds)
+    W2 holds
+
+W3  the limit
+    units in play on a line of 1,000 units, by the number of layers (counted, not run; 8 bytes a number):
+       9 layers: 10 units in play, 8.2e+03 bytes
+      19 layers: 20 units in play, 8.4e+06 bytes
+      29 layers: 30 units in play, 8.6e+09 bytes
+      39 layers: 40 units in play, 8.8e+12 bytes
+      49 layers: 50 units in play, 9.0e+15 bytes
+    the search on 10 units, 25 rounds: 10 of 10 units in play to the end: nothing can be scratched
+    chance of the right answer: 0.9995 with every unit kept;  0.2579 if five of the ten units are measured and scratched after round 12
+    W3 holds: scratching works for finished units only
+
+Reading: W1 holds, W2 holds, W3 holds.
+Storing a part and scratching it works when the scratched units are finished. The list then follows the units in play, not the total.
