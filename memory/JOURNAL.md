@@ -560,3 +560,11 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   and the cost moves from room to time (the search at 5 units would take days). In MEMORY.md under
   "Experiment 20".
 
+## 2026-12-13 the quantum machine: two halves joined (experiment 21)
+
+- The person asked whether two networks of 24 neurons, joined, are worth 50. Built `join_run.py`: two 24-unit
+  lists with a counted number of links across the join. It is a 48-unit machine as far as those links are paid
+  for: each one doubles the work (5 links: 316 seconds; 24 links: about five years). In MEMORY.md under
+  "Experiment 21". One printed line ("about 0 days" for 2.8 hours) was corrected by hand in the output, with a
+  note there.
+

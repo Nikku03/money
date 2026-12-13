@@ -851,6 +851,21 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   possible; it swaps room for time. The list doubles with every unit, the paths with every forking step: wide
   and short work suits paths, narrow and long work suits the list, and no way is known that keeps both small for
   every task. A quantum computer walks every path at once.
+- Experiment 21 (2026-12-12/13; the person: "what if we make 2 neural networks each containing 24 neurons and
+  then join them? will that give us the equivalent of 50 neurons?"). `join_run.py`, `out/join_run.out`. Answer:
+  no, unless the links between the halves are paid for. Two lists of 2^24 are two separate machines (33.6
+  million numbers; a 48-unit list is 2.8e14). Joined the known way (splitting at a cut: the Schrodinger-Feynman
+  hybrid, circuit cutting): steps inside a half work on its list; a link across the join is a fork (left unit
+  0: nothing; left unit 1: the right unit's sign flips); the 48-unit state is the sum over the forks' leaves of
+  left list x right list, walked one leaf at a time. J1 holds: at 10 + 10 units with 0 to 6 links across, the
+  whole state equals the full list's (1e-17) and so does the linking across the join (1, 2, 3, 4, 4.67, 5.25
+  for 1 to 6 links). J2 holds: at 24 + 24 = 48 units, amplitudes of named arrangements delivered, and for 0 to
+  4 links all 2^48 chances add up to 1.0000000000; linking across the join 1.0000 a link, of the 24 a full
+  48-unit state can hold. J3, the price: leaves 1, 2, 4, 8, 16, 32 and 13.6, 26.3, 43.8, 94.0, 154.6, 316.3
+  seconds for 0 to 5 links (about 9.9 seconds a leaf); by arithmetic 10 links 2.8 hours, 16 links 7 days, 24
+  links 16.8 million leaves, about 1,920 days: the full 48-unit cost again. How to say it: the join is the same
+  thing as the small tables' note between neighbours (table size 2^links); it pays when a problem falls into
+  two parts that talk little.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

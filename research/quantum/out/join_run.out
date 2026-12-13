@@ -1,0 +1,34 @@
+TWO HALVES JOINED (experiment 21)
+
+J1  the check at 10 + 10 units against the full list (1,048,576 numbers)
+    links across  leaves  largest difference  linking across: joined  full list
+               0       1             5.2e-17                 -0.0000     0.0000
+               1       2             3.5e-17                  1.0000     1.0000
+               2       4             2.8e-17                  2.0000     2.0000
+               3       8             3.3e-17                  3.0000     3.0000
+               4      16             2.6e-17                  4.0000     4.0000
+               5      32             2.9e-17                  4.6679     4.6679
+               6      64             2.4e-17                  5.2499     5.2499
+    J1 holds
+
+J2, J3  24 + 24 = 48 units (a full list would be 2^48 = 2.8e14 numbers, 2.3e15 bytes)
+    links across  leaves  seconds    memory  linking across (of 24)  all chances add to   amplitudes of three named arrangements
+               0       1     13.6    0.40GB                 -0.0000        1.0000000000   +4.9242e-08,  +3.1735e-08,  -1.4660e-07
+               1       2     26.3    0.67GB                  1.0000        1.0000000000   +5.0200e-09,  +7.7375e-09,  -4.5622e-09
+               2       4     43.8    1.21GB                  2.0000        1.0000000000   +3.9497e-10,  +4.5362e-10,  +1.7946e-08
+               3       8     94.0    2.28GB                  3.0000        1.0000000000   -2.7941e-10,  -6.4638e-08,  +7.1384e-10
+               4      16    154.6    4.43GB                  4.0000        1.0000000000   +1.9473e-08,  +3.2595e-08,  +1.7901e-08
+               5      32    316.3    1.74GB          not worked out      not worked out   +1.2979e-07,  +1.5823e-10,  -8.0831e-08
+    (memory includes the leaves kept for the two extra columns; without them: the two lists and one copy of both for every link)
+    J2 holds
+
+    the leaves double with every link across the join: yes; about 9.9 seconds a leaf at the end
+    by arithmetic, not run:
+      10 links across:        1,024 leaves, about 2.8 hours
+      16 links across:       65,536 leaves, about 7 days
+      24 links across:   16,777,216 leaves, about 1,920 days   (as many leaves as a 24-unit list has rows: the full 48-unit cost)
+
+Reading: J1 holds, J2 holds, J3 as the table shows.
+Two halves of 24 are a 48-unit machine only as far as the links across the join are paid for: every one doubles the work.
+
+NOTE: the '10 links across' line first printed 'about 0 days' (1,024 leaves at 9.9 seconds are 2.8 hours); the script now prints hours under a day and that one line was corrected here by hand. Nothing else was changed.
