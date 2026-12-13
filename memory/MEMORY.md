@@ -916,6 +916,18 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   the marked arrangement, so it tests the machine and finds nothing. Why a library cannot remove the doubling:
   the memory bank works because a question needs a few pages; a quantum step needs every number, and the answer
   is what is left after they cancel.
+- Experiment 24 (2026-12-13; the person: "What if we used arrows for direction like downwards for negative and
+  upwards for positive and angle of each arrow representing amplitude?"). `arrow_run.py`, `out/arrow_run.out`.
+  One arrow a unit on a circle: at angle a the amplitude of 0 is cos(a), of 1 is sin(a); up plus, down minus.
+  It is the usual picture of one qubit (the Bloch sphere's real circle) and the same idea as experiment 17. One-
+  unit steps turn or mirror the arrow (small turn by t: +t/2; mixing step: 45 degrees - a; flip: 90 - a; sign
+  flip: -a). Both readings hold. R1: without links exact (12 units, 300 steps, 2e-15 from the full list) and
+  1,000,000 units with one number each in 0.19 seconds, sign and amplitude of a named arrangement delivered.
+  R2: links are what arrows cannot hold: two mixed units linked once, and three agreeing units, are held to a
+  share of 0.5 by the best arrows; on a line with turns and links (as many layers as units) the best arrows
+  hold 0.96, 0.78, 0.53, 0.14, 0.09, 0.05 of the state at 2 to 12 units. How to say it: an arrow is the whole
+  of one unit; an arrow for every arrangement holds links too and is the full list drawn as arrows (Feynman's
+  picture of amplitudes as arrows that add).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

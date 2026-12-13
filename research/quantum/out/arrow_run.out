@@ -1,0 +1,31 @@
+ARROWS (experiment 24): one arrow a unit; up is plus, down is minus, the angle says how much
+
+One unit as an arrow
+    pointing right   amplitude of 0: +1.0000   amplitude of 1: +0.0000   chances 1.000 and 0.000
+    45 degrees up    amplitude of 0: +0.7071   amplitude of 1: +0.7071   chances 0.500 and 0.500
+    straight up      amplitude of 0: +0.0000   amplitude of 1: +1.0000   chances 0.000 and 1.000
+    45 degrees down  amplitude of 0: +0.7071   amplitude of 1: -0.7071   chances 0.500 and 0.500
+    20 degrees down  amplitude of 0: +0.9397   amplitude of 1: -0.3420   chances 0.883 and 0.117
+    plus-plus is the arrow at +45 degrees and plus-minus the arrow at -45; a mixing step sends them to +0 (surely 0) and +90 (surely 1)
+
+R1  no links: one arrow a unit
+    12 units, 300 one-unit steps: the arrows against the full list of 4,096 numbers, largest difference 2.3e-15
+    1,000,000 units, about 9,000,000 one-unit steps: 0.19 seconds, 1,000,000 numbers held
+    a named arrangement of all the units: sign -, amplitude's size 10^-301403.4 (from 471,729 arrows whose part is minus)
+    R1 holds
+
+R2  with links: the share of the state the best arrows can hold
+    two mixed units, one link: 0.5000        three units that agree (000 and 111): 0.5000
+    a line with turns and links, as many layers as units:
+    units  links  arrows hold  numbers: arrows  the list
+        2      1       0.9628                2         4
+        4      6       0.7813                4        16
+        6     15       0.5348                6        64
+        8     28       0.1431                8       256
+       10     45       0.0902               10     1,024
+       12     66       0.0515               12     4,096
+    R2 holds
+
+Reading: R1 holds, R2 holds.
+An arrow is the whole of one unit, sign and amplitude. What arrows cannot hold is the linking between units;
+an arrow for every ARRANGEMENT can, and that is the full list again, drawn as arrows.
