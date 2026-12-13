@@ -883,6 +883,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   are in play at once, not how many there are; the hard problems are the ones where every neuron stays in play.
   Unlike the path machine it gives a whole outcome for every unit, as a quantum computer would, not one
   amplitude. Same family as the small tables (a line with limited linking across any cut).
+- The person's other project again (2026-12-13, a pasted note, "look at this and see what do you think"): its
+  "substrate" finds the best configuration of a graph of 6-state nodes by variable elimination (remove a node,
+  keep for each state of its neighbour the best it can do; table size d^(treewidth+1); a chain of 200 nodes with
+  a largest table of 35 numbers; equal to brute force at 4, 6, 8 nodes), and says a hierarchical overlay keeps
+  treewidth at 2.8*log2(N) where an expander has 0.42*N. Checked here in a scratch script (not kept): the
+  method is right and exact (brute force equal to nine decimals at 4, 6, 8 nodes; 1,000 nodes in 2 ms; the
+  largest table is 36, not 35, for 6 states); it stays exact with signed weights added up in place of the best
+  (what an amplitude needs). Told the person: it is the same idea as the window machine (units in play =
+  treewidth + 1) and as the small tables; it does not remove the doubling, because for a quantum computation
+  the graph is the units and all their steps, and in the search its treewidth is every unit. Two cautions on
+  the note: its example is a classical problem (one definite state a node); and by its own formulas 6 states
+  with treewidth 2.8*log2(N) is 10^15 numbers at N = 100 and 10^22 at 1,000 (2 states: 10^6 and 10^9), and
+  under about 30 nodes the expander's figure is the smaller one.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

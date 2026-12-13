@@ -572,4 +572,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   33 at a squeeze; faster, hardly bigger; not run, no GPU here), and what the problem is (the doubling). Then:
   store 20 neurons, scratch, move on. Built experiment 22 (`window_run.py`): works for finished units; 1,000
   units with 20 in play. In MEMORY.md under "Experiment 22".
+- The person pasted a note from their other project on variable elimination and asked for a view. Checked it in
+  a scratch script (right and exact; also with signs) and said how it meets the window machine and where it
+  stops. In MEMORY.md after "Experiment 22".
 
