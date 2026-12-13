@@ -597,4 +597,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   search and arithmetic only; DNA gives room, not a shorter list. In MEMORY.md after "Experiment 27".
 - The person asked about stars as storage: sums only; one number a star in the whole visible universe holds
   77 neurons, and the universe's own limit is about 300 to 400. In MEMORY.md after the DNA note.
-
+- Experiment 28 (shapes): the list as a 3D field and six descriptions of its shape. Short for the search (2
+  pieces), water (8 peaks) and the magnets (a cut, 2,048 numbers); F4 FAILED (the line after 18 layers was
+  held by a cut at a fifth of the list, not general as declared); after the fact, 36+ layers and random
+  numbers need 0.73 of the list in pieces. In MEMORY.md after the stars note.

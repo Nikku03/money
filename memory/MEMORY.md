@@ -1000,6 +1000,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   number: the nearest star is over four light-years away and the galaxy about 100,000 across. Said: the list
   outgrows the universe at about 300 to 400 neurons, so no storage of any kind is the answer; a quantum
   computer of 300 qubits does not store that list anywhere, which is the whole point of it.
+- Experiment 28, shapes (2026-12-13; `research/quantum/shape_run.py`, `out/shape_run.out`, the first run kept
+  as `out/shape_run_first.out`, picture `out/shape_fields.png`; about 40 s). The person: "what if instead of
+  storing the numbers, we map out a field graph, in 3d, and each number instead of being a number is stored as
+  graph shape?". The list folded into a box (18 units: 64 x 64 x 64 points; the same list) and six descriptions
+  of its shape, counting the pieces that hold 99% of it (a piece is a place and a value): peaks, flat + peaks,
+  cosine waves, boxes of every size (Haar), plus/minus patterns over the units, cut in two (counted in numbers).
+  F1 holds (each exact with all pieces, 1e-14). F2 holds: the search halfway is flat with one spike, 2 pieces
+  (peaks alone 256,884 of 262,144; boxes 163; the cut 2,048 numbers). F3 holds: water is a few peaks, 8 of
+  16,384 for 99% and 20 for 99.9%. Magnets (a chain of 18, as measured): the cut, 2 patterns, 2,048 numbers
+  (waves 11,991; peaks 127,723). **F4 FAILED**: the line after 18 layers was declared a general field needing
+  over half the list in every description, and the cut held 99% of it with 53 patterns of 512 (54,272 numbers,
+  0.207 of the list); one pair of neighbours joins the halves, so 18 layers link them less than assumed. After
+  the fact (no pass mark): the same line after 36, 54, 72, 108 layers needs 0.732, 0.734, 0.734, 0.734 of the
+  list at least, and random numbers 0.7345 (pieces, each two numbers, so longer than the list; the cut 331,776
+  to 404,480 numbers). Said: a shape is a description; it is short when the field is simple in that
+  description's words, the right words differ from field to field, and once the links are many nothing is
+  shorter than the list. The tables (8-17), keep-each-piece-once (23) and the arrows (24, 26) are descriptions
+  of this kind. Picture colours follow the dataviz skill (blue below zero, red above, grey zero).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

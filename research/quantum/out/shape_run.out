@@ -1,0 +1,67 @@
+SHAPES (experiment 28): the list folded into a 3D field, and how short a description of its shape can be
+A piece is a place and a value (two numbers). The cut is counted in numbers. 'share' is of the list's count.
+
+search: 18 units, 201 rounds, the marked item's chance 0.5017. The list: 262,144 numbers, a field of 64 x 64 x 64.
+   description        for 99%    share    for 99.9%    share   counted in
+   peaks              256,884   0.9799      261,618   0.9980   pieces
+   flat + peaks             2   0.0000            2   0.0000   pieces
+   waves              146,564   0.5591      198,622   0.7577   pieces
+   boxes                  163   0.0006          268   0.0010   pieces
+   unit waves         256,899   0.9800      261,620   0.9980   pieces
+   cut in two           2,048   0.0078        2,048   0.0078   numbers (2 and 2 pieces)
+   shortest for 99%, in numbers to store: flat + peaks
+
+water: 14 units, small water's lowest-energy state. The list: 16,384 numbers, a field of 16 x 32 x 32.
+   description        for 99%    share    for 99.9%    share   counted in
+   peaks                    8   0.0005           20   0.0012   pieces
+   flat + peaks             9   0.0005           21   0.0013   pieces
+   waves               10,883   0.6642       13,644   0.8328   pieces
+   boxes                  328   0.0200          935   0.0571   pieces
+   unit waves          16,054   0.9799       16,350   0.9979   pieces
+   cut in two           1,024   0.0625        1,792   0.1094   numbers (4 and 7 pieces)
+   shortest for 99%, in numbers to store: peaks
+
+magnets: 18 magnets in a chain, lowest energy -22.562009. The list: 262,144 numbers, a field of 64 x 64 x 64.
+   description        for 99%    share    for 99.9%    share   counted in
+   peaks              127,723   0.4872      210,544   0.8032   pieces
+   flat + peaks       156,442   0.5968      215,984   0.8239   pieces
+   waves               11,991   0.0457       36,364   0.1387   pieces
+   boxes               21,531   0.0821       64,567   0.2463   pieces
+   unit waves          21,265   0.0811       62,088   0.2368   pieces
+   cut in two           2,048   0.0078        3,072   0.0117   numbers (2 and 3 pieces)
+   shortest for 99%, in numbers to store: cut in two
+
+general: 18 units on a line, 18 layers of turns and links. The list: 262,144 numbers, a field of 64 x 64 x 64.
+   description        for 99%    share    for 99.9%    share   counted in
+   peaks              175,412   0.6691      221,324   0.8443   pieces
+   flat + peaks       175,411   0.6691      221,326   0.8443   pieces
+   waves              188,275   0.7182      227,693   0.8686   pieces
+   boxes              176,305   0.6726      221,730   0.8458   pieces
+   unit waves         187,441   0.7150      227,241   0.8669   pieces
+   cut in two          54,272   0.2070       90,112   0.3438   numbers (53 and 88 pieces)
+   shortest for 99%, in numbers to store: cut in two
+
+F1  there and back, the largest difference over all fields and descriptions: 9.9e-15  -> holds
+F2  search: 'flat + peaks' holds 99.9% in 2 pieces; 'peaks' alone needs 256,884 of 262,144 for 99%  -> holds
+F3  water: shortest is 'peaks', 8 of 16,384 (0.0488%)  -> holds
+F4  general: the least any description needs for 99% is 54,272 of 262,144 ('cut in two', 0.2070 of the list)  -> FAILS
+    magnets (as measured): shortest is 'cut in two', 2,048 of 262,144 (0.7812%); the peaks alone need 127,723
+
+After the fact (added because F4 failed; measured, no pass mark). For 99%, of a list of 262,144 numbers:
+   field                      peaks   cut: patterns of 512   cut: numbers   least of the six   share
+   line, 18 layers          175,412                     53         54,272             54,272  0.2070
+   line, 36 layers          191,924                    324        331,776            191,844  0.7318
+   line, 54 layers          192,599                    388        397,312            192,405  0.7340
+   line, 72 layers          192,433                    394        403,456            192,375  0.7339
+   line, 108 layers         192,678                    395        404,480            192,496  0.7343
+   random numbers           192,552                    395        404,480            192,552  0.7345
+   (a sparse piece is a place and a value, so pieces over half the list's count are longer than the list)
+
+What it says: a shape is a description. It is short when the field is simple in the words of that description
+(flat with a spike; a few peaks; two halves that hardly depend on each other), and which words work differs
+from field to field. The line after 18 layers still had such a shape, which the reading F4 had not expected:
+its two halves depend little on each other. With more layers that shape goes, and the count for the line
+after 108 layers and for random numbers is given above. The tables of experiments 8-17, 'keep each piece
+once' (23) and the arrows (24, 26) are descriptions of this kind too.
+
+Picture: out/shape_fields.png (for each field, the slice that holds its largest point). 39 s in all.
