@@ -958,6 +958,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   kind of link exactly; real linking also ties three, four and all at once, and a single small turn spreads a
   neuron's links into a group. A first fitter (L-BFGS from the cut-off expansion) understated the shares and
   was replaced before any reading was taken.
+- Experiment 27 (2026-12-13; the person: "ok, what does links move?"). `link_run.py`, `out/link_run.out`: a
+  small check; known physics (a link carries no signal). All three readings hold. A and B linked (00 and 11
+  together); A alone turned by 0, 30, 60, 90, 180 degrees, or measured: B's own chance of answering 1 stays
+  0.5000 every time (change 1e-16), while how often A and B agree goes 1.00, 0.93, 0.75, 0.50, 0.00. A link
+  step on two mixed neurons changes the amplitudes +0.50 +0.50 +0.50 +0.50 into +0.50 +0.50 +0.50 -0.50: no
+  amplitude moves, one sign flips, and two separate arrows then hold 0.50 of the pair. How to say it: a link
+  moves nothing between the neurons; it makes what one does depend on the other, and that dependence belongs to
+  the pair.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

@@ -1,0 +1,22 @@
+WHAT DOES A LINK MOVE? (experiment 27)
+
+A and B linked (they hold 00 and 11 together): B answers 1 with chance 0.5000; they agree 1.0000 of the time
+
+Now something is done to A only:
+    what is done to A             B answers 1  A and B agree
+    A turned by 0 degrees              0.5000         1.0000
+    A turned by 30 degrees             0.5000         0.9330
+    A turned by 60 degrees             0.5000         0.7500
+    A turned by 90 degrees             0.5000         0.5000
+    A turned by 180 degrees            0.5000         0.0000
+    A measured, answer ignored         0.5000               
+    K1 holds: B's own chances never move (largest change 1.1e-16)
+    K2 holds: only the agreement between them changes (0.00 to 1.00)
+
+A link step inside a computation (two mixed neurons; amplitudes of 00, 01, 10, 11):
+    before the link: +0.50, +0.50, +0.50, +0.50     two separate arrows hold 1.00 of it
+    after the link:  +0.50, +0.50, +0.50, -0.50     two separate arrows hold 0.50 of it
+    K3 holds: no amplitude moved; one sign flipped; the pair is now one thing
+
+Reading: K1 holds, K2 holds, K3 holds.
+A link moves nothing from one neuron to the other. It makes what one does depend on the other.

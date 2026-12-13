@@ -589,4 +589,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked for arrows on the links too. Experiment 26 (`group_run.py`): link arrows hold the links-only
   states exactly and more of a general state than neuron arrows (12 neurons: 22% against 5%), but all of it
   only with an arrow for every group of every size, the list again. In MEMORY.md under "Experiment 26".
+- The person asked what links move. Experiment 27 (`link_run.py`): nothing; B's own chances never change
+  whatever is done to A, only the agreement between them does. In MEMORY.md under "Experiment 27".
 
