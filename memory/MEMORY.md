@@ -1018,6 +1018,22 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   description's words, the right words differ from field to field, and once the links are many nothing is
   shorter than the list. The tables (8-17), keep-each-piece-once (23) and the arrows (24, 26) are descriptions
   of this kind. Picture colours follow the dataviz skill (blue below zero, red above, grey zero).
+- Experiment 29, surfaces (2026-12-13; `research/quantum/surf_run.py`, `out/surf_run.out`, picture
+  `out/surf_hills.png`; about 40 s). The person sent a picture of a smooth 3D surface of hills over a 32 x 32
+  grid: "i meant like this." The list laid flat (half the units along X, half along Y, the number as the
+  height; 18 units = 512 x 512 points), counted in cosine waves that hold 99% / 99.9%, with a roughness measure
+  (0 smooth, 1 a neighbour says nothing), in counting order and in Gray order (neighbours differ in one unit).
+  All five readings hold. S2: a surface built like the picture, 9 / 17 waves of 262,144. S3: one particle on a
+  plane with two dips (its lowest-energy state worked out; a real state of the same 18 units), 17 / 26 waves,
+  roughness 0.0001. S4: the line after 108 layers, roughness 0.999, 192,565 waves for 99% (0.73 of the list) in
+  both orders. S5: the same list sorted by height is smooth (7 waves for 99%) but the order it came from is
+  262,144 places. As measured: the search halfway is a flat floor with one needle (roughness 1.00, 169,452
+  waves, though flat + spike is 2 pieces); water 11,737 of 16,384; magnets roughness 0.23, 15,079 waves (5.8%);
+  the line after 18 layers roughness 0.99, 188,575 waves (waves do not see what the cut saw in experiment 28).
+  Said: a smooth surface is stored as a few waves, and that is how physicists store a particle moving in
+  space; the picture works because X and Y are places, so neighbours are alike. In a linked machine's list a
+  neighbour is another arrangement of the neurons and its number is unrelated, so the surface is jagged; it
+  can be sorted smooth, but the sorting list is as long as the list.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

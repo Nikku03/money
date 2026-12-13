@@ -1,0 +1,35 @@
+SURFACES (experiment 29): the list laid flat, half the units along X, half along Y, the number as the height
+waves: how many cosine waves hold 99% / 99.9% (a wave is a place and a value). roughness: 0 smooth, 1 unrelated neighbours.
+
+18 units: 512 x 512 = 262,144 points (water: 14 units, 128 x 128 = 16,384). The search: 201 rounds, the marked item's chance 0.5017.
+   surface             order    roughness   waves 99%    share   waves 99.9%    share
+   like the picture    count       0.0001           9   0.0000            17   0.0001
+   particle            count       0.0001          17   0.0001            26   0.0001
+   search              count       1.0020     169,452   0.6464       213,957   0.8162
+   search              gray        1.0020     169,452   0.6464       213,957   0.8162
+   water               count       0.7623      11,737   0.7164        14,037   0.8568
+   water               gray        1.0079      11,787   0.7194        14,066   0.8585
+   magnets             count       0.2293      15,079   0.0575        44,808   0.1709
+   magnets             gray        0.2905      35,423   0.1351       108,423   0.4136
+   line, 18 layers     count       0.9919     188,575   0.7194       227,813   0.8690
+   line, 18 layers     gray        1.0091     188,924   0.7207       227,966   0.8696
+   line, 108 layers    count       0.9991     192,565   0.7346       229,586   0.8758
+   line, 108 layers    gray        0.9992     192,661   0.7349       229,687   0.8762
+   sorted              count       0.0003           7   0.0000            44   0.0002
+
+S1  there and back, and the Gray order holding the same numbers: largest difference 1.1e-16  -> holds
+S2  like the picture: 17 waves hold 99.9% (0.0065% of 262,144)  -> holds
+S3  the particle: 26 waves hold 99.9% (0.0099%)  -> holds
+S4  the line after 108 layers: roughness 0.9991 and 0.9992, waves for 99% 192,565 and 192,661 of 262,144  -> holds
+S5  the same list sorted by height: roughness 0.000298, 7 waves hold 99% (0.0027%); the order it came from: 262,144 places  -> holds
+
+The picture's surfaces (10 units, 32 x 32 = 1,024 points; the heavily linked line after 60 layers), waves for 99%:
+   like the picture    roughness 0.0157   waves     9 of 1,024
+   particle            roughness 0.0258   waves    17 of 1,024
+   search              roughness 1.0333   waves   680 of 1,024
+   magnets             roughness 0.2967   waves   136 of 1,024
+   line, 60 layers     roughness 1.0210   waves   754 of 1,024
+   sorted              roughness 0.0095   waves     8 of 1,024
+   (the search at 10 units: 12 rounds, the marked item's chance 0.4960)
+
+Picture: out/surf_hills.png. 35 s in all.

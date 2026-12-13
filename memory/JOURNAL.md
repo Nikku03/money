@@ -601,3 +601,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   pieces), water (8 peaks) and the magnets (a cut, 2,048 numbers); F4 FAILED (the line after 18 layers was
   held by a cut at a fifth of the list, not general as declared); after the fact, 36+ layers and random
   numbers need 0.73 of the list in pieces. In MEMORY.md after the stars note.
+- Experiment 29 (surfaces), after the person's picture of smooth hills ("i meant like this"): the list as a
+  height map, counted in waves. Smooth surfaces (the picture rebuilt, one particle on a plane) take 9 to 26
+  waves of 262,144; the linked machine's lists are jagged (0.73 of the list); sorting makes any list smooth
+  but the order is as long as the list. All five readings hold. In MEMORY.md after "Experiment 28".
