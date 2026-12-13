@@ -605,3 +605,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   height map, counted in waves. Smooth surfaces (the picture rebuilt, one particle on a plane) take 9 to 26
   waves of 262,144; the linked machine's lists are jagged (0.73 of the list); sorting makes any list smooth
   but the order is as long as the list. All five readings hold. In MEMORY.md after "Experiment 28".
+- The person asked for the graph bigger and zoomable: the six surfaces of experiment 29 published as an
+  interactive page (artifact "The list as a surface"; `research/quantum/surf_page.py`). In MEMORY.md after
+  "Experiment 29".

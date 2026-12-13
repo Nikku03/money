@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The list as a surface</title>
+<meta name="claude:search" content="An interactive 3D surface viewer, like a terrain plot. Six lists of numbers from a small quantum-machine experiment are drawn as height maps: smooth hills, a flat floor with one needle, and jagged static. Pick a surface, drag to turn it, pinch or scroll to zoom in, and read how many waves describe each one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  /* layout: a short header, one row of choices, a tall stage for the surface, then the numbers under it */
+  --bg: #f3f5f9;
+  --surface: #ffffff;
+  --ink: #161a21;
+  --ink-2: #596273;
+  --line: #dde2ea;
+  --accent: #1f6fd0;
+  --accent-ink: #ffffff;
+  --mesh: #3d4553;
+  /* the height scale: blue below zero, grey at zero, red above */
+  --neg-3: #0e3d7e; --neg-2: #257de0; --neg-1: #9dc8f7; --zero: #efefef; --pos-1: #f6b3b0; --pos-2: #dc3c3d; --pos-3: #7d1418;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1016; --surface: #161a22; --ink: #eef1f6; --ink-2: #9aa3b2; --line: #2a303b; --accent: #4f9bf2; --accent-ink: #0d1016;
+    --mesh: #c5ccd8;
+    --neg-3: #b6d5f8; --neg-2: #338ced; --neg-1: #1d4f8c; --zero: #383838; --pos-1: #8a2a2c; --pos-2: #eb6263; --pos-3: #f8c1bf;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1016; --surface: #161a22; --ink: #eef1f6; --ink-2: #9aa3b2; --line: #2a303b; --accent: #4f9bf2; --accent-ink: #0d1016;
+  --mesh: #c5ccd8;
+  --neg-3: #b6d5f8; --neg-2: #338ced; --neg-1: #1d4f8c; --zero: #383838; --pos-1: #8a2a2c; --pos-2: #eb6263; --pos-3: #f8c1bf;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.5; }
+.page { max-width: 1180px; margin: 0 auto; padding: 28px 20px 48px; display: flex; flex-direction: column; gap: 20px; }
+.head { display: flex; flex-direction: column; gap: 6px; }
+.eyebrow { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
+h1 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.1; text-wrap: balance; }
+.lede { margin: 0; max-width: 65ch; color: var(--ink-2); font-size: 17px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; }
+.group { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.group > span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+button { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.stage { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.stage:fullscreen { border-radius: 0; border: 0; display: flex; flex-direction: column; }
+#plot { width: 100%; height: 680px; transition: opacity 0.15s; }
+.stage.tall #plot { height: 940px; }
+.stage:fullscreen #plot { flex: 1; height: auto; min-height: 0; }
+#plot.busy { opacity: 0.45; }
+.tools { position: absolute; top: 12px; right: 12px; display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; z-index: 2; }
+.tools button { padding: 6px 12px; font-size: 14px; }
+.hint { margin: 0; padding: 10px 16px 12px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 14px; }
+.error { margin: 0; padding: 14px 16px; color: var(--ink); }
+.readout { display: grid; grid-template-columns: repeat(3, minmax(0, max-content)) minmax(0, 1fr); gap: 8px 32px; align-items: baseline; }
+.fact { display: flex; flex-direction: column; min-width: 0; }
+.fact .num { font-family: var(--font-display); font-weight: 600; font-size: 30px; line-height: 1.15; }
+.fact .lab { font-size: 14px; color: var(--ink-2); }
+.pill { display: inline-block; align-self: flex-start; font-family: var(--font-display); font-weight: 600; font-size: 20px; line-height: 1.2; padding: 4px 14px; border-radius: 999px; border: 1.5px solid var(--ink); margin: 3px 0 4px; }
+#r-note { margin: 0; max-width: 60ch; align-self: center; }
+h2 { margin: 0 0 8px; font-family: var(--font-display); font-weight: 600; font-size: 22px; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+th { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+tr.on td { font-weight: 600; }
+tr.on td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.foot { margin: 10px 0 0; max-width: 75ch; color: var(--ink-2); font-size: 14px; }
+@media (max-width: 720px) {
+  .page { padding: 20px 16px 40px; }
+  #plot { height: 480px; }
+  .stage.tall #plot { height: 720px; }
+  .tools { position: static; padding: 10px 12px 0; justify-content: flex-start; }
+  .readout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #r-note { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="head">
+    <p class="eyebrow">Quantum machine, experiment 29</p>
+    <h1>The list as a surface</h1>
+    <p class="lede">Each point is one number of the list, and its height is the number. Smooth hills can be stored as a few waves. Jagged ground cannot.</p>
+  </header>
+
+  <section class="controls" aria-label="Choose what to draw">
+    <div class="group"><span id="lab-surface">Surface</span><div class="chips" id="pick" role="group" aria-labelledby="lab-surface"></div></div>
+    <div class="group"><span id="lab-size">Number of points</span><div class="chips" id="size" role="group" aria-labelledby="lab-size"></div></div>
+  </section>
+
+  <section class="stage" id="stage">
+    <div class="tools">
+      <button type="button" id="zin">Zoom in</button>
+      <button type="button" id="zout">Zoom out</button>
+      <button type="button" id="zreset">Reset view</button>
+      <button type="button" id="big" aria-pressed="false">Make bigger</button>
+    </div>
+    <div id="plot" role="img" aria-label="A 3D surface. The table below gives the same numbers."></div>
+    <p class="hint">Drag to turn it. Pinch or scroll to zoom. Drag with two fingers, or the right mouse button, to slide. Point at the surface to read a height.</p>
+  </section>
+
+  <section class="readout" aria-live="polite">
+    <div class="fact"><span class="num" id="r-points"></span><span class="lab">points</span></div>
+    <div class="fact"><span class="num" id="r-waves"></span><span class="lab">waves hold 99% of it</span></div>
+    <div class="fact"><span class="pill" id="r-kind"></span><span class="lab">what it looks like</span></div>
+    <p id="r-note"></p>
+  </section>
+
+  <section>
+    <h2>All six, side by side</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th scope="col">Surface</th><th scope="col">Looks</th><th scope="col">Points</th><th scope="col">Waves for 99%</th><th scope="col">Waves, share of points</th><th scope="col">Roughness</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="foot">Roughness: 0 means a point is as high as the points next to it, 1 means the points next to it say nothing about it. Heights are drawn against each surface's tallest point. A wave is stored as two numbers: which wave, and how strong.</p>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.35.2/plotly-gl3d.min.js"></script>
+<script>
+const META = __META__;
+const SURF = [
+  { key: 'like', name: 'Like your picture', kind: 'smooth',
+    note: m => `Built by hand to look like your picture. It is smooth, so ${m.w} waves describe all ${m.p} points.` },
+  { key: 'particle', name: 'One particle on a plane', kind: 'smooth',
+    note: m => `A real quantum state: one particle on a plane with two dips. X and Y are places, so nearby points are alike, and ${m.w} waves are enough.` },
+  { key: 'magnets', name: 'A chain of magnets', kind: 'bumpy',
+    note: m => `A chain of ${m.n} magnets. There is a pattern under the bumps, so waves help a little: ${m.w} of ${m.p}.` },
+  { key: 'search', name: 'The search, halfway', kind: 'one needle',
+    note: m => `A flat floor with one needle, the marked item. Waves cannot follow a needle (${m.w} needed), but "flat, plus one spike" says it in 2 pieces.` },
+  { key: 'linked', name: 'Heavily linked neurons', kind: 'jagged',
+    note: m => `${m.n} neurons after 108 rounds of links. Zoom in anywhere: it stays jagged. Waves need ${m.w} of ${m.p} points' worth.` },
+  { key: 'sorted', name: 'The same, sorted by height', kind: 'smooth, at a price',
+    note: m => `The jagged list, sorted by height. Now ${m.w} waves describe it, but you must also keep where each of the ${m.p} points came from.` },
+];
+const SIZES = Object.keys(META.sizes).map(Number).sort((a, b) => a - b);
+const fmt = v => v.toLocaleString('en-US');
+const state = { key: 'like', n: SIZES[0] };
+const cache = {};
+const gd = document.getElementById('plot');
+const stage = document.getElementById('stage');
+// the surface should fill the stage: nearer on a wide stage, further back on a narrow one
+function eye() { const k = gd.clientWidth / Math.max(1, gd.clientHeight), f = k >= 1.3 ? 0.72 : k >= 0.9 ? 0.9 : 1.1; return { x: 1.35 * f, y: -1.5 * f, z: 0.95 * f }; }
+let drawn = false;
+
+function tok(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function scale() { return ['--neg-3', '--neg-2', '--neg-1', '--zero', '--pos-1', '--pos-2', '--pos-3'].map((t, i) => [i / 6, tok(t)]); }
+
+async function load(key, n) {
+  const id = key + '-' + n;
+  if (!cache[id]) {
+    const r = await fetch('data/' + id + '.json');
+    if (!r.ok) throw new Error('The data for this surface did not load (' + r.status + '). Reload the page to try again.');
+    cache[id] = (await r.json()).map(row => row.map(v => v / 1000));
+  }
+  return cache[id];
+}
+
+function figure(z) {
+  const L = z.length, ink = tok('--ink'), ink2 = tok('--ink-2'), line = tok('--line'), mesh = tok('--mesh'), body = tok('--font-body');
+  const lines = { show: true, start: 0, end: L - 1, size: L / 16, color: mesh, width: 1, highlightcolor: ink, highlightwidth: 2 };
+  const axis = t => ({ title: { text: t, font: { size: 13, color: ink2 } }, showticklabels: false, ticks: '', gridcolor: line, zerolinecolor: line, linecolor: line, showbackground: false, showspikes: false });
+  const trace = {
+    type: 'surface', z, cmin: -1, cmax: 1, colorscale: scale(), showscale: true,
+    colorbar: { orientation: 'h', x: 0.5, xanchor: 'center', y: 0.0, yanchor: 'bottom', len: 0.42, thickness: 9, outlinewidth: 0,
+      tickvals: [-1, 0, 1], ticktext: ['lowest', 'zero', 'highest'], ticks: '', tickfont: { size: 12, color: ink2, family: body } },
+    lighting: { ambient: 0.84, diffuse: 0.42, specular: 0.04, roughness: 0.9, fresnel: 0.02 },
+    contours: { x: lines, y: lines, z: { show: false, highlight: false } },
+    hovertemplate: 'X %{x} · Y %{y}<br><b>%{z:.2f}</b> of the tallest point<extra></extra>',
+  };
+  const layout = {
+    paper_bgcolor: 'rgba(0,0,0,0)', margin: { l: 0, r: 0, t: 0, b: 0 }, uirevision: 'keep', font: { family: body, color: ink2, size: 12 },
+    hoverlabel: { bgcolor: tok('--surface'), bordercolor: line, font: { family: body, color: ink, size: 13 } },
+    scene: { aspectmode: 'manual', aspectratio: { x: 1, y: 1, z: 0.5 }, dragmode: 'turntable', camera: { eye: eye() },
+      xaxis: axis('X'), yaxis: axis('Y'),
+      zaxis: Object.assign(axis('height'), { range: [-1.05, 1.05], showticklabels: true, tickvals: [-1, 0, 1], ticktext: ['−1', '0', '+1'], tickfont: { size: 11, color: ink2 } }) },
+  };
+  return { data: [trace], layout, config: { responsive: true, displaylogo: false, displayModeBar: false, scrollZoom: true } };
+}
+
+function readout() {
+  const size = META.sizes[state.n], s = SURF.find(x => x.key === state.key), m = size.surfaces[state.key];
+  document.getElementById('r-points').textContent = fmt(size.points);
+  document.getElementById('r-waves').textContent = fmt(m.waves99);
+  document.getElementById('r-kind').textContent = s.kind;
+  document.getElementById('r-note').textContent = s.note({ w: fmt(m.waves99), p: fmt(size.points), n: state.n });
+  const body = document.getElementById('rows'); body.textContent = '';
+  for (const x of SURF) {
+    const v = size.surfaces[x.key], tr = document.createElement('tr'); if (x.key === state.key) tr.className = 'on';
+    for (const t of [x.name, x.kind, fmt(size.points), fmt(v.waves99), (100 * v.waves99 / size.points).toFixed(v.waves99 / size.points < 0.01 ? 2 : 0) + '%', v.rough.toFixed(2)]) {
+      const td = document.createElement('td'); td.textContent = t; tr.appendChild(td);
+    }
+    body.appendChild(tr);
+  }
+  for (const b of document.querySelectorAll('#pick button')) b.setAttribute('aria-pressed', String(b.dataset.key === state.key));
+  for (const b of document.querySelectorAll('#size button')) b.setAttribute('aria-pressed', String(Number(b.dataset.n) === state.n));
+  gd.setAttribute('aria-label', `A 3D surface of ${fmt(size.points)} points: ${s.name}, ${s.kind}. The table below gives the same numbers.`);
+}
+
+async function draw() {
+  readout(); gd.classList.add('busy');
+  try {
+    const z = await load(state.key, state.n), f = figure(z);
+    await Plotly.react(gd, f.data, f.layout, f.config); drawn = true;
+  } catch (e) {
+    if (!drawn) { const p = document.createElement('p'); p.className = 'error'; p.textContent = e.message || 'The surface could not be drawn. Reload the page to try again.'; gd.replaceWith(p); }
+  }
+  gd.classList.remove('busy');
+}
+
+function zoom(f) {
+  if (!drawn) return;
+  const cam = (gd._fullLayout && gd._fullLayout.scene && gd._fullLayout.scene.camera) || { eye: eye() };
+  const e = f ? { x: cam.eye.x * f, y: cam.eye.y * f, z: cam.eye.z * f } : eye();
+  Plotly.relayout(gd, f ? { 'scene.camera.eye': e } : { 'scene.camera': { eye: e, center: { x: 0, y: 0, z: 0 }, up: { x: 0, y: 0, z: 1 } } });
+}
+
+const pick = document.getElementById('pick'), sizeBox = document.getElementById('size');
+for (const s of SURF) { const b = document.createElement('button'); b.type = 'button'; b.dataset.key = s.key; b.textContent = s.name; b.addEventListener('click', () => { state.key = s.key; draw(); }); pick.appendChild(b); }
+for (const n of SIZES) { const b = document.createElement('button'); b.type = 'button'; b.dataset.n = n; b.textContent = fmt(META.sizes[n].points) + ' (' + META.sizes[n].side + ' × ' + META.sizes[n].side + ')'; b.addEventListener('click', () => { state.n = n; draw(); }); sizeBox.appendChild(b); }
+document.getElementById('zin').addEventListener('click', () => zoom(0.75));
+document.getElementById('zout').addEventListener('click', () => zoom(1 / 0.75));
+document.getElementById('zreset').addEventListener('click', () => zoom(0));
+const big = document.getElementById('big');
+function setBig(on) { big.setAttribute('aria-pressed', String(on)); big.textContent = on ? 'Make smaller' : 'Make bigger'; if (drawn) Plotly.Plots.resize(gd); }
+big.addEventListener('click', async () => {
+  if (document.fullscreenElement) { await document.exitFullscreen().catch(() => {}); return; }
+  if (stage.classList.contains('tall')) { stage.classList.remove('tall'); setBig(false); return; }
+  try { await stage.requestFullscreen(); } catch (e) { stage.classList.add('tall'); setBig(true); }
+});
+document.addEventListener('fullscreenchange', () => setBig(Boolean(document.fullscreenElement)));
+if (window.ResizeObserver) new ResizeObserver(() => { if (drawn) Plotly.Plots.resize(gd); }).observe(gd);
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+if (mq.addEventListener) mq.addEventListener('change', draw);
+new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+draw();
+</script>
+</body>
+</html>

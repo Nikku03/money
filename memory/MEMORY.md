@@ -1034,6 +1034,15 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   space; the picture works because X and Y are places, so neighbours are alike. In a linked machine's list a
   neighbour is another arrangement of the neurons and its number is unrelated, so the surface is jagged; it
   can be sorted smooth, but the sorting list is as long as the list.
+- The surfaces as a page to turn and zoom (2026-12-13; the person: "but make the graph bigger. so we can even
+  xoom in."): artifact "The list as a surface", https://claude.ai/artifact/UA41rr22XQLjcV4qyYYTWU (slug
+  dbea4bb2-c9a7-43d6-8821-2877f9c59c9d; private to the person). Built by `research/quantum/surf_page.py` from
+  `surf_page.html` into `var/quantum_surfaces/` (outside git: index.html and twelve data files), then published
+  from files. Six surfaces of experiment 29 at 14 units (128 x 128 = 16,384 points) and 16 units (256 x 256 =
+  65,536), drawn with Plotly's 3D surface (from cdnjs): drag to turn, pinch or scroll to zoom, zoom buttons, a
+  bigger mode, a table of waves and roughness. Nothing new measured; at 14 units the waves for 99% are 9, 17,
+  1,397 (magnets), 10,658 (search), 12,060 (linked), 6 (sorted). To change it: edit the two files, run
+  `python surf_page.py`, republish the folder's files to that slug with the latest version as base.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
