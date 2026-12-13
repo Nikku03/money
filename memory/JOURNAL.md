@@ -613,3 +613,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   smooth particle from 17 waves to 141,917 of 262,144. Both readings hold. In MEMORY.md after the page note.
 - The person asked how many heavily linked qubits fit a 1 GB graph file: a sum only. About 27 as a plain
   list, 26 to 27 as waves (no gain), about 30 with one byte a number. In MEMORY.md after "Experiment 30".
+- Experiment 31 (the algorithm on the graph): the search runs on a two-number graph at 1,000 units (told
+  where the spike is); a heavily linked run on a graph kept simple loses the answer layer by layer (10% of
+  the list: 0.004 left after 36 layers; 50%: 0.2 to 0.3; 90%: 0.99). All four readings hold. In MEMORY.md
+  after the 1 GB note.

@@ -1061,6 +1061,22 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   gain. What does gain is rougher numbers, with or without the graph: 8 bits a number holds 0.99992 of the state
   (30 units in the file), 4 bits holds 0.988 (31 units). Every unit more doubles the file: 1,000 GB about 37,
   50 units about 9 million GB. Said: about 27; the graph adds none; rough numbers reach about 30.
+- Experiment 31, the algorithm run on the graph (2026-12-13; `research/quantum/graph_run.py`,
+  `out/graph_run.out`; 22 s). The person: "what if we make a simple graph layered on top of neurons so
+  representing the neuron output in graph sense then use algorithm on graph for interference?" All four
+  readings hold. A: the search's graph is a flat floor and one spike, two numbers, and one round is a rule on
+  those two (b -> 2m - b, a -> 2m + a, m = ((N-1)b - a)/N). A1: equal to the full list every round at 10, 14,
+  18 units (5e-15). A2: on the graph alone the marked item's chance is 1.000000 at 40 units (823,549 rounds
+  stepped in 0.2 s; the tree of experiment 23 took 204 s), at 100 units (884,279,719,003,555 rounds) and at
+  1,000 units (a 151-digit number of rounds), the last two by raising the 2 x 2 rule to that power in
+  6,000-bit arithmetic. But the graph is told where the spike is, which is the answer: it does not find it.
+  B: the line of 18 units, 36 layers, the graph kept simple (only the K largest pieces after every layer), as
+  points, smooth waves and unit waves. B1: all pieces kept is exact. B2: kept at 1% or 10% the graph ends
+  holding at most 0.0037 of the right state; at 50%, 0.32 (points), 0.19 (smooth waves), 0.23 (unit waves);
+  at 90%, 0.99. The loss is a little every layer and it multiplies (points at 10%: 0.98, 0.85, 0.36, 0.14,
+  0.05, 0.004 after 1, 4, 12, 18, 24, 36 layers). Said: yes, interference can be run on the graph; for a
+  simple problem a tiny graph is enough at any size; for a heavily linked one the graph must be nearly the
+  whole list or the answer drains away step by step.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

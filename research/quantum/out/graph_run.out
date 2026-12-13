@@ -1,0 +1,36 @@
+THE ALGORITHM RUN ON THE GRAPH (experiment 31)
+
+A. The search on its graph: a flat floor and one spike, two numbers
+   10 units: 25 rounds; the list's marked chance 0.999461245, the graph's 0.999461245
+   14 units: 100 rounds; the list's marked chance 0.999999781, the graph's 0.999999781
+   18 units: 402 rounds; the list's marked chance 0.999997838, the graph's 0.999997838
+A1  the graph's two numbers against the full list, every round, 10/14/18 units: largest difference 5.0e-15  -> holds
+   40 units: 823,549 rounds stepped on two numbers in 0.2 s; the marked item's chance 1.000000000; all chances add to 1.000000000
+   100 units: 884279719003555 rounds by repeated squaring; the marked item's chance 1.000000000000; all chances add to 1.000000000000
+   1000 units: 257091... (151 digits) rounds by repeated squaring; the marked item's chance 1.000000000000; all chances add to 1.000000000000
+A2  the marked item's chance on the graph alone at 40, 100, 1,000 units: 1.000000, 1.000000, 1.000000  -> holds
+   The graph was told where the spike is. That place is the answer the search is for: the graph does not find it.
+
+B. A heavily linked run kept as a simple graph: 18 units (262,144 numbers), 36 layers of turns and links
+   After every layer only the K largest pieces are kept. Share of the right state held after layer:
+   graph                 K  of list        1        2        4        6       12       18       24       36
+   points            2,621       1%   0.7594   0.5830   0.2876   0.1654   0.0188   0.0031   0.0002   0.0000
+   points           26,214      10%   0.9771   0.9584   0.8466   0.7453   0.3587   0.1377   0.0491   0.0037
+   points          131,072      50%   0.9997   0.9997   0.9968   0.9912   0.9262   0.7899   0.6119   0.3217
+   points          235,930      90%   1.0000   1.0000   1.0000   1.0000   0.9995   0.9982   0.9960   0.9907
+   points          262,144     100%   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+   smooth waves      2,621       1%   0.4536   0.1725   0.0879   0.0189   0.0001   0.0000   0.0000   0.0000
+   smooth waves     26,214      10%   0.9206   0.6958   0.5869   0.3676   0.0940   0.0174   0.0004   0.0000
+   smooth waves    131,072      50%   0.9996   0.9837   0.9744   0.9326   0.7777   0.6030   0.4264   0.1877
+   smooth waves    235,930      90%   1.0000   0.9999   0.9999   0.9996   0.9982   0.9961   0.9934   0.9875
+   smooth waves    262,144     100%   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+   unit waves        2,621       1%   0.5153   0.2362   0.0620   0.0133   0.0000   0.0000   0.0000   0.0000
+   unit waves       26,214      10%   0.9511   0.7508   0.6213   0.4672   0.1530   0.0360   0.0154   0.0003
+   unit waves      131,072      50%   0.9999   0.9889   0.9808   0.9558   0.8370   0.6648   0.5000   0.2280
+   unit waves      235,930      90%   1.0000   0.9999   0.9999   0.9998   0.9987   0.9968   0.9944   0.9885
+   unit waves      262,144     100%   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+B1  all pieces kept: furthest from the right state 4.4e-16  -> holds
+B2  after 36 layers: kept at 1% or 10% the most held is 3.69e-03; kept at 50% the most held is 0.3217  -> holds
+    kept at 90% (as measured): points 0.9907, smooth waves 0.9875, unit waves 0.9885
+
+21 s in all.
