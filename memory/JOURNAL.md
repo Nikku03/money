@@ -591,4 +591,8 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   only with an arrow for every group of every size, the list again. In MEMORY.md under "Experiment 26".
 - The person asked what links move. Experiment 27 (`link_run.py`): nothing; B's own chances never change
   whatever is done to A, only the agreement between them does. In MEMORY.md under "Experiment 27".
+- The person asked what the link is in our network (a step that leaves a pattern in the shared list; nothing
+  is sent), what numbers are stored (one for every arrangement), and how I would solve it (not in general;
+  shape the machine to a problem; offered the tree version). Then asked to look at DNA storage companies: web
+  search and arithmetic only; DNA gives room, not a shorter list. In MEMORY.md after "Experiment 27".
 

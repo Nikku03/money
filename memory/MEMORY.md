@@ -966,6 +966,32 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   amplitude moves, one sign flips, and two separate arrows then hold 0.50 of the pair. How to say it: a link
   moves nothing between the neurons; it makes what one does depend on the other, and that dependence belongs to
   the pair.
+- Explained on 2026-12-13 (no new run): in the list machine a link is not an object and holds nothing; it is
+  one step ("where both neurons are 1, flip the sign") that leaves a pattern in the shared list; the neurons do
+  not communicate, they are digits of the same arrangements. What is stored: one signed number for every
+  arrangement of all the neurons, not one a neuron. Asked how to solve it, said: the general case cannot be
+  (believed, not proven), so (1) shape the machine around one real problem, (2) join the shortcuts in one
+  machine, (3) real hardware for the true thing; recommended (1), next step a tree-shaped version of the tables
+  on the hydrogen sheet. The person did not answer that offer and asked about DNA storage instead.
+- DNA storage (2026-12-13; the person: "Look at the company which is trying dna as storage. See if we can get
+  something from that"; web search only, snippets, nothing run). Companies: Atlas Data Storage (spun out of
+  Twist Bioscience in May 2025, seed round reported at $155 million; its Atlas Eon 100 service launched in
+  December 2025; an outside researcher has questioned the lack of published performance data); Biomemory
+  (bought Catalog Technologies' assets in March 2026; says it will launch a commercial product before the end
+  of 2026). Density shown in a laboratory: 215 petabytes a gram (Erlich and Zielinski, Science 2017). Writing
+  is the limit: synthesis cost about ten orders of magnitude above tape in a 2026 economic analysis (arXiv
+  2608.26342); it is an archive, written once. DNA computing (Adleman 1994): every molecule acts at once, one
+  molecule for every candidate; estimates quoted in lecture notes: feasible to about 70 variables (Lipton), a
+  200-node path problem more DNA than the Earth's mass (Hartmanis). Arithmetic told to the person (8 bytes a
+  number; 200-base strands, 9.1e18 = 2^63 in a gram): as storage the list of 50 neurons is 0.04 g of DNA, 60 is
+  43 g, 70 is 44 kg, 80 is 45 tonnes, 100 is 47 million tonnes; as one
+  molecule an arrangement a gram covers 63 neurons, a kilogram 73, a tonne 83. Molecules cannot be negative;
+  chemists use two kinds (plus and minus) that destroy each other on meeting (dual-rail with annihilation, DNA
+  strand displacement, after Soloveichik 2010), which is the walkers' cancelling of experiment 16. Said to the
+  person: DNA changes what the list is written on, not how long it is; about 20 more neurons than a disk, too
+  slow to rewrite at every step; the one thought worth keeping, as a speculation and not a finding: a test
+  tube as walkers (1e19 molecules against our 100,000), with no known way to make chemistry follow a
+  molecule's rule.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
