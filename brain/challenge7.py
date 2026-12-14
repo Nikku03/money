@@ -130,8 +130,10 @@ def weight_of(k: str) -> float:
 
 
 CANDIDATES = tuple(key("Q", w) for w in WEIGHTS)
-# Set after the study, before November is run.
-DECLARED: str | None = None
+# Set after the study, before November is run. The study (34 months, 2024-01 to 2026-10): by the declared order
+# Q-w50 (mean month-end $501.43, median $503.89, worst $433.85); Q-w00 $499.79, Q-w25 $498.51; Q-w75 was out (its
+# worst month ended at $418.52). The fifty held ended a study month at a mean $506.86: no candidate was ahead of it.
+DECLARED: str | None = "Q-w50"
 
 
 # ---------- the score ----------
@@ -374,7 +376,7 @@ def fit_angles(D: c6.Data6, X: np.ndarray, tr: np.ndarray, log=print) -> dict:
         out["angles"][key("Q", w)] = {str(p): v for p, v in got.items()}
         if log:
             log(f"  w {w:.2f}: {len(zb)} closes; one reading in the best {TOP:.1%}: " + ", ".join(
-                f"{p} layers {got[p]['tail']:.2%}" for p in DEPTHS))
+                f"{p} layer{'s' if p > 1 else ''} {got[p]['tail']:.2%}" for p in DEPTHS))
     return out
 
 
@@ -481,7 +483,7 @@ def show_study(st: dict) -> None:
     print("R2  the angles carry over: one reading in the best 0.1%, on the closes they were fitted on against the study's:")
     for k_ in CANDIDATES:
         print(f"  w {weight_of(k_):.2f}: " + "; ".join(
-            f"{p} layers {st['trained'][k_][str(p)]:.2%} then {_med(m['r1'][k_][str(p)]['share'][1] for m in ms):.2%}"
+            f"{p} layer{'s' if p > 1 else ''} {st['trained'][k_][str(p)]:.2%} then {_med(m['r1'][k_][str(p)]['share'][1] for m in ms):.2%}"
             for p in DEPTHS))
     r3 = [m for m in ms if m["r3"]]
     print(f"R3  does the score say what follows ({len(r3)} closes with every name's next five sessions):")
@@ -496,15 +498,15 @@ def show_study(st: dict) -> None:
     by = {r["key"]: r for r in st["rows"]}
     fifty = np.array(st["held"]["the fifty"], float)
     print("R4  in dollars: month-ends over the study, $500 at each start")
-    print(f"  {'':46} {'mean':>8} {'median':>8} {'worst':>8} {'best':>8}  above $500")
+    print(f"  {'':48} {'mean':>8} {'median':>8} {'worst':>8} {'best':>8}  above $500")
     for w in WEIGHTS:
         for fam in FAMILIES:
             r = by[key(fam, w)]
-            print(f"  w {w:.2f} {FAMILIES[fam]:39} {r['mean']:8.2f} {r['median']:8.2f} {r['worst']:8.2f} {r['best']:8.2f}  "
+            print(f"  w {w:.2f} {FAMILIES[fam]:41} {r['mean']:8.2f} {r['median']:8.2f} {r['worst']:8.2f} {r['best']:8.2f}  "
                   f"{r['up']} of {len(r['ends'])}")
     for name in ("the fifty", "the sixth run's rule", "IWM", "SPY"):
         a = np.array(st["held"][name], float)
-        print(f"  {name + (' held' if name != 'the sixth run' + chr(39) + 's rule' else ''):46} {a.mean():8.2f} "
+        print(f"  {name + (' held' if name != 'the sixth run' + chr(39) + 's rule' else ''):48} {a.mean():8.2f} "
               f"{np.median(a):8.2f} {a.min():8.2f} {a.max():8.2f}  {int((a > CASH).sum())} of {len(a)}")
     for w in WEIGHTS:
         qk = np.array(by[key("Q", w)]["ends"])
