@@ -1,0 +1,369 @@
+{
+ "first": "2026-11-02",
+ "last": "2026-11-30",
+ "sessions": 20,
+ "key": "T3-PB-how-10-all",
+ "beside": {
+  "cash": 500.0,
+  "SPY held": 482.05098076092713,
+  "the bitcoin fund (IBIT) held": 374.56816325429213,
+  "the declared combination with no tangling (T1-PB-how-10-all)": 450.3466241616552,
+  "no tangling (table size 1)'s choice by the same order (T1-PBM-up-10-all)": 450.9374997959387,
+  "a straight line's choice by the same order (L-P-how-10-all)": 446.97845756379087,
+  "boosted trees's choice by the same order (G-P-up-10-liq)": 474.89554998264435,
+  "the first run's rule (S1h: the one likeliest 20%+ day)": 643.8930737560212
+ },
+ "learned_to": "2026-10-30",
+ "w1_sha": "b18d8557a496682a",
+ "s1_sha": "9ba579068914f2b0",
+ "label": "the network, tables of size 3, reading the price readings and the scan's two, learning how much a five-session buy made; its 10 highest among all tradable names",
+ "rows": 328383,
+ "numbers": 156,
+ "final": 425.2463751031676,
+ "costs": 2.4777089113060664,
+ "low": 411.5965463111947,
+ "log": [
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "EMAT",
+   "money": 50.0,
+   "reading": 0.0255
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "TMC",
+   "money": 50.0,
+   "reading": 0.0228
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "LWLG",
+   "money": 50.0,
+   "reading": 0.0209
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "LTBR",
+   "money": 50.0,
+   "reading": 0.0208
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "AOSL",
+   "money": 50.0,
+   "reading": 0.0202
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "FRMI",
+   "money": 50.0,
+   "reading": 0.0199
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "EOSE",
+   "money": 50.0,
+   "reading": 0.0197
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "GSIT",
+   "money": 50.0,
+   "reading": 0.0192
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "SANA",
+   "money": 50.0,
+   "reading": 0.0191
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "BW",
+   "money": 50.0,
+   "reading": 0.0187
+  },
+  {
+   "date": "2026-11-02",
+   "do": "close",
+   "value": 455.67,
+   "cash": 0.0,
+   "held": {
+    "EMAT": 45.09,
+    "TMC": 44.04,
+    "LWLG": 47.14,
+    "LTBR": 45.58,
+    "AOSL": 45.41,
+    "FRMI": 41.68,
+    "EOSE": 45.71,
+    "GSIT": 47.69,
+    "SANA": 46.6,
+    "BW": 46.73
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "do": "close",
+   "value": 464.97,
+   "cash": 0.0,
+   "held": {
+    "EMAT": 48.33,
+    "TMC": 43.66,
+    "LWLG": 47.85,
+    "LTBR": 46.86,
+    "AOSL": 47.31,
+    "FRMI": 38.47,
+    "EOSE": 49.35,
+    "GSIT": 47.19,
+    "SANA": 47.38,
+    "BW": 48.56
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "do": "close",
+   "value": 458.37,
+   "cash": 0.0,
+   "held": {
+    "EMAT": 54.51,
+    "TMC": 43.66,
+    "LWLG": 43.97,
+    "LTBR": 43.72,
+    "AOSL": 45.24,
+    "FRMI": 34.4,
+    "EOSE": 55.58,
+    "GSIT": 45.2,
+    "SANA": 49.71,
+    "BW": 42.37
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "do": "close",
+   "value": 411.6,
+   "cash": 0.0,
+   "held": {
+    "EMAT": 56.28,
+    "TMC": 39.13,
+    "LWLG": 39.06,
+    "LTBR": 39.11,
+    "AOSL": 39.49,
+    "FRMI": 28.92,
+    "EOSE": 48.83,
+    "GSIT": 39.74,
+    "SANA": 45.43,
+    "BW": 35.59
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "do": "floor",
+   "value": 411.6
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "EMAT",
+   "money": 54.88
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "TMC",
+   "money": 39.6
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "LWLG",
+   "money": 40.82
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "LTBR",
+   "money": 39.54
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "AOSL",
+   "money": 46.71
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "FRMI",
+   "money": 30.15
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "EOSE",
+   "money": 50.91
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "GSIT",
+   "money": 37.6
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "SANA",
+   "money": 48.25
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "BW",
+   "money": 36.78
+  },
+  {
+   "date": "2026-11-06",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-09",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-10",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-11",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-12",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-13",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-16",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-17",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-18",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-19",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-20",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-23",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-24",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-25",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-27",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  },
+  {
+   "date": "2026-11-30",
+   "do": "close",
+   "value": 425.25,
+   "cash": 425.25,
+   "held": {}
+  }
+ ],
+ "nav": [
+  455.67381089925607,
+  464.96895881914975,
+  458.37416221395733,
+  411.5965463111947,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676,
+  425.2463751031676
+ ],
+ "errors": []
+}
