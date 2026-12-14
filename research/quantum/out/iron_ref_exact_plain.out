@@ -1,0 +1,18 @@
+The full list's run with 11 up and 11 down from the program's own start (python iron_ref.py exact 0 plain), stopped by
+hand after 42 minutes. It did not settle either: after 88 rounds its energy (without the frozen electrons' part) was
+-96.676 where block2's lowest state is at -97.534, its leftover stuck at 0.93, each round gaining about 1e-6.
+The fault is in how I set the run up (a small working space and the spin penalty, which its speed-up step does not
+know about), not in the size: 19 million numbers are 153 MB. Every eighth round of its log:
+davidson 0 2  |r|= 1.15  e= [-96.58286831 -96.18371545]  max|de|= -96.6  lindep=    1
+davidson 1 4  |r|= 0.955  e= [-96.66702277 -96.37554176]  max|de|= -0.192  lindep= 0.841
+davidson 7 4  |r|= 0.934  e= [-96.67513992 -96.37891646]  max|de|= -5.43e-05  lindep= 0.827
+davidson 15 8  |r|= 0.933  e= [-96.67571937 -96.37909891]  max|de|= -1.63e-06  lindep= 0.841
+davidson 23 12  |r|= 0.933  e= [-96.67574583 -96.37910345]  max|de|= -1.02e-06  lindep= 0.277
+davidson 31 4  |r|= 0.933  e= [-96.67575296 -96.379107  ]  max|de|= -5.39e-07  lindep= 0.932
+davidson 39 8  |r|= 0.933  e= [-96.6757559  -96.37910809]  max|de|= -1.18e-06  lindep= 0.951
+davidson 47 12  |r|= 0.933  e= [-96.67577354 -96.37912013]  max|de|= -4.96e-06  lindep= 0.717
+davidson 55 4  |r|= 0.933  e= [-96.67577893 -96.37912269]  max|de|= -7.56e-08  lindep= 0.0457
+davidson 63 8  |r|= 0.933  e= [-96.67578063 -96.37912398]  max|de|= -2.13e-08  lindep= 0.213
+davidson 71 12  |r|= 0.933  e= [-96.67579617 -96.37912942]  max|de|= -3.77e-06  lindep= 0.452
+davidson 79 4  |r|= 0.933  e= [-96.6758173  -96.37913641]  max|de|= -3.23e-06  lindep= 0.992
+davidson 87 8  |r|= 0.933  e= [-96.67582589 -96.37915298]  max|de|= -1.01e-07  lindep= 0.498

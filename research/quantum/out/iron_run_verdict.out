@@ -1,5 +1,5 @@
 block2 against the full list where the list is small (all ten d electrons parallel): +1.8e-10
-Reference: block2's lowest state (total spin 0) at tables of 1,000, -3318.74396500; it moved 2.0e-05 from tables of 500 (NOT under the 1e-5 allowed). The full list's run had not finished
+Reference: block2's lowest state (total spin 0) at tables of 1,000, -3318.74396500; it moved 2.0e-05 from tables of 500 (NOT under the 1e-5 allowed). The full list's run did not settle
    block2's condition is not met, so its number is not a settled reference. It is still an upper limit (its method, like ours, can only come down to the lowest energy from above): every error below is at least what is printed, so a miss stands and a pass would not
    the ladder of total spins, hartree above the lowest (block2): spin 0: 0.000000, spin 1: 0.001083, spin 2: 0.003091, spin 3: 0.005939, spin 4: 0.009508, spin 5: 0.025194
    'atom' orbitals (4 of 4 table sizes run from both starts), error by table size (two starts): 32: +2.09e-02 / +2.09e-02   64: +8.26e-03 / +7.13e-03   128: +3.88e-03 / +3.83e-03   256: +1.89e-03 / +1.88e-03

@@ -1190,7 +1190,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     The full list's own run on the 19 million arrangements: a first try was cut off by its time limit with
     nothing printed; a second from random starts was stopped after 35 minutes and 59 rounds, 3 hartree above
     block2 and not moving (`out/iron_ref_exact_random.out`): a random start works on 8,008 arrangements and not
-    on 19 million.
+    on 19 million. A third try from the program's own start was stopped after 42 minutes and 88 rounds, still
+    0.86 hartree above (`out/iron_ref_exact_plain.out`). No exact answer for the hard sector: the fault is my
+    set-up of that run (a small working space and the spin penalty), not the size. block2's figure stays an
+    upper limit.
   - I3 holds: with the orbitals as built (spread over the atoms) the worse error is 7.0e-2, 3.6e-2, 2.7e-2,
     2.6e-2 at 32 to 256, against 2.1e-2, 8.3e-3, 3.9e-3, 1.9e-3 for the atom-like ones: fourteen times worse
     at 256. The 'talk' order by itself laid the atom-like orbitals out as iron 1 (5), the sulfurs (6), iron 2 (5).

@@ -649,3 +649,5 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Experiment 34, after the fact: one start carried on to tables of 512 is +9.9e-4 from block2's figure, inside
   the pass mark, with 3.92 MB (39 minutes on one core). The full list's run from random starts did not settle
   (stopped after 35 minutes, 3 hartree above); block2's figure stays an upper limit.
+- Experiment 34: the full list's run from the program's own start did not settle either (42 minutes, 0.86
+  hartree above); no exact answer for the hard sector. The person asked for the result "in simple".
