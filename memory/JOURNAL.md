@@ -626,3 +626,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked to write 11111 as 51: run-length encoding, tested on bits and on numbers. The search's list
   becomes 36 bytes and water shrinks 12 times; the heavily linked list gets bigger every way (its bits run
   2.07 long, like coin flips). All four readings hold. In MEMORY.md after "Experiment 32".
+- The person asked for a method to run 100 heavily tangled qubits here: looked up (stabilizer rank, the
+  127-qubit laptop simulations, Google's 105-qubit estimate) and answered from the earlier results; no new
+  run. In MEMORY.md after "Experiment 33".

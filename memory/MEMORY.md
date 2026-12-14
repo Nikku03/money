@@ -1104,6 +1104,18 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   against 262,144 plain and 122,224 with xz. Said: the idea is run-length encoding and it is real; it wins
   when the same thing repeats (the search, water) and loses on a heavily tangled list, whose bits are coin
   flips. If sorting was meant: the counts are tiny but the order must be kept (experiment 29, S5).
+- Asked (2026-12-14): "can we look for a method or a way to shorten it ... like running 100 heavily tangled
+  qubits on this system?" Three web searches and the earlier results; no new run. Looked up: circuits of easy
+  gates plus m hard gates cost about 2^(0.48 m) (Bravyi and Gosset; about 50 to 64 hard gates done on
+  laptops); IBM's 127-qubit kicked-Ising experiment was reproduced on one laptop core in a minute or two a
+  point (Begusic and Chan, sparse Pauli dynamics; Tindall and others, tensor networks with belief propagation),
+  its tangling being limited; Google's 105-qubit Willow random-circuit run is put by Google at about 1e25
+  years on a supercomputer (its own estimate, not checked by others here). Ours already: the easy-gate ledger
+  exact at 200 qubits with 200 hard gates, tables at 100 qubits for GHZ and the hidden string (experiments
+  7-11). Said: no method stores 100 general heavily tangled qubits (2^100 numbers against about 1.2e11 bits
+  here; more states than files), and none is known anywhere; 100 qubits do run here when the steps are easy
+  ones, the hard ones are few, or the tangling is light; the wall is heavy tangling together with many hard
+  steps, which is where a quantum computer is needed. Believed, not proven.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
