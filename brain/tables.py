@@ -12,6 +12,14 @@ Each step up lets neighbouring inputs act together a little more. "Lightly tangl
               the next table, to the end of the line and back (a sweep). Nothing is random but the start (``seed``).
 
 It holds ``inputs x 2 x chi x chi`` numbers at most: 416 for thirteen inputs at chi = 4.
+
+What a fitted learner has picked up can be read back three ways (the sixth run):
+
+  ``Tables.tangle``  how much is carried across each join of the line, in bits (0: the two sides are not tied)
+  ``leans``          how much the answer leans on each input: what scrambling that input alone does to it
+  ``together``       what two inputs do only together: the part of the answer that scrambling either one alone
+                     does not account for. Zero when the two simply add up; one for a pure product of two.
+The last two ask the learner questions and never look inside it, so they read any learner the same way.
 """
 from __future__ import annotations
 
@@ -89,6 +97,26 @@ class Tables:
                     R[k] = self._push(P, k, R[k + 1], right=False)
         return self
 
+    def tangle(self) -> list[float]:
+        """The tangling across each join of the line, in bits: the entropy of the weights the two sides share.
+        0 when the line could be cut there with nothing lost; log2(chi) at most."""
+        A = [a.copy() for a in self.A]
+        for k in range(self.n - 1, 0, -1):                      # tables to the right of the cut made orthonormal
+            a = A[k]
+            q, r = np.linalg.qr(a.reshape(a.shape[0], -1).T)
+            A[k] = q.T.reshape(-1, 2, a.shape[2])
+            A[k - 1] = np.tensordot(A[k - 1], r.T, (2, 0))
+        out = []
+        for k in range(self.n - 1):
+            a = A[k]
+            u, sv, vt = np.linalg.svd(a.reshape(-1, a.shape[2]), full_matrices=False)
+            p = sv ** 2 / max(float((sv ** 2).sum()), 1e-300)
+            p = p[p > 1e-15]
+            out.append(float(-(p * np.log2(p)).sum()))
+            A[k] = u.reshape(a.shape[0], 2, -1)
+            A[k + 1] = np.tensordot(sv[:, None] * vt, A[k + 1], (1, 0))
+        return out
+
     def predict(self, X: np.ndarray) -> np.ndarray:
         out = np.empty(len(X))
         for i in range(0, len(X), CHUNK):
@@ -98,3 +126,48 @@ class Tables:
                 v = np.einsum("ba,bac->bc", v, self._site(P, k))
             out[i:i + CHUNK] = v[:, 0]
         return self.mean + self.sd * out
+
+
+def _scrambles(X: np.ndarray, seed: int) -> list[np.ndarray]:
+    rng = np.random.default_rng(seed)
+    return [X[rng.permutation(len(X)), c] for c in range(X.shape[1])]
+
+
+def leans(model, X: np.ndarray, seed: int = 0) -> np.ndarray:
+    """(inputs,): the share of the answer's spread that goes when one input's column is scrambled among the rows
+    (0: the answer does not read it; about 1: the answer is that input's alone)."""
+    X = np.asarray(X, np.float64)
+    f = model.predict(X)
+    var = float(f.var()) or 1.0
+    out = np.zeros(X.shape[1])
+    for c, col in enumerate(_scrambles(X, seed)):
+        Z = X.copy()
+        Z[:, c] = col
+        out[c] = float(((f - model.predict(Z)) ** 2).mean()) / (2 * var)
+    return out
+
+
+def together(model, X: np.ndarray, seed: int = 0) -> np.ndarray:
+    """(inputs, inputs), symmetric: what inputs a and b do only together. With a alone scrambled, b alone and
+    both, the answer changes by f - f_a - f_b + f_ab; its mean square over four times the answer's spread. Zero
+    when the answer adds a's part to b's; one when it is the product of a's part and b's part."""
+    X = np.asarray(X, np.float64)
+    n = X.shape[1]
+    f = model.predict(X)
+    var = float(f.var()) or 1.0
+    cols = _scrambles(X, seed)
+    one = []
+    for c in range(n):
+        Z = X.copy()
+        Z[:, c] = cols[c]
+        one.append(model.predict(Z))
+    out = np.zeros((n, n))
+    for a in range(n):
+        Z = X.copy()
+        Z[:, a] = cols[a]
+        for b in range(a + 1, n):
+            keep = Z[:, b].copy()
+            Z[:, b] = cols[b]
+            out[a, b] = out[b, a] = float(((f - one[a] - one[b] + model.predict(Z)) ** 2).mean()) / (4 * var)
+            Z[:, b] = keep
+    return out
