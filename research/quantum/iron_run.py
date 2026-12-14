@@ -70,12 +70,16 @@ elif sys.argv[1] == 'hard':
 elif sys.argv[1] == 'one':
     name, sd = sys.argv[2], int(sys.argv[3]); out = os.path.join(HOME, f"run_{name}_{sd}.json"); print(f"One start ({sd}) of the '{name}' set, {half[0]} up and {half[1]} down; energies as the run goes")
     run(name, half, (32, 64, 128, 256), None, starts=(sd,), sizes=(name == 'atom' and sd == 0), each=lambda rows: json.dump(rows, open(out, 'w')))
+elif sys.argv[1] == 'more':
+    name, sd = sys.argv[2], int(sys.argv[3]); out = os.path.join(HOME, f"run_more_{name}_{sd}.json")
+    print(f"After the fact, no pass mark: start {sd} of the '{name}' set carried on to tables of 512 (256 is then not the last size: two sweeps there, not three)")
+    run(name, half, (32, 64, 128, 256, 512), None, starts=(sd,), each=lambda rows: json.dump(rows, open(out, 'w')))
 else:
     f = os.path.join(HOME, 'ref_exact.json'); lad = json.load(open(os.path.join(HOME, 'ref_ladder.json'))); es = {int(S): v for S, v in lad['ladder'].items()}; low = min(es, key=lambda S: es[S][0]); N = full_list2(K, half)
     r = json.load(open(f)) if os.path.exists(f) else None; print(f"block2 against the full list where the list is small (all ten d electrons parallel): {es[5][0] - lad['exact_spin5']:+.1e}")
     if r and r['settled'] and r.get('spin', low) == low: ref = r['exact']; print(f"Reference: the full list's exact answer {ref:.8f} (S(S+1) = {r['ss']:.3f}; {r['seconds']:.0f}s); block2's lowest (total spin {low}) is {es[low][0] - ref:+.1e} from it")
     else:
-        ref = es[low][0]; moved = abs(es[low][1] - es[low][0]); print(f"Reference: block2's lowest state (total spin {low}) at tables of 1,000, {ref:.8f}; it moved {moved:.1e} from tables of 500 ({'under' if moved < 1e-5 else 'NOT under'} the 1e-5 allowed). The full list's run " + ("did not settle" if r else "had not finished"))
+        ref = es[low][0]; moved = abs(es[low][1] - es[low][0]); print(f"Reference: block2's lowest state (total spin {low}) at tables of 1,000, {ref:.8f}; it moved {moved:.1e} from tables of 500 ({'under' if moved < 1e-5 else 'NOT under'} the 1e-5 allowed). The full list's run " + ("did not settle" if r else "had not finished")); print("" if moved < 1e-5 else "   block2's condition is not met, so its number is not a settled reference. It is still an upper limit (its method, like ours, can only come down to the lowest energy from above): every error below is at least what is printed, so a miss stands and a pass would not")
     order_ = sorted(es, key=lambda S: es[S][0]); print(f"   the ladder of total spins, hartree above the lowest (block2): " + ", ".join(f"spin {S}: {es[S][0] - es[low][0]:.6f}" for S in order_))
     d = {}
     for k in ('atom', 'built'):
@@ -90,3 +94,6 @@ else:
     elif len(a) == 4: print(f"I2 FAILED: the worse start is {a[-1][1]:+.2e} at tables of {a[-1][0]}, outside the pass mark of {MARK}")
     else: print(f"I2 not complete: not inside the pass mark at the {len(a)} sizes run so far")
     better = all(abs(x[1]) < abs(y[1]) for x, y in zip(a, b)); full = len(a) == 4 and len(b) == 4; print(f"I3 {('holds' if better else 'FAILED') if full else ('not complete (' + ('so far holds' if better else 'already FAILED') + ')')}: 'atom' against 'built', worse error by table size: " + ", ".join(f"{x[0]}: {abs(x[1]):.1e} / {abs(y[1]):.1e}" for x, y in zip(a, b)))
+    g = os.path.join(HOME, 'run_more_atom_0.json')
+    more = [x for x in json.load(open(g)) if x[0] >= 256] if os.path.exists(g) else []
+    if more: print("After the fact, no pass mark: one start of the 'atom' set carried on past 256 (out/iron_run_more_atom_0.out): " + "   ".join(f"{c}: {en[0] - ref:+.2e} with {n:,} numbers = {n * 8 / 1e6:.2f} MB" for c, en, n in more))

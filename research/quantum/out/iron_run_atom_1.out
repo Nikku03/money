@@ -1,0 +1,6 @@
+One start (1) of the 'atom' set, 11 up and 11 down; energies as the run goes
+   'atom' orbitals, order [8, 9, 2, 14, 15, 3, 5, 12, 13, 0, 4, 10, 7, 1, 6, 11]  (Fe1 Fe1 Fe1 Fe1 Fe1 S4 S3 S4 S3 S4 S3 Fe2 Fe2 Fe2 Fe2 Fe2): 46,141 terms, largest index of the energy tables 562
+      tables up to  32: energy -3318.72304312   largest table used  32   numbers     5,013      1s
+      tables up to  64: energy -3318.73683049   largest table used  64   numbers    16,845      4s
+      tables up to 128: energy -3318.74013115   largest table used 128   numbers    52,429     24s
+      tables up to 256: energy -3318.74208016   largest table used 256   numbers   166,876    243s

@@ -1,0 +1,6 @@
+One start (0) of the 'built' set, 11 up and 11 down; energies as the run goes
+   'built' orbitals, order [8, 11, 2, 14, 1, 7, 9, 6, 12, 15, 10, 13, 4, 0, 3, 5]: 56,417 terms, largest index of the energy tables 562
+      tables up to  32: energy -3318.70559739   largest table used  32   numbers     3,497      2s
+      tables up to  64: energy -3318.71462194   largest table used  64   numbers    11,558      4s
+      tables up to 128: energy -3318.71740565   largest table used 128   numbers    36,513     21s
+      tables up to 256: energy -3318.73013733   largest table used 256   numbers   122,524    220s

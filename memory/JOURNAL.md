@@ -638,3 +638,11 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   the cell note.
 - The person asked whether ours can do the enzyme centre: no; a rough sum puts it at a million times our
   biggest run (16 orbitals, tables of 256) and 88 GB for the tables. In MEMORY.md after the 2,200-qubit note.
+- Experiment 34, the smaller iron-sulfur piece (the bare [Fe2S2]2+ core, 22 electrons in 16 orbitals, built
+  with PySCF; `research/quantum/iron_*.py`): the declared readings I1 and I2 FAILED, both narrowly (2.7e-6
+  against 1e-6 in the easy sector; 0.0019 against the 0.0016 pass mark at tables of 256 in the hard one), I3
+  held (atom-like orbitals fourteen times better). Storage at 256: 1.34 MB against 152.6 MB for the full list;
+  2 bytes a number cost nothing measurable. Two faults in the outside tools were caught on the way (AVAS's
+  default for open shells; PySCF's exact routine stopping on the second-lowest state, which our solver
+  undercut by 0.00128). block2's reference moved 2.0e-5 between tables of 500 and 1,000, outside the 1e-5 I
+  had allowed. Three jobs with 4 threads each slowed the solver thirty times: one thread a process.

@@ -1,0 +1,8 @@
+iron-sulfur core: 16 orbitals, 22 electrons. Full list with all ten d electrons parallel (16 up, 6 down): -3318.71877115 (S(S+1) = 30.00); mean field -3318.71110842
+   total spin 0: block2 at tables of 500: -3318.74394493; at 1,000: -3318.74396500 (+2.0e-05 from 500); 0.000000 above the lowest
+   total spin 1: block2 at tables of 500: -3318.74288219; not run at 1,000; 0.001083 above the lowest
+   total spin 2: block2 at tables of 500: -3318.74087391; not run at 1,000; 0.003091 above the lowest
+   total spin 3: block2 at tables of 500: -3318.73802569; not run at 1,000; 0.005939 above the lowest
+   total spin 4: block2 at tables of 500: -3318.73445705; not run at 1,000; 0.009508 above the lowest
+   total spin 5: block2 at tables of 500: -3318.71877115; not run at 1,000; against the full list +1.8e-10; 0.025194 above the lowest
+lowest: total spin 0 at -3318.74396500

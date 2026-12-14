@@ -1149,6 +1149,53 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   numbers an orbital, 88 GB for 76 (about 20 GB with the two counting rules, by the 4 to 5 times measured in
   experiment 12). Said: no, not as it stands; the right kind of machine, about a million times too small;
   a much smaller iron-sulfur piece would be the next step and has not been tried.
+- Experiment 34 (2026-12-14; the person: "ok, try the smaller iron and sulfur piece", "and use the latest and
+  best method we have, to optimize the storage"). `iron_lib.py`, `iron_ref.py`, `iron_run.py`, outputs
+  `research/quantum/out/iron_*.out`. The piece: the bare core of the smallest iron-sulfur cluster, [Fe2S2]2+
+  (two irons bridged by two sulfurs; 4 atoms; an idealised shape of my own from typical bond lengths; def2-SVP;
+  no relativity), built from basic physics with PySCF. Nothing was downloaded: the published test case's data
+  could not be fetched in this session. Working centre: the ten iron 3d and six bridging-sulfur 3p orbitals, 22
+  electrons in 16 orbitals = 32 qubits: 34.4 GB as a plain list, 19,079,424 numbers (152.6 MB) with the counting
+  rules and equal up and down. The version with four SH groups was dropped: its mean field wandered for 150
+  rounds and settled on a state whose working centre held 20 electrons, not 22. Method: the block tables of
+  experiments 13-14, 'talk' order, the lighter shaken schedule, and (new) orbitals turned until each sits on one
+  atom. Readings fixed in `iron_run.py` and committed (9fd3eb0) before the hard runs.
+  - Two faults in the outside tools, found while setting up by checks that cannot be argued with. (1) AVAS's
+    default mixes open and full orbitals: the exact energy with all spins parallel came out 0.104 above the mean
+    field's own; its option 3 fixed it. (2) PySCF's full-list routine, from its default start, stopped on the
+    second-lowest state: our solver went 0.00128 BELOW its "exact" answer, from both starts in both orbital sets;
+    a random start, eight states at once and the whole 8,008 x 8,008 matrix all gave the lower value
+    (`out/iron_run_easy_first.out`). `iron_lib.exact` now starts from random lists and takes the lowest of
+    several states. Do the same for any exact answer of a symmetric molecule.
+  - I1 (the easy sector, all ten d electrons parallel, 8,008 arrangements; solver within 1e-6 of the full list
+    at tables of 128 or less in both orbital sets): FAILED as declared, narrowly: worse start 2.7e-6 ('atom'),
+    4.0e-7 ('built'). After the fact: two more sweeps with each pair solved exactly give 3e-12; the 2.7e-6 was
+    the lighter schedule's pair tolerance.
+  - I2 (the hard sector, 11 up and 11 down, where the two irons' spins cancel; tables 32 to 256, two starts,
+    pass mark 0.0016 hartree): FAILED, narrowly. Errors, two starts: 32: +2.09e-2 / +2.09e-2; 64: +8.3e-3 /
+    +7.1e-3; 128: +3.88e-3 / +3.83e-3; 256: +1.89e-3 / +1.88e-3 (167,663 numbers = 1.34 MB: 1 part in 114 of
+    the full list, 1 in 25,600 of the plain list; 242 s on one core). The error halves each time the tables
+    double; nitrogen (same count of arrangements) was inside the mark at 128.
+  - The reference: block2 (the spin rule built in), lowest state of total spin 0: -3318.74394493 at tables of
+    500, -3318.74396500 at 1,000. It moved 2.0e-5, more than the 1e-5 I had allowed, so it is an upper limit and
+    not a settled reference; since both methods only come down from above, the miss stands either way. The
+    other spins at tables of 500 only (20 minutes and 6.6 GB a spin at 1,000; two runs were killed for memory):
+    spin 1 is 0.00108 above the lowest, spin 2 0.00309, spin 3 0.00594, spin 4 0.00951, spin 5 0.02519; block2's
+    spin 5 equals the full list's to 1.8e-10. Six states sit within 0.025 hartree: that crowding is what makes
+    this harder than nitrogen.
+  - I3 holds: with the orbitals as built (spread over the atoms) the worse error is 7.0e-2, 3.6e-2, 2.7e-2,
+    2.6e-2 at 32 to 256, against 2.1e-2, 8.3e-3, 3.9e-3, 1.9e-3 for the atom-like ones: fourteen times worse
+    at 256. The 'talk' order by itself laid the atom-like orbitals out as iron 1 (5), the sulfurs (6), iron 2 (5).
+  - Storage as measured (first start's tables at 32, 64, 128, 256): 0.040, 0.135, 0.426, 1.341 MB at 8 bytes a
+    number. Rounded to 4 bytes the energy moves 2e-11 or less; to 2 bytes 2.3e-7 or less (0.335 MB at 256); to
+    1 byte 1.9e-4 to 4.1e-4 (0.168 MB at 256). So 2 bytes a number are free here and 1 byte costs a quarter of
+    the pass mark.
+  - Speed lesson: three jobs each with 4 threads on 4 cores made the solver about thirty times slower (tables
+    of 64: 126 s against 4 s). Run one process a core with OMP_NUM_THREADS=1.
+  - Say it as it is: on a home-made 4-atom piece our solver got within 0.0019 hartree of the lowest energy
+    using 1.3 MB in place of 153 MB (or 34 GB), and missed the usual pass mark of 0.0016. The scientists' small
+    test ([Fe2S2(SCH3)4]2-, 20 orbitals, a published shape, a better description) was not run; the enzyme centre
+    has 76 orbitals. A compiled program with the spin rule (block2) is far ahead on the same piece.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
