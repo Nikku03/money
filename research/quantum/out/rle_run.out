@@ -1,0 +1,25 @@
+WRITING RUNS AS COUNTS (experiment 33): 11111 written as '5 ones'
+
+1. Runs of equal BITS. Size after writing the runs, as a multiple of the plain bits (under 1 is smaller, over 1 is bigger).
+   list                 plain bits        runs  bits a run  longest  as text 51  a byte a run  thriftiest
+   heavily linked       16,777,216   8,120,336       2.066       22       7.757         3.872       1.106
+   search               16,777,216   9,961,469       1.684        9       9.500         4.750       1.125
+   smooth (picture)     16,777,216   8,192,123       2.048       22       7.824         3.906       1.108
+   water                 1,048,576      32,837      31.933     2763       2.163         0.302       0.086
+E1  the runs give back every bit, all lists  -> holds
+E2  heavily linked: 2.066 bits a run; written as runs it is 7.76, 3.87 and 1.106 times the plain size  -> holds
+
+2. Runs of equal NUMBERS, written as (how many, the number): 12 bytes a run.
+   list                 numbers      runs  plain bytes    as runs  times plain
+   heavily linked       262,144   262,144    2,097,152  3,145,728     1.500000
+   search               262,144         3    2,097,152         36     0.000017
+   smooth (picture)     262,144   262,144    2,097,152  3,145,728     1.500000
+   water                 16,384     1,975      131,072     23,700     0.180817
+E3  the search: 3 runs, 36 bytes for 2,097,152  -> holds
+E4  heavily linked: 262,144 runs for 262,144 numbers, 3,145,728 bytes against 2,097,152  -> holds
+
+3. The heavily linked list rounded first (so that 99% of the state is held), then runs of equal rounded numbers:
+   25 different values, 236,496 runs for 262,144 numbers (1.108 a run, the longest 6); held 0.9900
+   as (how many, value), a byte each: 472,992 bytes, against 262,144 bytes plain (a byte a number) and 122,224 with xz (experiment 32).
+
+30 s in all.

@@ -1091,6 +1091,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   terabytes) is Grover's search, the list that is nearly all repeats. Said: yes, a little; about 4 more qubits
   if 99% is enough, none if every number must come back exactly; a heavily tangled list has no repeats for a
   compressor to find.
+- Experiment 33, writing runs as counts (2026-12-14; `research/quantum/rle_run.py`, `out/rle_run.out`; 35 s).
+  The person: "what if we store numbers as binary bits, but instead of like 11111 we write 51. in order to
+  sort it." Read as run-length encoding (to shorten). All four readings hold. On bits (16,777,216 at 18
+  units): the heavily linked list averages 2.066 bits a run (the longest 22), like coin flips, and written as
+  runs it is 7.76 times the plain size as text ('51'), 3.87 at a byte a run, 1.106 in the thriftiest count
+  code (Elias gamma): bigger every way. The search's bits 1.68 a run (bigger too); the smooth surface 2.05;
+  water 31.9 a run (the longest 2,763) and 0.086 of plain in the thriftiest code, since most of its numbers
+  are exact zeros. On numbers, as (how many, the number): the search is 3 runs, 36 bytes for 2,097,152; water
+  1,975 runs (0.18 of plain); the heavily linked and the smooth lists 262,144 runs of one each, 1.5 times
+  plain. The heavily linked list rounded to 25 values (99% held): 1.108 numbers a run, 472,992 bytes as runs
+  against 262,144 plain and 122,224 with xz. Said: the idea is run-length encoding and it is real; it wins
+  when the same thing repeats (the search, water) and loses on a heavily tangled list, whose bits are coin
+  flips. If sorting was meant: the counts are tiny but the order must be kept (experiment 29, S5).
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

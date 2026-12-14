@@ -620,3 +620,9 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Experiment 32 (compressing the list): lossless shrinks the heavily linked list 13% (the search's 99.99%);
   lossy at 99% takes 3.73 bits a number, 17 times smaller, about 4 qubits more (30 to 34 on this computer).
   All three readings hold. In MEMORY.md after "Experiment 31".
+
+## 2026-12-14 the quantum machine: runs as counts (experiment 33)
+
+- The person asked to write 11111 as 51: run-length encoding, tested on bits and on numbers. The search's list
+  becomes 36 bytes and water shrinks 12 times; the heavily linked list gets bigger every way (its bits run
+  2.07 long, like coin flips). All four readings hold. In MEMORY.md after "Experiment 32".
