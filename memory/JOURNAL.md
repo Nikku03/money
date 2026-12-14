@@ -629,3 +629,7 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked for a method to run 100 heavily tangled qubits here: looked up (stabilizer rank, the
   127-qubit laptop simulations, Google's 105-qubit estimate) and answered from the earlier results; no new
   run. In MEMORY.md after "Experiment 33".
+- The person asked whether it can do a general world problem, physics, or a full cell from basic physics:
+  looked up the minimal-cell simulations and the FeMoco estimates; answered that small physics yes, a full
+  cell from basic physics no for any computer, cells are simulated in layers. In MEMORY.md after the
+  100-qubit note.

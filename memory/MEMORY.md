@@ -1116,6 +1116,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   here; more states than files), and none is known anywhere; 100 qubits do run here when the steps are easy
   ones, the hard ones are few, or the tangling is light; the wall is heavy tangling together with many hard
   steps, which is where a quantum computer is needed. Believed, not proven.
+- Asked (2026-12-14): "like a general world problem or like physics simulation or simulating a full cell from
+  just basic physics, can it do that?" Three web searches and the earlier results; no new run. Looked up: the
+  smallest living cell (JCVI-syn3A, 493 genes) was simulated as chemical reactions in 3D, not from basic
+  physics (Luthey-Schulten group, Cell 2022: 20 minutes of its life, 4 to 6 days on two GPUs a run; a 2026
+  follow-up: the full 105-minute cycle, 15,000 GPU hours for 50 runs; read from press coverage); an
+  atom-level model of the same cell is about 550 million coarse particles, over six billion atoms, and is a
+  plan (Stevens, Marrink and others, Frontiers in Chemistry 2023), no finished run found; the working centre
+  of one enzyme (nitrogenase's FeMoco, 54 to 76 orbitals) is estimated at about 2,200 error-corrected qubits,
+  about four million physical ones, four days to months on a quantum computer that does not exist yet. Said:
+  small physics yes (water at 26 qubits, hydrogen chains, 100 magnets, all of which ordinary programs also
+  do); a full cell from basic physics no, for any computer; cells are simulated in layers, with quantum
+  physics only for small hot spots, and that works because most of a cell is lightly tangled; and a quantum
+  computer is not a general speed-up for world problems.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
