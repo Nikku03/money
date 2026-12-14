@@ -60,6 +60,7 @@ def block2_spin(h, eri, ecore, nelec, spin, bonds=(500, 1000), threads=int(os.en
     K = len(h); d = DMRGDriver(scratch=tempfile.mkdtemp(prefix="block2_"), symm_type=SymmetryTypes.SU2, n_threads=threads); d.initialize_system(n_sites=K, n_elec=sum(nelec), spin=spin)
     mpo = d.get_qc_mpo(h1e=h, g2e=eri, ecore=ecore, iprint=0); ket = d.get_random_mps(tag="KET", bond_dim=bonds[0], nroots=1)
     e1 = d.dmrg(mpo, ket, n_sweeps=12, bond_dims=[bonds[0]] * 12, noises=[1e-4] * 5 + [1e-5] * 3 + [0] * 4, thrds=[1e-10] * 12, iprint=0)
+    if bonds[1] is None: return None, float(e1)
     e2 = d.dmrg(mpo, ket, n_sweeps=8, bond_dims=[bonds[1]] * 8, noises=[1e-5] * 3 + [0] * 5, thrds=[1e-10] * 8, iprint=0); return float(e2), float(e1)
 def machine(h, eri, ecore, nel, seed, how='talk'):
     """Our solver's tables for these numbers, the orbitals put in order `how` along its line."""
