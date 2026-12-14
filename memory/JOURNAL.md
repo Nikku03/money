@@ -568,3 +568,19 @@ singles, four unexplained, no calls).
   loop itself, so it waited the full nine minutes. Poll on the output file instead.
 - Ripple record (65), reporters' cards for Dec 14 (none) and Dec 15 (ORCL), FDA dates, moonshots score (first
   weekly reading). Explorer Version 52. Committed a173bd6. Full memory save and a new Drive set.
+
+## 2026-12-14 the before-open check of Monday (fired 13:10Z)
+
+Scheduled check; the machine had survived the weekend. Watch (13:32Z), case file, attention (top six VNDA,
+ORKA, PFG, BMY, BHF, PRU), note `research/desk/2026-12-11/2026-12-14T1332Z.json` (five themes, four singles,
+three unexplained, no calls).
+- Read first-hand: Brighthouse's 8-K and release (finance chief leaving; sale process restarted), Applied
+  Digital's 8-K ($1.49bn of 8.5% notes at 95.607), Oruka's release. Press: Huntington's statement, the Nvidia
+  target cut, Nscale's pause, Oracle's preview, the premarket movers, a Fed president's remarks, oil.
+  Refused and left alone: two Yahoo futures pages, the Meta disruption and Bausch pages (paywall marks), the
+  Bloomberg Government tracker (robots).
+- Cases opened, both first-hand: ad3ed1d6 (Brighthouse), 7e0eb63d (Applied Digital's notes).
+- Two corrections of Friday's close note, written into today's: Brighthouse belongs to its own sale story, not
+  to "who owes most"; and a builder did close a bond, so "builders cannot get money" is withdrawn for the
+  narrower "the money is dear and conditional".
+- Explorer Version 53. Full memory save left for the after-close check.

@@ -1,0 +1,798 @@
+{
+ "check": "2026-12-14T1332Z",
+ "asof": "2026-12-11",
+ "built_at": "2026-12-14T13:34:21Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 52,
+ "focus": [
+  {
+   "t": "VNDA",
+   "company": "Vanda Pharmaceuticals Inc.",
+   "move": -0.08938144329896902,
+   "z": -1.7482375427859953,
+   "wave": -0.006644579116255045,
+   "mover": true,
+   "score": 0.4874778691953735,
+   "parts": {
+    "surprise": 0.095,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "in the last note's theme \"Vanda: the FDA's answer came a day early, and it is no for now, over a contractor's factory\"",
+    "cash covers about 0.9 quarters of losses"
+   ],
+   "attention": 0.13349130132998718,
+   "bars": 29,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/fda-rejects-vanda-pharmaceuticals-skin-112113361.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T11:21:13Z",
+     "key": [
+      "Food and Drug Administration (FDA) issued a Complete Response Letter (CRL) regarding Vanda Pharmaceuticals Inc.'s (NASDAQ:VNDA) Biologics License Application (BLA) for Quimilza (imsidolimab).",
+      "Read Also:Vanda Pharmaceuticals Says Experimental Anxiety Treatment Misses Primary Endpoint FDA Cites Third-Party Facility Deficiencies The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved.",
+      "Bausch Health Highlights Execution Risks On Thursday, Bausch Health Companies Inc. (NYSE:BHC) disclosed a non-binding proposal to acquire Vanda Pharmaceuticals for $7 per share in cash.",
+      "Bausch said the upcoming launch of BYSANTI and the recently launched NEREUS will need heavy investment, which leaves shareholders facing years of execution and funding risk. \"Our all-cash proposal offers shareholders compelling value today rather than asking them to bear years of execution and funding risk for an uncertain return,\" said Bausch Health CEO Thomas Appio.",
+      "VNDA Price Action: Vanda Pharmaceuticals shares were down 9.30% at $5.27 during premarket trading on Monday, according to Benzinga Pro data.",
+      "Get the latest stock analysis from Benzinga: VANDA PHARMACEUTICALS (VNDA): Free Stock Analysis Report This article FDA Rejects Vanda Pharmaceuticals Skin Drug Application originally appeared on Benzinga.com \u00a9 2026 Benzinga.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,141.50 +9.00 +0.13% Dow Futures 49,514.00 +78.00 +0.16% Nasdaq Futures 26,307.50 -15.00 -0.06% Russell 2000 Futures 2,675.20 +8.50 +0.32% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.71 +0.46 +1.98% Gold 3,726.80 -16.90 -0.45% Bitcoin USD 46,908.50 -956.10 -2.00% Crude Oil Jan 27 77.74 +0.54 +0.70% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT FDA Rejects Vanda Pharmaceuticals Skin Drug Application Vandana Singh Mon, December 14, 2026 at 3:21 AM PST 2 min read VNDA -8.42% On Friday, the U.S. Food and Drug Administration (FDA) issued a Complete Response Letter (CRL) regarding Vanda Pharmaceuticals Inc.'s (NASDAQ:VNDA) Biologics License Application (BLA) for Quimilza (imsidolimab). The agency cited third-party manufacturing issues for the investigational monoclonal antibody for generalized pustular psoriasis (GPP). GPP is a rare, chronic, and severe inflammatory skin disorder characterized by a sudden eruption of sterile blisters (pustules), often accompanied by systemic inflammation. Read Also:Vanda Pharmaceuticals Says Experimental Anxiety Treatment Misses Primary Endpoint FDA Cites Third-Party Facility Deficiencies The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved. The first relates to deficiencies identified during an FDA inspection of a third-party manufacturing facility. The second concerns additional validation of the vial capping and crimping process at the same facility to demonstrate container closure integrity. However, the company noted that the CRL does not identify any deficiencies relating to the clinical efficacy or safety of Quimilza. The FDA also acknowledged agreement on the proposed prescribing information and carton and container labeling. Bausch Health Highlights Execution Risks On Thursday, Bausch Health Companies Inc. (NYSE:BHC) disclosed a non-binding proposal to acquire Vanda Pharmaceuticals for $7 per share in cash. Bausch said the upcoming launch of BYSANTI and the recently launched NEREUS will need heavy investment, which leaves shareholders facing years of execution and funding risk. \"Our all-cash proposal offers shareholders compelling value today rather than asking them to bear years of execution and funding risk for an uncertain return,\" said Bausch Health CEO Thomas Appio. VNDA Price Action: Vanda Pharmaceuticals shares were down 9.30% at $5.27 during premarket trading on Monday, according to Benzinga Pro data. Read Also: Gary Black Sets $342 Price Target for Tesla, Says Elon Musk's EV Giant Has 'Only Done Half Its Job' Without Marketing FSD Image via Shutterstock Up Next: Transform your trading with Benzinga Edge's one-of-a-kind market trade ideas and tools. Click now to access unique insights that can set you ahead in today's competitive market. Get the latest stock analysis from Benzinga: VANDA PHARMACEUTICALS (VNDA): Free Stock Analysis Report This article FDA Rejects Vanda Pharmaceuticals Skin Drug Application originally appeared on Benzinga.com \u00a9 2026 Benzinga.com. Benzinga does not provide investment advice. All rights reserved. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-receives-fda-complete-223000876.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T22:30:00Z",
+     "key": [
+      "Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab), an investigational monoclonal antibody for the treatment of generalized pustular psoriasis (GPP).",
+      "Vanda Logo The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved.",
+      "Vanda intends to work closely with its manufacturing partner and the FDA to address the identified deficiencies and pursue approval of QUIMILZA\u2122 as expeditiously as possible. \"Patients living with generalized pustular psoriasis need new treatment options,\" said Mihael H.",
+      "Vanda holds an exclusive global license for the development and commercialization of QUIMILZA\u2122.",
+      "About Vanda Pharmaceuticals Inc.",
+      "Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,141.50 +9.00 +0.13% Dow Futures 49,514.00 +78.00 +0.16% Nasdaq Futures 26,307.50 -15.00 -0.06% Russell 2000 Futures 2,675.20 +8.50 +0.32% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.71 +0.46 +1.98% Gold 3,725.40 -18.30 -0.49% Bitcoin USD 46,908.50 -956.10 -2.00% Crude Oil Jan 27 77.74 +0.54 +0.70% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA\u2122 Citing Third-Party Manufacturing Issues PR Newswire Fri, December 11, 2026 at 2:30 PM PST 4 min read VNDA -7.68% No deficiencies cited regarding clinical efficacy or safety Agreement reached on prescribing information and product labeling WASHINGTON, Dec. 11, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (Nasdaq: VNDA) today announced that the U.S. Food and Drug Administration (FDA), citing third-party manufacturing issues, has issued a Complete Response Letter (CRL) regarding the Biologics License Application (BLA) for QUIMILZA\u2122 (imsidolimab), an investigational monoclonal antibody for the treatment of generalized pustular psoriasis (GPP). Vanda Logo The CRL identifies two manufacturing-related issues that must be addressed before the application can be approved. The first relates to deficiencies identified during an FDA inspection of a third-party manufacturing facility. The second concerns additional validation of the vial capping and crimping process at the same facility to demonstrate container closure integrity. Importantly, the CRL does not identify any deficiencies relating to the clinical efficacy or safety of QUIMILZA\u2122. The FDA also acknowledged agreement on the proposed prescribing information and carton and container labeling. Vanda intends to work closely with its manufacturing partner and the FDA to address the identified deficiencies and pursue approval of QUIMILZA\u2122 as expeditiously as possible. \"Patients living with generalized pustular psoriasis need new treatment options,\" said Mihael H. Polymeropoulos, M.D., President, Chief Executive Officer and Chairman of the Board of Vanda. \"We remain committed to bringing this important therapy to these patients and we are confident that we can address the FDA's comments expeditiously.\" About QUIMILZA\u2122 QUIMILZA\u2122 is a fully humanized IgG4 monoclonal antibody that inhibits IL-36 receptor signaling and is being developed for GPP, a rare orphan indication. Regulatory and patent exclusivity for QUIMILZA\u2122 is expected to extend into the late 2030s. Vanda holds an exclusive global license for the development and commercialization of QUIMILZA\u2122. About Vanda Pharmaceuticals Inc. Vanda is a leading global biopharmaceutical company focused on the development and commercialization of innovative therapies to address high unmet medical needs and improve the lives of patients. For more on Vanda Pharmaceuticals Inc., please visit www.vandapharma.com and follow us on X @vandapharma. CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS Various statements in this press release, including but not limited to statements regarding Vanda's plans and required timing to address the deficiencies identified in the CRL, the potential approval of QUIMILZA\u2122, and Vanda's expectation that regulatory and patent exclusivity for QUIMILZA\u2122 will extend to the late 2030s, are \"forward-looking statements\" under the securities laws. All statements other than statements of historical fact are statements that could be deemed forward-looking statements. Forward-looking statements are based upon current expectations and assumptions that involve risks, changes in circumstances and uncertainties. Important factors that could cause actual results to differ material"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...bout $264m to about $140m and Fanapt loses exclusivity Nov 2027; could offer more after diligence. Vanda's Dec 12 PDUFA date is for imsidolimab (generalized pustular psoriasis); n:VNDA market value $258.2m, revenue $229.3m, net loss $274.8m (four quarters); at $7.00 \u2248 $423m \u2248 1.8\u00d7 revenue (my arithmetic)...."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "- `desk build` \u2192 case file `var/desk/2026-12-11/2026-12-12T0417Z.json`; ids: k, d:*, r:oil, m/x/h/n/z for RDNT, VNDA, CCSI, f:RDNT:1, s1 (Vanda release), partners p:RDNT~X etc., MEMORY t1\u2013t6 (midday themes). h:VNDA: \"12-10 +32.7%, 12-11 +3.4%\"; n:VNDA market value $351.9m, cash $61.9m \"covers about 0.9 quarters\" (investments not counted); n:RDNT market value $5.5bn. - `..."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "(PFG, RDNT, HBAN); (5, reported) \"Vanda: the FDA's answer came a day early, and it is no for now, over a contractor's factory\" (VNDA, BHC); (6, reported) \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\" (CRWV, MCHP, ODFL, DXCM, ALNY, GM, HLT, KMB; read-through CRWV). Singles JOUT (verified), GME (reported), CORT (reported). Unexplained SEVN, CCSI, RBCAA, VSE..."
+    }
+   ],
+   "pond": {
+    "wave": -0.006644579116255045,
+    "own": -1.7482375427859953,
+    "how": "with the water",
+    "from": [
+     [
+      "ORKA",
+      0.14
+     ],
+     [
+      "BMY",
+      -0.11
+     ],
+     [
+      "KODK",
+      0.06
+     ],
+     [
+      "BHF",
+      -0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "DYN",
+      0.48,
+      0.01384
+     ],
+     [
+      "RCUS",
+      0.44,
+      0.0
+     ],
+     [
+      "XNCR",
+      0.43,
+      0.01055
+     ],
+     [
+      "DNTH",
+      0.43,
+      0.0
+     ],
+     [
+      "STOK",
+      0.42,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ORKA",
+   "company": "Oruka Therapeutics, Inc.",
+   "move": 0.15127033060486883,
+   "z": 3.573204674193775,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.41749214481394403,
+   "parts": {
+    "surprise": 0.33,
+    "unexplained": 0.981,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-14T12:35Z",
+    "2 stories name it"
+   ],
+   "attention": 0.07450170025167835,
+   "bars": 15,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-14T12:35:38Z",
+     "title": "Oruka Therapeutics Announces Positive Week 52",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm",
+     "key": [
+      "Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\u201d EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis.",
+      "The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4.",
+      "The rate of response maintenance seen across these groups is on the higher end of what has been seen with more frequently dosed approved products and supports the potential for yearly dosing as the default regimen for ORKA-001.",
+      "Among the patients who had PASI <100 at Week 28 and received 300 mg ORKA-001 every six months, there was an overall deepening of response through Week 52, with 35% reaching PASI 100 at Week 52 and PASI 90 increasing from 53% at Week 28 to 71% at Week 52.",
+      "Across all participants initially randomized to ORKA-001 (pooled maintenance arms), responses deepened from Week 28 to Week 52, reaching 71% PASI 100, 90% PASI 90, and 100% PASI 75.",
+      "Participants who crossed over from placebo to ORKA-001 demonstrated highly consistent results to patients who initially received ORKA-001, with 74% achieving PASI 100 and 94% achieving PASI 90 at Week 52 with no further dosing after induction."
+     ],
+     "text": "EX-99.1 2 ea031535101ex99-1.htm PRESS RELEASE, DATED DECEMBER 14, 2026 Exhibit 99.1 Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration 89% of patients retained PASI 100 at Week 52 after receiving no active dose since induction Across all dosing groups, 71% of patients reached PASI 100 and 90% of patients reached PASI 90 at Week 52 ORKA-001 maintained a favorable safety and tolerability profile consistent with the IL-23p19 class ORKA-001 now expected to enter Phase 3 trials in Q1 2027 Management to host conference call today at 8:00 a.m. ET MENLO PARK, Calif., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Oruka Therapeutics, Inc. (\u201cOruka\u201d) (Nasdaq: ORKA), a clinical-stage biotechnology company developing novel biologics designed to set a new standard for the treatment of chronic skin diseases including plaque psoriasis (PsO) and hidradenitis suppurativa (HS), today announced positive Week 52 results from its EVERLAST-A Phase 2a trial of ORKA-001, a novel half-life extended IL-23p19 monoclonal antibody, in moderate-to-severe plaque psoriasis. \u201cThese 52-week results complete a remarkable data set for ORKA-001 and support its potential to deliver a new treatment paradigm in psoriasis: high rates of complete skin clearance that are maintained for a full year with dosing as infrequently as once annually,\u201d said Joana Goncalves, MBChB, Chief Medical Officer of Oruka. \u201cThe breadth and depth of these results across the no-dose, every-six-month, and placebo-crossover groups give us great confidence as we advance ORKA-001 into Phase 3.\u201d \u201cThe durability of response we saw in this study, a year after the last dose, is very encouraging,\u201d said Bruce Strober, MD, PhD, Clinical Professor of Dermatology at Yale University School of Medicine and lead investigator for EVERLAST-A. \u201cIf these results are confirmed in larger studies, they could meaningfully change how we approach long-term psoriasis management. Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\u201d EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis. The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4. At Week 28, participants treated with ORKA-001 who achieved PASI 100 were re-randomized 2:1 to receive either placebo (the \u201cno-dose group\u201d) (N=28) or 300 mg of ORKA-001 every six months (the \u201cQ6M group\u201d) (N=14). Those with PASI <100 at Week 28 received 300 mg of ORKA-001 every six months (N=17). Three participants in PASI 100 and one with PASI <100 left the study at Week 28 for reasons unrelated to treatment and did not continue into a maintenance arm. Eligible participants initially randomized to placebo crossed over to ORKA-001 starting at Week 16 and transitioned to the open-label extension at Week 28 (N=20) without receiving any additional doses after induction. Efficacy & Durability For participants who achieved PASI 100 at Week 28, 89% in the no-dose group and 79% in the Q6M group retained PASI 100 at Week 52. In the no-dose group, which had not received an active dose since induction, mean improvement in PASI at Week 52 was 99.6%, and 100% of patients maintained PASI 90, with no evidence of disease returning toward baseline. The rate of response maintenance seen across these groups is on the higher end of what has been seen with more frequently dosed approved products and supports the potential for yearly dosing as the default regimen for ORKA-001. Among the patients who had PASI <100 at Week 28 and received 300 mg ORKA-001 every six months, there was an overall deepening of response through Week 52, with 35% reaching PASI 100 at Week 52 and PASI 90 increasing from 53% at Week 28 to 71% at Week 52. Across all participants initially randomized to ORKA-001 (pooled maintenance arms), responses deepened from Week 28 to Week 52, reaching 71% PASI 100, 90% PASI 90, and 100% PASI 75. At Week 52, IGA 0 and IGA 0/1 response rates were identical to PASI 100 and PASI 90, respectively. Participants who crossed over from placebo to ORKA-001 demonstrated highly consistent results to patients who initially received ORKA-001, with 74% achieving PASI 100 and 94% achieving PASI 90 at Week 52 with no further dosing after induction. Safety ORKA-001 continued to be well tolerated through Week 52, with a favorable safety profile consistent with the IL-23p19 class. From Week 28 to 52, no serious or severe treatment-emergent adverse events (TEAEs) occurred. The most frequent TEAE was headache, occurring in 5% of participants. There were no injection site reactions. Next Steps Oruka plans to initiate its Phase 3 program for ORKA-001 in the first quarter of 2027, following regulatory interactions. Additionally, the Company plans to share EVERLAST-B 52-week data and data from the EVERLAST-A open-label extension in the second half of 2027. Webcast Details Oruka Therapeutics\u2019 live webcast of the EVERLAST-A results will begin today at 8:00 a.m. ET. The live webcast can be accessed via this link, or through the Investors section on the company\u2019s website at https://ir.orukatx.com/news-events/events-presentations. A replay of the webcast will be available following the call. About Oruka Therapeutics Oruka Therapeutics is developing novel biologics designed to set a new standard for the treatment of chronic skin diseases. Oruka\u2019s mission is to offer patients suffering from inflammatory diseases like plaque psoriasis and hidradenitis suppurativa the greatest possible freedom from their condition by achieving high rates of disease clearance with dosing as infrequently as once or twice a year. For more information, visit www.orukatx.com and follow Oruka on LinkedIn. Forward-Looking Statements Certain statements i"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-announces-positive-week-120000319.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T12:00:00Z",
+     "key": [
+      "Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration Oruka Therapeutics, Inc.",
+      "Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\" EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis.",
+      "The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4.",
+      "At Week 28, participants treated with ORKA-001 who achieved PASI 100 were re-randomized 2:1 to receive either placebo (the \"no-dose group\") (N=28) or 300 mg of ORKA-001 every six months (the \"Q6M group\") (N=14).",
+      "Those with PASI <100 at Week 28 received 300 mg of ORKA-001 every six months (N=17).",
+      "Eligible participants initially randomized to placebo crossed over to ORKA-001 starting at Week 16 and transitioned to the open-label extension at Week 28 (N=20) without receiving any additional doses after induction."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,144.25 +11.75 +0.16% Dow Futures 49,530.00 +94.00 +0.19% Nasdaq Futures 26,326.25 +3.75 +0.01% Russell 2000 Futures 2,676.10 +9.40 +0.35% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.76 +0.51 +2.19% Gold 3,722.50 -21.20 -0.57% Bitcoin USD 46,904.40 -960.20 -2.01% Crude Oil Jan 27 77.80 +0.60 +0.78% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration Oruka Therapeutics, Inc. Mon, December 14, 2026 at 4:00 AM PST 7 min read ORKA +14.86% Oruka Therapeutics, Inc. 89% of patients retained PASI 100 at Week 52 after receiving no active dose since induction Across all dosing groups, 71% of patients reached PASI 100 and 90% of patients reached PASI 90 at Week 52 ORKA-001 maintained a favorable safety and tolerability profile consistent with the IL-23p19 class ORKA-001 now expected to enter Phase 3 trials in Q1 2027 Management to host conference call today at 8:00 a.m. ET MENLO PARK, Calif., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Oruka Therapeutics, Inc. (\"Oruka\") (Nasdaq: ORKA), a clinical-stage biotechnology company developing novel biologics designed to set a new standard for the treatment of chronic skin diseases including plaque psoriasis (PsO) and hidradenitis suppurativa (HS), today announced positive Week 52 results from its EVERLAST-A Phase 2a trial of ORKA-001, a novel half-life extended IL-23p19 monoclonal antibody, in moderate-to-severe plaque psoriasis. \"These 52-week results complete a remarkable data set for ORKA-001 and support its potential to deliver a new treatment paradigm in psoriasis: high rates of complete skin clearance that are maintained for a full year with dosing as infrequently as once annually,\" said Joana Goncalves, MBChB, Chief Medical Officer of Oruka. \"The breadth and depth of these results across the no-dose, every-six-month, and placebo-crossover groups give us great confidence as we advance ORKA-001 into Phase 3.\" \"The durability of response we saw in this study, a year after the last dose, is very encouraging,\" said Bruce Strober, MD, PhD, Clinical Professor of Dermatology at Yale University School of Medicine and lead investigator for EVERLAST-A. \"If these results are confirmed in larger studies, they could meaningfully change how we approach long-term psoriasis management. Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\" EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis. The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4. At Week 28, participants treated with ORKA-001 who achieved PASI 100 were re-randomized 2:1 to receive either placebo (the \"no-dose group\") (N=28) or 300 mg of ORKA-001 every six months (the \"Q6M group\") (N=14). Those with PASI <100 at Week 28 received 300 mg of ORKA-001 every six months (N=17). Three participants in PASI 100 and one with PASI <100 left the study at Week 28 for reasons unrelated to treatment and did not continue into a maintenance arm. Eligible participants initially randomized to placebo crossed over to ORKA-001 starting at Week 16 and transitioned to the open-label extension at Week 28 (N=20) without receiving any additional doses after induction. Efficacy & Durability For participants who achieved PASI 100 at Week 28, 89% in the no-dose group and 79% in the Q6M group retained PASI 100 at Week 52."
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/oruka-therapeutics-host-conference-call-210100315.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-11T21:01:00Z",
+     "key": [
+      "Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026 Oruka Therapeutics, Inc.",
+      "Fri, December 11, 2026 at 1:01 PM PST 1 min read ORKA +14.86% Oruka Therapeutics, Inc.",
+      "Webcast Details Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m.",
+      "The live webcast can be accessed via this link, or through the Investors section on the Company's website at https://ir.orukatx.com/news-events/events-presentations.",
+      "About Oruka Therapeutics Oruka Therapeutics is developing novel biologics designed to set a new standard for the treatment of chronic skin diseases.",
+      "Oruka's mission is to offer patients suffering from inflammatory diseases like plaque psoriasis and hidradenitis suppurativa the greatest possible freedom from their condition by achieving high rates of disease clearance with dosing as infrequently as once or twice a year."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,144.25 +11.75 +0.16% Dow Futures 49,530.00 +94.00 +0.19% Nasdaq Futures 26,326.25 +3.75 +0.01% Russell 2000 Futures 2,676.10 +9.40 +0.35% 10-Yr Bond 4.8830 -0.0460 -0.93% VIX 23.76 +0.51 +2.19% Gold 3,722.50 -21.20 -0.57% Bitcoin USD 46,904.40 -960.20 -2.01% Crude Oil Jan 27 77.80 +0.60 +0.78% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Oruka Therapeutics to Host Conference Call to Report Week 52 Data for ORKA-001 from the EVERLAST-A Trial on December 14, 2026 Oruka Therapeutics, Inc. Fri, December 11, 2026 at 1:01 PM PST 1 min read ORKA +14.86% Oruka Therapeutics, Inc. MENLO PARK, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Oruka Therapeutics, Inc. (\"Oruka\") (Nasdaq: ORKA), a clinical-stage biotechnology company developing novel biologics designed to set a new standard for the treatment of chronic skin diseases including plaque psoriasis (PsO) and hidradenitis suppurativa (HS), today announced it will report Week 52 data for ORKA-001 from the EVERLAST-A Phase 2a trial in moderate-to-severe plaque psoriasis on Monday, December 14, 2026. Following the announcement, the Company will host a conference call and webcast at 8:00 a.m. ET to discuss the results. Webcast Details Oruka Therapeutics' live webcast of the EVERLAST-A results will begin on Monday, December 14, at 8:00 a.m. ET. The live webcast can be accessed via this link, or through the Investors section on the Company's website at https://ir.orukatx.com/news-events/events-presentations. A replay of the webcast will be available following the call. About Oruka Therapeutics Oruka Therapeutics is developing novel biologics designed to set a new standard for the treatment of chronic skin diseases. Oruka's mission is to offer patients suffering from inflammatory diseases like plaque psoriasis and hidradenitis suppurativa the greatest possible freedom from their condition by achieving high rates of disease clearance with dosing as infrequently as once or twice a year. For more information, visit www.orukatx.com and follow Oruka on LinkedIn. Investor Contact: Alan Lada (650) 606-7911 alan.lada@orukatx.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "| ABSI (AI) | ABS-201, hair regrowth | Phase 1/2a topline | | NKTR | rezpegaldesleukin, atopic dermatitis | topline | | BMEA, ATYR, ORKA, DYN, TTRX | various | Phase 2 | **H1 2027 pivotal, for later:** LBRX (NOVA-2, schizophrenia), PCVX (VAX-31), RCUS (pancreatic cancer), IMTX (melanoma), TSHA (Rett), VOR (myasthenia gravis), HRMY (rare epilepsy), MLTX (IZAR-1), KOD (Pivotal Analysis 2, Q2..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.573204674193775,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SYRE",
+      0.49,
+      -0.0
+     ],
+     [
+      "XNCR",
+      0.44,
+      0.01055
+     ],
+     [
+      "TRVI",
+      0.44,
+      0.02733
+     ],
+     [
+      "IMVT",
+      0.42,
+      0.01922
+     ],
+     [
+      "DNTH",
+      0.42,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PFG",
+   "company": "PRINCIPAL FINANCIAL GROUP INC",
+   "move": 0.03748,
+   "z": 2.3745095782650414,
+   "wave": 0.15099696815013885,
+   "mover": false,
+   "score": 0.39787579818875346,
+   "parts": {
+    "surprise": 0.792,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "81 stocks moved closely with it over the year",
+    "in the last note's theme \"Security incidents go on the record: Principal files at last and says 'not material'; RadNet files three incidents and names AI-driven attacks\""
+   ],
+   "attention": 0.0632662740714963,
+   "bars": 17,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-11T21:56:38Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1126328/000110465926136587 Parent Directory Name Size Last Modified 0001104659-26-136587-index-headers.html 2026-12-11 16:56:38 0001104659-26-136587-index.html 2026-12-11 16:56:38 0001104659-26-136587.txt 2026-12-11 16:56:38 0001104659-26-136587-xbrl.zip 10801 2026-12-11 16:56:38 FilingSummary.xml 1636 2026-12-11 16:56:38 MetaLinks.json 39325 2026-12-11 16:56:38 pfg-20261202.xsd 3014 2026-12-11 16:56:38 pfg-20261202_lab.xml 34239 2026-12-11 16:56:38 pfg-20261202_pre.xml 22359 2026-12-11 16:56:38 R1.htm 38049 2026-12-11 16:56:38 report.css 2766 2026-12-11 16:56:38 Show.js 1084 2026-12-11 16:56:38 tm2631756d2_8k.htm 26637 2026-12-11 16:56:38 tm2631756d2_8k_htm.xml 3069 2026-12-11 16:56:38 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    },
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-11T22:21:02Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136606/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1126328/000110465926136606 Parent Directory Name Size Last Modified 0001104659-26-136606-index-headers.html 2026-12-11 17:21:02 0001104659-26-136606-index.html 2026-12-11 17:21:02 0001104659-26-136606.txt 2026-12-11 17:21:02 0001104659-26-136606-xbrl.zip 11877 2026-12-11 17:21:02 FilingSummary.xml 1636 2026-12-11 17:21:02 MetaLinks.json 39325 2026-12-11 17:21:02 pfg-20261209.xsd 3014 2026-12-11 17:21:02 pfg-20261209_lab.xml 34239 2026-12-11 17:21:02 pfg-20261209_pre.xml 22359 2026-12-11 17:21:02 R1.htm 38049 2026-12-11 17:21:02 report.css 2766 2026-12-11 17:21:02 Show.js 1084 2026-12-11 17:21:02 tm2631756d1_8k.htm 32118 2026-12-11 17:21:02 tm2631756d1_8k_htm.xml 3069 2026-12-11 17:21:02 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...pact to customer data or customer accounts\". Yahoo video 14:38Z: Huntington aware of a cyber incident; KBW bank index in a bear market; attacks reported in Australia. No filing by PFG or HBAN since 11:00Z...."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...%, BLDR +6.3%, HD +1.4%, ARHS +7.1% (x:RH: left over \u221221.5%); BHF market value $1.8bn, long-term debt $3.2bn, h:BHF 12-07 \u221217.5%, 12-10 \u22129.9%, industry (Life Insurance, 11) \u22121.8%; PFG partners MET \u22122.0%, PRU \u22122.1%, LNC \u22122.9%; LSCC partners TER +6.5%, MPWR +5.7%; VSEC no news, partners AIR +3.4%, GE +3.8%, HEI +3.5%; MEI \u221247.0% on 12-10 then +25.2%; CAL no news, partners SHOE +8.4%; INSW partners LPG \u22126.1%, GNK \u22124.7%; RBCAA no filing, no..."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "(PFG, RDNT, HBAN); (5, reported) \"Vanda: the FDA's answer came a day early, and it is no for now, over a contractor's factory\" (VNDA, BHC); (6, reported) \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\" (CRWV, MCHP, ODFL, DXCM, ALNY,..."
+    }
+   ],
+   "pond": {
+    "wave": 0.15099696815013885,
+    "own": 2.3745095782650414,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "BHF",
+      0.15
+     ],
+     [
+      "BMY",
+      -0.15
+     ],
+     [
+      "ACM",
+      0.12
+     ],
+     [
+      "OGE",
+      0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "MET",
+      0.69,
+      0.00981
+     ],
+     [
+      "PRU",
+      0.61,
+      0.01935
+     ],
+     [
+      "CNO",
+      0.6,
+      0.0
+     ],
+     [
+      "PRI",
+      0.59,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.59,
+      -0.00511
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BMY",
+   "company": "BRISTOL MYERS SQUIBB CO",
+   "move": -0.07679468858782346,
+   "z": -4.47161207297947,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3845554228949929,
+   "parts": {
+    "surprise": 0.3,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.646,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "10 stocks moved closely with it over the year"
+   ],
+   "attention": 0.05661926309286781,
+   "bars": 19,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-sinks-8-124145412.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T12:41:45Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Although the trial showed a numerical reduction in recurrent strokes, the results failed to establish statistically significant superiority over placebo, Bristol Myers Squibb said in a Monday press release.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Bristol Myers Squibb and Johnson & Johnson are evaluating milvexian across a clinical development program involving more than 32,000 patients.",
+      "Original Article Bristol Myers Squibb sinks 8% after Phase 3 stroke drug trial failure Why comparisons to past market selloffs don't hold up Citi lifts Apple stock target, s"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,142.75 +10.25 +0.14% Dow Futures 49,530.00 +94.00 +0.19% Nasdaq Futures 26,319.00 -3.50 -0.01% Russell 2000 Futures 2,675.40 +8.70 +0.33% 10-Yr Bond 4.8830 0.0000 0.00% VIX 23.77 +0.52 +2.24% Gold 3,721.10 -22.60 -0.60% Bitcoin USD 46,883.17 -981.43 -2.05% Crude Oil Jan 27 77.82 +0.62 +0.80% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT Bristol Myers Squibb sinks 8% after Phase 3 stroke drug trial failure Louis Juricic Mon, December 14, 2026 at 4:41 AM PST 2 min read BMY -6.98% JNJ -1.25% Investing.com -- Bristol Myers Squibb (NYSE:BMY) shares plunged 8% on Monday after the pharmaceutical company disclosed that its experimental blood-thinning drug milvexian failed to meet the primary endpoint in a major Phase 3 trial, dealing a setback to its efforts to develop a new treatment for stroke prevention. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The LIBREXIA Stroke trial evaluated milvexian in patients who had suffered a non-cardioembolic ischemic stroke or high-risk transient ischemic attack (TIA). The drug, developed in collaboration with Johnson & Johnson, was tested alongside standard antiplatelet therapy to determine whether it could reduce the risk of recurrent stroke. Although the trial showed a numerical reduction in recurrent strokes, the results failed to establish statistically significant superiority over placebo, Bristol Myers Squibb said in a Monday press release. The safety findings were more encouraging. Milvexian was well tolerated, with adverse event rates similar to placebo and no increase in major bleeding. However, the efficacy failure undermines a key part of the drug's potential commercial opportunity. Milvexian belongs to a class of experimental anticoagulants designed to reduce pathological clot formation while preserving the body's ability to stop bleeding, potentially addressing a major limitation of existing blood-thinning treatments. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The companies are continuing development of milvexian for patients with atrial fibrillation (AFib), with topline results from the LIBREXIA AF trial expected in the first quarter of 2027. That study is testing a higher 100 mg twice-daily dose against apixaban, an established anticoagulant, to evaluate the prevention of stroke and systemic embolism in patients with AFib. The distinction is important: the AFib trial involves a different patient population and underlying disease process, meaning Monday's failure does not automatically determine its outcome. Nevertheless, the setback adds pressure on the remaining development program. The companies had already discontinued the separate Phase 3 LIBREXIA ACS trial in November 2025 after an interim review found it unlikely to meet its primary efficacy endpoint. With the stroke indication now unsuccessful and the ACS program previously discontinued, the LIBREXIA AF results have become an increasingly important test of milvexian's potential. Bristol Myers Squibb and Johnson & Johnson are evaluating milvexian across a clinical development program involving more than 32,000 patients. Detailed results from LIBREXIA Stroke will be presented at a future medical congress. Original Article Bristol Myers Squibb sinks 8% after Phase 3 stroke drug trial failure Why comparisons to past market selloffs don't hold up Citi lifts Apple stock target, s"
+    },
+    {
+     "url": "https://www.trefis.com/stock/bmy/articles/634540/is-what-bmy-no-longer-highlights-worrying/2026-12-14?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T07:45:30Z",
+     "key": [
+      "December 14th, 2026 \u00b7 by Trefis Team BMYYTD+16.0%SPYYTD+4.2%XLVYTD+17.4% Analyze BMY \u2192 Bristol Myers Squibb stock costs about 13 times the company\u2019s earnings over the past year, against about 21 for the S&P 500.",
+      "Image from Pixabay Bristol Myers No Longer Highlights Its Immunotherapy Franchise Immuno-oncology means cancer medicines that help the immune system attack tumors.",
+      "If you hold Bristol Myers partly for its dividend, that income rests on a handful of medicines and on where management puts its effort next, which is a lot to hang on one company.",
+      "Bristol Myers\u2019 Newer Platforms Are Still Early Most of what management now talks up lies ahead.",
+      "Symvexis, the first CELMoD, won accelerated approval from the FDA in the quarter that ended in September, and a second, mezigdomide, has an FDA decision date in May 2027.",
+      "Management said the coming loss of exclusive rights in Europe would weigh on Eliquis sales in the December quarter, and it expects Eliquis sales to step down by $1.5 billion to $2 billion in 2027."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines Is What BMY No Longer Highlights Worrying? December 14th, 2026 \u00b7 by Trefis Team BMYYTD+16.0%SPYYTD+4.2%XLVYTD+17.4% Analyze BMY \u2192 Bristol Myers Squibb stock costs about 13 times the company\u2019s earnings over the past year, against about 21 for the S&P 500. At a price like that, it pays to know what you are buying. In early 2025, management talked about extending its cancer immunotherapy business. On its October 2026 call, the conviction it voiced was about two newer drug platforms. So where does that leave the cancer business you own? Image from Pixabay Bristol Myers No Longer Highlights Its Immunotherapy Franchise Immuno-oncology means cancer medicines that help the immune system attack tumors. On the February 2025 call, which covered the quarter that ended in December 2024, management said it wanted to \u201cextend the reach and impact of our immuno-oncology franchise\u201d. That business matters to you because Opdivo, the company\u2019s biggest cancer medicine, brought in about a fifth of its revenue in 2025, second only to the heart medicine Eliquis. The October 29 call sounded different. Management still went through Opdivo and its other cancer medicines one by one. The conviction it spoke of, though, was in CELMoDs, drugs designed to break down targeted proteins, and in radiation-based medicines called radiopharmaceuticals. This is a change of emphasis, not a clean break. Management also discussed CELMoDs on the July 2026 call, and it still used the term immuno-oncology in April 2026, about a cancer drug it is developing with a partner, and again on the October call, about Qvantig. If you hold Bristol Myers partly for its dividend, that income rests on a handful of medicines and on where management puts its effort next, which is a lot to hang on one company. The Trefis Income Solution owns 50 companies that have each paid dividends for at least 10 years in a row, and together they yield about 3 times what the S&P 500 pays. See the Income Solution. Bristol Myers\u2019 Newer Platforms Are Still Early Most of what management now talks up lies ahead. Symvexis, the first CELMoD, won accelerated approval from the FDA in the quarter that ended in September, and a second, mezigdomide, has an FDA decision date in May 2027. Management described a coming drug as the first product launch from its radiopharmaceutical platform, and the company is building a new plant in Indiana to make these medicines. Today\u2019s growth comes from medicines already on the market. Management also stressed what it calls its growth portfolio, whose sales rose 12% from a year earlier in the September quarter. Opdivo Sales Fell As Patients Moved To Qvantig Opdivo\u2019s sales fell 6% from a year earlier to $2.4 billion in the September quarter, and management put that mainly down to patients moving to Qvantig. Qvantig is a version of Opdivo given as a three-minute injection under the skin, and it brought in $334 million in the quarter. Management said roughly 17% of the drip-infusion use had moved over since launch. The cancer business matters more from here because of Eliquis. Management said the coming loss of exclusive rights in Europe would weigh on Eliquis sales in the December quarter, and it expects Eliquis sales to step down by $1.5 billion to $2 billion in 2027. If that happens, Opdivo and Qva"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "... **X-NOVA2, azetukalner in depression** | **Phase 3** | | **OCGN** | **liMeliGhT, retinitis pigmentosa** | **Phase 3** | | PHVS | CREAATE Part 1, acquired angioedema | Phase 3 | | BMY | ALOFT-PPF, pulmonary fibrosis | Phase 3 | | HROW | TRIESENCE, post-cataract inflammation | Phase 3 |..."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...e that resolved each dead filing back to a ticker via the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A For..."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "The resolution is wrong \u2014 APD, BMY, CAT are alive; those Form 25s are for bond and preferred classes. I need a point-in-time ticker source instead. The EDGAR filing shard has one...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.47161207297947,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "AMGN",
+      0.63,
+      -0.00068
+     ],
+     [
+      "PFE",
+      0.61,
+      -0.00503
+     ],
+     [
+      "RPRX",
+      0.57,
+      0.00898
+     ],
+     [
+      "ABBV",
+      0.56,
+      -0.00296
+     ],
+     [
+      "MRK",
+      0.52,
+      7e-05
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BHF",
+   "company": "Brighthouse Financial, Inc.",
+   "move": 0.08031,
+   "z": 3.719341990894275,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.35,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "in the last note's theme \"Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise\""
+   ],
+   "attention": 0.04245256806587782,
+   "bars": 10,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-12-14T11:25:38Z",
+     "title": "PUBLIC RELATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1685040/000168504026000041/exhibit991-brighthousepres.htm",
+     "key": [
+      "EX-99.1 3 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N.",
+      "He has committed to remain with Brighthouse Financial in his current role as CFO through the filing of the company\u2019s Annual Report on Form 10-K and will help with the transition of his responsibilities.",
+      "David Rosenbaum, currently executive vice president and head of integration, has been appointed to serve as the company\u2019s executive vice president and deputy CFO, effective December 14, 2026, and will become interim CFO upon Mr.",
+      "Reinitiated Sale Process Following termination of the previously announced merger agreement with an affiliate of Aquarian Capital LLC, Brighthouse Financial has reinitiated a formal process and is actively engaged in pursuing the potential sale of the company. \u201cWe are encouraged by the interest we have received from multiple parties since reinitiating this process,\u201d Steigerwalt added.",
+      "LLC are serving as financial advisors, Debevoise & Plimpton LLP is serving as legal advisor, and Milliman, Inc. is serving as actuarial advisor to Brighthouse Financial in connection with the process.",
+      "Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d 1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N."
+     ],
+     "text": "EX-99.1 3 exhibit991-brighthousepres.htm EX-99.1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 Exhibit 99.1 FOR IMMEDIATE RELEASE Brighthouse Financial Announces CFO Transition and Provides Update on Ongoing Sale Process CHARLOTTE, N.C., December 14, 2026 \u2013 Brighthouse Financial, Inc. (\u201cBrighthouse Financial\u201d or the \u201ccompany\u201d) (Nasdaq: BHF) today announced that Ed Spehar has informed the company that he will be stepping down as chief financial officer (\u201cCFO\u201d) to accept an opportunity at another company. He has committed to remain with Brighthouse Financial in his current role as CFO through the filing of the company\u2019s Annual Report on Form 10-K and will help with the transition of his responsibilities. Mr. Spehar\u2019s departure is not related to any matter concerning the company\u2019s financial statements, disclosures, accounting principles or practices or to any disagreements with the company, its management or its board of directors. David Rosenbaum, currently executive vice president and head of integration, has been appointed to serve as the company\u2019s executive vice president and deputy CFO, effective December 14, 2026, and will become interim CFO upon Mr. Spehar\u2019s departure, which is expected to be on or about March 5, 2027. \u201cAs a seasoned finance and investor relations leader, David brings deep knowledge of our financial strategy, business and investors to this role. I am confident in David\u2019s ability to lead our finance organization as we focus on our ongoing sale process, execute our other strategic priorities, and maintain our strong capital and liquidity positions,\u201d said Eric Steigerwalt, President and CEO, Brighthouse Financial. \u201cI would like to thank Ed for his many contributions to Brighthouse Financial over the past seven years, including his partnership and leadership of our finance organization. We appreciate his commitment to remain with the organization through the filing of the company\u2019s Form 10-K and to help ensure a smooth transition,\u201d continued Steigerwalt. Reinitiated Sale Process Following termination of the previously announced merger agreement with an affiliate of Aquarian Capital LLC, Brighthouse Financial has reinitiated a formal process and is actively engaged in pursuing the potential sale of the company. \u201cWe are encouraged by the interest we have received from multiple parties since reinitiating this process,\u201d Steigerwalt added. Wells Fargo and Goldman Sachs & Co. LLC are serving as financial advisors, Debevoise & Plimpton LLP is serving as legal advisor, and Milliman, Inc. is serving as actuarial advisor to Brighthouse Financial in connection with the process. About Brighthouse Financial, Inc. Brighthouse Financial, Inc. (Brighthouse Financial) (Nasdaq: BHF) is on a mission to help people achieve financial security. As one of the largest providers of annuities and life insurance in the U.S., we specialize in products designed to help people protect what they\u2019ve earned and ensure it lasts. Learn more at brighthousefinancial.com. Forward-Looking Statements This news release, and any related oral statements, contain various forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the \u201csafe harbor\u201d created by those sections. Words such as \u201cestimate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cintend,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201cguidance,\u201d \u201cforecast,\u201d \u201cpreliminary,\u201d \u201cobjective,\u201d \u201ccontinue,\u201d \u201caim,\u201d \u201cplan,\u201d 1 PUBLIC RELATIONS Brighthouse Financial, Inc. 11225 N. Community House Rd. Charlotte, NC 28277 \u201cbelieve\u201d and similar expressions or the negative of those expressions or verbs, identify forward-looking statements. Readers are cautioned that these statements are not guarantees of future performance. Forward-looking statements are not historical facts but instead represent only Brighthouse Financial\u2019s beliefs regarding future events, which may by their nature be inherently uncertain, and some of which may be outside Brighthouse Financial\u2019s control. Such forward-looking statements are subject to risks, uncertainties and other important factors that could cause actual results and the timing of certain events to differ materially from future results expressed or implied by such forward-looking statements. Factors include, among others, the timing, progress and outcome of our process to explore the potential sale of the company or other strategic alternatives, including whether any transaction or other strategic alternative will be identified, pursued or consummated; changes in key personnel, including our senior executives; differences between actual experience and actuarial assumptions and the effectiveness of Brighthouse Financial\u2019s actuarial models; higher risk management costs and exposure to increased market risk due to guarantees within certain of Brighthouse Financial's products; the effectiveness of Brighthouse Financial\u2019s risk management strategy and the impacts of such strategy on volatility in Brighthouse Financial\u2019s profitability measures and the negative effects on Brighthouse Financial\u2019s statutory capital; material differences between actual outcomes and the sensitivities calculated under certain scenarios that Brighthouse Financial may utilize in connection with its risk management strategies; the impact of interest rates on Brighthouse Financial's future universal life with secondary guarantees policyholder obligations and net income volatility; the potential material adverse effect of changes in accounting standards, practices or policies applicable to Brighthouse Financial; loss of business and other negative impacts resulting from a downgrade or a potential downgrade in Brighthouse Financial\u2019s financial strength or credit ratings; the availability of reinsurance and the ability of the counterparties to Brighthouse Financial's reinsurance or indemnification arrangements to perfor"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "FND +3.9%, WSM +0.7%, BLDR +6.3%, HD +1.4%, ARHS +7.1% (x:RH: left over \u221221.5%); BHF market value $1.8bn, long-term debt $3.2bn, h:BHF 12-07 \u221217.5%, 12-10 \u22129.9%, industry (Life Insurance, 11) \u22121.8%; PFG partners MET \u22122.0%, PRU \u22122.1%, LNC \u22122.9%; LSCC partners TER +6.5%, MPWR +5.7%; VSEC no news, partners AIR +3.4%, GE +3.8%, HEI +3.5%; MEI ..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "...ves/edgar/data/821130/000082113026000054/array20268-kcxbandex991.htm ; earlier filings: TSLA https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm ; BHF https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm ; BKV https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm ; BKV 424B2 https://www.sec.gov/Archives/edgar/data/1838406/00..."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...(verified from its release). - **Theme, security trouble (reported):** Principal \u22126.2% (day nine, class action, \"no firm timeline\", no 8-K), Huntington \u22123.1%; insurers' third day: BHF \u221212.8% with no news, MET \u22122.0%, PRU \u22122.1%, LNC \u22122.9% in a rising market (inferred). - **Vanda (verified now):** rights plan and rejection on its own 8-K; case 1f3fd3b2 first-hand; FDA decision due Saturday Dec 12...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.719341990894275,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "LNC",
+      0.33,
+      0.0301
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PRU",
+   "company": "PRUDENTIAL FINANCIAL INC",
+   "move": 0.01935,
+   "z": 1.2599776116863228,
+   "wave": 0.05371857434511185,
+   "mover": false,
+   "score": 0.3049981343071936,
+   "parts": {
+    "surprise": 0.42,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "52 stocks moved closely with it over the year",
+    "in the last note's theme \"Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise\""
+   ],
+   "attention": 0.029176741261659755,
+   "bars": 7,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.05371857434511185,
+    "own": 1.2599776116863228,
+    "how": "with the water",
+    "from": [
+     [
+      "BMY",
+      -0.12
+     ],
+     [
+      "OGE",
+      0.09
+     ],
+     [
+      "ACM",
+      0.08
+     ],
+     [
+      "BHF",
+      0.08
+     ]
+    ],
+    "reaches": [
+     [
+      "MET",
+      0.7,
+      0.00981
+     ],
+     [
+      "PFG",
+      0.61,
+      0.03748
+     ],
+     [
+      "VOYA",
+      0.61,
+      -0.00511
+     ],
+     [
+      "CNO",
+      0.58,
+      0.0
+     ],
+     [
+      "LNC",
+      0.56,
+      0.0301
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "HBAN",
+   "score": 0.30295221636857383,
+   "attention": 0.028683514314104073,
+   "reasons": [
+    "191 stocks moved closely with it over the year",
+    "in the last note's theme \"Security incidents go on the record: Principal files at last and says 'not material'; RadNet files three incidents and names AI-driven attacks\""
+   ]
+  },
+  {
+   "t": "LNC",
+   "score": 0.3009943645242796,
+   "attention": 0.028219327387798185,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme \"Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise\""
+   ]
+  },
+  {
+   "t": "KODK",
+   "score": 0.25432941938726195,
+   "attention": 0.019127604792509193,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "CVX",
+   "score": 0.254120447943208,
+   "attention": 0.019094324418662184,
+   "reasons": [
+    "79 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide'"
+   ]
+  },
+  {
+   "t": "WTI",
+   "score": 0.2524775586747495,
+   "attention": 0.018834690260808216,
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide'"
+   ]
+  },
+  {
+   "t": "AOSL",
+   "score": 0.2505782619085446,
+   "attention": 0.018538931439811612,
+   "reasons": [
+    "78 stocks moved closely with it over the year",
+    "moved against its wave (-1.2 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "MET",
+   "score": 0.24782027905552523,
+   "attention": 0.018117706733458406,
+   "reasons": [
+    "74 stocks moved closely with it over the year",
+    "in the last note's theme \"Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise\""
+   ]
+  },
+  {
+   "t": "CCSI",
+   "score": 0.24541864631392674,
+   "attention": 0.017758710473641925,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "OXY",
+   "score": 0.24536859174488007,
+   "attention": 0.017751304480018694,
+   "reasons": [
+    "82 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide'"
+   ]
+  },
+  {
+   "t": "KMB",
+   "score": 0.24025777662216158,
+   "attention": 0.017011147748031575,
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\""
+   ]
+  },
+  {
+   "t": "HAL",
+   "score": 0.2393176107910856,
+   "attention": 0.016878390984000707,
+   "reasons": [
+    "67 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide'"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.2362558535665387,
+   "attention": 0.01645319231742829,
+   "reasons": [
+    "23 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash\""
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.230480585338597,
+   "attention": 0.01568009831513833,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash\""
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.22998157729415722,
+   "attention": 0.015615029573203732,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash\""
+   ]
+  },
+  {
+   "t": "LSCC",
+   "score": 0.2244810881706946,
+   "attention": 0.014915433395948209,
+   "reasons": [
+    "94 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash\""
+   ]
+  },
+  {
+   "t": "RH",
+   "score": 0.22390339913518967,
+   "attention": 0.01484380193447418,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme \"Who owes most, at the close: RH and Brighthouse end outside their 9-in-10 ranges, and Icahn's bondholders organise\""
+   ]
+  },
+  {
+   "t": "UAL",
+   "score": 0.22004121892012582,
+   "attention": 0.01437366287329043,
+   "reasons": [
+    "46 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil stayed down and the airlines held, but the market did not follow: the midday reading was too wide'"
+   ]
+  },
+  {
+   "t": "HLT",
+   "score": 0.2161289278655092,
+   "attention": 0.013912603269948932,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\""
+   ]
+  },
+  {
+   "t": "SLNH",
+   "score": 0.21501021957422956,
+   "attention": 0.013783504764553447,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI money at the close: the split widened, CoreWeave is dropped from the Nasdaq-100, and the tenant of Soluna's lease turns to small investors for cash\""
+   ]
+  },
+  {
+   "t": "MCHP",
+   "score": 0.21156183232654804,
+   "attention": 0.013393051261742915,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\""
+   ]
+  }
+ ]
+}

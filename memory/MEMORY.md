@@ -604,7 +604,32 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-11/2026-12-12T0417Z.json`, Friday's close)
+## The market thread (last desk note: `research/desk/2026-12-11/2026-12-14T1332Z.json`, Monday before the open)
+
+- Mon 2026-12-14, before the open (watch read 13:32Z against the Dec 11 scan): quiet. SPY +0.2%, QQQ +0.0%, IWM
+  +0.5%, VIX +1.5%; oil +0.6%. 0 stocks outside their 9-in-10 range, 7 outside 2-in-3 (BMY -7.7%, ORKA +15.1%,
+  ACM +8.3%, CCSI -7.4%, KODK +11.7%, OGE +4.9%, VNDA -8.9%). No market-wide flag. Five themes: (1) **Brighthouse
+  spoke**: its finance chief gave notice on Fri Dec 11 (8-K; "not related" to its accounts) and it says it has
+  reinitiated a formal sale process with interest from multiple parties (case ad3ed1d6, first-hand); BHF +8.1%,
+  still about 19.9% under Wednesday's close; LNC +3.9%, PFG +3.7%, PRU +1.9%, MET +1.0%. My Friday grouping of
+  Brighthouse under "who owes most" is corrected: its own sale story fits better. (2) **AI money, narrowed**:
+  Applied Digital's subsidiary closed $1.49bn of 8.500% secured notes due 2031 at 95.607 (about 9.6% to the
+  buyer; priced Dec 8) for a Louisiana building leased to a Meta subsidiary, with $989.0m held in escrow (case
+  7e0eb63d, first-hand; the sum is 48% of APLD's market value). Friday's note named a builder closing a bond as
+  what would kill the theme, so the strong form ("builders cannot get money") is withdrawn; what stands: the
+  money is dear and conditional, and the split inside the builders runs by who stands behind the lease (Meta;
+  Google for TeraWulf; nobody named for Nscale's paused campus). Evercore cut Nvidia's target to $151 and its
+  2028 neocloud revenue estimate to $64bn from $177bn (opinion). Oracle reports after Monday's close (consensus
+  revenue about $21.32bn; options price 14-15%; reported). (3) Huntington's statement: "a case of social
+  engineering", no impacts to customer accounts; no 8-K. PFG nothing new. (4) Oil steady (about $77.8); a
+  regional Fed president said Sunday "inflation is still way too high", more rises likely in 2027; Friday's
+  moves in airlines and oil stocks neither extended nor taken back. (5) Nasdaq-100 changes: none of the ten
+  moved beyond its usual range; Anthropic about -4% before its lockup ends Tue Dec 15 (about 303m shares).
+  Singles: BMY (milvexian failed its Phase 3 stroke trial; AF trial reads out Q1 2027), ORKA (week-52 psoriasis
+  data, its 8-K), VNDA (nothing new, no 8-K), KODK (microfilm story of Dec 12). Unexplained: ACM and OGE (each
+  one early print), CCSI (third reading). No calls. Desk 5 of 5 judged, 2 open; says nothing under 30. Federal
+  funding: a search says the stopgap ran to Dec 11 and the House passed one to March 19; the Senate's outcome
+  not found. Explorer Version 53 (216 strings scrubbed).
 
 - Fri 2026-12-11, after the close (scan of Dec 11: 2,448 stocks, 89 left out; watch read 04:17Z Dec 12): mixed
   and weaker than at midday. S&P 500 +0.3% (7,066), Nasdaq +1.1%, Dow -0.3%, small companies -0.3%; the week
