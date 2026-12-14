@@ -584,3 +584,23 @@ three unexplained, no calls).
   to "who owes most"; and a builder did close a bond, so "builders cannot get money" is withdrawn for the
   narrower "the money is dear and conditional".
 - Explorer Version 53. Full memory save left for the after-close check.
+
+## 2026-12-14 the midday check of Monday (fired 17:13Z)
+
+Scheduled check. Watch (17:34Z), case file, attention (top six USAR, AFL, KURA, ORKA, QUIK, INCY), note
+`research/desk/2026-12-11/2026-12-14T1734Z.json` (four themes, nine singles, six unexplained, no calls).
+- Read first-hand: Athene's 8-K (found through the SEC's full-text search, the way `fdadates` uses it; Athene
+  files under its own number, not Apollo's), Ovintiv's 8-K item 5.04 (a client's notice of Principal's
+  blackout), Aflac's 8-K, ChronoScale's 8-K and release, Capricor's and EyePoint's 8-Ks. Press: CoreWeave's
+  release and two analysis pages, Lincoln's release, the Principal, Kodak and "cyber worries" stories, Bristol
+  Myers, gold, the week ahead. Refused and left alone: the "Top Midday Stories" page and a Vanda page (paywall
+  marks), BioPharma Dive and Benzinga (403).
+- Cases opened: fd9f2be9 (CoreWeave's $4.3bn loan; press only, lead: its 8-K), ee4b08f4 (Athene's incident;
+  graded on record though Athene is Apollo's own business, so say first-hand), 2f369590 (Principal's outage
+  since about Dec 3 with no end date; on record, from a client's filing).
+- Two corrections of the morning note, written into this one: Lincoln's rise had its own news (a release at
+  12:00Z that I had not read), so "the insurers lift" was wrong; and the read-through that TeraWulf was better
+  placed did not show (-8.9%).
+- The watch record keeps only the flagged stocks, so readings for theme names that are not flagged are taken
+  by hand with `scanwatch.quote` and `market_close_on` (a table with each stock's ranges from the scan record).
+- Explorer Version 54. Full memory save left for the after-close check.

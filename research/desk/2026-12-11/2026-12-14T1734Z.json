@@ -1,0 +1,738 @@
+{
+ "asof": "2026-12-11",
+ "at": "2026-12-14T17:34:57Z",
+ "calls": [],
+ "case_sha": "2531b4023bf1ffc6",
+ "check": "2026-12-14T1734Z",
+ "claims_noted": 16,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield -0.04 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -0.4% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.4% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.6% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +1.0% since the close (its usual day: 3.7%)"
+  },
+  "f:AFL:1": {
+   "text": "AFL 8-K 5.02 at 2026-12-14T11:02Z: 0000004977false00000049772026-12-092026-12-090000004977exch:XNYS2026-12-092026-12-09 -- Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 14, 2026, Aflac Incorporated (the \u201cCompany\u201d) announced that Max K. Brod\u00e9n, Senior Executive Vice President; Chief Financial Officer of the Company, informed the Company on December 9, 2026, of his plan to res",
+   "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026078712/afl-20261209.htm"
+  },
+  "f:ATLC:1": {
+   "text": "ATLC 8-K 1.01, 7.01 at 2026-12-14T13:30Z: Atlanticus Announces Agreement to Acquire Axiom Bank -- Exhibit 99.1 Atlanticus Announces Agreement to Acquire Axiom Bank ATLANTA, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Atlanticus Holdings Corporation (NASDAQ: ATLC) (\u201cAtlanticus,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cour\u201d or \u201cus\u201d), a financial technology company that enables its bank, retail, and healthcare partners to offer more inclusive financial services to millions of Everyday Americans, today announced that it has en",
+   "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/ex_1057714.htm"
+  },
+  "f:ORKA:1": {
+   "text": "ORKA 8-K 7.01, 8.01 at 2026-12-14T12:35Z: Oruka Therapeutics Announces Positive Week 52 -- Exhibit 99.1 Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration 89% of patients retained PASI 100 at Week 52 after receiving no active dose since induction Across all dosing groups, 71% of patients reached PASI 100 and 90% of patients reached PASI 90 at Week 52 ORKA-001 maintained a favorable safety and tolerabili",
+   "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm"
+  },
+  "f:USAR:1": {
+   "text": "USAR share-sale filing (424B5) at 2026-12-14T14:07Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration No. 333-298776 Prospectus Supplement (To Prospectus dated September 4, 2026) 55,350,552 Shares of Common Stock We are offering 55,350,552 shares of our common stock, par value $0.0001 per share, in a registered direct offering to certain investors at an offering price of $5.42 per share. Our common stock is listed on the Nasdaq Stock Market LLC (\u201cNasdaq\u201d) under t",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129142/ea0314791-424b5_usarare.htm"
+  },
+  "f:USAR:2": {
+   "text": "USAR 8-K 1.01, 7.01, 8.01 at 2026-12-14T14:29Z: FOR IMMEDIATE RELEASE -- Exhibit 99.1 FOR IMMEDIATE RELEASE USA Rare Earth Announces Equity Offering of $300.0 Million STILLWATER, Okla., Dec. 14, 2026 \u2013 USA Rare Earth, Inc. (Nasdaq: USAR) (\u201cUSAR\u201d or the \u201cCompany\u201d) today announced that it has entered into definitive agreements providing for the purchase and sale of an aggregate of approximately 55.4 million shares of common stock at a price of $5.42 per share in a registered direct offering. All o",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-1.htm"
+  },
+  "g:1000": {
+   "text": "Metal Mining: the median of its 9 checked stocks moved -4.3%"
+  },
+  "h:GENC": {
+   "text": "GENC against the market, last sessions: 12-07 +1.9%, 12-08 -0.5%, 12-09 +1.6%, 12-10 +1.8%, 12-11 +5.4%"
+  },
+  "h:VNDA": {
+   "text": "VNDA against the market, last sessions: 12-07 -2.2%, 12-08 -5.7%, 12-09 +6.1%, 12-10 +32.7%, 12-11 +3.4%; flagged before: 12-12 04:17Z -8.2%; 12-14 13:32Z -8.9%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.3%, Nasdaq 100 (QQQ) -0.3%, Russell 2000 (IWM) -0.3%, S&P 500 futures +0.7%, VIX +1.8% (in session)"
+  },
+  "m:AFL": {
+   "text": "AFL (AFLAC INC; Accident & Health Insurance) -5.0% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:ATLC": {
+   "text": "ATLC (Atlanticus Holdings Corp; Personal Credit Institutions) -8.4% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:BMY": {
+   "text": "BMY (BRISTOL MYERS SQUIBB CO; Pharmaceutical Preparations) -8.3% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:CIX": {
+   "text": "CIX (COMPX INTERNATIONAL INC; Cutlery, Handtools & General Hardware) -8.0% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:GENC": {
+   "text": "GENC (GENCOR INDUSTRIES INC; Construction Machinery & Equip) -6.2% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:INCY": {
+   "text": "INCY (INCYTE CORP; Services-Commercial Physical & Biological Research) +5.9% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:ORKA": {
+   "text": "ORKA (Oruka Therapeutics, Inc.; Pharmaceutical Preparations) +18.5% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:PRM": {
+   "text": "PRM (Perimeter Group Inc.; Chemicals & Allied Products) +13.7% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:QUIK": {
+   "text": "QUIK (QUICKLOGIC Corp; Semiconductors & Related Devices) +14.3% since the close (in session), outside its 2-in-3 range (-10%..+13%)"
+  },
+  "m:RICK": {
+   "text": "RICK (RCI HOSPITALITY HOLDINGS, INC.; Retail-Eating  Places) -9.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:USAR": {
+   "text": "USAR (USA Rare Earth, Inc.; Metal Mining) -15.7% since the close (in session), outside its 2-in-3 range (-12%..+16%)"
+  },
+  "m:VNDA": {
+   "text": "VNDA (Vanda Pharmaceuticals Inc.; Pharmaceutical Preparations) -10.7% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "n:BMY": {
+   "text": "BMY accounts: market value $123.0 bn; cash and equivalents $9.6 bn (2026-09-30; investments not counted); long-term debt $42.6 bn (2026-09-30); revenue $50.0 bn over the four quarters to 2026-09-30; net income $9.2 bn over the four quarters to 2026-09-30"
+  },
+  "n:ORKA": {
+   "text": "ORKA accounts: market value $4.0 bn; cash and equivalents $191.5 m (2026-09-30; investments not counted); net income $-152.6 m over the four quarters to 2026-09-30; that cash alone covers about 5.0 quarters of such losses"
+  },
+  "s1": {
+   "text": "2026-12-14T16:28Z www.proactiveinvestors.com: Oruka Therapeutics climbs 20% psoriasis trial results -- Oruka Therapeutics (ORKA:NASDAQ) shares rose 20% to $112.84 in Monday morning trading after the biotech reported positive 52-week results for its experimental plaque psoriasis drug, ORKA-001. Of the patients whose skin cleared completely by week 28 and who received no further active doses after...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103507/oruka-therapeutics-climbs-20-psoriasis-trial-results-1103507.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-14T15:08Z www.tikr.com: Perimeter Group Soars 13% on S&P SmallCap 600 Inclusion -- Key TakeawaysPerimeter Group shares jumped 13% today after S&P Dow Jones Indices said it will replace Organon in the S&P SmallCap 600 on Dec. 16.",
+   "url": "https://www.tikr.com/blog/perimeter-group-soars-13-on-sp-smallcap-600-inclusion?ref=yahoofinance&tlnk=yf-261214-h5477g53&.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-11T23:13Z finance.yahoo.com: Perimeter Group Set to Join S&P SmallCap 600 -- Perimeter Group Inc. (NYSE: PRM) will replace Organon & Co. (NYSE: OGN) in the S&P SmallCap 600 effective prior to the opening of trading on Wednesday, December 16. Sun Pharmaceutical Industries Ltd. (BSE: 524715) has acquired Organon & Co. in a deal that closed December 11.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/perimeter-group-set-join-p-231300484.html?.tsrc=rss"
+  },
+  "s21": {
+   "text": "2026-12-14T17:05Z finance.yahoo.com: Vanda Pharmaceuticals' Quimilza Launch Delay Could Pressure Shares, Oppenheimer Says -- Vanda Pharmaceuticals' (VNDA) Quimilza launch could be delayed after the US Food and Drug Administra",
+   "url": "https://finance.yahoo.com/healthcare/articles/vanda-pharmaceuticals-apos-quimilza-launch-170559061.html?.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-14T15:15Z finance.yahoo.com: FDA Rejection Sends Vanda Pharmaceuticals Stock Tumbling -- Vanda stock drops as Quimilza approval timeline turns uncertain",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fda-rejection-sends-vanda-pharmaceuticals-151516231.html?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-14T14:48Z finance.yahoo.com: Vanda Pharmaceuticals stock falls after FDA rejects QUIMILZA over manufacturing -- Investing.com -- Vanda Pharmaceuticals Inc (NASDAQ:VNDA) stock fell 7% in premarket trading Monday after the U.S. Food and Drug Administration (FDA) issued a Complete Response Letter (CRL) for its Biologics License Application for QUIMILZA\u2122 (imsidolimab), citing third-party manufacturing issues.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vanda-pharmaceuticals-stock-falls-fda-144829006.html?.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-14T14:55Z finance.yahoo.com: Atlanticus Agrees to Acquire Axiom Bancshares in All-Stock Transaction -- Atlanticus (ATLC) said Monday it has entered into a definitive agreement to acquire Axiom Bank paren",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/atlanticus-agrees-acquire-axiom-bancshares-145519061.html?.tsrc=rss"
+  },
+  "s28": {
+   "text": "2026-12-14T13:30Z finance.yahoo.com: Atlanticus Announces Agreement to Acquire Axiom Bank -- ATLANTA, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Atlanticus Holdings Corporation (NASDAQ: ATLC) (\u201cAtlanticus,\u201d the \u201cCompany,\u201d \u201cwe,\u201d \u201cour\u201d or \u201cus\u201d), a financial technology company that enables its bank, retail, and healthcare partners to offer more inclusive financial services to millions of Everyday Americans, today announced that it has entered into a definitive agreement to acquire Axiom Bancshares, I",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/atlanticus-announces-agreement-acquire-axiom-133000408.html?.tsrc=rss"
+  },
+  "s29": {
+   "text": "2026-12-14T11:00Z finance.yahoo.com: Aflac Incorporated Announces Management Changes -- Aflac Incorporated (NYSE: AFL) today announced that Senior Executive Vice President, Chief Financial Officer of Aflac Incorporated Max K. Brod\u00e9n has decided to leave the company to pursue another opportunity that permits him to be closer to family. Senior Vice President of Enterprise Financial Strategy Alan Tachikawa has been appointed Executive Vice President, Chief Financial Officer of Aflac Inc",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aflac-incorporated-announces-management-changes-110000443.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-14T14:42Z www.tikr.com: Oruka Therapeutics Soars 23% on Once-a-Year Psoriasis Data: \u201cA New Treatment Paradigm\u201d -- Key TakeawaysOruka Therapeutics jumped 23% after 89% of patients who cleared up on its psoriasis drug stayed clear a year later with no maintenance dose. A yearly shot would be a real edge over AbbVie\u2019s Skyrizi and Johnson & Johnson\u2019s Tremfya, which are injected every 12 and eight weeks.",
+   "url": "https://www.tikr.com/blog/oruka-therapeutics-soars-23-on-once-a-year-psoriasis-data-a-new-treatment-paradigm?ref=yahoofinance&tlnk=yf-261214-96jwxw4r&.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-12-14T16:26Z finance.yahoo.com: USA Rare Earth Stock Slides on $300 Million Share Sale -- The rare earth magnet developer raised $300 million at $5.42 a share",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-slides-162628867.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-14T15:30Z www.tikr.com: USA Rare Earth Sinks 14% on $300 Million Raise: CFO Says 2027 Plan \u201cNow Fully Funded\u201d -- Key TakeawaysUSA Rare Earth fell 14% after selling about 55. 4 million new shares at $5.",
+   "url": "https://www.tikr.com/blog/usa-rare-earth-sinks-14-on-300-million-raise-cfo-says-2027-plan-now-fully-funded?ref=yahoofinance&tlnk=yf-261214-h47jvqq2&.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-14T14:48Z 247wallst.com: USA Rare Earth Sinks 11% After Pricing a $300 Million Stock Sale Below Its Last Close to Fund a $650 Million 2027 Build-Out -- USA Rare Earth just raised a fortune to bankroll its heavy rare earth push, yet investors are heading for the exits. Why did peers barely flinch, and what could still force the company back to the market for more cash?",
+   "url": "https://247wallst.com/investing/2026/12/14/usa-rare-earth-sinks-11-after-pricing-a-300-million-stock-sale-below-its-last-close-to-fund-a-650-million-2027-build-out/?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-13T14:12Z www.marketbeat.com: Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears -- Incyte (NASDAQ:INCY) presented early-stage data on its experimental antibody INCA033989 in patients with CALR-mutated myelofibrosis, reporting reductions in spleen size and symptoms alongside improvements in hemoglobin and other measures of disease. The data, discussed at an event during the ASH 20",
+   "url": "https://www.marketbeat.com/instant-alerts/event-incytes-blood-cancer-drug-shows-early-promise-as-phase-3-trial-nears-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s35": {
+   "text": "2026-12-12T22:00Z finance.yahoo.com: Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989 in Patients with Myelofibrosis in the First Line Setting -- WILMINGTON, Del., December 12, 2026--Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989 in Patients with MF in the 1st Line Setting",
+   "url": "https://finance.yahoo.com/healthcare/articles/incyte-announces-data-demonstrating-robust-220000034.html?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-14T12:03Z finance.yahoo.com: QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P -- QuickLogic\u00ae Corporation (NASDAQ: QUIK), a developer of embedded FPGA (eFPGA) Hard IP, Strategic Radiation Hardened and Antifuse FPGAs, and ruggedized programmable logic solutions, today announced that it has signed a mid-six-figure customer contract for its floating-point libraries supporting QuickLogic's eFPGA Hard IP on the advanced Intel 18A-P process technolo",
+   "url": "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-14T16:34Z www.biopharmadive.com: Bristol Myers, J&J blood thinner suffers \u2018stunning\u2019 failure in stroke study -- Milvexian\u2019s second negative readout in a large trial sparked a share sell-off and surprised some analysts, as a rival Bayer drug recently approved by U.S. regulators succeeded in a similar setting.",
+   "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-14T15:31Z finance.yahoo.com: Bristol Myers Squibb stock falls on a stroke trial miss -- \"We are disappointed\": Bristol Myers stock falls as milvexian stroke trial misses",
+   "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-14T15:04Z finance.yahoo.com: Why a Stroke Trial Flop Isn\u2019t the End for This Bristol Myers Drug -- While its experimental blood-thinning pill flops in a late-stage trial, Bristol Myers Squibb is testing a stronger version of the drug on a different set of patients.",
+   "url": "https://finance.yahoo.com/m/ee0b369c-b9d4-3fd7-adf4-6292a71da969/why-a-stroke-trial-flop-isn%E2%80%99t.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-14T15:30Z finance.yahoo.com: RCI to File 10-K and Host 4Q26 Conference Call on X Spaces at 4:30 PM ET Today -- HOUSTON, December 14, 2026--RCI Hospitality Holdings, Inc. (Nasdaq: RICK) plans to file its Form 10-K and report financial results for the fiscal 2026 fourth quarter and year ended September 30, 2026, after the market closes today. The Company will hold a related conference call on X Spaces at 4:30 PM ET.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rci-file-10-k-host-153000713.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-14T1332Z), theme 'Brighthouse breaks its silence: its finance chief gave notice on Friday and buyers are said to be interested; the insurers lift': Verified from Brighthouse's own filing and release this morning (case ad3ed1d6, first-hand). Its chief financial officer notified the company on Friday, December 11, that he is leaving for another company; the company says the departure is not related to its accounts or to any disagreement. In the same release it says it 'has r"
+  },
+  "t2": {
+   "text": "the last note (2026-12-14T1332Z), theme 'AI money, Monday: one builder did get its money, at about 9.6% and two thirds of it held back; Oracle answers tonight': Verified from Applied Digital's own 8-K this morning (case 7e0eb63d, first-hand): on Friday a subsidiary completed the sale of $1.49 billion of 8.500% senior secured notes due 2031, under a purchase agreement of December 8, 'issued at a price equal to 95.607% of their principal amount', to build a 150 MW building at its Louisiana campus "
+  },
+  "t3": {
+   "text": "the last note (2026-12-14T1332Z), theme \"Security incidents: Huntington says 'social engineering' and customers untouched; Principal keeps part of its late gain\": Reported from Huntington's own statement of Sunday, carried as a release on a press page: 'The investigation is focused on a case of social engineering'; it took containment measures at once and has seen 'no disruption to our systems and operations' and no impacts to customer accounts. It has filed no 8-K. Principal has filed nothing s"
+  },
+  "t4": {
+   "text": "the last note (2026-12-14T1332Z), theme \"Oil steadies and the central bank does not soften: Friday's moves are neither extended nor taken back\": Reported. Oil is +0.6% (d:oil), near $77.8; the press says traders 'discounted unverified Hormuz tanker claims' and that WTI settled on Friday at $77.20 against $104.12 at the end of October, about 26% lower (my arithmetic). Before the open the oil stocks are a little up (Chevron +0.9%, Occidental +1.0%, Halliburton +0.7%, W&T Offshore +3.0%) and the ai"
+  },
+  "x:BMY": {
+   "text": "BMY: the market carried -0.1% (beta 0.24); 10-year yield carried +0.3% (-8.28% per point, t -3.4); its industry (Pharmaceutical Preparations, 145 stocks) moved +0.5%; left over after the market and its drivers -8.5%"
+  },
+  "x:LEA": {
+   "text": "LEA: the market carried -0.3% (beta 0.84); 10-year yield carried +0.4% (-11.34% per point, t -4.5); its industry (Motor Vehicle Parts & Accessories, 21 stocks) moved -1.4%; left over after the market and its drivers -5.1%"
+  },
+  "x:MLKN": {
+   "text": "MLKN: the market carried -0.3% (beta 1.03); 10-year yield carried +0.8% (-21.35% per point, t -6.4); its industry (Furniture (broad), 9 stocks) moved -1.8%; left over after the market and its drivers -11.1%"
+  },
+  "x:NX": {
+   "text": "NX: the market carried -0.5% (beta 1.75); 10-year yield carried +0.9% (-26.03% per point, t -7.3); its industry (Primary metals (broad), 24 stocks) moved -1.4%; left over after the market and its drivers -8.8%"
+  },
+  "x:QUIK": {
+   "text": "QUIK: the market carried -0.8% (beta 2.65); its industry (Semiconductors & Related Devices, 58 stocks) moved -1.5%; left over after the market and its drivers +15.1%"
+  },
+  "x:TRN": {
+   "text": "TRN: the market carried -0.2% (beta 0.53); 10-year yield carried +0.4% (-10.78% per point, t -3.6); its industry (Transportation equipment (broad), 65 stocks) moved -1.1%; left over after the market and its drivers -6.7%"
+  },
+  "x:WWW": {
+   "text": "WWW: the market carried -0.3% (beta 1.10); 10-year yield carried +0.4% (-11.81% per point, t -3.0); left over after the market and its drivers -6.4%"
+  },
+  "z:RICK": {
+   "text": "RICK mosaic: at the close of 2026-12-11, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 5.4% (the usual stock: 0.4%; raised most by 3 late-filing notices in a year, 3 late-filing notices in three years); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 0.3% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Monday midday. The market slipped through the session: the S&P 500 fund was +0.2% before the open, -0.3% when this check read it (k) and about -0.7% twenty minutes later (my reading at 17:37Z); the Nasdaq 100 and small-company funds read the same. The fear gauge is +1.8%. The watch's 'S&P 500 futures +0.7%' is the known flaw of the check (it counts from an older bar). The 10-year yield is down 0.04 point, the dollar +0.4%, gold -1.6%, oil +1.0%, bitcoin -0.4%. Four of 2,448 stocks are outside their 9-in-10 range and 42 outside their 2-in-3 range; the engine found news for 21 of the 42 and none for 20. Nothing market-wide was flagged. There is no economic report today (reported); producer prices come on Tuesday and retail sales on Wednesday, and a meeting of the G20 leaders begins today. One page says the S&P 500 is still nearly 10% below its record of October 6. What changed since this morning's note: (1) CoreWeave closed a $4.3 billion loan rated investment grade at about 7.4%, repaid from one customer's contract: a second financing in one day that fits this morning's narrow reading, and yet the other AI builders fell 3% to 10% (theme 1). (2) This morning's 'the insurers lift' is corrected: Brighthouse holds its gain, but Lincoln's rise has its own news (it hired Aflac's finance chief; Aflac -5.0%) and MetLife and Prudential are down (theme 2). (3) A fourth financial company filed a security incident: Athene, Apollo's insurance business; and a client's filing puts on record that Principal's outage, in its twelfth day, has no end date (theme 3). (4) New at midday: building, furniture, car-parts and transport-equipment companies fell 5% to 11% with no news while bonds rose; I read it as a worry about growth, which is my inference (theme 4). (5) Metal miners fell with gold (the median of nine is -4.3%, g:1000). (6) The three early prices this morning's note left open were stray or faded: AECOM is +1.5%, OGE Energy +0.6%, Consensus Cloud -2.1% (my readings). (7) Among the scan's likeliest large movers, two filed this morning: Capricor approved a restructuring that cuts about 45% of its workforce after an FDA rejection letter (its stock +0.8%), and EyePoint reported a positive safety-committee recommendation for its late-stage eye program (-0.6%). Federal funding: still no source on the outcome of the stopgap; nothing read today mentions a lapse, which is not the same as knowing.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "g:1000",
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "https://finance.yahoo.com/economy/policy/articles/big-week-data-g20-news-143500223.html",
+   "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857",
+   "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136785/capr-20261209x8k.htm",
+   "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-20261214.htm"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-14T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-14T13:30:00Z",
+    "quote": "priced at SOFR + 300 basis points and matures in December 2032",
+    "says": "CoreWeave's release (Dec 14, a copy on a press page): it closed a $4.3 billion loan facility rated investment grade (A- Fitch, Baa1 Moody's, A (low) DBRS), drawn as needed, priced at the overnight dollar rate (SOFR) plus 3 points, maturing December 2032; its second such facility where lenders have no claim on CoreWeave itself and its eighth loan of this kind, repaid from a long-term contract with an investment-grade customer; earlier ones were $8.5 billion (March), $3.1 billion (May) and $2.6 billion (August).",
+    "ticker": "CRWV",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-closes-4-3-billion-133000966.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T15:41:00Z",
+    "quote": "its unsecured bonds yielded nearly 18% by late November",
+    "says": "An analysis page (Dec 14): CoreWeave rose 4% in the morning; the loan is repaid from a contract that was its Meta deal when the loan was marketed in late November; CoreWeave's own unsecured notes of 2032 yielded close to 15% in October and nearly 18% by late November; 'it covers one contract'; backlog $132.5 billion at September 30.",
+    "ticker": "CRWV",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/coreweave-rises-4-on-investment-grade-4-3-billion-loan-a-clear-sign-of-the-confidence-lenders-have"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T16:48:12Z",
+    "quote": "The latest financing carries an implied yield of 7.4%",
+    "says": "A press page (Dec 14): the loan carries an implied yield of 7.4%; CoreWeave's quarterly net interest expense nearly tripled to $846 million, contributing to a $709 million net loss.",
+    "ticker": "CRWV",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-makes-major-move-ease-164812552.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:26:00Z",
+    "quote": "has begun generating revenue from the first 4,000 GPUs at its Odessa",
+    "says": "ChronoScale's release (exhibit to its 8-K of Dec 14): its development partnership has begun generating revenue from the first 4,000 GPUs at its Odessa, Texas campus, for 'a leading frontier AI lab'; no amount is given; additional phases remain subject to customer orders.",
+    "ticker": "CHRN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056608/ex99-1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T15:31:18Z",
+    "quote": "Datadog (DDOG) rose 10% and Snowflake (SNOW) gained 8%, with no news either",
+    "says": "An analysis page (Dec 14): Cloudflare rose 7% in the morning, Datadog 10% and Snowflake 8%, with no news of their own, as software recovered part of last week's fall.",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/cloudflare-soars-7-datadog-up-10-as-software-rebounds-from-a-sell-off-divorced-from-economics"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T15:54:49Z",
+    "quote": "total debt, including leases, reached almost $169 billion",
+    "says": "A press page (Dec 14): Oracle reports its fiscal second quarter with its shares down roughly 50% this year; cloud infrastructure revenue is expected to rise more than 122% to $9.08 billion; last quarter's capital spending was $28.5 billion and total debt with leases almost $169 billion; about half of its $644 billion backlog is related to OpenAI; options price a move of 14% to 15%.",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-faces-crucial-earnings-test-155449636.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-14T16:26:21Z",
+    "quote": "lowered its price target on NVIDIA (NASDAQ:NVDA) to $180 from $280",
+    "says": "A press page (Dec 14): a second large broker lowered its price target on Nvidia, to $180 from $280, naming the financing conditions of the AI cloud builders among its concerns.",
+    "ticker": "NVDA",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T16:10:04Z",
+    "quote": "Up to 303 million shares can be sold from Tuesday, about 2% of the company",
+    "says": "An analysis page (Dec 14): Anthropic rose 5% as the banks that ran its November offering began coverage with buy ratings; up to 303 million shares, about 2% of the company, can be sold from Tuesday.",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/anthropic-rises-5-as-banks-initiate-with-buys-citi-calls-it-the-most-attractive-investment"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14",
+    "quote": "On December 9, 2026, the Company detected unauthorized activity on certain of its information technology systems",
+    "says": "Athene Holding's 8-K (Dec 14, item 8.01; Athene is Apollo's insurance business): on December 9 it detected unauthorized activity on certain of its systems; it believes the access is contained; it anticipates that personal information relating to a substantial number of individuals was reached; no material impact on its operations so far; full scope not yet known.",
+    "ticker": "APO",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14",
+    "quote": "The ending date of the Blackout Period is not yet known",
+    "says": "Ovintiv's 8-K (Dec 14, item 5.04), a client of Principal's retirement-plan service: Principal took its systems offline on or around December 3 in response to a cybersecurity incident; the plan's blackout began that day and its end is not yet known.",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526495214/d183144d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:06:10Z",
+    "quote": "have reported retirement-plan blackouts tied to the outage",
+    "says": "A press page (Dec 14): Principal's outage enters its twelfth day; the company says it has begun restoring certain systems and does not expect a material effect on its results; at least six listed companies have reported retirement-plan blackouts tied to it; automated payments in its pension and annuity businesses are restored.",
+    "ticker": "PFG",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/principal-shares-rebound-cyber-outage-140610951.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T16:41:50Z",
+    "quote": "said Monday that it detected unauthorized activity in its technology systems last Wednesday",
+    "says": "A press page (Dec 14): Apollo's insurance unit Athene said on Monday it detected unauthorized activity last Wednesday; Huntington said on Sunday evening it was investigating a case of social engineering, after a local station reported that a group claimed in a letter to have taken internal data (a claim, not verified); Principal's customers have been locked out for over a week.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T13:37:42Z",
+    "quote": "is getting fresh attention from traders amid a wave of high-profile cybersecurity incidents",
+    "says": "A press page (Dec 14): Kodak rose 13% before the open as its announcement of last Tuesday, a return to making microfilm, drew fresh attention amid the week's security incidents.",
+    "ticker": "KODK",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kodak-stock-jumps-13-cyberattack-133742624.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T11:02:00Z",
+    "quote": "informed the Company on December 9, 2026, of his plan to resign from the Company on February 28, 2027",
+    "says": "Aflac's 8-K (Dec 14, item 5.02): its chief financial officer informed the company on December 9 of his plan to resign on February 28, 2027; on December 12 the board appointed a successor from inside the company, effective March 1, 2027.",
+    "ticker": "AFL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026078712/afl-20261209.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T12:00:00Z",
+    "quote": "will be appointed as Executive Vice President and Chief Financial Officer, effective March 1, 2027",
+    "says": "Lincoln Financial's release (Dec 14, a copy on a press page): Aflac's chief financial officer will become Lincoln's chief financial officer, effective March 1, 2027.",
+    "ticker": "LNC",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lincoln-financial-announces-max-brod-120000291.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T15:31:58Z",
+    "quote": "the stroke market is roughly one-tenth the size of the atrial fibrillation market",
+    "says": "A press page (Dec 14): Bristol Myers fell 8% at the open after its blood thinner milvexian did not beat placebo in the stroke trial; bleeding was similar to placebo; the atrial fibrillation trial continues, and one broker's note says the stroke market is roughly one-tenth the size of the atrial fibrillation market.",
+    "ticker": "BMY",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:31:25Z",
+    "quote": "reads out in the first quarter of 2027",
+    "says": "An analysis page (Dec 14): the atrial fibrillation trial tests milvexian at 100 mg twice daily against Eliquis and reads out in the first quarter of 2027; the stroke trial used 25 mg; analysts already expect Bristol's revenue to fall to $40.5 billion in 2028 as two large drugs lose protection.",
+    "ticker": "BMY",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/bristol-myers-sinks-8-on-failed-phase-3-milvexian-stroke-trial-with-jj"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:33:03Z",
+    "quote": "Gold is falling even as real yields ease, showing rate expectations are outweighing that support",
+    "says": "A press page (Dec 14): gold slipped about 1% in the morning; it puts it down to a central bank that has just raised rates and a stronger dollar, and notes gold is falling even as real yields ease.",
+    "tier": "opinion",
+    "url": "https://247wallst.com/investing/2026/12/14/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-2/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:35:00Z",
+    "quote": "without any major economic reports hitting the tape today",
+    "says": "A press page (Dec 14): no major economic report today; the G20 leaders' meeting begins; the producer price index for November comes on Tuesday; the 10-year yield is near 4.88% and the 2-year near 4.76%.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/big-week-data-g20-news-143500223.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T16:17:59Z",
+    "quote": "The S&P 500 remains nearly 10% below its October 6 record",
+    "says": "A press page (Dec 14): the S&P 500 remains nearly 10% below its October 6 record; strategists quoted there expect more selling before a low.",
+    "tier": "reported",
+    "url": "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T14:04:00Z",
+    "quote": "workforce of approximately 45%, or 140 employees",
+    "says": "Capricor's 8-K (Dec 14, item 2.05): it approved a restructuring plan that ends a lease in San Diego and reduces its workforce by approximately 45%, or 140 employees, following an FDA Complete Response Letter, to extend its cash.",
+    "ticker": "CAPR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136785/capr-20261209x8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T12:05:00Z",
+    "quote": "announcing a positive recommendation from the independent Data Safety Monitoring Committee",
+    "says": "EyePoint's 8-K (Dec 14, item 8.01): a release announcing a positive recommendation from the independent safety committee after its scheduled review of the late-stage program in diabetic macular edema.",
+    "ticker": "EYPT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-20261214.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "About $10 billion to $11 billion of value on a $123.0 billion company (n:BMY; my arithmetic). A broker's note puts the stroke market at about a tenth of the atrial fibrillation market, so the market lost today is the small one; the fall is mostly doubt about the large trial, which tests a higher dose (100 mg twice daily against 25 mg) and reads out in the first quarter of 2027. It lands on a company whose revenue analysts already expect to fall to $40.5 billion in 2028 from $50.0 billion over the last four quarters as two large drugs lose protection. Johnson & Johnson is +0.5%: the same failure on a company with about twice the sales and no such gap.",
+    "cause": "Bristol Myers -8.3% (m:BMY), outside its 9-in-10 range; -8.9% at my later reading. Reported: its blood thinner milvexian, developed with Johnson & Johnson, did not beat placebo in the stroke trial; a trade page calls it the drug's second negative readout in a large trial (s5, headline; the page refused the reader).",
+    "evidence": [
+     "m:BMY",
+     "x:BMY",
+     "n:BMY",
+     "s5",
+     "s6",
+     "s8",
+     "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html",
+     "https://www.tikr.com/blog/bristol-myers-sinks-8-on-failed-phase-3-milvexian-stroke-trial-with-jj"
+    ],
+    "kind": "reported",
+    "t": "BMY"
+   },
+   {
+    "beneath": "About $0.7 billion added to a $4.0 billion company (n:ORKA; my arithmetic) on a mid-stage trial of 84 people. It was +15.1% before the open and held it through the session. Damora, which has moved with Oruka over the year, is +16.3% with no news of its own (listed under unexplained).",
+    "cause": "Oruka +18.5% (m:ORKA), outside its 9-in-10 range. Verified from its own filing (f:ORKA:1): 89% of patients whose psoriasis had cleared stayed clear at week 52 with no dose since the first two; late-stage trials are planned for the first quarter of 2027.",
+    "evidence": [
+     "m:ORKA",
+     "f:ORKA:1",
+     "n:ORKA",
+     "s1",
+     "s3"
+    ],
+    "kind": "verified",
+    "t": "ORKA"
+   },
+   {
+    "beneath": "$5.42 is 15% under Friday's close and the stock fell about 15.7%: it went to the price of the new shares and little further (my arithmetic). The company says the money funds its $650 million plan for 2027 (reported, s31, s32). Metal miners as a group are -4.3% with gold -1.6% (g:1000), so a part of its fall is the group's. MP Materials, its closest partner, is -5.0% (my reading); an opinion page says it faces the same question of paying for its build-out, which is a read-through and untested.",
+    "cause": "USA Rare Earth -15.7% (m:USAR), outside its 2-in-3 range. Verified from its own filings (f:USAR:1, f:USAR:2): it is selling 55,350,552 new shares at $5.42 each for $300.0 million, against a close of $6.38 on Friday.",
+    "evidence": [
+     "m:USAR",
+     "f:USAR:1",
+     "f:USAR:2",
+     "s30",
+     "s31",
+     "s32",
+     "g:1000",
+     "d:gold"
+    ],
+    "kind": "verified",
+    "t": "USAR"
+   },
+   {
+    "beneath": "Its three sessions: +32.7% on Thursday, +3.4% on Friday, about -11% today (h:VNDA): it keeps most of Thursday's jump, which came from Bausch's $7.00 offer (case 1f3fd3b2), not from the drug. The stock is trading on the offer; the rejection changes what the buyer gets.",
+    "cause": "Vanda -10.7% (m:VNDA), outside its 2-in-3 range. Reported: the FDA's rejection letter, first reported late on Friday, is the story on today's wires (s22, s24), and a broker says the delay to the launch could weigh on the shares (s21, headline; the page is paywalled and was not read). Still no 8-K from the company (case 7f1e7cf9, press only).",
+    "evidence": [
+     "m:VNDA",
+     "h:VNDA",
+     "s21",
+     "s22",
+     "s24"
+    ],
+    "kind": "reported",
+    "t": "VNDA"
+   },
+   {
+    "beneath": "Funds that copy the index must buy it by Wednesday whatever the price; the move is that buying and those who buy ahead of it, and says nothing about the business. After the change the forced buyer is gone.",
+    "cause": "Perimeter +13.7% (m:PRM), outside its 2-in-3 range. Reported: it replaces Organon in the S&P SmallCap 600 before the open on Wednesday, December 16 (s16, s17).",
+    "evidence": [
+     "m:PRM",
+     "s16",
+     "s17"
+    ],
+    "kind": "reported",
+    "t": "PRM"
+   },
+   {
+    "beneath": "A buyer that pays in shares usually falls on the day: the new shares dilute holders before any gain from owning a bank shows. I did not read the terms beyond the filing's opening.",
+    "cause": "Atlanticus -8.4% (m:ATLC), outside its 2-in-3 range. Verified from its own 8-K (f:ATLC:1): it agreed to buy Axiom Bank's parent and to pay in its own shares (s27).",
+    "evidence": [
+     "m:ATLC",
+     "f:ATLC:1",
+     "s27",
+     "s28"
+    ],
+    "kind": "verified",
+    "t": "ATLC"
+   },
+   {
+    "beneath": "A small company on a contract of undisclosed size, against a chip group that is -1.5% today (x:QUIK).",
+    "cause": "QuickLogic +14.3% (m:QUIK), outside its 2-in-3 range. Reported: its own release this morning of a new contract for signal-processing designs on an Intel manufacturing process (s37); no value is given in the part I read.",
+    "evidence": [
+     "m:QUIK",
+     "x:QUIK",
+     "s37"
+    ],
+    "kind": "reported",
+    "t": "QUIK"
+   },
+   {
+    "beneath": "Attention notes it moved against its wave: its partners were flat to down.",
+    "cause": "Incyte +5.9% (m:INCY), outside its 2-in-3 range. Reported: its release of Saturday on new data for a blood-cancer antibody, presented at the weekend's medical meeting (s35).",
+    "evidence": [
+     "m:INCY",
+     "s34",
+     "s35"
+    ],
+    "kind": "reported",
+    "t": "INCY"
+   },
+   {
+    "beneath": "My inference: selling ahead of a report from a company with three late-filing notices in a year (z:RICK gives 5.4% for late or unreliable accounts against 0.4% for the usual stock). The report itself is tonight's evidence.",
+    "cause": "RCI Hospitality -9.8% (m:RICK), outside its 2-in-3 range. Its only news is that it files its annual report and holds its results call after today's close (s9). The fall came before either.",
+    "evidence": [
+     "m:RICK",
+     "z:RICK",
+     "s9"
+    ],
+    "kind": "inferred",
+    "t": "RICK"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The numbers side by side: 7.4% for a loan the lenders judge on the customer; about 9.6% for Applied Digital's secured notes; nearly 18% (an opinion page) for CoreWeave's own unsecured notes three weeks ago. So roughly ten points separate the customer's credit from the builder's own. The lenders are buying the customer's promise to pay, and the builder is the one who must deliver the building on time. The loan is $4.3 billion against CoreWeave's market value of $22.78 billion, 19% (the case's card), and the press reports its quarterly interest bill at $846 million against a net loss of $709 million. This morning's note named what would kill the narrow reading: a builder with no strong tenant closing a bond. That has not happened; today's loan is one more with a strong tenant behind it. My inference, not a report: this is why CoreWeave's rise faded and the others fell. Two things I got wrong or cannot show: this morning's read-through that TeraWulf was better placed because Google stands behind its lease did not show today (-8.9%); and I did not find why Meta is down 3.8%. A headline says Nscale is in talks with Nvidia about a financial guarantee; I could not read that page (it marks itself as paywalled), so it is a headline only.",
+    "cause": "Reported from CoreWeave's own release, read on a press page (case fd9f2be9: press only until its own filing appears; none since December 9). It closed a $4.3 billion loan rated investment grade, priced at the overnight dollar rate plus 3 points (an implied yield of 7.4%, reported), maturing December 2032, where the lenders are repaid from one long-term contract with an investment-grade customer and have no claim on CoreWeave itself. An analysis page says the contract was its Meta deal when the loan was marketed, and that CoreWeave's own unsecured notes yielded nearly 18% in late November. ChronoScale filed that its Odessa site has begun earning revenue from its first 4,000 GPUs, with no amount. A second large broker cut its Nvidia target and named the builders' financing. My readings at 17:37Z against Friday's close: CoreWeave -0.3% (it was up 4% in the morning, reported), Applied Digital -3.4%, IREN -6.6%, TeraWulf -8.9%, ChronoScale -9.7%, Nvidia -1.7%, Meta -3.8%, Oracle +3.0% before tonight's report; software rose with no news of its own (Datadog +7.4%, Snowflake +5.3%, Cloudflare +2.9%). All are inside their 2-in-3 ranges.",
+    "evidence": [
+     "https://finance.yahoo.com/technology/ai/articles/coreweave-closes-4-3-billion-133000966.html",
+     "https://www.tikr.com/blog/coreweave-rises-4-on-investment-grade-4-3-billion-loan-a-clear-sign-of-the-confidence-lenders-have",
+     "https://finance.yahoo.com/technology/ai/articles/coreweave-makes-major-move-ease-164812552.html",
+     "https://www.sec.gov/Archives/edgar/data/1549084/000149315226056608/ex99-1.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html",
+     "https://www.tikr.com/blog/cloudflare-soars-7-datadog-up-10-as-software-rebounds-from-a-sell-off-divorced-from-economics",
+     "https://finance.yahoo.com/markets/stocks/articles/oracle-faces-crucial-earnings-test-155449636.html",
+     "t2"
+    ],
+    "kind": "reported",
+    "mechanism": "Two financings were made public today and both are loans against a strong customer's lease, not against the builder: Applied Digital's notes at about 9.6% for a building leased to a Meta subsidiary (case 7e0eb63d), and CoreWeave's loan at about 7.4% on a contract reported to be Meta's. The better the customer and the rating, the cheaper the money. That helps the builder that has such a contract and says nothing for the capacity that has none, which is where the stocks fell: the day's good news did not spread to the others.",
+    "members": [
+     "CRWV",
+     "APLD",
+     "CHRN",
+     "IREN",
+     "WULF",
+     "NVDA",
+     "META",
+     "ORCL",
+     "DDOG",
+     "SNOW",
+     "NET"
+    ],
+    "name": "AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/stocks/articles/oracle-faces-crucial-earnings-test-155449636.html"
+      ],
+      "t": "ORCL",
+      "why": "Reports after today's close with debt and leases near $169 billion and about half its backlog tied to one customer (reported): what it says about the cost and pace of financing is the next evidence for or against the narrow reading. Untested."
+     },
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/coreweave-rises-4-on-investment-grade-4-3-billion-loan-a-clear-sign-of-the-confidence-lenders-have",
+       "t2"
+      ],
+      "t": "META",
+      "why": "Both financings made public today rest on leases reported to be Meta's: its credit is what the lenders are buying. Whether that matters for Meta's own stock is untested, and I did not find the cause of today's fall."
+     }
+    ],
+    "watch": "Confirm the narrow reading: Oracle speaks of dearer or slower financing; the next loans that close all have a rated customer behind them; CoreWeave's own filing matches its release. Kill: a builder with no strong tenant closes a bond at an ordinary rate; CoreWeave sells unsecured notes near their 9.625% coupon; the builders rise together after Oracle."
+   },
+   {
+    "beneath": "The price put on one officer's move is large: about 5% off the company he leaves and about 6% onto the one he joins (the attention pass gives Aflac's own move as 4.5 of its usual days). That is my reading of the size, not a reported cause; Aflac's release also names its successor and nothing else. Three life insurers have now announced a change of finance chief since Friday (Brighthouse, Aflac, Lincoln). Two are the two ends of one hire. Nothing I read ties Brighthouse's to it: its filing says only that he leaves for another employer.",
+    "cause": "Verified from Aflac's own 8-K of this morning (f:AFL:1): its chief financial officer told the company on Wednesday, December 9, that he will resign on February 28, 2027, and the board named a successor from inside on December 12. Reported from Lincoln Financial's release: he becomes Lincoln's chief financial officer on March 1, 2027. Aflac is -5.0% (m:AFL), outside its 2-in-3 range; Lincoln is +6.4% (my reading), just inside its own. Brighthouse, whose finance chief gave notice on Friday and which said it has restarted a sale (case ad3ed1d6), holds +8.9%. MetLife is -1.1% and Prudential -0.3%.",
+    "evidence": [
+     "f:AFL:1",
+     "m:AFL",
+     "s29",
+     "https://www.sec.gov/Archives/edgar/data/4977/000162828026078712/afl-20261209.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/lincoln-financial-announces-max-brod-120000291.html",
+     "t1"
+    ],
+    "kind": "verified",
+    "mechanism": "This morning's note put Lincoln's early rise down to the Brighthouse sale story and called it a lift across the insurers. That was wrong on both counts. Lincoln's release came out at 12:00Z, before my reading, and I had not read it; and by midday the insurers with no news of their own are down with the market. What is left is two companies moving on their own announcements, in opposite directions, and Brighthouse on its own.",
+    "members": [
+     "AFL",
+     "LNC",
+     "BHF",
+     "MET",
+     "PRU"
+    ],
+    "name": "Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days",
+    "watch": "Brighthouse: a named bidder or a price. Aflac and Lincoln: whether either says anything about its capital or reserves with the change (nothing so far). Kill for any wider reading: none is offered; these are single-company moves."
+   },
+   {
+    "beneath": "What the filings do not say is the part that matters: how many people's records, how long until service returns, and what it costs. Principal's 'not material' sits beside an outage a client's filing says has no end date after twelve days, and at least six employers have had to tell their staff they cannot move their retirement money. Athene's own wording is that a substantial number of individuals are affected. Whether the four incidents share an attacker or a method: nothing I read says so, and I do not infer it. The market is pricing these as a nuisance; the filings leave room for more.",
+    "cause": "Verified from Athene's own 8-K of this morning (case ee4b08f4; the card prints 'on record' because the filer's number is not Apollo's, but Athene is Apollo's own insurance business, so read it as first-hand): on Wednesday, December 9, it detected unauthorized activity on its systems; it believes the access is contained and 'anticipates' that personal information of 'a substantial number of individuals' was reached; no material effect on operations so far. Verified from a client's 8-K today (Ovintiv, case 2f369590, on record): Principal took its systems offline on or around Thursday, December 3, and the end of the blackout 'is not yet known'. Reported: at least six listed companies have disclosed plan blackouts; Principal says it has begun restoring some systems. Reported: before Huntington's statement a local station said a group claimed to have taken its data; that is the group's claim, unverified, and Huntington has filed no 8-K. My readings: Apollo -2.4%, Principal +1.7%, Huntington +1.7%, RadNet -3.7%, Kodak +8.7% (outside its 2-in-3 range).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm",
+     "https://www.sec.gov/Archives/edgar/data/1792580/000119312526495214/d183144d8k.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/principal-shares-rebound-cyber-outage-140610951.html",
+     "https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html",
+     "https://finance.yahoo.com/markets/stocks/articles/kodak-stock-jumps-13-cyberattack-133742624.html",
+     "t3"
+    ],
+    "kind": "verified",
+    "mechanism": "Four financial or health companies in twelve days: Principal (systems off since December 3), Athene (found December 9, filed today), RadNet (8-K on December 11), Huntington (statement on December 13). Principal, Athene and Huntington each say the intrusion is contained or has not disrupted the business, and Principal and Athene say they see no material effect so far. The stocks agree: none is outside its usual range today, and Principal and Huntington are up. The one clear price move is Kodak's, which the press now ties to these incidents by name (this morning that tie was my inference; it is now reported).",
+    "members": [
+     "APO",
+     "PFG",
+     "HBAN",
+     "RDNT",
+     "KODK"
+    ],
+    "name": "Security incidents: a fourth financial company files, and Principal's outage has no end date on record",
+    "watch": "Confirm 'contained': Principal names a restoration date; Athene gives a count; Huntington stays without an 8-K. Kill: a filing that calls an incident material, a regulator's order, or a fifth company."
+   },
+   {
+    "beneath": "The size: the yield's move should have added about half a point to each (the x: lines give +0.4% to +0.9%); they lost 5% to 11%, so almost all of it is something else. The index funds hide it: small companies as a whole are down under 1%. Part of it is giving back: Gencor rose 5.4% on Friday and the airlines jumped on Friday's oil fall. And it comes five days after the central bank raised rates and two days before retail sales. All of that is my inference from prices. It could as easily be selling ahead of Tuesday's producer prices that reverses on the number.",
+    "cause": "Inferred; nothing I read reports a cause. The case file shows it stock by stock: MillerKnoll -10.6% (m:MLKN), Quanex -8.4% (m:NX), Trinity Industries -6.5% (m:TRN), Wolverine World Wide -6.3% (m:WWW), Gencor -6.2% (m:GENC), CompX -8.0% (m:CIX), Lear -4.9% (m:LEA), each outside its 2-in-3 range, with no filing and no story that explains it. Around them, my readings: Dream Finders Homes -7.6%, Builders FirstSource -4.1%, Eagle Materials -3.5%, Adient -7.8%, General Motors -2.7%, RH -8.8%, and the airlines giving back part of Friday's rise (United -3.2%, Delta -3.8%, JetBlue -4.9%) while oil is only +1.0%. There was no economic report today (reported).",
+    "evidence": [
+     "d:10-year yield",
+     "d:gold",
+     "d:dollar",
+     "x:MLKN",
+     "x:NX",
+     "x:TRN",
+     "x:LEA",
+     "x:WWW",
+     "m:GENC",
+     "m:CIX",
+     "h:GENC",
+     "https://finance.yahoo.com/economy/policy/articles/big-week-data-g20-news-143500223.html",
+     "https://247wallst.com/investing/2026/12/14/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-2/",
+     "t4"
+    ],
+    "kind": "inferred",
+    "mechanism": "These are companies whose customers buy on credit or whose orders follow building and factories. The case file measures how each has moved with the 10-year yield over the year: when the yield falls they usually rise (MillerKnoll, Quanex, Trinity, Lear, Wolverine all show it, x: lines). Today the yield fell 0.04 point and they fell hard instead. When lower yields stop helping the stocks they usually help, the market is reading the lower yields as weaker business ahead, not cheaper money. Gold down, the dollar up and bonds up fit the same reading.",
+    "members": [
+     "MLKN",
+     "NX",
+     "TRN",
+     "WWW",
+     "GENC",
+     "CIX",
+     "LEA",
+     "DFH",
+     "BLDR",
+     "EXP",
+     "ADNT",
+     "GM",
+     "RH",
+     "UAL",
+     "DAL",
+     "JBLU"
+    ],
+    "name": "Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates",
+    "watch": "Confirm: weak retail sales on Wednesday, December 16, and these stocks keep falling on days the yield falls. Kill: they recover on Tuesday with no news (then it was noise before a data release), or a named cause appears (a company's warning, a broker's note on the group)."
+   }
+  ],
+  "threads": [
+   "Tonight: Oracle after the close (its card was recorded on Friday); RCI Hospitality's annual report. What Oracle says about the cost and pace of financing.",
+   "Tuesday Dec 15: producer prices; Anthropic's lockup ends (about 303 million shares). Wednesday Dec 16: retail sales; Perimeter joins the S&P SmallCap 600; the Nu Skin and Modexus calls are judged at the close. Thursday Dec 17: Micron; Japan's central bank Dec 17-18. Monday Dec 21: the Nasdaq-100 changes.",
+   "AI money: CoreWeave's own filing on the $4.3 billion loan (case fd9f2be9, press only); the Nscale and Nvidia guarantee (headline only); Applied Digital's escrow and ChronoScale's preferred (cases 7e0eb63d, c486a251); why Meta fell.",
+   "The cyclical fall (theme 4): noise before Tuesday's number, or a growth worry that continues; the cause for United States Lime, Chipotle, Take-Two.",
+   "Security: Athene's count of people affected (case ee4b08f4); Principal's restoration date (case 2f369590); Huntington (no 8-K); RadNet.",
+   "Insurers: Brighthouse's bidder or price (case ad3ed1d6); Aflac and Lincoln after the finance chief's move.",
+   "Drug stocks: Damora's rise with Oruka; why Kura and Syndax fell after the meeting; Vanda's 8-K and Bausch's next step (cases 7f1e7cf9, 1f3fd3b2); Bristol Myers' larger trial in the first quarter of 2027.",
+   "Federal funding: the outcome of the stopgap to March 19 (not found). Against the analysts: readout 3 on Friday Dec 18."
+  ],
+  "unexplained": [
+   {
+    "t": "DMRA",
+    "tried": "Damora Therapeutics +16.3% (m:DMRA), outside its 9-in-10 range: no filing since December 1, no story in its feed. The one lead is that it moved with Oruka over the year (0.37) and Oruka reported its trial today; I do not know that their drugs are related and found no page that says so."
+   },
+   {
+    "t": "USLM",
+    "tried": "United States Lime & Minerals -9.3% (m:USLM), outside its 9-in-10 range: no story; its latest 8-K (December 10) is the appointment of an operating chief. Its partners in building materials fell 1% to 4% (theme 4), which covers a small part; -9.1% is left over (x:USLM)."
+   },
+   {
+    "t": "CMG",
+    "tried": "Chipotle -7.7% (m:CMG), outside its 2-in-3 range: today's news is a kitchen software tool and a new vice-president post (s10-s12), which does not explain about $4 billion of value (n:CMG; my arithmetic). It rose 6.9% on Wednesday (h:CMG). No filing."
+   },
+   {
+    "t": "TTWO",
+    "tried": "Take-Two -6.8% (m:TTWO), outside its 2-in-3 range: two valuation articles (s19, s20), no filing, software as a group flat (x:TTWO)."
+   },
+   {
+    "t": "KURA",
+    "tried": "Kura Oncology -12.7% (m:KURA) and Syndax -9.5% (m:SNDX), a pair that moves together (c1): both presented data on the same kind of leukemia drug at the weekend's medical meeting (s14, s15, s38). The releases read as positive and I found no page that says why both fell. Kura's cash on hand covers under one quarter of its losses, investments not counted (n:KURA)."
+   },
+   {
+    "t": "SNDX",
+    "tried": "See Kura: the same meeting, the same kind of drug, the same fall (c1, s38)."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-14T17:47:18Z",
+ "sourced": {
+  "AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway": "the company's own filing or release",
+  "ATLC": "the company's own filing or release",
+  "BMY": "press only",
+  "Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates": "press only",
+  "INCY": "press only",
+  "Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days": "the company's own filing or release",
+  "ORKA": "the company's own filing or release",
+  "PRM": "press only",
+  "QUIK": "press only",
+  "RICK": "press only",
+  "Security incidents: a fourth financial company files, and Principal's outage has no end date on record": "an independent record",
+  "USAR": "the company's own filing or release",
+  "VNDA": "press only"
+ }
+}

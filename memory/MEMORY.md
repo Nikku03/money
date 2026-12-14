@@ -604,7 +604,43 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-11/2026-12-14T1332Z.json`, Monday before the open)
+## The market thread (last desk note: `research/desk/2026-12-11/2026-12-14T1734Z.json`, Monday midday)
+
+- Mon 2026-12-14, midday (watch read 17:34Z against the Dec 11 scan): the market slipped through the session.
+  SPY -0.3% at the watch, about -0.7% by 17:37Z (QQQ, IWM the same); VIX +1.8%; 10-year yield -0.04 pt, gold
+  -1.6%, dollar +0.4%, oil +1.0%. 4 of 2,448 outside their 9-in-10 range (DMRA +16.3%, USLM -9.3%, ORKA +18.5%,
+  BMY -8.3%), 42 outside 2-in-3 (news found for 21, none for 20). No market-wide flag. Metal Mining -4.3% (9).
+  Four themes: (1) **AI money**: CoreWeave closed a $4.3bn loan rated investment grade (A-/Baa1/A low), SOFR +
+  3 points (implied 7.4%, reported), due Dec 2032, repaid from one customer's contract with no claim on
+  CoreWeave itself (case fd9f2be9, press only: its own release on a press page, no 8-K yet; an opinion page
+  says the contract was Meta's and that CoreWeave's unsecured notes yielded nearly 18% in late November). So
+  two financings public in one day, both on a strong customer's lease: the morning's narrow reading holds and
+  its kill condition (a builder with no strong tenant closing a bond) is not met. CRWV +4% early, -0.3% at
+  midday; APLD -3.4%, IREN -6.6%, WULF -8.9% (my morning read-through that Google's backstop placed it better
+  did not show), CHRN -9.7% (its 8-K: first revenue from 4,000 GPUs at Odessa, no amount), NVDA -1.7% (a
+  second broker cut its target, to $180 from $280), META -3.8% (cause not found), ORCL +3.0% before its report;
+  software up with no news (DDOG +7.4%, SNOW +5.3%). (2) **Insurers, corrected**: the morning's "the insurers
+  lift" was wrong. LNC's rise (+6.4%) has its own news: it hired Aflac's finance chief, effective March 1, 2027
+  (Aflac's 8-K: he told Aflac on Dec 9, resigns Feb 28; AFL -5.0%). BHF holds +8.9%; MET -1.1%, PRU -0.3%.
+  (3) **Security**: Athene, Apollo's insurance business, filed an 8-K: unauthorized activity found Dec 9,
+  personal information of "a substantial number of individuals" reached, no material impact so far (case
+  ee4b08f4; the card prints ON RECORD because the filer's number is not Apollo's, read it as first-hand);
+  APO -2.4%. A client's 8-K (Ovintiv, item 5.04) puts on record that Principal's systems have been offline
+  since about Dec 3 and the end "is not yet known" (case 2f369590); at least six listed companies report plan
+  blackouts (reported). PFG +1.7%, HBAN +1.7% (press: a group claims to have taken its data; unverified),
+  RDNT -3.7%, KODK +8.7% (the press now ties it to the incidents). (4) **Cyclicals, inferred**: building,
+  furniture, car-parts and transport companies fell 5-11% with no news (MLKN, NX, TRN, WWW, GENC, CIX, LEA;
+  DFH -7.6%, ADNT -7.8%, RH -8.8%; airlines gave back 3-5%) while the yield fell: stocks that usually rise
+  when yields fall fell instead, which I read as a growth worry (my inference; no report; could be noise
+  before Tuesday's producer prices). Singles: BMY (the stroke market is about a tenth of the AF market; the
+  fall is doubt about the larger trial, Q1 2027), ORKA (held its gain), USAR -15.7% (selling 55,350,552 shares
+  at $5.42 for $300.0m, 15% under Friday's close: it fell to the sale price), VNDA -10.7%, PRM +13.7% (joins
+  the S&P SmallCap 600 on Wed Dec 16), ATLC -8.4% (all-stock purchase of a bank), QUIK, INCY, RICK (annual
+  report tonight). Unexplained: DMRA (moved with Oruka; nothing published), USLM, CMG -7.7%, TTWO -6.8%, KURA
+  and SNDX after the blood-cancer meeting. The morning's three early prints were stray or faded (ACM +1.5%,
+  OGE +0.6%, CCSI -2.1%). Capricor filed a restructuring (about 45% of its workforce) and EyePoint a positive
+  safety-committee recommendation. No calls. Desk 5 of 5 judged, 2 open; says nothing under 30. Explorer
+  Version 54 (216 strings scrubbed).
 
 - Mon 2026-12-14, before the open (watch read 13:32Z against the Dec 11 scan): quiet. SPY +0.2%, QQQ +0.0%, IWM
   +0.5%, VIX +1.5%; oil +0.6%. 0 stocks outside their 9-in-10 range, 7 outside 2-in-3 (BMY -7.7%, ORKA +15.1%,

@@ -1,0 +1,834 @@
+{
+ "check": "2026-12-14T1734Z",
+ "asof": "2026-12-11",
+ "built_at": "2026-12-14T17:40:44Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 145,
+ "focus": [
+  {
+   "t": "USAR",
+   "company": "USA Rare Earth, Inc.",
+   "move": -0.15673979397477777,
+   "z": -2.6334691571742455,
+   "wave": 0.3091185986995697,
+   "mover": true,
+   "score": 0.6020984902492709,
+   "parts": {
+    "surprise": 0.149,
+    "unexplained": 0.937,
+    "news": 1.0,
+    "reach": 0.807,
+    "against": 0.981,
+    "memory": 0.0,
+    "fragile": 0.487
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-14T14:07Z",
+    "filed a material deal",
+    "4 stories name it",
+    "19 stocks moved closely with it over the year",
+    "moved against its wave (-2.6 usual days against a wave of +0.3)",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ],
+   "attention": 0.0845690716103982,
+   "bars": 29,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-14T14:07:38Z",
+     "title": "Filed Pursuant to Rule 424(b)(5)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129142/ea0314791-424b5_usarare.htm",
+     "key": [
+      "424B5 1 ea0314791-424b5_usarare.htm PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration No. 333-298776 Prospectus Supplement (To Prospectus dated September 4, 2026) 55,350,552 Shares of Common Stock We are offering 55,350,552 shares of our common stock, par value $0.0001 per share, in a registered direct offering to certain investors at an offering price of $5.42 per share.",
+      "Our common stock is listed on the Nasdaq Stock Market LLC (\u201cNasdaq\u201d) under the symbol \u201cUSAR.\u201d On December 11, 2026, the closing price of our common stock as reported on Nasdaq was $6.38 per share.",
+      "Per Share Total Price to the Public $ 5.4200 $ 300,000,000 Placement Agent Fees(1) $ 0.2168 $ 12,000,000 Proceeds, before expenses, to us $ 5.2032 $ 288,000,000 (1) See \u201cPlan of Distribution\u201d for additional information regarding placement agent compensation.",
+      "We have agreed to pay the placement agents a fee based on the aggregate gross proceeds raised in this offering as set forth in the table above.",
+      "We expect delivery of the shares of common stock to be made on or about December 15, 2026, subject to the satisfaction of customary closing conditions, in book-entry form through the facilities of The Depository Trust Company."
+     ],
+     "text": "424B5 1 ea0314791-424b5_usarare.htm PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration No. 333-298776 Prospectus Supplement (To Prospectus dated September 4, 2026) 55,350,552 Shares of Common Stock We are offering 55,350,552 shares of our common stock, par value $0.0001 per share, in a registered direct offering to certain investors at an offering price of $5.42 per share. Our common stock is listed on the Nasdaq Stock Market LLC (\u201cNasdaq\u201d) under the symbol \u201cUSAR.\u201d On December 11, 2026, the closing price of our common stock as reported on Nasdaq was $6.38 per share. Per Share Total Price to the Public $ 5.4200 $ 300,000,000 Placement Agent Fees(1) $ 0.2168 $ 12,000,000 Proceeds, before expenses, to us $ 5.2032 $ 288,000,000 (1) See \u201cPlan of Distribution\u201d for additional information regarding placement agent compensation. We have engaged Cantor Fitzgerald & Co. to act as lead placement agent, and Moelis & Company LLC, Canaccord Genuity LLC, Roth Capital Partners, LLC and TCBI Securities, Inc., doing business as Texas Capital Securities, to act as co-placement agents (collectively, the \u201cplacement agents\u201d) in connection with this offering. The placement agents are not purchasing or selling any of our securities offered by this prospectus supplement and the accompanying prospectus, nor are they required to arrange the purchase or sale of any specific number or dollar amount of securities, but have agreed to use their reasonable best efforts to solicit offers to purchase the securities in this offering. We have agreed to pay the placement agents a fee based on the aggregate gross proceeds raised in this offering as set forth in the table above. See \u201cPlan of Distribution.\u201d Investing in shares of our common stock involves a high degree of risk. Before buying any shares of our common stock, you should carefully consider the risks that we have described in \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement and under similar headings in the documents incorporated by reference into this prospectus supplement and the accompanying prospectus. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or passed upon the adequacy or accuracy of this prospectus supplement or the accompanying prospectus. Any representation to the contrary is a criminal offense. We expect delivery of the shares of common stock to be made on or about December 15, 2026, subject to the satisfaction of customary closing conditions, in book-entry form through the facilities of The Depository Trust Company. Lead Placement Agent Cantor Co-Placement Agents Moelis & Company Canaccord Genuity Roth Capital Partners Texas Capital Securities December 14, 2026 TABLE OF CONTENTS Prospectus Supplement Page ABOUT THIS PROSPECTUS SUPPLEMENT S-ii WHERE YOU CAN FIND MORE INFORMATION S-iii INCORPORATION OF CERTAIN INFORMATION BY REFERENCE S-iv SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS S-v SUMMARY S-1 RISK FACTORS S-4 USE OF PROCEEDS S-6 UNITED STATES FEDERAL INCOME TAX CONSIDERATIONS FOR NON-U.S. HOLDERS S-7 PLAN OF DISTRIBUTION S-11 LEGAL MATTERS S-14 EXPERTS S-14 Prospectus Dated September 4, 2026 Page ABOUT THIS PROSPECTUS ii WHERE YOU CAN FIND MORE INFORMATION iii INCORPORATION OF CERTAIN INFORMATION BY REFERENCE iv MARKET AND INDUSTRY DATA v SPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS vi PROSPECTUS SUMMARY 1 RISK FACTORS 3 USE OF PROCEEDS 4 DESCRIPTION OF COMMON STOCK AND PREFERRED STOCK 5 DESCRIPTION OF DEBT SECURITIES 6 DESCRIPTION OF THE WARRANTS 13 DESCRIPTION OF THE RIGHTS 14 DESCRIPTION OF THE UNITS 15 GLOBAL SECURITIES 16 PLAN OF DISTRIBUTION 18 LEGAL MATTERS 20 EXPERTS 20 S-i ABOUT THIS PROSPECTUS SUPPLEMENT This prospectus supplement relates to the offer and sale by us of shares of our common stock pursuant to a registration statement on Form S-3 (Registration No. 333-298776) that we filed with the SEC as a \u201cshelf\u201d registration statement covering, among other securities, up to $1,250,000,000 of common stock, preferred stock, debt securities, warrants, rights and units (the \u201cShelf Registration Statement\u201d). This document is in two parts. The first part is this prospectus supplement, which describes the specific terms of this offering. The second part is the accompanying prospectus, which was originally filed as part of the Shelf Registration Statement. The accompanying prospectus gives more general information, some of which may not apply to this offering. This prospectus supplement may add to, update or change the information in the accompanying prospectus. If information in this prospectus supplement is inconsistent with information in the accompanying prospectus or in any document incorporated by reference that was filed with the SEC before the date of this prospectus supplement, this prospectus supplement will apply and will supersede that information in the accompanying prospectus. It is important for you to read and consider all information contained in this prospectus supplement and the accompanying prospectus in making your investment decision. You should also read and consider the information in the documents incorporated by reference in this prospectus supplement, which are described under \u201cWhere You Can Find More Information\u201d in this prospectus supplement. We and the placement agents have not authorized anyone to provide you with any information other than that contained in this prospectus supplement and the accompanying prospectus. We and the placement agents do not take any responsibility for, and can provide no assurances as to, the reliability of any information that others may provide you. The information in this prospectus supplement and the accompanying prospectus and the documents incorporated by reference herein and therein is accurate only as of their respective dates or such earlier date of any such information as may be stated therein. Our business, financial condition, results of operations,"
+    },
+    {
+     "what": "8-K 1.01, 7.01, 8.01",
+     "at": "2026-12-14T14:29:36Z",
+     "title": "FOR IMMEDIATE RELEASE",
+     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-1.htm",
+     "key": [
+      "The closing of the registered direct offering is expected to occur on or about December 15, 2026, subject to the satisfaction of customary closing conditions.",
+      "The aggregate gross proceeds from the registered direct offering are expected to be approximately $300.0 million, before deducting offering expenses payable by the Company.",
+      "About USAR USA Rare Earth, Inc. (Nasdaq: USAR) is an advanced materials company developing a global, fully integrated rare earth and permanent magnet supply chain outside Asia.",
+      "For more information, visit www.usare.com.",
+      "These statements include those relating to the expected use of proceeds from the registered direct offering and the expected closing date of the registered direct offering.",
+      "Words such as \u201caccelerate,\u201d \u201cadvance,\u201d \u201caim,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201ccan,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cgrowth,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cmight,\u201d \u201cplan,\u201d \u201cpotential,\u201d \u201cproject,\u201d \u201cpropose,\u201d \u201cshould,\u201d \u201ctarget,\u201d \u201cvision,\u201d \u201cwill,\u201d \u201cwould\u201d and similar expressions may identify forward-looking statements, but the absence of these words does not mean that a statement is not forward-looking."
+     ],
+     "text": "EX-99.1 4 ea031537401ex99-1.htm PRESS RELEASE OF USA RARE EARTH, INC., DATED DECEMBER 14, 2026 Exhibit 99.1 FOR IMMEDIATE RELEASE USA Rare Earth Announces Equity Offering of $300.0 Million STILLWATER, Okla., Dec. 14, 2026 \u2013 USA Rare Earth, Inc. (Nasdaq: USAR) (\u201cUSAR\u201d or the \u201cCompany\u201d) today announced that it has entered into definitive agreements providing for the purchase and sale of an aggregate of approximately 55.4 million shares of common stock at a price of $5.42 per share in a registered direct offering. All of the shares of common stock to be sold will be sold by the Company. The closing of the registered direct offering is expected to occur on or about December 15, 2026, subject to the satisfaction of customary closing conditions. The aggregate gross proceeds from the registered direct offering are expected to be approximately $300.0 million, before deducting offering expenses payable by the Company. The Company intends to use the net proceeds from the registered direct offering to fund the acceleration and expansion of its operations, for strategic growth opportunities and for general corporate purposes. Cantor acted as lead placement agent and Moelis & Company, Canaccord Genuity, Roth Capital Partners and TCBI Securities, doing business as Texas Capital Securities, acted as co-placement agents for the registered direct offering. The securities being offered in the registered direct offering described above are being offered and sold pursuant to a \u201cshelf\u201d registration statement on Form S-3 (File No. 333-298776) that was originally filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on September 4, 2026, and that became effective on September 15, 2026. The offering of the securities in the registered direct offering is being made only by means of a base prospectus and prospectus supplement that form a part of the effective registration statement. A final prospectus supplement and the accompanying base prospectus relating to the registered direct offering will be filed with the SEC and will be available on the SEC\u2019s website at www.sec.gov. Electronic copies of the final prospectus supplement and the accompanying base prospectus, when available, may also be obtained from Cantor Fitzgerald & Co., at Attention: Capital Markets, 110 East 59th Street, 6th Floor, New York, New York 10022, or by email at prospectus@cantor.com. This press release shall not constitute an offer to sell or a solicitation of an offer to buy any of the securities described herein, nor shall there be any sale of these securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. About USAR USA Rare Earth, Inc. (Nasdaq: USAR) is an advanced materials company developing a global, fully integrated rare earth and permanent magnet supply chain outside Asia. With strategic assets and operations in the United States, United Kingdom and Brazil, the Company covers the value chain from mining and processing to magnet manufacturing. Its access to both light and heavy rare earths is a key differentiator, supporting the development of critical materials used in aerospace, defense, automotive semiconductor, renewable energy, healthcare and other advanced technology industries. For more information, visit www.usare.com. Forward-Looking Statements This press release contains \u201cforward-looking statements\u201d within the meaning of Section 27A of the Securities Act of 1933, as amended, Section 21E of the Securities Exchange Act of 1934, as amended, and the Private Securities Litigation Reform Act of 1995. These statements include those relating to the expected use of proceeds from the registered direct offering and the expected closing date of the registered direct offering. Such statements can be identified by the fact that they do not relate strictly to historical or current facts. Words such as \u201caccelerate,\u201d \u201cadvance,\u201d \u201caim,\u201d \u201canticipate,\u201d \u201cbelieve,\u201d \u201ccan,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cexpect,\u201d \u201cgrowth,\u201d \u201cintend,\u201d \u201cmay,\u201d \u201cmight,\u201d \u201cplan,\u201d \u201cpotential,\u201d \u201cproject,\u201d \u201cpropose,\u201d \u201cshould,\u201d \u201ctarget,\u201d \u201cvision,\u201d \u201cwill,\u201d \u201cwould\u201d and similar expressions may identify forward-looking statements, but the absence of these words does not mean that a statement is not forward-looking. Forward-looking statements are subject to risks and uncertainties and potentially inaccurate assumptions that could cause actual results to differ materially from USA Rare Earth\u2019s expectations, including without limitation: risks that we may not realize the anticipated benefits of our combination with Serra Verde or our proposed and prior acquisitions, including expected synergies, financial performance, estimated EBITDA and, in the case of Serra Verde, integration of operations, on the anticipated timeline or at all; risks that the proposed transaction with Carester may not be consummated on its anticipated timeline or at all; potential delays in the optimization and commissioning program and the Phase II expansion at the Pela Ema facility; political, economic, regulatory, tax, currency and other risks associated with our foreign operations, including in Brazil and Switzerland; physical climate risks related to our mineral projects and operations; the assumption of the Offtake Agreement and substantial indebtedness under Serra Verde\u2019s Retained Finance Agreement, in each case which contains restrictive covenants and other requirements that could adversely affect our financial flexibility and operations; risks that the Offtake Agreement is terminated or ceases to be in full force and effect or that the counterparty to the Offtake Agreement is insufficiently capitalized, including as a result of a failure to finalize definitive debt financing arrangements within the timeframes contemplated by the Offtake Agreement; the ability of our planned Blacksburg facility to commence commercial operations on the tim"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-slides-162628867.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T16:26:28Z",
+     "key": [
+      "USA Rare Earth Inc. (NASDAQ:USAR) fell 13.5% in premarket after the rare earth magnet developer priced a $300 million registered direct offering at $5.42 a share.",
+      "GuruFocus has detected 4 Warning Signs with USAR.",
+      "Proceeds will help fund an approximately $650 million investment plan for 2027 centered on the company's heavy rare earth assets.",
+      "Pro forma cash will rise to about $1.2 billion, which the company said fully funds next year.",
+      "The stock was already under pressure, down more than 50% year to date."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 26m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 26m S&P 500 7,018.09 -48.08 -0.68% Dow 30 48,631.39 -362.49 -0.74% Nasdaq 23,453.04 -134.92 -0.57% Russell 2000 2,631.00 -15.16 -0.57% 10-Yr Bond 4.8490 -0.0340 -0.70% VIX 24.26 +1.01 +4.33% Gold 3,681.00 -62.70 -1.67% Bitcoin USD 46,746.77 -1,227.64 -2.56% Crude Oil Jan 27 77.89 +0.69 +0.89% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT USA Rare Earth Stock Slides on $300 Million Share Sale Renato Neves, CFA Mon, December 14, 2026 at 8:26 AM PST 1 min read USAR -15.69% This article first appeared on GuruFocus. USA Rare Earth Inc. (NASDAQ:USAR) fell 13.5% in premarket after the rare earth magnet developer priced a $300 million registered direct offering at $5.42 a share. Warning! GuruFocus has detected 4 Warning Signs with USAR. Is USAR fairly valued? Test your thesis with our free DCF calculator. The company is selling about 55.4 million new shares, with Cantor leading a group of placement agents that includes Moelis, Canaccord Genuity and Roth Capital. Proceeds will help fund an approximately $650 million investment plan for 2027 centered on the company's heavy rare earth assets. Pro forma cash will rise to about $1.2 billion, which the company said fully funds next year. The stock was already under pressure, down more than 50% year to date. Bloomberg reported on December 4 that the Pentagon had told defense contractors it would still grant waivers in urgent cases to its ban on Chinese critical minerals, which takes effect January 1. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://www.tikr.com/blog/usa-rare-earth-sinks-14-on-300-million-raise-cfo-says-2027-plan-now-fully-funded?ref=yahoofinance&tlnk=yf-261214-h47jvqq2&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T15:30:41Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up General Investing USA Rare Earth Sinks 14% on $300 Million Raise: CFO Says 2027 Plan \u201cNow Fully Funded\u201d David Hanson \u2022 4 minute read Reviewed by: David Hanson Last updated Dec 14, 2026 @boggy22 from Getty Images Pro via Canva Key Takeaways USA Rare Earth fell 14% after selling about 55.4 million new shares at $5.42 each, raising $300 million.",
+      "Management says about $1.2 billion of pro forma cash fully funds its $650 million 2027 plan without CHIPS Act money.",
+      "USA Rare Earth (USAR) fell 14% today after agreeing to sell about 55.4 million new shares at $5.42 apiece.",
+      "A steep price for a funded 2027 The $5.42 price is roughly 15% below the Dec. 11 close, and the new shares add about 15% to the share count.",
+      "TIKR tracks 9 analysts on USA Rare Earth.",
+      "The stock still isn\u2019t cheap, at 8.5x forward sales at the Dec. 11 close (lower still today), though that\u2019s far below its 62x average over the past year: USA Rare Earth (USAR): forward (NTM) price/sales, last year (TIKR) MP earned $41.1 million of adjusted EBITDA on third-quarter revenue of $147.7 million, up 176% from a year earlier."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing USA Rare Earth Sinks 14% on $300 Million Raise: CFO Says 2027 Plan \u201cNow Fully Funded\u201d David Hanson \u2022 4 minute read Reviewed by: David Hanson Last updated Dec 14, 2026 @boggy22 from Getty Images Pro via Canva Key Takeaways USA Rare Earth fell 14% after selling about 55.4 million new shares at $5.42 each, raising $300 million. Management says about $1.2 billion of pro forma cash fully funds its $650 million 2027 plan without CHIPS Act money. MP Materials faces the same funding question, with positive adjusted EBITDA. The dilution is a fair price for a funded 2027, and Serra Verde\u2019s ramp is what to watch. USA Rare Earth (USAR) fell 14% today after agreeing to sell about 55.4 million new shares at $5.42 apiece. CFO Rob Steele called its $650 million capital plan for 2027 \u201cnow fully funded.\u201d MP Materials (MP) faces the same question about paying for its own buildout. A steep price for a funded 2027 The $5.42 price is roughly 15% below the Dec. 11 close, and the new shares add about 15% to the share count. That\u2019s steep for a company with barely any revenue so far, though analysts expect sales to reach $369 million in 2027 and $1.24 billion in 2028: USA Rare Earth (USAR): revenue, actual and consensus estimates, $ millions, fiscal 2025-2028 (TIKR) Its cash and short-term investments fell from $1.75 billion at the end of March to $1.10 billion at the end of September: USA Rare Earth (USAR): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) With the offering, management puts cash at about $1.2 billion, enough for the $650 million of 2027 capex and its operating needs. It also left out any draws on the CHIPS facility, just as lawmakers target the government\u2019s equity stakes. TIKR tracks 9 analysts on USA Rare Earth. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on USA Rare Earth, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See USA Rare Earth\u2019s Analyst Ratings Heavy rare earths come first The money goes first to Serra Verde, which already ships heavy rare earths under a 15-year offtake agreement with price floors. The stock still isn\u2019t cheap, at 8.5x forward sales at the Dec. 11 close (lower still today), though that\u2019s far below its 62x average over the past year: USA Rare Earth (USAR): forward (NTM) price/sales, last year (TIKR) MP earned $41.1 million of adjusted EBITDA on third-quarter revenue of $147.7 million, up 176% from a year earlier. But its cash and short-term investments fell to $1.34 billion at Sept. 30 from $1.83 billion at the end of 2025. Its next report, likely in February, should show whether that covers its 10X magnet plant without another raise. Ultimately, I think the raise was the right call. USA Rare Earth has 2027 paid for without leaning on CHIPS money, and its cash goes first to the asset already selling product. First up: Serra Verde selling more than 325 tons of rare earth oxide this quarter. If its ramp slips next year, the company could need cash sooner than planned. So what is USA Rare Earth stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what USA Rare Earth could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value USA Rare Earth for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 estimates. Our analysis might not include recent company news or important updates. TIKR has no position in any of the stocks mentioned. Thank you for reading, and happy investing! Table"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-08-25",
+     "kind": "me",
+     "text": "Sample of what it traded: `USAR+34% LPTH+38% ONDS+39%` on 2026-07-29, `PSIX+47% AMIX+123% OKLO+14%` on 2026-07-31, against losing sessions like `OTLK\u221232% LEDS\u221216%`. The corrected block ablation from the previous turn is still running; I'll report it when it lands...."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "..., LNC \u22124.4, AI \u221211.1, VRT \u22129.3, NBIX \u22124.8. Beyond the case file (flags): JBLU \u22128.8, GEV \u22127.7, KSS \u22126.1, LCID \u221210.9, SM +8.7, SHOP +6.0, LEU \u221210.7, SNDK \u221211.8, HOV \u22129.4, ATRC \u22127.5, USAR \u221211.6, BE \u22129.1, CD +17.4, FWDI \u22128.5, AXTI \u22128.6 and others...."
+    }
+   ],
+   "pond": {
+    "wave": 0.3091185986995697,
+    "own": -2.6334691571742455,
+    "how": "against its wave",
+    "from": [
+     [
+      "QUIK",
+      0.15
+     ],
+     [
+      "AFL",
+      0.1
+     ],
+     [
+      "KURA",
+      -0.08
+     ],
+     [
+      "NSSC",
+      -0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "MP",
+      0.75,
+      -0.05507
+     ],
+     [
+      "UUUU",
+      0.62,
+      0.0113
+     ],
+     [
+      "UAMY",
+      0.62,
+      -0.05198
+     ],
+     [
+      "LTBR",
+      0.61,
+      0.00915
+     ],
+     [
+      "LAC",
+      0.6,
+      -0.00893
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AFL",
+   "company": "AFLAC INC",
+   "move": -0.049900858124974024,
+   "z": -4.5483533281757,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4875197801947389,
+   "parts": {
+    "surprise": 0.15,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "1 story names it",
+    "53 stocks moved closely with it over the year"
+   ],
+   "attention": 0.03254898001376396,
+   "bars": 14,
+   "filings": [
+    {
+     "what": "8-K 5.02",
+     "at": "2026-12-14T11:02:48Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026078712/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/4977/000162828026078712 Parent Directory Name Size Last Modified 0001628280-26-078712-index-headers.html 2026-12-14 06:02:48 0001628280-26-078712-index.html 2026-12-14 06:02:48 0001628280-26-078712.txt 2026-12-14 06:02:48 0001628280-26-078712-xbrl.zip 38428 2026-12-14 06:02:48 afl-20261209.htm 29060 2026-12-14 06:02:48 afl-20261209.xsd 2372 2026-12-14 06:02:48 afl-20261209_def.xml 14760 2026-12-14 06:02:48 afl-20261209_g1.jpg 26118 2026-12-14 06:02:48 afl-20261209_htm.xml 3230 2026-12-14 06:02:48 afl-20261209_lab.xml 26113 2026-12-14 06:02:48 afl-20261209_pre.xml 15413 2026-12-14 06:02:48 FilingSummary.xml 1827 2026-12-14 06:02:48 MetaLinks.json 20982 2026-12-14 06:02:48 R1.htm 37845 2026-12-14 06:02:48 report.css 2766 2026-12-14 06:02:48 Show.js 1085 2026-12-14 06:02:48 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/aflac-incorporated-announces-management-changes-110000443.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T11:00:00Z",
+     "key": [
+      "Aflac Incorporated Announces Management Changes PR Newswire Mon, December 14, 2026 at 3:00 AM PST 6 min read AFL -4.78% COLUMBUS, Ga., Dec. 14, 2026 /PRNewswire/ -- Aflac Incorporated (NYSE: AFL) today announced that Senior Executive Vice President, Chief Financial Officer of Aflac Incorporated Max K.",
+      "Senior Vice President of Enterprise Financial Strategy Alan Tachikawa has been appointed Executive Vice President, Chief Financial Officer of Aflac Incorporated, effective March 1, 2027.",
+      "Brod\u00e9n will remain with Aflac Incorporated through the end of February 2027 to ensure a smooth transition. \"Max has been a great financial visionary, and I credit him with optimizing our capital and developing what will become Aflac Incorporated's third segment, Aflac Re,\" said Chairman and Chief Executive Officer of Aflac Incorporated Daniel P.",
+      "Amos. \"His financial acumen and strategic perspective have been invaluable to Aflac Incorporated over the past nine years, especially as we developed and mitigated foreign currency risk for the enterprise.",
+      "I wish Max and his family the best.\" \"Aflac enters this next chapter from a position of financial strength and strong capital ratios that will allow us to create value for policyholders and shareholders,\" President of Aflac Incorporated Virgil R.",
+      "I am grateful for his many contributions and wish him continued success.\" \"Alan is a strong, well-respected leader with deep knowledge of our businesses and products,\" Amos added. \"As chief financial officer of Aflac Global Investments, he strengthened financial controls and became a valued partner across the Company."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,011.78 -54.39 -0.77% Dow 30 48,590.99 -402.89 -0.82% Nasdaq 23,431.46 -156.50 -0.66% Russell 2000 2,630.97 -15.19 -0.57% 10-Yr Bond 4.8490 -0.0340 -0.70% VIX 24.23 +0.98 +4.22% Gold 3,678.90 -64.80 -1.73% Bitcoin USD 46,729.39 -1,245.02 -2.60% Crude Oil Jan 27 77.98 +0.78 +1.01% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Aflac Incorporated Announces Management Changes PR Newswire Mon, December 14, 2026 at 3:00 AM PST 6 min read AFL -4.78% COLUMBUS, Ga., Dec. 14, 2026 /PRNewswire/ -- Aflac Incorporated (NYSE: AFL) today announced that Senior Executive Vice President, Chief Financial Officer of Aflac Incorporated Max K. Brod\u00e9n has decided to leave the company to pursue another opportunity that permits him to be closer to family. Senior Vice President of Enterprise Financial Strategy Alan Tachikawa has been appointed Executive Vice President, Chief Financial Officer of Aflac Incorporated, effective March 1, 2027. Brod\u00e9n will remain with Aflac Incorporated through the end of February 2027 to ensure a smooth transition. \"Max has been a great financial visionary, and I credit him with optimizing our capital and developing what will become Aflac Incorporated's third segment, Aflac Re,\" said Chairman and Chief Executive Officer of Aflac Incorporated Daniel P. Amos. \"His financial acumen and strategic perspective have been invaluable to Aflac Incorporated over the past nine years, especially as we developed and mitigated foreign currency risk for the enterprise. I wish Max and his family the best.\" \"Aflac enters this next chapter from a position of financial strength and strong capital ratios that will allow us to create value for policyholders and shareholders,\" President of Aflac Incorporated Virgil R. Miller stated. \"Max has been a trusted partner to both Dan and me as we developed the team that will carry us forward to execute our strategy. The progress we have made reflects the efforts of both Max and this exceptional team. I am grateful for his many contributions and wish him continued success.\" \"Alan is a strong, well-respected leader with deep knowledge of our businesses and products,\" Amos added. \"As chief financial officer of Aflac Global Investments, he strengthened financial controls and became a valued partner across the Company. Alan's proven leadership and broad experience make him ideally suited to succeed Max and serve as a trusted partner to Virgil, our leadership team and me.\" Tachikawa joined Aflac in 2022 as managing director and chief financial officer of Aflac Global Investments. He brings more than 20 years of financial industry experience. Prior to joining Aflac, he served as head of financial planning and analysis (FP&A) for MetLife's U.S. business. During his 13 years at MetLife, he also held positions in a variety of corporate finance roles as well as heading up FP&A in Hong Kong and in Japan. Additionally, he previously held positions with Capital One Financial Corporation and began his career as a Certified Public Accountant at Cherry, Bekaert and Holland LLP. He earned a Bachelor of Science degree in business administration with an emphasis in accounting from the University of Richmond. ABOUT AFLAC INCORPORATED Aflac Incorporated (NYSE: AFL), a Fortune 500 company, has helped provide financial protection and peace of mind for more than seven decades to millions of policyholders and customers through its subsidiaries in the U.S. and Japan. In the U.S., Aflac is the No. 1 provider of supplemental health insurance products.1 In Japan, Aflac Life Insurance Japan is the leading provider of cancer and medical insurance in terms of policies in force.2 The comp"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "..., BEN +4.8%, UFPT +5.4%. - `ripple map --date 2026-12-10`: 31 stones among 2,371 stocks; ten insurers among them (BHF \u221210.5% own/6.0 usual days, PFG \u22126.8%/5.1, PRI, MET, RGA, PRU, AFL, HMN, CNO, AGO); also MATW, CAPL, MEI, VNDA, FEIM, IEP, CYH, VKTX, COTY, DAKT, HOFT, GLUE, AVGO +8.2% own, ASYS, etc.; water \"choppy\"...."
+    },
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "...LD, CRWV, IREN, CORZ, WULF; read-through WULF, MU); (t2, inferred) \"The lenders: ten insurers fell four to six of their usual days more than the market\u2026\" (BHF, MET, PRU, RGA, PRI, AFL, HMN, CNO, AGO, LNC, APO, BX, KKR, OWL, BLK); (t3, reported) \"Who has to ask for money this week pays for it: GameStop files to more than double its shares, RH wants to borrow against its buildings\u2026\" (GME, RH, MEI, COTY, CAPL, MATW); (t4, verified) \"The..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.5483533281757,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HIG",
+      0.69,
+      -0.00508
+     ],
+     [
+      "TRV",
+      0.69,
+      -0.00848
+     ],
+     [
+      "L",
+      0.67,
+      -0.0038
+     ],
+     [
+      "CB",
+      0.66,
+      -0.00543
+     ],
+     [
+      "MET",
+      0.66,
+      -0.00812
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KURA",
+   "company": "Kura Oncology, Inc.",
+   "move": -0.12741046306515524,
+   "z": -3.1726551006551227,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4689935080788943,
+   "parts": {
+    "surprise": 0.271,
+    "unexplained": 0.971,
+    "news": 0.3,
+    "reach": 0.62,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.027892572401502825,
+   "bars": 26,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kura-oncology-kyowa-kirin-announce-223000535.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-13T22:30:00Z",
+     "key": [
+      "Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Pediatric Acute Leukemia at ASH 2026 Kura Oncology, Inc.",
+      "As of the October 12, 2026 data cut off, no DLTs were reported.",
+      "Among all response-evaluable patients (n=16), the rate of complete remission (CR) / complete remission with incomplete count recovery (CRi) was 38%."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,011.08 -55.09 -0.78% Dow 30 48,594.54 -399.34 -0.82% Nasdaq 23,423.74 -164.22 -0.70% Russell 2000 2,631.45 -14.71 -0.56% 10-Yr Bond 4.8490 -0.0340 -0.70% VIX 24.24 +0.99 +4.26% Gold 3,679.90 -63.80 -1.70% Bitcoin USD 46,701.32 -1,273.09 -2.65% Crude Oil Jan 27 78.00 +0.80 +1.04% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Kura Oncology and Kyowa Kirin Announce Presentation of First Results From Phase 1 Trial of Ziftomenib Plus Intensive Chemotherapy in R/R Pediatric Acute Leukemia at ASH 2026 Kura Oncology, Inc. Sun, December 13, 2026 at 2:30 PM PST 12 min read KURA -13.15% 4151.T +1.24% Kura Oncology, Inc. \u2013 Ziftomenib is first menin inhibitor to be studied combination with intensive chemotherapy in a pediatric-specific trial in patients as young as 12 months old \u2013 \u2013 Initial data showed a 38% CR/CRi rate among 16 response-evaluable patients and a 50% CR/CRi rate among 10 menin inhibitor-na\u00efve patients \u2013 \u2013 Academia and industry partnership designed to accelerate research into precision treatments for pediatric patients \u2013 \u2013 Blood Cancer United and Princess M\u00e1xima Center co-sponsor the global study through the Pediatric Acute Leukemia (PedAL) Initiative \u2013 SAN DIEGO and TOKYO, Dec. 13, 2026 (GLOBE NEWSWIRE) -- Kura Oncology, Inc. (Nasdaq: KURA) and Kyowa Kirin Co., Ltd. (TSE: 4151) today announced first results from ITCC-101/APAL2020K, a Phase 1 trial evaluating ziftomenib in combination with fludarabine and cytarabine in children and young adults with relapsed or refractory acute leukemia. Investigators are presenting the findings today in an oral presentation at the 68th Annual Meeting of the American Society of Hematology (ASH 2026) in New Orleans. \"Children with relapsed or refractory acute leukemia face significant unmet needs, underscoring the urgency of advancing new treatment options,\" said Mollie Leoni, M.D., Chief Medical Officer of Kura Oncology. \"Ziftomenib is the first menin inhibitor to be studied in combination with intensive chemotherapy in a pediatrics-only trial, and these early safety and efficacy data support continued evaluation of the combination in genetically-defined pediatric acute leukemias.\" ITCC-101/APAL2020K (NCT06376162) is a global Phase 1 study evaluating the safety and anti-leukemic activity of ziftomenib in combination with fludarabine and cytarabine in patients up to age 21 whose relapsed or refractory acute leukemia harbors a KMT2A rearrangement, NUP98 rearrangement or NPM1 mutation. As of the October 12, 2026 data cut off, no DLTs were reported. The safety and tolerability profile of the combination was consistent with findings from other ziftomenib/chemotherapy combination studies in adult patients. Among all response-evaluable patients (n=16), the rate of complete remission (CR) / complete remission with incomplete count recovery (CRi) was 38%. Among menin inhibitor-na\u00efve patients (n=10), the CR/CRi rate was 50%, compared to 17% in patients with prior menin inhibitor exposure (n=6). \"Advancing new treatments for children with leukemia requires industry and public partners to bring expertise, resources and shared commitment to the table,\" said Gwen Nichols, M.D., Executive Vice President and Chief Medical Officer at Blood Cancer United. \"Through PedAL, centers across North America and Europe are working together to study treatments matched to the biology of each child's leukemia in an effort to improve treatment options\" The global study is co-sponsored by Blood Cancer United, formerly The Leukemia & Lymphoma Society, and Princess M\u00e1xima Center through PedAL, an initiative that aims to advance more effective, safer treatments with fewer long"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kura-oncology-kyowa-kirin-advance-153000118.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-12T15:30:00Z",
+     "key": [
+      "Kura Oncology and Kyowa Kirin Advance Ziftomenib as a Potential Cornerstone of Combination Therapy in AML at ASH 2026 Kura Oncology, Inc.",
+      "CT \u2013 SAN DIEGO and TOKYO, Dec. 12, 2026 (GLOBE NEWSWIRE) -- Kura Oncology, Inc. (Nasdaq: KURA) and Kyowa Kirin Co., Ltd. (TSE: 4151) today announced first clinical results from the ziftomenib plus gilteritinib arm of KOMET-008 (NCT06001788), an ongoing Phase 1a/b trial of ziftomenib, a once-daily oral menin inhibitor, combined with standard-of-care therapies in patients with AML."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,013.84 -52.33 -0.74% Dow 30 48,609.74 -384.14 -0.78% Nasdaq 23,435.07 -152.89 -0.65% Russell 2000 2,631.46 -14.70 -0.56% 10-Yr Bond 4.8490 -0.0340 -0.70% VIX 24.25 +1.00 +4.31% Gold 3,680.00 -63.70 -1.70% Bitcoin USD 46,717.19 -1,257.22 -2.62% Crude Oil Jan 27 77.97 +0.77 +1.00% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Kura Oncology and Kyowa Kirin Advance Ziftomenib as a Potential Cornerstone of Combination Therapy in AML at ASH 2026 Kura Oncology, Inc. Sat, December 12, 2026 at 7:30 AM PST 15 min read KURA -13.91% 4151.T +1.24% Kura Oncology, Inc. \u2013 First successful clinical trial data reported on combination of a menin inhibitor and a FLT3 inhibitor shows encouraging activity in R/R NPM1/FLT3 co-mutated AML, including a 67% overall response rate at the 600 mg ziftomenib dose \u2013 \u2013 Among patients treated with gilteritinib and 600 mg ziftomenib after one prior line of therapy, CR/CRh and CRc rates were both 56% \u2013 \u2013 Safety profile across 48 patients treated with 100 to 600 mg ziftomenib, including 24 patients treated at the 600 mg dose, was consistent with the known safety profiles of ziftomenib and gilteritinib \u2013 \u2013 Ziftomenib's initial encouraging activity and favorable safety profile in combination with multiple standards of care support a compelling profile and potential for expanded use \u2013 \u2013 FLT3 mutations occur in approximately one-third of AML patients and in one-half of AML patients with an NPM1 mutation, highlighting the broad potential reach of this combination to impact treatment outcomes \u2013 \u2013 Additional ziftomenib data to be presented at ASH will include frontline quizartinib combination results, longer-term venetoclax/azacitidine follow-up data, pediatric combination data, and clinical activity results for monotherapy in additional AML molecular subtypes \u2013 \u2013 Kura to host virtual investor event Tuesday, December 15, at 8:30 a.m. ET / 7:30 a.m. CT \u2013 SAN DIEGO and TOKYO, Dec. 12, 2026 (GLOBE NEWSWIRE) -- Kura Oncology, Inc. (Nasdaq: KURA) and Kyowa Kirin Co., Ltd. (TSE: 4151) today announced first clinical results from the ziftomenib plus gilteritinib arm of KOMET-008 (NCT06001788), an ongoing Phase 1a/b trial of ziftomenib, a once-daily oral menin inhibitor, combined with standard-of-care therapies in patients with AML. The all-oral regimen pairs menin inhibition and FLT3 inhibition in NPM1/FLT3 co-mutated AML, a molecularly defined subpopulation that represents nearly half of the NPM1-mutated AML population. In patients with R/R NPM1/FLT3 co-mutated AML, ziftomenib plus gilteritinib was well tolerated and demonstrated encouraging clinical activity, including in patients previously treated with a FLT3 inhibitor or venetoclax. These new data are being presented today in an oral presentation at the 68th American Society of Hematology (ASH) Annual Meeting in New Orleans. \"The preliminary KOMET-008 results are important because they combine two oral targeted therapies that address cooperating disease drivers in patients with NPM1 and FLT3 co-mutated AML,\" said Aaron D. Goldberg, M.D., Ph.D., Assistant Attending, Leukemia Service and Cell Therapy Service, Memorial Sloan Kettering Cancer Center. \"The activity observed after one prior line of therapy, including in patients previously treated with FLT3 inhibitors or venetoclax, supports the biologic rationale for combining menin and FLT3 inhibition. These findings warrant further evaluation of ziftomenib plus gilteritinib as a way to simultaneously target two major drivers of disease.\" In the ziftomenib plus gilteritinib cohort, patients received ziftomenib at doses ranging from 100 mg to 600 mg once daily in combination wit"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "... Its $43.9 Billion Zscaler Bet\", partner links; partners FTNT \u22124.5, PANW \u22123.3, S +2.6, TENB \u22122.4, NTSK \u22125.7, SAIL \u22124.5); [c2] VERA, VKTX (partners GPCR \u22125.5, FDMT \u22128.2, KYMR \u22125.0, KURA \u22124.8). Market-wide stories: s51 (Dow dips; \"Rate Hike Seen Despite This Trump Call\"), s52 (Eli Lilly's retatrutide met its endpoints; Modexus/Samsung), s53 (Mizuho raises targets on 10 cybersecurity stocks citing post-quantum cryptography, \"after a stunni..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.1726551006551227,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SNDX",
+      0.58,
+      -0.09471
+     ],
+     [
+      "MGTX",
+      0.54,
+      -0.00895
+     ],
+     [
+      "JANX",
+      0.5,
+      -0.00098
+     ],
+     [
+      "IMVT",
+      0.48,
+      0.04339
+     ],
+     [
+      "DYN",
+      0.46,
+      0.00319
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ORKA",
+   "company": "Oruka Therapeutics, Inc.",
+   "move": 0.18528755182311052,
+   "z": 4.548036527121846,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4584974090325687,
+   "parts": {
+    "surprise": 0.479,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-14T12:35Z",
+    "4 stories name it"
+   ],
+   "attention": 0.02555653199003659,
+   "bars": 46,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-14T12:35:38Z",
+     "title": "Oruka Therapeutics Announces Positive Week 52",
+     "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm",
+     "key": [
+      "Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\u201d EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis.",
+      "The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4.",
+      "The rate of response maintenance seen across these groups is on the higher end of what has been seen with more frequently dosed approved products and supports the potential for yearly dosing as the default regimen for ORKA-001.",
+      "Among the patients who had PASI <100 at Week 28 and received 300 mg ORKA-001 every six months, there was an overall deepening of response through Week 52, with 35% reaching PASI 100 at Week 52 and PASI 90 increasing from 53% at Week 28 to 71% at Week 52.",
+      "Across all participants initially randomized to ORKA-001 (pooled maintenance arms), responses deepened from Week 28 to Week 52, reaching 71% PASI 100, 90% PASI 90, and 100% PASI 75.",
+      "Participants who crossed over from placebo to ORKA-001 demonstrated highly consistent results to patients who initially received ORKA-001, with 74% achieving PASI 100 and 94% achieving PASI 90 at Week 52 with no further dosing after induction."
+     ],
+     "text": "EX-99.1 2 ea031535101ex99-1.htm PRESS RELEASE, DATED DECEMBER 14, 2026 Exhibit 99.1 Oruka Therapeutics Announces Positive Week 52 Results from EVERLAST-A Supporting Yearly Dosing of ORKA-001 in Psoriasis and Phase 3 Acceleration 89% of patients retained PASI 100 at Week 52 after receiving no active dose since induction Across all dosing groups, 71% of patients reached PASI 100 and 90% of patients reached PASI 90 at Week 52 ORKA-001 maintained a favorable safety and tolerability profile consistent with the IL-23p19 class ORKA-001 now expected to enter Phase 3 trials in Q1 2027 Management to host conference call today at 8:00 a.m. ET MENLO PARK, Calif., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Oruka Therapeutics, Inc. (\u201cOruka\u201d) (Nasdaq: ORKA), a clinical-stage biotechnology company developing novel biologics designed to set a new standard for the treatment of chronic skin diseases including plaque psoriasis (PsO) and hidradenitis suppurativa (HS), today announced positive Week 52 results from its EVERLAST-A Phase 2a trial of ORKA-001, a novel half-life extended IL-23p19 monoclonal antibody, in moderate-to-severe plaque psoriasis. \u201cThese 52-week results complete a remarkable data set for ORKA-001 and support its potential to deliver a new treatment paradigm in psoriasis: high rates of complete skin clearance that are maintained for a full year with dosing as infrequently as once annually,\u201d said Joana Goncalves, MBChB, Chief Medical Officer of Oruka. \u201cThe breadth and depth of these results across the no-dose, every-six-month, and placebo-crossover groups give us great confidence as we advance ORKA-001 into Phase 3.\u201d \u201cThe durability of response we saw in this study, a year after the last dose, is very encouraging,\u201d said Bruce Strober, MD, PhD, Clinical Professor of Dermatology at Yale University School of Medicine and lead investigator for EVERLAST-A. \u201cIf these results are confirmed in larger studies, they could meaningfully change how we approach long-term psoriasis management. Together with the high efficacy we have observed with ORKA-001, this could become a preferred option for many patients.\u201d EVERLAST-A was a randomized, double-blind, placebo-controlled Phase 2a trial evaluating the safety, efficacy, and pharmacokinetics of ORKA-001 in participants with moderate-to-severe plaque psoriasis. The study enrolled 84 participants initially randomized 3:1 to receive 600 mg of ORKA-001 or matching placebo at Weeks 0 and 4. At Week 28, participants treated with ORKA-001 who achieved PASI 100 were re-randomized 2:1 to receive either placebo (the \u201cno-dose group\u201d) (N=28) or 300 mg of ORKA-001 every six months (the \u201cQ6M group\u201d) (N=14). Those with PASI <100 at Week 28 received 300 mg of ORKA-001 every six months (N=17). Three participants in PASI 100 and one with PASI <100 left the study at Week 28 for reasons unrelated to treatment and did not continue into a maintenance arm. Eligible participants initially randomized to placebo crossed over to ORKA-001 starting at Week 16 and transitioned to the open-label extension at Week 28 (N=20) without receiving any additional doses after induction. Efficacy & Durability For participants who achieved PASI 100 at Week 28, 89% in the no-dose group and 79% in the Q6M group retained PASI 100 at Week 52. In the no-dose group, which had not received an active dose since induction, mean improvement in PASI at Week 52 was 99.6%, and 100% of patients maintained PASI 90, with no evidence of disease returning toward baseline. The rate of response maintenance seen across these groups is on the higher end of what has been seen with more frequently dosed approved products and supports the potential for yearly dosing as the default regimen for ORKA-001. Among the patients who had PASI <100 at Week 28 and received 300 mg ORKA-001 every six months, there was an overall deepening of response through Week 52, with 35% reaching PASI 100 at Week 52 and PASI 90 increasing from 53% at Week 28 to 71% at Week 52. Across all participants initially randomized to ORKA-001 (pooled maintenance arms), responses deepened from Week 28 to Week 52, reaching 71% PASI 100, 90% PASI 90, and 100% PASI 75. At Week 52, IGA 0 and IGA 0/1 response rates were identical to PASI 100 and PASI 90, respectively. Participants who crossed over from placebo to ORKA-001 demonstrated highly consistent results to patients who initially received ORKA-001, with 74% achieving PASI 100 and 94% achieving PASI 90 at Week 52 with no further dosing after induction. Safety ORKA-001 continued to be well tolerated through Week 52, with a favorable safety profile consistent with the IL-23p19 class. From Week 28 to 52, no serious or severe treatment-emergent adverse events (TEAEs) occurred. The most frequent TEAE was headache, occurring in 5% of participants. There were no injection site reactions. Next Steps Oruka plans to initiate its Phase 3 program for ORKA-001 in the first quarter of 2027, following regulatory interactions. Additionally, the Company plans to share EVERLAST-B 52-week data and data from the EVERLAST-A open-label extension in the second half of 2027. Webcast Details Oruka Therapeutics\u2019 live webcast of the EVERLAST-A results will begin today at 8:00 a.m. ET. The live webcast can be accessed via this link, or through the Investors section on the company\u2019s website at https://ir.orukatx.com/news-events/events-presentations. A replay of the webcast will be available following the call. About Oruka Therapeutics Oruka Therapeutics is developing novel biologics designed to set a new standard for the treatment of chronic skin diseases. Oruka\u2019s mission is to offer patients suffering from inflammatory diseases like plaque psoriasis and hidradenitis suppurativa the greatest possible freedom from their condition by achieving high rates of disease clearance with dosing as infrequently as once or twice a year. For more information, visit www.orukatx.com and follow Oruka on LinkedIn. Forward-Looking Statements Certain statements i"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103507/oruka-therapeutics-climbs-20-psoriasis-trial-results-1103507.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T16:28:00Z",
+     "key": [
+      "Oruka Therapeutics climbs 20% psoriasis trial results Published: 11:28 14 Dec 2026 EST Oruka Therapeutics (ORKA:NASDAQ) shares rose 20% to $112.84 in Monday morning trading after the biotech reported positive 52-week results for its experimental plaque psoriasis drug, ORKA-001.",
+      "Of the patients whose skin cleared completely by week 28 and who received no further active doses after their initial treatment, 89% still had clear skin at week 52.",
+      "Oruka Therapeutics said the results point to the potential for once-yearly dosing to maintain skin clearance.",
+      "Among patients initially assigned to ORKA-001, 71% had complete skin clearance at week 52 and 90% saw at least a 90% improvement in psoriasis severity.",
+      "The company reported no serious or severe adverse events arising during treatment between weeks 28 and 52, with headache the most common at 5%.",
+      "Oruka Therapeutics plans to start Phase 3 trials in the first quarter of 2027 after discussions with regulators."
+     ],
+     "text": "What are you searching for? HealthPharma & Biotech Written by: Luis Vincent Gochoco Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Luis Vincent Gochoco Luis Vincent Gochoco is a journalist at Proactive based in Cebu City in the Philippines. His background is in financial reporting and editing, with experience covering global markets, business and breaking news. Before joining Proactive, Luis was a supervising editor at IBTimes UK, where he led a remote team of writers and editors covering politics, crime and breaking news. He assigned stories and reviewed content for the publication. He previously spent more than seven years as... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Oruka Therapeutics climbs 20% psoriasis trial results Published: 11:28 14 Dec 2026 EST Oruka Therapeutics (ORKA:NASDAQ) shares rose 20% to $112.84 in Monday morning trading after the biotech reported positive 52-week results for its experimental plaque psoriasis drug, ORKA-001. Of the patients whose skin cleared completely by week 28 and who received no further active doses after their initial treatment, 89% still had clear skin at week 52. Oruka Therapeutics said the results point to the potential for once-yearly dosing to maintain skin clearance. Among patients initially assigned to ORKA-001, 71% had complete skin clearance at week 52 and 90% saw at least a 90% improvement in psoriasis severity. The company reported no serious or severe adverse events arising during treatment between weeks 28 and 52, with headache the most common at 5%. The Phase 2a study, called EVERLAST-A, enrolled 84 people with moderate to severe plaque psoriasis. Oruka Therapeutics plans to start Phase 3 trials in the first quarter of 2027 after discussions with regulators. The company expects to report 52-week EVERLAST-B results and findings from the EVERLAST-A extension in the second half of 2027. Sign up to receive alerts and news direct to your inbox Sign up for Newsletter Most read Mining Rio Tinto unveils $12bn capital release plan... 10 hours, 5 minutes ago Health Scancell doses first patient in phase III... 10 hours, 17 minutes ago Tech Meta outage disrupts Instagram, Facebook and... 9 hours, 5 minutes ago Energy ReconAfrica prepares for key horizontal well... 2 days, 23 hours ago Watch Faraday Copper targets 20 billion pounds of Copper through San Manuel... Faraday Copper CEO Paul Harbidge joined Steve Darling from Proactive to discuss the company's acquisition of the San Manuel project from BHP, its strategy to consolidate a major "
+    },
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/41778/why-is-oruka-therapeutics-stock-surging-today?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T14:44:51Z",
+     "key": [
+      "Get Started Why Is Oruka Therapeutics Stock Surging Today?",
+      "Fiona Craig NASDAQ:ORKA Latest News December 14 2026 9:44AM Add as preferred source \u00a9 National Institutes of Health Shares of Oruka Therapeutics (NASDAQ:ORKA) rose 15.2% in premarket trading on Monday to $108.40 after the biotechnology company announced 52-week clinical results from its EVERLAST-A Phase 2a trial of ORKA-001, an investigational treatment for moderate-to-severe plaque psoriasis.",
+      "ORKA-001 is an investigational half-life-extended IL-23p19 monoclonal antibody being developed for the treatment of moderate-to-severe plaque psoriasis.",
+      "The group recorded a mean PASI improvement of 99.6%, while 100% maintained PASI 90.",
+      "Lead investigator Bruce Strober, MD, PhD, Clinical Professor of Dermatology at Yale University School of Medicine, commented that \u201cthe durability of response we saw in this study, a year after the last dose, is very encouraging.\u201d When Does Oruka Therapeutics Plan to Begin Phase 3 Trials?",
+      "Following Monday\u2019s premarket increase, Oruka Therapeutics shares traded at $108.40, compared with a 52-week trading range of $25.23 to $115.52."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,027.60 -0.55% US Tech 100 25,494.40 -0.50% Dow Jones 48,757.04 -0.48% Brent Oil 84.255 0.66% Bitcoin 46,755.25 -1.81% News Focus SPONSORED Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started Why Is Oruka Therapeutics Stock Surging Today? Fiona Craig NASDAQ:ORKA Latest News December 14 2026 9:44AM Add as preferred source \u00a9 National Institutes of Health Shares of Oruka Therapeutics (NASDAQ:ORKA) rose 15.2% in premarket trading on Monday to $108.40 after the biotechnology company announced 52-week clinical results from its EVERLAST-A Phase 2a trial of ORKA-001, an investigational treatment for moderate-to-severe plaque psoriasis. The company also announced plans to initiate a Phase 3 development programme in the first quarter of 2027 following regulatory interactions. The clinical results were released ahead of an investor conference call scheduled for 8:00 a.m. Eastern Time. What Did the EVERLAST-A Clinical Trial Results Show? ORKA-001 is an investigational half-life-extended IL-23p19 monoclonal antibody being developed for the treatment of moderate-to-severe plaque psoriasis. Among patients who achieved complete skin clearance at Week 28 and received no additional active doses, 89% maintained PASI 100 at Week 52. The group recorded a mean PASI improvement of 99.6%, while 100% maintained PASI 90. Across all dosing groups, 71% of participants achieved PASI 100 and 90% achieved PASI 90 at Week 52. Patients who crossed over from placebo recorded PASI 100 and PASI 90 response rates of 74% and 94%, respectively, at Week 52, without receiving additional doses following induction. What Safety Findings Did Oruka Therapeutics Report? According to the company, no serious or severe treatment-emergent adverse events were recorded between Week 28 and Week 52. Headaches were reported in 5% of participants, while no injection site reactions were observed during the reported period. Lead investigator Bruce Strober, MD, PhD, Clinical Professor of Dermatology at Yale University School of Medicine, commented that \u201cthe durability of response we saw in this study, a year after the last dose, is very encouraging.\u201d When Does Oruka Therapeutics Plan to Begin Phase 3 Trials? Oruka Therapeutics announced plans to initiate its Phase 3 clinical development programme for ORKA-001 in the first quarter of 2027, following interactions with regulatory authorities. The planned programme represents the next stage of clinical development for the investigational psoriasis treatment. The company also expects to release 52-week results from its EVERLAST-B trial and data from the EVERLAST-A open-label extension study during the second half of 2027. These announcements outline the company\u2019s anticipated clinical development milestones for the coming year. How Has Oruka Therapeutics Stock Performed? Following Monday\u2019s premarket increase, Oruka Therapeutics shares traded at $108.40, compared with a 52-week trading range of $25.23 to $115.52. No significant analyst upgrades or insider transactions were identified as separate developments accompanying the latest share price movement. Are Broader Market Conditions Contributing to Oruka\u2019s Gains? U.S. equity markets registered modest gains ahead of Monday\u2019s opening session, with th"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "| ABSI (AI) | ABS-201, hair regrowth | Phase 1/2a topline | | NKTR | rezpegaldesleukin, atopic dermatitis | topline | | BMEA, ATYR, ORKA, DYN, TTRX | various | Phase 2 | **H1 2027 pivotal, for later:** LBRX (NOVA-2, schizophrenia), PCVX (VAX-31), RCUS (pancreatic cancer), IMTX (melanoma), TSHA (Rett), VOR (myasthenia gravis), HRMY (rare epilepsy), MLTX (IZAR-1), KOD (Pivotal Analysis 2, Q2..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.548036527121846,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SYRE",
+      0.49,
+      0.0377
+     ],
+     [
+      "XNCR",
+      0.44,
+      -0.00897
+     ],
+     [
+      "TRVI",
+      0.44,
+      0.02628
+     ],
+     [
+      "IMVT",
+      0.42,
+      0.04339
+     ],
+     [
+      "DNTH",
+      0.42,
+      -0.0073
+     ]
+    ]
+   }
+  },
+  {
+   "t": "QUIK",
+   "company": "QUICKLOGIC Corp",
+   "move": 0.14315565103273786,
+   "z": 3.207100378342999,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.44779814221295666,
+   "parts": {
+    "surprise": 0.093,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "1 story names it",
+    "15 stocks moved closely with it over the year"
+   ],
+   "attention": 0.02337652660466649,
+   "bars": 22,
+   "filings": [
+    {
+     "what": "8-K 1.01",
+     "at": "2026-12-11T21:21:55Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/882508/000143774926039516/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/882508/000143774926039516 Parent Directory Name Size Last Modified 0001437749-26-039516-index-headers.html 2026-12-11 16:21:55 0001437749-26-039516-index.html 2026-12-11 16:21:55 0001437749-26-039516.txt 2026-12-11 16:21:55 0001437749-26-039516-xbrl.zip 14672 2026-12-11 16:21:55 ex_1055974.htm 33882 2026-12-11 16:21:55 FilingSummary.xml 1768 2026-12-11 16:21:55 MetaLinks.json 25286 2026-12-11 16:21:55 quicklo20261201c_8k.htm 24777 2026-12-11 16:21:55 quicklo20261201c_8k_htm.xml 2838 2026-12-11 16:21:55 quik-20261208.xsd 3580 2026-12-11 16:21:55 quik-20261208_def.xml 11425 2026-12-11 16:21:55 quik-20261208_lab.xml 15311 2026-12-11 16:21:55 quik-20261208_pre.xml 11585 2026-12-11 16:21:55 R1.htm 38325 2026-12-11 16:21:55 report.css 2766 2026-12-11 16:21:55 Show.js 1085 2026-12-11 16:21:55 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T12:03:00Z",
+     "key": [
+      "QuickLogic logo QuickLogic has completed delivery of its eFPGA IP, libraries, and supporting software tools to the customer.",
+      "QuickLogic's new eFPGA architecture is optimized for higher-density applications, supporting configurations up to 1 million lookup tables (LUTs).",
+      "QuickLogic's unique approach combi"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 7,021.69 -44.48 -0.63% Dow 30 48,646.24 -347.64 -0.71% Nasdaq 23,468.08 -119.88 -0.51% Russell 2000 2,631.56 -14.60 -0.55% 10-Yr Bond 4.8510 -0.0320 -0.66% VIX 24.08 +0.83 +3.57% Gold 3,679.70 -64.00 -1.71% Bitcoin USD 46,792.34 -1,182.07 -2.46% Crude Oil Jan 27 78.01 +0.81 +1.05% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P PR Newswire Mon, December 14, 2026 at 4:03 AM PST 2 min read INTC -3.85% QUIK +14.11% New high-density eFPGA architecture supports designs up to 1 million LUTs and advanced signal processing Delivery of eFPGA IP, floating-point libraries and software tools expands upon opportunities discussed during Q3 '26 earnings call SAN JOSE, Calif., Dec. 14, 2026 /PRNewswire/ -- QuickLogic\u00ae Corporation (NASDAQ: QUIK), a developer of embedded FPGA (eFPGA) Hard IP, Strategic Radiation Hardened and Antifuse FPGAs, and ruggedized programmable logic solutions, today announced that it has signed a mid-six-figure customer contract for its floating-point libraries supporting QuickLogic's eFPGA Hard IP on the advanced Intel 18A-P process technology from Intel Foundry. QuickLogic logo QuickLogic has completed delivery of its eFPGA IP, libraries, and supporting software tools to the customer. The contract builds on previous contracts with this customer for the development of a high density eFPGA architecture. QuickLogic's new eFPGA architecture is optimized for higher-density applications, supporting configurations up to 1 million lookup tables (LUTs). The technology combines four key capabilities: eFPGA Hard IP for Intel 18A-P: Scalable, high-density programmable logic for advanced ASIC and SoC designs. Enhanced DSP Architecture: Dedicated processing resources for computationally intensive signal-processing applications first introduced in Intel 18A-P and to be supported in additional process nodes. Floating-Point IP Libraries: Expanded arithmetic capabilities for complex algorithms requiring greater numerical range and precision. Enhanced Aurora FPGA User Tools: Integrated software support for implementing and optimizing DSP and floating-point functions. Together, these capabilities enable the implementation of sophisticated signal-processing algorithms while retaining the flexibility to update hardware functionality after fabrication. Target applications include radar, electronic warfare, advanced communications, and AI acceleration. \"Our new architecture is designed to address the growing demand for more computationally intense applications,\" said Andy Jaros, Vice President of IP Sales at QuickLogic. \"By combining high-density programmable logic with enhanced DSP resources, floating-point libraries and integrated software support, we're providing designers greater flexibility to implement demanding signal-processing applications while optimizing performance, power consumption and silicon area.\" \"This follow-on contract demonstrates continued execution of the opportunities we outlined on our third-quarter earnings call,\" said Brian Faith, President and CEO of QuickLogic. \"We are expanding both the scale and capabilities of our eFPGA technology, strengthening our IP business and creating additional opportunities for future licensing, royalties and Storefront products.\" For more information about QuickLogic's eFPGA IP solutions, visit www.quicklogic.com/efpga-ip About QuickLogic QuickLogic is a fabless semiconductor company specializing in embedded FPGA (eFPGA) Hard IP, Radiation Hardened and Antifuse FPGAs, and ruggedized programmable logic solutions. QuickLogic's unique approach combi"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.207100378342999,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "AIP",
+      0.51,
+      0.01357
+     ],
+     [
+      "VSH",
+      0.5,
+      -0.01382
+     ],
+     [
+      "AOSL",
+      0.49,
+      -0.02836
+     ],
+     [
+      "MKSI",
+      0.49,
+      -0.00073
+     ],
+     [
+      "MU",
+      0.48,
+      0.0137
+     ]
+    ]
+   }
+  },
+  {
+   "t": "INCY",
+   "company": "INCYTE CORP",
+   "move": 0.059401227780198296,
+   "z": 2.964082534840932,
+   "wave": -0.34990450739860535,
+   "mover": true,
+   "score": 0.4394054465070308,
+   "parts": {
+    "surprise": 0.167,
+    "unexplained": 0.953,
+    "news": 0.3,
+    "reach": 0.62,
+    "against": 1.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "moved against its wave (+3.0 usual days against a wave of -0.3)"
+   ],
+   "attention": 0.021797455688565313,
+   "bars": 15,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/event-incytes-blood-cancer-drug-shows-early-promise-as-phase-3-trial-nears-2026-12-13/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/incyte-announces-data-demonstrating-robust-220000034.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-12T22:00:00Z",
+     "key": [
+      "Cagnoni, M.D., President, Incyte and Global Head of Research and Development. \"These results represent a potentially significant advance for patients with CALR-mutated MF.",
+      "Spleen Volume Reduction (SVR) At Week 24, SVR \u226535% (SVR35) was achieved by 54% (13/24) of JAK inhibitor-na\u00efve and 50% (10/20) of JAK inhibitor-ineligible patients treated with monotherapy, and by 46% (5/11) of JAK inhibitor-na\u00efve patients treated in combination with ruxolitinib.",
+      "At Week 24, SVR35 was achieved by 61% (11/18) of JAK inhibitor-na\u00efve and 64% (7/11) of JAK inhibitor-ineligible Type 1 patients treated with monotherapy, and by all (3/3) Type 1 patients on combination therapy.",
+      "As best response, SVR35 was achieved by 56% (27/48) of evaluable patients on monotherapy and 76% (22/29) of evaluable patients on combination therapy."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 7,026.37 -39.80 -0.56% Dow 30 48,676.76 -317.12 -0.65% Nasdaq 23,485.29 -102.67 -0.44% Russell 2000 2,631.59 -14.57 -0.55% 10-Yr Bond 4.8510 -0.0320 -0.66% VIX 24.02 +0.77 +3.30% Gold 3,680.30 -63.40 -1.69% Bitcoin USD 46,805.68 -1,168.73 -2.44% Crude Oil Jan 27 77.99 +0.79 +1.02% US Private Equity 10,572.66 +17.14 +0.16% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989 in Patients with Myelofibrosis in the First Line Setting Business Wire Sat, December 12, 2026 at 2:00 PM PST 12 min read INCY +5.60% Reductions in spleen volume and improvements in symptoms and anemia were seen with INCA033989 as monotherapy and in combination with ruxolitinib (Jakafi\u00ae) in patients with mutCALR-expressing myelofibrosis (MF) Translational analyses support the targeted biology and disease-modifying potential of INCA033989, with reductions in mutant CALR-positive HSPCs and bone marrow fibrosis, as well as reductions in mutant CALR VAF in 94% of monotherapy and 96% of combination therapy patients INCA033989 demonstrated a favorable safety profile both as monotherapy and in combination with ruxolitinib; 88% and 97% of patients remained on treatment, respectively WILMINGTON, Del., December 12, 2026--(BUSINESS WIRE)--Incyte (Nasdaq:INCY) today announced new clinical data from two Phase 1 studies evaluating the safety, tolerability and efficacy of INCA033989, a first-in-class mutant calreticulin (mutCALR)-targeted monoclonal antibody, in patients with mutCALR-expressing myelofibrosis (MF) who are ineligible for or na\u00efve to JAK-inhibitor treatment (data cut-off September 3, 2026). These findings are featured in an oral presentation (Session 634, Oral Presentation #409) at the 2026 American Society of Hematology (ASH) Annual Meeting in New Orleans. Improvements in key clinical manifestations of MF, including reductions in spleen volume and improvements in symptoms and anemia, were observed with INCA033989 as monotherapy in JAK inhibitor-ineligible and -na\u00efve patients and in combination with ruxolitinib in JAK inhibitor-na\u00efve patients. \"With INCA033989, we have a significant opportunity to establish a new standard of care that targets the underlying driver of the disease,\" said Pablo J. Cagnoni, M.D., President, Incyte and Global Head of Research and Development. \"These results represent a potentially significant advance for patients with CALR-mutated MF. Robust clinical responses alongside unprecedented translational and molecular activity strengthen our confidence in INCA033989 as a first-line treatment for patients with MF. We look forward to advancing this program into a first-line MF pivotal study in 2027.\" Efficacy and safety results are summarized below by treatment group: INCA033989 monotherapy (dose range 24-2,000 mg) in JAK inhibitor-ineligible (n=20) and JAK inhibitor-na\u00efve (n=30) patients, and in combination with ruxolitinib (dose range 250-2,000 mg) in JAK inhibitor-na\u00efve patients (n=31). Spleen Volume Reduction (SVR) At Week 24, SVR \u226535% (SVR35) was achieved by 54% (13/24) of JAK inhibitor-na\u00efve and 50% (10/20) of JAK inhibitor-ineligible patients treated with monotherapy, and by 46% (5/11) of JAK inhibitor-na\u00efve patients treated in combination with ruxolitinib. At Week 24, SVR35 was achieved by 61% (11/18) of JAK inhibitor-na\u00efve and 64% (7/11) of JAK inhibitor-ineligible Type 1 patients treated with monotherapy, and by all (3/3) Type 1 patients on combination therapy. As best response, SVR35 was achieved by 56% (27/48) of evaluable patients on monotherapy and 76% (22/29) of evaluable patients on combination therapy. Symptom Improvem"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": -0.34990450739860535,
+    "own": 2.964082534840932,
+    "how": "against its wave",
+    "from": [
+     [
+      "BMY",
+      -0.2
+     ],
+     [
+      "ORKA",
+      0.1
+     ],
+     [
+      "KURA",
+      -0.08
+     ],
+     [
+      "AFL",
+      -0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "AMGN",
+      0.56,
+      0.00199
+     ],
+     [
+      "EXEL",
+      0.53,
+      -0.01328
+     ],
+     [
+      "VRTX",
+      0.52,
+      0.01719
+     ],
+     [
+      "ABBV",
+      0.49,
+      -0.00616
+     ],
+     [
+      "RPRX",
+      0.49,
+      -0.01763
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "LNC",
+   "score": 0.43667869552683447,
+   "attention": 0.021307738713536865,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'Brighthouse breaks its silence: its finance chief gave notice on Friday and buyers are said to be interested; the insurers lift'"
+   ]
+  },
+  {
+   "t": "ATLC",
+   "score": 0.4242075197163693,
+   "attention": 0.01920448530771112,
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "RICK",
+   "score": 0.41307540889832717,
+   "attention": 0.017503069602021963,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of late or unreliable accounts 5.4% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "FR",
+   "score": 0.41232958058560604,
+   "attention": 0.017394621259904854,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "moved against its wave (+2.7 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "BMY",
+   "score": 0.39780588299437813,
+   "attention": 0.015411750256944136,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "5 stories name it",
+    "10 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "VOYG",
+   "score": 0.39239359503830584,
+   "attention": 0.014732085798845667,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "15 stocks moved closely with it over the year",
+    "moved against its wave (-1.7 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "IRT",
+   "score": 0.39219021642586754,
+   "attention": 0.014707138685538497,
+   "reasons": [
+    "59 stocks moved closely with it over the year",
+    "moved against its wave (+2.4 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "NX",
+   "score": 0.3880185808658651,
+   "attention": 0.014204649933464254,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "105 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.38349122404550323,
+   "attention": 0.013678720780216484,
+   "reasons": [
+    "23 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.4)",
+    "in the last note's theme 'AI money, Monday: one builder did get its money, at about 9.6% and two thirds of it held back; Oracle answers tonight'"
+   ]
+  },
+  {
+   "t": "RH",
+   "score": 0.3657465361450763,
+   "attention": 0.011798459810677933,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "YORW",
+   "score": 0.3627663267802239,
+   "attention": 0.011509052739042343,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "moved against its wave (+2.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "DMRA",
+   "score": 0.36178981864109633,
+   "attention": 0.01141577707501165,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "AESI",
+   "score": 0.3604940681234405,
+   "attention": 0.01129317353911661,
+   "reasons": [
+    "moved against its wave (-2.5 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "CMG",
+   "score": 0.35979573159813083,
+   "attention": 0.011227644100978183,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "BHF",
+   "score": 0.35,
+   "attention": 0.010347530206990507,
+   "reasons": [
+    "in the last note's theme 'Brighthouse breaks its silence: its finance chief gave notice on Friday and buyers are said to be interested; the insurers lift'"
+   ]
+  },
+  {
+   "t": "MLKN",
+   "score": 0.34997209806211227,
+   "attention": 0.010345124518805966,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "90 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "SNDX",
+   "score": 0.3490422403736122,
+   "attention": 0.010265271853654289,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "CLB",
+   "score": 0.344552803580667,
+   "attention": 0.009888322944205795,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "chance of late or unreliable accounts 1.3% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "PEP",
+   "score": 0.3424528935547832,
+   "attention": 0.009716789933595892,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "moved against its wave (+1.9 usual days against a wave of -0.6)"
+   ]
+  },
+  {
+   "t": "CSR",
+   "score": 0.3293032672065845,
+   "attention": 0.00870828690929814,
+   "reasons": [
+    "moved against its wave (+2.2 usual days against a wave of -0.5)"
+   ]
+  }
+ ]
+}
