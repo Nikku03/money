@@ -1,0 +1,14 @@
+I1  All ten d electrons parallel (16 up, 6 down): 8,008 arrangements. Mean field -3318.71110842
+   'atom': full list -3318.71877115 (S(S+1) = 30.00), -0.007663 from the mean field
+   'atom' orbitals, order [8, 9, 2, 14, 15, 3, 5, 12, 13, 0, 4, 10, 7, 1, 6, 11]  (Fe1 Fe1 Fe1 Fe1 Fe1 S4 S3 S4 S3 S4 S3 Fe2 Fe2 Fe2 Fe2 Fe2): 46,141 terms, largest index of the energy tables 562
+      tables up to  16: error +4.82e-03 / +4.62e-03   largest table used  16   numbers     1,231      0s
+      tables up to  32: error +1.81e-03 / +1.71e-03   largest table used  32   numbers     3,706      1s
+      tables up to  64: error +4.10e-04 / +5.95e-04   largest table used  64   numbers     9,871      2s
+      tables up to 128: error +7.84e-07 / +2.73e-06   largest table used 128   numbers    21,212     10s
+   'built': full list -3318.71877115 (S(S+1) = 30.00), -0.007663 from the mean field
+   'built' orbitals, order [8, 11, 2, 14, 1, 7, 9, 6, 12, 15, 10, 13, 4, 0, 3, 5]: 56,417 terms, largest index of the energy tables 562
+      tables up to  16: error +5.61e-03 / +1.06e-02   largest table used  16   numbers     1,387      0s
+      tables up to  32: error +2.85e-04 / +1.05e-03   largest table used  32   numbers     3,998      1s
+      tables up to  64: error +1.07e-05 / +1.06e-04   largest table used  64   numbers    10,615      2s
+      tables up to 128: error +1.82e-08 / +4.02e-07   largest table used 128   numbers    21,212      9s
+I1 FAILED: solver within 1e-6 at 128 or less in both sets: False; the two sets' exact energies agree (-7.3e-12): True; exact not above the mean field: True

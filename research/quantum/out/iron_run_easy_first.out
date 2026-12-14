@@ -1,0 +1,21 @@
+First run of I1 (python iron_run.py easy), copied from the terminal. It FAILED, and the fault was the reference: the
+full list's routine (PySCF from its default start, to 1e-10) had stopped on the second-lowest state. Our solver went
+0.00128 BELOW it in both orbital sets from both starts, which a true lowest energy does not allow. Checked three
+ways (a random start, eight states at once, and the whole 8,008 x 8,008 matrix written out): the lowest state is
+-3318.71877115 and the routine's -3318.71749248 is the next one, +0.001279 above. iron_lib.exact now starts from
+random lists and takes the lowest of several states; I1 was then run again (iron_run_easy.out).
+
+I1  All ten d electrons parallel (16 up, 6 down): 8,008 arrangements. Mean field -3318.71110842
+   'atom': full list -3318.71749248 (S(S+1) = 30.00), -0.006384 from the mean field
+   'atom' orbitals, order [8, 9, 2, 14, 15, 3, 5, 12, 13, 0, 4, 10, 7, 1, 6, 11]  (Fe1 Fe1 Fe1 Fe1 Fe1 S4 S3 S4 S3 S4 S3 Fe2 Fe2 Fe2 Fe2 Fe2): 46,141 terms, largest index of the energy tables 562
+      tables up to  16: error +3.54e-03 / +3.34e-03   largest table used  16   numbers     1,231      0s
+      tables up to  32: error +5.33e-04 / +4.32e-04   largest table used  32   numbers     3,706      1s
+      tables up to  64: error -8.69e-04 / -6.84e-04   largest table used  64   numbers     9,871     12s
+      tables up to 128: error -1.28e-03 / -1.28e-03   largest table used 128   numbers    21,212     44s
+   'built': full list -3318.71749248 (S(S+1) = 30.00), -0.006384 from the mean field
+   'built' orbitals, order [8, 11, 2, 14, 1, 7, 9, 6, 12, 15, 10, 13, 4, 0, 3, 5]: 56,417 terms, largest index of the energy tables 562
+      tables up to  16: error +4.33e-03 / +9.34e-03   largest table used  16   numbers     1,387      0s
+      tables up to  32: error -9.94e-04 / -2.24e-04   largest table used  32   numbers     3,998      1s
+      tables up to  64: error -1.27e-03 / -1.17e-03   largest table used  64   numbers    10,615      9s
+      tables up to 128: error -1.28e-03 / -1.28e-03   largest table used 128   numbers    21,212     36s
+I1 FAILED: solver within 1e-6 at 128 or less in both sets: False; the two sets' exact energies agree (-2.0e-10): True; exact not above the mean field: True
