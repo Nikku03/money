@@ -357,7 +357,7 @@ class Molecule:
         """The energy of the state as stored, recomputed from the tables alone (not taken from the solver's last step)."""
         L = s.L[0]; N = np.ones((1, 1))
         for k, a in enumerate(s.A):
-            rows, rs = s._rows(k); L = s._close_L(s._half_L(k, L, rows, rs), a.reshape(-1, a.shape[2]), rows, s.ql[k + 1]); N = np.einsum('ab,asc,bsd->cd', N, a, a)
+            rows, rs = s._rows(k); L = s._close_L(s._half_L(k, L, rows, rs), a.reshape(-1, a.shape[2]), rows, s.ql[k + 1]); N = np.tensordot(np.tensordot(N, a, (0, 0)), a, ((0, 1), (0, 1)))   # in two steps: the one-step form cost the table size to the 4th power
         return next(iter(L.values()))[0, 0, 0] / N[0, 0]
     def numbers(s): return sum(int(((s.ql[k][:, None, None] + s.q[k][None, :, None]) == s.ql[k + 1][None, None, :]).sum()) for k in range(s.n))
     def numbers_plain(s): return sum(a.size for a in s.A)
