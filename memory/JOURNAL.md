@@ -690,3 +690,21 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   network's pair patterns did not come back in the other half; one lone reading (less traded did better) passed
   on a survivors' list. docs/CHALLENGE.md (with the list of what large investors read), CLAUDE.md item 24.
 - No Drive upload, as before: the Drive's MEMORY and JOURNAL are the market thread's.
+
+## 2026-12-14 a trading routine written for a quantum computer (the seventh challenge run)
+
+- The person, after the sixth run's plain answer: "i think we need an algorithm for trading needed for quantum
+  computer."
+- Built `brain/qpick.py` (Grover-mixer routine on mixes of exactly k stocks: exact simulation on the allowed
+  mixes, its gate list, a gate count), `brain/challenge7.py`, `tests/test_challenge7.py` (13 tests),
+  `research/quantum/qpick_compile.py` (Qiskit, optional). Looked first, on closes before 2024 and with no return
+  read, at how the risk scores of all mixes are spread, which set the angles' training target.
+- Declared (3ae4dca) with frozen angles; studied 34 months and chose Q-w50 (77d4456); ran November once:
+  $446.34 from $500 (floor on November 19). The sixth run's rule came out at $444.53 again, as a check.
+- Found: the search is about five times closer than blind tries and far under Grover's rate; greedy and a
+  quarter-second exhaustive check do the same job exactly; risk is forecast (+0.39), direction is not; no
+  candidate beat holding the fifty. A real chip would need about 53,000 two-qubit gates against the 5,000 IBM
+  states (noted in the bank under IBM with its source).
+- A flaw found after the run (the random stream keyed by the weight's place in the list): recorded in the code
+  and docs/CHALLENGE.md; the run stands.
+- docs/CHALLENGE.md (eighth answer), CLAUDE.md item 24. No Drive upload, as before.

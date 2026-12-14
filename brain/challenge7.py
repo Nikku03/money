@@ -230,6 +230,11 @@ def _agree(ra: np.ndarray, rb: np.ndarray) -> float:
 
 
 def _rng(seed: int, date: str, wi: int, kind: int):
+    """The stream a draw comes from. ``wi`` is the weight's place in the list being run, not the weight itself: a
+    flaw seen only after November was run. The run passes the declared weight alone (place 0); the study and the
+    after-the-fact table pass all four (w 0.5 at place 2). So the run's readings and the table's, for the same
+    candidate and seed, are different draws of the same machine. Left as it is so that both saved results can be
+    made again; the run stands as run (docs/CHALLENGE.md)."""
     return np.random.default_rng([seed, int(date.replace("-", "")), wi, kind])
 
 
@@ -576,7 +581,15 @@ def show_run(res: dict) -> None:
         print(f"Declared: {res['key']}: the score is {1 - res['w']:.0%} risk and {res['w']:.0%} the reading; "
               f"{LAYERS} layers, {READINGS} readings, seed {SEED}.")
     place = {m["date"]: m for m in res.get("mornings", [])}
-    day = None
+
+    def pick(m) -> str:
+        r1 = m["r1"][res["key"]]
+        return (f"the pick for the next open: {' '.join(m['picks'][res['key']])}: place {r1['pick']:.3%} of "
+                f"{r1['mixes']:,} mixes by the score (0% is the exact best)")
+    day, floor = None, False
+    for m in res.get("mornings", [])[:1]:
+        if m["r1"] and m["date"] < res["first"]:
+            print(f"{m['date']}\n  close: {pick(m)}")
     for e in res.get("log", []):
         if e["date"] != day:
             day = e["date"]
@@ -588,11 +601,10 @@ def show_run(res: dict) -> None:
         elif e["do"] == "close":
             print(f"  close: ${e['value']:.2f}" + (f"  (cash ${e['cash']:.2f})" if e["cash"] >= 0.01 else ""))
             m = place.get(e["date"])
-            if m and m["r1"]:
-                r1 = m["r1"][res["key"]]
-                print(f"    the pick for the next open: {' '.join(m['picks'][res['key']])}: place {r1['pick']:.3%} of "
-                      f"{r1['mixes']:,} mixes by the score (0% is the exact best)")
+            if m and m["r1"] and not floor:
+                print(f"    {pick(m)}")
         elif e["do"] == "floor":
+            floor = True
             print("  the floor: the account closed 10% or more under its start; everything is sold at the next open")
     print(f"End: ${res['final']:.2f} from $500 (costs paid ${res['costs']:.2f}; lowest close ${res['low']:.2f}).")
     print("R6  beside it, the same sessions (not candidates):")
@@ -628,7 +640,8 @@ def show_after(af: dict, k_: str | None) -> None:
         print(f"  forecast risk against the risk that followed, over all mixes, at November's "
               f"{len(af['r3'])} closes with a full week after: mean {np.mean([m['risk'] for m in af['r3']]):+.3f}")
     if k_ and k_ != "CASH":
-        print(f"  the declared one: {k_}")
+        print(f"  the declared one: {k_}. Its line above is another draw of the same machine than the run's own "
+              f"(the stream depends on the list of weights run: see _rng), so it differs from the run's end.")
 
 
 def cmd(a) -> int:

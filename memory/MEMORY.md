@@ -562,6 +562,41 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     on (the parser handles both); a file not yet posted answers 403. `^TNX` is not in the bank: rates are IEF.
     The local bank now holds insider trades for the 510 since 2021 (bulk to 2026q3, Forms 4 after) and
     `var/shortinterest/` (131 dates, the three research universes).
+- The seventh run (2026-12-14, the same thread): "i think we need an algorithm for trading needed for quantum
+  computer." Read as: a routine written as gates for a quantum computer, simulated exactly, tested the same way.
+  `brain/qpick.py` (the routine, its gate list, a gate count), `brain/challenge7.py` (`python -m brain challenge7
+  angles|study|run|show|after|gates`), `tests/test_challenge7.py` (13 tests), `research/quantum/qpick_compile.py`
+  (IBM's open compiler; needs `pip install qiskit`, which the brain does not).
+  - The job: choose which 5 of the fifty to hold (about two million mixes). One qubit a stock; every mix of 5
+    equally likely at the start (a Dicke state); 3 layers that turn each mix by its score and reflect about the
+    equal state (a Grover mixer); 100 readings, the best by the score held. Score = (1 - w) x risk of the five
+    over 250 sessions (ties pulled halfway to the average) - w x the sixth run's network's reading. Candidates:
+    w 0, 0.25, 0.5, 0.75. Angles fitted on closes of 2022-07 to 2023-12 to make the best 0.1% likely, frozen
+    (`research/challenge/angles7.json`). Simulated exactly because the machine never leaves the mixes of 5 (one
+    number a mix); checked gate by gate on small cases and against Qiskit. Nothing ran on a real quantum computer.
+  - The study (34 months, 158 closes; declared 3ae4dca, chosen 77d4456): the search works and is not needed. Best
+    of 100 readings at 0.13% of all mixes against 0.69% for blind tries; one reading in the best 0.1% of mixes
+    0.56% to 1.99% of the time (blind 0.1%, Grover's rate 4.8%); greedy found the exact best at 86-99% of
+    closes; every mix checked in 0.24 seconds. Forecast risk agreed with the risk that followed (+0.39, 155 of
+    157 closes); the score did not agree with the trade that followed (+0.0005 to +0.021). Mean month-end: the
+    routine $498.51 to $501.43, the exact best mix $496.99 to $503.52, the fifty held $506.86. Chosen: **Q-w50**
+    (mean $501.43, worst $433.85); Q-w75 was out.
+  - November 2-30, run once: **$446.34 from $500**. Bought HP, AWR, ANDE, THRM, PRSU on Nov 2; GNTX, TDS, RNST, TR,
+    SVC on Nov 9; FCN, AWR, AEO, PRSU, ATLC on Nov 16; the floor at the close of Nov 19; cash from Nov 20. Beside
+    it: cash $500.00, IWM $485.24, the fifty held $484.91, SPY $482.05, the exact best mix $473.36, greedy
+    $473.36, 100 blind tries $476.16, the smallest machine $510.50 (one draw), the sixth run's rule $444.53.
+    After the fact: risk only would have ended $485.54 (exact best $487.90); twenty other seeds of the declared
+    one $439.39 to $497.67.
+  - A flaw found after the run: the random stream depends on the weight's place in the list being run, so the
+    after-table's same-seed line for Q-w50 ($472.17) is another draw than the run's. The run stands; `_rng` is
+    left as it is so both can be made again. A next run should key the stream by the weight itself.
+  - A real machine: 50 qubits and 48 spare; 23,470 two-qubit gates by the plain count for 3 layers; Qiskit 2.6.3:
+    22,630 where any two qubits meet, 53,155 on a 10 x 12 grid. IBM states 5,000 two-qubit gates for its
+    120-qubit Nighthawk (7,500 aimed for by end 2026; noted in the bank under IBM). What fits: one layer on about
+    16 stocks (3,341); 6 stocks holding 2 takes 397. Sure search of the best mix: about 1,144 rounds.
+  - How to say it: a quantum computer speeds a search, it does not add information; the score says how much a mix
+    moves, not which way; at this size an ordinary computer has the exact answer at once. Offered, not started: a
+    tiny version (6 to 16 stocks) on IBM's real machine, key only through the secure form.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1304,6 +1339,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
   more information did not help; the pairs it "uses together" did not come back in the other half of the data.
+- A trading routine written for a quantum computer (2026-12-14): see "The seventh run" there. It picks 5 of
+  fifty by a Grover-mixer search, simulated exactly; $446.34 from $500; the search works, is not needed at this
+  size, and a score with no direction in it finds mixes with no direction in them. About 53,000 two-qubit gates
+  on a real layout against the 5,000 IBM states.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

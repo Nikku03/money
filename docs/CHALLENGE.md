@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The seven answers, side by side.**
+**The eight answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -534,6 +534,7 @@ or a run in a month not yet lived.
 | October, nothing borrowed, options allowed | S1h, chosen among 92 rules | $79.40 (the same run) |
 | November 2-30, $500, nothing borrowed, a learner | T3-PB-how-10-all, the lightly tangled network's choice among 108 | $425.25 from $500 |
 | November 2-30, $500, nothing borrowed, the learner with wider information, fifty small caps | T4-W-how-5, the network's choice among 48 | $444.53 from $500 |
+| November 2-30, $500, nothing borrowed, the mix chosen by a routine written for a quantum computer, fifty small caps | Q-w50, the choice among 4 | $446.34 from $500 |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -778,3 +779,139 @@ nothing alone either. That is one list of survivors, weekly holds and one networ
 data is worthless to those who have it faster, cleaner and with what is missing here (analysts, options, news,
 order flow). One month is one draw, so the loss says as little about skill as a gain would have. Paper only:
 nothing here places an order.
+
+## November once more: a routine written for a quantum computer chooses the mix (2026-12-14)
+
+Asked for on 2026-12-14, after the sixth run: "i think we need an algorithm for trading needed for quantum
+computer."
+
+    python -m brain challenge7 angles     # fit and freeze the angles on closes of 2022-07 to 2023-12
+    python -m brain challenge7 study      # 34 months to 2026-10; reads nothing after 2026-10-30
+    python -m brain challenge7 run        # 2026-11-02 to 2026-11-30, once
+    python -m brain challenge7 show | after | gates
+    python research/quantum/qpick_compile.py 50 5 3     # the gate count by IBM's open compiler (needs qiskit)
+
+The fifth and sixth runs used the quantum machine's way of storing a state as a learner on an ordinary computer.
+This run uses a routine that is written as gates for a quantum computer (`brain/qpick.py`, `brain/challenge7.py`).
+
+**What a quantum computer can and cannot do for a trader.** It does not see tomorrow and it adds no information.
+What it speeds up is calculation, above all a search among very many combinations. In trading that is the choice
+of the mix: which 5 of the fifty small caps to hold, 2,118,760 ways. So that is the job the routine is given.
+
+**The routine.** One qubit a stock: 1 is held, 0 is not. Every mix of 5 gets a score fixed beforehand, lower is
+better: `(1 - w) x risk - w x reading`, where risk is how much the five together moved over the last 250
+sessions (each pair's tie pulled halfway to the average tie) and the reading is the sixth run's network's.
+The machine starts with every mix of 5 equally likely, then three times turns each mix by its score and reflects
+about the equal state, so that good mixes add up and the rest cancel. Reading the qubits gives one mix; it is read
+100 times and the best by the score is held. This is a known routine (the Quantum Alternating Operator Ansatz
+with a Grover mixer, Baertschi and Eidenbenz 2020) on the textbook problem of portfolio choice. Its angles were
+fitted on closes of 2022-07 to 2023-12 and frozen (`research/challenge/angles7.json`).
+
+**Simulated exactly, and checked three ways.** The machine never leaves the mixes of 5, so its state is one
+number a mix: about two million numbers, not 2^50. The unit tests check that short list against the full list,
+gate by gate, on small cases; IBM's open compiler (Qiskit 2.6.3), given the same gate list, read each mix with the
+same chances. Nothing here ran on a real quantum computer.
+
+**The candidates and the choice.** Four: w = 0, 0.25, 0.5, 0.75 (how much of the score is the reading), each at 3
+layers and 100 readings. The fifth run's trader and its order of choice, unchanged. Beside each, not candidates:
+the exact best mix (every mix checked: what a perfect search would hold), greedy (one stock at a time), the best
+of 100 blind tries, and the smallest machine (1 layer, 1 reading). The rules, the readings R1-R6 and what the
+agent knew were committed before the study (3ae4dca), the declared candidate before November (77d4456).
+
+### What the study said (34 months, 2024-01 to 2026-10; `research/challenge/study7-2026-11.json`)
+
+158 trading closes; 46 to 49 of the fifty on the menu; 1,906,884 mixes in the middle case.
+
+**R1, the search works as designed, and is not needed.** At 3 layers one reading of the machine landed in the
+best 0.1% of mixes 0.56% of the time with the risk-only score and 1.9% with the half-and-half score, against
+0.1% for a blind draw and 4.8% for Grover's rate (the best any plain quantum search does in three rounds). The
+best of 100 readings stood, in the middle case, at 0.13% of all mixes with the risk-only score (0% is the exact
+best) against 0.69% for 100 blind tries: about five times closer (the picks actually drawn stood at 0.03% to
+0.09% across the four scores). One reading alone stood at 57%, worse than a blind draw's 50%: angles fitted to
+make the best mixes likely make some poor ones likely too. And beside it: greedy, which an ordinary
+computer does in no time, found the exact best mix at 86% to 99% of closes, and checking every one of the two
+million mixes took an ordinary computer 0.24 seconds.
+
+**R2, the frozen angles carried over for some scores and not for others.** One reading in the best 0.1%, on
+the closes the angles were fitted on and then on the study's: risk only, 1.22% then 0.56% at 3 layers (2.44% then
+0.62% at 5); half and half, 1.79% then 1.92%. Where the spread of the scores changed shape, the angles aged.
+
+**R3, the score says how much, not which way.** Over all mixes at each close, the forecast risk agreed with the
+risk that followed: +0.39, above zero at 155 of 157 closes. The score did not agree with the trade that followed:
++0.0005 with risk only (above zero at 76 of 157 closes), +0.015 half and half (86 of 157, p 0.13), +0.021 at
+w 0.75 (84 of 157, p 0.21). With risk only the routine's pick stood at 19% among all mixes in the risk that
+followed (0% is the calmest) and at 49% in the trade (50% is the middle).
+
+**R4, in dollars a better search made nothing.** Mean month-end from $500:
+
+| the score | the routine | exact best mix | greedy | 100 blind tries | the smallest machine |
+|---|---|---|---|---|---|
+| w 0 (risk only) | $499.79 | $500.20 | $499.14 | $493.40 | $506.23 |
+| w 0.25 | $498.51 | $496.99 | $497.04 | $497.39 | $486.45 |
+| w 0.5 | $501.43 | $503.13 | $502.29 | $495.31 | $504.44 |
+| w 0.75 | $501.42 | $503.52 | $504.62 | $505.53 | $501.77 |
+
+The fifty held in equal parts: $506.86; IWM $506.26; SPY $507.52; the sixth run's rule $522.38 (its own study's
+choice, flattered there). No candidate, and no exact best mix, ended a study month ahead of simply holding all
+fifty. The routine was ahead of blind tries in 21, 15, 19 and 12 of 34 months (p 0.11 to 0.97): no difference.
+With twenty other seeds the routine's mean month-end ran from $492.20 to $508.98 across the four scores: one
+seed's luck is as large as any difference in the table.
+
+**R5, what a real machine needs.** 50 qubits for the stocks and 48 spare. By this repo's plain count 2,056
+two-qubit gates to make every mix equally likely, then 7,138 a layer: 23,470 for the three layers. IBM's
+compiler agrees (22,630 where any two qubits can meet) and gives 53,155 on a 10 x 12 square grid, where only
+neighbours meet. IBM says its 120-qubit Nighthawk chip can run circuits of up to 5,000 two-qubit gates, with
+7,500 aimed for by the end of 2026 and 15,000 by 2028
+([IBM, November 2025](https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance)).
+So the routine as run here is about ten times too long for it; what fits is one layer on about 16 stocks (3,341
+gates on the grid; 20 stocks take 5,396), and 6 stocks holding 2 takes 397. To be sure of the single best mix a plain quantum
+search needs about 1,144 rounds, some eight million gates: a job for an error-corrected machine, for an answer
+the ordinary computer has in a quarter of a second.
+
+**The choice** by the declared order: Q-w50 (mean $501.43, median $503.89, worst $433.85); then Q-w00 $499.79
+and Q-w25 $498.51; Q-w75 was out (its worst month ended at $418.52). The best of four, on a list of survivors.
+
+### The November run (2026-11-02 to 2026-11-30, 20 sessions, run once on 2026-12-14)
+
+| open | sold | bought | place of the pick among all mixes |
+|---|---|---|---|
+| Nov 2 | | HP, AWR, ANDE, THRM, PRSU, $100.00 each | 0.025% |
+| Nov 9 | HP $83.35, AWR $103.55, ANDE $85.86, THRM $95.12, PRSU $99.16 | GNTX, TDS, RNST, TR, SVC, $93.41 each | 0.011% |
+| Nov 16 | GNTX $90.33, TDS $86.53, RNST $94.25, TR $92.11, SVC $102.43 | FCN, AWR, AEO, PRSU, ATLC, $93.13 each | 0.028% |
+| Nov 20 | FCN $93.01, AWR $90.68, AEO $90.66, PRSU $85.14, ATLC $86.86 | nothing: the floor | |
+
+Closes: $493.80, $484.98, $474.63, $462.10, $465.06; $464.53, $466.45, $462.47, $459.03, $464.14; $460.64,
+$458.00, $463.65, $447.51 (the floor: 10% under the start); cash from November 20.
+
+**End: $446.34 from $500** (costs $4.09).
+
+**R6, beside it** (the same sessions; not candidates): cash $500.00; the small-cap fund (IWM) held $485.24; the
+fifty held in equal parts $484.91; SPY held $482.05; the exact best mix by the same score $473.36; greedy
+$473.36; the best of 100 blind tries $476.16; the smallest machine $510.50 (one draw: its twenty other seeds
+ended between $434.82 and $514.17); the sixth run's rule $444.53 (the same figure as its own run).
+
+**After the fact** (hindsight, not a choice). By score, the routine and the exact best mix: risk only $485.54
+and $487.90; w 0.25 $486.23 and $482.59; w 0.5 $472.17 and $473.36; w 0.75 $446.41 and $448.51. So even the
+calmest mix only matched holding all fifty in a falling month, and the more of the score was the reading, the
+more it lost. The declared candidate with twenty other seeds ended between $439.39 and $497.67 (the middle one
+$467.03, none above $500); 100 blind tries with the same seeds between $445.11 and $513.47 (the middle $468.96).
+
+**One flaw, found after the run.** The stream the random readings come from depends on where the weight stands
+in the list being run. The run passes the declared weight alone; the after-the-fact table passes all four. So
+with the same seed the table's line for the declared candidate ($472.17) is another draw of the same machine
+than the run's own ($446.34). The run stands as run, and the code is left so that both can be made again. Both
+sit inside what twenty other seeds gave: which near-best mix happens to be read moved the month's end by tens
+of dollars.
+
+**What this does and does not show.** The routine does what it was built for: it finds low-score mixes several
+times faster than blind tries, as the theory says it should, and it is a real circuit that IBM's compiler
+accepts. It did not trade better, for three reasons that do not depend on the month. First, at this size the
+search is not hard: an ordinary computer has the exact best mix in a quarter of a second, and greedy nearly
+always finds it. Second, the best mix by the score was not a better holding: the score says how much a mix will
+move, which is forecastable, and not which way, which this repo has not found forecastable. A faster search for
+the best of a score with no direction in it finds mixes with no direction in them. Third, today's machines cannot
+run it: about 53,000 two-qubit gates on a real layout against the 5,000 IBM states. Where a quantum computer
+could matter for a mix is a size no ordinary computer can check (hundreds of stocks, many held), and there the
+known speed-up of a plain search is a square root, which does not turn an impossible count into a possible one;
+whether cleverer quantum routines help there is an open research question, not something this run tested. One
+month is one draw, on a list of survivors, with one seed. Paper only: nothing here places an order.
