@@ -1176,6 +1176,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     +7.1e-3; 128: +3.88e-3 / +3.83e-3; 256: +1.89e-3 / +1.88e-3 (167,663 numbers = 1.34 MB: 1 part in 114 of
     the full list, 1 in 25,600 of the plain list; 242 s on one core). The error halves each time the tables
     double; nitrogen (same count of arrangements) was inside the mark at 128.
+    After the fact, no pass mark: one start carried on to tables of 512 came to +9.9e-4 against block2's
+    figure, inside the mark, with 490,386 numbers = 3.92 MB (1 part in 39 of the full list) after 39 minutes
+    on one core (`out/iron_run_more_atom_0.out`). That rests on block2's figure being within 0.0006 of the
+    true lowest energy; it moved 0.00002 when its own tables doubled.
   - The reference: block2 (the spin rule built in), lowest state of total spin 0: -3318.74394493 at tables of
     500, -3318.74396500 at 1,000. It moved 2.0e-5, more than the 1e-5 I had allowed, so it is an upper limit and
     not a settled reference; since both methods only come down from above, the miss stands either way. The
@@ -1183,6 +1187,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     spin 1 is 0.00108 above the lowest, spin 2 0.00309, spin 3 0.00594, spin 4 0.00951, spin 5 0.02519; block2's
     spin 5 equals the full list's to 1.8e-10. Six states sit within 0.025 hartree: that crowding is what makes
     this harder than nitrogen.
+    The full list's own run on the 19 million arrangements: a first try was cut off by its time limit with
+    nothing printed; a second from random starts was stopped after 35 minutes and 59 rounds, 3 hartree above
+    block2 and not moving (`out/iron_ref_exact_random.out`): a random start works on 8,008 arrangements and not
+    on 19 million.
   - I3 holds: with the orbitals as built (spread over the atoms) the worse error is 7.0e-2, 3.6e-2, 2.7e-2,
     2.6e-2 at 32 to 256, against 2.1e-2, 8.3e-3, 3.9e-3, 1.9e-3 for the atom-like ones: fourteen times worse
     at 256. The 'talk' order by itself laid the atom-like orbitals out as iron 1 (5), the sulfurs (6), iron 2 (5).

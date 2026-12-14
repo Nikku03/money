@@ -1,0 +1,13 @@
+The full list's run with 11 up and 11 down from random starts (python iron_ref.py exact 0), stopped by hand after 35 minutes.
+It did not settle and was nowhere near: after 59 rounds its energy (without the frozen electrons' part) was -94.567
+where block2's lowest state is at -97.534, and its leftover had not moved from 1.44. A random start works on the
+8,008-arrangement list (I1) and not on 19 million. Every eighth round of its log:
+davidson 0 2  |r|= 1.44  e= [-94.56714187 -94.56681748]  max|de|= -94.6  lindep=    1
+davidson 1 4  |r|= 1.44  e= [-94.56714603 -94.56682467]  max|de|= -7.19e-06  lindep= 0.785
+davidson 7 4  |r|= 1.44  e= [-94.56717211 -94.56683296]  max|de|= -4.07e-07  lindep= 0.168
+davidson 15 8  |r|= 1.44  e= [-94.56717381 -94.56683568]  max|de|= -1.07e-07  lindep= 0.409
+davidson 23 12  |r|= 1.44  e= [-94.56718907 -94.56684814]  max|de|= -2.6e-06  lindep= 0.627
+davidson 31 4  |r|= 1.44  e= [-94.56719286 -94.56685435]  max|de|= -3.86e-07  lindep= 0.759
+davidson 39 8  |r|= 1.44  e= [-94.56719915 -94.56686021]  max|de|= -1.26e-06  lindep= 0.683
+davidson 47 12  |r|= 1.44  e= [-94.56721839 -94.5668853 ]  max|de|= -2.34e-06  lindep= 0.862
+davidson 55 4  |r|= 1.44  e= [-94.56722008 -94.566887  ]  max|de|= -1.54e-07  lindep= 0.279

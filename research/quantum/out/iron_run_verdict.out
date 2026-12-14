@@ -7,3 +7,4 @@ Reference: block2's lowest state (total spin 0) at tables of 1,000, -3318.743965
    lowest any run went against the reference: +1.9e-03 (a run cannot truly go below the lowest state; -1e-6 or lower would put the reference in doubt)
 I2 FAILED: the worse start is +1.89e-03 at tables of 256, outside the pass mark of 0.0016
 I3 holds: 'atom' against 'built', worse error by table size: 32: 2.1e-02 / 7.0e-02, 64: 8.3e-03 / 3.6e-02, 128: 3.9e-03 / 2.7e-02, 256: 1.9e-03 / 2.6e-02
+After the fact, no pass mark: one start of the 'atom' set carried on past 256 (out/iron_run_more_atom_0.out): 256: +1.95e-03 with 170,520 numbers = 1.36 MB   512: +9.92e-04 with 490,386 numbers = 3.92 MB

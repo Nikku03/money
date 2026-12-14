@@ -646,3 +646,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   default for open shells; PySCF's exact routine stopping on the second-lowest state, which our solver
   undercut by 0.00128). block2's reference moved 2.0e-5 between tables of 500 and 1,000, outside the 1e-5 I
   had allowed. Three jobs with 4 threads each slowed the solver thirty times: one thread a process.
+- Experiment 34, after the fact: one start carried on to tables of 512 is +9.9e-4 from block2's figure, inside
+  the pass mark, with 3.92 MB (39 minutes on one core). The full list's run from random starts did not settle
+  (stopped after 35 minutes, 3 hartree above); block2's figure stays an upper limit.

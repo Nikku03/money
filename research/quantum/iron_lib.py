@@ -42,17 +42,19 @@ def piece(ligands=False, basis='def2-svp'):
         np.savez(f, K=K, up=(ne + 10) // 2, down=(ne - 10) // 2, hf=mf.e_tot, sits=np.array(sits), hb=hb, eb=eb, cb=cb, ha=ha, ea=ea, ca=ca, atoms=mol.natm, electrons=mol.nelectron, nao=mol.nao)
     z = np.load(f); return {'K': int(z['K']), 'nel': (int(z['up']), int(z['down'])), 'hf': float(z['hf']), 'sits': [str(x) for x in z['sits']], 'atoms': int(z['atoms']), 'electrons': int(z['electrons']), 'nao': int(z['nao']),
                             'built': (z['hb'], z['eb'], float(z['cb'])), 'atom': (z['ha'], z['ea'], float(z['ca']))}
-def exact(h, eri, ecore, nel, roots=4, spin=None, tol=1e-11, cycles=800, seed=0, space=12, talk=False):
+def exact(h, eri, ecore, nel, roots=4, spin=None, tol=1e-11, cycles=800, seed=0, space=12, talk=False, start='random'):
     """The full list (PySCF): the lowest of `roots` states, each started from a random list. From its default start
     the program can stop on a higher state of another symmetry: it did here, 0.00128 above the lowest, which the
     whole 8,008 x 8,008 matrix confirmed (out/iron_run_easy_first.out). `spin` adds the usual penalty that pushes
     away every state whose total spin is not `spin` (used for the 19-million list, where states of other spin
-    crowd the bottom). Returns the lowest energy, its S(S+1), whether every state settled, and all the energies."""
+    crowd the bottom). On that list a random start does not get anywhere (out/iron_ref_exact_random.out), so
+    `start='plain'` uses the program's own start there: the arrangements of lowest energy, which in the atom-like
+    orbitals have one iron's d electrons up and the other's down and belong to no one symmetry. Returns the lowest energy, its S(S+1), whether every state settled, and all the energies."""
     from pyscf import fci
     K = len(h); rng = np.random.default_rng(seed); ci0 = [x / np.linalg.norm(x) for x in rng.standard_normal((roots, comb(K, nel[0]), comb(K, nel[1])))]
     f = fci.direct_spin1.FCI(); f.conv_tol = tol; f.max_cycle = cycles; f.nroots = roots; f.max_memory = 11000; f.max_space = space; f.verbose = 5 if talk else 0
     if spin is not None: fci.addons.fix_spin_(f, shift=0.2, ss=spin * (spin + 1))
-    es, cs = f.kernel(h, eri, K, nel, ci0=ci0, ecore=ecore); es = np.atleast_1d(es); cs = cs if roots > 1 else [cs]; i = int(np.argmin(es))
+    es, cs = f.kernel(h, eri, K, nel, ci0=ci0 if start == 'random' else None, ecore=ecore); es = np.atleast_1d(es); cs = cs if roots > 1 else [cs]; i = int(np.argmin(es))
     return float(es[i]), float(fci.spin_op.spin_square(cs[i], K, nel)[0]), bool(np.all(f.converged)), [float(x) for x in es]
 def block2_spin(h, eri, ecore, nelec, spin, bonds=(500, 1000), threads=int(os.environ.get('OMP_NUM_THREADS', 4))):
     """The independent program (block2, spin rule built in): the lowest state of total spin `spin`/2, at two table sizes."""

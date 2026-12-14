@@ -3,8 +3,8 @@ python iron_ref.py ladder   block2 (the same kind of table method, compiled, wit
                             state of each total spin 0 to 5, at tables of 500 then 1,000, 'atom' orbitals in 'talk'
                             order. Its spin-5 answer is held against the full list's (8,008 arrangements).
 python iron_ref.py exact S  the full list (PySCF) with 11 electrons up and 11 down: 19,079,424 arrangements; the two
-                            lowest states of total spin S, from random starts. `verdict` uses it only if S is the
-                            spin block2 finds lowest.
+                            lowest states of total spin S, from random starts (add `plain` for the program's own
+                            start). `verdict` uses it only if it settled and S is the spin block2 finds lowest.
 Each writes its numbers to var/quantum_iron/ref_ladder.json or ref_exact.json, which iron_run.py reads.
 One spin of the ladder takes block2 some twenty minutes here, so the spins were run as separate processes:
 python iron_ref.py spin S big   (tables of 500 then 1,000)      python iron_ref.py spin S   (tables of 500 only)
@@ -31,6 +31,6 @@ elif sys.argv[1] == 'gather':
     print(f"lowest: total spin {low} at {best[low]:.8f}" + ("" if sp[low]['e1000'] is not None else "  (NOT run at tables of 1,000)"))
     json.dump({'exact_spin5': ex5, 'ladder': {str(S): (best[S], sp[S]['e500']) for S in range(6)}, 'at1000': [S for S in range(6) if sp[S]['e1000'] is not None]}, open(os.path.join(HOME, 'ref_ladder.json'), 'w'))
 else:
-    low = int(sys.argv[2]); nel = ((up + down) // 2, (up + down) // 2); e, ss, ok, all_ = exact(h, eri, ecore, nel, roots=2, spin=low, tol=1e-10, cycles=300, space=8, talk=True)
-    print(f"full list, {nel[0]} up and {nel[1]} down, {full_list2(K, nel):,} arrangements, the two lowest states of total spin {low} from random starts: {e:.8f} and {max(all_) - e:+.6f}; S(S+1) of the lower {ss:.4f}; settled: {ok}   ({time.time() - t0:.0f}s)", flush=True)
+    low = int(sys.argv[2]); nel = ((up + down) // 2, (up + down) // 2); e, ss, ok, all_ = exact(h, eri, ecore, nel, roots=2, spin=low, tol=1e-9, cycles=150, space=8, talk=True, start=sys.argv[3] if len(sys.argv) > 3 else 'random')
+    print(f"full list, {nel[0]} up and {nel[1]} down, {full_list2(K, nel):,} arrangements, the two lowest states of total spin {low} from {'random starts' if len(sys.argv) < 4 else 'the program own start'}: {e:.8f} and {max(all_) - e:+.6f}; S(S+1) of the lower {ss:.4f}; settled: {ok}   ({time.time() - t0:.0f}s)", flush=True)
     json.dump({'exact': e, 'ss': ss, 'settled': ok, 'seconds': time.time() - t0, 'spin': low, 'second': max(all_)}, open(os.path.join(HOME, 'ref_exact.json'), 'w'))
