@@ -31,6 +31,6 @@ elif sys.argv[1] == 'gather':
     print(f"lowest: total spin {low} at {best[low]:.8f}" + ("" if sp[low]['e1000'] is not None else "  (NOT run at tables of 1,000)"))
     json.dump({'exact_spin5': ex5, 'ladder': {str(S): (best[S], sp[S]['e500']) for S in range(6)}, 'at1000': [S for S in range(6) if sp[S]['e1000'] is not None]}, open(os.path.join(HOME, 'ref_ladder.json'), 'w'))
 else:
-    low = int(sys.argv[2]); nel = ((up + down) // 2, (up + down) // 2); e, ss, ok, all_ = exact(h, eri, ecore, nel, roots=2, spin=low, tol=1e-10, cycles=300, space=8)
+    low = int(sys.argv[2]); nel = ((up + down) // 2, (up + down) // 2); e, ss, ok, all_ = exact(h, eri, ecore, nel, roots=2, spin=low, tol=1e-10, cycles=300, space=8, talk=True)
     print(f"full list, {nel[0]} up and {nel[1]} down, {full_list2(K, nel):,} arrangements, the two lowest states of total spin {low} from random starts: {e:.8f} and {max(all_) - e:+.6f}; S(S+1) of the lower {ss:.4f}; settled: {ok}   ({time.time() - t0:.0f}s)", flush=True)
     json.dump({'exact': e, 'ss': ss, 'settled': ok, 'seconds': time.time() - t0, 'spin': low, 'second': max(all_)}, open(os.path.join(HOME, 'ref_exact.json'), 'w'))
