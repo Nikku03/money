@@ -1129,6 +1129,17 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   do); a full cell from basic physics no, for any computer; cells are simulated in layers, with quantum
   physics only for small hot spots, and that works because most of a cell is lightly tangled; and a quantum
   computer is not a general speed-up for world problems.
+- Asked (2026-12-14): "why are 2200 qubits needed for an enzyme working?" Two web searches, no run. The
+  FeMoco models are 54 orbitals, or 113 electrons in 76 orbitals (about 1e35 arrangements, about 35 open
+  shells; Li, Li, Dattani, Umrigar, Chan, J. Chem. Phys. 2019): two seats an orbital, so 108 or 152 qubits
+  hold the electrons (my arithmetic). The tensor-hypercontraction estimate (Lee and others, PRX Quantum 2021)
+  lists 2,142 and 2,196 logical qubits (5.3e9 and 3.2e10 Toffoli gates), about four million physical qubits
+  and under four days; the paper's own table was not opened, so that the rest is workspace (the energy
+  read-out, looking up the energy rule's numbers, scratch for sums) is the usual design of such algorithms,
+  not read from it. About 1,800 noisy qubits stand behind each error-corrected one. Also found: table
+  methods on ordinary computers (DMRG, tables of 6,000 to 10,000, about 2,000 cores) work on the same
+  76-orbital model, and a 2026 preprint (arXiv 2601.04621, Zhai and others) claims its ground-state energy
+  to about chemical accuracy classically; preprint, abstract only, not verified.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

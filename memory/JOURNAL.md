@@ -633,3 +633,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   looked up the minimal-cell simulations and the FeMoco estimates; answered that small physics yes, a full
   cell from basic physics no for any computer, cells are simulated in layers. In MEMORY.md after the
   100-qubit note.
+- The person asked why an enzyme's centre needs 2,200 qubits: about 110 to 150 hold the electrons, the rest
+  is workspace; and table methods on ordinary computers are working on the same model. In MEMORY.md after
+  the cell note.
