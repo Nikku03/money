@@ -141,7 +141,11 @@ CONTROLS = _grid(("T1", "L", "G"))              # beside them, for comparison
 BY_KEY = {c.key: c for c in (*CANDIDATES, *CONTROLS)}
 
 # The combination for November: set after the study was read, committed, then ``run`` is run once.
-DECLARED: str | None = None
+# Declared 2026-12-14 from research/challenge/study5-2026-11.json (22 months, 2025-01 to 2026-10, nothing after
+# 2026-10-30 read): 56 of the 108 kept their worst month at $425 or more; of those the highest mean month-end was
+# T3-PB-how-10-all ($544.49; median $529.41; worst $427.10; up in 16 of 22). The mean leans on one month ($956 in
+# June 2025, two real jumps: Nektar and Vor Bio). The middle combination of the grid ended at $500.88.
+DECLARED: str | None = "T3-PB-how-10-all"
 
 
 @dataclass
