@@ -54,7 +54,7 @@ def exact(h, eri, ecore, nel, roots=4, spin=None, tol=1e-11, cycles=800, seed=0)
     if spin is not None: fci.addons.fix_spin_(f, shift=0.2, ss=spin * (spin + 1))
     es, cs = f.kernel(h, eri, K, nel, ci0=ci0, ecore=ecore); es = np.atleast_1d(es); cs = cs if roots > 1 else [cs]; i = int(np.argmin(es))
     return float(es[i]), float(fci.spin_op.spin_square(cs[i], K, nel)[0]), bool(np.all(f.converged)), [float(x) for x in es]
-def block2_spin(h, eri, ecore, nelec, spin, bonds=(500, 1000), threads=4):
+def block2_spin(h, eri, ecore, nelec, spin, bonds=(500, 1000), threads=int(os.environ.get('OMP_NUM_THREADS', 4))):
     """The independent program (block2, spin rule built in): the lowest state of total spin `spin`/2, at two table sizes."""
     import tempfile; from pyblock2.driver.core import DMRGDriver, SymmetryTypes
     K = len(h); d = DMRGDriver(scratch=tempfile.mkdtemp(prefix="block2_"), symm_type=SymmetryTypes.SU2, n_threads=threads); d.initialize_system(n_sites=K, n_elec=sum(nelec), spin=spin)

@@ -1,0 +1,11 @@
+The first layout of the hard runs (python iron_run.py hard: both starts in one process, the two sets one after the
+other), stopped by hand during tables of 128 after 11 minutes, with the reference programs running beside it.
+Kept as it stood; the same runs were then made side by side (iron_run_atom_0.out and the others).
+
+I2  Equal up and down (11 and 11): 19,079,424 arrangements = 152.6 MB at 8 bytes a number; stored plainly, 2^32 numbers = 34.4 GB
+    (energies as the runs go; the references are read afterwards by: python iron_run.py verdict)
+   'atom' orbitals, order [8, 9, 2, 14, 15, 3, 5, 12, 13, 0, 4, 10, 7, 1, 6, 11]  (Fe1 Fe1 Fe1 Fe1 Fe1 S4 S3 S4 S3 S4 S3 Fe2 Fe2 Fe2 Fe2 Fe2): 46,141 terms, largest index of the energy tables 562
+      tables up to  32: energy -3318.72306656 / -3318.72304312   largest table used  32   numbers     5,013      4s
+         first start's tables, 5,013 numbers: 8 bytes each 0.040 MB; rounded to 4 bytes: 0.020 MB, energy moves +2.4e-11; 2 bytes: 0.010 MB, energy moves +2.3e-07; 1 byte: 0.005 MB, energy moves +1.9e-04
+      tables up to  64: energy -3318.73570155 / -3318.73683049   largest table used  64   numbers    16,924    126s
+         first start's tables, 16,924 numbers: 8 bytes each 0.135 MB; rounded to 4 bytes: 0.068 MB, energy moves -3.5e-11; 2 bytes: 0.034 MB, energy moves -5.3e-08; 1 byte: 0.017 MB, energy moves +2.4e-04

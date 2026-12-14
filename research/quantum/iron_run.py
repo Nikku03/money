@@ -25,10 +25,13 @@ test has 20 orbitals and a published shape; the enzyme centre has 76.
 Run as: python iron_run.py easy      python iron_run.py hard      then, with the references in: python iron_run.py verdict
 (the hard runs print their energies and keep them in var/quantum_iron/run_hard.json; the references are read only
 by `verdict`, so the runs and the references can be computed at the same time)
-After the fact: python iron_run.py after"""
+After the fact: python iron_run.py after
+The hard runs proved some ten times slower than nitrogen's (out/iron_run_hard_stopped.out: stopped during tables of
+128), so the same four runs (two sets, two starts, same sizes, same schedule) were run side by side, one process
+each on one core: python iron_run.py one atom 0   (and atom 1, built 0, built 1); `verdict` gathers them."""
 import sys, time, json; from iron_lib import *
 p = piece(); K = p['K']; up, down = p['nel']; MARK = 1.6e-3; half = ((up + down) // 2, (up + down) // 2)
-def run(name, nel, chis, ref, starts=(0, 1), sizes=False):
+def run(name, nel, chis, ref, starts=(0, 1), sizes=False, each=None):
     h, eri, ecore = p[name]; ms = []
     for sd in starts: m, perm, nterms, big = machine(h, eri, ecore, nel, sd); ms.append(m)
     where = "  (" + " ".join(p['sits'][i].split()[0] for i in perm) + ")" if name == 'atom' else ""
@@ -44,6 +47,7 @@ def run(name, nel, chis, ref, starts=(0, 1), sizes=False):
                                  ('1 byte', 1, lambda a: np.round(a / np.abs(a).max() * 127) * np.abs(a).max() / 127)):
                 m.A = [f(a) for a in keep]; line.append(f"{label}: {n * by / 1e6:.3f} MB, energy moves {m.energy() - e0:+.1e}"); m.A = keep
             print(f"         first start's tables, {n:,} numbers: 8 bytes each {n * 8 / 1e6:.3f} MB; rounded to " + "; ".join(line), flush=True)
+        if each: each(rows)
     return rows
 if sys.argv[1] == 'easy':
     print(f"I1  All ten d electrons parallel ({up} up, {down} down): {full_list2(K, (up, down)):,} arrangements. Mean field {p['hf']:.8f}"); ex = {}; ok = True
@@ -63,6 +67,9 @@ elif sys.argv[1] == 'hard':
     N = full_list2(K, half); print(f"I2  Equal up and down ({half[0]} and {half[1]}): {N:,} arrangements = {N * 8 / 1e6:.1f} MB at 8 bytes a number; stored plainly, 2^{2 * K} numbers = {2 ** (2 * K) * 8 / 1e9:.1f} GB")
     print("    (energies as the runs go; the references are read afterwards by: python iron_run.py verdict)"); chis = (32, 64, 128, 256); a = run('atom', half, chis, None, sizes=True)
     print("I3  The same with the orbitals as built (spread over the atoms):"); b = run('built', half, chis, None); json.dump({'atom': a, 'built': b}, open(os.path.join(HOME, 'run_hard.json'), 'w'))
+elif sys.argv[1] == 'one':
+    name, sd = sys.argv[2], int(sys.argv[3]); out = os.path.join(HOME, f"run_{name}_{sd}.json"); print(f"One start ({sd}) of the '{name}' set, {half[0]} up and {half[1]} down; energies as the run goes")
+    run(name, half, (32, 64, 128, 256), None, starts=(sd,), sizes=(name == 'atom' and sd == 0), each=lambda rows: json.dump(rows, open(out, 'w')))
 else:
     f = os.path.join(HOME, 'ref_exact.json'); lad = json.load(open(os.path.join(HOME, 'ref_ladder.json'))); es = {int(S): v for S, v in lad['ladder'].items()}; low = min(es, key=lambda S: es[S][0]); N = full_list2(K, half)
     r = json.load(open(f)) if os.path.exists(f) else None; print(f"block2 against the full list where the list is small (all ten d electrons parallel): {es[5][0] - lad['exact_spin5']:+.1e}")
@@ -70,10 +77,16 @@ else:
     else:
         ref = es[low][0]; moved = abs(es[low][1] - es[low][0]); print(f"Reference: block2's lowest state (total spin {low}) at tables of 1,000, {ref:.8f}; it moved {moved:.1e} from tables of 500 ({'under' if moved < 1e-5 else 'NOT under'} the 1e-5 allowed). The full list's run " + ("did not settle" if r else "had not finished"))
     order_ = sorted(es, key=lambda S: es[S][0]); print(f"   the ladder of total spins, hartree above the lowest (block2): " + ", ".join(f"spin {S}: {es[S][0] - es[low][0]:.6f}" for S in order_))
-    d = json.load(open(os.path.join(HOME, 'run_hard.json'))); rows = {k: [(c, max((e - ref for e in en), key=abs), n) for c, en, n in v] for k, v in d.items()}
-    for k in ('atom', 'built'): print(f"   '{k}' orbitals, error by table size (two starts): " + "   ".join(f"{c}: " + " / ".join(f"{e - ref:+.2e}" for e in en) for c, en, n in d[k]))
+    d = {}
+    for k in ('atom', 'built'):
+        one = [json.load(open(g)) for g in (os.path.join(HOME, f"run_{k}_{sd}.json") for sd in (0, 1)) if os.path.exists(g)]
+        d[k] = [(x[0][0], [y[1][0] for y in x], max(y[2] for y in x)) for x in zip(*one)] if len(one) == 2 else []
+    if all(len(v) == 0 for v in d.values()): d = json.load(open(os.path.join(HOME, 'run_hard.json')))
+    rows = {k: [(c, max((e - ref for e in en), key=abs), n) for c, en, n in v] for k, v in d.items()}
+    for k in ('atom', 'built'): print(f"   '{k}' orbitals ({len(d[k])} of 4 table sizes run from both starts), error by table size (two starts): " + "   ".join(f"{c}: " + " / ".join(f"{e - ref:+.2e}" for e in en) for c, en, n in d[k]))
     a, b = rows['atom'], rows['built']; hit = [(c, w, n) for c, w, n in a if abs(w) < MARK]; under = min(min(e - ref for e in en) for v in d.values() for c, en, n in v)
     print(f"   lowest any run went against the reference: {under:+.1e} (a run cannot truly go below the lowest state; -1e-6 or lower would put the reference in doubt)")
     if hit: c, w, n = hit[0]; print(f"I2 holds: inside the pass mark at tables of {c} (worse start {w:+.2e}) with {n:,} numbers = {n * 8 / 1e6:.3f} MB: 1 part in {N / n:,.0f} of the full list, 1 in {2 ** (2 * K) / n:,.0f} of the plain list")
-    else: print(f"I2 FAILED: the worse start is {a[-1][1]:+.2e} at tables of {a[-1][0]}, outside the pass mark of {MARK}")
-    better = all(abs(x[1]) < abs(y[1]) for x, y in zip(a, b)); print(f"I3 {'holds' if better else 'FAILED'}: 'atom' against 'built', worse error by table size: " + ", ".join(f"{x[0]}: {abs(x[1]):.1e} / {abs(y[1]):.1e}" for x, y in zip(a, b)))
+    elif len(a) == 4: print(f"I2 FAILED: the worse start is {a[-1][1]:+.2e} at tables of {a[-1][0]}, outside the pass mark of {MARK}")
+    else: print(f"I2 not complete: not inside the pass mark at the {len(a)} sizes run so far")
+    better = all(abs(x[1]) < abs(y[1]) for x, y in zip(a, b)); full = len(a) == 4 and len(b) == 4; print(f"I3 {('holds' if better else 'FAILED') if full else ('not complete (' + ('so far holds' if better else 'already FAILED') + ')')}: 'atom' against 'built', worse error by table size: " + ", ".join(f"{x[0]}: {abs(x[1]):.1e} / {abs(y[1]):.1e}" for x, y in zip(a, b)))
