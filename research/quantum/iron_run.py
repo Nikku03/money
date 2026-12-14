@@ -73,7 +73,7 @@ elif sys.argv[1] == 'one':
 else:
     f = os.path.join(HOME, 'ref_exact.json'); lad = json.load(open(os.path.join(HOME, 'ref_ladder.json'))); es = {int(S): v for S, v in lad['ladder'].items()}; low = min(es, key=lambda S: es[S][0]); N = full_list2(K, half)
     r = json.load(open(f)) if os.path.exists(f) else None; print(f"block2 against the full list where the list is small (all ten d electrons parallel): {es[5][0] - lad['exact_spin5']:+.1e}")
-    if r and r['settled']: ref = r['exact']; print(f"Reference: the full list's exact answer {ref:.8f} (S(S+1) = {r['ss']:.3f}; {r['seconds']:.0f}s); block2's lowest (total spin {low}) is {es[low][0] - ref:+.1e} from it")
+    if r and r['settled'] and r.get('spin', low) == low: ref = r['exact']; print(f"Reference: the full list's exact answer {ref:.8f} (S(S+1) = {r['ss']:.3f}; {r['seconds']:.0f}s); block2's lowest (total spin {low}) is {es[low][0] - ref:+.1e} from it")
     else:
         ref = es[low][0]; moved = abs(es[low][1] - es[low][0]); print(f"Reference: block2's lowest state (total spin {low}) at tables of 1,000, {ref:.8f}; it moved {moved:.1e} from tables of 500 ({'under' if moved < 1e-5 else 'NOT under'} the 1e-5 allowed). The full list's run " + ("did not settle" if r else "had not finished"))
     order_ = sorted(es, key=lambda S: es[S][0]); print(f"   the ladder of total spins, hartree above the lowest (block2): " + ", ".join(f"spin {S}: {es[S][0] - es[low][0]:.6f}" for S in order_))
