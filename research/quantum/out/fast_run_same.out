@@ -1,0 +1,6 @@
+After the fact, no pass mark: the new solver's steps (4 cores, new energy check) with the OLD schedule, start 0, as experiment 34's run to 512 went. The answer should be the same; only the time changes.
+      tables up to  32: energy -3318.72306656  error +2.090e-02  from experiment 34's energy -1.6e-09  numbers     5,013     2.4s  (so far    2.4s)
+      tables up to  64: energy -3318.73570155  error +8.263e-03  from experiment 34's energy +1.2e-09  numbers    16,924     4.5s  (so far    6.9s)
+      tables up to 128: energy -3318.74008219  error +3.883e-03  from experiment 34's energy -1.3e-06  numbers    53,271    10.4s  (so far   17.2s)
+      tables up to 256: energy -3318.74201405  error +1.951e-03  from experiment 34's energy -2.7e-06  numbers   170,164    37.1s  (so far   54.3s)
+      tables up to 512: energy -3318.74297271  error +9.923e-04  from experiment 34's energy -1.1e-07  numbers   490,327   224.2s  (so far  278.5s)

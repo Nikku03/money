@@ -1,0 +1,5 @@
+New solver, 1 core, start 0
+      tables up to  32: energy -3318.70046715  error +4.350e-02  numbers     3,007     1.9s  (so far    1.9s, 543 products)
+      tables up to  64: energy -3318.73377798  error +1.019e-02  numbers    15,668     3.1s  (so far    4.9s, 1045 products)
+      tables up to 128: energy -3318.74000514  error +3.960e-03  numbers    51,981     8.8s  (so far   13.7s, 1531 products)
+      tables up to 256: energy -3318.74183283  error +2.132e-03  numbers   173,091    51.6s  (so far   65.2s, 2258 products)

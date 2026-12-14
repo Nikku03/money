@@ -1215,6 +1215,29 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   against 9.9e-4, each measured against block2 at tables of 1,000). Also said: three jobs at once had slowed
   each about thirty times, my scheduling mistake. A compiled core and the spin rule would gain several times;
   the eight-times law is the method's and stays.
+- Experiment 35 (2026-12-14: "ok, make it faster for protein interactions."; `fast_lib.py`, `fast_run.py`,
+  `out/fast_run_*.out`; readings F0-F3 committed in 3e28094 before the run). What it serves: the metal centres
+  inside proteins (iron-sulfur clusters), the part where electrons are tangled; whole-protein work (docking,
+  folding) is done with other tools. Three changes, none to the answer's rules: (1) the energy check's norm in
+  two steps (as written it cost the table size to the 4th power and was most of the reported time at 256 and
+  512), (2) the pair step's products on all four cores, one core each, (3) a new schedule: one shaken pair sweep
+  solved loosely, then one-orbital sweeps (`sweep1`, new) to polish; its settings chosen on nitrogen alone.
+  Measured on experiment 34's hard sector ('atom' orbitals, against block2's upper-limit figure):
+  - F0 holds: the one-orbital step lands on the exact easy-sector answer (+9.6e-11 / +1.5e-11).
+  - F1 FAILED, narrowly: at tables of 256 the new schedule's error is +2.132e-03 / +2.071e-03 against the old
+    schedule's +1.892e-03 / +1.885e-03 (12.7% and 9.9% looser; the mark was 10%).
+  - F2 holds: the run 32 -> 256, timed on this machine: 249 s as experiment 34 ran it; 65 s with the new solver
+    on one core (3.8 times); 41 s on four cores (6.0 times).
+  - F3 holds: carried to tables of 512 from both starts: +1.211e-03 / +1.210e-03 (mark 0.0015; the chemists'
+    0.0016), 114 s for that size, 156 s for the whole run, 549,890 numbers = 4.40 MB. Experiment 34 had one
+    start there, after the fact, 2,313 s for that size.
+  - After the fact (`fast_run.py same`): changes 1 and 2 with the OLD schedule give the old answer (within
+    3e-06 at every size; +9.92e-04 at 512) in 54 s to 256 (4.6 times faster) and 224 s for the 512 size (ten
+    times); whole run to 512 278 s. So the sure gain is changes 1 and 2: the same answer four to ten times
+    sooner. The new schedule is a trade, not a gain: about 1.8 times faster again for an answer about a fifth
+    looser, which is what that much less time costs anyway.
+  - Say it as it is: still Python without the spin rule; block2 remains far closer for the same computer time.
+    The next real gains are a compiled core and the spin rule, not more schedule tuning.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

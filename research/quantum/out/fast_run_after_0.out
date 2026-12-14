@@ -1,0 +1,6 @@
+New solver, 4 cores, start 0: hard sector, 'atom' orbitals
+      tables up to  32: energy -3318.70046715  error +4.350e-02  numbers     3,007     2.1s  (so far    2.1s, 543 products)
+      tables up to  64: energy -3318.73377798  error +1.019e-02  numbers    15,668     2.9s  (so far    5.0s, 1045 products)
+      tables up to 128: energy -3318.74000514  error +3.960e-03  numbers    51,981     6.9s  (so far   11.9s, 1531 products)
+      tables up to 256: energy -3318.74183283  error +2.132e-03  numbers   173,091    29.5s  (so far   41.3s, 2258 products)
+      tables up to 512: energy -3318.74275403  error +1.211e-03  numbers   549,890 (4.40 MB)   114.3s

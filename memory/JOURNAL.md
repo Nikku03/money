@@ -654,3 +654,9 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked why experiment 34 is so slow: answered from the timings (eight times the work per doubling
   of the tables; this piece needs tables of 512; Python without the spin rule). In MEMORY.md after
   "Experiment 34".
+- Experiment 35 ("ok, make it faster for protein interactions."): the solver's energy check fixed (it cost the
+  table size to the 4th power), the pair step put on all cores, a one-orbital sweep added. On the iron-sulfur
+  hard sector the run to tables of 256 went from 249 s to 41 s (six times); tables of 512 from both starts in
+  156 s each, +1.21e-03 (inside the mark). One reading FAILED narrowly: the new schedule's answer at 256 is
+  10-13% looser than the old one's. With the old schedule the new steps give the old answer 4.6 to 10 times
+  sooner. In MEMORY.md after "Experiment 34".

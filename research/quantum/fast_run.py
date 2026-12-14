@@ -32,6 +32,7 @@ Run: FAST_CORES=4 python fast_run.py after 0   (then: after 1)     32 -> 256 -> 
      python fast_run.py before                                     32 -> 256 as experiment 34 ran it, start 0
      python fast_run.py easy                                       F0
      python fast_run.py verdict
+After the fact: FAST_CORES=4 python fast_run.py same    (the new steps with the old schedule: the same answer, timed)
 Each with OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1, one at a time (the price bank was being refilled beside them,
 about half a core)."""
 import sys, time, json; from iron_lib import *; from fast_lib import *
@@ -65,6 +66,12 @@ elif mode == 'easy':
         for chi in (16, 32, 64, 128): fast(m, chi, chi == 128, loose=5, polish=1)
         e1 = m.energy() - ex; m.tol, m.kmax = 1e-11, 40; m.sweep1(); m.sweep1(); e2 = m.energy() - ex; out.append((e1, e2)); print(f"   start {sd}: {e1:+.2e} after the new schedule at 128, {e2:+.2e} after two exact one-orbital sweeps", flush=True)
     json.dump(out, open(os.path.join(HOME, 'fast_easy.json'), 'w'))
+elif mode == 'same':
+    print(f"After the fact, no pass mark: the new solver's steps ({CORES} cores, new energy check) with the OLD schedule, start 0, as experiment 34's run to 512 went. The answer should be the same; only the time changes.", flush=True)
+    was = json.load(open(os.path.join(HOME, 'run_more_atom_0.json'))); m = build(half, 0, Fast); T = 0.0
+    for (chi, en, _) in was:
+        t0 = time.time(); light(m, chi, chi == 512); e = float(m.energy()); dt = time.time() - t0; T += dt
+        print(f"      tables up to {chi:3d}: energy {e:.8f}  error {e - REF:+.3e}  from experiment 34's energy {e - en[0]:+.1e}  numbers {m.numbers():9,}  {dt:6.1f}s  (so far {T:6.1f}s)", flush=True)
 elif mode == 'verdict':
     g = lambda t: json.load(open(os.path.join(HOME, f'fast_{t}.json'))); ez = g('easy'); a = {s: g(f'after_{s}') for s in (0, 1)}; one = g('one'); bef = g('before')
     f0 = all(abs(e2) < 1e-8 for _, e2 in ez); print(f"F0 {'holds' if f0 else 'FAILED'}: easy sector after two exact one-orbital sweeps: " + " / ".join(f"{e2:+.1e}" for _, e2 in ez) + "  (new schedule alone at 128: " + " / ".join(f"{e1:+.1e}" for e1, _ in ez) + ")")

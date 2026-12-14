@@ -1,0 +1,5 @@
+F0 holds: easy sector after two exact one-orbital sweeps: +9.6e-11 / +1.5e-11  (new schedule alone at 128: +5.0e-04 / +4.1e-05)
+F1 FAILED: error at 256, new schedule +2.132e-03 / +2.071e-03; old schedule (experiment 34) +1.892e-03 / +1.885e-03; ratio 1.127 / 1.099
+F2 (a) holds: 32 -> 256 on one core 65s against 249s before: 3.8 times faster
+F2 (b) holds: on four cores 41s: 6.0 times faster   (the old run's energies here: +2.090e-02, +8.263e-03, +3.884e-03, +1.892e-03)
+F3 holds: error at 512 +1.211e-03 / +1.210e-03 against block2's upper-limit figure (mark 0.0015); that size took 114s / 115s, 549,890 numbers = 4.40 MB; whole run 32 -> 512: 156s / 155s

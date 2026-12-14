@@ -1,0 +1,5 @@
+As experiment 34 ran it (old steps, old schedule, old energy check), one core, start 0
+      tables up to  32: energy -3318.72306656  error +2.090e-02  numbers     5,013     1.2s  (so far    1.2s, 672 products)
+      tables up to  64: energy -3318.73570155  error +8.263e-03  numbers    16,924     3.9s  (so far    5.1s, 1281 products)
+      tables up to 128: energy -3318.74008088  error +3.884e-03  numbers    53,287    22.4s  (so far   27.6s, 1887 products)
+      tables up to 256: energy -3318.74207331  error +1.892e-03  numbers   167,663   221.2s  (so far  248.8s, 2787 products)
