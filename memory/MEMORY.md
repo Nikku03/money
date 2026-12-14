@@ -1207,6 +1207,14 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     using 1.3 MB in place of 153 MB (or 34 GB), and missed the usual pass mark of 0.0016. The scientists' small
     test ([Fe2S2(SCH3)4]2-, 20 orbitals, a published shape, a better description) was not run; the enzyme centre
     has 76 orbitals. A compiled program with the spin rule (block2) is far ahead on the same piece.
+- Asked (2026-12-14): "but why is it so slow?" (experiment 34). Answered from the timings, no new run. (1) The
+  work grows about eight times when the tables double: one core took 4 s at 64, 25 s at 128, 4 minutes at 256,
+  39 minutes at 512. (2) This piece needs big tables: nitrogen passed at 128, here 512, because six states of
+  nearly equal energy sit at the bottom. (3) The solver is Python without the spin rule: block2 on the same
+  piece, in about the same computer time (11 minutes on three cores), was about 50 times closer (2.0e-5
+  against 9.9e-4, each measured against block2 at tables of 1,000). Also said: three jobs at once had slowed
+  each about thirty times, my scheduling mistake. A compiled core and the spin rule would gain several times;
+  the eight-times law is the method's and stays.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

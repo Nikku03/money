@@ -651,3 +651,6 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   (stopped after 35 minutes, 3 hartree above); block2's figure stays an upper limit.
 - Experiment 34: the full list's run from the program's own start did not settle either (42 minutes, 0.86
   hartree above); no exact answer for the hard sector. The person asked for the result "in simple".
+- The person asked why experiment 34 is so slow: answered from the timings (eight times the work per doubling
+  of the tables; this piece needs tables of 512; Python without the spin rule). In MEMORY.md after
+  "Experiment 34".
