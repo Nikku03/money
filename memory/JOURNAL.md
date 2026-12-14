@@ -636,3 +636,5 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - The person asked why an enzyme's centre needs 2,200 qubits: about 110 to 150 hold the electrons, the rest
   is workspace; and table methods on ordinary computers are working on the same model. In MEMORY.md after
   the cell note.
+- The person asked whether ours can do the enzyme centre: no; a rough sum puts it at a million times our
+  biggest run (16 orbitals, tables of 256) and 88 GB for the tables. In MEMORY.md after the 2,200-qubit note.

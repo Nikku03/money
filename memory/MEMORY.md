@@ -1140,6 +1140,15 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   methods on ordinary computers (DMRG, tables of 6,000 to 10,000, about 2,000 cores) work on the same
   76-orbital model, and a 2026 preprint (arXiv 2601.04621, Zhai and others) claims its ground-state energy
   to about chemical accuracy classically; preprint, abstract only, not verified.
+- Asked (2026-12-14): "can ours do it?" (the enzyme centre). A rough sum from the records, no run. Ours at
+  its biggest: nitrogen, 16 orbitals, tables up to 256, on 4 cores and 15 GB (experiment 14); it was not
+  reproducible on stretched nitrogen (6 unpaired electrons). The centre as specialists run it: 76 orbitals,
+  tables of 6,000 to 10,000, about 2,000 cores, about 35 unpaired electrons. Tables 23 times larger are
+  about 13,000 times the work (the cube); 4.75 times the orbitals another 100 to 500 times: one to six
+  million times our nitrogen run, years on this computer. The answer's tables alone: 6,000 x 4 x 6,000
+  numbers an orbital, 88 GB for 76 (about 20 GB with the two counting rules, by the 4 to 5 times measured in
+  experiment 12). Said: no, not as it stands; the right kind of machine, about a million times too small;
+  a much smaller iron-sulfur piece would be the next step and has not been tried.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
