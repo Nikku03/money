@@ -660,3 +660,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   156 s each, +1.21e-03 (inside the mark). One reading FAILED narrowly: the new schedule's answer at 256 is
   10-13% looser than the old one's. With the old schedule the new steps give the old answer 4.6 to 10 times
   sooner. In MEMORY.md after "Experiment 34".
+
+## 2026-12-14 the network as a trader (the fifth challenge run)
+
+- The person, in the quantum thread: "also integrate it with memory bank and brain to test if it can trade
+  better, keep the network lighly tangled ... take last month ... 500 dollars ... no leverage"; then "memory bank
+  is in the drive too". The local home had been reset: prices and filings refilled (`scan run --refresh`), the
+  Drive set 2026-12-12 loaded (32,001 passages), `fastembed` installed.
+- `brain/tables.py`, `brain/challenge5.py`, `tests/test_challenge5.py`: 108 combinations of a small network
+  (table size 2-4) reading the scan's frame; order and readings committed (e8830cb) before the study; the study
+  on 2025-01 to 2026-10 chose T3-PB-how-10-all (c302e64); November 2-30 run once: $425.25 from $500 (floor hit
+  on November 5). SPY $482.05; a straight line's choice $446.98; boosted trees' $474.90. The network did not
+  trade better. docs/CHALLENGE.md, CLAUDE.md item 24, MEMORY.md under the $100 challenge.
+- No Drive upload: the Drive's MEMORY and JOURNAL are the market thread's and differ from this branch's.
+

@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The five answers, side by side.**
+**The six answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -532,3 +532,118 @@ or a run in a month not yet lived.
 | November, any market, 20x borrowed, no upper limit | BTCTp20, the same | $1,645.59, by way of $2,830 and $87.55 |
 | October, nothing borrowed | S1h, chosen again on earlier months | $79.40 |
 | October, nothing borrowed, options allowed | S1h, chosen among 92 rules | $79.40 (the same run) |
+| November 2-30, $500, nothing borrowed, a learner | T3-PB-how-10-all, the lightly tangled network's choice among 108 | $425.25 from $500 |
+
+## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
+
+Asked for on 2026-12-14, in the quantum-machine thread (`research/quantum/`): "also integrate it with memory bank
+and brain to test if it can trade better, keep the network lighly tangled and also play with it for different
+combinations. take last month to backtest without seeing the future. and satart from 500 dollars and you an
+trade in any market like crypto, options, stocks, forex, etc. use no leverage money, aim for maximum profit with
+manageable risks."
+
+    python -m brain challenge5 prices     # the funds' daily prices into the bank
+    python -m brain challenge5 study      # 22 months to 2026-10; reads nothing after 2026-10-30
+    python -m brain challenge5 run        # 2026-11-02 to 2026-11-30 with the declared combination, once
+    python -m brain challenge5 show | after
+
+**The network** (`brain/tables.py`) is the object the quantum machine stores its states in, used as a learner:
+a line of small tables, one per input, each joined to its neighbours by 2, 3 or 4 numbers. With 1 the inputs are
+not tied at all; "lightly tangled" is 2 to 4. It is fitted one table at a time by least squares and holds 156
+numbers in the declared combination.
+
+**What it reads** is what the engine already computes at each close for every tradable name (the scan's frame):
+its run against the market over 5, 20 and 60 sessions, how far it is under its 52-week high, how wild it has
+been, its volume against its usual, how much of it trades (`P`); with W1's range and S1's chance of a 20%+ day
+(`PB`); with the VIX and the market's own run (`PBM`). **What it learns**, from one reading a week of every name
+since 2024-01-02 whose trade had closed before the month: whether a buy at the next open sold five sessions
+later made money (`up`), or how much it made (`how`).
+
+**The trader.** On the month's first open and every fifth open after: sell what is no longer picked, buy the `k`
+highest readings above zero, a `k`-th of the account in each new one (5, 10 or 20 names, so a fifth at most in
+one name). A floor: when a close marks the account 10% or more under its start, everything is sold at the next
+open and the money waits. Only buying: no margin, no short, no option, no fund with leverage inside. **Any
+market**: the scan's stocks and, through plain funds on the same clock, bitcoin (IBIT), ether (ETHA), euros
+(FXE), yen (FXY), gold, silver, oil, Treasuries and the big indexes. Options are left out: the bank holds no
+option quotes to learn from.
+
+**The combinations** (108): table size 2, 3, 4 x inputs P, PB, PBM x up, how x 5, 10, 20 names x all tradable
+names or only those trading $20 million or more a day. **The choice**, fixed before the study (e8830cb): each
+combination trades every month from 2025-01 to 2026-10 with $500, fitted on what had closed before that month;
+those whose worst month ended under $425 are out; the highest mean month-end of the rest wins; cash if none
+has a mean above $500. Beside the network, for comparison only: the same grid with no tangling (table size 1),
+with a straight-line learner and with boosted trees.
+
+**What the agent knew.** It worked through November 2026 with the person: bitcoin fell about 40% from November 5
+to December 4, the first run's stock rule ended that window at $114.58. It had not looked at how stocks did
+from November 2 to 30 for this run. The replay is mechanical; `tests/test_challenge5.py` checks that changing
+any later price changes no earlier trade and no fitted number.
+
+### What the study said (22 months, 2025-01 to 2026-10; `research/challenge/study5-2026-11.json`)
+
+Of the network's 108 combinations, 56 kept their worst month at $425 or more and 57 had a mean month-end above
+$500. By the order, each family's choice:
+
+| family | its choice | mean month-end | median | worst | months up |
+|---|---|---|---|---|---|
+| the network (table size 2-4) | T3-PB-how-10-all | $544.49 | $529.41 | $427.10 | 16 of 22 |
+| no tangling (table size 1) | T1-PBM-up-10-all | $513.90 | $505.60 | $426.13 | 14 of 22 |
+| a straight line | L-P-how-10-all | $519.83 | $507.32 | $434.02 | 14 of 22 |
+| boosted trees | G-P-up-10-liq | $503.31 | $501.23 | $469.70 | 11 of 22 |
+| SPY held through each month | | $506.85 | $503.66 | $470.09 | 15 of 22 |
+
+- **D1** (flattered: each choice is the best of its grid on these same months). The network's choice was ahead
+  of cash in 16 of 22 months (sign test p 0.03), of SPY in 15 (p 0.07), of the trees' choice in 16 (p 0.03), of
+  the straight line's choice in 12 (p 0.42) and of the no-tangling choice in 12 (p 0.42).
+- **D4.** The same combination with no tangling (T1-PB-how-10-all): the network ahead in 17 of 22 months
+  (p 0.01), $544.49 against $492.78. It was picked as the best of 108, so this too is flattered.
+- **D2** (no choice involved). The middle combination of each grid by mean month-end: the network $500.88
+  (57 of 108 above $500), no tangling $497.68 (12 of 36), a straight line $503.99 (23 of 36), boosted trees
+  $500.19 (20 of 36). In the middle the network made nothing, like the ordinary learners; the straight line's
+  middle was a little higher.
+- The chosen combination's mean leans on one month: $956 in June 2025, when two of its names jumped (Nektar
+  +130% in a week, Vor Bio about fivefold). Its picks are mostly small, wild stocks: the scan's wide ranges.
+  The bank holds only companies still listed in 2026, which flatters exactly that kind of list (docs/MOONSHOTS.md).
+
+**Declared: T3-PB-how-10-all** (c302e64), before November was read.
+
+### The November run (2026-11-02 to 2026-11-30, 20 sessions, run once on 2026-12-14)
+
+Fitted on 328,383 weekly readings whose trades had closed by 2026-10-30.
+
+| day | what happened | account at the close |
+|---|---|---|
+| Mon Nov 2 | 9:30 bought $50 each of EMAT, TMC, LWLG, LTBR, AOSL, FRMI, EOSE, GSIT, SANA, BW | $455.67 |
+| Tue Nov 3 | | $464.97 |
+| Wed Nov 4 | | $458.37 |
+| Thu Nov 5 | closed 17.7% under the start: the floor | $411.60 |
+| Fri Nov 6 | 9:30 everything sold | $425.25 |
+| Nov 9 to Nov 30 | in cash | $425.25 |
+
+**End: $425.25 from $500 (-15.0%)**; costs paid $2.48; lowest close $411.60. All ten names were small stocks
+between $1.69 and $23 with wide ranges (the scan gave them 4% to 21% chances of a 20%+ day). By the sale on
+November 6 six had fallen 18% to 39%, two 3% to 6% and two had risen (3% and 11%); SPY fell 3.2% over those days.
+
+- **D3**, the same sessions, not candidates: cash $500.00; SPY held $482.05; the bitcoin fund held $374.57; the
+  trees' choice $474.90; the no-tangling choice $450.94; the straight line's choice $446.98; the first run's
+  rule (S1h, the one likeliest 20%+ day, with $500) $643.89. The network's choice ended below every one of
+  them but the bitcoin fund.
+- **D4.** The declared combination with no tangling ended at $450.35: in November the tangling did not help.
+
+**After the fact, not part of the run** (`challenge5 after`). Over November the network's 108 combinations
+ended between $402.48 and $518.43, the middle one $463.70, 18 above $500; the declared one stood 90th. The
+middle no-tangling combination ended at $455.26, the middle straight line at $473.78 and the middle trees at
+$466.01, none of the last two grids above $500. The floor closed 56 of the 108. Without its floor the declared
+combination would have ended at $446.46 by way of $361.71: the floor cut the worst of the fall and missed the
+bounce. The combinations that learned `up` ended at a middle $495.72, those that learned `how` at $432.94: the
+choice rule (the highest mean) had picked the kind that buys the wildest names.
+
+**What this does and does not show.** The network did not trade better. In the study its typical combination
+made nothing, like a straight line and like boosted trees; the one the rule chose looked good because it was
+the best of 108 and because its kind of stock was flattered by the bank's survivors; in the one month it was
+run it lost 15%, more than the market and more than each ordinary learner's choice. Light tangling was not the
+problem and not the cure: the inputs hold no tested direction (every direction test in this repo has FAILED),
+and a learner cannot find what is not there. One month is one draw, so the loss says as little about skill as a
+gain would have. The $643.89 of the first run's rule beside it is the same lottery ticket as before, in a month
+it paid. Paper only: nothing here places an order.
+

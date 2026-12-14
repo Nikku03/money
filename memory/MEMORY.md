@@ -500,6 +500,36 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   ticket ended October above $100, 46 of 72 under $10, OQCM0F $0.43 (one QQQ call 12% above the price; QQQ fell
   6.9%). Not covered: options on single stocks, bitcoin funds, currencies (no volatility index to price from).
   If the person meant a live month instead of October, the rule has to be declared before that month starts.
+- The fifth run (2026-12-14, asked in the quantum-machine thread): "also integrate it with memory bank and brain
+  to test if it can trade better, keep the network lighly tangled and also play with it for different
+  combinations. take last month to backtest without seeing the future. and satart from 500 dollars and you an
+  trade in any market like crypto, options, stocks, forex, etc. use no leverage money, aim for maximum profit
+  with manageable risks." `brain/tables.py` (the network: a line of small tables, table size 2-4, fitted one table
+  at a time by least squares) and `brain/challenge5.py` (`python -m brain challenge5 prices|study|run|show|after`;
+  `tests/test_challenge5.py`: later prices change no earlier trade and no fitted number). It reads the scan's
+  frame at each close (runs, wildness, volume; W1's range and S1's chance; the VIX and the market's run), learns
+  from one reading a week of every name since 2024 whether (`up`) or how much (`how`) a five-session buy made,
+  trades every fifth open, 5/10/20 names, a floor 10% under the start; only buying; stocks plus plain funds
+  (IBIT, ETHA, FXE, FXY, GLD, SLV, USO, TLT, IEF, QQQ, IWM, EFA, EEM; SPY is never a pick); no options (no
+  quotes). 108 combinations; order fixed before the study (e8830cb): worst study month no lower than $425, then
+  the highest mean month-end. Beside it, same grid: no tangling (table size 1), a straight line, boosted trees.
+  - The study (22 months, 2025-01 to 2026-10): the network's middle combination ended a month at $500.88, a
+    straight line's $503.99, the trees' $500.19, no tangling $497.68. Chosen: **T3-PB-how-10-all** (c302e64), mean
+    $544.49, median $529.41, worst $427.10, up 16 of 22; flattered (best of 108; survivors; one month of $956
+    from Nektar and Vor Bio in June 2025).
+  - November 2-30, run once: **$425.25 from $500**. Bought EMAT, TMC, LWLG, LTBR, AOSL, FRMI, EOSE, GSIT, SANA,
+    BW ($50 each) on Nov 2; $411.60 at the close of Nov 5 (the floor); sold Nov 6; cash to the end. Beside it:
+    cash $500.00, SPY $482.05, trees' choice $474.90, no tangling (same combination) $450.35, straight line's
+    choice $446.98, IBIT $374.57, the first run's rule with $500 $643.89.
+  - After the fact: the 108 ended $402.48 to $518.43 (middle $463.70; the declared one 90th; 18 above $500); the
+    straight line's middle $473.78, the trees' $466.01; without its floor the declared one $446.46 by way of
+    $361.71; `up` combinations a middle $495.72, `how` $432.94.
+  - Say it as it is: the network did not trade better than an ordinary learner, in the study's middle or in
+    November; its inputs hold no tested direction. One draw. Never an edge.
+  - The bank was empty that day (the machine had been reset): refilled with `scan run --refresh` (2,539 symbols,
+    26 filing lists not read) and the Drive set `2026-12-12` loaded (32,001 passages). The Drive's MEMORY and
+    JOURNAL belong to the market thread's branch and hold entries this branch lacks (and the reverse), so no new
+    set was uploaded from here: git only on `claude/upbeat-johnson-ucoh17`.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1238,6 +1268,8 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     looser, which is what that much less time costs anyway.
   - Say it as it is: still Python without the spin rule; block2 remains far closer for the same computer time.
     The next real gains are a compiled core and the spin rule, not more schedule tuning.
+- The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
+  November; no better than a straight line or boosted trees.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
