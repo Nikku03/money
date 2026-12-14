@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The six answers, side by side.**
+**The seven answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -533,6 +533,7 @@ or a run in a month not yet lived.
 | October, nothing borrowed | S1h, chosen again on earlier months | $79.40 |
 | October, nothing borrowed, options allowed | S1h, chosen among 92 rules | $79.40 (the same run) |
 | November 2-30, $500, nothing borrowed, a learner | T3-PB-how-10-all, the lightly tangled network's choice among 108 | $425.25 from $500 |
+| November 2-30, $500, nothing borrowed, the learner with wider information, fifty small caps | T4-W-how-5, the network's choice among 48 | $444.53 from $500 |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -647,3 +648,133 @@ and a learner cannot find what is not there. One month is one draw, so the loss 
 gain would have. The $643.89 of the first run's rule beside it is the same lottery ticket as before, in a month
 it paid. Paper only: nothing here places an order.
 
+## November again: wider information, fifty small caps, and what the network picked up (2026-12-14)
+
+Asked for on 2026-12-14, after the fifth run: "So also include other things apart from just price. Make a list of
+things that are available and other big institutions use. And take 50 small cap stocks. And rerun with more info
+and also quantum part needs to identify pattern and other things like how one thing influence other".
+
+    python -m brain shortinterest collect                 # FINRA's short interest files since June 2021
+    python -m brain insiders <the 510> --start 2021q1     # insiders' open-market trades
+    python -m brain markets                               # oil, the dollar, gold, bitcoin
+    python -m brain challenge6 data                       # the readings to 2026-10-30 (--run: to 2026-11-30)
+    python -m brain challenge6 study                      # 34 months to 2026-10; reads nothing after 2026-10-30
+    python -m brain challenge6 run                        # 2026-11-02 to 2026-11-30, once
+    python -m brain challenge6 show | after | fifty | sources
+
+**What large investors read, and what of it is here.** The right column is what this run could read with a
+history as it was known at the time. Nothing in it is a tested signal (`brain/wide.py`).
+
+| kind | what large investors read | in this run |
+|---|---|---|
+| prices and volume | every trade and quote, to the microsecond | daily prices and volume (8 readings) |
+| risk | their own models of how far a stock can move | the scan's range and its chance of a 20%+ day (2) |
+| the market's mood | volatility indexes, credit spreads, money moving in and out of funds | the VIX and the market's own run (3); no credit spreads, no fund flows |
+| accounts | every line of every filing, with restated histories | profit, sales and operating cash of the last twelve months, the balance sheet and the share count, each from the day it was filed (8) |
+| analysts | their estimates and every change to them | not used: the one free feed here gives 25 requests a day and no history as it was known |
+| the company's filings | read by machine within seconds | counts: news filings, papers to sell securities, sessions since the last results (3) |
+| insiders | Forms 4, within seconds | officers' and directors' open-market buying and selling (2) |
+| big holders | quarterly holdings (13F), stakes over 5% | not used: holdings are 45 days old or more when filed |
+| short selling | short interest, the cost to borrow, shares on loan, daily | short interest twice a month, from FINRA, counted as public 14 days after its date (3); no borrowing cost |
+| options | what options price for each stock, daily | not used: the bank holds no option history |
+| how one thing moves another | supply chains, industry and factor models | the pull of oil, Treasuries, the dollar, gold and bitcoin on each stock; the move of its industry and of its ten partners (7) |
+| news and text | news feeds and earnings calls read by machine | not used: the bank's headlines begin in November 2026 |
+| alternative data | card spending, web traffic, satellite pictures, shipping, job posts | not used: nothing here has a history (the repo's ship and aircraft counts began in 2026) |
+| the trading itself | who is buying and selling, order by order | not available: paid or private |
+
+**The fifty** are every tenth company of the repo's small-cap list (`universe/us_small.json`: 510 companies at SEC
+ranks 1501-3000 with accounts on file and prices since 2010), in the file's own order: GNTX GFF BBWI FCN TDS GEO
+HP RNST EXPO AWR MHO CXW AEO TR HURN BANC KBH KSS EEFT ADEA UFPT ANDE NWBI HTH EZPW MTX GRC DHC XRAY ANIP THRM PRSU
+CBRL ATLC UVE NKTR GBX HZO CRAI IART CFFN UPBD TRST ASTE DJCO GHM SVC CVLG RCAT SCHL. The network learns from all
+510 (one reading a week since July 2021, when short interest for listed stocks begins: 130,465 readings) and
+trades only the fifty. Nine of the 510 (TDS among the fifty) are no longer in the SEC's ticker list, so their
+accounts, filings and insider readings are missing and sit in the middle; HZO is never tradable by the scan's rule.
+
+**The combinations** (48): table size 2, 3, 4 x what is read (`P` price 8; `PM` with the scan's two and the mood
+13; `C` with the company's own accounts, filings, insiders and short interest 29; `W` with the outside drivers and
+neighbours 36) x what is learned (up, how) x names held (5, 10). The trader, its floor, its costs and the order of
+choice are the fifth run's, unchanged. Everything, with readings E1-E6, was committed (6694b20) before the study.
+`tests/test_challenge6.py` checks that no reading looks ahead; on the real data, all 36 readings of every close
+to 2026-10-30 are identical whether or not November is in the bank.
+
+**The study** (34 months, 2024-01 to 2026-10, $500 at each start).
+
+| | mean month-end | median | worst | months up |
+|---|---|---|---|---|
+| the network's choice, T4-W-how-5 (the best of 48 on these months) | $522.38 | $510.47 | $438.75 | 22 of 34 |
+| the trees' choice, G-P-how-5 | $520.22 | $505.00 | $432.84 | 18 |
+| the straight line's choice, L-PM-how-5 | $517.49 | $503.85 | $439.67 | 19 |
+| no tangling's choice, T1-C-how-5 | $514.73 | $512.29 | $448.07 | 20 |
+| SPY held | $507.52 | $509.78 | $470.09 | 24 |
+| the fifty held in equal parts | $506.86 | $504.48 | $462.58 | 17 |
+| the small-cap fund (IWM) held | $506.26 | $506.31 | $456.97 | 22 |
+
+- **E1, more information in dollars: no.** The network's twelve `W` combinations ended a month at a mean $503.07;
+  their price-only twins at $504.60. `W` was ahead in 14 of 34 months (sign test p 0.89). By what is read: P
+  $504.60, PM $502.54, C $502.58, W $503.07.
+- **E2, more information in agreement: no.** The rank agreement between the network's reading and the next five
+  sessions (0 is none, 1 perfect; table size 3, learning how much; 157 trading mornings, among the 510): P
+  +0.021 (above zero in 95 weeks, p 0.01), PM +0.026 (89, p 0.06), C +0.001 (77, p 0.63), W +0.020 (94, p 0.01).
+  Among the fifty: +0.030, +0.031, +0.001, +0.020. `W` agreed better than `P` in 76 of 157 weeks. There is a
+  faint agreement, and price alone already has it.
+- **E3, the tangling: no.** The middle combination of each grid: the network $502.98, no tangling $499.09, a
+  straight line $505.75, boosted trees $503.63. Agreement with all 36 readings: the network +0.020, no tangling
+  +0.005, the straight line +0.030, the trees +0.011. With price alone the straight line reached +0.040 and the
+  trees +0.033 (in the saved file; not a declared reading).
+- **E4, the patterns.** The network (table size 3, all 36 readings, 624 numbers) was fitted on the readings
+  before 2024 and again on those after. What it leans on agreed +0.714 between the two fits, against +0.648,
+  +0.645, +0.588, +0.326 and +0.509 for pairs of networks fitted to scrambled outcomes: found again by the
+  declared rule, by a small margin. Which readings it uses together (one changing what another means: 630 pairs)
+  agreed +0.630, against +0.648, +0.560, +0.528, +0.285 and +0.450: **not found again**. Most of what such a map
+  shows is the network and its inputs, not the market: two networks taught nonsense agree with each other almost
+  as much.
+  Fitted on everything, it leans most on the market's fear (VIX), profit against the price, the scan's range,
+  the market's 20-session run, the stock's own 20-session run and how far it is under its high. By kind: price
+  29%, accounts 19%, the market's mood 15%, the outside drivers 11%, the scan 11%, filings 6%, short interest 5%,
+  neighbours 4%, insiders 2%. The pairs it used most: the 5-session run with the 20-session run; distance under
+  the high with profit against the price; the 20-session run with profit against the price. These are the pairs
+  that did not come back in the other half.
+- **E5, each reading alone** (267 weeks, among the 510; one of 33 passes at p < 0.0015). One passes: how much of
+  a stock trades, -0.032 (above zero in 103 of 267 weeks, p 0.0002): the less traded did better the next week.
+  The list was chosen by 2026 market value, so its once-small members are the ones that grew: that reading is
+  the survivors' list speaking at least in part, and is a lead for a forward test, not a finding. Next: short
+  interest against all shares -0.018 (p 0.003), the scan's range -0.009 (p 0.014), sales against the price
+  +0.015 (p 0.020); none passes. How one thing moves another: oil's pull -0.012, Treasuries' +0.012, the
+  dollar's -0.008, gold's +0.005, bitcoin's -0.033 (p 0.18), its industry's move +0.003, its partners' -0.003;
+  none is distinguishable from nothing, as the repo's own tests of links (L1), ripples (R1b-R1d) and customers
+  (C1) had found. Insiders' buying +0.003, selling -0.004.
+
+By the declared order the choice was **T4-W-how-5** (committed, c867878, before November was read).
+
+**The run** (2026-11-02 to 2026-11-30, 20 sessions, run once). Fitted on 130,465 weekly readings whose trades had
+closed by 2026-10-30; 1,104 numbers.
+
+| day | what happened | close |
+|---|---|---|
+| Nov 2 | bought $100 each of ANDE, ASTE, SVC, CRAI, PRSU | $500.78 |
+| Nov 3-6 | held (Andersons fell 14% on Nov 4, Astec 10% on Nov 5, Service Properties 17% over Nov 5-6) | $496.82, $485.04, $462.38, $456.67 |
+| Nov 9 | sold four, kept SVC; bought $92.13 each of TDS, ATLC, TR, MTX (Atlanticus fell 14% that day) | $446.62: the floor |
+| Nov 10 | everything sold at the open | $444.53 |
+| Nov 11-30 | cash | $444.53 |
+
+**End: $444.53 from $500** (costs $2.89).
+
+**E6, beside it** (the same sessions; not candidates): cash $500.00; the small-cap fund (IWM) held $485.24; the
+fifty held in equal parts $484.91; SPY held $482.05; its twin reading price only (T4-P-how-5) $435.93; its twin
+with no tangling (T1-W-how-5) $494.07; no tangling's choice (T1-C-how-5) $530.78; the straight line's choice
+$462.83; the trees' choice $452.14.
+
+**After the fact** (hindsight, not a choice). The network's 48 ended between $422.68 and $507.49 (the middle one
+$466.86; one above $500; the declared one 36th). No tangling: the middle $480.28; the straight line $479.81; the
+trees $487.09. By what the network read: P $465.82, PM $459.86, C $466.98, W $466.86.
+
+**What this does and does not show.** More information did not make the network trade better: not in dollars,
+not in how well its readings agreed with what followed, in 34 earlier months or in November. Its typical
+combination made about nothing over holding the stocks; the chosen one lost 11% in a month in which the fifty
+themselves lost 3%. The patterns it reports are of two kinds: what it leans on comes back a little more than
+chance would give, and which readings it uses together (the "how one thing influences another" it was asked
+for) does not come back at all. The readings on how one thing moves another (drivers, industry, partners) said
+nothing alone either. That is one list of survivors, weekly holds and one network; it does not show that such
+data is worthless to those who have it faster, cleaner and with what is missing here (analysts, options, news,
+order flow). One month is one draw, so the loss says as little about skill as a gain would have. Paper only:
+nothing here places an order.

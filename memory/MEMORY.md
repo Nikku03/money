@@ -530,6 +530,38 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     26 filing lists not read) and the Drive set `2026-12-12` loaded (32,001 passages). The Drive's MEMORY and
     JOURNAL belong to the market thread's branch and hold entries this branch lacks (and the reverse), so no new
     set was uploaded from here: git only on `claude/upbeat-johnson-ucoh17`.
+- The sixth run (2026-12-14, the same thread): "So also include other things apart from just price. Make a list
+  of things that are available and other big institutions use. And take 50 small cap stocks. And rerun with more
+  info and also quantum part needs to identify pattern and other things like how one thing influence other".
+  `brain/wide.py` (point-in-time readings beyond price), `brain/sources/shortinterest.py` (FINRA's twice-monthly
+  files, `python -m brain shortinterest collect|show`), `brain/tables.py` (`leans`, `together`, `tangle`),
+  `brain/challenge6.py` (`python -m brain challenge6 data|study|run|show|after|fifty|sources`),
+  `tests/test_challenge6.py`. 36 readings in nine kinds: price 8, the scan 2, the mood 3, accounts 8 (SEC XBRL,
+  each figure from its filing day), filings 3, insiders 2, short interest 3, the pull of oil, Treasuries (IEF),
+  the dollar, gold and bitcoin 5, its industry's and its ten partners' moves 2. The fifty: every tenth of
+  `universe/us_small.json`; learns from all 510 since 2021-07 (130,465 weekly readings), trades the fifty. 48
+  combinations (table size 2-4 x P/PM/C/W x up/how x 5/10 names); the fifth run's trader and order unchanged;
+  readings E1-E6 committed (6694b20) before the study. docs/CHALLENGE.md has the list of what large investors
+  read and what of it is here (not here: analysts, big holders, options, news, alternative data, order flow).
+  - The study (34 months, 2024-01 to 2026-10): more information did not help. W against its price-only twins:
+    $503.07 against $504.60 a month, ahead in 14 of 34. Agreement of the readings with the next five sessions (0
+    none, 1 perfect): P +0.021, PM +0.026, C +0.001, W +0.020; a straight line +0.030 (with price alone +0.040).
+    Middle combinations: the network $502.98, no tangling $499.09, a straight line $505.75, trees $503.63.
+    Chosen: **T4-W-how-5** (c867878), mean $522.38, the best of 48.
+  - The patterns: what the network leans on came back in the other half of the history a little above the
+    scrambled floor (+0.714 against at most +0.648); which readings it uses together did not (+0.630 against
+    +0.648). Two networks taught nonsense agree almost as much: the map mostly shows the network and its inputs.
+    Alone, one of 33 readings passed (the less traded did better the next week, p 0.0002) on a list chosen by
+    2026 market value: a lead, not a finding. Drivers, industry, partners, insiders: nothing alone.
+  - November 2-30, run once: **$444.53 from $500**. Bought ANDE, ASTE, SVC, CRAI, PRSU ($100 each) on Nov 2; the
+    floor at the close of Nov 9 ($446.62); cash from Nov 10. Beside it: cash $500.00, IWM $485.24, the fifty held
+    $484.91, SPY $482.05, price-only twin $435.93, no-tangling twin $494.07, no tangling's choice $530.78, the
+    line's $462.83, the trees' $452.14. After the fact the 48 ended $422.68 to $507.49 (middle $466.86).
+  - Data notes: nine of the 510 (TDS among the fifty) are no longer in the SEC's ticker list, so no accounts,
+    filings or insiders for them; HZO is never tradable by the scan's rule. FINRA's files are quoted from 2026
+    on (the parser handles both); a file not yet posted answers 403. `^TNX` is not in the bank: rates are IEF.
+    The local bank now holds insider trades for the 510 since 2021 (bulk to 2026q3, Forms 4 after) and
+    `var/shortinterest/` (131 dates, the three research universes).
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1270,6 +1302,8 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     The next real gains are a compiled core and the spin rule, not more schedule tuning.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
+- The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
+  more information did not help; the pairs it "uses together" did not come back in the other half of the data.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

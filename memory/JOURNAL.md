@@ -674,3 +674,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   trade better. docs/CHALLENGE.md, CLAUDE.md item 24, MEMORY.md under the $100 challenge.
 - No Drive upload: the Drive's MEMORY and JOURNAL are the market thread's and differ from this branch's.
 
+
+
+## 2026-12-14 wider information, fifty small caps, patterns (the sixth challenge run)
+
+- The person, after the fifth run's plain answer: "So also include other things apart from just price. Make a
+  list of things that are available and other big institutions use. And take 50 small cap stocks. And rerun with
+  more info and also quantum part needs to identify pattern and other things like how one thing influence other".
+- Fetched: FINRA short interest (131 files from 2021-06-15), SEC insider data sets 2021q1-2026q3 and recent Forms
+  4 for the 510 small caps, company facts for 501 of them, `python -m brain markets` (oil, dollar, gold, bitcoin).
+- Built `brain/wide.py`, `brain/sources/shortinterest.py`, `brain/challenge6.py`, `leans`/`together`/`tangle` in
+  `brain/tables.py`, `tests/test_challenge6.py` (17 tests; the whole suite 1,317 OK). Declared (6694b20), studied
+  and chose T4-W-how-5 (c867878), ran November once: $444.53 from $500 (floor on November 9).
+- Found: more information did not help the network in dollars or in agreement; a straight line agreed more; the
+  network's pair patterns did not come back in the other half; one lone reading (less traded did better) passed
+  on a survivors' list. docs/CHALLENGE.md (with the list of what large investors read), CLAUDE.md item 24.
+- No Drive upload, as before: the Drive's MEMORY and JOURNAL are the market thread's.

@@ -1,0 +1,423 @@
+{
+ "first": "2026-11-02",
+ "last": "2026-11-30",
+ "sessions": 20,
+ "key": "T4-W-how-5",
+ "beside": {
+  "cash": 500.0,
+  "SPY held": 482.05098076092713,
+  "the small-cap fund (IWM) held": 485.2408390796342,
+  "the fifty held in equal parts": 484.91445806737374,
+  "its twin reading price only (T4-P-how-5)": 435.9268064923963,
+  "its twin with no tangling (T1-W-how-5)": 494.06984370199984,
+  "no tangling (table size 1)'s choice by the same order (T1-C-how-5)": 530.7784149305877,
+  "a straight line's choice by the same order (L-PM-how-5)": 462.8311955214865,
+  "boosted trees's choice by the same order (G-P-how-5)": 452.13857124756186
+ },
+ "learned_to": "2026-10-30",
+ "w1_sha": "b18d8557a496682a",
+ "s1_sha": "9ba579068914f2b0",
+ "fifty": [
+  "GNTX",
+  "GFF",
+  "BBWI",
+  "FCN",
+  "TDS",
+  "GEO",
+  "HP",
+  "RNST",
+  "EXPO",
+  "AWR",
+  "MHO",
+  "CXW",
+  "AEO",
+  "TR",
+  "HURN",
+  "BANC",
+  "KBH",
+  "KSS",
+  "EEFT",
+  "ADEA",
+  "UFPT",
+  "ANDE",
+  "NWBI",
+  "HTH",
+  "EZPW",
+  "MTX",
+  "GRC",
+  "DHC",
+  "XRAY",
+  "ANIP",
+  "THRM",
+  "PRSU",
+  "CBRL",
+  "ATLC",
+  "UVE",
+  "NKTR",
+  "GBX",
+  "HZO",
+  "CRAI",
+  "IART",
+  "CFFN",
+  "UPBD",
+  "TRST",
+  "ASTE",
+  "DJCO",
+  "GHM",
+  "SVC",
+  "CVLG",
+  "RCAT",
+  "SCHL"
+ ],
+ "label": "the network, tables of size 4, reading all 36 readings, the outside drivers and neighbours too, learning how much a five-session buy made; its 5 highest among the fifty",
+ "rows": 130465,
+ "numbers": 1104,
+ "final": 444.5261191649836,
+ "costs": 2.8930003544954053,
+ "low": 444.5261191649836,
+ "log": [
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "ANDE",
+   "money": 100.0,
+   "reading": 0.0205
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "ASTE",
+   "money": 100.0,
+   "reading": 0.0101
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "SVC",
+   "money": 100.0,
+   "reading": 0.0091
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "CRAI",
+   "money": 100.0,
+   "reading": 0.0086
+  },
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "PRSU",
+   "money": 100.0,
+   "reading": 0.0084
+  },
+  {
+   "date": "2026-11-02",
+   "do": "close",
+   "value": 500.78,
+   "cash": 0.0,
+   "held": {
+    "ANDE": 99.98,
+    "ASTE": 100.38,
+    "SVC": 98.69,
+    "CRAI": 101.45,
+    "PRSU": 100.28
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "do": "close",
+   "value": 496.82,
+   "cash": 0.0,
+   "held": {
+    "ANDE": 97.95,
+    "ASTE": 100.3,
+    "SVC": 98.06,
+    "CRAI": 100.46,
+    "PRSU": 100.05
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "do": "close",
+   "value": 485.04,
+   "cash": 0.0,
+   "held": {
+    "ANDE": 86.51,
+    "ASTE": 98.4,
+    "SVC": 99.17,
+    "CRAI": 100.2,
+    "PRSU": 100.76
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "do": "close",
+   "value": 462.38,
+   "cash": 0.0,
+   "held": {
+    "ANDE": 86.21,
+    "ASTE": 88.53,
+    "SVC": 86.85,
+    "CRAI": 104.42,
+    "PRSU": 96.38
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "do": "close",
+   "value": 456.67,
+   "cash": 0.0,
+   "held": {
+    "ANDE": 86.15,
+    "ASTE": 89.41,
+    "SVC": 82.11,
+    "CRAI": 101.7,
+    "PRSU": 97.3
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "do": "sell",
+   "t": "ANDE",
+   "money": 85.86
+  },
+  {
+   "date": "2026-11-09",
+   "do": "sell",
+   "t": "ASTE",
+   "money": 91.15
+  },
+  {
+   "date": "2026-11-09",
+   "do": "sell",
+   "t": "CRAI",
+   "money": 101.6
+  },
+  {
+   "date": "2026-11-09",
+   "do": "sell",
+   "t": "PRSU",
+   "money": 99.16
+  },
+  {
+   "date": "2026-11-09",
+   "do": "buy",
+   "t": "TDS",
+   "money": 92.13,
+   "reading": 0.032
+  },
+  {
+   "date": "2026-11-09",
+   "do": "buy",
+   "t": "ATLC",
+   "money": 92.13,
+   "reading": 0.017
+  },
+  {
+   "date": "2026-11-09",
+   "do": "buy",
+   "t": "TR",
+   "money": 92.13,
+   "reading": 0.0142
+  },
+  {
+   "date": "2026-11-09",
+   "do": "buy",
+   "t": "MTX",
+   "money": 92.13,
+   "reading": 0.0134
+  },
+  {
+   "date": "2026-11-09",
+   "do": "close",
+   "value": 446.62,
+   "cash": 9.23,
+   "held": {
+    "SVC": 81.32,
+    "TDS": 93.53,
+    "ATLC": 78.91,
+    "TR": 92.0,
+    "MTX": 91.63
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "do": "floor",
+   "value": 446.62
+  },
+  {
+   "date": "2026-11-10",
+   "do": "sell",
+   "t": "SVC",
+   "money": 79.9
+  },
+  {
+   "date": "2026-11-10",
+   "do": "sell",
+   "t": "TDS",
+   "money": 93.03
+  },
+  {
+   "date": "2026-11-10",
+   "do": "sell",
+   "t": "ATLC",
+   "money": 79.18
+  },
+  {
+   "date": "2026-11-10",
+   "do": "sell",
+   "t": "TR",
+   "money": 92.02
+  },
+  {
+   "date": "2026-11-10",
+   "do": "sell",
+   "t": "MTX",
+   "money": 91.17
+  },
+  {
+   "date": "2026-11-10",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-11",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-12",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-13",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-16",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-17",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-18",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-19",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-20",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-23",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-24",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-25",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-27",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  },
+  {
+   "date": "2026-11-30",
+   "do": "close",
+   "value": 444.53,
+   "cash": 444.53,
+   "held": {}
+  }
+ ],
+ "nav": [
+  500.7765954383593,
+  496.8235089751608,
+  485.0366271504669,
+  462.38442749248236,
+  456.67162784252935,
+  446.6214715075888,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836,
+  444.5261191649836
+ ],
+ "errors": [],
+ "agree": [
+  [
+   "2026-10-30",
+   -0.1890435254645433,
+   -0.49061224489795907
+  ],
+  [
+   "2026-11-06",
+   0.06811145435633408,
+   0.028061224489795915
+  ],
+  [
+   "2026-11-13",
+   0.09291332416353884,
+   -0.10408163265306122
+  ],
+  [
+   "2026-11-20",
+   NaN,
+   NaN
+  ]
+ ]
+}
