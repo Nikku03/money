@@ -168,7 +168,13 @@ CONTROLS = _grid(("T1", "L", "G"))              # beside them, for comparison
 BY_KEY = {c.key: c for c in (*CANDIDATES, *CONTROLS)}
 
 # The combination for November: set after the study is read, committed, then ``run`` is run once.
-DECLARED: str | None = None
+# Declared 2026-12-14 from research/challenge/study6-2026-11.json (34 months, 2024-01 to 2026-10, nothing after
+# 2026-10-30 read): 46 of the 48 kept their worst month at $425 or more; of those the highest mean month-end was
+# T4-W-how-5 ($522.38; median $510.47; worst $438.75; up in 22 of 34), the best of 48 on those same months. The
+# study does not say the wider readings help: the twelve W combinations ended at a mean $503.07 against $504.60
+# for their price-only twins (E1), and the readings agreed with what followed no better (E2: +0.020 against
+# +0.021). The middle combination of the grid ended at $502.98; a straight line's at $505.75.
+DECLARED: str | None = "T4-W-how-5"
 
 
 def small_caps() -> list[str]:
