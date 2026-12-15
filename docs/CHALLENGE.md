@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The nine answers, side by side.**
+**The ten answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -536,6 +536,7 @@ or a run in a month not yet lived.
 | November 2-30, $500, nothing borrowed, the learner with wider information, fifty small caps | T4-W-how-5, the network's choice among 48 | $444.53 from $500 |
 | November 2-30, $500, nothing borrowed, the mix chosen by a routine written for a quantum computer, fifty small caps | Q-w50, the choice among 4 | $446.34 from $500 |
 | November 2-30, $500, nothing borrowed, the same routine on 23 companies that sell to one another (Walmart's group) | Q-w00, the choice among 4 | $512.65 from $500 (the group simply held: $512.88) |
+| November 2-30, $500, nothing borrowed, short trades of two or three sessions on 940 small and mid caps, about two a week | CASH, by the declared order, in both declarations (28 candidates each) | $500.00, not traded (shown, not held: CALM-2R $478.31, LEARN-3H $464.68) |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -1074,3 +1075,170 @@ What stays true from the seventh run: the search works as designed, an ordinary 
 this size, and no real machine ran it. The group is a 2026 list (who names whom in the latest reports, among
 companies listed today) used for 2024-2026, which flatters. One month is one draw, with one seed. Paper only:
 nothing here places an order.
+
+## November with short trades: two or three sessions a trade, about two a week (2026-12-15)
+
+Asked for on 2026-12-15, after the eighth run: "Ok now we beed to trade like for short times like 2-3 days per
+trade. And pick only the best we think are and will give largest results. So we will trade in small cap or mid cap.
+You can do options or stocks. But maximising the peofits and with tolerable risk. So dont go placing 10 trades on
+first day and nothing for whole month. Target quality but also quantity like 2 trades/week but good trades with
+good profits expectations".
+
+    python -m brain challenge9 data [--run]   # daily bars (open, high, low, close, volume) for the menu
+    python -m brain challenge9 study          # the first declaration: 34 months to 2026-10
+    python -m brain challenge9b study         # the second: the same with the pacing repaired
+    python -m brain challenge9b run           # 2026-11-02 to 2026-11-30, once
+    python -m brain challenge9b show | after | trades
+
+**The answer first.** By the rules fixed beforehand the right amount of this trading was none: **$500.00, not
+traded**. Seven ways of naming "the best stock tonight" were tried on 34 earlier months, each with a two- or
+three-session hold and two sizes; none picked better than a blind draw from the same list on the same days, and
+every one of the 28 ended a month under $500 on average. Two of them were run on November all the same, so the
+trades can be seen: they would have ended at $478.31 and $464.68.
+
+**The menu.** 940 stocks, none chosen by taste: the 510 small caps of `universe/us_small.json` (SEC ranks
+1501-3000) and the 430 mid caps of the research list after its first 300 names (11 more stand in both lists and
+count as small). A stock can be bought when the scan could read it, it costs $2 or more, it traded $2 million a
+day, and its usual day is half a percent or more: about 890 at a close.
+
+**The trader** (`brain/challenge9.py`). $500, nothing borrowed, only buying. After every close it may place one
+order for the next open, and only while fewer than two trades would be open, so trades are spread through the
+month. A trade is sold at the open two or three sessions later, or at its stop: two of the stock's usual days
+under the entry (on a gap, at the open). A stock stopped out rests five sessions. Size: half the account (H), or
+the amount at which a stop costs 2% of the account (R). No floor that ends the month, which is what the person
+objected to: when the account is 10% down, new trades are half size until it is back within 5%.
+
+**Seven ways to say "the best"**, each a score at the close, the highest first:
+
+| setup | the best is | the idea |
+|---|---|---|
+| FALL | the largest three-session fall, in the stock's own usual moves | it bounces |
+| CALM | the same, with no news-sized session among the three | a slide without news bounces |
+| DROP | the largest news-sized one-day fall on heavy volume | bad news is overdone |
+| RISE | the largest three-session rise | it keeps going |
+| JUMP | the largest news-sized one-day rise on heavy volume | good news keeps going |
+| HIGH | the strongest session that closed at a 60-session high | a breakout |
+| LEARN | boosted trees on the fifth run's thirteen readings | whatever the past says |
+
+A bar keeps quality: an order is placed only when the setup's best stock is better than its recent bests. 28
+candidates (seven setups, two holds, two sizes). The order of choice: out if the worst study month ended under
+$425; out under 1.5 trades a week or under 4 in some month (the person's "quantity"); then the highest mean
+month-end; cash if that is not above $500. Beside each: the same trader on the same days buying a blind draw
+from the menu (twenty seeds), which says what the choosing itself was worth.
+
+**Options are left out.** The bank holds no past option prices and the data service's option history is a paid
+plan (asked twice, refused twice). The fourth run could estimate index options from published volatility
+indexes; single small and mid caps have none. A rule that cannot be studied blind cannot be chosen blind.
+
+### Two declarations
+
+**The first (c4a686a) answered cash for a reason that was partly my own design.** Its bar was the level a
+setup's best stock cleared at 2 of 5 closes over the 250 closes before a month. The largest moves bunch in
+results seasons, so the trades did too: FALL cleared its bar at 19 of 20 closes in February 2024 and at none of
+21 in December 2024. Every candidate had a month with fewer than four trades and was out. Its study otherwise
+said what the second one says: mean month-ends from $487.07 to $502.74 against $507.11 for the menu held; three
+candidates above $500 (LEARN-3H $502.74, LEARN-3R $500.64, JUMP-2H $500.40), each failing a declared bar; no
+setup ahead of its blind draws. That answer stands as recorded.
+
+**The second (9b, `brain/challenge9b.py`, 3345a77) changed the pacing and nothing else**: the bar is set afresh
+at every close (the level the best stock cleared at 12 of the 20 closes before), and no more than three buys in
+any five sessions. Those three numbers were picked on counts alone, on the 15 months before the study: 1.76 to
+2.32 trades a week, no month under four. It was drawn up after the first study's table had been seen; it changes
+how often the trader trades, not what it picks. 56 candidates have now been looked at on the same months.
+
+### What the second study said (34 months, 2024-01 to 2026-10; `research/challenge/study9b-2026-11.json`)
+
+**N1, the pacing works.** 1.8 to 2.3 trades a week; eleven candidates pass both bars.
+
+**N4, every one of the 28 lost on average.** Mean month-end from $500, the first five by the declared order and
+the yardsticks:
+
+| | mean month-end | worst month | trades a week | trades that made money | mean trade | blind draws, same days |
+|---|---|---|---|---|---|---|
+| LEARN-3H | $498.42 | $442.35 | 2.24 | 45% | +0.02% | $498.72 |
+| LEARN-3R | $497.40 | $443.60 | 2.24 | 45% | +0.02% | $498.98 |
+| LEARN-2R | $493.47 | $446.58 | 2.29 | 42% | -0.41% | $494.87 |
+| CALM-2R | $493.42 | $431.46 | 2.17 | 48% | -0.38% | $496.52 |
+| CALM-2H | $491.82 | $426.63 | 2.17 | 48% | -0.38% | $496.79 |
+| the menu held | $507.11 | $465.07 | | | | |
+| SPY held | $507.52 | $470.09 | | | | |
+| IWM held | $506.26 | $456.97 | | | | |
+
+The other 23 ran from $476.78 (HIGH-3H) to $496.25. No candidate's mean was above its blind draws'; the most
+months ahead of them was 20 of 34 (FALL-2R, p 0.20).
+
+**N2, the trades.** Across the setups a trade made money 34% to 48% of the time; the mean trade after costs ran
+from -0.97% to +0.02%; a win averaged +2.2% to +5.2% and a loss -2.5% to -4.7%; 11% to 43% were stopped. The
+pick stood at 42% to 62% among the day's stocks in the trade that followed, where 0% is the best of the day and
+50% the middle: the middle. Against the menu's average trade over the same sessions it ran from -0.73% to
++0.27%, ahead in at most 17 of 34 months.
+
+**N3, a higher score did not mean a better trade, with one small exception.** The rank agreement between a
+setup's score and the trade that followed, at each close (0 is none): FALL +0.010 and +0.009 (above zero at 386
+of 708 closes, p 0.01), CALM +0.010 and +0.008 (p 0.04, 0.02); RISE -0.008; HIGH -0.012 and -0.004; DROP and
+JUMP nothing; LEARN -0.004 at two sessions and +0.019 at three (p 0.01, on the 290 closes where its scores
+differed at all). So the everyday pullback is there, as item 16's note had it (+0.037 around reports), and it is
+about a hundredth: far too small for one pick a day to carry after costs. These are readings, not declared
+tests, and fourteen were read.
+
+**N5, risk.** Worst months from $397.71 (RISE at size H) to $446.58. The worst single trade lost 37.7%: a stock
+that opened far under its stop. A stop limits an ordinary loss, not a gap.
+
+**LEARN is not a stock picker.** Found after the study and before November: its trees read mostly the market's
+mood, which is the same for every stock, so at about two closes in three every stock had the same score and
+"the best" was the first name on the list (of 114 sampled study trades 32 were GNTX, the list's first, 26 RDN,
+17 SIG). The declaration had not said how ties are broken. It stands first by the order all the same.
+
+**The choice** by the declared order: **CASH** (the first, LEARN-3H, at a mean $498.42, is not above $500).
+Because the person asked to see trades, 9b's declaration runs the first by the order on November as a
+demonstration; and since LEARN picks no stock, the first among the other six setups, CALM-2R, was added as a
+second demonstration before November was read (16c75c3).
+
+### The November run (2026-11-02 to 2026-11-30, 20 sessions, run once on 2026-12-15)
+
+**End: $500.00, not traded.** Beside it: SPY held $482.05; IWM held $485.24; the menu held in equal parts
+$487.67 (the small caps $483.07, the mid caps $493.11).
+
+**Shown, not held: CALM-2R** (the largest quiet three-session fall; two sessions; a stop costs 2%):
+
+| bought | stock | put in | sold | came back | |
+|---|---|---|---|---|---|
+| Nov 2 | DAN (small) | $207.42 | Nov 4 | $217.24 | +4.7% |
+| Nov 3 | PLPC (small) | $155.65 | Nov 5 | $146.18 | -6.1% |
+| Nov 4 | MPT (small) | $163.23 | Nov 5, stop | $151.37 | -7.3% |
+| Nov 9 | PAA (mid) | $244.25 | Nov 10, stop | $237.11 | -2.9% |
+| Nov 13 | AGNC (mid) | $240.68 | Nov 17 | $234.00 | -2.8% |
+| Nov 16 | NHI (small) | $239.88 | Nov 16, stop | $231.50 | -3.5% |
+| Nov 17 | FLO (small) | $163.25 | Nov 19 | $164.84 | +1.0% |
+| Nov 20 | DLB (mid) | $233.94 | Nov 24 | $240.94 | +3.0% |
+| Nov 24 | ASH (small) | $237.56 | Nov 27 | $240.99 | +1.5% |
+
+Nine trades through the month, four made money, three stopped: **it would have ended at $478.31** (costs $4.06;
+lowest close $462.93). The same trader buying blind draws on the same days ended between $449.96 and $532.63,
+the middle one $498.74; 16 of 20 ended above it.
+
+**Shown, not held: LEARN-3H**: ten trades (KLIC, FNMA, LOPE, TDW, CRK, KLIC, FNMA, CRK, CAR, DIOD), three made
+money, six stopped; at half size from November 6: **it would have ended at $464.68** (costs $3.03; lowest close
+$425.60). Its blind draws: $429.02 to $554.24, the middle one $481.27; 16 of 20 above it.
+
+**After the fact** (hindsight, not a choice; `challenge9b after`, `challenge9 after`). With the repaired pacing
+7 of the 28 ended November above $500: from $430.62 to $547.44, the middle one $473.10. The best, LEARN-2H at
+$547.44 with nine winners in twelve, had a study mean of $489.09: a lucky month, not a find. With the first
+declaration's bar 4 of 28 ended above $500 ($424.72 to $524.30, the middle one $464.59). Cash ended ahead of 21
+and of 24 of the 28.
+
+**What this shows.** The person asked for three things: short trades, only the best, about two a week. The
+second and third pull against each other, and the study says why. Naming "the best stock tonight" from price
+and volume, seven textbook ways, picked the day's middle; a blind draw did as well or better; and each trade
+pays costs twice. So trading twice a week bought nothing that holding the list did not give ($507 a month in
+the study), and gave up most of that by sitting in cash between trades and paying for each one. The one thing
+that showed, the pullback after a fall, is real and about a hundredth in size: an edge for someone trading
+hundreds of names at almost no cost, not for one pick. A stop keeps an ordinary loss small and does nothing on
+a gap. This is the same finding as the repo's earlier tests of drift, fade and news (E1, E2, S2a, S2b, L1 all
+FAILED), now for a trader with a stop and a clock.
+
+What it does not show: that no short-term edge exists anywhere. It did not try options (no prices to study),
+shorting, news read by a person, or intraday entries; the lists are of 2026 and hold only survivors, which if
+anything flatters; 56 candidates on 34 months is a small search. A setup that worked would have to show first in
+a declared test here, then on days not yet lived. One month is one draw. Paper only: nothing here places an
+order.

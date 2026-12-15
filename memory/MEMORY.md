@@ -633,6 +633,47 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     routine's, which ended 23 cents under holding all 23. Dependence did not show in prices: a supplier and its
     named customer are no more tied than any two of the group, and one's move does not carry to the other. Always
     quote it with the group held beside it; never beside the earlier runs' small caps as an improvement.
+- The ninth run (2026-12-15, the same thread): "Ok now we beed to trade like for short times like 2-3 days per
+  trade. And pick only the best ... small cap or mid cap. You can do options or stocks ... dont go placing 10
+  trades on first day and nothing for whole month ... like 2 trades/week but good trades". Read as: a short-trade
+  trader on small and mid caps, about two trades a week, replayed on November with $500. `brain/challenge9.py`
+  (`python -m brain challenge9 data|study|run|show|after|trades`), `brain/challenge9b.py` (`python -m brain
+  challenge9b study|run|show|after|trades`), `tests/test_challenge9.py` (17 tests).
+  - The menu: 940 stocks (510 of `universe/us_small.json`; 430 of the research list after its first 300, less the
+    11 that stand in both). Tradable at a close: $2 or more, $2M a day, a usual day of 0.5% or more.
+  - The trader: one order an evening for the next open, two trades open at most, sold at the open two or three
+    sessions on or at a standing stop two usual days under the entry (a gap through it sells at the open), five
+    sessions' rest after a stop, half the account a trade (H) or the size at which a stop costs 2% (R), half size
+    while the account is 10% under its start, no floor. Costs as in the earlier runs.
+  - Seven setups for "the best stock tonight": FALL (largest three-session fall in its own usual moves), CALM (the
+    same with no news-sized day), DROP (a news-sized drop today), RISE, JUMP, HIGH (a 60-session high on volume),
+    LEARN (boosted trees on the thirteen readings). 28 candidates (7 x 2 or 3 sessions x H or R). Order: worst
+    study month no lower than $425; 1.5 trades a week or more and never under 4 in a month; highest mean
+    month-end; cash if not above $500. Beside each: the same trader buying a blind draw on the same days.
+  - Options left out: no past option prices in the bank (Alpha Vantage's history is a paid plan, refused before).
+  - Two declarations. The first (c4a686a; a bar from the 250 closes before the month) answered CASH: trades
+    bunched in results seasons, so every candidate had a month under 4 trades (3345a77). 9b (declared 3345a77)
+    changed the pacing only: a bar set at every close on the 20 closes before (cleared at 12 of 20), three buys in
+    five sessions at most, picked on counts over 2022-10 to 2023-12. It is a second look at the same 34 months.
+  - 9b's study (34 months, 2024-01 to 2026-10; 16c75c3): 1.8 to 2.3 trades a week; all 28 ended a month under
+    $500 on average ($476.78 HIGH-3H to $498.42 LEARN-3H); the menu held $507.11, SPY $507.52. No candidate above
+    its blind draws' mean. A trade made money 34% to 48% of the time; mean trade -0.97% to +0.02%; the pick's
+    place among the day's stocks 42% to 62%; worst trade -37.7% (a gap through the stop). Score against the trade
+    that followed: FALL +0.009 (386 of 708 closes, p 0.01), CALM +0.008; RISE, HIGH slightly negative.
+  - A flaw found after the study, before November: LEARN gives every stock one score at about two closes in
+    three and then buys the list's first name (GNTX, RDN, SIG). Left as is and said; CALM-2R, first among the six
+    setups that pick a stock, was fixed as a second demonstration before November was read.
+  - The answer, both declarations: **CASH, $500.00, not traded**. Beside it: SPY $482.05, IWM $485.24, the menu
+    held $487.67 (small caps $483.07, mid caps $493.11).
+  - Shown, not held (November 2-30): CALM-2R nine trades (DAN +4.7%, PLPC -6.1%, MPT -7.3% stop, PAA -2.9% stop,
+    AGNC -2.8%, NHI -3.5% stop, FLO +1.0%, DLB +3.0%, ASH +1.5%), 4 made money, **$478.31** (its blind draws:
+    middle $498.74, 16 of 20 above). LEARN-3H ten trades, 3 made money, 6 stopped, **$464.68** (blind: middle
+    $481.27). After the fact: 7 of 28 above $500 with 9b's pacing ($430.62 to $547.44, middle $473.10; best
+    LEARN-2H, study mean $489.09), 4 of 28 with the first bar ($424.72 to $524.30).
+  - How to say it: the rules said do not trade, and cash beat the market that month. Naming one best stock a day
+    by these seven ways picked no better than a blind draw; the pullback after a fall is real and about a
+    hundredth, too small to carry costs. Never quote a demonstration as the holding, or the after-table's best as
+    a find. Offered, not started: the same rule forward on paper, each pick recorded before it trades.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1382,6 +1423,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - The same routine on a group that depends on each other (2026-12-15): see "The eighth run" there. Walmart and
   the companies that sell to it, picked by a rule from annual reports; $512.65 from $500 against $512.88 for
   simply holding the group; a customer link did not tie or lead prices.
+- Short trades, two or three sessions, about two a week (2026-12-15): see "The ninth run" there. 940 small and
+  mid caps, seven ways to name the best stock, 28 candidates, declared twice (the pacing repaired): every one
+  ended a study month under $500 and none beat a blind draw; the answer was cash, $500.00; shown, not held,
+  $478.31 and $464.68.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

@@ -727,3 +727,29 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   The repaired stream works (the after-table's line equals the run).
 - docs/CHALLENGE.md (ninth answer), CLAUDE.md item 24. No Drive upload, as before.
 
+
+## 2026-12-15 short trades of two or three sessions, about two a week (the ninth challenge run)
+
+- The person, after the eighth run: "Ok now we beed to trade like for short times like 2-3 days per trade. And
+  pick only the best we think are and will give largest results. So we will trade in small cap or mid cap. You
+  can do options or stocks. But maximising the peofits and with tolerable risk. So dont go placing 10 trades on
+  first day and nothing for whole month. Target quality but also quantity like 2 trades/week but good trades with
+  good profits expectations".
+- Built `brain/challenge9.py` and `tests/test_challenge9.py`: a trader with one order a day, two trades open at
+  most, a time exit after two or three sessions, a standing stop, two sizes; seven setups for the best stock at
+  a close; a blind draw on the same days beside each; a cadence bar in the order of choice. 940 small and mid
+  caps. Options left out (no past option prices; the paid history was refused in earlier sessions).
+- Declared (c4a686a), studied 34 months: every candidate had a month with under four trades, because a bar from
+  the past 250 closes lets trades bunch in results seasons. Recorded CASH and did not edit it (3345a77).
+- Declared 9b (`brain/challenge9b.py`): the pacing only (a bar from the 20 closes before, three buys in five
+  sessions at most), its numbers picked on counts over 2022-10 to 2023-12. Studied the same months (a second
+  look): 1.8 to 2.3 trades a week, and all 28 ended a month under $500 on average; none ahead of its blind draws.
+  CASH again (16c75c3). Found then that the learner mostly gives every stock one score; fixed two demonstrations
+  (LEARN-3H, CALM-2R) before reading November.
+- Ran November once: the answer is cash, $500.00 (SPY held $482.05, the menu held $487.67). Shown, not held:
+  CALM-2R $478.31 (nine trades through the month, four made money), LEARN-3H $464.68. After the fact 7 of 28
+  ended above $500, the best one a setup the study had at $489.09.
+- Found: naming one best stock a day by a fall, a jump, a high or a learner picked at the day's middle; the
+  bounce after a fall is there and is about a hundredth; a stop does not bound a gap (-37.7% once).
+- docs/CHALLENGE.md (tenth answer), CLAUDE.md item 24. No Drive upload, as before. Offered: the rule forward on
+  paper, each pick recorded before it trades.

@@ -822,7 +822,7 @@ def after(D: Data9, pace: dict | None = None) -> dict:
     s = int(np.searchsorted(B.dates, START))
     got = month_run(D, frame(D), inputs(D), {h: trade_returns(B, h) for h in HOLDS}, s, len(B.dates) - 1, pace=pace)
     return {"rows": [{"key": k, "final": v["final"], "low": v["low"], "n": v["n"],
-                      "won": sum(t["ret"] > 0 for t in v["tl"]), "blind": sorted(v["blind"])}
+                      "won": int(sum(t["ret"] > 0 for t in v["tl"])), "blind": sorted(float(x) for x in v["blind"])}
                      for k, v in got["cands"].items()]}
 
 
