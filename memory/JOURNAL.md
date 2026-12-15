@@ -642,3 +642,24 @@ calls).
 - The watch's driver line for bitcoin (-5.9% last night, -0.1% this morning) is not reliable across the
   evening: say the doubt rather than report it as a move.
 - Explorer Version 56 (213 strings scrubbed; one dollar sign left, a headline's deal price).
+
+## 2026-12-15 the midday check of Tuesday (fired 17:13Z)
+
+- Watch 17:34Z, case file, attention, desk note `research/desk/2026-12-14/2026-12-15T1734Z.json` (four themes,
+  eight singles, seven unexplained, no calls). Desk score unchanged: 7 calls, 5 judged, 5 right; says nothing yet.
+- Two new detective cases: 7fac10c5 (MetLife's security event, first-hand) and a53fc2ec (Nvidia's payment
+  terms: three parts first-hand from its 10-Q of Dec 9, the customers' names press only). On a53fc2ec I first
+  wrote a lead saying the newspaper's page was "not read (paywall)" without having tried it; a second lead on
+  the same part corrects that. Do not write "tried" for something not tried.
+- The morning check missed MetLife's 8-K (filed 11:37Z): MetLife was not flagged, so nobody looked. At each
+  check, list the filings since the last check for the themes' companies, not only for flagged stocks.
+- A new weakness of the watch: it compares prices and does not allow for a dividend date, so Ares Capital and
+  Oaktree Specialty Lending were flagged on the day their quarterly dividends came off (2.6% each). Check a
+  flagged high-yield stock's dividend date (the Alpha Vantage connector's DIVIDENDS) before reading it as news.
+  A code fix waits for the person's yes.
+- SEC answered 429 twice during the check (the desk build and attention read filings at the same time as my
+  reads): wait for the engine's own steps to finish before reading filings by hand, and space the reads.
+- A press story can be six days behind a filing: the Nvidia terms were in its 10-Q on Dec 9 and the stock
+  moved on Dec 15 when a newspaper named two customers. Check the filing before calling a report new.
+- Explorer Version 57 (213 strings scrubbed; no dollar sign left).
+

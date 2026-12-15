@@ -604,8 +604,37 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T1332Z.json`, Tuesday before the open)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T1734Z.json`, Tuesday midday)
 
+- Tue 2026-12-15, midday (watch read 17:34Z against the Dec 14 scan): the bounce is gone outside technology.
+  SPY -0.5%, QQQ +0.2%, IWM -0.9% at the watch; ten minutes later -0.7%, 0.0%, -1.0% and the Dow fund -1.3%;
+  no market-wide move or rising fear flagged; 10-year yield 0.02 pt lower, oil -2.2%, bitcoin -2.0%.
+  5 outside 9-in-10 (ABSI -34.1%, IEP -21.9%, KMTS -19.2%, ESOA -14.9%, RLAY +15.7%), 30 outside 2-in-3.
+  Four themes, no calls. (1) **AI money (verified)**: ORCL +11.2%, NET +9.9% (FSLY, RBRK, DDOG +8% to +11%
+  as Cloudflare's partners, no news of their own); NVDA -2.4% on a newspaper report (press only) that it gives
+  Amazon 364 days and Meta 90 days to pay. Case a53fc2ec (3 of 4 parts first-hand): Nvidia's own 10-Q, filed
+  Dec 9, already says "payment terms ranging from 90 days up to one year" for investment-grade customers;
+  receivables $81.0bn on Oct 25 against $38.5bn on Jan 25; nine-month net income $183.3bn against cash from
+  operations $122.7bn; guarantees up to $118.0bn ($105.0bn for a campus leased to an OpenAI affiliate). Only
+  the customers' names are new. My inference: Oracle's "customers' and vendors' money" and Nvidia's longer
+  terms are the same money from two ends; the gap sits with the chip seller. Builders -0.8% to +5.3% on a flat
+  index: neither test fired. (2) **Outside technology nearly everything falls a second day (inferred)**: car
+  dealers and parts -3% to -5%, card lenders -2.5% to -3.3%, HD -2.2%, LOW -2.7%, JPM -1.5%; Monday's fallers
+  fell again (DFH -5.6%, CIX -5.7%, BLDR -4.2%): the morning's kill test did not fire. Reported: the Fed
+  raised to 4%-4.25% on Dec 9 and signalled two more rises in 2027; the KBW Bank Index was 22.1% below its
+  August record on Friday; two banks' strategists cut 2027 S&P targets. First-hand: American Express's
+  November card write-offs 1.7% (1.6% Oct, 1.5% Sep), small business 2.3% (2.0%, 2.1%), filed 17:11Z after
+  most of the fall. Yields did not rise, so "hot inflation" (a press headline) does not explain today.
+  (3) **Drug data (verified)**: Absci's 26-week figure rests on seven patients (reported); it lost about
+  $0.6bn and its rival Veradermics gained about $0.7bn; RLAY +15.9%, KOD +7.3%; SELLAS a second fall, -17.2%.
+  (4) **Security (verified)**: MetLife's 8-K (case 7fac10c5, first-hand; filed 11:37Z and missed by the
+  morning check): an event found Nov 18 in its U.S. Group Benefits portals, "certain data ... was exposed",
+  not material; MET -2.4% like its peers; Principal says customers can transact again (reported); security
+  sellers +2.6% to +10%. Singles: IEP (funds sold $194m of holdings; $1.4bn of debt due May 2027; the fall
+  gives back last week's +33.5%; the trigger is my inference), PFE -4.5% (2027 outlook: $2.70-$2.90 against
+  $2.94 expected), ACI -9.9% (a downgrade), CAPR -14.0% a day after its restructuring filing, FRD +7.5% (a
+  buyback). ARCC -3.6% and OCSL -3.8% are their dividends coming off the price (2.6% each): the watch does
+  not allow for dividend dates. Unexplained: VIRT, NCMI, MITK, SGP, SWBI; BALY and DMRA again.
 - Tue 2026-12-15, before the open (watch read 13:32Z against the Dec 14 scan): a bounce, flagged market-wide.
   SPY +0.9%, QQQ +1.2%, IWM +0.4% at the watch; after the 13:30Z producer-price report (final demand -0.1% in
   November, +5.7% over twelve months; goods -1.4%, services +0.5%; without food, energy and trade +0.4%) they

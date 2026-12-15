@@ -1,0 +1,920 @@
+{
+ "check": "2026-12-15T1734Z",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-15T17:42:50Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 68,
+ "focus": [
+  {
+   "t": "ABSI",
+   "company": "Absci Corp",
+   "move": -0.3406614904737658,
+   "z": -5.473971070606598,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.8051568422244936,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.959,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-15T12:03Z",
+    "4 stories name it",
+    "in the last note's theme 'Three drug readouts in one morning: the two with a path to approval rise about a tenth; the early, partial one falls a third after first rising by half'",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.3708169985370525,
+   "bars": 51,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-15T12:03:08Z",
+     "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+     "key": [
+      "ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL).",
+      "If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive.",
+      "Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+      "Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m.",
+      "A webcast of the conference call can be accessed at investors.absci.com.",
+      "Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy."
+     ],
+     "text": "EX-99.1 2 exhibit991-26x12x15pr.htm EX-99.1 Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregate interim data ABS-201 has the potential to be the first regenerative mechanism for pattern hair loss Conference call and webcast scheduled for 8:00 a.m. ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL). Key interim data from the ongoing trial, which remains blinded at the participant-level, are summarized below: Interim Proof-of-Concept Data \u2022The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm\u00b2 in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm\u00b2 in total hair count (THC) at 26 weeks. \u2022The higher dose cohorts (600mg and 1200mg) also demonstrated a trend for increasing TAHC and THC at earlier time points consistent with the mechanism of action. \u2022These data support a regenerative, biphasic effect of ABS-201 on all key hair growth parameters. Safety, Pharmacokinetics (PK), and Immunogenicity \u2022Blinded, aggregate interim data suggest study drug was well-tolerated and exhibited a favorable safety and tolerability profile. \u2022No treatment-related serious adverse events were reported. \u2022The majority of the reported adverse events in the SAD and MAD cohorts were graded as mild. \u2022PK data continue to support an estimated half-life for ABS-201 of at least 65 days, consistent with the potential for dosing two or three times for a course of treatment. \u2022No apparent impact of anti-drug antibodies (ADAs) on PK was observed based on the interim data. Additional data for these parameters from all dose cohorts will be shared on a live conference call today beginning at 8:00 a.m. Eastern Time. Exhibit 99.1 \u201cThis interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive. The totality of these data support the potential for a new, regenerative therapy for pattern hair loss and build on prior preclinical studies demonstrating the effects of ABS-201 on hair follicle stem and progenitor cells in human scalp tissue. To me, these findings suggest that prolactin receptor inhibition may not only increase non-vellus hair growth but also have the potential to reverse follicular miniaturization and reactivate dormant hair follicles. This is particularly exciting given the significant unmet need for more effective treatment options for pattern hair loss.\u201d \u2014 Dr. Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027. Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m. Eastern Time / 5:00 a.m. Pacific Time. A webcast of the conference call can be accessed at investors.absci.com. The webcast will be archived and available for replay for at least 90 days after the event. About Pattern Hair Loss (PHL) Male-pattern and female-pattern hair loss affects approximately 80 million Americans. The condition causes crown balding and receding hairlines in men, and progressive hair thinning in women. Current FDA-approved treatments show limited efficacy, require daily administration, and carry notable side effects, leaving patients with limited therapeutic options. Despite dissatisfaction with standard of care, there has been little innovation in PHL treatment options over the past three decades. About ABS-201 ABS-201 is a novel therapeutic antibody AI-designed to inhibit prolactin receptor signaling. In preclinical studies, ABS-201 has shown the ability to regenerate and protect hair follicle stem cells and to upregulate key hair growth factors in human scalp biopsies. Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy. The safety and efficacy of ABS-201 is currently being evaluated in the ongoing Phase 1/2a HEADLINE clinical trial. About the HEADLINE Trial The HEADLINE trial (NCT07317544) is a Phase 1/2a, randomized, double-blind, placebo-controlled, first-in-human clinical trial evaluating the safety, tolerability, and preliminary proof-of-concept of an investigational treatment in participants with or without pattern hair loss. In the single ascending dose (SAD) phase of the trial, participants received IV doses of 150 mg, 450 mg, 900 mg, or 1800 mg of ABS-201 or placebo. The multiple-ascending dose (MAD) phase is evaluating doses of 300 mg, 600 mg, and 1200 mg SC (subcutaneous), or matching placebo. The primary endpoints are safety and tolerability. Secondary endpoints include pharmacokinetics, pharmacodynamics, immunogenicity, target area hair count (TAHC), total hair count (THC) which includes non-vellus as well as thin(vellus+new) hairs, target area hair width (TAHW), target area da"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/veradermics-soars-12-as-rival-absci-sinks-37-on-hair-loss-data-it-says-exceeded-our-expectations?ref=yahoofinance&tlnk=yf-261215-7g965497&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T15:30:26Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up Uncategorized Veradermics Soars 12% as Rival Absci Sinks 37% on Hair-Loss Data It Says \u201cExceeded Our Expectations\u201d Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 15, 2026 Key Takeaways Veradermics shares jumped 12% after rival Absci released early hair-loss data.",
+      "Absci\u2019s lowest dose added 30.6 hairs per cm\u00b2 over placebo at 26 weeks, from just seven treated patients.",
+      "Absci (ABSI) released early data on ABS-201, its antibody for pattern hair loss, and saw its own stock sink 37%.",
+      "Good numbers, thin sample Absci said its lowest dose added 30.6 non-vellus hairs per cm\u00b2 over placebo at 26 weeks. \u201cThis interim look exceeded our expectations,\u201d said Ransi Somaratne, Absci\u2019s chief medical officer.",
+      "After today\u2019s jump the company is worth about $6 billion, and analysts expect it to sell $126 million in 2028.",
+      "Analysts\u2019 average price target has risen from $75 in March to $192: Veradermics (MANE): analysts\u2019 consensus (mean) price target, $ per share, since it listed (TIKR) That target was 49% above Monday\u2019s close, and today\u2019s jump brings it closer to 30%."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Uncategorized Veradermics Soars 12% as Rival Absci Sinks 37% on Hair-Loss Data It Says \u201cExceeded Our Expectations\u201d Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 15, 2026 Key Takeaways Veradermics shares jumped 12% after rival Absci released early hair-loss data. Absci\u2019s lowest dose added 30.6 hairs per cm\u00b2 over placebo at 26 weeks, from just seven treated patients. That matches Veradermics\u2019 twice-daily pill in a 536-man Phase 3 trial, and Veradermics plans to file with the FDA in early 2027. Veradermics (MANE) stock jumped 12% this morning on a rival\u2019s news. Absci (ABSI) released early data on ABS-201, its antibody for pattern hair loss, and saw its own stock sink 37%. Good numbers, thin sample Absci said its lowest dose added 30.6 non-vellus hairs per cm\u00b2 over placebo at 26 weeks. \u201cThis interim look exceeded our expectations,\u201d said Ransi Somaratne, Absci\u2019s chief medical officer. But that figure comes from the first seven treated patients to reach 26 weeks, against two on placebo. Full data for every dose won\u2019t come until the second quarter of 2027. Veradermics already has the bigger trial In October, Veradermics said its second Phase 3 trial of VDPHL01, its extended-release oral minoxidil, met every primary and secondary endpoint in 536 men. At six months, twice-daily dosing added 36.4 of the same hairs, against 6.6 for placebo. So Absci\u2019s lowest dose roughly matched the pill in a small fraction of the patients. Absci\u2019s real edge is convenience: a half-life of at least 65 days could mean just two or three shots per course. Analysts expect Veradermics\u2019 sales to start in 2027 and climb fast in 2028: Veradermics (MANE): revenue, actual and consensus estimates, $ millions, fiscal 2027-2028 (TIKR) Nothing in today\u2019s data puts a rival on the market before that ramp, so I don\u2019t see a reason for those estimates to move. TIKR tracks 8 analysts on Veradermics. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Veradermics, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Veradermics\u2019 Analyst Ratings The race is Veradermics\u2019 to lose Veradermics has guided to an FDA filing in early 2027. It held $798 million of cash and short-term investments at Sept. 30: Veradermics (MANE): cash and short-term investments, $ millions, last 7 quarters (to September 30, 2026) (TIKR) After its February IPO, Veradermics said its cash would last into 2029, through launch. (Launches are expensive, though, so another stock sale wouldn\u2019t shock me.) The bigger risk is the price. After today\u2019s jump the company is worth about $6 billion, and analysts expect it to sell $126 million in 2028. Analysts\u2019 average price target has risen from $75 in March to $192: Veradermics (MANE): analysts\u2019 consensus (mean) price target, $ per share, since it listed (TIKR) That target was 49% above Monday\u2019s close, and today\u2019s jump brings it closer to 30%. Bottom line: today\u2019s data didn\u2019t change who\u2019s ahead, and the market read that correctly. Of course, if Absci\u2019s higher doses clear 30 placebo-adjusted hairs comfortably in the second quarter, Veradermics would have a real rival right behind it. So what is Veradermics stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Veradermics could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Veradermics for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 estimates. Our analysis might not include recent company news or impor"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/absi-stock-eyes-biggest-single-day-loss-on-record-after-hair-loss-trial-results-fail-to-impress-retail-investors/cN5y3QQRabg?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T15:04:15Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA1.34% SPY0.74% QQQ0.05% Trending ORCL11.11% ABSI31.03% XERS4.54% NET10.93% BB6.00% NVAX0.34% PFE4.51% COIN5.79% KURA0.62% SOFI2.89% HomeNewsMarketsEquityABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors Advertisement|Remove ads.",
+      "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors Absci said the 300 mg dose evaluated in the study showed an increase in thicker hair and overall hair density at 26 weeks.",
+      "In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Arnab Paul\u00b7Stocktwits Published Dec 15, 2026 | 10:04 AM EST Share \u00b7 Add us on Preliminary safety data indicated that the study drug was well tolerated.",
+      "The headline 26-week efficacy figures were based on just seven patients receiving the 300 mg dose Absci expects full proof-of-concept data in the second quarter of 2027 Advertisement|Remove ads.",
+      "Still, ABSI shares were down more than 25% at the time of writing, heading for their worst ever session and among the top trending tickers on Stocktwits.",
+      "Absci also said that it expects full proof-of-concept data in the second quarter (Q2) of 2027."
+     ],
+     "text": "AI Agent Trending News Earnings DIA1.34% SPY0.74% QQQ0.05% Trending ORCL11.11% ABSI31.03% XERS4.54% NET10.93% BB6.00% NVAX0.34% PFE4.51% COIN5.79% KURA0.62% SOFI2.89% HomeNewsMarketsEquityABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors Advertisement|Remove ads. ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors Absci said the 300 mg dose evaluated in the study showed an increase in thicker hair and overall hair density at 26 weeks. In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Arnab Paul\u00b7Stocktwits Published Dec 15, 2026 | 10:04 AM EST Share \u00b7 Add us on Preliminary safety data indicated that the study drug was well tolerated. The headline 26-week efficacy figures were based on just seven patients receiving the 300 mg dose Absci expects full proof-of-concept data in the second quarter of 2027 Advertisement|Remove ads. Absci (ABSI) shares plummeted in morning trade on Tuesday after the company reported interim clinical trial results for ABS-201, its experimental hair loss treatment. ABS-201 is an antibody, which, in preclinical studies, helped regenerate hair follicle stem cells. Absci said the 300 mg dose showed a placebo-adjusted average increase of 30.6 non-vellus (thicker) hairs and 52.3 total hairs per square centimeter at 26 weeks. Read Next RLAY Stock Surges To Near 4-Year Highs \u2013 BofA Sees \u2018Best-In-Class\u2019 Potential In Zovegalisib For Vascular Anomalies Arnab Paul Preliminary safety data indicated that the study drug was well tolerated, with no treatment-related serious adverse events. Advertisement|Remove ads. \u201cThis interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss,\u201d said Ransi Somaratne, Absci\u2019s Chief Medical Officer. Still, ABSI shares were down more than 25% at the time of writing, heading for their worst ever session and among the top trending tickers on Stocktwits. Advertisement|Remove ads. Full POC Data Expected In Q2 2027 According to a presentation filed with the Securities and Exchange Commission (SEC), the headline 26-week efficacy figures were based on just seven patients receiving the 300 mg dose and two pooled placebo recipients. Absci also said that it expects full proof-of-concept data in the second quarter (Q2) of 2027. Last month, the company said it could announce the data in early 2027. Absci\u2019s Cash Runway To Fund Operations Till 2028 Absci\u2019s pipeline also includes ABS-202, an antibody that is currently undergoing preclinical studies for an immunology and inflammation indication. Advertisement|Remove ads. The company ended September with $173.7 million in cash, cash equivalents and marketable securities, which it expects to fund operations into the second half of 2028. Retail Turns Bullish On ABSI Despite the slump, retail sentiment surrounding ABSI on Stocktwits turned \u2018bullish\u2019 from \u2018neutral\u2019 a day earlier, amid \u2018extremely high\u2019 message volumes. Advertisement|Remove ads. One user said that while the data is good, it's \u201cjust very premature.\u201d Another user said the drug \u201cis years from commercialisation and needs financing a long way.\u201d Advertisement|Remove ads. The stock is up around 97% so far in 2026. Also read: KOD Stock On Track To Hit Over 5-Year High After Kodiak Sciences Scores \u2018Fourth Major Phase 3 Win\u2019 Of 2026 Advertisement|Remove ads. For updates and corrections, email newsroom[at]stocktwits[dot]com. Comments Share your thoughts... Comments posted here will also appear on symbol pages. All Newsletters Subscribe to Chart Art The best trade ideas and analysis from the Stocktwits community. Delivered dail"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "| **ABSI** | Absci | ABS-101 (IBD), ABS-201 (alopecia) | Ph 1 / 1-2a | $1.6B | **Beta 2.44** \u2014 highest of the group | | HK-listed | Insilico Medicine | Rentosertib (ISM001-055), IPF | **Phase 3** registered Jul 2026 | \u2014 | Positive Ph2a. $293M HK IPO, ~$100M Lilly ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| ticker | company \u00b7 AI approach | next catalyst | timing | what kind of event | |---|---|---|---|---| | **ABSI** | Absci \u00b7 generative-AI antibody design | **ABS-201 interim proof-of-concept** \u2014 the first human test of whether it regrows hair | **2H 2026** (full data early 2027) | **Real efficacy binary.** $9.54, $1.6B cap, beta 2.44, ~$34M/day. Undated \u2014 could lan..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "**Bottom line:** the one AI name with a genuine efficacy binary is **ABSI**, and its date isn't fixed. The best-*structured* opportunity is the early-November earnings cluster, where AI-bio names fall squarely inside the only universe with a measured edge. That's five weeks out \u2014 enough time to rebuild the panel and run the pro..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.473971070606598,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      0.00025
+     ],
+     [
+      "ABCL",
+      0.49,
+      -0.01155
+     ],
+     [
+      "RXRX",
+      0.48,
+      -0.00903
+     ],
+     [
+      "BEAM",
+      0.48,
+      0.01775
+     ],
+     [
+      "SANA",
+      0.44,
+      -0.00785
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KMTS",
+   "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+   "move": -0.19224048225822987,
+   "z": -4.8734726554137575,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6414207510101706,
+   "parts": {
+    "surprise": 0.796,
+    "unexplained": 0.963,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "cash covers about 1.2 quarters of losses"
+   ],
+   "attention": 0.09474994360147183,
+   "bars": 45,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:05:59Z",
+     "title": "Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
+     "key": [
+      "Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26.",
+      "This compares to prior FY27 revenue guidance of $141 million.",
+      "Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m.",
+      "About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected.",
+      "For more information, visit www.kestramedical.com.",
+      "The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP."
+     ],
+     "text": "EX-99.1 2 ck0001877184-ex99_1.htm EX-99.1 Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 31, 2026. Financial Highlights \u2022 Generated revenue of $33.8 million in Q2 FY27, an increase of 50% compared to the prior year period. \u2022 Expanded gross margin to 58.2% in Q2 FY27 compared to 50.6% in the prior year period. \u2022 Increased FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. \u201cKestra delivered another strong quarter of financial performance, generating revenue growth of 50% while expanding gross margin to over 58%,\u201d said Brian Webster, President and CEO. \u201cWe also continued to execute on several key organizational objectives, including announcing the publication of primary results from our FDA post-approval study in the JCE. As we progress on our journey to category leadership, our team remains focused on growing the wearable defibrillator market and executing on our commitments to prescribers and their patients.\u201d Second Quarter Fiscal 2027 Financial Results \u2022 Total revenue was $33.8 million, an increase of 50% compared to the prior year period. o Revenue growth was driven by several factors, including wearable cardioverter defibrillator (WCD) market expansion, competitive share gains, new sales territories, and higher revenue per fitting. \u2022 Gross profit was $19.7 million compared to $11.4 million in the prior year period. o Gross margin expanded to 58.2% compared to 50.6% in the prior year period, driven by volume leverage, higher revenue per fitting and execution of planned cost improvement programs. \u2022 GAAP operating expenses were $55.7 million compared to $43.2 million in the prior year period. o Excluding non-recurring costs and share-based compensation expense, adjusted operating expenses* were $43.7 million compared to $33.5 million in the prior year period. The increase was primarily attributable to growth in expenses related to the company\u2019s commercial expansion. \u2022 GAAP net loss was $36.0 million compared to GAAP net loss of $32.8 million in the prior year period. o Adjusted EBITDA* loss was $21.0 million compared to an adjusted EBITDA loss of $19.7 million in the prior year period. \u2022 Cash and cash equivalents, and investments totaled $225 million as of October 31, 2026. o Including committed unused availability under the company\u2019s term loan agreement, Kestra has total liquidity of approximately $300 million. *Adjusted operating expenses and adjusted EBITDA are non-GAAP financial measures. See \u201cUse of Non-GAAP Financial Measures\u201d below for additional information. Reconciliations of adjusted operating expenses and adjusted EBITDA to the most directly comparable GAAP measure are included in this press release. Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. This compares to prior FY27 revenue guidance of $141 million. Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m. Eastern Time to discuss financial results. A live and archived webcast of the event will be available in the \u201cEvents\u201d section of the investor relations website. About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected. For more information, visit www.kestramedical.com. Use of Non-GAAP Financial Measures This press release contains certain financial information that is not presented in conformity with U.S. generally accepted accounting principles (\u201cGAAP\u201d), including adjusted operating expense and adjusted EBITDA. The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP. Adjusted operating expense is calculated as operating expenses, as adjusted to exclude share-based compensation expense and non-recurring expenses. Adjusted EBITDA is calculated as net income (loss), as adjusted to exclude other income/expense (including interest), income tax expense (benefit), depreciation and amortization expense, share-based compensation expense, and non-recurring expenses. Both metrics are presented because management believes they will allow investors to view Kestra\u2019s performance in a manner similar to the method used by management to evaluate Kestra\u2019s performance for both strategic and annual operating planning. Management believes that in order to properly understand short-term and long-term financial trends, it is helpful for investors to understand the impact of the items excluded from the calculation of adjusted operating expenses and adjusted EBITDA, in addition to considering Kestra\u2019s GAAP financial measures. The excluded items vary in frequency and/or impact on our results of operations and management believes that the excluded items are not reflective of our ongoing core business operations and financial condition. Excluding such items allows investors and analysts to compare our operating performance to other companies in our industry and to compare our period-over-period results. The non-GAAP financial measures used by Kestra may not be the same or calculated in the same manner as those used and calculated by other companies. Non-GAAP financial measures have limitations as analytical tools and should not be considered in isolation or as a substitute for Kestra\u2019s financial results prepared and reported in accordance with GAAP. We urge investors to review the reconciliation of these non-GAAP financial m"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/kestra-medical-kmts-q2-2027-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T14:55:52Z",
+     "key": [
+      "Email [email protected] TAKEAWAYS Revenue -- $33.8 million, representing 50% growth year over year driven by wearable cardioverter defibrillator market expansion and higher revenue per fitting.",
+      "Gross Margin -- 58.2%, an increase of over 7 percentage points reflecting attractive unit economics and the 12th consecutive quarter of sequential expansion.",
+      "Fiscal 2027 Revenue Guidance -- $143 million, representing 50% growth compared to fiscal 2026 based on deeper penetration in existing accounts and activation of new regions.",
+      "Operating Expenses (GAAP) -- $55.7 million, compared to $43.2 million in the prior year period due to commercial expansion and nonrecurring costs.",
+      "Fiscal 2027 Operating Expense Outlook -- $230 million, a 25% increase over fiscal 2026 that demonstrates operating leverage as revenue is projected to grow twice as fast as expenses.",
+      "SUMMARY Management reported a 50% revenue increase for the second quarter and raised the full-year revenue guidance to $143 million."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,942.86 -0.6% -41.72 DJI 47,902.64 -1.2% -596.91 NASDAQ 23,319.18 +0.0% +10.44 Bitcoin $44,900.00 -3.7% -$1,723.42 ANT $129.30 +4.9% +$6.09 SPCX $148.45 +1.0% +$1.50 AAPL $329.36 -1.0% -$3.31 AMZN $253.91 +0.2% +$0.63 GOOG $261.80 -0.5% -$1.24 META $669.47 +1.6% +$10.33 MSFT $423.97 -1.0% -$4.22 NVDA $121.43 -1.8% -$2.19 TSLA $368.94 +1.8% +$6.37 Free ArticleExplore Premium Services Earnings Call Transcript Kestra Medical (KMTS) Q2 2027 Earnings Call Transcript Revenue rose 50% as the wearable defibrillator adds a new pacing feature. By Motley Fool Transcribing \u2013 Dec 15, 2026 at 9:55AM EST Image source: The Motley Fool. DATE Mon, Dec. 14, 2026 CALL PARTICIPANTS Vice President of Investor Relations - Neil Bhalodkar President and Chief Executive Officer - Brian Webster Chief Financial Officer - Vaseem Mahboob Need a quote from a Motley Fool analyst? Email [email protected] TAKEAWAYS Revenue -- $33.8 million, representing 50% growth year over year driven by wearable cardioverter defibrillator market expansion and higher revenue per fitting. Gross Margin -- 58.2%, an increase of over 7 percentage points reflecting attractive unit economics and the 12th consecutive quarter of sequential expansion. Fiscal 2027 Revenue Guidance -- $143 million, representing 50% growth compared to fiscal 2026 based on deeper penetration in existing accounts and activation of new regions. Operating Expenses (GAAP) -- $55.7 million, compared to $43.2 million in the prior year period due to commercial expansion and nonrecurring costs. Adjusted Operating Expenses -- $43.7 million, excluding nonrecurring costs and stock-based compensation to reflect core commercial scaling. Fiscal 2027 Operating Expense Outlook -- $230 million, a 25% increase over fiscal 2026 that demonstrates operating leverage as revenue is projected to grow twice as fast as expenses. Liquidity -- $300 million, including $225 million in cash and investments plus unused term loan availability to support the path to profitability. WCD Market Growth -- 14% on a dollar basis for the 12 months ending Oct. 31, 2026, which is nearly double the growth rate recorded 18 months prior at the company's initial public offering. CapEx Investment -- $15 million to $20 million additional in the second half of fiscal 2027, representing a bullish leading indicator for device fleet expansion. ACE-PAS Study Scale -- 21,000 patients, identifying it as the largest prospective real-world study of wearable defibrillators to date. ACE-PAS Clinical Results -- 60% of life-threatening events occurred in the first month and 40% after 30 days, highlighting the importance of protection through the recovery period. WCD Adherence -- 23.1 hours of median daily wear time, with 30% of patients continuing use beyond 90 days while maintaining consistent wear habits. GAAP Net Loss -- $36 million, compared to $32.8 million in the prior year period. Adjusted EBITDA Loss -- $21 million, compared to $19.7 million in the prior year period. Revenue Per Fit -- Mid-single-digit percentage growth, driven by a higher mix of in-network patients and improved revenue cycle management. Cost Per Fitting -- Double-digit percentage decline, reflecting volume leverage and cost improvement projects. WCD Market Penetration -- Mid-teens percentage, suggesting the category is in the early stages of expansion into a multibillion-dollar market. Clinical Account Specialists -- Over 30 specialists added to complement territory coverage and support deeper account penetration. SUMMARY Management reported a 50% revenue increase for the second quarter and raised the full-year revenue guidance to $143 million. The company announced the development of a temporary external pacing capability for the ASSURE WCD platform, with a regulatory filing planned for the current fiscal quarter. K"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T00:20:21Z",
+     "key": [
+      "GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -18.98% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx.",
+      "Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago.",
+      "Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 6,931.46 -53.12 -0.76% Dow 30 47,832.09 -667.46 -1.38% Nasdaq 23,286.43 -22.32 -0.10% Russell 2000 2,605.25 -15.32 -0.58% 10-Yr Bond 4.8390 -0.0200 -0.41% VIX 25.25 +0.64 +2.60% Gold 3,724.90 +35.30 +0.96% Bitcoin USD 44,853.42 -1,651.76 -3.55% Crude Oil Jan 27 75.88 -1.64 -2.12% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -18.98% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 14, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit. Gross margin expanded to 58.2%, up over seven points year-over-year and 170 basis points sequentially, marking the 12th consecutive quarter of sequential gross margin expansion. Kestra Medical Technologies Ltd (NASDAQ:KMTS) announced development of a temporary external pacing capability for the ASSURE WCD, positioning it to become the first wearable defibrillator offering both defibrillation and temporary pacing in one device. The BASES study, published in the Journal of Cardiovascular Electrophysiology with over 21,000 patients, demonstrated that the ASSURE WCD successfully converted all 303 analyzable VT/VF shock events with one or more shocks. Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx. The WCD market grew approximately 14% on a dollar basis in the 12 months ending October 2026, nearly double the growth rate at the time of Kestra Medical Technologies Ltd (NASDAQ:KMTS)'s IPO, with market penetration still only in the mid-teens. Kestra Medical Technologies Ltd (NASDAQ:KMTS) maintains strong liquidity of approximately $300 million, providing sufficient cash runway to reach profitability in the second half of fiscal 2029. Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago. Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending. Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation. The company plans an additional $15 to $20 million in CapEx investment in the back half of fiscal 2027 to accelerate fleet expansion, which will increase near-term cash usage. The temporary external pacing feature requires FDA PMA supplement approval, and premium reimbursement codes cannot be pursued until the product has been on the market for several months with clinical outcome evidence, creating reimbursement uncertainty. Kestra Medical Technologies Ltd (NASDAQ:KMTS) faces competitive risk as the pacing feature's intellectual property protection is difficult to quantify, and competitors"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.8734726554137575,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BBNX",
+      0.4,
+      0.07077
+     ],
+     [
+      "LIVN",
+      0.4,
+      -0.00555
+     ],
+     [
+      "CBLL",
+      0.39,
+      0.0064
+     ],
+     [
+      "RAPP",
+      0.35,
+      -0.01043
+     ],
+     [
+      "GMED",
+      0.34,
+      -0.00949
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RLAY",
+   "company": "Relay Therapeutics, Inc.",
+   "move": 0.15730336299346837,
+   "z": 4.42245809683693,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.627552018465823,
+   "parts": {
+    "surprise": 0.356,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-14T21:05Z",
+    "2 stories name it",
+    "in the last note's theme 'Three drug readouts in one morning: the two with a path to approval rise about a tenth; the early, partial one falls a third after first rising by half'",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.08440853123899679,
+   "bars": 35,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-14T21:05:23Z",
+     "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+     "key": [
+      "All dose randomization data reported are as of the November 9, 2026 data cut-off date.",
+      "The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date."
+     ],
+     "text": "EX-99.1 2 rlay-ex99_1.htm EX-99.1 Exhibit 99.1 Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting Volumetric response rate (VRR) increased to 75% for the dose randomization group VRR was 61% as of the 12-week scans for the 400mg once-daily dose with initial tolerability data supporting its potential for chronic dosing FDA meeting confirmed eligibility for potential accelerated approval pathway for zovegalisib in a pooled patient population across PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs) Company anticipates topline registrational data by end 2027 Company to host conference call today, Monday, December 14, 2026, at 4:45 p.m. ET Cambridge, Mass. \u2013 December 14, 2026 \u2013 Relay Therapeutics, Inc. (Nasdaq: RLAY), a clinical-stage, small molecule precision medicine company developing potentially life-changing therapies for patients living with cancer and genetic disease, today announced that updated interim clinical data from the ongoing Phase 2 ReInspire trial of zovegalisib in vascular anomalies are being presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition taking place December 12-15, 2026 in New Orleans, LA. The company will host a conference call today at 4:45 pm ET following the ASH presentation. \u201cThe encouraging initial safety and efficacy data for our once-daily dose reinforce our confidence in the potential for zovegalisib to offer a differentiated clinical profile,\u201d said Don Bergstrom, M.D., Ph.D., President of R&D at Relay Therapeutics. \u201cWith our recommended Phase 2 dose selected and a potential accelerated approval pathway identified for PROS and lymphatic malformations, we are focused on advancing ReInspire toward potential topline registrational data by the end of 2027. Building on this progress, we are leveraging our expertise in mutant-selective inhibition to expand our vascular anomalies portfolio and address additional genetically defined patient populations.\u201d ReInspire \u2013 Zovegalisib Study in PIK3CA-Driven Vascular Anomalies Zovegalisib is currently being evaluated in an ongoing Phase 2 study designed to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, and efficacy of zovegalisib in adults and children with vascular anomalies driven by PIK3CA mutations. The study consists of three age groups: adults and adolescents 12 years or older, pediatric patients 6-11 years old, and pediatric patients 2-5 years old. For each age group, there is a dose finding portion followed by a dose expansion portion. The data reported today are from the adults and adolescents cohort (patients 12 years or older) and include patients from the dose randomization group and the dose expansion group. The dose randomization group includes data from the same 32 patients for whom data were previously reported: N=11 at 100mg twice daily (BID), N=11 at 300mg BID, and N=10 at 400mg BID, with median follow-up of 44 weeks (10.1 months). Of the 32 patients enrolled in the dose randomization group, 22 had PIK3CA-related overgrowth spectrum (PROS), 8 had a lymphatic malformation (LM), and 2 had a venous malformation (VeM). All dose randomization data reported are as of the November 9, 2026 data cut-off date. The dose expansion group includes 38 patients at 400mg once daily (QD) with a median follow-up of 8 weeks. The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date. Dose Randomization Efficacy and Symptoms Data Improve from ISSVA with Consistent Safety and Tolerability Data All 32 patients enrolled into the dose randomization group have been evaluated for efficacy per volumetric response assessment by blinded independent central review (BICR), which is assessed by MRI every 12 weeks. A response is defined by a 20% or greater reduction in target lesion(s) volume from baseline. \u2022 Volumetric response rate (VRR) was 75% (24/32) as of the data cut-off date and for all doses evaluated, showed improvement over time, with durable lesion reductions and clinical benefit o VRR was 56% (18/32) as of the 12-week scans and 69% (22/32) as of the 24-week scans o Lesion reductions were durable, with median duration of response not yet reached after 10.1 months median follow-up (range: 4 to 16 months) o At the time of data cut-off, 20 of 24 volumetric responses had been confirmed \u2022 Response rate was consistent across different sub-groups as of the data cut-off date: o Of the 72% (23/32) patients previously treated with alpelisib and/or sirolimus, 74% (17/23) had a volumetric response o VRR was 73% (16/22) for PIK3CA-related overgrowth spectrum (PROS) and 75% (6/8) for lymphatic malformations (LMs) o Responses were observed across a spectrum of PIK3CA mutations \u2022 Symptomatic benefit deepened over time, with improvement seen across the following measures: o Investigator-Global Impression of Change (IGIC): 78% at week 12 and 90% at week 24 o Patient-Global Impression of Change (PGIC): 73% at week 12 and 87% at week 24 o Pain as measured by investigator assessment of disease-related signs and symptoms (IADRSS): 73% at week 12 and 94% at week 24 The overall interim safety and tolerability data continued to be consistent with mutant-selective inhibition: \u2022 Vast majority of adverse events were low grade, manageable, and reversible \u2022 Importantly, with greater follow-up, minimal accumulation of toxicities was observed Dose Expansion \u2013 400mg QD Has Been Selected as the Recommended Phase 2 Dose, with Initial Safety and Efficacy Data Supporting Potential for Chronic Dosing Enrollment into 400mg QD was prioritized, and as of the November 9, 2026 data cut-off date, 38 patients were enrolled and were safety-evaluable, with median follow-up of 8 weeks. Of these 38 safety-evaluable patients, 23 patients were VRR-evaluable as of the Dece"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/relay-therapeutics-soars-16-on-75-response-rate-and-accelerated-fda-approval-path?ref=yahoofinance&tlnk=yf-261215-hqqx7hx5&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T16:54:43Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up Uncategorized Relay Therapeutics Soars 16% on 75% Response Rate and Accelerated FDA Approval Path Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 15, 2026 Key Takeaways Relay Therapeutics stock jumped 16% as zovegalisib\u2019s response rate rose to 75%, from 60% in May.",
+      "Relay Therapeutics (RLAY) stock is up 16% on updated data for zovegalisib, its drug for rare blood- and lymph-vessel malformations caused by a PIK3CA mutation.",
+      "Relay says past accelerated approvals here needed a response rate whose confidence interval stayed above 15%.",
+      "Vijoice won accelerated approval in 2022 on a 27% confirmed response rate, though Relay warns against comparing across trials.",
+      "Analysts expect little revenue from Relay through 2028: Relay Therapeutics (RLAY): revenue, actual and consensus estimates, $ millions, fiscal 2023-2028 (TIKR) A late-2027 readout puts any vascular-anomaly sales after 2028, so I wouldn\u2019t expect today\u2019s news to move those estimates much.",
+      "Relay does have the cash: Relay Therapeutics (RLAY): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) Management expects that $849 million to last into 2029."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Uncategorized Relay Therapeutics Soars 16% on 75% Response Rate and Accelerated FDA Approval Path Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 15, 2026 Key Takeaways Relay Therapeutics stock jumped 16% as zovegalisib\u2019s response rate rose to 75%, from 60% in May. The FDA confirmed a single-arm study of about 60 patients could support accelerated approval, with data due by the end of 2027. A clean once-daily safety profile could make zovegalisib a real challenger to Novartis\u2019s Vijoice. Relay\u2019s cash should last into 2029, though a stock sale wouldn\u2019t be a surprise. Relay Therapeutics (RLAY) stock is up 16% on updated data for zovegalisib, its drug for rare blood- and lymph-vessel malformations caused by a PIK3CA mutation. That\u2019s potential trouble for Novartis (NVS), whose Vijoice is approved for PIK3CA-related overgrowth spectrum (PROS), one of the two conditions in Relay\u2019s approval path. The response rate kept climbing Across 32 patients on three twice-daily doses, 75% saw lesions shrink at least 20% on MRI, up from 60% in May. Relay says past accelerated approvals here needed a response rate whose confidence interval stayed above 15%. Even 17 of the 23 patients already treated with alpelisib (Vijoice\u2019s active ingredient) or sirolimus responded. Vijoice won accelerated approval in 2022 on a 27% confirmed response rate, though Relay warns against comparing across trials. Novartis reports Vijoice with breast cancer drug Piqray, and that line rose 36% to $122 million in the third quarter, which Novartis credits to Vijoice in the US. Its late-January report will show whether that growth holds before a rival arrives. TIKR tracks 13 analysts on Relay Therapeutics. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Relay Therapeutics, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Relay Therapeutics\u2019 Analyst Ratings A clear finish line, and the cash to reach it Relay picked 400mg once daily for its registrational study, with no dose discontinuations or treatment-related rash or stomatitis across 38 patients. The FDA confirmed that single-arm data on confirmed response from about 60 patients with PROS or lymphatic malformations could support accelerated approval. Relay expects topline data by the end of 2027. Analysts expect little revenue from Relay through 2028: Relay Therapeutics (RLAY): revenue, actual and consensus estimates, $ millions, fiscal 2023-2028 (TIKR) A late-2027 readout puts any vascular-anomaly sales after 2028, so I wouldn\u2019t expect today\u2019s news to move those estimates much. Relay does have the cash: Relay Therapeutics (RLAY): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) Management expects that $849 million to last into 2029. Still, I wouldn\u2019t be surprised by a stock sale into this jump. To me, the FDA meeting is the real win: Relay knows what it has to show, and the twice-daily data clear that bar. The once-daily dose still has to prove itself: 61% of 23 evaluable patients had responded at 12 weeks, none confirmed yet. If that climbs the way the twice-daily rate did, from 56% at 12 weeks to 75%, this jump looks well earned. So what is Relay Therapeutics stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Relay Therapeutics could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Relay Therapeutics for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 est"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-outlines-accelerated-fda-123349112.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T12:33:49Z",
+     "key": [
+      "Response rates improved from 56% at 12 weeks to 69% at 24 weeks, with 20 of 24 responses confirmed at the data cutoff.",
+      "By week 24, pain improved in 94% of patients, while investigator and patient global impression of change scores reached 90% and 87%, respectively.",
+      "Recommended Dose Selection and FDA Regulatory Path Based on interim findings, Relay Therapeutics selected 400mg once daily as the recommended Phase 2 dose.",
+      "Following an FDA meeting, Relay Therapeutics confirmed potential eligibility for an accelerated approval pathway in PIK3CA-related overgrowth spectrum and lymphatic malformations.",
+      "RLAY Price Action: Relay Therapeutics shares were up 7.76% at $21.10 during premarket trading on Tuesday.",
+      "This article Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions originally appeared on Benzinga.com \u00a9 2026 Benzinga.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 6,935.30 -49.28 -0.71% Dow 30 47,851.08 -648.47 -1.34% Nasdaq 23,297.03 -11.72 -0.05% Russell 2000 2,605.13 -15.45 -0.59% 10-Yr Bond 4.8390 -0.0200 -0.41% VIX 25.19 +0.58 +2.35% Gold 3,724.60 +35.00 +0.95% Bitcoin USD 44,869.23 -1,635.95 -3.52% Crude Oil Jan 27 75.86 -1.66 -2.14% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions Vandana Singh Tue, December 15, 2026 at 4:33 AM PST 2 min read RLAY +16.04% Relay Therapeutics (NASDAQ:RLAY) announced Monday updated interim clinical data from its ongoing Phase 2 ReInspire trial evaluating zovegalisib in PIK3CA-driven vascular anomalies. The company also outlined a potential accelerated regulatory pathway with the U.S. Food and Drug Administration (FDA). Strong Efficacy And Tolerability In Phase 2 Trial Presented at the American Society of Hematology Annual Meeting and Exposition, the data covered 32 patients in the dose randomization group. MRI scans showed a 75% volumetric response rate, defined as at least a 20% reduction in target lesion volume. Read Also:Relay Therapeutics' Cancer Drug Hits 11.1-Month Progression Free Survival \u2013 What Does This Means For Pretreated Breast Cancer Patients? Response rates improved from 56% at 12 weeks to 69% at 24 weeks, with 20 of 24 responses confirmed at the data cutoff. After a median follow-up of 10.1 months, researchers had not yet reached the median duration of response. Furthermore, 74% of patients previously treated with alpelisib or sirolimus achieved a volumetric response. Symptomatic relief also deepened over time. By week 24, pain improved in 94% of patients, while investigator and patient global impression of change scores reached 90% and 87%, respectively. Adverse events remained mostly low-grade and reversible, showing minimal toxicity accumulation over time. Recommended Dose Selection and FDA Regulatory Path Based on interim findings, Relay Therapeutics selected 400mg once daily as the recommended Phase 2 dose. Among 23 efficacy-evaluable patients in the 400mg cohort as of Dec. 11, 2026, the 12-week volumetric response rate hit 61%. Across 38 safety-evaluable patients as of Nov. 9, 2026, median relative dose intensity reached 100% with zero discontinuations. Only one patient experienced a grade 3 or higher treatment-related adverse event. Following an FDA meeting, Relay Therapeutics confirmed potential eligibility for an accelerated approval pathway in PIK3CA-related overgrowth spectrum and lymphatic malformations. The company plans to submit single-arm ReInspire data from roughly 60 patients aged 12 and older, targeting topline data by late 2027. Meanwhile, Relay Therapeutics continues pediatric dose escalation and expects full enrollment in its Phase 3 ReDiscover-2 breast cancer trial by mid-2027, alongside a frontline Phase 3 breast cancer study starting in early 2027. RLAY Price Action: Relay Therapeutics shares were up 7.76% at $21.10 during premarket trading on Tuesday. The stock is trading near its 52-week high of $21.27, according to Benzinga Pro data. Read Also:Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: 'You Already Got Elon Musk' Image via Shutterstock Up Next: Transform your trading with Benzinga Edge's one-of-a-kind market trade ideas and tools. Click now to access unique insights that can set you ahead in today's competitive market. This article Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions originally appeared on Benzinga.com \u00a9 2026 Benzinga.com. Benzinga does not provide investment advice. All rights reserved. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More I"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...ing. --- ## AI companies in medicine with clinical-stage trials **Publicly traded:** | ticker | company | lead clinical asset | phase | cap | notes | |---|---|---|---|---|---| | **RLAY** | Relay Therapeutics | RLY-2608 (zovegalisib), PI3K\u03b1-mutant breast cancer | **Phase 3 / pivotal**, Breakthrough Therapy | $3.9B | 11.0-mo median PFS. Furthest along. $17.69 \u2192 target $27.08 | | **RXRX** | Recursion | REC-4881 (FAP), REC-617, REC-1245, RE..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...ecursion \u00b7 phenomics platform | REC-4881 (FAP): FDA update on the registrational path | 2H 2026 | Regulatory clarity, not efficacy. REC-617 and REC-3565 data are **1H 2027** | | **RLAY** | Relay \u00b7 protein-dynamics modelling | zovegalisib Phase 3 vs capivasertib (Breakthrough Therapy) | No dated readout \u2014 December's San Antonio breast-cancer meeting is the usual venue | Updates, not topline |..."
+    },
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...eaths. **No AI-discovered drug has been approved yet** \u2014 consensus puts the first at roughly 60% likely in 2027\u201328. Worth being blunt: \"AI-discovered\" is partly a marketing label. RLAY and Insilico have genuine physics/generative-model provenance on their lead assets; several others use AI at the margin of otherwise conventional programs. That distinction doesn't change the binary payoff, but it should change how much weight you put on ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.42245809683693,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "TRVI",
+      0.46,
+      0.02259
+     ],
+     [
+      "RCUS",
+      0.45,
+      -0.04363
+     ],
+     [
+      "DFTX",
+      0.44,
+      0.03287
+     ],
+     [
+      "KURA",
+      0.43,
+      -0.01246
+     ],
+     [
+      "IMVT",
+      0.41,
+      -0.01208
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NET",
+   "company": "Cloudflare, Inc.",
+   "move": 0.09908837956703453,
+   "z": 2.5843283440797786,
+   "wave": 0.4259955883026123,
+   "mover": true,
+   "score": 0.6086345638767348,
+   "parts": {
+    "surprise": 0.128,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.763,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.503
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "9 stories name it",
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China'",
+    "chance of a restructuring or a write-off 1.5% against 0.3% usually"
+   ],
+   "attention": 0.07209776337187881,
+   "bars": 34,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01, 8.01",
+     "at": "2026-12-14T21:21:14Z",
+     "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+     "key": [
+      "The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services.",
+      "Cloudflare has specialized in CPU efficiency across its global network since 2010.",
+      "This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks.",
+      "We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world.",
+      "We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries.",
+      "Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027."
+     ],
+     "text": "EX-99.1 2 net8k12142026exhibit991.htm EX-99.1 Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company Cloudflare's track record of delivering global infrastructure at scale and uniquely efficient compute primitives position it to deliver on groundbreaking partnership San Francisco, CA, December 14, 2026 \u2013 Cloudflare, Inc. (NYSE: NET), the leading connectivity cloud company, today announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1, and as the industry scales to billions of AI agents acting on behalf of humans, there is a massive need for CPUs to power agentic workflows. Cloudflare has specialized in CPU efficiency across its global network since 2010. This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks. We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world. We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries. That proven track record with hardware design, security, and networking at global scale, combined with the unique isolate-based architecture of Cloudflare\u2019s Workers developer platform and efficiency across compute primitives from Workers to Durable Objects and Containers, makes the company well-positioned to deliver the most efficient and secure implementation of infrastructure in the industry today. Financial Outlook Today\u2019s agreement equates to more than $1.2 billion in average annual contract value over a seven-year period. Cloudflare expects to deliver the initial capacity of approximately 45% of the total CPU compute infrastructure at the end of the second quarter of fiscal 2027, ramping to full deployment by year-end fiscal 2027. Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027. Cloudflare has the flexibility to fully fund these capital expenditures with cash, cash equivalents, and available-for-sale securities on its balance sheet, which totaled $5.1 billion as of the end of the third quarter of fiscal 2026. \u201cAs a management team, we have always operated Cloudflare with a focus on creating significant long-term shareholder value by delivering durable revenue growth while maintaining our commitment to the strong unit economics of our business to drive operating leverage,\u201d said Thomas Seifert, CFO of Cloudflare. \u201cWith our highly-efficient server architecture, our disciplined supply chain execution, and the unmatched deployment velocity and operational excellence of Cloudflare\u2019s world-class infrastructure and engineering teams, we are able to support this customer\u2019s massive scale with best-in-class unit economics and a profitability profile that is significantly accretive to our long-term operating model targets.\u201d The company is updating its revenue and non-GAAP income from operations outlook for the fourth quarter of and the full year fiscal 2026. These updates reflect de minimis incremental benefit from today\u2019s agreement relative to the outlook provided in its press release dated November 5, 2026. For the fourth quarter of fiscal 2026, we expect: \u2022Total revenue of $875.0 to $876.0 million \u2022Non-GAAP income from operations of $186.0 to $187.0 million \u2022Non-GAAP net income per share of $0.49, utilizing weighted average common shares outstanding of approximately 379 million For the full year fiscal 2026, we expect: \u2022Total revenue of $2,993.0 to $2,994.0 million \u2022Non-GAAP income from operations of $492.0 to $493.0 million \u2022Non-GAAP net income per share of $1.41, utilizing weighted average common shares outstanding of approximately 376 million These statements are forward-looking and actual results may differ materially. Refer to the Forward-Looking Statements safe harbor below for information on the factors that could cause our actual results to differ materially from these forward-looking statements. Non-GAAP Financial Information Cloudflare believes that the presentation of non-GAAP financial information provides important supplemental information to management and investors regarding financial and business trends relating to the Company\u2019s financial condition and results of operations. A reconciliation of non-GAAP guidance measures to corresponding GAAP measures is not available on a forward-looking basis without unreasonable effort due to the uncertainty of expenses that may be incurred in the future. For further information regarding why Cloudflare believes that these non-GAAP measures provide useful information to investors, the specific manner in which management uses these measures, and some of the limitations associated with the use of these measures, please refer to the \u201cExplanation of Non-GAAP Financial Measures"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stock-gains-ai-firm-161041935.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T16:10:41Z",
+     "key": [
+      "Cloudflare Inc. (NYSE:NET) rose 6.21% in premarket after the connectivity cloud company announced a seven-year agreement worth more than $8.6 billion with an unnamed U.S.-based AI company.",
+      "GuruFocus has detected 3 Warning Signs with NET.",
+      "The deal pairs a $7.9 billion contract for CPU compute infrastructure with a pool-of-funds agreement for more than $750 million in cloud services.",
+      "That works out to more than $1.2 billion in average annual contract value, roughly 40% of the $2.99 billion in revenue Cloudflare expects for 2026.",
+      "Building it out will take about $2.3 billion in incremental capital expenditures, roughly half of it in the current quarter, about 40% in the first half of 2027 and the remainder in the third quarter.",
+      "Cloudflare now expects fourth-quarter revenue of $875 million to $876 million and full-year non-GAAP EPS of $1.41."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 6,933.52 -51.06 -0.73% Dow 30 47,848.05 -651.50 -1.34% Nasdaq 23,288.80 -19.95 -0.09% Russell 2000 2,606.00 -14.58 -0.56% 10-Yr Bond 4.8410 -0.0180 -0.37% VIX 25.03 +0.42 +1.70% Gold 3,725.10 +35.50 +0.96% Bitcoin USD 44,857.85 -1,647.33 -3.54% Crude Oil Jan 27 75.79 -1.73 -2.23% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Cloudflare Stock Gains as AI Firm Commits $8.6 Billion Renato Neves, CFA Tue, December 15, 2026 at 8:10 AM PST 1 min read NET +10.71% This article first appeared on GuruFocus. Cloudflare Inc. (NYSE:NET) rose 6.21% in premarket after the connectivity cloud company announced a seven-year agreement worth more than $8.6 billion with an unnamed U.S.-based AI company. Warning! GuruFocus has detected 3 Warning Signs with NET. Is NET fairly valued? Test your thesis with our free DCF calculator. The deal pairs a $7.9 billion contract for CPU compute infrastructure with a pool-of-funds agreement for more than $750 million in cloud services. That works out to more than $1.2 billion in average annual contract value, roughly 40% of the $2.99 billion in revenue Cloudflare expects for 2026. About 45% of the CPU capacity is set to be deployed by the end of the second quarter of fiscal 2027, with the rest in place by year-end. Building it out will take about $2.3 billion in incremental capital expenditures, roughly half of it in the current quarter, about 40% in the first half of 2027 and the remainder in the third quarter. CFO Thomas Seifert said the company can serve the customer \"with best-in-class unit economics.\" Cloudflare said it can fund the spending from cash and securities, which totaled $5.1 billion at the end of the third quarter. Cloudflare now expects fourth-quarter revenue of $875 million to $876 million and full-year non-GAAP EPS of $1.41. Read next on GuruFocus Cloudflare Lands Massive $8.6 Billion AI Deal as Shares Jump 5% Cloudflare Stocks Surge 6.42% After Jefferies Upgrade Lifts Target to $500 Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-apos-compute-infrastructure-deal-154402091.html?.tsrc=rss",
+     "refused": "the page marks itself as paywalled; not reading behind it"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "... to 2026-08-31); the whole sum is 37% of its market value\"), **4fa703f5** (Cloudflare's agreement, four parts, FIRST-HAND; \"$8.60 billion over 7 years is $1.23 billion a year: for NET, 45% of its revenue of the last four quarters ($2.73 billion to 2026-09-30); the whole sum is 8% of its market value\"), and **fd9f2be9** (CoreWeave's loan) raised to FIRST-HAND. Earlier cases: ee4b08f4 (Athene), 2f369590 (Principal's outage, end date not k..."
+    },
+    {
+     "at": "2026-12-04",
+     "kind": "summary",
+     "text": "- `3a33a750` encryption warning (parties MSTR, COIN, PANW, NET, CRWD; site anthropic.com): PARTLY VERIFIED, 3 of 5 parts. Record: `https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities` (quotes \"Recently, American SI companies have disclosed discoveries that..."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "...erified) \"AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China\" (ORCL, NET, CRWV, APLD, IREN, WULF, NVDA, MSFT, META, AVGO, MU; read-through NVDA: more of its growth rests on its own balance sheet, untested; watch: at the close the builders have again lagged Oracle and Cloudflare; kill as last night); (t2, inferred) \"The bounce i..."
+    }
+   ],
+   "pond": {
+    "wave": 0.4259955883026123,
+    "own": 2.5843283440797786,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "ORCL",
+      0.16
+     ],
+     [
+      "MITK",
+      0.16
+     ],
+     [
+      "SWBI",
+      0.06
+     ],
+     [
+      "ARCC",
+      0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "OKTA",
+      0.64,
+      0.04518
+     ],
+     [
+      "CRWD",
+      0.64,
+      0.02745
+     ],
+     [
+      "ZS",
+      0.59,
+      0.03689
+     ],
+     [
+      "RBRK",
+      0.57,
+      0.0882
+     ],
+     [
+      "DDOG",
+      0.56,
+      0.07477
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ORCL",
+   "company": "ORACLE CORP",
+   "move": 0.11222112718021915,
+   "z": 3.927272087432988,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5524974290549677,
+   "parts": {
+    "surprise": 0.168,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.417
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "6 stories name it",
+    "in the last note's theme 'AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China'",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually"
+   ],
+   "attention": 0.04516008248417167,
+   "bars": 28,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:15:02Z",
+     "title": "For Immediate Release",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+     "key": [
+      "Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion.",
+      "Oracle\u2019s GAAP operating income was up 57% to $7.4 billion and non-GAAP operating income was up 39% to $9.3 billion, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications.",
+      "Oracle does not expect this shift in capital expenditures timing to impact overall spending for the full year and reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion2.",
+      "While it transitions back to positive free cash flow from Q2 FY 2027 through second half of FY 2028, Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing.",
+      "Oracle continues to expect total revenue of $225 billion or more in fiscal year 2030, representing a compound annual growth rate of more than 35% from fiscal 2026 through fiscal 2030.",
+      "Guidance for Full FY 2027 For fiscal year 2027, Oracle continues to expect total revenue above $90 billion and non-GAAP earning"
+     ],
+     "text": "EX-99.1 2 orcl-ex99_1.htm EX-99.1 Exhibit 99.1 For Immediate Release Contact: Bill Choi, CFA Deborah Hellinger Oracle Investor Relations Oracle Corporate Communications 1.512.501.7078 1.212.508.7935 bill.choi@oracle.com deborah.hellinger@oracle.com Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion \u2022 Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion \u2022 Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion o Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion o Q2 Cloud Apps (SaaS) Revenue up 10% in USD and constant currency to $4.3 billion \u2022 Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04. Excluding a one-time gain in Q2 FY261 non-GAAP earnings rose 33% in USD and constant currency \u2022 Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion \u2022 New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter \u2022 Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas AUSTIN, Texas, December 14, 2026 -- Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $22.1 billion driven by continued strong execution in infrastructure, with early delivery to key customers, and double-digit growth in cloud applications. Cloud revenues (IaaS + SaaS) increased 80% to $14.3 billion. Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion. Software revenues were down 4% to $5.6 billion and Hardware revenues were down 7% to $0.7 billion, reflecting our customers\u2019 continuing migration from on-premises to the Cloud. Services revenues were down 2% to $1.4 billion. Oracle\u2019s GAAP operating income was up 57% to $7.4 billion and non-GAAP operating income was up 39% to $9.3 billion, driven by continued broad-based demand in Cloud Infrastructure and Cloud Applications. Non-GAAP earnings per share reached $2.04, up 33% in USD and constant currency (excluding a one-time gain in Q2 FY26)1. Oracle is also today announcing the completion of its gigawatt-scale AI datacenter campus in Abilene, Texas, a major milestone in its cloud infrastructure growth plan. Early delivery of cloud capacity to customers, including Abilene, contributed to this quarter\u2019s rapid cloud revenue growth. Oracle generated Q2 operating cash flow of $6.4 billion, up 210%. Early delivery of datacenter capacity brought forward related capital expenditures. Free cash flow for the quarter was negative $24.4 billion reflecting the accelerated capital expenditures. Oracle does not expect this shift in capital expenditures timing to impact overall spending for the full year and reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of approximately $70 billion2. Based on the timing of capital expenditures, customer prepayments and vendor financing, the company expects free cash flow in the second half of fiscal 2027 (2H FY27) to be approximately negative $5 billion. Remaining Performance Obligations Remaining Performance Obligations, or RPO, ended the quarter at $638 billion, up $115 billion year-over-year. Customer demand remained very strong. During the quarter, new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers. Capital Investment Program and Capital Funding During Q2 FY 2027, Oracle completed concurrent underwritten public offerings of common stock and senior notes, raising $20 billion in combined gross proceeds. The offerings comprised approximately $10 billion from the issuance of 86.2 million shares of common stock at $116.00 per share and $10 billion of senior notes. These offerings completed the $20 billion capital markets raise outlined at Investor Day. With these issuances complete, Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle, excluding refinancing of existing debt. All contractual agreements needed to support the ~50% reduction in capital requirements outlined by the company at its Investor Day are fully in place. While it transitions back to positive free cash flow from Q2 FY 2027 through second half of FY 2028, Oracle expects to defer approximately $110 billion in upfront cash outlays through $40 billion in contracted customer prepayments, $45 billion in contracted customer provided hardware, and $25 billion in contracted vendor financing. Together, these arrangements substantially reduce Oracle's upfront capital funding requirements and better align cash outflows with cash generated from customer contracts. Current contractually committed customer prepayments and vendor financing are in excess of $110 billion and will continue to offset capital expenditures into FY 2029 and beyond. Oracle reaffirms the medium-term outlook presented at Investor Day. The company expects to reach free cash flow positive during the second half of its fiscal year 2028 and is targeting more than $30 billion in free cash flow in fiscal year 2029. Oracle continues to expect total revenue of $225 billion or more in fiscal year 2030, representing a compound annual growth rate of more than 35% from fiscal 2026 through fiscal 2030. Guidance for Q3 FY 2027 Oracle is providing the following forward-looking guidance for Q3 FY 2027: \u2022 Total revenues are expected to grow between 38% and 42% in constant currency and between 36% and 40% in USD. \u2022 Total Cloud revenue is expected to grow between 77% and 83% in constant currency and between 75% and 81% in USD. \u2022 Non-GAAP earnings per share3 is expected to be between $2.07 and $2.15 in constant currency and between $2.03 and $2.11 in USD. Guidance for Full FY 2027 For fiscal year 2027, Oracle continues to expect total revenue above $90 billion and non-GAAP earning"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64172972/oracle-microsoft-gpu-resale?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    },
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103604/oracle-shares-rally-as-strong-cloud-growth-eases-ai-spending-concerns-1103604.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T16:57:00Z",
+     "key": [
+      "Despite lingering concerns over heavy capital spending, debt and customer concentration, brokers largely viewed the results as evidence that Oracle's AI infrastructure buildout is progressing well.",
+      "Oracle Corp (NYSE:ORCL, XETRA:ORC) (Oracle Corp (NYSE:ORCL, XETRA:ORC)) shares rose nearly 10% in Tuesday trading as investors looked beyond concerns about heavy AI infrastructure spending and focused on accelerating cloud growth, strong new customer commitments and progress bringing data center capacity online.",
+      "The rally followed a stronger-than-expected second-quarter fiscal 2027 report, with revenue of $22.1 billion, up 38% year over year and roughly 4% ahead of Wall Street expectations.",
+      "Adjusted earnings of $2.04 per share also topped the $1.89 consensus.",
+      "Cloud infrastructure revenue jumped 146%, while total cloud revenue increased 80%.",
+      "Learn more about Oracle Read more about Oracle Jefferies described the results as another demonstration of Oracle's execution, highlighting the earlier-than-expected delivery of AI computing capacity and $42 billion in new cloud contracts signed during the quarter."
+     ],
+     "text": "What are you searching for? TechSoftware & Services Written by: Angela Harmantas Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Angela Harmantas Angela Harmantas is an Editor at Proactive. She has over 15 years of experience covering the equity markets in North America, with a particular focus on junior resource stocks. Angela has reported from numerous countries around the world, including Canada, the US, Australia, Brazil, Ghana, and South Africa for leading trade publications. Previously, she worked in investor relations and led the foreign direct investment program in Canada for the Swedish government. She earned a Bachelor of... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Oracle Corp ( NYSE:ORCLXETRA:ORC ) View Price & Profile Oracle shares rally as strong cloud growth eases AI spending concerns Published: 11:57 15 Dec 2026 EST Oracle Corp (NYSE:ORCL, XETRA:ORC) shares jumped nearly 10% on Tuesday morning following a stronger-than-expected second-quarter earnings report, with analysts pointing to accelerating AI infrastructure demand and improved data center execution as reasons for renewed optimism. Despite lingering concerns over heavy capital spending, debt and customer concentration, brokers largely viewed the results as evidence that Oracle's AI infrastructure buildout is progressing well. Oracle Corp (NYSE:ORCL, XETRA:ORC) (Oracle Corp (NYSE:ORCL, XETRA:ORC)) shares rose nearly 10% in Tuesday trading as investors looked beyond concerns about heavy AI infrastructure spending and focused on accelerating cloud growth, strong new customer commitments and progress bringing data center capacity online. The rally followed a stronger-than-expected second-quarter fiscal 2027 report, with revenue of $22.1 billion, up 38% year over year and roughly 4% ahead of Wall Street expectations. Adjusted earnings of $2.04 per share also topped the $1.89 consensus. Cloud infrastructure revenue jumped 146%, while total cloud revenue increased 80%. Learn more about Oracle Read more about Oracle Jefferies described the results as another demonstration of Oracle's execution, highlighting the earlier-than-expected delivery of AI computing capacity and $42 billion in new cloud contracts signed during the quarter. The broker maintained a Buy rating, arguing that the recent share-price selloff had been excessive despite concerns about Oracle's balance sheet, customer concentration and the delivery schedules of major data center projects. Bank of America also reiterated its Buy rating and $240 price targ"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "...cases.jsonl`** (engine-written): added **03975889** (Oracle's funding statement, five parts, Standing FIRST-HAND; card: \"$110.00 billion over 2 years is $55.00 billion a year: for ORCL, 77% of its revenue of the last four quarters ($71.78 billion to 2026-08-31); the whole sum is 37% of its market value\"), **4fa703f5** (Cloudflare's agreement, four parts, FIRST-HAND; \"$8.60 billion over 7 years is $1.23 billion a year: for NET, 45% of it..."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "...d the capacity to a new customer within hours at a higher price (TechCrunch via Yahoo); Oracle's finance chief on OpenAI: \"we feel confident in providing the compute\"; after hours ORCL +1.5% to nearly +4% (various); the Fool page shows an implied market value of $302.22B and a day's range below the $116.00 offering price (percent to compute from the bank; quote percents only)...."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "...fied) \"AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash\" (ORCL, NET, CRWV, APLD, IREN, WULF, NVDA, MSFT, META, AVGO, MU, DDOG, SNOW; watch/kill: builders rise together by more than the market; Oracle returns to markets for new money before fiscal 2028; a builder with no strong tenant closes a bond at an ordinary rate..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.927272087432988,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRWV",
+      0.51,
+      0.04905
+     ],
+     [
+      "SNOW",
+      0.41,
+      0.00985
+     ],
+     [
+      "DOCN",
+      0.4,
+      -0.00278
+     ],
+     [
+      "ECL",
+      -0.38,
+      -0.01772
+     ],
+     [
+      "ESTC",
+      0.38,
+      0.01936
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RICK",
+   "company": "RCI HOSPITALITY HOLDINGS, INC.",
+   "move": -0.08757399760289541,
+   "z": -3.6437255442613696,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5017183000674461,
+   "parts": {
+    "surprise": 0.104,
+    "unexplained": 0.988,
+    "news": 1.0,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.907
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of late or unreliable accounts 5.7% against 0.4% usually"
+   ],
+   "attention": 0.02957868964257353,
+   "bars": 16,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:22:58Z",
+     "title": "RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today",
+     "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
+     "key": [
+      "This reflects reduced legal accrual, lower taxes, sales growth, and higher year-end non-cash depreciation, amortization and impairments.\" \"As previously reported, despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs.",
+      "Operating income was $11.6 million compared to $16.3 million or 19.4% of segment revenues compared to 26.8%.",
+      "Non-GAAP operating income, which 1 excludes impairments and other net charges, was $16.7 million compared to $19.1 million or 28.0% of segment revenues compared to 31.3%.",
+      "Bombshells segment: Revenues of $11.1 million increased 18.3%, reflecting $7.7 million from nine locations in same-store sales and $3.4 million from three new locations not in same-store sales.2 By revenue type, alcoholic beverages increased 29.0% and food and other increased 7.3%.",
+      "Operating expenses included a combined 12.6% increase in cost of goods (COGs), salaries and wages (S&W), and selling, general and administrative (SG&A) expenses, reflecting increased leverage on 18.3% sales growth and the addition of the Rowlett location for a full quarter; 183.0% increase in depreciation and amortization (D&A); and 90.1% decline in impairments and other net charges.",
+      "Non-GAAP operating loss, which excludes impairments and other net charges, was $29,000 compared to operating profit of $29,000 or -0.3% of segment revenues compared to 0.3%."
+     ],
+     "text": "EX-99.1 2 ex991_pressreleasefor09302.htm EX-99.1 RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today HOUSTON\u2014December 14, 2026\u2014RCI Hospitality Holdings, Inc. (Nasdaq: RICK) today filed its Form 10-K and reported results for the fiscal 2026 fourth quarter and year ended September 30, 2026. Summary Financials (in millions, except EPS) 4Q26 4Q25 FY26 FY25 Total revenues $71.4 $70.9 $284.9 $279.4 EPS $0.11 $(0.63) $0.27 $1.23 Non-GAAP EPS1 $0.29 $(0.12) $2.72 $2.12 Impairments and other charges, net $4.5 $3.7 $12.4 $5.9 Net cash provided by operating activities $8.2 $13.7 $37.1 $49.4 Free cash flow1 $6.8 $13.1 $32.5 $45.4 Net income (loss) attributable to RCIHH common stockholders $0.9 $(5.5) $2.1 $10.8 Adjusted EBITDA1 $13.7 $7.4 $61.9 $52.6 Weighted average shares used in computing EPS \u2013 basic and diluted 7.64 8.72 7.83 8.82 1 See \u201cNon-GAAP Financial Measures\u201d below. 4Q26 Summary (Comparisons are to year-ago periods unless indicated otherwise) Travis Reese, Interim President and CEO, said: \"We reported higher sales, EPS, non-GAAP EPS, net income attributable to RCIHH common stockholders, and adjusted EBITDA, including adjusted EBITDA as a percentage of revenues. This reflects reduced legal accrual, lower taxes, sales growth, and higher year-end non-cash depreciation, amortization and impairments.\" \"As previously reported, despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs. Bombshells' sales growth reflects new strategies and leadership implemented mid-FY26, while Nightclubs quickly implemented operational adjustments mid-fourth quarter that helped improve sales sequentially from August to September.\" \"Instead of buying back shares in 4Q26, we used our strong cash position to reduce debt, paying down $7.2 million, to $232.9 million, the lowest level since 2Q24, with our debt/adjusted EBITDA ratio falling by 12.8% sequentially, to 3.76 from 4.32. Net cash provided by operating activities and free cash flow declined primarily due to timing, specifically lower accounts payable. Collectively, other sources of net cash provided by operating activities increased.\" X Spaces Conference Call at 4:30 PM ET Today \u2022Call link: https://x.com/i/spaces/1AMpYBVPMOvdON (X log in required). \u2022Presentation link: https://www.rcihospitality.com/investor-relations/. \u2022To ask questions: Participants must join the X Space using a mobile device. \u2022To listen only: Participants can access the X Space from a computer. \u2022There will be no other types of telephone or webcast access. 4Q26 Results (Comparisons are to year-ago periods unless indicated otherwise) Nightclubs segment: Revenues of $59.8 million declined by 1.8%, reflecting $57.6 million from 55 clubs in same-store sales, $1.8 million from a newly reformatted club not in same-store sales, and the absence of $1.0 million in sales from four clubs closed subsequent to the year-ago quarter.2 By revenue type, service increased 2.6%; food, merchandise and other declined 0.5%; and alcoholic beverages declined 6.6%. Impairments and other charges, net were $4.5 million compared to $2.1 million. Operating income was $11.6 million compared to $16.3 million or 19.4% of segment revenues compared to 26.8%. Non-GAAP operating income, which 1 excludes impairments and other net charges, was $16.7 million compared to $19.1 million or 28.0% of segment revenues compared to 31.3%. Bombshells segment: Revenues of $11.1 million increased 18.3%, reflecting $7.7 million from nine locations in same-store sales and $3.4 million from three new locations not in same-store sales.2 By revenue type, alcoholic beverages increased 29.0% and food and other increased 7.3%. Operating expenses included a combined 12.6% increase in cost of goods (COGs), salaries and wages (S&W), and selling, general and administrative (SG&A) expenses, reflecting increased leverage on 18.3% sales growth and the addition of the Rowlett location for a full quarter; 183.0% increase in depreciation and amortization (D&A); and 90.1% decline in impairments and other net charges. Bombshells is working to reduce COGs, S&W, and SG&A in its effort to improve profitability. Operating loss was $189,000 compared to $1.6 million or -1.7% of segment revenues compared to -16.9%. Non-GAAP operating loss, which excludes impairments and other net charges, was $29,000 compared to operating profit of $29,000 or -0.3% of segment revenues compared to 0.3%. Corporate segment: Expenses totaled $7.4 million compared to $15.4 million or 10.4% of total revenues compared to 21.8%. Non-GAAP expenses totaled $7.6 million compared to $15.0 million or 10.6% of total revenues compared to 21.2%. Most of the year over year change reflects the establishment of a legal accrual in 4Q25. Impairments and other charges, net within consolidated operations were $4.5 million compared to $3.7 million. Income tax was a benefit of $1.1 million compared to an expense of $1.0 million. Net cash provided by operating activities and free cash flow declined $5.6 million and $6.3 million, respectively, primarily reflecting a $12.9 million reduction in accounts payable, largely due to the amount of cash operating expenses paid in 4Q26 compared to 4Q25. All other sources of net cash provided by operating activities increased $7.3 million. Weighted average shares outstanding of 7.64 million declined 12.3% due to share buybacks prior to 4Q26. Debt of $232.9 million at September 30, 2026 declined $7.2 million or 3.0% from $240.1 million at June 30, 2026, reflecting debt paydowns. Compared to a year ago, debt declined $2.9 million or 1.2%. 2 See our October 8, 2026 news release on 4Q26 sales for more details. Non-GAAP Financial Measures In addition to our financial information presented in accordance with GAAP, management uses certain non-GAAP financial measures, within the meaning of the SEC Regulation G, to clarify and enhance understanding of past performance"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/rci-hospitality-rick-q4-2026-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T16:22:46Z",
+     "key": [
+      "DATE Mon, Dec. 14, 2026 CALL PARTICIPANTS Interim President and Chief Executive Officer - Travis Reese Interim Chief Financial Officer - Albert Molina Founder and Head of M&A - Eric Langan Investor Relations - Bradley Chhay TAKEAWAYS Total Revenues -- $71.4 million, growing 1% year over year as gains in the Bombshells segment offset declines in Nightclubs.",
+      "Non-GAAP EPS -- $0.29, compared to a loss of $0.12 in the prior-year fourth quarter, primarily reflecting reduced legal accruals and lower taxes.",
+      "Nightclubs Revenue -- $59.8 million, a 1.8% decline reflecting the absence of $1 million in sales from four closed locations.",
+      "Adjusted EBITDA -- $13.7 million, up from $7.4 million, with the adjusted EBITDA margin expanding to 19.2% from 10.4%.",
+      "Free Cash Flow -- $6.8 million, down from $13.1 million due to a $12.9 million reduction in accounts payable.",
+      "Nightclubs Non-GAAP Operating Income -- $16.7 million, yielding a 28% segment margin compared to 31.3% last year."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,937.88 -0.7% -46.70 DJI 47,868.70 -1.3% -630.85 NASDAQ 23,313.28 +0.0% +4.53 Bitcoin $44,900.00 -3.7% -$1,723.42 ANT $129.84 +5.4% +$6.63 SPCX $148.30 +0.9% +$1.35 AAPL $329.20 -1.0% -$3.47 AMZN $253.57 +0.1% +$0.29 GOOG $261.42 -0.6% -$1.62 META $668.76 +1.5% +$9.62 MSFT $423.49 -1.1% -$4.70 NVDA $121.32 -1.9% -$2.30 TSLA $369.18 +1.8% +$6.61 Free ArticleExplore Premium Services Earnings Call Transcript RCI Hospitality (RICK) Q4 2026 Earnings Call Transcript Nightclubs softened while Bombshells surged, and debt hit a multiyear low. By Motley Fool Transcribing \u2013 Dec 15, 2026 at 11:22AM EST Image source: The Motley Fool. DATE Mon, Dec. 14, 2026 CALL PARTICIPANTS Interim President and Chief Executive Officer - Travis Reese Interim Chief Financial Officer - Albert Molina Founder and Head of M&A - Eric Langan Investor Relations - Bradley Chhay TAKEAWAYS Total Revenues -- $71.4 million, growing 1% year over year as gains in the Bombshells segment offset declines in Nightclubs. Non-GAAP EPS -- $0.29, compared to a loss of $0.12 in the prior-year fourth quarter, primarily reflecting reduced legal accruals and lower taxes. GAAP EPS -- $0.11, a significant improvement from a loss of $0.63 in the year-ago period. Nightclubs Revenue -- $59.8 million, a 1.8% decline reflecting the absence of $1 million in sales from four closed locations. Nightclubs Same-Store Sales -- Decreased 2.7% due to challenging macroeconomic conditions affecting consumer spending. Bombshells Revenue -- $11.1 million, an 18.3% increase driven by new leadership and the addition of three locations not in the same-store base. Bombshells Same-Store Sales -- Increased 12.1%, reflecting the successful implementation of new operational strategies mid-fiscal 2026. Adjusted EBITDA -- $13.7 million, up from $7.4 million, with the adjusted EBITDA margin expanding to 19.2% from 10.4%. Free Cash Flow -- $6.8 million, down from $13.1 million due to a $12.9 million reduction in accounts payable. Total Debt -- $232.9 million, a $7.2 million sequential reduction from June 30, 2026, reaching the lowest level since the second quarter of fiscal 2024. Debt-to-Adjusted EBITDA Ratio -- 3.76x, representing a 12.8% sequential decline from 4.32x. Weighted Average Interest Rate -- 6.99%, down from 7.05% in the third quarter of fiscal 2026. Nightclubs Non-GAAP Operating Income -- $16.7 million, yielding a 28% segment margin compared to 31.3% last year. Bombshells Non-GAAP Operating Loss -- $29,000, representing a significant improvement from the prior year's $29,000 loss as the segment approached a break-even point. Corporate Expenses -- $7.4 million, declining from $15.4 million following the settlement of previous legal accruals. Bombshells Alcoholic Beverage Sales -- Increased 29% as the segment focused on increasing operating leverage and bar traffic. Cash and Cash Equivalents -- $24.1 million, a decrease of $2.3 million from the previous quarter. Assets Held for Sale -- Approximately $30 million in non-income-producing real estate identified for potential divestiture. Fiscal 2029 Revenue Target -- $400 million, requiring an increase of $115 million from current levels. Fiscal 2029 Free Cash Flow Target -- $75 million annually, with 31% of the $250 million cumulative goal achieved to date. Share Repurchase Target -- 7.5 million shares outstanding by the end of fiscal 2029, with 90% of the goal already reached. Weighted Average Shares Outstanding -- 7.64 million, a 12.3% decrease resulting from share repurchases executed prior to the fourth quarter. Need a quote from a Motley Fool analyst? Email [email protected] RISKS Langan stated, \"everybody is down,\" in reference to the broader nightclub industry's performance amid current macroeconomic challenges. Molina noted that the Nightclubs segment continues to reflect "
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/rci-hospitality-holdings-inc-rick-042016613.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T04:20:16Z",
+     "key": [
+      "Positive Points RCI Hospitality Holdings Inc (NASDAQ:RICK) reported Q4 revenue growth of 1% to $71.4 million, with net income improving by $6.4 million to $0.9 million and non-GAAP EPS turning positive at $0.29 versus a loss of $0.12 a year ago.",
+      "Adjusted EBITDA more than doubled to $13.7 million from $7.4 million, with adjusted EBITDA margin expanding to 19% of revenues from 10%, driven largely by a $6.5 million reduction in SG&A expenses from lower legal accruals.",
+      "RCI Hospitality Holdings Inc (NASDAQ:RICK) reduced debt to $232.9 million, the lowest level since 2Q24, with debt-to-trailing-twelve-month adjusted EBITDA falling to 3.76x and the weighted average interest rate declining to 6.99% from 7.05% sequentially.",
+      "Nightclub GAAP operating income dropped to $11.6 million (19.4% of segment revenues) from $16.3 million (26.8%), while non-GAAP operating income fell to $16.7 million (28% margin) from $19.1 million (31.3% margin), partly due to $4.5 million in impairments versus $1 million a year ago.",
+      "Net cash provided by operating activities and free cash flow declined $5.6 million and $6.3 million respectively, with free cash flow margin falling to 9% of revenues from 18%, primarily due to a $12.9 million reduction in accounts payable.",
+      "Bombshells segment posted a GAAP operating loss of $189,000 (though improved from a $1.6 million loss), with depreciation and amortization rising 183% to approximately $1 million, and the company still needs to achieve its 15% operating margin target."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 19m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 19m S&P 500 6,930.78 -53.80 -0.77% Dow 30 47,832.54 -667.01 -1.38% Nasdaq 23,273.70 -35.05 -0.15% Russell 2000 2,605.95 -14.63 -0.56% 10-Yr Bond 4.8410 -0.0180 -0.37% VIX 25.13 +0.52 +2.11% Gold 3,725.30 +35.70 +0.97% Bitcoin USD 44,913.56 -1,591.62 -3.42% Crude Oil Jan 27 75.81 -1.71 -2.21% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT RCI Hospitality Holdings Inc (RICK) (Q4 2026) Earnings Call Highlights: Bombshells Sales Jump ... GuruFocus News Mon, December 14, 2026 at 8:20 PM PST 8 min read RICK -8.80% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 14, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points RCI Hospitality Holdings Inc (NASDAQ:RICK) reported Q4 revenue growth of 1% to $71.4 million, with net income improving by $6.4 million to $0.9 million and non-GAAP EPS turning positive at $0.29 versus a loss of $0.12 a year ago. Adjusted EBITDA more than doubled to $13.7 million from $7.4 million, with adjusted EBITDA margin expanding to 19% of revenues from 10%, driven largely by a $6.5 million reduction in SG&A expenses from lower legal accruals. Bombshells same-store sales increased 12.1% in Q4, with segment revenues up 18.3% to $11.1 million, reflecting new strategies and leadership implemented mid-fiscal 2026 and continued momentum into October/November (up ~15% year over year). RCI Hospitality Holdings Inc (NASDAQ:RICK) reduced debt to $232.9 million, the lowest level since 2Q24, with debt-to-trailing-twelve-month adjusted EBITDA falling to 3.76x and the weighted average interest rate declining to 6.99% from 7.05% sequentially. The company remains committed to its five-year capital allocation plan targeting more than $215 million in cumulative free cash flow from fiscal 2025-2029, with goals of $400 million in revenue, $75 million in free cash flow, and 7.5 million shares outstanding by fiscal 2029, doubling free cash flow per share to about $10. Negative Points Nightclub segment revenues declined to $59.8 million from $60.9 million, with same-store sales down 2.7% amid challenging macroeconomic conditions, and alcoholic beverage revenue falling 6.6%. Nightclub GAAP operating income dropped to $11.6 million (19.4% of segment revenues) from $16.3 million (26.8%), while non-GAAP operating income fell to $16.7 million (28% margin) from $19.1 million (31.3% margin), partly due to $4.5 million in impairments versus $1 million a year ago. Net cash provided by operating activities and free cash flow declined $5.6 million and $6.3 million respectively, with free cash flow margin falling to 9% of revenues from 18%, primarily due to a $12.9 million reduction in accounts payable. Bombshells segment posted a GAAP operating loss of $189,000 (though improved from a $1.6 million loss), with depreciation and amortization rising 183% to approximately $1 million, and the company still needs to achieve its 15% operating margin target. RCI Hospitality Holdings Inc (NASDAQ:RICK) paused share buybacks in Q4 to pay down debt, with buybacks unlikely to resume until ADW debt is fully repaid (potentially October 2027), and the company faces roughly $60 million of debt tied to $30 million of real estate it plans to sell, limiting net proceeds. Q & A Highlights Warning! GuruFocus has detected 1 Warning Sign with RICK. Is RICK fairly valued? Test your thesis with our free DCF calculator. Q: With roughly $30 million of non-income-producing real estate slated for sale, how much debt is tied to those properties, and what would the net proceeds look like?A: Interim President and CEO Travis R"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "... \u22122.4, EQH \u22122.6, PRU \u22120.9, MET \u22120.3; retail DDS \u22129.3, KSS \u22126.1, M \u22122.8, WHR \u22127.1; SM +8.7, VZ +0.9. **This morning's unexplained prints were stray: MGY +0.6, EVLV +0.6, SAFT +0.1, RICK \u22120.1.**..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.6437255442613696,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GRBK",
+      0.47,
+      -0.04332
+     ],
+     [
+      "DFH",
+      0.46,
+      -0.04487
+     ],
+     [
+      "UPBD",
+      0.45,
+      0.00347
+     ],
+     [
+      "MHO",
+      0.45,
+      -0.01405
+     ],
+     [
+      "PHM",
+      0.44,
+      -0.01835
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "FRD",
+   "score": 0.4533823840340195,
+   "attention": 0.019771763959607103,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-14T21:52Z",
+    "1 story names it",
+    "moved against its wave (+2.4 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "PFE",
+   "score": 0.4502044383911353,
+   "attention": 0.01925502329153729,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-15T12:05Z",
+    "5 stories name it",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "ESOA",
+   "score": 0.43107623040438986,
+   "attention": 0.016417867831576505,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results"
+   ]
+  },
+  {
+   "t": "ACI",
+   "score": 0.3999127197111896,
+   "attention": 0.01266287293714821,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "MANE",
+   "score": 0.39195079138325356,
+   "attention": 0.01184996505347467,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "moved against its wave (+2.5 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "IEP",
+   "score": 0.37326932453082257,
+   "attention": 0.010141602549838098,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "CAPR",
+   "score": 0.3381961176673995,
+   "attention": 0.007571334229800416,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 15.0% against 0.3% usually",
+    "cash covers about 1.2 quarters of losses"
+   ]
+  },
+  {
+   "t": "BHRB",
+   "score": 0.3291928735773482,
+   "attention": 0.007024066122755081,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "217 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MCB",
+   "score": 0.32356552626795776,
+   "attention": 0.006702279612560062,
+   "reasons": [
+    "195 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "ARCC",
+   "score": 0.32350930485659085,
+   "attention": 0.006699140251204735,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "31 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "GENC",
+   "score": 0.31927975353568183,
+   "attention": 0.006467133311952761,
+   "reasons": [
+    "in the last note's theme \"The bounce is in technology, not in Monday's fallers: cyclical and consumer stocks are flat before the open, and the price report trimmed the bounce\""
+   ]
+  },
+  {
+   "t": "HGV",
+   "score": 0.30733460430314863,
+   "attention": 0.005854379573366115,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "25 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "OCSL",
+   "score": 0.30719609108691925,
+   "attention": 0.005847625897390604,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "23 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.306262407727407,
+   "attention": 0.005802303852923121,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China'"
+   ]
+  },
+  {
+   "t": "FSLY",
+   "score": 0.3044320248115416,
+   "attention": 0.005714471766914714,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.30425016114889825,
+   "attention": 0.00570581786981366,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China'"
+   ]
+  },
+  {
+   "t": "BLDR",
+   "score": 0.3020976883399719,
+   "attention": 0.005604383502318209,
+   "reasons": [
+    "128 stocks moved closely with it over the year",
+    "in the last note's theme \"The bounce is in technology, not in Monday's fallers: cyclical and consumer stocks are flat before the open, and the price report trimmed the bounce\""
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.2955247825658254,
+   "attention": 0.005305663553539798,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 3.3% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "MITK",
+   "score": 0.2921642906922166,
+   "attention": 0.005159144370522126,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "PNNT",
+   "score": 0.2886961850120912,
+   "attention": 0.005012174562860775,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "16 stocks moved closely with it over the year"
+   ]
+  }
+ ]
+}
