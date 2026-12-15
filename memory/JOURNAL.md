@@ -794,3 +794,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Ran November once (54404fb): $489.15 from $500 (eight trades, four made money). Blind draws on the same days:
   the middle one $497.33.
 - docs/CHALLENGE.md (twelfth answer), CLAUDE.md item 24. No Drive upload, as before.
+
+## 2026-12-15 a network that gives each arrangement its number (quantum machine, experiment 36)
+
+- The person, back on the quantum machine ("its about our quantum model, not trading"): hold the units and put
+  a neural network on top that considers all the combinations and runs the algorithm, so that the numbers are
+  never all stored. Told them it is a published method (neural quantum states, 2017) and tried it.
+- Built `research/quantum/net_lib.py` (the network, exact builds, a fitter, a sampling trainer for a chain of
+  magnets) and `net_run.py`. Practised on other states than the readings' (`out/net_practice.out`); in practice
+  a short re-fit got stuck on single steps and was replaced by a longer one, and the walkers were given time to
+  settle before the energy is measured. Readings N1-N4 committed (6b23377), then run once (def754a).
+- N1 and N2 hold: exact with few numbers for links-only states and one turn (100 units: 161 hidden neurons);
+  on tangled lines it holds more than the arrows and less than the small tables, and less at every size.
+- N3 and N4 FAILED as declared: run step by step the algorithm ended anywhere from 0.00 to 0.80 of the right
+  state (luck in single re-fits, not a steady drain); at 100 magnets the training stalled 7.7% off the exact
+  energy (3.6% after three times as long, after the fact) where tables are 0.005% off in seconds.
+- Memory notes: "Experiment 36" under the quantum machine. No Drive upload, as before.

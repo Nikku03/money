@@ -1518,6 +1518,55 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     looser, which is what that much less time costs anyway.
   - Say it as it is: still Python without the spin rule; block2 remains far closer for the same computer time.
     The next real gains are a compiled core and the spin rule, not more schedule tuning.
+- Experiment 36, a network that gives each arrangement its number (2026-12-15; `research/quantum/net_lib.py`,
+  `net_run.py`, `out/net_run.out`; practice on other states `out/net_practice.out`; after the fact
+  `net_after.py`, `out/net_after.out`; readings N1-N4 committed in 6b23377 before the run; 12 minutes). The
+  person: "what if we hold the neurons states, and instead of storing each probability or combination number,
+  we just hold the 100 qubits states, and give a neural network on top of it, that can consider all the
+  combinations and run the algorithm, just an attempt to avoid storing all the numbers and blowing up the
+  memory." In the literature: a neural quantum state (Carleo and Troyer 2017; steps applied to it: Jonsson,
+  Bauer and Carleo 2018). The network is theirs (a restricted Boltzmann machine): the units, and hidden neurons
+  each tied to all of them; shown an arrangement it returns that arrangement's number; what is stored is its
+  weights. Known science; simulated; nothing ran on a quantum computer. The fitter and the sampling trainer were
+  set on practice states (other seeds; chains of 12, 20, 40 magnets) before the readings were fixed.
+  - N1 holds, what it holds exactly: the links-only state of experiment 26 (12 units, 20 links) with one hidden
+    neuron a link (share 1.0000000000); the same after one small turn of unit 0 with ONE more hidden neuron
+    (21 in all, 156 numbers; the arrows of experiment 26 needed 1,585 on groups of 5). The same build at 100
+    units (160 links, one turn): 161 hidden neurons, 1,170 numbers that are not zero; its number for 2,000
+    random arrangements equals the direct count (4.8e-13). The list would be 1.27e30 numbers and tables on a
+    line would need size 2^38 at the middle.
+  - N2 holds, what it loses: the lines of turns and links of experiments 24 and 26, fitted to the list (a share
+    is 'at least'). At 4, 6, 8, 10, 12 neurons, one hidden neuron a unit: 1.00, 1.00, 0.94, 0.71, 0.50 (neuron
+    and link arrows: 0.97, 0.92, 0.49, 0.28, 0.22); two: 1.00, 1.00, 0.99, 0.84, 0.62; four: 1.00, 1.00, 1.00,
+    0.95, 0.75 (1,272 numbers at 12; the list 4,096). The small tables hold more with fewer numbers on these
+    lines: at 12 neurons tables of 4, 8, 16 hold 0.47, 0.82, 0.99 with 296, 936, 2,728 numbers.
+  - N3 FAILED as declared, the algorithm run ON the network (two hidden neurons a unit; the first layer built
+    exactly; after every step of two turns and a link the network re-fitted to its own state with the step
+    applied, seeing the whole list, which is the best case). Declared: a steady drain, under half left at 8 and
+    10 units. Got: 6 units 0.0000 (the same network fitted directly holds 1.0000), 8 units 0.80 (directly
+    0.99), 10 units 0.14 (directly 0.84) and not steadily (0.07 half-way). Only 'ends below the direct fit'
+    held. After the fact: at 6 units one re-fit stuck at 0.58, the next at 0.48 with the largest weight
+    jumping from about 11 to 193, and the three after it did not move; with the idle hidden neurons started
+    anew the same 6 units ended at 0.9977 to 0.9997 (5 draws), 8 units at 0.12, 0.81, 0.42, 0.66, 0.88, and 10
+    units at 0.009, 0.104, 0.015. So the end is luck in single steps, worse with size, and the trouble is the
+    re-training, not the memory.
+  - N4 FAILED, 100 magnets with no list anywhere (the chain of experiment 12; 10,200 numbers; trained from
+    1,000 sampled arrangements at a time; the known sign rule put in by hand). The sampling is right (12
+    magnets: sampled energy 1.0 of its errors from the same network's energy over every arrangement). At 100
+    magnets, with the settings fixed at 40 (where it came within 0.012%), the training flattened and ended
+    7.74% off the exact energy (-29.202 +- 0.014 against -31.651; declared: within 0.5%) in 11 minutes. The
+    tables with the rule built in: 0.084%, 0.0055%, 0.00015% off with 3,346, 11,248, 40,520 numbers, in
+    seconds. After the fact, trained three times as long (30 minutes): 3.65% off and still falling.
+  - How to say it: yes, it is a real method and the memory does not blow up (100 units: some thousands of
+    numbers). It moves the difficulty from memory to training. A small network holds simple states and some
+    heavily linked ones exactly (one hidden neuron ties a whole group at once, which arrows could not), and a
+    state made by many turns and links only in part, less at every size, as every method before. Running the
+    algorithm means re-training after every mixing step, and that can lose its way on one step even when the
+    network could hold the result. Answers come from sampled arrangements, with an error that shrinks as the
+    square root of their number. The small tables are one fixed shape of the same trick and stay far better
+    on a line. In the literature, with more care (symmetry built in, longer training), such networks come
+    within about a thousandth on chains and are used for two-dimensional magnets, where tables struggle; that
+    was not reached here. No small network holds a general heavily tangled state (believed, not proven).
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
