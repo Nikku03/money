@@ -626,3 +626,4 @@ Scheduled check. Scan recorded (`research/scans/2026-12-14.json`: 2,449 stocks, 
 - `scan score` takes about 12 minutes: run it in the background. A new helper in the scratchpad,
   `readtext.py URL START N`, prints a stretch of a page as the engine reads it.
 - Explorer Version 55 (213 strings scrubbed by hand, none with a dollar sign left).
+- Full `memory save` (30,321 passages of talk, 253 claims); the set named `2026-12-15` (17 files) is on Drive.
