@@ -26,7 +26,7 @@ PLUGINS = ("brain.sources.insiders", "brain.sources.aviation", "brain.sources.sh
            "brain.detective", "brain.products", "brain.challenge", "brain.challenge2", "brain.challenge3",
            "brain.challenge4", "brain.challenge5", "brain.flash", "brain.sources.shortinterest",
            "brain.challenge6", "brain.challenge7", "brain.challenge8", "brain.challenge9",
-           "brain.challenge9b")
+           "brain.challenge9b", "brain.challenge10")
 
 
 def _bank():
