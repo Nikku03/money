@@ -92,8 +92,10 @@ HELD = ("SPY",)
 MENU, RULE = "the group", "the five highest readings"
 TITLE, WHAT = "The eighth run", "23 companies that sell to one another (Walmart's group)"
 CANDIDATES = c7.CANDIDATES
-# Set after the study, before November is run.
-DECLARED: str | None = None
+# Set after the study (research/challenge/study8-2026-11.json), before November is run: by the declared order, the
+# risk-only score (mean month-end $503.07, median $495.87, worst $470.01; then Q-w25 $502.68, Q-w75 $502.07,
+# Q-w50 $501.90). The group held ended a study month at a mean $502.42: the choice is the best of four by 65 cents.
+DECLARED: str | None = "Q-w00"
 
 
 def group_path() -> Path:
