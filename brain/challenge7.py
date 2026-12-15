@@ -240,9 +240,11 @@ def _rng(seed: int, date: str, wi: int, kind: int):
 
 # ---------- one close ----------
 def morning(D: c6.Data6, r: int, read: np.ndarray, angles: dict, seeds=(SEED,), weights=WEIGHTS,
-            tr: np.ndarray | None = None, stats: bool = False) -> dict:
+            tr: np.ndarray | None = None, stats: bool = False, by_weight: bool = False) -> dict:
     """What close ``r`` gives: for each w and kind the five to hold (column numbers), and with ``stats`` R1's
-    numbers. With ``tr`` (the trades that followed) also R3's: those are read after the picks and change none."""
+    numbers. With ``tr`` (the trades that followed) also R3's: those are read after the picks and change none.
+    ``by_weight`` (the runs after the seventh): the draws' stream is keyed by the weight itself, not by its place
+    in ``weights``, so a weight run alone draws what it draws among others."""
     B = D.base
     date = str(B.dates[r])
     cols, C = menu_at(D, r)
@@ -256,6 +258,7 @@ def morning(D: c6.Data6, r: int, read: np.ndarray, angles: dict, seeds=(SEED,), 
         if np.isfinite(fut).all() and np.isfinite(ret).all():
             after = (fut.T @ fut / K ** 2, ret)
     for wi, w in enumerate(weights):
+        wi = int(round(w * 100)) if by_weight else wi
         t0 = time.time()
         P = problem(C, read[cols], w)
         idx, z = P["idx"], P["z"]
@@ -312,9 +315,10 @@ def months(dates: np.ndarray, first: str = FIRST_MONTH) -> list[tuple[str, int, 
     return [m for m in c6.months(dates, first) if m[1] - 1 >= LOOK]
 
 
-def reader(D: c6.Data6, X: np.ndarray, tr: np.ndarray, s: int, rows) -> tuple[dict, int]:
-    """The sixth run's network fitted on what had closed before session ``s``; its readings at ``rows``."""
-    kind, inp, target = READER
+def reader(D: c6.Data6, X: np.ndarray, tr: np.ndarray, s: int, rows, spec=None) -> tuple[dict, int]:
+    """The sixth run's network (or ``spec``: kind, inputs, target) fitted on what had closed before session ``s``;
+    its readings at ``rows``."""
+    kind, inp, target = spec or READER
     Xi = X[:, :, :c6.INPUTS[inp]]
     model, used = c5.fit(kind, Xi, tr, target, c5.cut_for(s))
     return c5.read(model, Xi, rows), used
@@ -331,13 +335,14 @@ def _held(B: challenge.Data, picks: dict[int, list[int] | None]) -> dict[int, np
 
 
 def month_run(D: c6.Data6, X: np.ndarray, tr: np.ndarray, s: int, e: int, angles: dict, seeds=(SEED,),
-              weights=WEIGHTS, diary_key: str | None = None, stats: bool = False, outcomes: bool = False) -> dict:
+              weights=WEIGHTS, diary_key: str | None = None, stats: bool = False, outcomes: bool = False,
+              spec=None, by_weight: bool = False) -> dict:
     """Sessions ``s`` to ``e``: the reader fitted once on what had closed before ``s``, each trading close's picks,
     then every kind's trader. ``outcomes`` adds R3 (what followed each close); it changes no pick."""
     B = D.base
     rows = [d - 1 for d in range(s, e + 1, H)]
-    reads, used = reader(D, X, tr, s, rows)
-    per = {r: morning(D, r, reads[r], angles, seeds, weights, tr if outcomes else None, stats) for r in rows}
+    reads, used = reader(D, X, tr, s, rows, spec)
+    per = {r: morning(D, r, reads[r], angles, seeds, weights, tr if outcomes else None, stats, by_weight) for r in rows}
     out = {}
     for k_ in dict.fromkeys(k2 for r in rows for k2 in per[r]["picks"]):
         res = c5.simulate(B, _held(B, {r: per[r]["picks"].get(k_) for r in rows}), K, 0.0, s, e, diary=(k_ == diary_key))
@@ -361,12 +366,12 @@ def train_rows(dates: np.ndarray) -> list[int]:
     return rows[::H][::TRAIN_EVERY]
 
 
-def fit_angles(D: c6.Data6, X: np.ndarray, tr: np.ndarray, log=print) -> dict:
+def fit_angles(D: c6.Data6, X: np.ndarray, tr: np.ndarray, log=print, spec=None) -> dict:
     """For each w the angles for 1 to 5 layers, from the spread of every mix's score at the training closes. The
     reading there is the network fitted on what had closed before the first of them. No later close is read."""
     B = D.base
     rows = train_rows(B.dates)
-    reads, used = reader(D, X, tr, rows[0] + 1, rows)
+    reads, used = reader(D, X, tr, rows[0] + 1, rows, spec)
     out = {"trained_on": [str(B.dates[r]) for r in rows], "top": TOP, "reader_rows": used, "angles": {}}
     for w in WEIGHTS:
         zb, wb = [], []
@@ -415,6 +420,11 @@ def study(D: c6.Data6, angles: dict, jobs: int = 1, log=print) -> dict:
             got.append(_one_month(job))
             if log:
                 log(f"  {job[0]} done")
+    return summary(got, str(D.base.dates[-1]), angles, ("SPY", "IWM", "the fifty", "the sixth run's rule"), 50)
+
+
+def summary(got: list, known: str, angles: dict, held_keys, stocks: int) -> dict:
+    """The study's record from each month's (month, combos, mornings, held)."""
     rows, seeds = [], {}
     for fam in FAMILIES:
         for w in WEIGHTS:
@@ -430,12 +440,11 @@ def study(D: c6.Data6, angles: dict, jobs: int = 1, log=print) -> dict:
                 seeds[k_] = {"by_seed": [round(float(x), 2) for x in each.mean(1)],
                              "by_month": [round(float(x), 2) for x in each.mean(0)]}
     mornings = [m for g in got for m in g[2]]
-    held = {k_: [None if g[3][k_] is None else round(g[3][k_], 2) for g in got]
-            for k_ in ("SPY", "IWM", "the fifty", "the sixth run's rule")}
-    return {"known": str(D.base.dates[-1]), "months": [g[0] for g in got], "held": held, "rows": rows, "seeds": seeds,
+    held = {k_: [None if g[3][k_] is None else round(g[3][k_], 2) for g in got] for k_ in held_keys}
+    return {"known": known, "months": [g[0] for g in got], "held": held, "rows": rows, "seeds": seeds,
             "mornings": [{k_: v for k_, v in m.items() if k_ != "picks"} for m in mornings],
             "trained": {k_: {p: v[p]["tail"] for p in v} for k_, v in angles["angles"].items()},
-            "gates": {str(p): qpick.two_qubit_gates(50, K, p) for p in DEPTHS}}
+            "gates": {str(p): qpick.two_qubit_gates(stocks, K, p) for p in DEPTHS}}
 
 
 def choose(rows: list[dict]) -> str:
@@ -459,11 +468,12 @@ def _sign_line(a) -> str:
 
 def show_study(st: dict) -> None:
     ms = [m for m in st["mornings"] if m["r1"]]
-    print(f"The seventh run's study: {len(st['months'])} months, {st['months'][0]} to {st['months'][-1]}, $500 at "
+    menu, rule = st.get("menu", "the fifty"), st.get("rule", "the sixth run's rule")
+    print(f"{st.get('title', 'The seventh run')}'s study: {len(st['months'])} months, {st['months'][0]} to {st['months'][-1]}, $500 at "
           f"each start; {len(ms)} trading closes; nothing after {st['known']} was read.")
     names = [m["names"] for m in ms]
     mixes_ = [m["r1"][CANDIDATES[0]]["mixes"] for m in ms]
-    print(f"The menu at a close: {min(names)} to {max(names)} of the fifty (middle {int(np.median(names))}): "
+    print(f"The menu at a close: {min(names)} to {max(names)} of {menu} (middle {int(np.median(names))}): "
           f"{int(np.median(mixes_)):,} mixes of {K} in the middle case.")
     print("R1  the search (calculation only). One reading of the machine, medians over the closes:")
     for k_ in CANDIDATES:
@@ -501,7 +511,7 @@ def show_study(st: dict) -> None:
               f"(0% is the calmest) and at {pk[:, 1].mean():.1%} in the trade (0% is the best, 50% the middle); the "
               f"exact best at {ex[:, 0].mean():.1%} and {ex[:, 1].mean():.1%}")
     by = {r["key"]: r for r in st["rows"]}
-    fifty = np.array(st["held"]["the fifty"], float)
+    fifty = np.array(st["held"][menu], float)
     print("R4  in dollars: month-ends over the study, $500 at each start")
     print(f"  {'':48} {'mean':>8} {'median':>8} {'worst':>8} {'best':>8}  above $500")
     for w in WEIGHTS:
@@ -509,15 +519,15 @@ def show_study(st: dict) -> None:
             r = by[key(fam, w)]
             print(f"  w {w:.2f} {FAMILIES[fam]:41} {r['mean']:8.2f} {r['median']:8.2f} {r['worst']:8.2f} {r['best']:8.2f}  "
                   f"{r['up']} of {len(r['ends'])}")
-    for name in ("the fifty", "the sixth run's rule", "IWM", "SPY"):
+    for name in (menu, rule, *sorted(k_ for k_ in st["held"] if k_ not in (menu, rule))):
         a = np.array(st["held"][name], float)
-        print(f"  {name + (' held' if name != 'the sixth run' + chr(39) + 's rule' else ''):48} {a.mean():8.2f} "
+        print(f"  {name + (' held' if name != rule else ''):48} {a.mean():8.2f} "
               f"{np.median(a):8.2f} {a.min():8.2f} {a.max():8.2f}  {int((a > CASH).sum())} of {len(a)}")
     for w in WEIGHTS:
         qk = np.array(by[key("Q", w)]["ends"])
         print(f"  w {w:.2f}: the routine against the best of {READINGS} blind tries: {c5._sign(qk, np.array(by[key('B', w)]['ends']))}")
         print(f"          the routine against the exact best mix: {c5._sign(qk, np.array(by[key('X', w)]['ends']))}")
-        print(f"          the routine against the fifty held: {c5._sign(qk, fifty)}")
+        print(f"          the routine against {menu} held: {c5._sign(qk, fifty)}")
         s_ = st["seeds"]
         print(f"          twenty other seeds, the mean of their mean month-ends: the routine "
               f"${np.mean(s_[key('Q', w)]['by_seed']):.2f} (from ${min(s_[key('Q', w)]['by_seed']):.2f} to "
@@ -533,9 +543,10 @@ def show_study(st: dict) -> None:
 
 
 def show_gates(st: dict | None = None) -> None:
-    g = (st or {}).get("gates") or {str(p): qpick.two_qubit_gates(50, K, p) for p in DEPTHS}
-    ways = comb(50, K)
-    print("R5  what a real machine needs, at 50 stocks holding 5 (a plain breakdown, any two qubits can meet):")
+    n = int((st or {}).get("stocks", 50))
+    g = (st or {}).get("gates") or {str(p): qpick.two_qubit_gates(n, K, p) for p in DEPTHS}
+    ways = comb(n, K)
+    print(f"R5  what a real machine needs, at {n} stocks holding {K} (a plain breakdown, any two qubits can meet):")
     one = g[str(DEPTHS[0])]
     print(f"  qubits: {one['qubits']} for the stocks and {one['spare qubits']} spare; two-qubit gates: "
           f"{one['prepare']:,} to make every mix equally likely, then {one['score, a layer'] + one['reflect, a layer']:,} "
@@ -573,8 +584,8 @@ def run(D: c6.Data6, k_: str, angles: dict) -> dict:
 
 
 def show_run(res: dict) -> None:
-    print(f"The seventh run, {res['first']} to {res['last']} ({res['sessions']} sessions), $500, nothing borrowed, "
-          f"fifty small caps, the mix chosen by the quantum routine (simulated exactly).")
+    print(f"{res.get('title', 'The seventh run')}, {res['first']} to {res['last']} ({res['sessions']} sessions), $500, "
+          f"nothing borrowed, {res.get('what', 'fifty small caps')}, the mix chosen by the quantum routine (simulated exactly).")
     if res["key"] == "CASH":
         print("Declared: cash (no candidate passed the order with a mean above $500).")
     else:
@@ -625,7 +636,7 @@ def after(D: c6.Data6, angles: dict) -> dict:
             "r3": [m["r3"] for m in got["mornings"] if m["r3"]]}
 
 
-def show_after(af: dict, k_: str | None) -> None:
+def show_after(af: dict, k_: str | None, note: str | None = None) -> None:
     by = {r["key"]: r["final"] for r in af["rows"]}
     print("After the fact (hindsight, not a choice): every score and kind over November, $500 at the start.")
     print(f"  {'':8}" + "".join(f"{FAMILIES[f].split(' (')[0][:22]:>24}" for f in FAMILIES))
@@ -640,8 +651,8 @@ def show_after(af: dict, k_: str | None) -> None:
         print(f"  forecast risk against the risk that followed, over all mixes, at November's "
               f"{len(af['r3'])} closes with a full week after: mean {np.mean([m['risk'] for m in af['r3']]):+.3f}")
     if k_ and k_ != "CASH":
-        print(f"  the declared one: {k_}. Its line above is another draw of the same machine than the run's own "
-              f"(the stream depends on the list of weights run: see _rng), so it differs from the run's end.")
+        print(note or (f"  the declared one: {k_}. Its line above is another draw of the same machine than the run's own "
+                       f"(the stream depends on the list of weights run: see _rng), so it differs from the run's end."))
 
 
 def cmd(a) -> int:
