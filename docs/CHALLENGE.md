@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The ten answers, side by side.**
+**The eleven answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -537,6 +537,7 @@ or a run in a month not yet lived.
 | November 2-30, $500, nothing borrowed, the mix chosen by a routine written for a quantum computer, fifty small caps | Q-w50, the choice among 4 | $446.34 from $500 |
 | November 2-30, $500, nothing borrowed, the same routine on 23 companies that sell to one another (Walmart's group) | Q-w00, the choice among 4 | $512.65 from $500 (the group simply held: $512.88) |
 | November 2-30, $500, nothing borrowed, short trades of two or three sessions on 940 small and mid caps, about two a week | CASH, by the declared order, in both declarations (28 candidates each) | $500.00, not traded (shown, not held: CALM-2R $478.31, LEARN-3H $464.68) |
+| November 2-30, $500, nothing borrowed, the same short trades with the pattern found by the quantum routine's search of 1,594,323 patterns | MEAN-3H, the choice among 8 | $546.42 from $500 (one trade carried it from $480.84; the routine's twenty other seeds: $399.03 to $569.94, the middle one $474.75) |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -1242,3 +1243,175 @@ shorting, news read by a person, or intraday entries; the lists are of 2026 and 
 anything flatters; 56 candidates on 34 months is a small search. A setup that worked would have to show first in
 a declared test here, then on days not yet lived. One month is one draw. Paper only: nothing here places an
 order.
+
+## November, the short trades handed to the quantum routine: it searches every pattern (2026-12-15)
+
+Asked for on 2026-12-15, after the ninth run answered cash: "Then give the task to quantum computer that we made
+and tell it to find the best profit path or pattern or anything". Read as: the ninth run's trader, with the
+choice of what to buy handed over. Nobody names a setup. The routine is given every pattern there is over
+thirteen plain facts about a stock at a close and told to find the one whose trades made the most in the past
+(`brain/challenge10.py`, `python -m brain challenge10 angles|counts|study|run|show|after|pattern|gross`). The
+routine is the seventh run's, unchanged, simulated exactly on an ordinary computer. Nothing ran on a real
+quantum computer.
+
+**The answer: $546.42 from $500**, the first of these runs to trade and end ahead of cash without borrowing. It
+has to be read with what stands beside it. One trade made it: the last one, bought on November 25 and up 27.3%
+by the month's last close; the account stood at $480.84 the evening before. The same routine read with twenty
+other seeds ended between $399.03 and $569.94, the middle one at $474.75. The pattern a perfect search would
+have returned ended at $434.70. The pattern itself was an average one in November. It is one draw that came
+out well, not a sign that the routine finds profit.
+
+### What the routine was given
+
+| fact (yes or no, read at the close) | share of yes |
+|---|---|
+| D1 it fell today; D2 it fell yesterday; D3 it fell the day before | 49% each |
+| BIG today's move was 1.5 usual days or more | 11% |
+| LOW it closed in the lower half of the day's range | 50% |
+| U50 it is below its 50-session average | 48% |
+| NEAR it is within 5% of its highest close of 250 sessions | 21% |
+| M20 it is lower than 20 sessions ago | 48% |
+| BUSY today's volume was 1.5 times its usual or more | 18% |
+| THIN it trades less than the day's middle stock | 50% |
+| WILD its usual day is larger than the day's middle stock's | 50% |
+| SMALL it is on the small-cap list | 51% |
+| MKT the market (SPY) fell today | 46% |
+
+A pattern says for each fact: must be yes, must be no, or either. That makes 3^13 = 1,594,323 patterns, from
+"any stock" to one exact combination; on a quantum computer two qubits a fact, 26 qubits. A pattern's past
+profit is the mean, over the closes it had a fit at, of what its fitting stocks' trades made (bought at the next
+open, sold two or three sessions on, cut at +-30%) after a round trip's costs, less what the average stock's
+trade made from that close. Before each month the routine reads only trades that had ended before the month
+began. A pattern is allowed when it had a fit at 60% of those closes or more. Two scores: MEAN (the past
+profit) and SURE (the past profit less twice its doubt). The search is the seventh run's: every pattern equally
+likely at the start, three layers that turn each pattern by its score and reflect, 100 readings, the best
+allowed one kept for the month. At a close the trader buys the most traded stock that fits, if it is free: one
+order a day, two trades open at most, two buys in any five sessions at most, the ninth run's stop, sizes and
+costs. Eight candidates (MEAN or SURE, two or three sessions, H or R) and the ninth run's order of choice.
+
+Beside every candidate ran: the truly best pattern (every pattern checked: what a perfect search returns), the
+best of 100 blind tries, a blind draw from the whole menu on the same days, any fitting stock in place of the
+most traded, and five scrambled histories, in which each close's trades are dealt out again among that close's
+stocks so that no pattern can mean anything.
+
+One number was picked on counts before declaring, on the twelve months of 2023 and with no trade's result read:
+with patterns allowed at 40% of the closes the trader traded 1.4 to 1.7 times a week with months of three
+trades, which the order's cadence bar would have thrown out (the ninth run's first mistake, caught this time);
+at 60% it traded 1.8 to 2.0 times a week and no month had under five. Declared in 4e57281, with the angles.
+
+### What the study said (34 months, 2024-01 to 2026-10; 3ec3966)
+
+**Q1, the search works.** The routine's best of 100 readings stood at 0.03% of all patterns (0.025% to
+0.034% across the four searches); 100 blind tries stood at 0.4% to 1.1%. One reading landed in the best 0.1% at
+a rate of 1.7% to 2.7% (blind 0.1%; the plain quantum search's ceiling at three layers 4.8%). It never read the
+truly best pattern (0 of 136 searches).
+
+**Q2, the best pattern is not only luck.** Its past profit in the real history was +0.33% a trade (two
+sessions) and +0.41% (three); in the scrambled histories the best pattern showed +0.08% and +0.19%. The real
+one was above all five scrambles in every one of the searches (which share most of their history, so this is
+one observation seen 34 times, not 34).
+
+**Q3, the find does not last as a profit.** The routine's pattern, in the month it then traded: -0.21% a trade
+for MEAN at two sessions (above zero in 15 of 34 months), +0.08% at three (16 of 34), -0.24% and -0.11% for
+SURE. The truly best pattern by MEAN: +0.08% and +0.20% (16 of 34 and 18 of 32 months, p 0.70 and 0.30). None
+passes.
+
+**Q4, patterns do last, at about the size of their costs.** Across all 211,000 allowed patterns, past profit
+and the profit of the month after agreed in rank by +0.16 (two sessions, above zero in 29 of 34 months) and
++0.13 (three, 28 of 34). But the 1,000 best by the past then made -0.09% and -0.02% a trade: less bad than the
+-0.27% of all patterns, and still nothing after costs.
+
+**Q5, it is not one pattern.** The routine kept a different pattern every month (34 of 34; it shared about
+six of the thirteen answers with the month before's, where two unrelated patterns share about four). The truly
+best pattern was steady: the same as the month before in 21 and 25 of 33 months.
+
+**Q6 and Q7, dollars and cadence** (month-ends from $500, after costs):
+
+| candidate | mean | middle | worst | best | trades a week | fewest in a month | trades that made money | blind draw, same days | any fitting stock | the truly best pattern |
+|---|---|---|---|---|---|---|---|---|---|---|
+| MEAN-3H | $511.61 | $511.58 | $431.07 | $626.32 | 1.84 | 5 | 56% | $500.75 | $502.62 | $496.45 |
+| SURE-2H | $508.15 | $492.35 | $454.71 | $902.78 | 1.98 | 4 | 46% | $499.63 | $502.66 | $493.56 |
+| MEAN-3R | $507.42 | $507.90 | $454.22 | $579.84 | 1.84 | 5 | 56% | $500.65 | $503.36 | $494.55 |
+| MEAN-2R | $506.36 | $500.50 | $475.50 | $582.38 | 1.93 | 5 | 56% | $498.99 | $503.50 | $497.35 |
+| MEAN-2H | $506.32 | $496.57 | $434.38 | $597.18 | 1.93 | 5 | 56% | $499.03 | $503.70 | $497.72 |
+| SURE-2R | $498.27 | $495.49 | $468.50 | $539.42 | 1.98 | 4 | 46% | $497.59 | $499.73 | $496.82 |
+| SURE-3R | $497.11 | $495.71 | $452.09 | $542.30 | 2.09 | 8 | 48% | $497.96 | $502.73 | $493.50 |
+| SURE-3H | $495.62 | $491.21 | $422.13 | $571.85 | 2.09 | 8 | 48% | $497.91 | $504.82 | $491.64 |
+
+The menu held ended a study month at $507.11, SPY at $507.52. So five candidates ended a month above $500 on
+average and three of them a little above the menu held; MEAN-3H was ahead of its blind draws in 19 of 34 months
+(p 0.30) and of the menu held in 18 of 34. Its pick stood at 47% among the day's stocks (50% is the middle);
+its mean trade was +0.61%, its worst -24.9%; nine in ten of its picks were mid caps. Two things say the $511.61
+is not the search's doing: the truly best pattern, which a better search returns, ended under cash with the same
+trader ($496.45); and SURE-2H's mean rests on one month at $902.78 (without it, $496.19).
+
+**The choice** by the declared order: **MEAN-3H** (seven of the eight passed both bars).
+
+### The November run (2026-11-02 to 11-30, 20 sessions; run once, 942a17b)
+
+The pattern the routine had read before November (seed 0; fixed in the study file): a mid cap that fell the day
+before, moved 1.5 usual days or more today on 1.5 times its usual volume or more, is below its 50-session
+average, more than 5% under its 250-session high and lower than 20 sessions ago, trades as much as the day's
+middle stock or more and has a larger usual day than it. Its past: +0.25% a trade over 754 closes. It stood at
+0.01% among all patterns; the truly best one (+0.44%) asks for a fall today and yesterday and for a less traded
+stock.
+
+| bought | stock | of how many that fit | sold | result |
+|---|---|---|---|---|
+| Nov 2 | CRS | 7 | Nov 5 | -0.2% |
+| Nov 3 | SNX | 2 | Nov 6 | -2.5% |
+| Nov 9 | WULF | 15 | Nov 12 | +9.9% |
+| Nov 10 | CRS | 22 | Nov 13 | -1.5% |
+| Nov 17 | WWD | 3 | Nov 20 | +6.3% |
+| Nov 18 | FSLR | 2 | Nov 20 (stop) | -6.5% |
+| Nov 24 | WULF | 14 | Nov 24 (stop, the same day) | -12.6% |
+| Nov 25 | SMTC | 8 | Nov 30 (the month's last close) | +27.3% |
+
+Eight trades, three made money, two stopped. **End: $546.42 from $500** (costs $2.04; lowest close $480.84, on
+November 24). The last trade is Semtech in the week of its results: it closed at $86.46 on November 24 after a
+17% fall, opened at $80.58 on the 25th (where the trader bought) and closed the month at $102.66. Those prices
+were checked against a second source, which agrees on the open of the 25th and the close of the 30th.
+
+Beside it, the same sessions: cash $500.00; SPY held $482.05; IWM held $485.24; the menu held $487.67; the
+ninth run's demonstration $478.31; the truly best pattern with the same trader **$434.70**; the best of 100
+blind tries' pattern $439.68; a blind draw from the menu on the same days $438.85 to $539.81 (the middle one
+$495.23; none of the twenty above the run); any fitting stock in place of the most traded $434.33 to $575.61
+(the middle one $501.63; three of twenty above the run).
+
+After the fact (hindsight, `challenge10 after`): the eight candidates ended between $490.68 and $546.42 (four
+above $500; the declared one first). The routine read with twenty other seeds, the same score and the same
+trader: **$399.03 to $569.94, the middle one $474.75**; five of the twenty ended above $500, two above the run
+and one level with it. The pattern itself, measured over all its fitting stocks, made -0.13% a trade in November and stood at 46%
+among the patterns (the middle). The pattern November was best for (+4.5% a trade, a small cap that fell two
+days running on heavy volume) had made 0.00% before.
+
+Measured afterwards and not declared (`challenge10 gross`): Q4 with the costs left out of a trade's profit. A
+pattern of stocks that are cheap to trade stays cheap to trade, which lasts and forecasts no price. Without the
+costs the rank agreement falls from +0.16 and +0.13 to +0.07 and +0.08 (still above zero in 28 of 34 months),
+and the 1,000 best patterns by the past then made +0.16% (two sessions) and +0.33% (three) a trade more than
+the average stock, before costs. A round trip on these stocks costs 0.1% to 0.8%.
+
+### A real machine
+
+The reflect step is small: 26 qubits and one many-qubit gate. The step that turns each pattern by its score has
+no short circuit. In the seventh run the score was a sum over pairs of qubits, a few gates a pair; here a
+pattern's score is a backtest over about a million stock-days. The machine would have to be handed the table of
+all 1,594,323 scores (about one three-qubit gate an entry and a layer, millions of gates against the 5,000 IBM
+states; and whoever wrote the table already has the answer), or run the backtest inside itself for all patterns
+at once, far beyond any machine built. What a quantum search saves is tries: about a thousand rounds in place
+of 1.6 million checks. An ordinary computer does the 1.6 million in a few minutes.
+
+**What this shows.** Told to find the best pattern, the search does its job: it lands in the best 0.03% in 100
+readings. What it finds is real and small: after a fall on heavy volume a stock tends to do a little better
+than the average stock over the next two or three sessions, about as much as it costs to trade it. That is the
+same bounce the ninth run measured at a hundredth, found again by a search that was not told to look for it. It
+is not a profit: the best patterns then made about nothing after costs, and the study's best candidate was not
+apart from a blind draw. November's $546.42 came from one stock in the last three sessions.
+
+**What it does not show.** That the routine can find profit, or that a quantum computer would help: the search
+is not where the difficulty is (every pattern can be checked in minutes), and a better search (the truly best
+pattern) ended lower, in the study and in November. The lists hold only companies still listed in 2026, which
+flatters buying after a fall most of all: the stocks that fell and never came back are missing. The thirteen
+facts were written by an agent that had seen the ninth run's results. The reading without costs was made
+afterwards and is a lead for a declared test, not a finding. One month is one draw. Paper only: nothing here
+places an order.

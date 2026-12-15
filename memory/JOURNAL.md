@@ -753,3 +753,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   bounce after a fall is there and is about a hundredth; a stop does not bound a gap (-37.7% once).
 - docs/CHALLENGE.md (tenth answer), CLAUDE.md item 24. No Drive upload, as before. Offered: the rule forward on
   paper, each pick recorded before it trades.
+
+## 2026-12-15 the short trades handed to the quantum routine (the tenth challenge run)
+
+- The person, after the ninth run's answer (cash) was put "in simple": "Then give the task to quantum computer
+  that we made and tell it to find the best profit path or pattern or anything".
+- Built `brain/challenge10.py` and `tests/test_challenge10.py` (15 tests): thirteen yes/no facts at a close, every
+  pattern over them (1,594,323), each pattern's past profit after costs against the average stock, and the
+  seventh run's routine reading the best allowed pattern before each month; the ninth run's trader buys the
+  most traded stock that fits. Beside it: the truly best pattern, blind tries, blind draws, scrambled histories.
+- Before declaring, counted trades on 2023: the first allowed share (40%) traded too rarely for the cadence
+  bar; took 60%. Fitted the angles. Declared (4e57281).
+- Studied 34 months (3ec3966): the search works; the best pattern is above the scrambled ones; patterns' past
+  profit carries to the next month in rank and not as money after costs; the routine's own pattern did not
+  last. By the order: MEAN-3H (mean month-end $511.61; not apart from blind draws, p 0.30).
+- Ran November once (942a17b): $546.42 from $500; one trade (SMTC, +27.3% from Nov 25) carried it from $480.84.
+  The routine's twenty other seeds: $399.03 to $569.94, middle $474.75; the truly best pattern $434.70.
+- Measured afterwards: without costs the patterns still agree a little (+0.07, +0.08) and the best 1,000 make
+  about what a round trip costs. A lead, not a finding; survivors' lists flatter buying after a fall.
+- docs/CHALLENGE.md (eleventh answer), CLAUDE.md item 24. No Drive upload, as before.

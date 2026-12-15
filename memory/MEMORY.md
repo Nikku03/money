@@ -674,6 +674,52 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     by these seven ways picked no better than a blind draw; the pullback after a fall is real and about a
     hundredth, too small to carry costs. Never quote a demonstration as the holding, or the after-table's best as
     a find. Offered, not started: the same rule forward on paper, each pick recorded before it trades.
+- The tenth run (2026-12-15, the same thread): "Then give the task to quantum computer that we made and tell it
+  to find the best profit path or pattern or anything". Read as: the ninth run's trader with the choice of what to
+  buy handed to the seventh run's routine, which searches every pattern for the best past profit.
+  `brain/challenge10.py` (`python -m brain challenge10 angles|counts|study|run|show|after|pattern|gross`),
+  `tests/test_challenge10.py` (15 tests), `research/challenge/angles10.json`.
+  - Thirteen yes/no facts at a close (D1 D2 D3 fell today, yesterday, the day before; BIG a move of 1.5 usual days;
+    LOW closed in the lower half of its range; U50 under its 50-session average; NEAR within 5% of its 250-session
+    high; M20 lower than 20 sessions ago; BUSY 1.5 times its usual volume; THIN less traded than the middle stock;
+    WILD a larger usual day than it; SMALL; MKT the market fell). A pattern: yes, no or either for each: 3^13 =
+    1,594,323 (26 qubits). Its past profit: the mean over closes of its fitting stocks' plain trade (2 or 3
+    sessions, cut at 30%) less a round trip's costs, less the average stock's trade. Read: trades ended before
+    the month. Allowed: a fit at 60% of the closes read, and at 100.
+  - The table of all patterns is made by `spread` (cells to patterns, one fact at a time); a walk through the
+    history for both holds takes about two minutes, with five scrambled histories about nine.
+  - Picked on counts on 2023 before declaring: at 40% allowed the trader traded 1.4 to 1.7 a week with months of
+    three; at 60%, 1.8 to 2.0 and never under five. Cap: two buys in any five sessions. The pick: the most
+    traded fitting stock. Angles: one reading in the best 0.1% at 2.41% (ceiling 4.82%).
+  - Eight candidates (MEAN or SURE x 2 or 3 sessions x H or R), the ninth run's order. Declared 4e57281.
+  - The study (34 months; 3ec3966): the routine's best of 100 readings at 0.03% of all patterns (blind tries
+    0.4% to 1.1%), never the truly best. The best pattern's past profit +0.33% / +0.41% a trade against +0.08% /
+    +0.19% in scrambled histories (above all five in every search). Past profit against the next month's, all
+    211,000 allowed patterns: rank agreement +0.16 / +0.13 (29 and 28 of 34 months); the 1,000 best then made
+    -0.09% / -0.02% a trade after costs (all: -0.27%). The routine's own pattern the month after: -0.21% /
+    +0.08% (MEAN), -0.24% / -0.11% (SURE); a different pattern every month. Truly best (MEAN): +0.08% / +0.20%.
+  - Month-ends: MEAN-3H $511.61 (worst $431.07, 1.84 a week, 56% of trades made money, mean trade +0.61%; blind
+    draws $500.75, ahead in 19 of 34, p 0.30; any fitting stock $502.62; the truly best pattern $496.45),
+    SURE-2H $508.15 (one month at $902.78; without it $496.19), MEAN-3R $507.42, MEAN-2R $506.36, MEAN-2H
+    $506.32, SURE-2R $498.27, SURE-3R $497.11, SURE-3H $495.62 (out). The menu held $507.11, SPY $507.52.
+    Chosen: **MEAN-3H**.
+  - November 2-30, run once (942a17b): **$546.42 from $500** (costs $2.04, lowest close $480.84 on Nov 24).
+    Pattern: a mid cap that fell the day before, moved 1.5 usual days or more today on heavy volume, under its
+    50-session average, more than 5% under its high, lower than 20 sessions ago, not thin, wild. Trades: CRS
+    -0.2%, SNX -2.5%, WULF +9.9%, CRS -1.5%, WWD +6.3%, FSLR -6.5% (stop), WULF -12.6% (stop the same day), SMTC
+    +27.3% (Nov 25 to the last close; Semtech in its results week, bought at the open at $80.58 after a 17% fall,
+    $102.66 at the month's end; both prices agree with Stocklake's history). Beside it: cash $500.00, SPY $482.05, IWM $485.24, the menu $487.67, the
+    truly best pattern $434.70, blind tries' pattern $439.68, blind draws $438.85 to $539.81 (middle $495.23, 0
+    of 20 above), any fitting stock $434.33 to $575.61 (middle $501.63, 3 of 20 above).
+  - After the fact: the eight ended $490.68 to $546.42 (4 above $500); the routine's twenty other seeds $399.03
+    to $569.94 (middle $474.75; 5 above $500, 2 above the run); the pattern over all its fitting stocks made
+    -0.13% a trade in November (46% place, the middle); November's best pattern (+4.5% a trade) had made 0.00%
+    before. Measured afterwards (`challenge10 gross`): without costs the rank agreement is +0.07 / +0.08 (28 of
+    34) and the 1,000 best then made +0.16% / +0.33% a trade before costs; a round trip costs 0.1% to 0.8%.
+  - How to say it: the search works and what it finds is the bounce after a heavy-volume fall, about the size
+    of its costs; the month's gain was one stock in the last three sessions, and the routine's other readings
+    mostly lost. A real machine cannot do the scoring step (a backtest, not a sum over pairs of qubits); an
+    ordinary computer checks every pattern in minutes. Never the $546.42 as the routine finding profit.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1427,6 +1473,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   mid caps, seven ways to name the best stock, 28 candidates, declared twice (the pacing repaired): every one
   ended a study month under $500 and none beat a blind draw; the answer was cash, $500.00; shown, not held,
   $478.31 and $464.68.
+- The short trades handed to the quantum routine (2026-12-15): see "The tenth run" there. It searched 1,594,323
+  patterns for the best past profit; the search works, the find is the bounce after a fall at about the size of
+  its costs; $546.42 from $500 in November on one late trade, the routine's other seeds mostly under $500.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.
