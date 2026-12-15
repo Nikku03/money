@@ -181,6 +181,53 @@ class Known(unittest.TestCase):
         self.assertAlmostEqual(float((best >= bar).mean()), c9.CLEAR, delta=0.01)
 
 
+class Pacing(unittest.TestCase):
+    """The second declaration (9b): a bar for each close and a cap on buys."""
+
+    def test_no_more_than_three_buys_in_any_five_sessions(self):
+        from brain import challenge9b as c9b
+        self.assertEqual(c9b.PACE, {"look": 20, "clear": 0.6, "cap": (3, 5)})
+        D = toy()
+        F = c9.frame(D)
+        sc = F.score["RISE"]
+        got = c9.simulate(D, F, sc, np.nan, 2, "H", 400, 500, diary=True, bars=np.full(len(sc), -np.inf), cap=(3, 5))
+        at = {str(d): i for i, d in enumerate(D.base.dates)}
+        rows = np.array([at[x["date"]] for x in got["log"] if x["do"] == "buy"])
+        most = max(int(((rows > r - 5) & (rows <= r)).sum()) for r in rows)
+        self.assertEqual(most, 3)                               # the cap binds: without it there is a buy a day
+        free = c9.simulate(D, F, sc, -np.inf, 2, "H", 400, 500)
+        self.assertGreater(len(free["trades"]), len(got["trades"]))
+
+    def test_the_bar_of_a_close_reads_only_the_closes_before_it(self):
+        sc = np.random.default_rng(3).normal(size=(400, 12))
+        bars = c9.bars_rolling(sc, 20, 0.6)
+        later = sc.copy()
+        later[300:] += 5.0
+        np.testing.assert_array_equal(bars[:301], c9.bars_rolling(later, 20, 0.6)[:301])
+        self.assertTrue(np.isinf(bars[:20]).all())
+        best = sc.max(1)
+        for r in (20, 137, 399):
+            self.assertEqual(int((best[r - 20:r] >= bars[r]).sum()), 12)       # cleared at 12 of the 20 before
+
+    def test_later_prices_change_no_earlier_trade_with_the_pacing(self):
+        from brain import challenge9b as c9b
+        D, E, cut = toy(), toy(), 470
+        for a in (E.base.open, E.base.close, E.high, E.low, E.vol):
+            a[cut + 1:] *= 1.3
+        F, G = c9.frame(D), c9.frame(E)
+        for k in ("FALL", "HIGH"):
+            a = c9.simulate(D, F, F.score[k], np.nan, 3, "R", 420, cut, **{k_: v for k_, v in c9.pacing(F.score[k], 420, c9b.PACE).items() if k_ != "bar"})
+            b = c9.simulate(E, G, G.score[k], np.nan, 3, "R", 420, cut, **{k_: v for k_, v in c9.pacing(G.score[k], 420, c9b.PACE).items() if k_ != "bar"})
+            self.assertEqual(a["trades"], b["trades"])
+            self.assertGreater(len(a["trades"]), 5)
+
+    def test_the_demonstration_under_a_cash_answer(self):
+        from brain import challenge9b as c9b
+        row = Choice().row
+        self.assertEqual(c9b.shown_for([row("A", 499.0), row("B", 498.0)]), "A")              # first by the order
+        self.assertEqual(c9b.shown_for([row("A", 499.0, fewest=1), row("B", 502.0, worst=300.0)]), "B")   # none passes
+
+
 class Choice(unittest.TestCase):
     def row(self, key, mean, worst=480.0, per_week=1.8, fewest=5, median=500.0):
         return {"key": key, "mean": mean, "median": median, "worst": worst, "per_week": per_week, "fewest": fewest}

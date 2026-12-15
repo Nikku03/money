@@ -154,8 +154,14 @@ class Cand:
 
 CANDIDATES = tuple(Cand(a, h, z) for a in SETUPS for h in HOLDS for z in SIZES)
 BY_KEY = {c.key: c for c in CANDIDATES}
-# Set after the study, before November is run.
-DECLARED: str | None = None
+# Set after the study (research/challenge/study9-2026-11.json), before November is run: by the declared order, CASH.
+# Every candidate was out: each had a study month with fewer than 4 trades (most also ended a study month under
+# $500 on average; three had a mean above it, LEARN-3H $502.74, LEARN-3R $500.64 and JUMP-2H $500.40, and each of
+# those fails a declared bar too). A flaw of the design, found in the counts: the bar was set on the 250 closes
+# before a month, and the largest moves bunch in results seasons, so February, May, August and November cleared it
+# on most days and December, June and September hardly ever. The declared rules above stand as written and their
+# answer is cash; brain/challenge9b.py declares the same run with the pacing repaired, as a new id.
+DECLARED: str | None = "CASH"
 
 
 # ---------- the menu and the data ----------
@@ -362,11 +368,14 @@ def bar_for(score: np.ndarray, s: int) -> float:
 
 # ---------- the trader ----------
 def simulate(D: Data9, F: Frame9, score: np.ndarray, bar: float, h: int, size: str, s: int, e: int,
-             cash: float = CASH, diary: bool = False, rng=None) -> dict:
+             cash: float = CASH, diary: bool = False, rng=None, bars: np.ndarray | None = None,
+             cap: tuple[int, int] | None = None) -> dict:
     """Sessions ``s`` to ``e``. Each evening reads its own close's row only. ``rng``: the blind draw (on a day the
-    setup's best clears the bar, a random stock of the menu is bought instead)."""
+    setup's best clears the bar, a random stock of the menu is bought instead). ``bars``: a bar for each close, in
+    place of the month's one bar. ``cap``: (orders, sessions): no more than so many buys in any so many sessions."""
     B = D.base
     pos: list[dict] = []
+    bought: list[int] = []
     money, costs = float(cash), 0.0
     nav, trades, log, errors = [], [], [], []
     cool: dict[int, int] = {}
@@ -396,6 +405,8 @@ def simulate(D: Data9, F: Frame9, score: np.ndarray, bar: float, h: int, size: s
         staying = [p for p in pos if p["out"] > r + 1]
         if len(staying) >= MAX_OPEN:
             return None
+        if cap is not None and sum(d_ > r + 1 - cap[1] for d_ in bought) >= cap[0]:
+            return None
         free = F.tradable[r].copy()
         for p in pos:
             free[p["i"]] = False
@@ -407,7 +418,7 @@ def simulate(D: Data9, F: Frame9, score: np.ndarray, bar: float, h: int, size: s
             return None
         j = int(np.nanargmax(a))
         sc = float(a[j])
-        if sc < bar:
+        if sc < (bar if bars is None else bars[r]):
             return None
         if rng is not None:
             pool = np.flatnonzero(free)
@@ -443,6 +454,7 @@ def simulate(D: Data9, F: Frame9, score: np.ndarray, bar: float, h: int, size: s
                             "score": pending["score"], "row": d - 1})
                 money -= spend
                 costs += spend * cs
+                bought.append(d)
                 if diary:
                     log.append({"date": str(B.dates[d]), "do": "buy", "t": B.names[i], "money": round(spend, 2),
                                 "score": round(pending["score"], 2), "stop": round(-STOP_DAYS * pending["u"], 4),
@@ -512,8 +524,24 @@ def _weeks(dates, s: int, e: int) -> list[tuple]:
     return [dt.date.fromisoformat(str(dates[d])).isocalendar()[:2] for d in range(s, e + 1)]
 
 
+def bars_rolling(score: np.ndarray, look: int, clear: float) -> np.ndarray:
+    """For each close, the level the setup's best stock cleared at ``clear`` of the ``look`` closes before it."""
+    best = np.where(np.isfinite(score).any(1), np.nanmax(np.where(np.isfinite(score), score, -np.inf), 1), -np.inf)
+    out = np.full(len(best), np.inf)
+    for r in range(look, len(best)):
+        out[r] = np.quantile(best[r - look:r], 1 - clear, method="higher")
+    return out
+
+
+def pacing(sc: np.ndarray, s: int, pace: dict | None) -> dict:
+    """The trader's bar and cap: the month's one bar (the first declaration), or ``pace``'s bar for each close."""
+    if pace is None:
+        return {"bar": bar_for(sc, s)}
+    return {"bar": np.nan, "bars": bars_rolling(sc, pace["look"], pace["clear"]), "cap": tuple(pace["cap"])}
+
+
 def month_run(D: Data9, F: Frame9, X: np.ndarray, trs: dict, s: int, e: int, cands=CANDIDATES, seeds=SEEDS,
-              diary_key: str | None = None, stats: bool = True) -> dict:
+              diary_key: str | None = None, stats: bool = True, pace: dict | None = None) -> dict:
     """Every candidate over sessions ``s`` to ``e``; with ``stats`` the readings N1-N3 for the month."""
     B = D.base
     scores = dict(F.score)
@@ -528,8 +556,9 @@ def month_run(D: Data9, F: Frame9, X: np.ndarray, trs: dict, s: int, e: int, can
             sc = scores[name]
         else:
             sc = scores[cd.setup]
-        bar = bar_for(sc, s)
-        got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=cd.key == diary_key)
+        pc = pacing(sc, s, pace)
+        bar = pc.pop("bar")
+        got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=cd.key == diary_key, **pc)
         ts = got["trades"]
         row = {"final": got["final"], "low": float(min(got["nav"])), "costs": got["costs"], "bar": bar,
                "n": len(ts), "weeks": len({wk[int(np.searchsorted(B.dates, t["in"])) - s] for t in ts}),
@@ -547,7 +576,7 @@ def month_run(D: Data9, F: Frame9, X: np.ndarray, trs: dict, s: int, e: int, can
                            "plain": None if not np.isfinite(mine) else float(mine),
                            "place": None if not (pool.any() and np.isfinite(mine)) else float((tr[r][pool] > mine).mean())})
             row["tl"] = tl
-            row["blind"] = [simulate(D, F, sc, bar, cd.h, cd.size, s, e,
+            row["blind"] = [simulate(D, F, sc, bar, cd.h, cd.size, s, e, **pc,
                                      rng=np.random.default_rng([sd, s, CANDIDATES.index(cd)]))["final"] for sd in seeds]
         out[cd.key] = row
         sk = (cd.setup, cd.h)
@@ -572,7 +601,7 @@ _G: dict = {}
 
 def _one_month(job):
     mth, s, e = job
-    return mth, month_run(_G["D"], _G["F"], _G["X"], _G["trs"], s, e)
+    return mth, month_run(_G["D"], _G["F"], _G["X"], _G["trs"], s, e, pace=_G.get("pace"))
 
 
 def _sign(up: int, n: int) -> float:
@@ -623,11 +652,11 @@ def summary(got: list, known: str) -> dict:
             "finals": {cd.key: [g["cands"][cd.key]["final"] for _, g in got] for cd in CANDIDATES}}
 
 
-def study(D: Data9, jobs: int = 1, log=print) -> dict:
+def study(D: Data9, jobs: int = 1, log=print, pace: dict | None = None) -> dict:
     F, X = frame(D), inputs(D)
     trs = {h: trade_returns(D.base, h) for h in HOLDS}
     ms = months(D.base.dates)
-    _G.update(D=D, F=F, X=X, trs=trs)
+    _G.update(D=D, F=F, X=X, trs=trs, pace=pace)
     got = []
     if jobs > 1:
         import multiprocessing as mp
@@ -661,7 +690,8 @@ def _pct(x, d: int = 1) -> str:
 
 def show_study(st: dict) -> None:
     rows = {r["key"]: r for r in st["rows"]}
-    print(f"The ninth run's study: {len(st['months'])} months, {st['months'][0]} to {st['months'][-1]}, $500 at each "
+    title = st.get("title", "The ninth run's study")
+    print(f"{title}: {len(st['months'])} months, {st['months'][0]} to {st['months'][-1]}, $500 at each "
           f"start; about {st['tradable']} of the 940 stocks could be bought at a close; nothing after {st['known']} was read.")
     print("N4, N1, N2  month-ends from $500, the cadence and the trades (after costs):")
     print(f"  {'':10} {'mean':>8} {'middle':>8} {'worst':>8} {'best':>8} {'>$500':>6} {'a week':>7} {'fewest':>6} "
@@ -715,7 +745,8 @@ def _scores_for(D: Data9, F: Frame9, cd: Cand, s: int, e: int):
     return sc, tr
 
 
-def run(D: Data9, k_: str) -> dict:
+def run(D: Data9, k_: str, pace: dict | None = None, shown: str | None = None) -> dict:
+    """November with ``k_``. ``shown``: when ``k_`` is CASH, the candidate run all the same, as a demonstration."""
     B = D.base
     F = frame(D)
     s = int(np.searchsorted(B.dates, START))
@@ -725,27 +756,41 @@ def run(D: Data9, k_: str) -> dict:
               "the small caps held": hold_all(B, np.array([k == "small" for k in D.kind]), s, e),
               "the mid caps held": hold_all(B, np.array([k == "mid" for k in D.kind]), s, e)}
     res = {"first": str(B.dates[s]), "last": str(B.dates[e]), "sessions": e - s + 1, "key": k_}
-    if k_ == "CASH":
+    if k_ == "CASH" and shown is None:
         return {**res, "beside": beside, "final": CASH, "costs": 0.0, "low": CASH, "log": [], "trades": [], "errors": []}
-    cd = BY_KEY[k_]
+    cd = BY_KEY[shown if k_ == "CASH" else k_]
     sc, tr = _scores_for(D, F, cd, s, e)
-    bar = bar_for(sc, s)
-    got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=True)
-    blind = sorted(simulate(D, F, sc, bar, cd.h, cd.size, s, e,
+    pc = pacing(sc, s, pace)
+    bar = pc.pop("bar")
+    got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=True, **pc)
+    blind = sorted(simulate(D, F, sc, bar, cd.h, cd.size, s, e, **pc,
                             rng=np.random.default_rng([sd, s, CANDIDATES.index(cd)]))["final"] for sd in SEEDS)
     beside["blind draws on the same days, twenty seeds"] = blind
-    return {**res, "text": cd.text, "bar": bar, "beside": beside, "final": got["final"], "costs": got["costs"],
-            "low": float(min(got["nav"])), "nav": got["nav"], "log": got["log"], "trades": got["trades"],
-            "errors": got["errors"]}
+    out = {"text": cd.text, "bar": bar, "beside": beside, "final": got["final"], "costs": got["costs"],
+           "low": float(min(got["nav"])), "nav": got["nav"], "log": got["log"], "trades": got["trades"],
+           "errors": got["errors"]}
+    if k_ == "CASH":                            # the declared holding is cash; the candidate is shown, not held
+        return {**res, "final": CASH, "costs": 0.0, "low": CASH, "log": [], "trades": [], "errors": [],
+                "beside": {k: v for k, v in beside.items() if not isinstance(v, list)}, "shown": {"key": cd.key, **out}}
+    return {**res, **out}
 
 
 def show_run(res: dict) -> None:
-    print(f"The ninth run, {res['first']} to {res['last']} ({res['sessions']} sessions), $500, nothing borrowed, "
-          f"short trades on small and mid caps.")
+    print(f"{res.get('title', 'The ninth run')}, {res['first']} to {res['last']} ({res['sessions']} sessions), $500, "
+          f"nothing borrowed, short trades on small and mid caps.")
     if res["key"] == "CASH":
-        print("Declared: CASH. No candidate's mean month-end was above $500 in the study, so nothing was traded.")
+        print("Declared: CASH. No candidate passed the declared order in the study, so nothing was traded.")
     else:
-        print(f"Declared: {res['key']}: {res['text']}. The bar this month: {res['bar']:.2f}.")
+        print(f"Declared: {res['key']}: {res['text']}.")
+    _show_month(res)
+    if res.get("shown"):
+        sh = res["shown"]
+        print(f"Shown all the same, as a demonstration and not as the holding: {sh['key']}: {sh['text']}.")
+        _show_month({**sh, "demo": True})
+    print("One month is one draw: it says nothing about skill. Paper only; never an edge.")
+
+
+def _show_month(res: dict) -> None:
     for x in res["log"]:
         if x["do"] == "buy":
             print(f"{x['date']}  9:30 buy  {x['t']:6} ${x['money']:.2f}  ({x['kind']} cap; score {x['score']:.1f}; "
@@ -763,7 +808,8 @@ def show_run(res: dict) -> None:
         r = np.array([t["ret"] for t in ts])
         print(f"{len(ts)} trades: {int((r > 0).sum())} made money; mean {r.mean():+.2%}, best {r.max():+.1%}, worst "
               f"{r.min():+.1%}; {sum(t['how'].startswith('stop') for t in ts)} stopped.")
-    print(f"End: ${res['final']:.2f} from $500 (costs paid ${res['costs']:.2f}; lowest close ${res['low']:.2f}).")
+    print(f"{'It would have ended' if res.get('demo') else 'End'}: ${res['final']:.2f} from $500 (costs paid "
+          f"${res['costs']:.2f}; lowest close ${res['low']:.2f}).")
     print("N6  beside it, the same sessions (not candidates):")
     for k, v in res["beside"].items():
         if isinstance(v, list):
@@ -771,14 +817,13 @@ def show_run(res: dict) -> None:
                   f"{sum(x > res['final'] for x in v)} of {len(v)} ended above the run")
         elif v is not None:
             print(f"  {k:48} ${v:.2f}")
-    print("One month is one draw: it says nothing about skill. Paper only; never an edge.")
 
 
-def after(D: Data9) -> dict:
+def after(D: Data9, pace: dict | None = None) -> dict:
     """After the fact: every candidate over November, with its blind draws. Hindsight; none of it was a choice."""
     B = D.base
     s = int(np.searchsorted(B.dates, START))
-    got = month_run(D, frame(D), inputs(D), {h: trade_returns(B, h) for h in HOLDS}, s, len(B.dates) - 1)
+    got = month_run(D, frame(D), inputs(D), {h: trade_returns(B, h) for h in HOLDS}, s, len(B.dates) - 1, pace=pace)
     return {"rows": [{"key": k, "final": v["final"], "low": v["low"], "n": v["n"],
                       "won": sum(t["ret"] > 0 for t in v["tl"]), "blind": sorted(v["blind"])}
                      for k, v in got["cands"].items()]}
