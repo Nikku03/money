@@ -1,0 +1,26 @@
+NETWORKS FOUND READY-MADE (experiment 37)
+
+F1  the tools, on small cases where the full list can be stored
+    the ring's formula against the full list at 8, 10, 12 magnets and h = 0.8, 1.0, 1.2: largest difference 2.1e-14
+    the ring's sampler on the exact state of 12 magnets: every walker's local energy within 2.3e-11 of the exact -15.322595
+    the sheet's sampler on the exact state of a 4 x 4 sheet: every walker's local energy within 2.7e-09 of the exact -33.831693 (-0.528620 a magnet)
+    F1 holds
+
+F2, F3  the chain: a ring of 100 magnets; the found network stores 198,288 numbers (the list: 2^100 = 1.27e+30)
+        h            |  exact energy   the network       +- |    off by       +- | rounds (energy a magnet)
+      0.8    trained |    -116.78095    -116.78153  0.00349 |  -0.0005%  0.0030% | -1.16777 -1.16787 -1.16784 -1.16784 -1.16780 -1.16778   [233 s]
+      0.9    trained |    -121.60009    -121.59984  0.00025 |  +0.0002%  0.0002% | -1.21599 -1.21600 -1.21599 -1.21600 -1.21600 -1.21601   [244 s]
+      1.0    trained |    -127.32919    -127.32837  0.00038 |  +0.0006%  0.0003% | -1.27329 -1.27329 -1.27328 -1.27329 -1.27328 -1.27328   [224 s]
+      1.1    trained |    -134.28640    -134.28679  0.00026 |  -0.0003%  0.0002% | -1.34286 -1.34287 -1.34287 -1.34287 -1.34287 -1.34286   [230 s]
+      1.2    trained |    -141.96193    -141.96356  0.00193 |  -0.0011%  0.0014% | -1.41962 -1.41964 -1.41959 -1.41965 -1.41966 -1.41964   [231 s]
+      0.6 NOT trained |    -109.22386     -54.39889  0.53038 | +50.1950%  0.4856% | -0.56367 -0.56097 -0.54499 -0.53748 -0.52877 -0.52805   [316 s]
+      1.4 NOT trained |    -158.51883    -150.86854  0.12718 |  +4.8261%  0.0802% | -1.51004 -1.51081 -1.50644 -1.50855 -1.50594 -1.51034   [320 s]
+    inside the trained range the largest miss is 0.0011%; outside it 50.1950% (h = 0.6) and 4.8261% (h = 1.4)
+    F2 holds   F3 holds
+
+F4  the sheet: 10 x 10 magnets with competing pulls; the found network stores 434,760 numbers
+    energy a magnet, read here from 1,024 samples: -0.497670 +- 0.000080; the card states -0.497505; difference -0.000165   [210 s]
+    rounds: -0.497437 -0.497970 -0.497886 -0.497389   (imaginary part of the mean -2.7e-06)
+    F4 holds
+
+Reading: F1 holds, F2 holds, F3 holds, F4 holds.   [2010 s]

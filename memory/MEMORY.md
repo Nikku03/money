@@ -1567,6 +1567,38 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     on a line. In the literature, with more care (symmetry built in, longer training), such networks come
     within about a thousandth on chains and are used for two-dimensional magnets, where tables struggle; that
     was not reached here. No small network holds a general heavily tangled state (believed, not proven).
+- Experiment 37, networks found ready-made (2026-12-15; `research/quantum/found_lib.py`, `found_run.py`,
+  `out/found_run.out`; readings F1-F4 committed in 2a92ae6 before any energy of either network was computed;
+  34 minutes). The person, after experiment 36 was put in simple words: "try finding any prexisting model."
+  Found on Hugging Face (group `nqs-models`; R. Rende, L. L. Viteritti and co-authors): networks of the same
+  kind, already trained, for exactly 100 units. Two were read: `ising_fnqs` (a ring of 100 magnets in a field
+  h, ONE network for every h from 0.8 to 1.2, a 'foundation' network, 198,288 numbers; its card: 4 large
+  graphics cards for a few hours; Nature Communications 16, 7213 (2025)) and `j1j2_square_10x10_05` (a 10 x 10
+  sheet with competing pulls, 434,760 numbers; its card: 40 large graphics cards for about four days;
+  Communications Physics 7, 260 (2024)). Their code was NOT run: the two networks (small vision transformers)
+  were written again from their published description and only their weights and ready walkers were read as
+  data (commits 8a773aae and f6f84f02; `model.safetensors` and `spins` of each; kept outside git). It needs
+  jax, flax and safetensors, which are not in the repo's environment (a separate venv was used). Four others
+  of the group were not read (`ising_disorder_fnqs`, `j1j2_square_fnqs`, `j1j2j3_square_fnqs`,
+  `heisenberg_disorder_fnqs`).
+  - F1 holds: the tools on small cases with the full list (the ring's formula to 2e-14; the samplers' local
+    energy on the exact states of 12 magnets and of a 4 x 4 sheet to 3e-9; the sheet's -0.528620 a magnet).
+  - F2 holds: the ring of 100 magnets against the exact formula, from 3,072 samples a field: off by -0.0005%,
+    +0.0002%, +0.0006%, -0.0003%, -0.0011% at h = 0.8, 0.9, 1.0, 1.1, 1.2 (errors 0.0002% to 0.003%): right
+    to about five digits. (My own network of experiment 36: 7.74% off on its chain, 3.65% after 30 minutes.)
+  - F3 holds: outside the range it was trained on it fails: 50% off at h = 0.6 (and still drifting), 4.8% off
+    at h = 1.4.
+  - F4 holds: the sheet, read here from 1,024 samples: -0.497670 +- 0.000080 a magnet against the card's
+    -0.497505. No exact answer exists there; in the paper's table the tables' method (DMRG, 2014) stands at
+    -0.495530 and the best networks at -0.49763 (lower is closer to the truth).
+  - For running an algorithm no ready-made model was found. A June 2026 paper (Wang and Fu, 'neural
+    statebank', arXiv 2606.08707) keeps one small transformer per layer of a circuit and reports about 1% lost
+    at 34 qubits, limited by depth; no code or trained model was seen with it.
+  - How to say it: yes, ready-made ones exist and at 100 units they are far better than mine: right to five
+    digits where the answer is known, and ahead of the tables on the flat sheet where it is not. They cost
+    days on many large graphics cards to train, each answers one family of questions (the lowest-energy state
+    of one kind of magnet) and breaks outside it, and none is a machine that runs any quantum algorithm. The
+    gap between my 7.7% and their 0.001% is training skill and computer time, not a different idea.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

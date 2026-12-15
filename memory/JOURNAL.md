@@ -810,3 +810,16 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   state (luck in single re-fits, not a steady drain); at 100 magnets the training stalled 7.7% off the exact
   energy (3.6% after three times as long, after the fact) where tables are 0.005% off in seconds.
 - Memory notes: "Experiment 36" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-15 networks found ready-made (quantum machine, experiment 37)
+
+- The person: "try finding any prexisting model." Searched Hugging Face and the literature: the group
+  `nqs-models` publishes trained networks of this kind for exactly 100 units.
+- Their code was not run (the first try, loading it with the library's trust switch, was not allowed): the two
+  networks were written again from their published description in `research/quantum/found_lib.py` and only the
+  weights and ready walkers were downloaded and read as data, in a separate Python environment (jax, flax,
+  safetensors). The arrays in the files are exactly what the re-writing needs (198,288 and 434,760 numbers).
+- Readings F1-F4 committed (2a92ae6) before any energy was computed, then run once: all four hold. The ring of
+  100 magnets is right to about five digits at every field it was trained on and wrong by 5% and 50% outside;
+  the 10 x 10 sheet gives the energy its card states (-0.4977 +- 0.0001 here, -0.4975 there).
+- Memory notes: "Experiment 37" under the quantum machine. No Drive upload, as before.
