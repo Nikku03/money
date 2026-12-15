@@ -745,8 +745,8 @@ def _scores_for(D: Data9, F: Frame9, cd: Cand, s: int, e: int):
     return sc, tr
 
 
-def run(D: Data9, k_: str, pace: dict | None = None, shown: str | None = None) -> dict:
-    """November with ``k_``. ``shown``: when ``k_`` is CASH, the candidate run all the same, as a demonstration."""
+def run(D: Data9, k_: str, pace: dict | None = None, shown: tuple[str, ...] = ()) -> dict:
+    """November with ``k_``. ``shown``: when ``k_`` is CASH, candidates run all the same, as demonstrations."""
     B = D.base
     F = frame(D)
     s = int(np.searchsorted(B.dates, START))
@@ -756,23 +756,21 @@ def run(D: Data9, k_: str, pace: dict | None = None, shown: str | None = None) -
               "the small caps held": hold_all(B, np.array([k == "small" for k in D.kind]), s, e),
               "the mid caps held": hold_all(B, np.array([k == "mid" for k in D.kind]), s, e)}
     res = {"first": str(B.dates[s]), "last": str(B.dates[e]), "sessions": e - s + 1, "key": k_}
-    if k_ == "CASH" and shown is None:
-        return {**res, "beside": beside, "final": CASH, "costs": 0.0, "low": CASH, "log": [], "trades": [], "errors": []}
-    cd = BY_KEY[shown if k_ == "CASH" else k_]
-    sc, tr = _scores_for(D, F, cd, s, e)
-    pc = pacing(sc, s, pace)
-    bar = pc.pop("bar")
-    got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=True, **pc)
-    blind = sorted(simulate(D, F, sc, bar, cd.h, cd.size, s, e, **pc,
-                            rng=np.random.default_rng([sd, s, CANDIDATES.index(cd)]))["final"] for sd in SEEDS)
-    beside["blind draws on the same days, twenty seeds"] = blind
-    out = {"text": cd.text, "bar": bar, "beside": beside, "final": got["final"], "costs": got["costs"],
-           "low": float(min(got["nav"])), "nav": got["nav"], "log": got["log"], "trades": got["trades"],
-           "errors": got["errors"]}
-    if k_ == "CASH":                            # the declared holding is cash; the candidate is shown, not held
-        return {**res, "final": CASH, "costs": 0.0, "low": CASH, "log": [], "trades": [], "errors": [],
-                "beside": {k: v for k, v in beside.items() if not isinstance(v, list)}, "shown": {"key": cd.key, **out}}
-    return {**res, **out}
+    def one(key):
+        cd = BY_KEY[key]
+        sc, tr = _scores_for(D, F, cd, s, e)
+        pc = pacing(sc, s, pace)
+        bar = pc.pop("bar")
+        got = simulate(D, F, sc, bar, cd.h, cd.size, s, e, diary=True, **pc)
+        blind = sorted(simulate(D, F, sc, bar, cd.h, cd.size, s, e, **pc,
+                                rng=np.random.default_rng([sd, s, CANDIDATES.index(cd)]))["final"] for sd in SEEDS)
+        return {"key": key, "text": cd.text, "bar": bar, "final": got["final"], "costs": got["costs"],
+                "low": float(min(got["nav"])), "nav": got["nav"], "log": got["log"], "trades": got["trades"],
+                "errors": got["errors"], "beside": {**beside, "blind draws on the same days, twenty seeds": blind}}
+    if k_ == "CASH":                            # the declared holding is cash; a candidate may be shown, not held
+        return {**res, "beside": beside, "final": CASH, "costs": 0.0, "low": CASH, "log": [], "trades": [], "errors": [],
+                "shown": [one(k) for k in shown]}
+    return {**res, **one(k_)}
 
 
 def show_run(res: dict) -> None:
@@ -783,8 +781,7 @@ def show_run(res: dict) -> None:
     else:
         print(f"Declared: {res['key']}: {res['text']}.")
     _show_month(res)
-    if res.get("shown"):
-        sh = res["shown"]
+    for sh in res.get("shown", []):
         print(f"Shown all the same, as a demonstration and not as the holding: {sh['key']}: {sh['text']}.")
         _show_month({**sh, "demo": True})
     print("One month is one draw: it says nothing about skill. Paper only; never an edge.")
@@ -829,13 +826,16 @@ def after(D: Data9, pace: dict | None = None) -> dict:
                      for k, v in got["cands"].items()]}
 
 
-def show_after(af: dict, k_: str | None) -> None:
+def show_after(af: dict, k_: str | None, shown: tuple[str, ...] = ()) -> None:
     print("After the fact (hindsight, not a choice): every candidate over November, $500 at the start.")
     print(f"  {'':10} {'end':>8} {'lowest':>8} {'trades':>6} {'won':>4}   blind draws on the same days")
     for r in sorted(af["rows"], key=lambda r: -r["final"]):
         b = r["blind"]
         print(f"  {r['key']:10} {r['final']:8.2f} {r['low']:8.2f} {r['n']:6d} {r['won']:4d}   ${b[0]:.2f} to ${b[-1]:.2f}, "
-              f"middle ${np.median(b):.2f}" + ("   <- declared" if r["key"] == k_ else ""))
+              f"middle ${np.median(b):.2f}" + ("   <- declared" if r["key"] == k_ else "")
+              + ("   <- shown" if r["key"] in shown else ""))
+    if k_ == "CASH":
+        print("  the declared answer: CASH, $500.00")
     f = np.array([r["final"] for r in af["rows"]])
     print(f"  of the 28: {int((f > CASH).sum())} ended above $500; from ${f.min():.2f} to ${f.max():.2f}, the middle one "
           f"${np.median(f):.2f}")

@@ -50,14 +50,27 @@ from brain.bank import Bank
 
 PACE = {"look": 20, "clear": 0.6, "cap": (3, 5)}
 TITLE = "The ninth run's second study (9b: the pacing repaired)"
-# Set after the study, before November is run.
-DECLARED: str | None = None
+# Set after the study (research/challenge/study9b-2026-11.json), before November is run: by the declared order, CASH.
+# With the pacing repaired the trader did trade about twice a week (2.1 to 2.3 a week; eleven candidates pass both
+# bars), and every one of the 28 ended a study month under $500 on average ($476.78 to $498.42; the menu held
+# $507.11). The first by the order is LEARN-3H (mean $498.42).
+DECLARED: str | None = "CASH"
+# Found after the study and before November: LEARN is not a stock picker. Its trees read mostly the market's mood,
+# which is the same for every stock, so at about two closes in three every stock had the same score and "the best"
+# was the first name on the list (a third of its study trades were GNTX, the list's first; then RDN and SIG).
+# The declaration did not say how ties are broken. It is still shown, as declared; and so that the person sees a
+# setup that does pick a stock, a second demonstration is run: the first by the order among the other six setups.
+SECOND_AMONG = ("FALL", "CALM", "DROP", "RISE", "JUMP", "HIGH")
 
 
 def shown_for(rows: list[dict]) -> str:
     """The candidate run as a demonstration when the answer is CASH."""
     ranked = c9.order(rows)
     return ranked[0]["key"] if ranked else max(rows, key=lambda r: (r["mean"], r["median"]))["key"]
+
+
+def second_for(rows: list[dict]) -> str:
+    return shown_for([r for r in rows if r["key"].split("-")[0] in SECOND_AMONG])
 
 
 def study(D: c9.Data9, jobs: int = 1, log=print) -> dict:
@@ -69,7 +82,8 @@ def study(D: c9.Data9, jobs: int = 1, log=print) -> dict:
 def show_study(st: dict) -> None:
     c9.show_study(st)
     if c9.choose(st["rows"]) == "CASH":
-        print(f"  shown on November all the same, as a demonstration and not as the holding: {shown_for(st['rows'])}")
+        print(f"  shown on November all the same, as demonstrations and not as the holding: {shown_for(st['rows'])} "
+              f"(first by the order) and {second_for(st['rows'])} (first among the setups that pick a stock)")
 
 
 def cmd(a) -> int:
@@ -88,7 +102,8 @@ def cmd(a) -> int:
             raise SystemExit("nothing declared: read the study, set challenge9b.DECLARED, commit, then run")
         if rp.exists() and not a.again:
             raise SystemExit(f"already run once: {rp} (python -m brain challenge9b show)")
-        shown = shown_for(json.loads(sp.read_text())["rows"]) if DECLARED == "CASH" else None
+        rows = json.loads(sp.read_text())["rows"]
+        shown = tuple(dict.fromkeys((shown_for(rows), second_for(rows)))) if DECLARED == "CASH" else ()
         res = c9.run(c9.cached(bank, c9.END, build=False), DECLARED, pace=PACE, shown=shown)
         res["title"] = "The ninth run, second declaration (9b)"
         rp.write_text(json.dumps(res, indent=1))
@@ -100,13 +115,14 @@ def cmd(a) -> int:
         if not ap.exists():
             ap.write_text(json.dumps(c9.after(c9.cached(bank, c9.END, build=False), pace=PACE), indent=1))
         res = json.loads(rp.read_text())
-        c9.show_after(json.loads(ap.read_text()), res.get("shown", {}).get("key") or res["key"])
+        c9.show_after(json.loads(ap.read_text()), res["key"], shown=tuple(x["key"] for x in res.get("shown", [])))
         return 0
     if a.what == "trades":
         if not rp.exists():
             raise SystemExit("not run yet")
         res = json.loads(rp.read_text())
-        c9.show_trades(res.get("shown") or res)
+        for x in res.get("shown") or [res]:
+            c9.show_trades(x)
         return 0
     if sp.exists():
         show_study(json.loads(sp.read_text()))

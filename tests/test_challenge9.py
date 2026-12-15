@@ -226,6 +226,8 @@ class Pacing(unittest.TestCase):
         row = Choice().row
         self.assertEqual(c9b.shown_for([row("A", 499.0), row("B", 498.0)]), "A")              # first by the order
         self.assertEqual(c9b.shown_for([row("A", 499.0, fewest=1), row("B", 502.0, worst=300.0)]), "B")   # none passes
+        rows = [row("LEARN-3H", 499.0), row("CALM-2R", 493.0), row("HIGH-2H", 490.0)]
+        self.assertEqual((c9b.shown_for(rows), c9b.second_for(rows)), ("LEARN-3H", "CALM-2R"))
 
 
 class Choice(unittest.TestCase):
