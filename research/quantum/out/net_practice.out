@@ -1,0 +1,50 @@
+A NETWORK THAT GIVES EACH ARRANGEMENT ITS NUMBER (experiment 36)   -- PRACTICE: other states than the readings' --
+
+N1  what the network holds exactly
+    12 units, 20 links (the links-only state of experiment 26): 20 hidden neurons, 144 numbers not zero, share 1.0000000000
+    the same after one small turn of unit 0 (links to [1, 5, 7, 11]): 21 hidden neurons, 156 numbers not zero, share 1.0000000000
+       (the network without the last hidden neuron holds 0.9127; experiment 26's arrows needed 1,585, on groups of 5)
+    100 units, 160 links and one turn: 161 hidden neurons, 1,170 numbers not zero (all weights written out: 32,722)
+       its number for 2,000 random arrangements against the direct count: largest difference 4.8e-13
+       the list would be 2^100 = 1.27e+30 numbers; tables on a line would need size 2^38 at the middle (38 independent links cross it)
+    N1 holds
+
+N2  what it loses: lines of turns and links, as many layers as neurons; the SHARE of the state held (numbers stored)
+    neurons   list | neuron arrows   + link arrows |     network x1             x2             x4 |    tables of 4           of 8          of 16
+          4     16 |        0.6764     0.9530 (10) |    1.0000 (48)    1.0000 (88)   1.0000 (168) |    1.0000 (40)    1.0000 (40)    1.0000 (40)
+          6     64 |        0.3370     0.6460 (21) |    0.9933 (96)   1.0000 (180)   1.0000 (348) |   0.9942 (104)   1.0000 (168)   1.0000 (168)
+          8    256 |        0.1381     0.4291 (36) |   0.8347 (160)   0.9719 (304)   0.9998 (592) |   0.8790 (168)   0.9920 (424)   1.0000 (680)
+         10  1,024 |        0.1239     0.3622 (55) |   0.7286 (240)   0.8418 (460)   0.9411 (900) |   0.7727 (232)   0.9620 (680) 1.0000 (1,704)
+         12  4,096 |        0.0399     0.1704 (78) |   0.4940 (336)   0.6286 (648) 0.7616 (1,272) |   0.4931 (296)   0.8485 (936) 0.9905 (2,728)
+    (a) holds   (b) holds   (c) holds   (d) holds
+    N2 holds
+
+N3  the algorithm run ON the network (two hidden neurons a unit; re-fitted after every step, seeing the whole list)
+    neurons  steps | share of the right state after layer 1, layer 2, half the layers, three quarters, all | fitted directly | a re-fit keeps  all re-fits multiplied
+          6     12 |                        1.0000  1.0000  1.0000  0.9966  0.9747                        |          1.0000 |         0.9980                  0.9759
+          8     24 |                        1.0000  1.0000  0.4601  0.2392  0.2255                        |          0.9719 |         0.9557                  0.2934
+         10     40 |                        1.0000  1.0000  0.8135  0.6098  0.3083                        |          0.8418 |         0.9703                  0.2877
+    (the first layer built exactly holds 1.0000000000 of it at every size)
+    (a) holds   (b) holds   (c) holds
+    N3 holds
+
+N4  no list anywhere: the lowest-energy state of a chain of magnets, trained from 1,000 sampled arrangements at a time
+    12 magnets: the list would be 4.1e+03 numbers; the network stores 168; exact lowest energy -3.648115
+       training (step: energy): 0: -2.9764   48: -3.6310   96: -3.6437   144: -3.6473   192: -3.6477
+       from 1,000 samples -3.64820 +- 0.00018; from 20,000 samples -3.647945 +- 0.000102; off the exact value by +0.000170 (+0.0047%)   [11 s]
+       check: the same network's energy from every arrangement -3.648042 (the samples are off it by 1.0 of their errors)
+    20 magnets: the list would be 1.05e+06 numbers; the network stores 440; exact lowest energy -6.190745
+       training (step: energy): 0: -4.9614   80: -6.1680   160: -6.1889   240: -6.1912   320: -6.1913
+       from 1,000 samples -6.19127 +- 0.00033; from 20,000 samples -6.190726 +- 0.000098; off the exact value by +0.000019 (+0.0003%)   [22 s]
+    40 magnets: the list would be 1.1e+12 numbers; the network stores 1,680; exact lowest energy -12.553899
+       training (step: energy): 0: -10.0834   160: -12.4844   320: -12.5374   480: -12.5483   640: -12.5510
+       from 1,000 samples -12.55392 +- 0.00092; from 20,000 samples -12.552448 +- 0.000220; off the exact value by +0.001451 (+0.0116%)   [71 s]
+       tables of  8 with the rule built in (experiment 12):  1,246 numbers, off by +6.18e-03 (+0.04921%)
+       tables of 16 with the rule built in (experiment 12):  4,064 numbers, off by +1.38e-04 (+0.00110%)
+       tables of 32 with the rule built in (experiment 12): 14,000 numbers, off by +7.60e-07 (+0.00001%)
+    (a) holds   (b) holds   (c) holds
+    N4 holds
+
+Reading: N1 holds, N2 holds, N3 holds, N4 holds.   [608 s]
+The memory does not blow up: the network is small at any size. What it holds is another matter: a few hidden neurons hold
+simple states and some heavily linked ones exactly; a state made by many turns and links drains out of it step by step.
