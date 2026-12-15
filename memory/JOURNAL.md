@@ -708,3 +708,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - A flaw found after the run (the random stream keyed by the weight's place in the list): recorded in the code
   and docs/CHALLENGE.md; the run stands.
 - docs/CHALLENGE.md (eighth answer), CLAUDE.md item 24. No Drive upload, as before.
+
+## 2026-12-15 the quantum routine on a group of companies that sell to one another (the eighth challenge run)
+
+- The person, after the seventh run: "This time pick a dependent ecosystem group of stocks".
+- Picked the group by a rule, not by taste: the largest group joined by named-customer links in the research
+  universe's annual reports, alive at the close of 2026-10-30. Read the reports first (this bank had none: 740
+  read, plus the previous report of 47 late filers). It came out as Walmart and the companies that sell to it:
+  23 stocks on the menu (`universe/us_ecosystem8.json`). Checked each link against its sentence.
+- Built `brain/challenge8.py` and `tests/test_challenge8.py` (7 tests); made the seventh run's reader, stream key
+  and labels arguments (its saved results print the same; its run reproduces to the cent). Added R7 (how tied
+  the group is) and R8 (does one's move carry to the other).
+- Declared (ab0bf64) with frozen angles; studied 34 months and chose Q-w00, risk only (9720e9c); ran November
+  once: $512.65 from $500, against $512.88 for the group held and $482.05 for SPY.
+- Found: the dependence does not show in prices (linked pairs +0.21, the same as any pair; same-customer pairs
+  +0.32, an industry; no carry from customer to supplier or back); the routine was not apart from holding the
+  group in the study or in November; the month's gain was the group's, a defensive one in a falling month.
+  The repaired stream works (the after-table's line equals the run).
+- docs/CHALLENGE.md (ninth answer), CLAUDE.md item 24. No Drive upload, as before.
+

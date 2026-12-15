@@ -597,6 +597,42 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   - How to say it: a quantum computer speeds a search, it does not add information; the score says how much a mix
     moves, not which way; at this size an ordinary computer has the exact answer at once. Offered, not started: a
     tiny version (6 to 16 stocks) on IBM's real machine, key only through the secure form.
+- The eighth run (2026-12-15, the same thread): "This time pick a dependent ecosystem group of stocks". Read as:
+  the seventh run's routine with the menu changed to a group of companies that depend on each other, picked by a
+  rule. `brain/challenge8.py` (`python -m brain challenge8 group|data|angles|study|run|show|after|gates`),
+  `universe/us_ecosystem8.json`, `tests/test_challenge8.py` (7 tests). `brain/challenge7.py` now takes the reader,
+  the stream key and the labels as arguments (its saved results print as before).
+  - The group: the largest group of research-universe companies joined by named-customer links alive at the close
+    of 2026-10-30 (`brain/customers.py`, reader 5; 740 reports, 99 links alive; groups of 24, 11, 11, 9, 6). It is
+    Walmart's: 24 companies, 25 links, 16 naming Walmart (CAG CHD CL CLX COKE CPB GIS HAS HRL KDP KMB MAT MKC PEP
+    PG TSN), 4 Amazon (HAS LOGI MAT UPS), TD Synnex (ADSK LOGI), Kroger (COKE), PepsiCo (MKC), Ingram Micro (LOGI;
+    not in the research universe, left out). 23 on the menu, 33,649 mixes of 5. Each link was read against its
+    report's sentence. Next groups: telephone carriers and tower builders, aircraft and defence, drug makers and
+    wholesalers, Apple's chip makers.
+  - This local bank had no customer readings: `python -m brain customers read --broad` was run (740 reports), and
+    the previous report was read for the 47 companies whose latest was filed after 2026-10-30.
+  - The reading in the score: a T4 network on the fifth run's thirteen readings, learned on all 741 companies. The
+    stream is keyed by the weight itself (the seventh run's flaw repaired; the after-table's line equals the run).
+  - The study (34 months, 158 closes; declared ab0bf64, chosen 9720e9c). R7, the ties (correlation of daily moves,
+    250 sessions): all pairs +0.21, linked pairs +0.21, pairs naming the same customer +0.32 (one industry), other
+    pairs +0.09; the fifty small caps +0.28. R8: a customer's last five sessions did not sign its supplier's next
+    five (+0.014%, 73 of 157 closes), nor the other way round (+0.017%, 76 of 157). The search: best of 100
+    readings at 0.05% of all mixes against 0.69% blind; every mix checked in 0.003 seconds; the angles carried
+    over for every score. Forecast risk against the risk that followed +0.14 (111 of 157; the small caps had
+    +0.39); the score against the trade -0.022 to +0.027. Mean month-end: the routine $501.90 to $503.07, the
+    group held $502.42, SPY $507.52. Chosen: **Q-w00** (risk only; mean $503.07, worst $470.01).
+  - November 2-30, run once: **$512.65 from $500** (costs $0.91, lowest close $494.91). Bought PG, PEP, CL, KR, SNX
+    on Nov 2; PG and KR out, KMB and TSN in on Nov 9; KMB out, PG in on Nov 16; TSN out, KDP in on Nov 23. Beside
+    it: cash $500.00, **the group held $512.88**, SPY $482.05, the exact best mix $518.40, greedy $518.40, 100
+    blind tries $523.31, the smallest machine $522.36, the five highest readings $508.22. After the fact: twenty
+    other seeds $502.16 to $542.14 (middle $526.12); 15 of the 23 stocks rose (Clorox $124.00 from $100, Mattel
+    $91.29).
+  - A real machine at 23 stocks: Qiskit 7,996 two-qubit gates any-to-any and 17,114 on the grid for 3 layers; one
+    layer 3,244 and 6,609; IBM states 5,000.
+  - How to say it: the gain was the group's (food, soap and shop companies rose while the market fell), not the
+    routine's, which ended 23 cents under holding all 23. Dependence did not show in prices: a supplier and its
+    named customer are no more tied than any two of the group, and one's move does not carry to the other. Always
+    quote it with the group held beside it; never beside the earlier runs' small caps as an improvement.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1343,6 +1379,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   fifty by a Grover-mixer search, simulated exactly; $446.34 from $500; the search works, is not needed at this
   size, and a score with no direction in it finds mixes with no direction in them. About 53,000 two-qubit gates
   on a real layout against the 5,000 IBM states.
+- The same routine on a group that depends on each other (2026-12-15): see "The eighth run" there. Walmart and
+  the companies that sell to it, picked by a rule from annual reports; $512.65 from $500 against $512.88 for
+  simply holding the group; a customer link did not tie or lead prices.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

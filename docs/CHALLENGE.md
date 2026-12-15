@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The eight answers, side by side.**
+**The nine answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -535,6 +535,7 @@ or a run in a month not yet lived.
 | November 2-30, $500, nothing borrowed, a learner | T3-PB-how-10-all, the lightly tangled network's choice among 108 | $425.25 from $500 |
 | November 2-30, $500, nothing borrowed, the learner with wider information, fifty small caps | T4-W-how-5, the network's choice among 48 | $444.53 from $500 |
 | November 2-30, $500, nothing borrowed, the mix chosen by a routine written for a quantum computer, fifty small caps | Q-w50, the choice among 4 | $446.34 from $500 |
+| November 2-30, $500, nothing borrowed, the same routine on 23 companies that sell to one another (Walmart's group) | Q-w00, the choice among 4 | $512.65 from $500 (the group simply held: $512.88) |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -915,3 +916,161 @@ could matter for a mix is a size no ordinary computer can check (hundreds of sto
 known speed-up of a plain search is a square root, which does not turn an impossible count into a possible one;
 whether cleverer quantum routines help there is an open research question, not something this run tested. One
 month is one draw, on a list of survivors, with one seed. Paper only: nothing here places an order.
+
+## November, the same routine on a group of companies that depend on each other (2026-12-15)
+
+Asked for on 2026-12-15, after the seventh run: "This time pick a dependent ecosystem group of stocks".
+
+    python -m brain customers read --broad   # the latest annual reports' customer sentences (SEC)
+    python -m brain challenge8 group         # the group by the rule, written to universe/us_ecosystem8.json
+    python -m brain challenge8 angles        # fit and freeze the angles on closes of 2022-07 to 2023-12
+    python -m brain challenge8 study         # 34 months to 2026-10; reads nothing after 2026-10-30
+    python -m brain challenge8 run           # 2026-11-02 to 2026-11-30, once
+    python -m brain challenge8 show | after | gates
+
+**The group, picked by a rule and not by taste.** A company's annual report says when one customer brings a
+tenth or more of its revenue, and often names it. This repo reads those sentences (`docs/CUSTOMERS.md`). The rule, set before the
+graph was drawn: take every report of the research universe filed by 2026-10-30 and the links alive at that
+close (a supplier and the listed customer it names), join companies that a link ties, directly or through
+others, and take the largest group. Of 740 reports, 99 links were alive; the groups had 24, 11, 11, 9, 6, ...
+companies. The largest is Walmart's: 24 companies and 25 links, 16 of them naming Walmart, 4 Amazon.
+
+| who is named as a customer | by |
+|---|---|
+| Walmart (WMT) | Conagra, Church & Dwight, Colgate, Clorox, Coca-Cola Consolidated, Campbell's, General Mills, Hasbro, Hormel, Keurig Dr Pepper, Kimberly-Clark, Mattel, McCormick, PepsiCo, Procter & Gamble, Tyson |
+| Amazon (AMZN) | Hasbro, Logitech, Mattel, UPS |
+| TD Synnex (SNX) | Autodesk, Logitech |
+| Kroger (KR) | Coca-Cola Consolidated |
+| PepsiCo (PEP) | McCormick |
+| Ingram Micro | Logitech |
+
+Ingram Micro (listed in October 2024) is not in the research universe and was left out: 23 stocks on the menu,
+33,649 ways to hold 5. Each link was read against its report's own sentence (Conagra: Walmart about 29% of
+sales; UPS: Amazon 10.6%; Logitech: Amazon 18%, Ingram Micro 14%, TD Synnex 12%). The next groups were the
+telephone carriers and their tower builders (11), aircraft and defence (11), drug makers and wholesalers (9) and
+Apple's chip makers (6).
+
+**Everything else as in the seventh run.** The same routine (one qubit a stock, every mix of 5 equally likely,
+three layers, 100 readings, the best by the score held; simulated exactly), the same trader, the same four
+candidates and the same order of choice. The angles were fitted again for this menu on closes of 2022-07 to
+2023-12 and frozen (`research/challenge/angles8.json`). The reading in the score is a network of the same kind
+reading the fifth run's thirteen things, learned on all 741 research-universe companies. One repair: the random
+readings' stream is keyed by the weight itself, so a run and its after-the-fact table draw the same (the seventh
+run's flaw). Two readings were added for the question the person asked, whether the dependence shows in prices:
+R7 (how tied the group is) and R8 (does one's move carry to the other). The group, the rules, R1-R8 and what
+the agent knew were committed before the study (ab0bf64), the declared candidate before November (9720e9c).
+
+### What the study said (34 months, 2024-01 to 2026-10; `research/challenge/study8-2026-11.json`)
+
+158 trading closes; all 23 on the menu at every one.
+
+**R7, selling to the same shop does not tie the stocks.** The tie between two stocks is the correlation of
+their daily moves over 250 sessions (0 is none, 1 is the same stock); medians over the closes:
+
+| pairs | how many | tie |
+|---|---|---|
+| all pairs of the group | 253 | +0.21 |
+| linked pairs (one names the other as a customer) | 24 | +0.21 |
+| pairs that name the same customer | 125 | +0.32 |
+| the other pairs | 104 | +0.09 |
+| the seventh run's fifty unrelated small caps, all pairs | | +0.28 |
+
+A supplier and the customer it names moved together no more than any two of the group (above the group's
+average at 64 of 158 closes). The pairs that do move together are the food and household makers with each
+other, which are one industry. And the whole group is less tied than fifty unrelated small caps (the group's
+average was above theirs at 14 of 158 closes): small stocks all rise and fall with the market, while this group
+holds Amazon, Autodesk, toy makers and soup makers.
+
+**R8, one's move did not carry to the other.** Take each link at each close: had the customer just beaten the
+group over the last five sessions, and did its supplier then beat the group over the next five? Signed that
+way, the supplier's next trade was +0.014% (above zero at 73 of 157 closes, p 0.42). The other way round (the
+supplier's last five sessions, the customer's next five): +0.017% (76 of 157, p 0.75). Nothing, as C1b had
+already found for report days.
+
+**R1, the search works, and is needed even less.** At 3 layers one reading of the machine landed in the best
+0.1% of mixes 1.3% of the time with the risk-only score and 2.4% at w 0.75, against 0.1% for a blind draw and
+4.8% for Grover's rate. The best of 100 readings stood, in the middle case, at 0.05% of all mixes against 0.69%
+for 100 blind tries (the picks actually drawn: 0.025% to 0.056%; the blind ones 0.6% to 0.8%). Greedy found the
+exact best mix at 61% to 98% of closes, and an ordinary computer checked all 33,649 mixes in three thousandths
+of a second.
+
+**R2, the frozen angles carried over** for every score this time: one reading in the best 0.1% at 3 layers,
+on the closes they were fitted on and then on the study's: 1.18% then 1.34% (risk only), 1.43% then 1.57%,
+1.91% then 2.10%, 2.13% then 2.43%.
+
+**R3, the score said less here than on the small caps.** Forecast risk agreed with the risk that followed at
++0.14 (above zero at 111 of 157 closes; the fifty small caps had +0.39): big, steady companies differ less
+from each other in how much they move. The score did not agree with the trade that followed: -0.022 with risk
+only (above zero at 72 of 157 closes), -0.011, +0.007, and +0.027 at w 0.75 (83 of 157, p 0.26). The risk-only
+pick stood at 40% among all mixes in the risk that followed (0% is the calmest; on the small caps it stood at
+19%) and at 49% in the trade (50% is the middle).
+
+**R4, in dollars nothing separated the routine from holding the whole group.** Mean month-end from $500:
+
+| the score | the routine | exact best mix | greedy | 100 blind tries | the smallest machine |
+|---|---|---|---|---|---|
+| w 0 (risk only) | $503.07 | $500.85 | $500.37 | $499.48 | $500.20 |
+| w 0.25 | $502.68 | $503.56 | $503.51 | $505.32 | $500.52 |
+| w 0.5 | $501.90 | $503.49 | $502.70 | $500.86 | $498.75 |
+| w 0.75 | $502.07 | $502.43 | $502.30 | $504.98 | $500.31 |
+
+The group held in equal parts: $502.42; the five highest readings $503.97; SPY held $507.52. The routine was
+ahead of the group held in 17, 18, 19 and 19 of 34 months (p 0.30 to 0.57) and ahead of blind tries in 19, 15,
+18 and 17: no difference. With twenty other seeds its mean month-end ran from $499.08 to $505.52 across the four
+scores, as wide as the whole table. The group itself ended a study month $5 behind SPY on average.
+
+**R5, a real machine.** 23 qubits for the stocks and 21 spare. IBM's compiler (Qiskit 2.6.3): three layers take
+7,996 two-qubit gates where any two qubits can meet and 17,114 on a 10 x 12 square grid; one layer takes 3,244
+and 6,609. IBM states 5,000 for its 120-qubit chip, with 7,500 aimed for by the end of 2026. So the smaller menu
+brings the routine three times closer than the fifty did (53,155), and still not within reach: even one layer
+on the grid is over today's stated limit.
+
+**The choice** by the declared order: Q-w00, the risk-only score (mean $503.07, median $495.87, worst $470.01);
+then Q-w25 $502.68, Q-w75 $502.07, Q-w50 $501.90. The best of four by 39 cents, and 65 cents above the group
+held.
+
+### The November run (2026-11-02 to 2026-11-30, 20 sessions, run once on 2026-12-15)
+
+| open | sold | bought | place of the pick among all mixes |
+|---|---|---|---|
+| Nov 2 | | PG, PEP, CL, KR, SNX, $100.00 each | 0.068% |
+| Nov 9 | PG $102.22, KR $101.53 | KMB, TSN, $100.14 each | 0.140% |
+| Nov 16 | KMB $101.39 | PG $102.76 | 0.003% |
+| Nov 23 | TSN $107.64 | KDP $101.38 | 0.169% |
+
+Closes: $499.88, $494.91 (the lowest), $509.38, $503.75, $498.31; $506.90, $509.68, $510.90, $507.71, $511.10;
+$521.98, $515.20, $513.86, $506.04, $507.27; $513.42, $513.35, $515.12, $517.93, $512.90. The floor was never
+near.
+
+**End: $512.65 from $500** (costs $0.91).
+
+**R6, beside it** (the same sessions; not candidates): cash $500.00; **the group held in equal parts $512.88**;
+SPY held $482.05; the exact best mix by the same score $518.40; greedy $518.40; the best of 100 blind tries
+$523.31; the smallest machine $522.36; the five highest readings $508.22.
+
+**After the fact** (hindsight, not a choice). The routine and the exact best mix by score: risk only $512.65
+and $518.40; w 0.25 $513.93 and $518.73; w 0.5 $518.42 and $518.23; w 0.75 $506.45 and $496.39. The declared
+candidate with twenty other seeds ended between $502.16 and $542.14 (the middle one $526.12, all twenty above
+$500); 100 blind tries with the same seeds between $495.40 and $533.31 (the middle $520.42, 18 above $500). The
+repair held: the table's line for the declared candidate is the run's own $512.65. Each of the group held alone
+with $100: 15 of 23 rose, from Clorox $124.00, Campbell's $111.45 and Tyson $109.11 down to Keurig Dr Pepper
+$94.58, Hasbro $94.32 and Mattel $91.29; Walmart $104.67, Amazon $106.37.
+
+**What this does and does not show.** The month's gain was the group's, not the routine's. The market fell
+(SPY held lost $18) and this group of food, soap and shop companies rose, as such companies often do when the
+market falls; anyone holding all 23 ended at $512.88, and the routine's five ended 23 cents under that. 15 of
+the 23 rose, so most picks of five made money that month, blind ones included (18 of 20 seeds). The agent had said before the run that
+the group was a defensive one and that the right yardstick is the group held, not the earlier runs' small
+caps: by that yardstick the routine added nothing, in November or in the 34 months before.
+
+On the question asked, whether dependence between the companies gives the routine something to work with: it
+did not show in prices. A company and the customer it names moved together no more than any two of the group;
+what moves together is an industry, which needs no customer list to find; and one's move did not carry to the
+other in the following week. Who sells to whom is a true fact about the businesses and is priced as it becomes
+known, which is what C1a and C1b found on report days. The routine needs its score to say something about what
+follows; here the score said less than on the small caps (risk +0.14 against +0.39) and nothing about direction.
+
+What stays true from the seventh run: the search works as designed, an ordinary computer does it at once at
+this size, and no real machine ran it. The group is a 2026 list (who names whom in the latest reports, among
+companies listed today) used for 2024-2026, which flatters. One month is one draw, with one seed. Paper only:
+nothing here places an order.
