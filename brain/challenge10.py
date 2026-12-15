@@ -539,6 +539,14 @@ def _mean(a) -> float | None:
     return float(np.mean(a)) if a else None
 
 
+def _last(h: int, recs: list[dict]) -> dict:
+    up = int(sum(r["rho"] > 0 for r in recs))
+    tp = int(sum(r["top"] > r["all"] for r in recs))
+    return {"h": h, "months": len(recs), "rho": _mean([r["rho"] for r in recs]), "up": up, "p": c9._sign(up, len(recs)),
+            "top": _mean([r["top"] for r in recs]), "all": _mean([r["all"] for r in recs]), "top_ahead": tp,
+            "top_p": c9._sign(tp, len(recs)), "patterns": _mean([r["n"] for r in recs])}
+
+
 def summary(got: dict, fits: dict, oos: dict, known: str) -> dict:
     """``got``: {month: month_run}; ``fits``: {month: {hold: {kind: search}}}; ``oos``: {hold: {month: reading}}."""
     ms = list(got)
@@ -605,14 +613,7 @@ def summary(got: dict, fits: dict, oos: dict, known: str) -> dict:
                                  distinct=len({i for i in ids if i is not None}),
                                  asked=_mean([sum(x != 2 for x in digits(i)) for i in ids if i is not None]))
             srch.append(line)
-    last = []
-    for h in HOLDS:
-        recs = [oos[str(h)][m] for m in ms if oos.get(str(h), {}).get(m, {}).get("rho") is not None]
-        up = int(sum(r["rho"] > 0 for r in recs))
-        tp = int(sum(r["top"] > r["all"] for r in recs))
-        last.append({"h": h, "months": len(recs), "rho": _mean([r["rho"] for r in recs]), "up": up, "p": c9._sign(up, len(recs)),
-                     "top": _mean([r["top"] for r in recs]), "all": _mean([r["all"] for r in recs]), "top_ahead": tp,
-                     "top_p": c9._sign(tp, len(recs)), "patterns": _mean([r["n"] for r in recs])})
+    last = [_last(h, [oos[str(h)][m] for m in ms if oos.get(str(h), {}).get(m, {}).get("rho") is not None]) for h in HOLDS]
     held = {k: [got[m]["held"][k] for m in ms] for k in got[ms[0]]["held"]}
     return {"known": known, "months": ms, "rows": rows, "search": srch, "last": last, "held": held,
             "finals": {cd.key: [got[m]["cands"][cd.key]["final"] for m in ms] for cd in CANDIDATES}}
@@ -869,6 +870,39 @@ def show_after(af: dict, k_: str | None, shown: tuple[str, ...] = ()) -> None:
             print(f"    the routine's {kind} pattern made {_pc(y['november'])} a trade in November and stood at {y['place']:.1%} there")
 
 
+def without_costs(D: c9.Data9, angles: dict, log=print) -> dict:
+    """Measured afterwards, not declared: Q4 and Q3 again with the costs left out of a trade's profit. A pattern of
+    stocks that are cheap to trade stays cheap to trade, which is a lasting difference and no forecast of a price;
+    this reading says how much of Q4's agreement is that."""
+    B = D.base
+    cells = facts(D, c9.frame(D))
+    free = np.zeros(B.close.shape)
+    xs = {h: profits(cells, c9.trade_returns(B, h), free) for h in HOLDS}
+    plan = plan_for(B.dates, c9.FIRST_MONTH, "9999-12", virtual=True)
+    ps = passes(cells, xs, plan, angles, scrambles=0, log=log)
+    out = {"known": str(B.dates[-1]), "last": [], "best": []}
+    for h in HOLDS:
+        ms = [m for m, _, _ in plan[:-1]]
+        out["last"].append(_last(h, [ps[h]["oos"][m] for m in ms if ps[h]["oos"].get(m, {}).get("rho") is not None]))
+        have = [ps[h]["fits"][m]["MEAN"]["exact"] for m in ms if (ps[h]["fits"].get(m) or {}).get("MEAN")]
+        have = [x for x in have if x.get("next") is not None]
+        up = int(sum(x["next"] > 0 for x in have))
+        out["best"].append({"h": h, "past": _mean([x["mean"] for x in have]), "next": _mean([x["next"] for x in have]),
+                            "up": [up, len(have)], "p": c9._sign(up, len(have))})
+    return out
+
+
+def show_without_costs(g: dict) -> None:
+    print("Measured afterwards, not declared: the same readings with the costs left out of a trade's profit.")
+    for x in g["last"]:
+        print(f"  {x['h']} sessions: rank agreement of past profit and the month after {x['rho']:+.3f} (above zero in {x['up']} of "
+              f"{x['months']} months, p {x['p']:.2f}); the {TOPN:,} best by the past then made {_pc(x['top'])} a trade against "
+              f"{_pc(x['all'])} for all (ahead in {x['top_ahead']} of {x['months']} months, p {x['top_p']:.2f})")
+    for x in g["best"]:
+        print(f"  {x['h']} sessions, the truly best pattern before costs: past {_pc(x['past'])}, the month after {_pc(x['next'])}; "
+              f"above zero in {x['up'][0]} of {x['up'][1]} months (p {x['p']:.2f})")
+
+
 def counts(D: c9.Data9, angles: dict, log=print) -> None:
     """2023 only, counts only: how many patterns are allowed and how often the trader trades. No result is printed."""
     B = D.base
@@ -939,6 +973,15 @@ def cmd(a) -> int:
         res = json.loads(rp.read_text())
         show_after(json.loads(ap.read_text()), res["key"], shown=tuple(x["key"] for x in res.get("shown", [])))
         return 0
+    if a.what == "gross":
+        gp = od / "gross10-2026-11.json"
+        if not rp.exists():
+            raise SystemExit("not run yet: this reading was made after the run")
+        if not gp.exists():
+            D = c9.cached(bank, KNOWN, build=False)
+            gp.write_text(json.dumps(without_costs(D, json.loads(sp.read_text())["angles"]), indent=1))
+        show_without_costs(json.loads(gp.read_text()))
+        return 0
     if a.what == "pattern":
         st = json.loads(sp.read_text())
         for h in HOLDS:
@@ -961,7 +1004,7 @@ def cmd(a) -> int:
 def add_cli(sub) -> None:
     p = sub.add_parser("challenge10", help="the tenth run: the quantum routine searches every pattern for the short "
                                            "trades (docs/CHALLENGE.md)")
-    p.add_argument("what", choices=("angles", "counts", "study", "run", "show", "after", "pattern"))
+    p.add_argument("what", choices=("angles", "counts", "study", "run", "show", "after", "pattern", "gross"))
     p.add_argument("--jobs", type=int, default=2, help="study: the two holds side by side")
     p.add_argument("--again", action="store_true", help="run: again over a saved one (say why)")
     p.set_defaults(fn=cmd)

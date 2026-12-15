@@ -1,0 +1,566 @@
+{
+ "first": "2026-11-02",
+ "last": "2026-11-30",
+ "sessions": 20,
+ "key": "MEAN-3H",
+ "text": "the pattern with the best past profit; held 3 sessions; half the account a trade",
+ "pattern": 1511552,
+ "words": "fell the day before; today's move was 1.5 usual days or more; is below its 50-session average; is more than 5% under its 250-session high; is lower than 20 sessions ago; traded 1.5 times its usual volume or more; trades as much as the day's middle stock or more; has a larger usual day than the day's middle stock; is a mid cap",
+ "past": {
+  "id": 1511552,
+  "days": 754,
+  "mean": 0.0025391902620921555,
+  "sure": -0.0007766313383460663
+ },
+ "exact_words": "fell today; fell yesterday; today's move was 1.5 usual days or more; is more than 5% under its 250-session high; is lower than 20 sessions ago; traded 1.5 times its usual volume or more; trades less than the day's middle stock; has a larger usual day than the day's middle stock",
+ "final": 546.4164212503938,
+ "costs": 2.0359372481708795,
+ "low": 480.8438159601019,
+ "nav": [
+  504.2885059423279,
+  511.5200002543331,
+  510.0812461060806,
+  487.57717025649697,
+  493.0181491225352,
+  511.0586367379336,
+  508.5236605443996,
+  531.6671491587477,
+  512.7128279288412,
+  513.7056872201986,
+  513.7056872201986,
+  512.4631796385779,
+  516.504764231948,
+  532.1458843992184,
+  513.2648756363369,
+  513.2648756363369,
+  480.8438159601019,
+  517.5531582948852,
+  530.7640881993937,
+  546.5694950439258
+ ],
+ "log": [
+  {
+   "date": "2026-11-02",
+   "do": "buy",
+   "t": "CRS",
+   "money": 250.0,
+   "score": 372672118.32,
+   "stop": -0.0636,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-02",
+   "do": "close",
+   "value": 504.29,
+   "cash": 250.0,
+   "held": {
+    "CRS": 254.29
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-02",
+   "do": "order",
+   "t": "SNX",
+   "score": 192622439.41
+  },
+  {
+   "date": "2026-11-03",
+   "do": "buy",
+   "t": "SNX",
+   "money": 250.0,
+   "score": 192622439.41,
+   "stop": -0.0491,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-03",
+   "do": "close",
+   "value": 511.52,
+   "cash": 0.0,
+   "held": {
+    "CRS": 259.32,
+    "SNX": 252.2
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-04",
+   "do": "close",
+   "value": 510.08,
+   "cash": 0.0,
+   "held": {
+    "CRS": 255.28,
+    "SNX": 254.8
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-05",
+   "do": "sell",
+   "t": "CRS",
+   "money": 249.39,
+   "how": "time",
+   "ret": -0.0024
+  },
+  {
+   "date": "2026-11-05",
+   "do": "close",
+   "value": 487.58,
+   "cash": 249.39,
+   "held": {
+    "SNX": 238.19
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-06",
+   "do": "sell",
+   "t": "SNX",
+   "money": 243.63,
+   "how": "time",
+   "ret": -0.0255
+  },
+  {
+   "date": "2026-11-06",
+   "do": "close",
+   "value": 493.02,
+   "cash": 493.02,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-06",
+   "do": "order",
+   "t": "WULF",
+   "score": 644211528.5
+  },
+  {
+   "date": "2026-11-09",
+   "do": "buy",
+   "t": "WULF",
+   "money": 246.51,
+   "score": 644211528.5,
+   "stop": -0.1132,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-09",
+   "do": "close",
+   "value": 511.06,
+   "cash": 246.51,
+   "held": {
+    "WULF": 264.55
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-09",
+   "do": "order",
+   "t": "CRS",
+   "score": 413094346.82
+  },
+  {
+   "date": "2026-11-10",
+   "do": "buy",
+   "t": "CRS",
+   "money": 246.51,
+   "score": 413094346.82,
+   "stop": -0.066,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-10",
+   "do": "close",
+   "value": 508.52,
+   "cash": 0.0,
+   "held": {
+    "WULF": 268.4,
+    "CRS": 240.13
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-11",
+   "do": "close",
+   "value": 531.67,
+   "cash": 0.0,
+   "held": {
+    "WULF": 285.49,
+    "CRS": 246.18
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-12",
+   "do": "sell",
+   "t": "WULF",
+   "money": 270.82,
+   "how": "time",
+   "ret": 0.0986
+  },
+  {
+   "date": "2026-11-12",
+   "do": "close",
+   "value": 512.71,
+   "cash": 270.82,
+   "held": {
+    "CRS": 241.89
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-13",
+   "do": "sell",
+   "t": "CRS",
+   "money": 242.88,
+   "how": "time",
+   "ret": -0.0147
+  },
+  {
+   "date": "2026-11-13",
+   "do": "close",
+   "value": 513.71,
+   "cash": 513.71,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-16",
+   "do": "close",
+   "value": 513.71,
+   "cash": 513.71,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-16",
+   "do": "order",
+   "t": "WWD",
+   "score": 225264944.75
+  },
+  {
+   "date": "2026-11-17",
+   "do": "buy",
+   "t": "WWD",
+   "money": 256.85,
+   "score": 225264944.75,
+   "stop": -0.0451,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-17",
+   "do": "close",
+   "value": 512.46,
+   "cash": 256.85,
+   "held": {
+    "WWD": 255.61
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-17",
+   "do": "order",
+   "t": "FSLR",
+   "score": 612481156.18
+  },
+  {
+   "date": "2026-11-18",
+   "do": "buy",
+   "t": "FSLR",
+   "money": 256.23,
+   "score": 612481156.18,
+   "stop": -0.0593,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-18",
+   "do": "close",
+   "value": 516.5,
+   "cash": 0.62,
+   "held": {
+    "WWD": 263.31,
+    "FSLR": 252.57
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-19",
+   "do": "close",
+   "value": 532.15,
+   "cash": 0.62,
+   "held": {
+    "WWD": 277.33,
+    "FSLR": 254.2
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-20",
+   "do": "sell",
+   "t": "WWD",
+   "money": 273.05,
+   "how": "time",
+   "ret": 0.0631
+  },
+  {
+   "date": "2026-11-20",
+   "do": "sell",
+   "t": "FSLR",
+   "money": 239.59,
+   "how": "stop",
+   "ret": -0.0649
+  },
+  {
+   "date": "2026-11-20",
+   "do": "close",
+   "value": 513.26,
+   "cash": 513.26,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-23",
+   "do": "close",
+   "value": 513.26,
+   "cash": 513.26,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-23",
+   "do": "order",
+   "t": "WULF",
+   "score": 626992593.8
+  },
+  {
+   "date": "2026-11-24",
+   "do": "buy",
+   "t": "WULF",
+   "money": 256.63,
+   "score": 626992593.8,
+   "stop": -0.121,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-24",
+   "do": "sell",
+   "t": "WULF",
+   "money": 224.21,
+   "how": "stop",
+   "ret": -0.1263
+  },
+  {
+   "date": "2026-11-24",
+   "do": "close",
+   "value": 480.84,
+   "cash": 480.84,
+   "held": {},
+   "brake": false
+  },
+  {
+   "date": "2026-11-24",
+   "do": "order",
+   "t": "SMTC",
+   "score": 381572637.49
+  },
+  {
+   "date": "2026-11-25",
+   "do": "buy",
+   "t": "SMTC",
+   "money": 240.42,
+   "score": 381572637.49,
+   "stop": -0.1297,
+   "kind": "mid"
+  },
+  {
+   "date": "2026-11-25",
+   "do": "close",
+   "value": 517.55,
+   "cash": 240.42,
+   "held": {
+    "SMTC": 277.13
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-27",
+   "do": "close",
+   "value": 530.76,
+   "cash": 240.42,
+   "held": {
+    "SMTC": 290.34
+   },
+   "brake": false
+  },
+  {
+   "date": "2026-11-30",
+   "do": "close",
+   "value": 546.57,
+   "cash": 240.42,
+   "held": {
+    "SMTC": 306.15
+   },
+   "brake": false
+  }
+ ],
+ "trades": [
+  {
+   "in": "2026-11-02",
+   "out": "2026-11-05",
+   "t": "CRS",
+   "spend": 250.0,
+   "got": 249.39191300123238,
+   "ret": -0.0024323479950705273,
+   "how": "time",
+   "score": 372672118.316805,
+   "row": 1340,
+   "kind": "mid",
+   "fits": 7
+  },
+  {
+   "in": "2026-11-03",
+   "out": "2026-11-06",
+   "t": "SNX",
+   "spend": 250.0,
+   "got": 243.62623612130284,
+   "ret": -0.0254950555147887,
+   "how": "time",
+   "score": 192622439.406205,
+   "row": 1341,
+   "kind": "mid",
+   "fits": 2
+  },
+  {
+   "in": "2026-11-09",
+   "out": "2026-11-12",
+   "t": "WULF",
+   "spend": 246.5090745612676,
+   "got": 270.82481455379036,
+   "ret": 0.09864034431916746,
+   "how": "time",
+   "score": 644211528.5,
+   "row": 1345,
+   "kind": "mid",
+   "fits": 15
+  },
+  {
+   "in": "2026-11-10",
+   "out": "2026-11-13",
+   "t": "CRS",
+   "spend": 246.5090745612676,
+   "got": 242.88087266640824,
+   "ret": -0.014718329949178433,
+   "how": "time",
+   "score": 413094346.820025,
+   "row": 1346,
+   "kind": "mid",
+   "fits": 22
+  },
+  {
+   "in": "2026-11-17",
+   "out": "2026-11-20",
+   "t": "WWD",
+   "spend": 256.8528436100993,
+   "got": 273.0530408166366,
+   "ret": 0.06307190132233509,
+   "how": "time",
+   "score": 225264944.7468,
+   "row": 1351,
+   "kind": "mid",
+   "fits": 3
+  },
+  {
+   "in": "2026-11-18",
+   "out": "2026-11-20",
+   "t": "FSLR",
+   "spend": 256.23158981928896,
+   "got": 239.59058102889,
+   "ret": -0.06494518807042982,
+   "how": "stop",
+   "score": 612481156.1833351,
+   "row": 1352,
+   "kind": "mid",
+   "fits": 2
+  },
+  {
+   "in": "2026-11-24",
+   "out": "2026-11-24",
+   "t": "WULF",
+   "spend": 256.63243781816846,
+   "got": 224.21137814193344,
+   "ret": -0.1263326645371552,
+   "how": "stop",
+   "score": 626992593.8,
+   "row": 1356,
+   "kind": "mid",
+   "fits": 14
+  },
+  {
+   "in": "2026-11-25",
+   "out": "2026-11-30",
+   "t": "SMTC",
+   "spend": 240.42190798005095,
+   "got": 305.9945132703429,
+   "ret": 0.2727397259310198,
+   "how": "month end",
+   "score": 381572637.486875,
+   "row": 1357,
+   "kind": "mid",
+   "fits": 8
+  }
+ ],
+ "errors": [],
+ "beside": {
+  "cash": 500.0,
+  "SPY held": 482.05098076092713,
+  "the small-cap fund (IWM) held": 485.2408390796342,
+  "the menu held in equal parts": 487.66594237757454,
+  "the truly best pattern, the same trader": 434.70141010021655,
+  "the best of 100 blind tries' pattern": 439.6822968367577,
+  "a blind draw from the menu on the same days, twenty seeds": [
+   438.8500762927001,
+   461.63036608814946,
+   466.6543995460338,
+   472.7905183112865,
+   473.53543221904556,
+   474.5345170593781,
+   483.900367934961,
+   484.80869377876604,
+   486.40283024136295,
+   492.4013179166027,
+   498.04963730203696,
+   500.71936756712853,
+   504.2975979128998,
+   525.3424530082102,
+   530.0536399465168,
+   532.4058072837674,
+   534.2310560391808,
+   538.0425820913986,
+   538.6646578751531,
+   539.8061849399767
+  ],
+  "any fitting stock instead of the most traded, twenty seeds": [
+   434.3322914219411,
+   461.02117674781584,
+   461.20036848224356,
+   461.80061952519327,
+   475.75225110805525,
+   483.65425047789097,
+   484.30805472540897,
+   487.8549346707697,
+   491.6793902822152,
+   500.23707264135857,
+   503.0163968498464,
+   511.92805076867216,
+   514.2396215734221,
+   527.6232774466614,
+   530.8817651606931,
+   531.6688507468917,
+   543.855109734455,
+   562.1713975468988,
+   572.2453759900889,
+   575.6076655409404
+  ]
+ }
+}
