@@ -333,14 +333,22 @@ def search(c: np.ndarray, adm: np.ndarray, angles: dict, key: tuple, seed: int =
 
 
 def pass_hold(cells: np.ndarray, x: np.ndarray, h: int, plan: list, angles: dict | None, nf: int = NF,
-              scrambles: int = SCRAMBLES, seed: int = 0, bins: bool = False, keep: bool = False, log=None) -> dict:
+              scrambles: int = SCRAMBLES, seed: int = 0, bins: bool = False, keep: bool = False, log=None,
+              views: tuple | None = None, watch: tuple = (), need: int = 1) -> dict:
     """One walk through the closes for one hold. ``plan``: (month, s, e) ascending; a search for each month at close
     s-2-h, reading the closes up to it; with ``e``, the month's own profit for every pattern over the closes s-1 to
     e-1-h (trades inside the month). ``bins``: return each search's binned scores (to fit the angles), no search.
-    ``keep``: also return the last search's arrays."""
+    ``keep``: also return the last search's arrays. ``views`` (the eleventh run): the searches to make, each
+    (name, 0 for the past profit or 1 for it less its doubt, the patterns it may choose among or None for all, its
+    angles); the default is this run's two. ``watch``: patterns whose profit in each month is also returned.
+    ``need``: a pattern is allowed only if at least this many stocks fitted it at the needed share of the closes
+    (1, this run's rule: any fit)."""
     from scipy.stats import spearmanr
     np_ = 3 ** nf
+    if views is None:
+        views = (("MEAN", 0, None, angles), ("SURE", 1, None, angles))
     K = np.zeros(np_, np.int32)
+    wide_ = np.zeros(np_, np.int32)                    # closes at which ``need`` stocks or more fitted
     real = [np.zeros(np_), np.zeros(np_)]
     scr = [[np.zeros(np_), np.zeros(np_)] for _ in range(scrambles)]
     rngs = [np.random.default_rng([seed, 97, h, k]) for k in range(scrambles)]
@@ -357,6 +365,8 @@ def pass_hold(cells: np.ndarray, x: np.ndarray, h: int, plan: list, angles: dict
             cl, xv = cells[r][pool].astype(np.int64), x[r][pool]
             cnt = spread(np.bincount(cl, minlength=2 ** nf).astype(float), nf)
             has = cnt > 0
+            if need > 1:
+                wide_ += cnt >= need
             cnt[~has] = 1.0
             K += has
             days += 1
@@ -377,6 +387,17 @@ def pass_hold(cells: np.ndarray, x: np.ndarray, h: int, plan: list, angles: dict
                 best = np.argsort(-np.where(good, past, -np.inf), kind="stable")[:min(TOPN, int(good.sum()))]
                 rec.update(rho=float(spearmanr(past[good], nxt[good])[0]), top=float(nxt[best].mean()),
                            all=float(nxt[good].mean()))
+            for name, _, sub, _ in views:
+                if sub is None:
+                    continue
+                g = good[sub]
+                rec[name] = {"n": int(g.sum())}
+                if g.sum() >= 20:
+                    ps_, nx_ = past[sub][g], nxt[sub][g]
+                    best = np.argsort(-ps_, kind="stable")[:max(1, int(g.sum()) // 100)]
+                    rec[name].update(rho=float(spearmanr(ps_, nx_)[0]), top=float(nx_[best].mean()), all=float(nx_.mean()))
+            if watch:
+                rec["watch"] = [float(nxt[i]) if np.isfinite(nxt[i]) else None for i in watch]
             out["oos"][mth] = rec
             for res in fits.values():
                 for who in ("routine", "exact", "tries"):
@@ -389,9 +410,14 @@ def pass_hold(cells: np.ndarray, x: np.ndarray, h: int, plan: list, angles: dict
                 out["fits"][mth] = None
             else:
                 adm, m, sure = stats(K, real[0], real[1], days)
+                if need > 1:
+                    adm &= wide_ >= COVER * days
                 fits = {}
-                for ki, (kind, sc) in enumerate((("MEAN", m), ("SURE", sure))):
-                    c = landscape(adm, sc)
+                for ki, (kind, si, sub, ang) in enumerate(views):
+                    pick = (lambda a: a) if sub is None else (lambda a: a[sub])           # noqa: E731
+                    back = (lambda i: int(i)) if sub is None else (lambda i: int(sub[i]))  # noqa: E731
+                    sc, a_ = pick((m, sure)[si]), pick(adm)
+                    c = landscape(a_, sc)
                     if c is None:
                         fits[kind] = None
                         continue
@@ -399,13 +425,14 @@ def pass_hold(cells: np.ndarray, x: np.ndarray, h: int, plan: list, angles: dict
                         zb, wb = qpick.binned(qpick.standard(c))
                         out["bins"][f"{mth}-{kind}"] = (zb, wb)
                         continue
-                    res = search(c, adm, angles, (int(mth[:4]) * 100 + int(mth[5:7]), h, ki), seed=seed)
+                    res = search(c, a_, ang, (int(mth[:4]) * 100 + int(mth[5:7]), h, ki), seed=seed)
                     for who in ("routine", "exact", "tries"):
-                        p = res[who]
+                        p = None if res[who] is None else back(res[who])
                         res[who] = None if p is None else {"id": p, "days": int(K[p]), "mean": float(m[p]),
                                                            "sure": float(sure[p])}
-                    res["best"] = float(sc[adm].max())
-                    res["luck"] = [float(stats(K, T[0], T[1], days)[1 + ki][adm].max()) for T in scr]
+                    res["others"] = [None if q is None else back(q) for q in res["others"]]
+                    res["best"] = float(sc[a_].max())
+                    res["luck"] = [float(pick(stats(K, T[0], T[1], days)[1 + si])[a_].max()) for T in scr]
                     res["closes"] = days
                     fits[kind] = res
                     if keep and r == max(fit_at):
