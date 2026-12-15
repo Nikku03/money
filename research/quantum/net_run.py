@@ -59,10 +59,11 @@ def job_arrows(n, seed):
     s1 = max(s1, best_arrows(psi, n, rng=rng)); s2, _, m2 = group_run.fit(psi, n, 2, rng, prev=w1, shakes=4); return s1, s2, len(m2)
 def job_fit(n, seed, alpha):
     torch.set_num_threads(1); sh, net = fit(line_state(n, seed), n, alpha * n, np.random.default_rng(3600 + 10 * n + alpha), starts=4); return sh, net.numbers()
-def job_run(n, seed):
+def job_run(n, seed, shake=0):
     """The line's steps applied to the network itself. Returns (share after the exact first layer, share of the
-    right state after every layer, the share each re-fit kept of its own target)."""
-    torch.set_num_threads(1); rng = np.random.default_rng(3700 + n); steps = line_steps(n, n, np.random.default_rng(seed)); M = 2 * n
+    right state after every layer, the share each re-fit kept of its own target). `shake` (added after the run,
+    for net_after.py; 0 is the run's own) draws the idle hidden neurons' small starting weights anew."""
+    torch.set_num_threads(1); rng = np.random.default_rng(3700 + n + 1000 * shake); steps = line_steps(n, n, np.random.default_rng(seed)); M = 2 * n
     bricks = [steps[i:i + 3] for i in range(0, len(steps), 3)]; per = [len(range(l % 2, n - 1, 2)) for l in range(n)]
     net = Net(n); true = np.zeros(1 << n, complex); true[0] = 1
     for b in bricks[:per[0]]:
