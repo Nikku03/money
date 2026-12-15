@@ -186,7 +186,11 @@ class Cand:
 
 CANDIDATES = tuple(Cand(a, h, z) for a in ARMS for h in HOLDS for z in SIZES)
 BY_KEY = {c.key: c for c in CANDIDATES}
-DECLARED: str | None = None
+# Set on 2026-12-15 from the study (research/challenge/study11-2026-11.json), by the declared order, before the
+# November run: FREE-2H, a mean month-end of $510.98 over the 34 study months (the middle month $498.88, the worst
+# $452.15; LIT-3H $508.49; the tenth run's MEAN-3H $511.61; the menu held $507.11). By the bar fixed for B1 that
+# is not better than the tenth run. Its November pattern had made -0.10% a trade in the past it was chosen on.
+DECLARED: str | None = "FREE-2H"
 
 
 # ---------- patterns ----------
