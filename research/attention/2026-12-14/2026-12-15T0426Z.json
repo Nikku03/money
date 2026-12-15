@@ -1,0 +1,706 @@
+{
+ "check": "2026-12-15T0426Z",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-15T04:32:15Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 53,
+ "focus": [
+  {
+   "t": "KMTS",
+   "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+   "move": -0.14435515049440228,
+   "z": -3.933389347102988,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5785991407942812,
+   "parts": {
+    "surprise": 0.514,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "cash covers about 1.2 quarters of losses"
+   ],
+   "attention": 0.31295626051866526,
+   "bars": 18,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:05:59Z",
+     "title": "Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
+     "key": [
+      "Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26.",
+      "This compares to prior FY27 revenue guidance of $141 million.",
+      "Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m.",
+      "About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected.",
+      "For more information, visit www.kestramedical.com.",
+      "The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP."
+     ],
+     "text": "EX-99.1 2 ck0001877184-ex99_1.htm EX-99.1 Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 31, 2026. Financial Highlights \u2022 Generated revenue of $33.8 million in Q2 FY27, an increase of 50% compared to the prior year period. \u2022 Expanded gross margin to 58.2% in Q2 FY27 compared to 50.6% in the prior year period. \u2022 Increased FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. \u201cKestra delivered another strong quarter of financial performance, generating revenue growth of 50% while expanding gross margin to over 58%,\u201d said Brian Webster, President and CEO. \u201cWe also continued to execute on several key organizational objectives, including announcing the publication of primary results from our FDA post-approval study in the JCE. As we progress on our journey to category leadership, our team remains focused on growing the wearable defibrillator market and executing on our commitments to prescribers and their patients.\u201d Second Quarter Fiscal 2027 Financial Results \u2022 Total revenue was $33.8 million, an increase of 50% compared to the prior year period. o Revenue growth was driven by several factors, including wearable cardioverter defibrillator (WCD) market expansion, competitive share gains, new sales territories, and higher revenue per fitting. \u2022 Gross profit was $19.7 million compared to $11.4 million in the prior year period. o Gross margin expanded to 58.2% compared to 50.6% in the prior year period, driven by volume leverage, higher revenue per fitting and execution of planned cost improvement programs. \u2022 GAAP operating expenses were $55.7 million compared to $43.2 million in the prior year period. o Excluding non-recurring costs and share-based compensation expense, adjusted operating expenses* were $43.7 million compared to $33.5 million in the prior year period. The increase was primarily attributable to growth in expenses related to the company\u2019s commercial expansion. \u2022 GAAP net loss was $36.0 million compared to GAAP net loss of $32.8 million in the prior year period. o Adjusted EBITDA* loss was $21.0 million compared to an adjusted EBITDA loss of $19.7 million in the prior year period. \u2022 Cash and cash equivalents, and investments totaled $225 million as of October 31, 2026. o Including committed unused availability under the company\u2019s term loan agreement, Kestra has total liquidity of approximately $300 million. *Adjusted operating expenses and adjusted EBITDA are non-GAAP financial measures. See \u201cUse of Non-GAAP Financial Measures\u201d below for additional information. Reconciliations of adjusted operating expenses and adjusted EBITDA to the most directly comparable GAAP measure are included in this press release. Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. This compares to prior FY27 revenue guidance of $141 million. Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m. Eastern Time to discuss financial results. A live and archived webcast of the event will be available in the \u201cEvents\u201d section of the investor relations website. About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected. For more information, visit www.kestramedical.com. Use of Non-GAAP Financial Measures This press release contains certain financial information that is not presented in conformity with U.S. generally accepted accounting principles (\u201cGAAP\u201d), including adjusted operating expense and adjusted EBITDA. The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP. Adjusted operating expense is calculated as operating expenses, as adjusted to exclude share-based compensation expense and non-recurring expenses. Adjusted EBITDA is calculated as net income (loss), as adjusted to exclude other income/expense (including interest), income tax expense (benefit), depreciation and amortization expense, share-based compensation expense, and non-recurring expenses. Both metrics are presented because management believes they will allow investors to view Kestra\u2019s performance in a manner similar to the method used by management to evaluate Kestra\u2019s performance for both strategic and annual operating planning. Management believes that in order to properly understand short-term and long-term financial trends, it is helpful for investors to understand the impact of the items excluded from the calculation of adjusted operating expenses and adjusted EBITDA, in addition to considering Kestra\u2019s GAAP financial measures. The excluded items vary in frequency and/or impact on our results of operations and management believes that the excluded items are not reflective of our ongoing core business operations and financial condition. Excluding such items allows investors and analysts to compare our operating performance to other companies in our industry and to compare our period-over-period results. The non-GAAP financial measures used by Kestra may not be the same or calculated in the same manner as those used and calculated by other companies. Non-GAAP financial measures have limitations as analytical tools and should not be considered in isolation or as a substitute for Kestra\u2019s financial results prepared and reported in accordance with GAAP. We urge investors to review the reconciliation of these non-GAAP financial m"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T00:20:21Z",
+     "key": [
+      "GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -10.00% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx.",
+      "Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago.",
+      "Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,097.75 +43.50 +0.62% Dow Futures 49,250.00 +294.00 +0.60% Nasdaq Futures 26,362.00 +101.25 +0.39% Russell 2000 Futures 2,653.80 +10.80 +0.41% 10-Yr Bond 4.8590 -0.0240 -0.49% VIX 24.61 +1.36 +5.85% Gold 3,718.30 +28.70 +0.78% Bitcoin USD 44,718.36 -2,544.49 -5.38% Crude Oil Jan 27 77.52 0.00 0.00% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -10.00% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 14, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit. Gross margin expanded to 58.2%, up over seven points year-over-year and 170 basis points sequentially, marking the 12th consecutive quarter of sequential gross margin expansion. Kestra Medical Technologies Ltd (NASDAQ:KMTS) announced development of a temporary external pacing capability for the ASSURE WCD, positioning it to become the first wearable defibrillator offering both defibrillation and temporary pacing in one device. The BASES study, published in the Journal of Cardiovascular Electrophysiology with over 21,000 patients, demonstrated that the ASSURE WCD successfully converted all 303 analyzable VT/VF shock events with one or more shocks. Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx. The WCD market grew approximately 14% on a dollar basis in the 12 months ending October 2026, nearly double the growth rate at the time of Kestra Medical Technologies Ltd (NASDAQ:KMTS)'s IPO, with market penetration still only in the mid-teens. Kestra Medical Technologies Ltd (NASDAQ:KMTS) maintains strong liquidity of approximately $300 million, providing sufficient cash runway to reach profitability in the second half of fiscal 2029. Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago. Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending. Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation. The company plans an additional $15 to $20 million in CapEx investment in the back half of fiscal 2027 to accelerate fleet expansion, which will increase near-term cash usage. The temporary external pacing feature requires FDA PMA supplement approval, and premium reimbursement codes cannot be pursued until the product has been on the market for several months with clinical outcome evidence, creating reimbursement uncertainty. Kestra Medical Technologies Ltd (NASDAQ:KMTS) faces competitive risk as the pacing feature's intellectual property protection is difficult to quantify, and compe"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-kestra-medical-technologies-q2-earnings-call-highlights-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.933389347102988,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BBNX",
+      0.4,
+      -0.08088
+     ],
+     [
+      "LIVN",
+      0.4,
+      5e-05
+     ],
+     [
+      "CBLL",
+      0.39,
+      -0.0
+     ],
+     [
+      "RAPP",
+      0.35,
+      0.0
+     ],
+     [
+      "GMED",
+      0.34,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ESOA",
+   "company": "Energy Services of America CORP",
+   "move": -0.11648079306071879,
+   "z": -3.2348020131898636,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3912202838621575,
+   "parts": {
+    "surprise": 0.345,
+    "unexplained": 1.0,
+    "news": 0.7,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results"
+   ],
+   "attention": 0.06566545338896373,
+   "bars": 5,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:30:28Z",
+     "title": "Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+     "key": [
+      "Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%.",
+      "Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter.",
+      "Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025.",
+      "Net income was $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share, in the fourth quarter of fiscal 2025.",
+      "Net income was $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share, in fiscal 2025.",
+      "Backlog as of September 30, 2026 was $286.9 million, compared to $286.6 million as of June 30, 2026 and $259.7 million as of September 30, 2025."
+     ],
+     "text": "EX-99.1 2 tm2631863d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W.Va., December 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended September 30, 2026. Fiscal 2026 Highlights (1) \u00b7 Revenue of $461.4 million, a 12.3% increase \u00b7 Gross profit of $51.2 million compared to $38.8 million \u00b7 Net income of $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share \u00b7 Adjusted EBITDA of $29.2 million compared with $17.2 million \u00b7 Backlog of $286.9 million compared to $259.7 million as of September 30, 2025 \u00b7 Increased quarterly dividend rate by 33% to $0.04 per share \u00b7 Acquired FAMCO, Inc. on October 23, 2026, subsequent to fiscal year-end Fourth Quarter Summary(1) \u00b7 Revenue of $124.1 million versus $130.1 million \u00b7 Gross profit of $12.6 million versus $16.5 million \u00b7 Net income of $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share \u00b7 Adjusted EBITDA of $7.5 million compared with $11.3 million (1) All comparisons are versus the comparable prior year period, unless otherwise stated. \"Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA,\" said Doug Reynolds, President of Energy Services. \"Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business.\u201d \u201cWe are optimistic about the outlook for the business in Fiscal 2027. Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems and our recent acquisition of FAMCO strengthens our water and sewer infrastructure presence in our core markets. Demand for our Electrical, Mechanical and General business line continues to gain traction through increased construction and service opportunities. Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\u201d Mr. Reynolds concluded. Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%. The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines. Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter. Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025. The decrease in gross margin was primarily attributable to lower profitability on certain projects within the Gas & Petroleum Transmission and Gas & Water Distribution business lines, as well as changes in the overall mix of projects performed during the quarter. Selling and administrative expenses were $8.9 million, compared to $9.0 million in the prior-year quarter. Net income was $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share, in the fourth quarter of fiscal 2025. Fiscal 2026 Financial Results Total revenue for the year was $461.4 million, compared with $411.0 million in fiscal 2025. Growth was led by increased activity in the Underground Infrastructure and Industrial business lines. Gross profit in fiscal 2026 was $51.2 million, compared to $38.8 million in the prior year. Gross margin was 11.1% of revenues, compared to 9.4% of revenues in fiscal 2025. The increase is related to improved profitability in the Gas & Water Distribution and Electrical, Mechanical, & General business lines. Selling and administrative expenses in fiscal 2026 were $36.9 million, compared to $34.6 million in the prior year. Net income was $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share, in fiscal 2025. Backlog as of September 30, 2026 was $286.9 million, compared to $286.6 million as of June 30, 2026 and $259.7 million as of September 30, 2025. The following table presents the Company's consolidated results of operations for the three and twelve months ended September 30, 2026 and 2025 (unaudited): Three Months Ended Three Months Ended Twelve Months Ended Twelve Months Ended September 30, September 30, September 30, September 30, 2026 2025 2026 2025 Revenue $ 124,096,377 $ 130,074,523 $ 461,387,947 $ 411,001,373 Cost of revenues 111,479,534 113,622,850 410,227,751 372,225,660 Gross profit 12,616,843 16,451,673 51,160,196 38,775,713 Selling and administrative expenses 8,915,752 8,957,987 36,856,009 34,560,240 Income from operations 3,701,091 7,493,686 14,304,187 4,215,473 Other income (expense) Interest income 40,993 - 40,993 - Other nonoperating expense (66,914 ) (117,436 ) (382,182 ) (224,843 ) Interest expense (649,405 ) (1,068,614 ) (2,748,005 ) (3,209,300 ) Gain on sale of equipment 484,096 33,020 577,942 83,552 Total other income (expense) (191,230 ) (1,153,030 ) (2,511,252 ) (3,350,591 ) Income before income taxes 3,509,861 6,340,656 11,792,935 864,882 Income tax expense (benefit) 1,669,038 2,097,892 3,744,424 485,174 Net income $ 1,840,823 $ 4,242,764 $ 8,048,511 $ 379,708 Weighted average shares outstanding-basic 18,625,631 16,612,876 17,869,603 16,643,495 Weighted average shares-diluted 18,658,684 16,649,675 17,907,071 16,686,283 Earnings per share-basic $ 0.10 $ 0.26 $ 0.45 $ 0.02 Earnings per share-diluted $ 0.10 $ 0.25 $ 0.45 $ 0.02 The following table reconciles GAAP net inc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/energy-services-america-reports-fourth-213000428.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T21:30:00Z",
+     "key": [
+      "Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results PR Newswire Mon, December 14, 2026 at 1:30 PM PST 8 min read ESOA -12.62% Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W.",
+      "Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\" Mr.",
+      "Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%.",
+      "The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines.",
+      "Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter.",
+      "Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,096.75 +42.50 +0.60% Dow Futures 49,251.00 +295.00 +0.60% Nasdaq Futures 26,357.00 +96.25 +0.37% Russell 2000 Futures 2,653.90 +10.90 +0.41% 10-Yr Bond 4.8590 -0.0240 -0.49% VIX 24.61 +1.36 +5.85% Gold 3,718.70 +29.10 +0.79% Bitcoin USD 44,738.26 -2,524.59 -5.34% Crude Oil Jan 27 77.52 0.00 0.00% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results PR Newswire Mon, December 14, 2026 at 1:30 PM PST 8 min read ESOA -12.62% Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W. Va., Dec. 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended September 30, 2026. (PRNewsfoto/Energy Services of America Corporation) Fiscal 2026 Highlights (1) Revenue of $461.4 million, a 12.3% increase Gross profit of $51.2 million compared to $38.8 million Net income of $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share Adjusted EBITDA of $29.2 million compared with $17.2 million Backlog of $286.9 million compared to $259.7 million as of September 30, 2025 Increased quarterly dividend rate by 33% to $0.04 per share Acquired FAMCO, Inc. on October 23, 2026, subsequent to fiscal year-end Fourth Quarter Summary(1) Revenue of $124.1 million versus $130.1 million Gross profit of $12.6 million versus $16.5 million Net income of $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share Adjusted EBITDA of $7.5 million compared with $11.3 million (1) All comparisons are versus the comparable prior year period, unless otherwise stated. \"Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA,\" said Doug Reynolds, President of Energy Services. \"Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business.\" \"We are optimistic about the outlook for the business in Fiscal 2027. Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems and our recent acquisition of FAMCO strengthens our water and sewer infrastructure presence in our core markets. Demand for our Electrical, Mechanical and General business line continues to gain traction through increased construction and service opportunities. Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\" Mr. Reynolds concluded. Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%. The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines. Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter. Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025. The decrease in gross margin was primarily attributable to lower profitability on certain projects within the Gas & Petroleum Transmission and Gas & Water Distribution business lines, as we"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.2348020131898636,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NGS",
+      0.42,
+      0.0
+     ],
+     [
+      "AROC",
+      0.42,
+      0.0
+     ],
+     [
+      "MTRX",
+      0.38,
+      0.0
+     ],
+     [
+      "KGS",
+      0.35,
+      0.04918
+     ],
+     [
+      "NPKI",
+      0.35,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DFH",
+   "company": "Dream Finders Homes, Inc.",
+   "move": 0.05641,
+   "z": 1.1070882980671708,
+   "wave": 0.21082226932048798,
+   "mover": false,
+   "score": 0.2922573581722642,
+   "parts": {
+    "surprise": 0.369,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "85 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ],
+   "attention": 0.028785791542120947,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.21082226932048798,
+    "own": 1.1070882980671708,
+    "how": "with the water",
+    "from": [
+     [
+      "WTBA",
+      0.15
+     ],
+     [
+      "KMTS",
+      -0.09
+     ],
+     [
+      "ESOA",
+      0.08
+     ],
+     [
+      "CF",
+      0.06
+     ]
+    ],
+    "reaches": [
+     [
+      "LGIH",
+      0.74,
+      0.0
+     ],
+     [
+      "PHM",
+      0.74,
+      -0.0
+     ],
+     [
+      "KBH",
+      0.72,
+      -0.00216
+     ],
+     [
+      "DHI",
+      0.71,
+      -0.00295
+     ],
+     [
+      "LEN",
+      0.71,
+      0.00508
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NET",
+   "company": "Cloudflare, Inc.",
+   "move": 0.04356,
+   "z": 0.8899440285852038,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.25045548189899614,
+   "parts": {
+    "surprise": 0.297,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.763,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway\""
+   ],
+   "attention": 0.020318523287887795,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01, 8.01",
+     "at": "2026-12-14T21:21:14Z",
+     "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+     "key": [
+      "The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services.",
+      "Cloudflare has specialized in CPU efficiency across its global network since 2010.",
+      "This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks.",
+      "We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world.",
+      "We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries.",
+      "Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027."
+     ],
+     "text": "EX-99.1 2 net8k12142026exhibit991.htm EX-99.1 Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company Cloudflare's track record of delivering global infrastructure at scale and uniquely efficient compute primitives position it to deliver on groundbreaking partnership San Francisco, CA, December 14, 2026 \u2013 Cloudflare, Inc. (NYSE: NET), the leading connectivity cloud company, today announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1, and as the industry scales to billions of AI agents acting on behalf of humans, there is a massive need for CPUs to power agentic workflows. Cloudflare has specialized in CPU efficiency across its global network since 2010. This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks. We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world. We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries. That proven track record with hardware design, security, and networking at global scale, combined with the unique isolate-based architecture of Cloudflare\u2019s Workers developer platform and efficiency across compute primitives from Workers to Durable Objects and Containers, makes the company well-positioned to deliver the most efficient and secure implementation of infrastructure in the industry today. Financial Outlook Today\u2019s agreement equates to more than $1.2 billion in average annual contract value over a seven-year period. Cloudflare expects to deliver the initial capacity of approximately 45% of the total CPU compute infrastructure at the end of the second quarter of fiscal 2027, ramping to full deployment by year-end fiscal 2027. Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027. Cloudflare has the flexibility to fully fund these capital expenditures with cash, cash equivalents, and available-for-sale securities on its balance sheet, which totaled $5.1 billion as of the end of the third quarter of fiscal 2026. \u201cAs a management team, we have always operated Cloudflare with a focus on creating significant long-term shareholder value by delivering durable revenue growth while maintaining our commitment to the strong unit economics of our business to drive operating leverage,\u201d said Thomas Seifert, CFO of Cloudflare. \u201cWith our highly-efficient server architecture, our disciplined supply chain execution, and the unmatched deployment velocity and operational excellence of Cloudflare\u2019s world-class infrastructure and engineering teams, we are able to support this customer\u2019s massive scale with best-in-class unit economics and a profitability profile that is significantly accretive to our long-term operating model targets.\u201d The company is updating its revenue and non-GAAP income from operations outlook for the fourth quarter of and the full year fiscal 2026. These updates reflect de minimis incremental benefit from today\u2019s agreement relative to the outlook provided in its press release dated November 5, 2026. For the fourth quarter of fiscal 2026, we expect: \u2022Total revenue of $875.0 to $876.0 million \u2022Non-GAAP income from operations of $186.0 to $187.0 million \u2022Non-GAAP net income per share of $0.49, utilizing weighted average common shares outstanding of approximately 379 million For the full year fiscal 2026, we expect: \u2022Total revenue of $2,993.0 to $2,994.0 million \u2022Non-GAAP income from operations of $492.0 to $493.0 million \u2022Non-GAAP net income per share of $1.41, utilizing weighted average common shares outstanding of approximately 376 million These statements are forward-looking and actual results may differ materially. Refer to the Forward-Looking Statements safe harbor below for information on the factors that could cause our actual results to differ materially from these forward-looking statements. Non-GAAP Financial Information Cloudflare believes that the presentation of non-GAAP financial information provides important supplemental information to management and investors regarding financial and business trends relating to the Company\u2019s financial condition and results of operations. A reconciliation of non-GAAP guidance measures to corresponding GAAP measures is not available on a forward-looking basis without unreasonable effort due to the uncertainty of expenses that may be incurred in the future. For further information regarding why Cloudflare believes that these non-GAAP measures provide useful information to investors, the specific manner in which management uses these measures, and some of the limitations associated with the use of these measures, please refer to the \u201cExplanation of Non-GAAP Financial Measures"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-04",
+     "kind": "summary",
+     "text": "- `3a33a750` encryption warning (parties MSTR, COIN, PANW, NET, CRWD; site anthropic.com): PARTLY VERIFIED, 3 of 5 parts. Record: `https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities` (quotes \"Recently, American SI companies have disclosed discoveries that..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.8899440285852038,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "OKTA",
+      0.64,
+      0.00582
+     ],
+     [
+      "CRWD",
+      0.64,
+      0.0068
+     ],
+     [
+      "ZS",
+      0.59,
+      -0.01068
+     ],
+     [
+      "RBRK",
+      0.57,
+      0.01105
+     ],
+     [
+      "DDOG",
+      0.56,
+      0.00739
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WNEB",
+   "company": "Western New England Bancorp, Inc.",
+   "move": -0.01498,
+   "z": -1.0709581459985382,
+   "wave": 0.3824456036090851,
+   "mover": false,
+   "score": 0.2376933015504331,
+   "parts": {
+    "surprise": 0.357,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.484,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "201 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.4)"
+   ],
+   "attention": 0.018268558077690476,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.3824456036090851,
+    "own": -1.0709581459985382,
+    "how": "against its wave",
+    "from": [
+     [
+      "WTBA",
+      0.39
+     ],
+     [
+      "KMTS",
+      -0.03
+     ],
+     [
+      "CF",
+      0.02
+     ],
+     [
+      "ESOA",
+      -0.0
+     ]
+    ],
+    "reaches": [
+     [
+      "PFIS",
+      0.75,
+      0.0
+     ],
+     [
+      "THFF",
+      0.74,
+      0.0
+     ],
+     [
+      "FMBH",
+      0.73,
+      -0.0
+     ],
+     [
+      "BFST",
+      0.73,
+      0.0
+     ],
+     [
+      "BHB",
+      0.72,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CIX",
+   "company": "COMPX INTERNATIONAL INC",
+   "move": 0.05033,
+   "z": 1.6221791246804134,
+   "wave": 0.08341513574123383,
+   "mover": false,
+   "score": 0.23518159372336778,
+   "parts": {
+    "surprise": 0.541,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ],
+   "attention": 0.01789015471777417,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "....3%. (3) Security \u2014 Principal restored viewing access (PFG +5.0%), full function not yet; Apollo \u22123.9%; Kodak +11.4%. (4) Cyclicals \u2014 the fall deepened into the close (DFH \u221211.8%, CIX \u221213.4%, NX \u221210.0%, GENC \u221210.0%, MLKN \u22129.7%, RH \u22129.9%, ADNT \u22129.2%), with consumer names (UAA, DBI, WWW) and the index \u22121.15%; press ties the day to rate worries and a public recession warning; Gencor had its own report after the close. Midday unexplained no..."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "- **Monday's session against Friday's scan** (`daymoves.py 2026-12-11 2026-12-14`): 2448 stocks; outside 2-in-3: 91 (3.7%); outside 9-in-10: 9 (0.4%): JOUT \u221217.4%, BALY \u221216.8%, CIX \u221213.4%, GENC \u221210.0%, TTWO \u22129.4%, VTOL \u22129.3%, BMY \u22128.4%, ORKA +16.3%, DMRA +22.8%. Median stock \u22120.98%, 69% down. Closing moves: ORCL +1.5%, CRWV \u22122.9%, APLD \u22123.0%, CHRN \u22121.8%, SLNH +13.8%, IREN \u22124.3%, WULF \u22125.7%, NVDA \u22123.1%, META \u22124.0%, MSFT \u22122.7%, AVGO \u22120..."
+    }
+   ],
+   "pond": {
+    "wave": 0.08341513574123383,
+    "own": 1.6221791246804134,
+    "how": "with the water",
+    "from": [
+     [
+      "WTBA",
+      0.13
+     ],
+     [
+      "KMTS",
+      -0.04
+     ],
+     [
+      "CF",
+      -0.03
+     ],
+     [
+      "ESOA",
+      0.01
+     ]
+    ],
+    "reaches": [
+     [
+      "TSBK",
+      0.34,
+      -0.0
+     ],
+     [
+      "HBT",
+      0.32,
+      -0.0
+     ],
+     [
+      "HHH",
+      0.31,
+      0.00043
+     ],
+     [
+      "CZNC",
+      0.3,
+      -0.00163
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "HBAN",
+   "score": 0.23170559088825488,
+   "attention": 0.01737936973677991,
+   "reasons": [
+    "186 stocks moved closely with it over the year",
+    "in the last note's theme \"Security incidents: a fourth financial company files, and Principal's outage has no end date on record\""
+   ]
+  },
+  {
+   "t": "MET",
+   "score": 0.2311396476762536,
+   "attention": 0.017297598244006954,
+   "reasons": [
+    "73 stocks moved closely with it over the year",
+    "in the last note's theme \"Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days\""
+   ]
+  },
+  {
+   "t": "AVA",
+   "score": 0.22904083650225884,
+   "attention": 0.016997691979427663,
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "moved against its wave (-1.0 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "PFG",
+   "score": 0.22108885517166962,
+   "attention": 0.015907823907201326,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "in the last note's theme \"Security incidents: a fourth financial company files, and Principal's outage has no end date on record\""
+   ]
+  },
+  {
+   "t": "NX",
+   "score": 0.2185926309036709,
+   "attention": 0.01558032949699475,
+   "reasons": [
+    "102 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.2153275756498709,
+   "attention": 0.015162122775082576,
+   "reasons": [
+    "43 stocks moved closely with it over the year",
+    "in the last note's theme \"Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days\""
+   ]
+  },
+  {
+   "t": "EXP",
+   "score": 0.21378928492220461,
+   "attention": 0.014968998650139845,
+   "reasons": [
+    "125 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "UAL",
+   "score": 0.21312681993998514,
+   "attention": 0.014886589352869632,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.2094469332936215,
+   "attention": 0.014437009911535886,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "BLDR",
+   "score": 0.2082274206317405,
+   "attention": 0.01429103527264947,
+   "reasons": [
+    "128 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "APO",
+   "score": 0.20397152827785892,
+   "attention": 0.013793075171500198,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme \"Security incidents: a fourth financial company files, and Principal's outage has no end date on record\""
+   ]
+  },
+  {
+   "t": "SNOW",
+   "score": 0.20240497388678416,
+   "attention": 0.01361418204901093,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway\""
+   ]
+  },
+  {
+   "t": "MLKN",
+   "score": 0.20169073753876363,
+   "attention": 0.013533391521664427,
+   "reasons": [
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "AFL",
+   "score": 0.20142913035864468,
+   "attention": 0.013503920054838723,
+   "reasons": [
+    "51 stocks moved closely with it over the year",
+    "in the last note's theme \"Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days\""
+   ]
+  },
+  {
+   "t": "LEA",
+   "score": 0.19997949075537405,
+   "attention": 0.01334176963116917,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "RH",
+   "score": 0.19777874555482206,
+   "attention": 0.013099317693188015,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'Building, furniture, car-parts and transport companies fall 5% to 11% with no news while bonds rise: a worry about growth, not relief on rates'"
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.19632025435243944,
+   "attention": 0.012941070983759923,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway\""
+   ]
+  },
+  {
+   "t": "LNC",
+   "score": 0.19604880759000343,
+   "attention": 0.01291183063604378,
+   "reasons": [
+    "19 stocks moved closely with it over the year",
+    "in the last note's theme \"Insurers: this morning's 'the insurers lift' is corrected; three finance chiefs change in four days\""
+   ]
+  },
+  {
+   "t": "PAGP",
+   "score": 0.19402896958932714,
+   "attention": 0.012696317760623578,
+   "reasons": [
+    "51 stocks moved closely with it over the year",
+    "moved against its wave (+2.4 usual days against a wave of -0.3)",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.19385716275244883,
+   "attention": 0.012678153148791413,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money, midday: a second loan closes on a customer's contract, at about 7.4%; the builders without one fall anyway\""
+   ]
+  }
+ ]
+}

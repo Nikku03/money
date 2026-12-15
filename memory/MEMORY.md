@@ -604,8 +604,37 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-11/2026-12-14T1734Z.json`, Monday midday)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T0426Z.json`, Monday after the close)
 
+- Mon 2026-12-14, after the close (scan of Dec 14: 2,449 stocks, 88 left out; watch read 04:26Z Dec 15):
+  a broad fall. S&P 500 -1.15%, Dow -1.01% (reported); the middle scanned stock -0.98%, 69% fell; after one
+  session 91 (3.7%) outside Friday's 2-in-3 range and 9 (0.4%) outside its 9-in-10 (JOUT -17.4%, BALY -16.8%,
+  CIX -13.4%, GENC -10.0%, TTWO -9.4%, VTOL -9.3%, BMY -8.4%, ORKA +16.3%, DMRA +22.8%). After hours SPY
+  +0.4%; bitcoin -5.9% in the evening (most of it after extended trading ended; no cause read); Asia's
+  chipmakers fell Tuesday morning (Korea -3%). Three themes, no calls. (1) **AI money after Oracle
+  (verified)**: Oracle's release on its 8-K (case 03975889, first-hand): revenue +38% to $22.1bn, cloud
+  infrastructure +146%, backlog $638bn (some analysts wanted $689bn, reported), free cash flow -$24.4bn in the
+  quarter; it raised $20bn (86.2m shares at $116.00, the close is now 15.0% below that, and $10bn of notes) and
+  says it is "fully funded" for fiscal 2027-2030 "excluding refinancing of existing debt"; about $110bn of
+  outlays deferred by $40bn of customer prepayments, $45bn of customer-provided hardware and $25bn of vendor
+  financing (5.5 times what markets supplied). Cloudflare's 8-K (case 4fa703f5, first-hand): a seven-year
+  agreement for $8.6bn+ with an unnamed U.S. AI company ($7.9bn of CPU compute), $2.3bn of equipment paid
+  from its own $5.1bn; NET +4.4% after hours. CoreWeave's own 8-K arrived: case fd9f2be9 is now first-hand
+  (SOFR + 3.00%, due Dec 11, 2032, parent guarantee only for "bad acts"). In the session the builders fell
+  again (CRWV -2.9%, APLD -3.0%, IREN -4.3%, WULF -5.7%, NVDA -3.1%); after Oracle they rose only with the
+  market (+0.4% to +1.3%), so the kill condition "the builders rise together after Oracle" did not show.
+  Reading (inference): money comes first from a strong customer's commitment, the vendor, or the builder's own
+  cash, and only then from markets. (2) **The broad fall (inferred)**: the midday cyclical fall deepened and
+  spread to consumer names (CIX, DFH -11.8%, DBI -11.8%, UAA -10.9%, NX, GENC, RH, MLKN, ADNT, WWW, USLM),
+  with no cause reported for them; Johnson Outdoors (-27.8% Friday, -17.4% Monday on revenue -23.5% and no
+  guidance) is the one reported consumer data point. DFH and CIX were about +5% after hours on thin trading.
+  (3) **Security and outages (reported)**: Principal restored viewing access (PFG +5.0%), full function not
+  yet, no date; Meta's and Microsoft's outages of Dec 13-14 were called technical (META -4.0%, MSFT -2.7%:
+  the cause midday lacked). Insurers closed BHF +9.9%, LNC +7.4%, AFL -4.1%. Reported causes found for CMG
+  (removing non-stick grill surfaces in about 2,000 restaurants) and TTWO (worry about OpenAI's new model).
+  After hours on results: KMTS -14.4% (beat and raised; loss and spending grew; cash and investments $225m)
+  and ESOA -11.6% (gross margin 10.2% against 12.6%). Unexplained: DMRA, BALY, VTOL, CIX, USLM, KURA/SNDX;
+  evening prints of CF -8.8%, GPC -5.4%, WTBA +5.0% (probably stray).
 - Mon 2026-12-14, midday (watch read 17:34Z against the Dec 11 scan): the market slipped through the session.
   SPY -0.3% at the watch, about -0.7% by 17:37Z (QQQ, IWM the same); VIX +1.8%; 10-year yield -0.04 pt, gold
   -1.6%, dollar +0.4%, oil +1.0%. 4 of 2,448 outside their 9-in-10 range (DMRA +16.3%, USLM -9.3%, ORKA +18.5%,

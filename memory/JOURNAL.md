@@ -604,3 +604,25 @@ Scheduled check. Watch (17:34Z), case file, attention (top six USAR, AFL, KURA, 
 - The watch record keeps only the flagged stocks, so readings for theme names that are not flagged are taken
   by hand with `scanwatch.quote` and `market_close_on` (a table with each stock's ranges from the scan record).
 - Explorer Version 54. Full memory save left for the after-close check.
+
+## 2026-12-14 the after-close check of Monday (fired 03:23Z Dec 15)
+
+Scheduled check. Scan recorded (`research/scans/2026-12-14.json`: 2,449 stocks, 88 left out), scan score
+(20 scans judged: mean 63.9% and 89.6%; the week to Dec 14 held 56.5% and 86.9%), watch (04:26Z: 2 outside
+9-in-10, 5 outside 2-in-3), case file, attention (top six KMTS, ESOA, DFH, NET, WNEB, CIX), note
+`research/desk/2026-12-14/2026-12-15T0426Z.json` (three themes, six singles, nine unexplained, no calls).
+- Read first-hand: Oracle's 8-K and results release, CoreWeave's 8-K and release, Cloudflare's 8-K and
+  release, Kestra's and Energy Services of America's releases. Press: the evening market page, Asia's open,
+  the outages list, Principal's restoration, Oracle coverage (three pages), Chipotle, Take-Two, SELLAS,
+  Johnson Outdoors, Gencor, RCI. Refused and left alone: the "US Equity Indexes Drop" page (paywall marks),
+  two TheStreet pages (403), the Yahoo `/m/` page on Incyte and its rival (robots.txt), a MarketBeat page
+  (bot check).
+- Cases: 03975889 (Oracle's funding statement, five parts, first-hand), 4fa703f5 (Cloudflare's agreement,
+  four parts, first-hand); fd9f2be9 (CoreWeave's loan) raised from press only to first-hand by its own 8-K.
+- Nightly records: `ripple record` (82 stocks against their waves, 3 with news; 16 sessions, 4 weeks),
+  `expect radar --confirmed --record` for Dec 15 (ORCL, already out) and Dec 16 (HEI, JBL, NDSN),
+  `fdadates read/build/calendar/score` (2 new documents, no dates; forward record 1 decision). Desk score: 5
+  right of 5 judged, 2 open (NUS, MOD, judged at Wednesday's close). S1 calls: none open.
+- `scan score` takes about 12 minutes: run it in the background. A new helper in the scratchpad,
+  `readtext.py URL START N`, prints a stretch of a page as the engine reads it.
+- Explorer Version 55 (213 strings scrubbed by hand, none with a dollar sign left).
