@@ -174,7 +174,16 @@ class Cand:
 
 CANDIDATES = tuple(Cand(k, h, z) for k in KINDS for h in HOLDS for z in SIZES)
 BY_KEY = {c.key: c for c in CANDIDATES}
-DECLARED: str | None = None
+# Set after the study (research/challenge/study10-2026-11.json), before November is run: by the declared order,
+# MEAN-3H (mean month-end $511.61 over the 34 study months, worst $431.07, 1.84 trades a week, never under 5 in a
+# month). Seven of the eight passed both bars; five had a mean above $500. Read with it, from the same table: the
+# same trader with a blind draw on the same days ended at $500.75 (MEAN-3H ahead in 19 of 34 months, p 0.30), with
+# any fitting stock at $502.62, with the truly best pattern at $496.45; the menu held ended at $507.11. November's
+# pattern is the one the study fixed (study10's "november"): a mid cap that fell the day before, moved 1.5 usual
+# days or more today on 1.5 times its usual volume or more, is below its 50-session average, more than 5% under
+# its 250-session high and lower than 20 sessions ago, trades as much as the day's middle stock or more and has a
+# larger usual day than it.
+DECLARED: str | None = "MEAN-3H"
 
 
 # ---------- patterns ----------
