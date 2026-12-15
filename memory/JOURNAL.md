@@ -772,3 +772,25 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Measured afterwards: without costs the patterns still agree a little (+0.07, +0.08) and the best 1,000 make
   about what a round trip costs. A lead, not a finding; survivors' lists flatter buying after a fall.
 - docs/CHALLENGE.md (eleventh answer), CLAUDE.md item 24. No Drive upload, as before.
+
+## 2026-12-15 the pattern search with facts and signs from the literature (the eleventh challenge run)
+
+- The person, after the tenth run was put in simple words: "Now try giving some aid like some human nature,
+  economics and other literature. And see if it can do something better".
+- Built `brain/challenge11.py` and `tests/test_challenge11.py` (13 tests): thirteen facts the literature names,
+  each with its good side; three arms (FREE any pattern, LIT only the literature's side, SUM a plain count).
+  `challenge10.pass_hold` got `views`, `watch` and `need` (defaults unchanged; the tenth run's saved study is
+  reproduced).
+- Data: the mid caps' wider readings built (`challenge11 data`); their insider trades were missing in the bank
+  and were collected first (SEC data sets and Forms 4; four processes on separate tickers; one ticker, BKH,
+  stopped two of them and the rest was restarted).
+- Before declaring, counts on 2023: with the tenth run's allowed rule the free arm stood idle for months (its
+  patterns fitted one or two stocks). Took five fitting stocks. Fitted the angles. Declared with a bar for
+  "better" (23b36d5).
+- Studied 34 months (4a67663): three facts leaned the literature's way by hundredths of a percent, the rest
+  nowhere or the other way; the count said nothing; the guided search was no better than a scrambled history;
+  the free search went against the literature and its patterns lasted less than the chart patterns. FREE-2H
+  $510.98 a month against the tenth run's $511.61: not better.
+- Ran November once (54404fb): $489.15 from $500 (eight trades, four made money). Blind draws on the same days:
+  the middle one $497.33.
+- docs/CHALLENGE.md (twelfth answer), CLAUDE.md item 24. No Drive upload, as before.

@@ -720,6 +720,66 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     of its costs; the month's gain was one stock in the last three sessions, and the routine's other readings
     mostly lost. A real machine cannot do the scoring step (a backtest, not a sum over pairs of qubits); an
     ordinary computer checks every pattern in minutes. Never the $546.42 as the routine finding profit.
+- The eleventh run (2026-12-15, the same thread): "Now try giving some aid like some human nature, economics and
+  other literature. And see if it can do something better". Read as: the tenth run with thirteen facts the
+  literature names, each with its good side for a buyer, and three arms. `brain/challenge11.py`
+  (`python -m brain challenge11 data|angles|counts|study|run|show|after|pattern`), `tests/test_challenge11.py`
+  (13 tests), `research/challenge/angles11.json`, `study11-`, `run11-`, `after11-2026-11.json`.
+  - The facts and the literature's side: LOSER (a three-session fall of a usual three-session move or more; yes),
+    MOM (higher than 126 sessions ago, the last 20 left out; yes), NEAR (within 5% of the 250-session high; yes),
+    GAIN (above the dollar-weighted average close of 250 sessions; yes), LOTT (largest one-day rise of 20 sessions
+    above the middle stock's; no), BUSY (1.5 times usual volume; yes), PEAD (last results 1 to 60 sessions ago met
+    by a rise; yes), PROFIT (roa above 0; yes), DILUTE (shares up more than 5% in a year; no), CHEAP (book to
+    price above the middle; yes), IND (industry beat the market over five sessions; yes), SHORT (short interest
+    above the middle; no), INSIDE (officers or directors bought in 63 sessions; yes). Accounts, short interest,
+    insiders, industry: the sixth run's readings (`brain/wide.py`); small caps from its saved files, mid caps
+    built by `challenge11 data` into `var/challenge11/` (about 25 minutes).
+  - The mid caps had no insider trades in the bank. Collected for this run: `python -m brain insiders <the 430>
+    --start 2021q1` (the quarterly data sets, then Forms 4 of the last 120 days; hours in one process: the bank
+    and the SEC rate limit are safe for several processes on separate tickers with `--live-only`). It stops at a
+    ticker SEC no longer lists (BKH): restart on the rest.
+  - Arms: FREE (all 3^13 patterns), LIT (the 2^13 that never go against the literature; `lit_ids`), SUM (no
+    search: the most facts on the literature's side, ties to the most traded). 12 candidates (arm x 2 or 3
+    sessions x H or R). `challenge10.pass_hold` now takes `views` (the searches to make, each with its patterns
+    and angles), `watch` (patterns whose month-after profit is returned) and `need`; its defaults reproduce the
+    tenth run's saved study.
+  - One change, on counts on 2023 with no profit read: these slow facts let through patterns one or two stocks
+    fit and then leave (the free arm: 1.74 trades a week, months of one and two). `NEED = 5`: a pattern must be
+    fitted by five stocks or more at 60% of the closes (2.08 to 2.12 a week, never under 7 in a month). Declared
+    23b36d5, with the bar for "better": above the tenth run's $511.61 on average and ahead of blind draws at p
+    under 0.05.
+  - The study (34 months; 4a67663). Each fact alone, the literature's side less the other, a trade after costs,
+    two / three sessions: LOSER +0.05% / +0.07% (23 of 34 months both), BUSY +0.06% / +0.08% (21, 23), GAIN
+    +0.02% / +0.04% (22, 24), MOM +0.01% / +0.03%, DILUTE 0.00% / +0.02%, NEAR 0.00% / -0.01%, PEAD -0.01% both,
+    INSIDE -0.04% / -0.05%, CHEAP -0.05% / -0.04%, PROFIT -0.06% / -0.08%, LOTT -0.06% / -0.09%, IND -0.06% /
+    -0.09%, SHORT -0.09% / -0.10% (10 of 34 both). Every side lost to the average stock after costs. The count:
+    rank agreement +0.0008 / +0.0038.
+  - The search: best of 100 readings at 0.02% to 0.05% (blind tries 0.5% to 1.0%); the truly best read in 0 of 68
+    (FREE) and 21 of 68 (LIT). Best pattern's past profit: FREE +0.07% / +0.23% against scrambled -0.09% /
+    -0.04% (34 of 34); LIT -0.16% / -0.13% against -0.17% / -0.13% (1 and 11 of 34). The month after: the
+    routine's -0.05% / -0.30% (FREE), -0.14% / -0.14% (LIT); the truly best -0.24% / -0.21%, -0.20% / -0.08%.
+    Rank agreement past to next month: FREE +0.054 / +0.013, LIT +0.102 / +0.037 (the tenth run +0.162 /
+    +0.132); the best by the past then made -0.21% / -0.20% (FREE), -0.23% / -0.27% (LIT). Free patterns asked
+    for 5.9 to 6.8 facts, 3.9 to 4.8 of them against the literature.
+  - Month-ends: FREE-2H $510.98 (middle $498.88, worst $452.15, best $633.93; without its best two months
+    $504.13; blind $497.98, ahead 23 of 34, p 0.03; truly best $499.77; blind tries' pattern $509.08), LIT-3H
+    $508.49 (blind $496.75, 22 of 34), FREE-2R $507.93, LIT-3R $505.87, LIT-2H $504.05, LIT-2R $503.52, SUM-3H
+    $501.77, SUM-3R $501.28, SUM-2H $499.78, SUM-2R $499.26, FREE-3R $497.76, FREE-3H $496.30 (out). The menu
+    held $507.11, SPY $507.52. Chosen: **FREE-2H**. By the bar: **not better** than the tenth run.
+  - November 2-30, run once (54404fb): **$489.15 from $500** (costs $2.68, lowest close $478.04 on Nov 16).
+    Pattern: not a three-session loser, not higher than six months ago, above the average price paid, cheap to
+    book, industry led, sold short more than the middle (three of six answers against the literature; past
+    -0.10% a trade). Trades: RF +2.3%, EVRG -2.5% (stop), RF -0.2%, CAG -2.3%, PTEN -7.1% (stop; prices agree
+    with Stocklake), CPB +2.4%, PVH +2.2%, EPR +1.1%. Beside it: cash $500.00, SPY $482.05, IWM $485.24, the menu
+    $487.67, the truly best pattern $559.55, blind tries' pattern $478.08, blind draws $469.39 to $560.83 (middle
+    $497.33, 14 of 20 above), any fitting stock $474.82 to $555.75 (middle $505.27, 15 of 20 above).
+  - After the fact: the twelve ended $473.37 to $520.27 (5 above $500, middle $491.83; LIT-3H first, LIT-2H
+    last; SUM $507.28 and $483.28); FREE-2H's twenty other seeds $419.46 to $549.48 (middle $495.02).
+  - How to say it: the aid did not help. At two or three sessions after costs most of the famous effects pointed
+    nowhere or the other way on these stocks in 2024-2026; the search kept to the literature found nothing above
+    luck; left free it bet against the literature and its patterns lasted less than the chart patterns. That
+    does not refute the literature (months, all stocks, long and short, before costs). Both Novembers are one
+    draw each.
 - "show me the trades" (2026-12-06): `python -m brain challenge2 trades [--no-limit]` prints every order (10 in the
   run closed at $1,000, 31 with no limit), recomputed from the bank and checked against the saved run; the stock
   run's orders are in `challenge show`. A row dated Nov 6 opens at 7 pm New York on Nov 5.
@@ -1476,6 +1536,11 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - The short trades handed to the quantum routine (2026-12-15): see "The tenth run" there. It searched 1,594,323
   patterns for the best past profit; the search works, the find is the bounce after a fall at about the size of
   its costs; $546.42 from $500 in November on one late trade, the routine's other seeds mostly under $500.
+- The pattern search with facts and signs from the literature (2026-12-15): see "The eleventh run" there.
+  Thirteen effects (overreaction, momentum, the old high, the disposition effect, lottery stocks, attention, the
+  drift after results, profit, dilution, value, industry, short interest, insiders), three arms (any pattern,
+  only the literature's side, a plain count); not better than the chart facts by the bar fixed beforehand;
+  $489.15 from $500 in November.
 - Say it as it is: a small matrix-product-state and stabilizer simulator of the kind physicists already have
   (Stim, ITensor, quimb, Qiskit). It saves memory, not steps. It does not do what a quantum computer does on
   heavily tangled circuits with many hard gates. Nothing here was tested on prices.

@@ -523,7 +523,7 @@ to estimate their prices from, and those are where ten-fold tickets mostly happe
 most, before a results report or an FDA date). A real test of them needs past option quotes (a paid data plan)
 or a run in a month not yet lived.
 
-**The eleven answers, side by side.**
+**The twelve answers, side by side.**
 
 | run | rule fixed before | end |
 |---|---|---|
@@ -538,6 +538,7 @@ or a run in a month not yet lived.
 | November 2-30, $500, nothing borrowed, the same routine on 23 companies that sell to one another (Walmart's group) | Q-w00, the choice among 4 | $512.65 from $500 (the group simply held: $512.88) |
 | November 2-30, $500, nothing borrowed, short trades of two or three sessions on 940 small and mid caps, about two a week | CASH, by the declared order, in both declarations (28 candidates each) | $500.00, not traded (shown, not held: CALM-2R $478.31, LEARN-3H $464.68) |
 | November 2-30, $500, nothing borrowed, the same short trades with the pattern found by the quantum routine's search of 1,594,323 patterns | MEAN-3H, the choice among 8 | $546.42 from $500 (one trade carried it from $480.84; the routine's twenty other seeds: $399.03 to $569.94, the middle one $474.75) |
+| November 2-30, $500, nothing borrowed, the same search given thirteen facts and their signs from the literature (human nature, economics, markets) | FREE-2H, the choice among 12 | $489.15 from $500 (blind draws on the same days: the middle one $497.33; by the bar fixed before the study, not better than the run before) |
 
 ## November with a learner: the lightly tangled network, $500, nothing borrowed (2026-12-14)
 
@@ -1415,3 +1416,211 @@ flatters buying after a fall most of all: the stocks that fell and never came ba
 facts were written by an agent that had seen the ninth run's results. The reading without costs was made
 afterwards and is a lead for a declared test, not a finding. One month is one draw. Paper only: nothing here
 places an order.
+
+## November, the pattern search with some aid: facts and signs from the literature (2026-12-15)
+
+Asked for on 2026-12-15, after the tenth run: "Now try giving some aid like some human nature, economics and
+other literature. And see if it can do something better". Read as: the tenth run again with two kinds of aid.
+The thirteen facts the routine searches over are no longer what a chart shows; they are thirteen effects the
+research literature names, each with its story of why people or markets leave it there. And for each fact the
+literature says which side is the good one for a buyer, so one arm of the search may only ask for that side, and
+a third arm does not search at all and simply counts the facts on the literature's side
+(`brain/challenge11.py`, `python -m brain challenge11 data|angles|counts|study|run|show|after|pattern`). The
+trader, the menu of 940 small and mid caps, the costs, the routine and the order of choice are the tenth run's.
+Simulated exactly on an ordinary computer; nothing ran on a real quantum computer.
+
+**The answer: $489.15 from $500, and the aid did not make it better.** The bar for "better" was fixed before
+the study: the first candidate had to end a study month above the tenth run's $511.61 on average and be ahead
+of its own blind draws in more months than chance gives. It ended at $510.98 (the second condition held: 23 of
+34 months, p 0.03, one candidate of twelve). More telling than the dollars: left free, the search asked for the
+opposite of what the literature says on about two thirds of the facts it used; kept to the literature's side,
+its best pattern was no better than the best pattern of a scrambled history; and the plain count of facts on
+the literature's side said nothing about the next trade.
+
+### What the routine was given
+
+| fact (yes or no, read at the close) | the literature's good side | who | share of yes |
+|---|---|---|---|
+| **human nature** | | | |
+| LOSER it fell a usual three-session move or more over the last three sessions | yes: people overreact and prices come back | De Bondt and Thaler 1985; Jegadeesh 1990; Lehmann 1990 | 12% |
+| MOM it is higher than six months ago, the last month left out | yes: people underreact and winners keep winning | Jegadeesh and Titman 1993 | 60% |
+| NEAR it is within 5% of its highest close of 250 sessions | yes: people anchor on the old high | George and Hwang 2004 | 23% |
+| GAIN it is above the average price paid for it over 250 sessions | yes: holders sell winners early and keep losers (the disposition effect) | Shefrin and Statman 1985; Grinblatt and Han 2005 | 59% |
+| LOTT its largest one-day rise of 20 sessions is above the day's middle stock's | no: people overpay for a small chance of a big win | Bali, Cakici and Whitelaw 2011 | 51% |
+| BUSY today's volume was 1.5 times its usual or more | yes: a stock that catches the eye gains holders | Gervais, Kaniel and Mingelgrin 2001 (Barber and Odean 2008 read it the other way) | 18% |
+| PEAD its last results, 1 to 60 sessions ago, were met by a rise | yes: people are slow to take in results | Bernard and Thomas 1989 | 47% |
+| **economics and accounts** | | | |
+| PROFIT it made a profit over the last twelve months | yes | Novy-Marx 2013; Fama and French 2015 | 85% |
+| DILUTE its share count rose more than 5% in a year | no: companies sell shares when they are dear | Loughran and Ritter 1995; Pontiff and Woodgate 2008 | 10% |
+| CHEAP its book value against its price is above the day's middle stock's | yes | Fama and French 1992 | 49% |
+| IND its industry beat the market over the last five sessions | yes: news travels slowly through an industry | Moskowitz and Grinblatt 1999; Hou 2007 | 46% |
+| **other market literature** | | | |
+| SHORT the shares sold short, against all its shares, are above the day's middle stock's | no: short sellers are informed | Asquith, Pathak and Ritter 2005; Boehmer, Jones and Zhang 2008 | 50% |
+| INSIDE its officers or directors bought on the open market in the last 63 sessions | yes | Lakonishok and Lee 2001 | 17% |
+
+Each is read at the close from what was public by then: prices and volume from the bars, the accounts from
+SEC filings as filed, short interest from FINRA's twice-monthly figures, insiders' purchases from Forms 4 (their
+public role only), the industry from SEC industry codes (the sixth run's readings, `brain/wide.py`). The
+insiders' trades of the 430 mid caps were collected for this run. A stock counts at a close when it can be
+bought and its accounts, short interest and industry are known: 779 of 884 in the middle case on 2023, 791
+over the study months.
+
+**Three arms.** FREE: every pattern over the facts (yes, no or either: 1,594,323), so the search may also go
+against the literature. LIT: only the 8,192 patterns that never go against it (for each fact, the literature's
+side or either; 13 qubits in place of 26). SUM: no search; at a close the trader buys the stock with the most
+facts on the literature's side (the most traded of them). Twelve candidates: three arms, two or three sessions,
+half the account a trade (H) or the size at which a stop costs 2% (R).
+
+**One change, picked on counts.** The tenth run allowed a pattern that any stock had fitted at 60% of the
+closes. These facts move slowly, and that rule let through patterns one or two stocks fit for a while and then
+leave: counted on 2023, with no trade's result read, the free arm traded 1.74 times a week with months of one
+and two trades, which the order's cadence bar throws out. Asking for three fitting stocks still left a month
+with one trade; asking for five, every arm traded 2.08 to 2.12 times a week and never fewer than 7 times in a
+month. So a pattern here must have been fitted by five stocks or more at 60% of the closes. Declared in
+23b36d5 with the angles (one reading in an arm's best 0.1%: 2.95% and 2.78%, against 0.10% blind).
+
+### What the study said (34 months, 2024-01 to 2026-10; 4a67663)
+
+**L1, each fact alone.** A trade's profit after costs against the average stock, on the literature's side
+less the other side, and the months in which the literature's side was ahead:
+
+| fact | held two sessions | months of 34 | held three sessions | months of 34 |
+|---|---|---|---|---|
+| LOSER | +0.05% | 23 (p 0.03) | +0.07% | 23 (p 0.03) |
+| BUSY | +0.06% | 21 (p 0.11) | +0.08% | 23 (p 0.03) |
+| GAIN | +0.02% | 22 (p 0.06) | +0.04% | 24 (p 0.01) |
+| MOM | +0.01% | 18 | +0.03% | 18 |
+| DILUTE | +0.00% | 17 | +0.02% | 16 |
+| NEAR | -0.00% | 17 | -0.01% | 16 |
+| PEAD | -0.01% | 15 | -0.01% | 16 |
+| INSIDE | -0.04% | 11 | -0.05% | 15 |
+| CHEAP | -0.05% | 13 | -0.04% | 16 |
+| PROFIT | -0.06% | 15 | -0.08% | 16 |
+| LOTT | -0.06% | 15 | -0.09% | 14 |
+| IND | -0.06% | 15 | -0.09% | 16 |
+| SHORT | -0.09% | 10 | -0.10% | 10 |
+
+Three of thirteen leaned the literature's way, by a few hundredths of a percent a trade: the fall, the heavy
+volume (the tenth run's bounce, found again) and standing above the average price paid. Four of 26 readings
+have p under 0.05 where one or two would by chance. The rest leaned nowhere or the other way: the stocks sold
+short the most did better than the others in 24 of 34 months, and the unprofitable, the lottery-like and the
+stocks of lagging industries did a little better too. Every side of every fact lost against the average stock
+after costs (-0.19% to -0.31% a trade): a round trip costs more than any of these gaps.
+
+**L2, the count says nothing.** At a close, a stock with more facts on the literature's side did not make a
+better trade: rank agreement +0.0008 (two sessions) and +0.0038 (three), where 0 is none.
+
+**Q1, the search works.** The routine's best of 100 readings stood at 0.02% to 0.05% of the free arm's
+patterns and at 0.01% to 0.02% of the guided arm's; blind tries at 0.5% to 1.0%. Among 8,192 patterns it read
+the truly best one in 21 of 68 searches; among 1.6 million, never.
+
+**Q2, the find against luck.** Free: the best pattern's past profit was +0.07% a trade (two sessions) and
++0.23% (three) against -0.09% and -0.04% in scrambled histories, above all five every time, as in the tenth
+run but smaller (it had +0.33% and +0.41%). Guided: -0.16% and -0.13% against -0.17% and -0.13% scrambled; the
+real one was above all five scrambles in 1 and 11 of 34 searches. Among the patterns the literature allows,
+the best had lost money after costs, and no more could be found there than in a history where no pattern can
+mean anything.
+
+**Q3, the find does not last.** The routine's pattern in the month it traded: -0.05% and -0.30% a trade (free),
+-0.14% and -0.14% (guided); the truly best pattern -0.24% and -0.21% (free), -0.20% and -0.08% (guided). None
+was above zero in half the months.
+
+**Q4, patterns last less than the chart patterns did.** Past profit against the month after, across an arm's
+allowed patterns: rank agreement +0.054 and +0.013 (free; above zero in 22 and 16 of 34 months), +0.102 and
++0.037 (guided; 21 and 15 months). The tenth run's chart facts had +0.162 and +0.132 (29 and 28 months). The
+best by the past then made -0.21% and -0.20% a trade (free, the 1,000 best) and -0.23% and -0.27% (guided, the
+best hundredth), against -0.27% and -0.30% for all; the tenth run's 1,000 best had made -0.09% and -0.02%.
+
+**Q5, left free it goes against the literature.** The free arm's truly best pattern asked for 5.9 and 6.4
+facts, of them 3.9 and 4.1 on the side the literature calls bad; the routine's own patterns 6.8 and 6.7, of
+them 4.8 and 4.6. The routine kept a different pattern every month; the truly best one was steady (the same
+as the month before in 21 and 25 of 33 months, free; 23 and 26, guided).
+
+**Q6 and Q7, dollars and cadence** (month-ends from $500, after costs):
+
+| candidate | mean | middle | worst | best | trades a week | fewest in a month | trades that made money | blind draw, same days | months ahead of it | the truly best pattern |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FREE-2H | $510.98 | $498.88 | $452.15 | $633.93 | 2.14 | 8 | 53% | $497.98 | 23 of 34 (p 0.03) | $499.77 |
+| LIT-3H | $508.49 | $504.23 | $452.16 | $610.67 | 2.09 | 7 | 52% | $496.75 | 22 (p 0.06) | $505.83 |
+| FREE-2R | $507.93 | $506.48 | $468.09 | $559.14 | 2.14 | 8 | 53% | $499.27 | 22 (p 0.06) | $500.80 |
+| LIT-3R | $505.87 | $504.35 | $454.07 | $596.18 | 2.09 | 7 | 52% | $496.58 | 22 (p 0.06) | $505.12 |
+| LIT-2H | $504.05 | $506.37 | $442.92 | $553.43 | 2.10 | 7 | 53% | $497.40 | 20 (p 0.20) | $499.25 |
+| LIT-2R | $503.52 | $501.91 | $448.88 | $540.65 | 2.10 | 7 | 53% | $496.76 | 21 (p 0.11) | $499.55 |
+| SUM-3H | $501.77 | $503.94 | $456.89 | $567.72 | 2.10 | 7 | 49% | $499.52 | 19 (p 0.30) | none |
+| SUM-3R | $501.28 | $503.57 | $456.89 | $567.72 | 2.10 | 7 | 49% | $497.33 | 22 (p 0.06) | none |
+| SUM-2H | $499.78 | $500.57 | $460.31 | $550.22 | 2.11 | 7 | 45% | $499.31 | 19 (p 0.30) | none |
+| SUM-2R | $499.26 | $501.11 | $460.31 | $535.72 | 2.11 | 7 | 45% | $496.83 | 22 (p 0.06) | none |
+| FREE-3R | $497.76 | $495.55 | $461.40 | $540.57 | 2.13 | 7 | 48% | $498.25 | 15 (p 0.80) | $494.70 |
+| FREE-3H (out: worst month) | $496.30 | $490.09 | $418.45 | $611.22 | 2.13 | 7 | 48% | $497.70 | 15 (p 0.80) | $489.77 |
+
+The menu held ended a study month at $507.11, SPY at $507.52, IWM at $506.26. FREE-2H was ahead of the menu
+held in 18 of 34 months; its middle month ended under $500 and its mean rests on three months near $600
+(without the best two, $504.13); the pattern of 100 blind tries did as well with the same trader ($509.08),
+and the truly best pattern, which a better search returns, did not ($499.77). Its mean trade was +0.59%, its
+worst -30.9%; its pick stood at 47% among the day's stocks (50% is the middle). The count's trader never lost
+more than 6.2% on a trade and ended its months at about cash.
+
+**B1, better than the tenth run?** No, by the bar fixed beforehand. The first candidate's mean month-end:
+$510.98 against the tenth run's $511.61. Ahead of its blind draws in 23 of 34 months (p 0.03), which would
+pass alone and is one of twelve candidates looked at. And the patterns themselves carried less from the past
+to the next month than the chart patterns had (Q4).
+
+**The choice** by the declared order: **FREE-2H** (eleven of the twelve passed both bars).
+
+### The November run (2026-11-02 to 11-30, 20 sessions; run once, 54404fb)
+
+The pattern the routine had read before November (seed 0; fixed in the study file): a stock that did not fall
+a usual three-session move, is not higher than six months ago, is above the average price paid for it over 250
+sessions, has more book value for its price than the middle stock, is in an industry that beat the market over
+five sessions, and is sold short more than the middle stock. Three of its six answers go against the
+literature. It stood at 0.05% among all patterns, and its past profit was -0.10% a trade over 1,136 closes: the
+best of the routine's 100 readings had lost money after costs. (The truly best pattern had made +0.08%.)
+
+| bought | stock | of how many that fit | sold | result |
+|---|---|---|---|---|
+| Nov 2 | RF | 23 | Nov 4 | +2.3% |
+| Nov 3 | EVRG | 24 | Nov 4 (stop) | -2.5% |
+| Nov 9 | RF | 25 | Nov 11 | -0.2% |
+| Nov 10 | CAG | 14 | Nov 12 | -2.3% |
+| Nov 16 | PTEN | 4 | Nov 17 (stop) | -7.1% |
+| Nov 17 | CPB | 10 | Nov 19 | +2.4% |
+| Nov 23 | PVH | 10 | Nov 25 | +2.2% |
+| Nov 24 | EPR | 8 | Nov 27 | +1.1% |
+
+Eight trades spread through the month, four made money, two stopped. **End: $489.15 from $500** (costs $2.68;
+lowest close $478.04, on November 16). The one large loss, Patterson-UTI, was checked against a second source,
+which agrees on the open of November 16 ($10.77) and the fall that followed.
+
+Beside it, the same sessions: cash $500.00; SPY held $482.05; IWM held $485.24; the menu held $487.67; the
+tenth run's own November $546.42; the free arm's truly best pattern with the same trader $559.55; the best of 100 blind tries'
+pattern $478.08; a blind draw from the menu on the same days $469.39 to $560.83 (the middle one $497.33; 14 of
+the twenty above the run); any fitting stock in place of the most traded $474.82 to $555.75 (the middle one
+$505.27; 15 of twenty above the run).
+
+After the fact (hindsight, `challenge11 after`): the twelve candidates ended between $473.37 and $520.27, five
+above $500, the middle one at $491.83. The guided arm held three sessions was first (LIT-3H $520.27), the same
+arm held two sessions last (LIT-2H $473.37); the count ended at $507.28 (two sessions) and $483.28 (three). The routine read with twenty other seeds, FREE-2H: $419.46 to $549.48, the middle one $495.02. The
+declared pattern, over all its fitting stocks, made -0.15% a trade in November. The truly best pattern, which
+lost to cash in the study, made +0.49% a trade and $559.55 this month: one month, the other way round.
+
+### A real machine
+
+Nothing changes from the tenth run for the free arm: 26 qubits, and a scoring step with no short circuit (a
+pattern's score is a backtest). The guided arm needs 13 qubits and has 8,192 patterns, which an ordinary
+computer lists in well under a second; a quantum search has nothing to save there.
+
+**What this shows.** Handing the search the literature's facts and its signs did not make it trade better. At
+two or three sessions, after costs, on these 940 stocks in 2024-2026, most of the famous effects pointed
+nowhere or the wrong way; the three that pointed the literature's way (a fall, heavy volume, a price above
+what holders paid) are small, and two of them are the tenth run's bounce again. A search kept to the
+literature's side found nothing a scrambled history would not also give. A search left free preferred to bet
+against the literature, and what it found lasted less than the plain chart patterns had. Adding the facts up
+with their textbook signs, with no search at all, gave a trader that ended a month at cash.
+
+**What it does not show.** That the literature is wrong. Those effects were measured over months, not two or
+three sessions; on every listed stock, not on 940 survivors; in portfolios that buy one side and sell the
+other, before costs; and many have faded since they were published (McLean and Pontiff 2016). The 34 months
+were a time when heavily shorted and unprofitable stocks ran, which turns several signs round by itself. This
+is the second run on the same months (20 candidates in the two), the facts were written by an agent that had
+seen the tenth run, and FREE-2H's p of 0.03 is the best of twelve. November's $489.15 is one draw, as the
+tenth run's $546.42 was. Paper only: nothing here places an order.
