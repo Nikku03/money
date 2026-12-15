@@ -604,8 +604,26 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T0426Z.json`, Monday after the close)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T1332Z.json`, Tuesday before the open)
 
+- Tue 2026-12-15, before the open (watch read 13:32Z against the Dec 14 scan): a bounce, flagged market-wide.
+  SPY +0.9%, QQQ +1.2%, IWM +0.4% at the watch; after the 13:30Z producer-price report (final demand -0.1% in
+  November, +5.7% over twelve months; goods -1.4%, services +0.5%; without food, energy and trade +0.4%) they
+  read +0.6%, +0.7%, 0.0%. Monday's close put the S&P 500 under 7,000, 10.7% below its October record: a
+  correction again (reported). 3 outside 9-in-10 (ABSI -33.3%, KMTS -17.0%, ESOA -11.6%), 5 outside 2-in-3,
+  all on their own news. Three themes, no calls. (1) **AI money, the morning after**: ORCL +6.3%, NET +6.6%;
+  the builders +1.6% to +2.1% (about twice the index, their usual share), NVDA +0.3% on an agency report that
+  it paused shipments of China-allowed chips; reported: Oracle resold the cluster Microsoft gave up at a 12%
+  premium within 6.5 hours (one cluster), Nscale discussed equity from Google tied to its chips and a credit
+  guarantee from Nvidia (talks). Oracle would need +17.6% to regain its $116.00 share sale. (2) **Monday's
+  fallers are not bouncing** (inferred): DFH +0.3%, CIX +1.1%, most others untraded; last night's +5% prints
+  did not hold; the price report trimmed the bounce (the long-bond fund -0.3%). (3) **Three drug readouts**:
+  Kodiak +10.9% (late-stage trial met its endpoints at both doses, reported), Relay +11.4% (response rate 75%,
+  FDA agreed the accelerated path, its 8-K), Absci -33.3% after first rising by half (its 8-K: one dose of
+  three at 26 weeks, still blinded, full data Q2 2027): the market paid for complete evidence (my inference;
+  the same shape as SELLAS on Monday). Last night's evening prints were stray or faded (CF -1.0%, GPC +0.1%,
+  WTBA +0.2%). Bitcoin reads -0.1% since the close: last night's -5.9% either reversed or was the watch's
+  older-bar flaw (not settled). Headline only: Bausch reaffirmed its $7.00 proposal for Vanda (13:00Z).
 - Mon 2026-12-14, after the close (scan of Dec 14: 2,449 stocks, 88 left out; watch read 04:26Z Dec 15):
   a broad fall. S&P 500 -1.15%, Dow -1.01% (reported); the middle scanned stock -0.98%, 69% fell; after one
   session 91 (3.7%) outside Friday's 2-in-3 range and 9 (0.4%) outside its 9-in-10 (JOUT -17.4%, BALY -16.8%,

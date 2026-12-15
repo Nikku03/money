@@ -1,0 +1,825 @@
+{
+ "check": "2026-12-15T1332Z",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-15T13:34:32Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 47,
+ "focus": [
+  {
+   "t": "ABSI",
+   "company": "Absci Corp",
+   "move": -0.33268482490272366,
+   "z": -6.053071899025939,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7133393477634172,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-15T12:03Z",
+    "3 stories name it",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.458446835738558,
+   "bars": 15,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-15T12:03:08Z",
+     "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+     "key": [
+      "ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL).",
+      "If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive.",
+      "Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+      "Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m.",
+      "A webcast of the conference call can be accessed at investors.absci.com.",
+      "Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy."
+     ],
+     "text": "EX-99.1 2 exhibit991-26x12x15pr.htm EX-99.1 Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregate interim data ABS-201 has the potential to be the first regenerative mechanism for pattern hair loss Conference call and webcast scheduled for 8:00 a.m. ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL). Key interim data from the ongoing trial, which remains blinded at the participant-level, are summarized below: Interim Proof-of-Concept Data \u2022The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm\u00b2 in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm\u00b2 in total hair count (THC) at 26 weeks. \u2022The higher dose cohorts (600mg and 1200mg) also demonstrated a trend for increasing TAHC and THC at earlier time points consistent with the mechanism of action. \u2022These data support a regenerative, biphasic effect of ABS-201 on all key hair growth parameters. Safety, Pharmacokinetics (PK), and Immunogenicity \u2022Blinded, aggregate interim data suggest study drug was well-tolerated and exhibited a favorable safety and tolerability profile. \u2022No treatment-related serious adverse events were reported. \u2022The majority of the reported adverse events in the SAD and MAD cohorts were graded as mild. \u2022PK data continue to support an estimated half-life for ABS-201 of at least 65 days, consistent with the potential for dosing two or three times for a course of treatment. \u2022No apparent impact of anti-drug antibodies (ADAs) on PK was observed based on the interim data. Additional data for these parameters from all dose cohorts will be shared on a live conference call today beginning at 8:00 a.m. Eastern Time. Exhibit 99.1 \u201cThis interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive. The totality of these data support the potential for a new, regenerative therapy for pattern hair loss and build on prior preclinical studies demonstrating the effects of ABS-201 on hair follicle stem and progenitor cells in human scalp tissue. To me, these findings suggest that prolactin receptor inhibition may not only increase non-vellus hair growth but also have the potential to reverse follicular miniaturization and reactivate dormant hair follicles. This is particularly exciting given the significant unmet need for more effective treatment options for pattern hair loss.\u201d \u2014 Dr. Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027. Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m. Eastern Time / 5:00 a.m. Pacific Time. A webcast of the conference call can be accessed at investors.absci.com. The webcast will be archived and available for replay for at least 90 days after the event. About Pattern Hair Loss (PHL) Male-pattern and female-pattern hair loss affects approximately 80 million Americans. The condition causes crown balding and receding hairlines in men, and progressive hair thinning in women. Current FDA-approved treatments show limited efficacy, require daily administration, and carry notable side effects, leaving patients with limited therapeutic options. Despite dissatisfaction with standard of care, there has been little innovation in PHL treatment options over the past three decades. About ABS-201 ABS-201 is a novel therapeutic antibody AI-designed to inhibit prolactin receptor signaling. In preclinical studies, ABS-201 has shown the ability to regenerate and protect hair follicle stem cells and to upregulate key hair growth factors in human scalp biopsies. Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy. The safety and efficacy of ABS-201 is currently being evaluated in the ongoing Phase 1/2a HEADLINE clinical trial. About the HEADLINE Trial The HEADLINE trial (NCT07317544) is a Phase 1/2a, randomized, double-blind, placebo-controlled, first-in-human clinical trial evaluating the safety, tolerability, and preliminary proof-of-concept of an investigational treatment in participants with or without pattern hair loss. In the single ascending dose (SAD) phase of the trial, participants received IV doses of 150 mg, 450 mg, 900 mg, or 1800 mg of ABS-201 or placebo. The multiple-ascending dose (MAD) phase is evaluating doses of 300 mg, 600 mg, and 1200 mg SC (subcutaneous), or matching placebo. The primary endpoints are safety and tolerability. Secondary endpoints include pharmacokinetics, pharmacodynamics, immunogenicity, target area hair count (TAHC), total hair count (THC) which includes non-vellus as well as thin(vellus+new) hairs, target area hair width (TAHW), target area da"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/absci-shares-whipsaw-hair-loss-123823789.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T12:38:23Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "ABS-201 is an investigational antibody designed to block the prolactin receptor (PRLR).",
+      "Absci believes the approach could offer a regenerative treatment for pattern hair loss by stimulating hair follicle stem and progenitor cells, potentially reversing follicle miniaturization and reactivating dormant follicles.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Absci expects to report full 26-week proof-of-concept data in the second quarter of 2027."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,106.50 +52.25 +0.74% Dow Futures 49,191.00 +235.00 +0.48% Nasdaq Futures 26,530.25 +269.50 +1.03% Russell 2000 Futures 2,658.50 +15.50 +0.59% 10-Yr Bond 4.8590 0.0000 0.00% VIX 23.33 -1.28 -5.20% Gold 3,729.30 +39.70 +1.08% Bitcoin USD 45,622.40 -1,235.37 -2.64% Crude Oil Jan 27 76.96 -0.56 -0.72% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Absci shares whipsaw after hair-loss trial results, reversing 50% rally Louis Juricic Tue, December 15, 2026 at 4:38 AM PST 2 min read ABSI -37.65% Investing.com -- Absci (NASDAQ: ABSI) shares plunged around 40% on Tuesday, giving up an earlier rally of roughly the same magnitude after the biotechnology company reported positive interim clinical trial results for its experimental hair-loss treatment, ABS-201. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The sharp reversal came despite encouraging headline results from the Phase 1/2a HEADLINE trial, which showed a placebo-adjusted increase of 30.6 non-vellus hairs per square centimeter and 52.3 total hairs per square centimeter after 26 weeks in the lowest-dose cohort of 300 mg. ABS-201 is an investigational antibody designed to block the prolactin receptor (PRLR). Absci believes the approach could offer a regenerative treatment for pattern hair loss by stimulating hair follicle stem and progenitor cells, potentially reversing follicle miniaturization and reactivating dormant follicles. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The company also reported encouraging preliminary safety findings. No treatment-related serious adverse events were reported, while the majority of adverse events in the single- and multiple-ascending-dose cohorts were classified as mild. The drug's estimated half-life of at least 65 days could also allow for just two or three doses over a treatment course. However, the interim findings come with important limitations. The trial remains blinded at the participant level, meaning investors have not yet seen the complete treatment-versus-placebo breakdown. The company also has not provided the full efficacy picture across all three tested dose levels of 300 mg, 600 mg and 1,200 mg. Absci expects to report full 26-week proof-of-concept data in the second quarter of 2027. The dramatic intraday reversal highlights the volatility surrounding early-stage biotechnology companies, where promising clinical headlines can generate substantial initial enthusiasm but leave investors looking for more comprehensive evidence before assigning lasting value to a potential treatment. Original Article Absci shares whipsaw after hair-loss trial results, reversing 50% rally Goldman starts California Resources at Buy, downgrades Ovintiv TSX futures edge up as gold firms ahead of U.S. producer price gauge Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/absci-announces-positive-interim-proof-120000186.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T12:00:00Z",
+     "key": [
+      "Eastern Time. \"This interim look exceeded our expectations.",
+      "If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\" \u2013 Ransi Somaratne MD, Absci's Chief Medical Officer, Head of R&D. \"The interim HEADLINE trial data are impressive."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 58m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 58m S&P Futures 7,106.50 +52.25 +0.74% Dow Futures 49,192.00 +236.00 +0.48% Nasdaq Futures 26,532.25 +271.50 +1.03% Russell 2000 Futures 2,658.50 +15.50 +0.59% 10-Yr Bond 4.8590 0.0000 0.00% VIX 23.33 -1.28 -5.20% Gold 3,729.20 +39.60 +1.07% Bitcoin USD 45,622.40 -1,235.37 -2.64% Crude Oil Jan 27 76.96 -0.56 -0.72% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss Absci Corporation Tue, December 15, 2026 at 4:00 AM PST 8 min read ABSI -2.37% Absci Corporation +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregate interim data ABS-201 has the potential to be the first regenerative mechanism for pattern hair loss Conference call and webcast scheduled for 8:00 a.m. ET today VANCOUVER, Wash. and NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL). Key interim data from the ongoing trial, which remains blinded at the participant-level, are summarized below: Interim Proof-of-Concept Data The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm\u00b2 in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm\u00b2 in total hair count (THC) at 26 weeks. The higher dose cohorts (600mg and 1200mg) also demonstrated a trend for increasing TAHC and THC at earlier time points consistent with the mechanism of action. These data support a regenerative, biphasic effect of ABS-201 on all key hair growth parameters. Safety, Pharmacokinetics (PK), and Immunogenicity Blinded, aggregate interim data suggest study drug was well-tolerated and exhibited a favorable safety and tolerability profile. No treatment-related serious adverse events were reported. The majority of the reported adverse events in the SAD and MAD cohorts were graded as mild. PK data continue to support an estimated half-life for ABS-201 of at least 65 days, consistent with the potential for dosing two or three times for a course of treatment. No apparent impact of anti-drug antibodies (ADAs) on PK was observed based on the interim data. Additional data for these parameters from all dose cohorts will be shared on a live conference call today beginning at 8:00 a.m. Eastern Time. \"This interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\" \u2013 Ransi Somaratne MD, Absci's Chief Medical Officer, Head of R&D. \"The interim HEADLINE trial data are impressive. The totality of these data support the potential for a new, regenerative therapy for pattern hair loss and build on prior preclinical studies demonstrating the effects of ABS-201 on hair follicle stem and progenitor cells in human scalp tissue. To me, these findings suggest that prolactin receptor inhibition may no"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "| **ABSI** | Absci | ABS-101 (IBD), ABS-201 (alopecia) | Ph 1 / 1-2a | $1.6B | **Beta 2.44** \u2014 highest of the group | | HK-listed | Insilico Medicine | Rentosertib (ISM001-055), IPF | **Phase 3** registered Jul 2026 | \u2014 | Positive Ph2a. $293M HK IPO, ~$100M Lilly ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| ticker | company \u00b7 AI approach | next catalyst | timing | what kind of event | |---|---|---|---|---| | **ABSI** | Absci \u00b7 generative-AI antibody design | **ABS-201 interim proof-of-concept** \u2014 the first human test of whether it regrows hair | **2H 2026** (full data early 2027) | **Real efficacy binary.** $9.54, $1.6B cap, beta 2.44, ~$34M/day. Undated \u2014 could lan..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "**Bottom line:** the one AI name with a genuine efficacy binary is **ABSI**, and its date isn't fixed. The best-*structured* opportunity is the early-November earnings cluster, where AI-bio names fall squarely inside the only universe with a measured edge. That's five weeks out \u2014 enough time to rebuild the panel and run the pro..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.053071899025939,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      0.01446
+     ],
+     [
+      "ABCL",
+      0.49,
+      0.00555
+     ],
+     [
+      "RXRX",
+      0.48,
+      0.01787
+     ],
+     [
+      "BEAM",
+      0.48,
+      -0.01553
+     ],
+     [
+      "SANA",
+      0.44,
+      0.02242
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KMTS",
+   "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+   "move": -0.17022023172945722,
+   "z": -4.806722524065711,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6165725046880031,
+   "parts": {
+    "surprise": 0.666,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "cash covers about 1.2 quarters of losses"
+   ],
+   "attention": 0.20468126686815313,
+   "bars": 23,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:05:59Z",
+     "title": "Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
+     "key": [
+      "Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26.",
+      "This compares to prior FY27 revenue guidance of $141 million.",
+      "Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m.",
+      "About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected.",
+      "For more information, visit www.kestramedical.com.",
+      "The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP."
+     ],
+     "text": "EX-99.1 2 ck0001877184-ex99_1.htm EX-99.1 Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 31, 2026. Financial Highlights \u2022 Generated revenue of $33.8 million in Q2 FY27, an increase of 50% compared to the prior year period. \u2022 Expanded gross margin to 58.2% in Q2 FY27 compared to 50.6% in the prior year period. \u2022 Increased FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. \u201cKestra delivered another strong quarter of financial performance, generating revenue growth of 50% while expanding gross margin to over 58%,\u201d said Brian Webster, President and CEO. \u201cWe also continued to execute on several key organizational objectives, including announcing the publication of primary results from our FDA post-approval study in the JCE. As we progress on our journey to category leadership, our team remains focused on growing the wearable defibrillator market and executing on our commitments to prescribers and their patients.\u201d Second Quarter Fiscal 2027 Financial Results \u2022 Total revenue was $33.8 million, an increase of 50% compared to the prior year period. o Revenue growth was driven by several factors, including wearable cardioverter defibrillator (WCD) market expansion, competitive share gains, new sales territories, and higher revenue per fitting. \u2022 Gross profit was $19.7 million compared to $11.4 million in the prior year period. o Gross margin expanded to 58.2% compared to 50.6% in the prior year period, driven by volume leverage, higher revenue per fitting and execution of planned cost improvement programs. \u2022 GAAP operating expenses were $55.7 million compared to $43.2 million in the prior year period. o Excluding non-recurring costs and share-based compensation expense, adjusted operating expenses* were $43.7 million compared to $33.5 million in the prior year period. The increase was primarily attributable to growth in expenses related to the company\u2019s commercial expansion. \u2022 GAAP net loss was $36.0 million compared to GAAP net loss of $32.8 million in the prior year period. o Adjusted EBITDA* loss was $21.0 million compared to an adjusted EBITDA loss of $19.7 million in the prior year period. \u2022 Cash and cash equivalents, and investments totaled $225 million as of October 31, 2026. o Including committed unused availability under the company\u2019s term loan agreement, Kestra has total liquidity of approximately $300 million. *Adjusted operating expenses and adjusted EBITDA are non-GAAP financial measures. See \u201cUse of Non-GAAP Financial Measures\u201d below for additional information. Reconciliations of adjusted operating expenses and adjusted EBITDA to the most directly comparable GAAP measure are included in this press release. Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. This compares to prior FY27 revenue guidance of $141 million. Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m. Eastern Time to discuss financial results. A live and archived webcast of the event will be available in the \u201cEvents\u201d section of the investor relations website. About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected. For more information, visit www.kestramedical.com. Use of Non-GAAP Financial Measures This press release contains certain financial information that is not presented in conformity with U.S. generally accepted accounting principles (\u201cGAAP\u201d), including adjusted operating expense and adjusted EBITDA. The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP. Adjusted operating expense is calculated as operating expenses, as adjusted to exclude share-based compensation expense and non-recurring expenses. Adjusted EBITDA is calculated as net income (loss), as adjusted to exclude other income/expense (including interest), income tax expense (benefit), depreciation and amortization expense, share-based compensation expense, and non-recurring expenses. Both metrics are presented because management believes they will allow investors to view Kestra\u2019s performance in a manner similar to the method used by management to evaluate Kestra\u2019s performance for both strategic and annual operating planning. Management believes that in order to properly understand short-term and long-term financial trends, it is helpful for investors to understand the impact of the items excluded from the calculation of adjusted operating expenses and adjusted EBITDA, in addition to considering Kestra\u2019s GAAP financial measures. The excluded items vary in frequency and/or impact on our results of operations and management believes that the excluded items are not reflective of our ongoing core business operations and financial condition. Excluding such items allows investors and analysts to compare our operating performance to other companies in our industry and to compare our period-over-period results. The non-GAAP financial measures used by Kestra may not be the same or calculated in the same manner as those used and calculated by other companies. Non-GAAP financial measures have limitations as analytical tools and should not be considered in isolation or as a substitute for Kestra\u2019s financial results prepared and reported in accordance with GAAP. We urge investors to review the reconciliation of these non-GAAP financial m"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T00:20:21Z",
+     "key": [
+      "GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -17.86% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx.",
+      "Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago.",
+      "Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending.",
+      "Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,108.00 +53.75 +0.76% Dow Futures 49,194.00 +238.00 +0.49% Nasdaq Futures 26,539.25 +278.50 +1.06% Russell 2000 Futures 2,659.00 +16.00 +0.61% 10-Yr Bond 4.8590 0.0000 0.00% VIX 23.30 -1.31 -5.32% Gold 3,729.20 +39.60 +1.07% Bitcoin USD 45,667.83 -1,189.94 -2.54% Crude Oil Jan 27 76.95 -0.57 -0.74% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... GuruFocus News Mon, December 14, 2026 at 4:20 PM PST 8 min read KMTS -17.86% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 14, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported strong Q2 fiscal 2027 revenue of $33.8 million, representing 20% year-over-year growth driven by market expansion, competitive share gains, and higher revenue per visit. Gross margin expanded to 58.2%, up over seven points year-over-year and 170 basis points sequentially, marking the 12th consecutive quarter of sequential gross margin expansion. Kestra Medical Technologies Ltd (NASDAQ:KMTS) announced development of a temporary external pacing capability for the ASSURE WCD, positioning it to become the first wearable defibrillator offering both defibrillation and temporary pacing in one device. The BASES study, published in the Journal of Cardiovascular Electrophysiology with over 21,000 patients, demonstrated that the ASSURE WCD successfully converted all 303 analyzable VT/VF shock events with one or more shocks. Kestra Medical Technologies Ltd (NASDAQ:KMTS) raised fiscal 2027 revenue guidance to $143 million (50% growth) and expects operating expenses to grow at only 25%, implying significant operating leverage with revenue growing twice as fast as OpEx. The WCD market grew approximately 14% on a dollar basis in the 12 months ending October 2026, nearly double the growth rate at the time of Kestra Medical Technologies Ltd (NASDAQ:KMTS)'s IPO, with market penetration still only in the mid-teens. Kestra Medical Technologies Ltd (NASDAQ:KMTS) maintains strong liquidity of approximately $300 million, providing sufficient cash runway to reach profitability in the second half of fiscal 2029. Negative Points Kestra Medical Technologies Ltd (NASDAQ:KMTS) reported a GAAP net loss of $36 million in Q2 fiscal 2027, wider than the $32.8 million loss in the prior year period, and adjusted EBITDA loss of $21 million versus $19.7 million a year ago. Operating expenses increased significantly to $55.7 million GAAP (up from $43.2 million), with non-GAAP OpEx of $43.7 million versus $33.5 million in the prior year, driven by commercial expansion and accelerated R&D spending. Kestra Medical Technologies Ltd (NASDAQ:KMTS) is increasing fiscal 2027 GAAP operating expense guidance to $230 million (up 25% year-over-year), including an incremental $10 million in the back half of the year for pacing launch preparation and stock-based compensation. The company plans an additional $15 to $20 million in CapEx investment in the back half of fiscal 2027 to accelerate fleet expansion, which will increase near-term cash usage. The temporary external pacing feature requires FDA PMA supplement approval, and premium reimbursement codes cannot be pursued until the product has been on the market for several months with clinical outcome evidence, creating reimbursement uncertainty. Kestra Medical Technologies Ltd (NASDAQ:KMTS) faces competitive risk as the pacing feature's intellectual property protection is difficult to quantify,"
+    },
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-kestra-medical-technologies-q2-earnings-call-highlights-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    }
+   ],
+   "memory": [
+    {
+     "at": "",
+     "kind": "note",
+     "text": "...t), scan score (20 scans judged: mean 63.9% and 89.6%; the week to Dec 14 held 56.5% and 86.9%), watch (04:26Z: 2 outside 9-in-10, 5 outside 2-in-3), case file, attention (top six KMTS, ESOA, DFH, NET, WNEB, CIX), note `research/desk/2026-12-14/2026-12-15T0426Z.json` (three themes, six singles, nine unexplained, no calls). - Read first-hand: Oracle's 8-K and results release, CoreWeave's 8-K and release, Cloudflare's 8-K and release, Kes..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.806722524065711,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BBNX",
+      0.4,
+      -0.08088
+     ],
+     [
+      "LIVN",
+      0.4,
+      5e-05
+     ],
+     [
+      "CBLL",
+      0.39,
+      -0.0
+     ],
+     [
+      "RAPP",
+      0.35,
+      0.0
+     ],
+     [
+      "GMED",
+      0.34,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RLAY",
+   "company": "Relay Therapeutics, Inc.",
+   "move": 0.11440245148110328,
+   "z": 2.7132177505631763,
+   "wave": -0.21605196595191956,
+   "mover": true,
+   "score": 0.41211358385360963,
+   "parts": {
+    "surprise": 0.168,
+    "unexplained": 0.883,
+    "news": 0.5,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-14T21:05Z",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.03724916889888895,
+   "bars": 17,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-14T21:05:23Z",
+     "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+     "key": [
+      "All dose randomization data reported are as of the November 9, 2026 data cut-off date.",
+      "The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date."
+     ],
+     "text": "EX-99.1 2 rlay-ex99_1.htm EX-99.1 Exhibit 99.1 Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting Volumetric response rate (VRR) increased to 75% for the dose randomization group VRR was 61% as of the 12-week scans for the 400mg once-daily dose with initial tolerability data supporting its potential for chronic dosing FDA meeting confirmed eligibility for potential accelerated approval pathway for zovegalisib in a pooled patient population across PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs) Company anticipates topline registrational data by end 2027 Company to host conference call today, Monday, December 14, 2026, at 4:45 p.m. ET Cambridge, Mass. \u2013 December 14, 2026 \u2013 Relay Therapeutics, Inc. (Nasdaq: RLAY), a clinical-stage, small molecule precision medicine company developing potentially life-changing therapies for patients living with cancer and genetic disease, today announced that updated interim clinical data from the ongoing Phase 2 ReInspire trial of zovegalisib in vascular anomalies are being presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition taking place December 12-15, 2026 in New Orleans, LA. The company will host a conference call today at 4:45 pm ET following the ASH presentation. \u201cThe encouraging initial safety and efficacy data for our once-daily dose reinforce our confidence in the potential for zovegalisib to offer a differentiated clinical profile,\u201d said Don Bergstrom, M.D., Ph.D., President of R&D at Relay Therapeutics. \u201cWith our recommended Phase 2 dose selected and a potential accelerated approval pathway identified for PROS and lymphatic malformations, we are focused on advancing ReInspire toward potential topline registrational data by the end of 2027. Building on this progress, we are leveraging our expertise in mutant-selective inhibition to expand our vascular anomalies portfolio and address additional genetically defined patient populations.\u201d ReInspire \u2013 Zovegalisib Study in PIK3CA-Driven Vascular Anomalies Zovegalisib is currently being evaluated in an ongoing Phase 2 study designed to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, and efficacy of zovegalisib in adults and children with vascular anomalies driven by PIK3CA mutations. The study consists of three age groups: adults and adolescents 12 years or older, pediatric patients 6-11 years old, and pediatric patients 2-5 years old. For each age group, there is a dose finding portion followed by a dose expansion portion. The data reported today are from the adults and adolescents cohort (patients 12 years or older) and include patients from the dose randomization group and the dose expansion group. The dose randomization group includes data from the same 32 patients for whom data were previously reported: N=11 at 100mg twice daily (BID), N=11 at 300mg BID, and N=10 at 400mg BID, with median follow-up of 44 weeks (10.1 months). Of the 32 patients enrolled in the dose randomization group, 22 had PIK3CA-related overgrowth spectrum (PROS), 8 had a lymphatic malformation (LM), and 2 had a venous malformation (VeM). All dose randomization data reported are as of the November 9, 2026 data cut-off date. The dose expansion group includes 38 patients at 400mg once daily (QD) with a median follow-up of 8 weeks. The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date. Dose Randomization Efficacy and Symptoms Data Improve from ISSVA with Consistent Safety and Tolerability Data All 32 patients enrolled into the dose randomization group have been evaluated for efficacy per volumetric response assessment by blinded independent central review (BICR), which is assessed by MRI every 12 weeks. A response is defined by a 20% or greater reduction in target lesion(s) volume from baseline. \u2022 Volumetric response rate (VRR) was 75% (24/32) as of the data cut-off date and for all doses evaluated, showed improvement over time, with durable lesion reductions and clinical benefit o VRR was 56% (18/32) as of the 12-week scans and 69% (22/32) as of the 24-week scans o Lesion reductions were durable, with median duration of response not yet reached after 10.1 months median follow-up (range: 4 to 16 months) o At the time of data cut-off, 20 of 24 volumetric responses had been confirmed \u2022 Response rate was consistent across different sub-groups as of the data cut-off date: o Of the 72% (23/32) patients previously treated with alpelisib and/or sirolimus, 74% (17/23) had a volumetric response o VRR was 73% (16/22) for PIK3CA-related overgrowth spectrum (PROS) and 75% (6/8) for lymphatic malformations (LMs) o Responses were observed across a spectrum of PIK3CA mutations \u2022 Symptomatic benefit deepened over time, with improvement seen across the following measures: o Investigator-Global Impression of Change (IGIC): 78% at week 12 and 90% at week 24 o Patient-Global Impression of Change (PGIC): 73% at week 12 and 87% at week 24 o Pain as measured by investigator assessment of disease-related signs and symptoms (IADRSS): 73% at week 12 and 94% at week 24 The overall interim safety and tolerability data continued to be consistent with mutant-selective inhibition: \u2022 Vast majority of adverse events were low grade, manageable, and reversible \u2022 Importantly, with greater follow-up, minimal accumulation of toxicities was observed Dose Expansion \u2013 400mg QD Has Been Selected as the Recommended Phase 2 Dose, with Initial Safety and Efficacy Data Supporting Potential for Chronic Dosing Enrollment into 400mg QD was prioritized, and as of the November 9, 2026 data cut-off date, 38 patients were enrolled and were safety-evaluable, with median follow-up of 8 weeks. Of these 38 safety-evaluable patients, 23 patients were VRR-evaluable as of the Dece"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...ing. --- ## AI companies in medicine with clinical-stage trials **Publicly traded:** | ticker | company | lead clinical asset | phase | cap | notes | |---|---|---|---|---|---| | **RLAY** | Relay Therapeutics | RLY-2608 (zovegalisib), PI3K\u03b1-mutant breast cancer | **Phase 3 / pivotal**, Breakthrough Therapy | $3.9B | 11.0-mo median PFS. Furthest along. $17.69 \u2192 target $27.08 | | **RXRX** | Recursion | REC-4881 (FAP), REC-617, REC-1245, RE..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...ecursion \u00b7 phenomics platform | REC-4881 (FAP): FDA update on the registrational path | 2H 2026 | Regulatory clarity, not efficacy. REC-617 and REC-3565 data are **1H 2027** | | **RLAY** | Relay \u00b7 protein-dynamics modelling | zovegalisib Phase 3 vs capivasertib (Breakthrough Therapy) | No dated readout \u2014 December's San Antonio breast-cancer meeting is the usual venue | Updates, not topline |..."
+    },
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...eaths. **No AI-discovered drug has been approved yet** \u2014 consensus puts the first at roughly 60% likely in 2027\u201328. Worth being blunt: \"AI-discovered\" is partly a marketing label. RLAY and Insilico have genuine physics/generative-model provenance on their lead assets; several others use AI at the margin of otherwise conventional programs. That distinction doesn't change the binary payoff, but it should change how much weight you put on ..."
+    }
+   ],
+   "pond": {
+    "wave": -0.21605196595191956,
+    "own": 2.7132177505631763,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "ABSI",
+      -0.15
+     ],
+     [
+      "KMTS",
+      -0.04
+     ],
+     [
+      "ESOA",
+      -0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "TRVI",
+      0.46,
+      0.0
+     ],
+     [
+      "RCUS",
+      0.45,
+      0.02005
+     ],
+     [
+      "DFTX",
+      0.44,
+      0.0
+     ],
+     [
+      "KURA",
+      0.43,
+      0.01425
+     ],
+     [
+      "IMVT",
+      0.41,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ESOA",
+   "company": "Energy Services of America CORP",
+   "move": -0.11648079306071879,
+   "z": -3.3789510647310474,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3912202838621575,
+   "parts": {
+    "surprise": 0.345,
+    "unexplained": 1.0,
+    "news": 0.7,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results"
+   ],
+   "attention": 0.03129689213720933,
+   "bars": 5,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:30:28Z",
+     "title": "Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+     "key": [
+      "Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%.",
+      "Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter.",
+      "Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025.",
+      "Net income was $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share, in the fourth quarter of fiscal 2025.",
+      "Net income was $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share, in fiscal 2025.",
+      "Backlog as of September 30, 2026 was $286.9 million, compared to $286.6 million as of June 30, 2026 and $259.7 million as of September 30, 2025."
+     ],
+     "text": "EX-99.1 2 tm2631863d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W.Va., December 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended September 30, 2026. Fiscal 2026 Highlights (1) \u00b7 Revenue of $461.4 million, a 12.3% increase \u00b7 Gross profit of $51.2 million compared to $38.8 million \u00b7 Net income of $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share \u00b7 Adjusted EBITDA of $29.2 million compared with $17.2 million \u00b7 Backlog of $286.9 million compared to $259.7 million as of September 30, 2025 \u00b7 Increased quarterly dividend rate by 33% to $0.04 per share \u00b7 Acquired FAMCO, Inc. on October 23, 2026, subsequent to fiscal year-end Fourth Quarter Summary(1) \u00b7 Revenue of $124.1 million versus $130.1 million \u00b7 Gross profit of $12.6 million versus $16.5 million \u00b7 Net income of $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share \u00b7 Adjusted EBITDA of $7.5 million compared with $11.3 million (1) All comparisons are versus the comparable prior year period, unless otherwise stated. \"Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA,\" said Doug Reynolds, President of Energy Services. \"Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business.\u201d \u201cWe are optimistic about the outlook for the business in Fiscal 2027. Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems and our recent acquisition of FAMCO strengthens our water and sewer infrastructure presence in our core markets. Demand for our Electrical, Mechanical and General business line continues to gain traction through increased construction and service opportunities. Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\u201d Mr. Reynolds concluded. Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%. The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines. Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter. Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025. The decrease in gross margin was primarily attributable to lower profitability on certain projects within the Gas & Petroleum Transmission and Gas & Water Distribution business lines, as well as changes in the overall mix of projects performed during the quarter. Selling and administrative expenses were $8.9 million, compared to $9.0 million in the prior-year quarter. Net income was $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share, in the fourth quarter of fiscal 2025. Fiscal 2026 Financial Results Total revenue for the year was $461.4 million, compared with $411.0 million in fiscal 2025. Growth was led by increased activity in the Underground Infrastructure and Industrial business lines. Gross profit in fiscal 2026 was $51.2 million, compared to $38.8 million in the prior year. Gross margin was 11.1% of revenues, compared to 9.4% of revenues in fiscal 2025. The increase is related to improved profitability in the Gas & Water Distribution and Electrical, Mechanical, & General business lines. Selling and administrative expenses in fiscal 2026 were $36.9 million, compared to $34.6 million in the prior year. Net income was $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share, in fiscal 2025. Backlog as of September 30, 2026 was $286.9 million, compared to $286.6 million as of June 30, 2026 and $259.7 million as of September 30, 2025. The following table presents the Company's consolidated results of operations for the three and twelve months ended September 30, 2026 and 2025 (unaudited): Three Months Ended Three Months Ended Twelve Months Ended Twelve Months Ended September 30, September 30, September 30, September 30, 2026 2025 2026 2025 Revenue $ 124,096,377 $ 130,074,523 $ 461,387,947 $ 411,001,373 Cost of revenues 111,479,534 113,622,850 410,227,751 372,225,660 Gross profit 12,616,843 16,451,673 51,160,196 38,775,713 Selling and administrative expenses 8,915,752 8,957,987 36,856,009 34,560,240 Income from operations 3,701,091 7,493,686 14,304,187 4,215,473 Other income (expense) Interest income 40,993 - 40,993 - Other nonoperating expense (66,914 ) (117,436 ) (382,182 ) (224,843 ) Interest expense (649,405 ) (1,068,614 ) (2,748,005 ) (3,209,300 ) Gain on sale of equipment 484,096 33,020 577,942 83,552 Total other income (expense) (191,230 ) (1,153,030 ) (2,511,252 ) (3,350,591 ) Income before income taxes 3,509,861 6,340,656 11,792,935 864,882 Income tax expense (benefit) 1,669,038 2,097,892 3,744,424 485,174 Net income $ 1,840,823 $ 4,242,764 $ 8,048,511 $ 379,708 Weighted average shares outstanding-basic 18,625,631 16,612,876 17,869,603 16,643,495 Weighted average shares-diluted 18,658,684 16,649,675 17,907,071 16,686,283 Earnings per share-basic $ 0.10 $ 0.26 $ 0.45 $ 0.02 Earnings per share-diluted $ 0.10 $ 0.25 $ 0.45 $ 0.02 The following table reconciles GAAP net inc"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/energy-services-america-reports-fourth-213000428.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T21:30:00Z",
+     "key": [
+      "Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results PR Newswire Mon, December 14, 2026 at 1:30 PM PST 8 min read ESOA 0.00% Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W.",
+      "Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\" Mr.",
+      "Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%.",
+      "The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines.",
+      "Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter.",
+      "Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,106.25 +52.00 +0.74% Dow Futures 49,189.00 +233.00 +0.48% Nasdaq Futures 26,527.75 +267.00 +1.02% Russell 2000 Futures 2,658.50 +15.50 +0.59% 10-Yr Bond 4.8590 0.0000 0.00% VIX 23.32 -1.29 -5.25% Gold 3,729.00 +39.40 +1.07% Bitcoin USD 45,733.97 -1,123.80 -2.40% Crude Oil Jan 27 76.98 -0.54 -0.70% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results PR Newswire Mon, December 14, 2026 at 1:30 PM PST 8 min read ESOA 0.00% Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W. Va., Dec. 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended September 30, 2026. (PRNewsfoto/Energy Services of America Corporation) Fiscal 2026 Highlights (1) Revenue of $461.4 million, a 12.3% increase Gross profit of $51.2 million compared to $38.8 million Net income of $8.0 million, or $0.45 per diluted share, compared with $0.4 million, or $0.02 per diluted share Adjusted EBITDA of $29.2 million compared with $17.2 million Backlog of $286.9 million compared to $259.7 million as of September 30, 2025 Increased quarterly dividend rate by 33% to $0.04 per share Acquired FAMCO, Inc. on October 23, 2026, subsequent to fiscal year-end Fourth Quarter Summary(1) Revenue of $124.1 million versus $130.1 million Gross profit of $12.6 million versus $16.5 million Net income of $1.8 million, or $0.10 per diluted share, compared with $4.2 million, or $0.25 per diluted share Adjusted EBITDA of $7.5 million compared with $11.3 million (1) All comparisons are versus the comparable prior year period, unless otherwise stated. \"Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA,\" said Doug Reynolds, President of Energy Services. \"Our year-end backlog increased 10% compared to the end of fiscal 2025, reflecting the continued demand across our business.\" \"We are optimistic about the outlook for the business in Fiscal 2027. Strong demand within the water and wastewater business line should continue as municipalities and private utility companies replace and upgrade their pipe systems and our recent acquisition of FAMCO strengthens our water and sewer infrastructure presence in our core markets. Demand for our Electrical, Mechanical and General business line continues to gain traction through increased construction and service opportunities. Further, we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions, all with the purpose of delivering long-term value to our shareholders,\" Mr. Reynolds concluded. Fourth Quarter Fiscal 2026 Financial Results Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%. The decrease was primarily attributable to lower activity in the Gas & Petroleum Transmission business line, partially offset by increased activity in the Gas & Water Distribution and Electrical, Mechanical and General business lines. Gross profit was $12.6 million, compared with $16.5 million in the prior-year quarter. Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025. The decrease in gross margin was primarily attributable to lower profitability on certain projects within the Gas & Petroleum Transmission and Gas & Water Distribution business lin"
+    }
+   ],
+   "memory": [
+    {
+     "at": "",
+     "kind": "note",
+     "text": "...an score (20 scans judged: mean 63.9% and 89.6%; the week to Dec 14 held 56.5% and 86.9%), watch (04:26Z: 2 outside 9-in-10, 5 outside 2-in-3), case file, attention (top six KMTS, ESOA, DFH, NET, WNEB, CIX), note `research/desk/2026-12-14/2026-12-15T0426Z.json` (three themes, six singles, nine unexplained, no calls). - Read first-hand: Oracle's 8-K and results release, CoreWeave's 8-K and release, Cloudflare's 8-K and release, Kestra's ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.3789510647310474,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "NGS",
+      0.42,
+      0.0
+     ],
+     [
+      "AROC",
+      0.42,
+      0.0
+     ],
+     [
+      "MTRX",
+      0.38,
+      0.0
+     ],
+     [
+      "KGS",
+      0.35,
+      0.0089
+     ],
+     [
+      "NPKI",
+      0.35,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KOD",
+   "company": "Kodiak Sciences Inc.",
+   "move": 0.10887095842682326,
+   "z": 0.815408024962251,
+   "wave": -0.22097887098789215,
+   "mover": true,
+   "score": 0.35897669872197024,
+   "parts": {
+    "surprise": 0.12,
+    "unexplained": 0.92,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of a sale of new shares 4.0% against 0.9% usually",
+    "cash covers about 1.4 quarters of losses"
+   ],
+   "attention": 0.02392256742253139,
+   "bars": 19,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T12:46:29Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb Kodiak said the treatment demonstrated a rapid effect on retinal fluid, with drying levels achieved by Week 4 and further improvements through Week 24.",
+      "Kodiak is developing the drug as a potential treatment for a broad group of inflammatory eye conditions for which it says no approved intravitreal biologic currently addresses the full spectrum of disease.",
+      "The results add another positive Phase 3 milestone for Kodiak as it advances the PEAK and PINNACLE clinical programs."
+     ],
+     "text": "Skip to navigation Skip to main content Skip to right column Home News Finance Sports Mail Featured My PortfolioMarketsCalendarsResearch & ToolsPersonal FinanceThe Daily AlphaFinance PlusStock PicksAlphaSpace News LatestOriginalsStock MarketsHousingMagnificent 7Private MarketsPremium NewsNewslettersEconomy & PolicyEarningsOil & GasStrait of HormuzTariffsTechAerospace & DefenseEnterprise CloudWatch Yahoo Finance Network CryptoAIThe Daily AlphaReal Estate & HousingBuildersFood & DrinkAutos & EVsSports Business AlphaSpaceGet Finance Plus U.S. markets open in 56m S&P Futures 7,107.257,107.25 +53.00+53.00 +0.75%+0.75% Dow Futures 49,195.0049,195.00 +239.00+239.00 +0.49%+0.49% Nasdaq Futures 26,530.7526,530.75 +270.00+270.00 +1.03%+1.03% Russell 2000 Futures 2,659.002,659.00 +16.00+16.00 +0.61%+0.61% 10-Yr Bond 4.85904.8590 0.00000.0000 0.00%0.00% VIX 23.3023.30 -1.31-1.31 -5.32%-5.32% Gold 3,728.903,728.90 +39.30+39.30 +1.07%+1.07% Bitcoin USD 45,769.7845,769.78 -1,087.99-1,087.99 -2.32%-2.32% Crude Oil Jan 27 76.9776.97 -0.55-0.55 -0.71%-0.71% US Private Equity 10,569.4010,569.40 -3.26-3.26 -0.03%-0.03% ADVERTISEMENT Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals Louis JuricicTue, December 15, 2026 at 7:46 AM EST\u20222 min read KOD Investing.com -- Kodiak Sciences (NASDAQ: KOD) shares rose 14% on Tuesday morning after the biotechnology company announced positive Phase 3 results for its experimental eye treatment Keyzelody, with both tested doses meeting the study's primary and key secondary endpoints. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The results came from the first pivotal cohort of the PEAK study, which evaluated Keyzelody (KSI-101) in patients with macular edema secondary to inflammation, a condition that can cause retinal swelling and impaired vision. The 5 mg dose produced a 57.1% rate of patients achieving an improvement of at least 15 letters on a standardized eye chart by Week 24. The treatment also met the primary endpoint measuring changes in best-corrected visual acuity, as well as a secondary endpoint assessing reductions in retinal thickness. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Kodiak said the treatment demonstrated a rapid effect on retinal fluid, with drying levels achieved by Week 4 and further improvements through Week 24. The company also reported an encouraging safety profile, comparable to sham treatment, with no cases of intraocular inflammation reported in any treatment group. Keyzelody is designed to simultaneously target VEGF-driven vascular permeability and IL-6-mediated inflammation. Kodiak is developing the drug as a potential treatment for a broad group of inflammatory eye conditions for which it says no approved intravitreal biologic currently addresses the full spectrum of disease. The results add another positive Phase 3 milestone for Kodiak as it advances the PEAK and PINNACLE clinical programs. The company plans to discuss the detailed PEAK findings during a webcast on Tuesday. Original Article Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals Wall St futures rise after Oracle cloud sales surge Bernstein upgrades 3 food stocks, cuts McCormick as sector splits Terms and Privacy Policy Privacy Dashboard ADVERTISEMENT Recommended stories ADVERTISEMENT Trending tickers ORCLOracle Corporation 104.75+6.12 (+6.21%) BTC-USDBitcoin USD 45,769.78-1,087.99 (-2.32%) CMGChipotle Mexican Grill, Inc. 38.28+0.59 (+1.56%) EWYiShares MSCI South Korea ETF 120.03-13.47 (-10.09%) NETCloudflare, Inc. 332.95+21.49 (+6.90%) More news Ad Terms\u00b7Feedback Terms and Privac"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-present-topline-results-211000435.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-14T21:10:00Z",
+     "key": [
+      "The webcast can be accessed at PEAK Topline Results Webcast or from the Events and Presentations page on Kodiak's website at https://ir.kodiak.com/events-and-presentations/events.",
+      "Kodiak Sciences (Nasdaq: KOD) is a precommercial retina-focused biotechnology company committed to researching, developing and commercializing transformative therapeutics.",
+      "Zenkuda and KSI-501 target the $15 billion anti-VEGF market across retinal vascular diseases.",
+      "Kodiak\u00ae, Kodiak Sciences\u00ae, ABC\u00ae, ABC Platform\u2122, Zenkuda\u2122, Keyzelody\u2122, VETi\u2122 and the Kodiak logo are registered trademarks or trademarks of Kodiak Sciences Inc. in various global jurisdictions.",
+      "Actual results may differ materially from those indicated in the forward-looking statements as a result of various important factors which are discussed in the section entitled \"Risk Factors\" in Kodiak's Annual Report on Form 10-K for the year ended December 31, 2025 as well as discussions of potential risks, uncertainties, and other important factors in Kodiak's subsequent filings with the U.S.",
+      "All information in this press release is as of the date presented, and Kodiak undertakes no duty to update such information unless required by law."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,106.25 +52.00 +0.74% Dow Futures 49,189.00 +233.00 +0.48% Nasdaq Futures 26,527.75 +267.00 +1.02% Russell 2000 Futures 2,658.50 +15.50 +0.59% 10-Yr Bond 4.8590 0.0000 0.00% VIX 23.32 -1.29 -5.25% Gold 3,729.00 +39.40 +1.07% Bitcoin USD 45,733.97 -1,123.80 -2.40% Crude Oil Jan 27 76.98 -0.54 -0.70% US Private Equity 10,569.40 -3.26 -0.03% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Kodiak Sciences to Present Topline Results on December 15, 2026 from PEAK Pivotal Phase 3 Study of Keyzelody\u2122 (KSI-101) in Patients with Macular Edema Secondary to Inflammation (MESI) PR Newswire Mon, December 14, 2026 at 1:10 PM PST 2 min read KOD +12.95% Kodiak Sciences to Host Webcast on Tuesday, December 15 at 8:30 AM Eastern Time PALO ALTO, Calif., Dec. 14, 2026 /PRNewswire/ -- Kodiak Sciences Inc. (Nasdaq: KOD), a precommercial retina-focused biotechnology company committed to researching, developing and commercializing transformative therapeutics, today announced that the company will report topline results from PEAK, a Phase 3 study evaluating Keyzelody\u2122 (KSI-101) for the treatment of patients with Macular Edema Secondary to Inflammation (MESI), on Tuesday, December 15, 2026. The webcast can be accessed at PEAK Topline Results Webcast or from the Events and Presentations page on Kodiak's website at https://ir.kodiak.com/events-and-presentations/events. An archived replay of the webcast will be available for a limited time. About Kodiak Sciences Inc. Kodiak Sciences (Nasdaq: KOD) is a precommercial retina-focused biotechnology company committed to researching, developing and commercializing transformative therapeutics. We are focused on bringing new science to the design and manufacture of next-generation retinal medicines to prevent and treat the leading causes of blindness globally. We are developing a portfolio of three late-stage clinical programs. Zenkuda\u2122 (tarcocimab tedromer) has a BLA-ready profile in wet AMD, diabetic retinopathy and retinal vein occlusion. KSI-501 met its primary and key secondary endpoints in the DAYBREAK pivotal Phase 3 study in wet AMD and is being evaluated in the ongoing ALTO pivotal Phase 3 study in diabetic macular edema. Zenkuda and KSI-501 target the $15 billion anti-VEGF market across retinal vascular diseases. Keyzelody\u2122 (KSI-101) is a bispecific protein being explored in two BLA-facing Phase 3 studies, PEAK and PINNACLE, in Macular Edema Secondary to Inflammation (\"MESI\"). Topline results for Pivotal Analysis 1 (PEAK) will be presented on December 15, 2026, and for Pivotal Analysis 2 (PEAK+PINNACLE) are expected in 2Q 2027. Kodiak\u00ae, Kodiak Sciences\u00ae, ABC\u00ae, ABC Platform\u2122, Zenkuda\u2122, Keyzelody\u2122, VETi\u2122 and the Kodiak logo are registered trademarks or trademarks of Kodiak Sciences Inc. in various global jurisdictions. Forward-Looking Statements This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 and other federal securities laws, including statements regarding the timing of topline data readouts from the PEAK and PINNACLE Phase 3 studies. Actual results may differ materially from those indicated in the forward-looking statements as a result of various important factors which are discussed in the section entitled \"Risk Factors\" in Kodiak's Annual Report on Form 10-K for the year ended December 31, 2025 as well as discussions of potential risks, uncertainties, and other important factors in Kodiak's subsequent filings with the U.S. Securities and Exchange Commission. All information in this press release is as of the date presented, and Kodiak undertakes no duty to update such information unless required by law. Cision View origi"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "**Sources:** [KOD +145% Zenkuda](https://www.gurufocus.com/news/9100137/kodiak-sciences-kod-shares-soar-145-on-positive-phase-3-trial-results-for-zenkuda) \u00b7 [KOD +156% DAYBREAK](https://www.gurufocus.com/news/9100249/kodiak-sciences-kod-surges-156-after-positive-phase-3-day..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "**On AI specifically:** none of the AI drug developers has a KOD-shape pivotal readout this quarter. The closest is **ABSI's** hair-regrowth proof-of-concept \u2014 a real efficacy test, but early-stage, and the stock has already run up this year. ## The other side of KOD's shape KOD-size upside comes with QURE-size downside..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "That settles it. Here's the honest answer. ## Two genuine KOD-shape setups this quarter | | **KOD** (before Sept 28) | **RGNX** \u2014 REGENXBIO | **IVA** \u2014 Inventiva | |---|---|---|---| | Market cap | ~$1.7B | **$493M** | **$834M** | | Readout | Phase 3 DAYBREAK | **Two pivotal Phase 3s** \u2014 ATMOSPHERE and ASCENT, 1,200+ ..."
+    }
+   ],
+   "pond": {
+    "wave": -0.22097887098789215,
+    "own": 0.815408024962251,
+    "how": "with the water",
+    "from": [
+     [
+      "ABSI",
+      -0.12
+     ],
+     [
+      "KMTS",
+      -0.09
+     ],
+     [
+      "ESOA",
+      -0.01
+     ]
+    ],
+    "reaches": [
+     [
+      "IMVT",
+      0.37,
+      0.0
+     ],
+     [
+      "ELVN",
+      0.36,
+      0.0
+     ],
+     [
+      "FDMT",
+      0.34,
+      0.01766
+     ],
+     [
+      "DNTH",
+      0.34,
+      0.01374
+     ],
+     [
+      "CLDX",
+      0.34,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NET",
+   "company": "Cloudflare, Inc.",
+   "move": 0.07007,
+   "z": 1.3060567711999749,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2851315437835604,
+   "parts": {
+    "surprise": 0.435,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.763,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ],
+   "attention": 0.012928652416453669,
+   "bars": 31,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01, 8.01",
+     "at": "2026-12-14T21:21:14Z",
+     "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+     "key": [
+      "The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services.",
+      "Cloudflare has specialized in CPU efficiency across its global network since 2010.",
+      "This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks.",
+      "We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world.",
+      "We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries.",
+      "Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027."
+     ],
+     "text": "EX-99.1 2 net8k12142026exhibit991.htm EX-99.1 Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company Cloudflare's track record of delivering global infrastructure at scale and uniquely efficient compute primitives position it to deliver on groundbreaking partnership San Francisco, CA, December 14, 2026 \u2013 Cloudflare, Inc. (NYSE: NET), the leading connectivity cloud company, today announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer's commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1, and as the industry scales to billions of AI agents acting on behalf of humans, there is a massive need for CPUs to power agentic workflows. Cloudflare has specialized in CPU efficiency across its global network since 2010. This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services. \u201cCloudflare has built one of the largest, most sophisticated global networks. We\u2019ve become experts at the operational excellence needed to deploy hardware at scale,\u201d said Matthew Prince, co-founder and CEO of Cloudflare. \u201cOur Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world. We\u2019re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.\u201d Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries. That proven track record with hardware design, security, and networking at global scale, combined with the unique isolate-based architecture of Cloudflare\u2019s Workers developer platform and efficiency across compute primitives from Workers to Durable Objects and Containers, makes the company well-positioned to deliver the most efficient and secure implementation of infrastructure in the industry today. Financial Outlook Today\u2019s agreement equates to more than $1.2 billion in average annual contract value over a seven-year period. Cloudflare expects to deliver the initial capacity of approximately 45% of the total CPU compute infrastructure at the end of the second quarter of fiscal 2027, ramping to full deployment by year-end fiscal 2027. Total incremental capital expenditures are estimated to be approximately $2.3 billion \u2014 with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027. Cloudflare has the flexibility to fully fund these capital expenditures with cash, cash equivalents, and available-for-sale securities on its balance sheet, which totaled $5.1 billion as of the end of the third quarter of fiscal 2026. \u201cAs a management team, we have always operated Cloudflare with a focus on creating significant long-term shareholder value by delivering durable revenue growth while maintaining our commitment to the strong unit economics of our business to drive operating leverage,\u201d said Thomas Seifert, CFO of Cloudflare. \u201cWith our highly-efficient server architecture, our disciplined supply chain execution, and the unmatched deployment velocity and operational excellence of Cloudflare\u2019s world-class infrastructure and engineering teams, we are able to support this customer\u2019s massive scale with best-in-class unit economics and a profitability profile that is significantly accretive to our long-term operating model targets.\u201d The company is updating its revenue and non-GAAP income from operations outlook for the fourth quarter of and the full year fiscal 2026. These updates reflect de minimis incremental benefit from today\u2019s agreement relative to the outlook provided in its press release dated November 5, 2026. For the fourth quarter of fiscal 2026, we expect: \u2022Total revenue of $875.0 to $876.0 million \u2022Non-GAAP income from operations of $186.0 to $187.0 million \u2022Non-GAAP net income per share of $0.49, utilizing weighted average common shares outstanding of approximately 379 million For the full year fiscal 2026, we expect: \u2022Total revenue of $2,993.0 to $2,994.0 million \u2022Non-GAAP income from operations of $492.0 to $493.0 million \u2022Non-GAAP net income per share of $1.41, utilizing weighted average common shares outstanding of approximately 376 million These statements are forward-looking and actual results may differ materially. Refer to the Forward-Looking Statements safe harbor below for information on the factors that could cause our actual results to differ materially from these forward-looking statements. Non-GAAP Financial Information Cloudflare believes that the presentation of non-GAAP financial information provides important supplemental information to management and investors regarding financial and business trends relating to the Company\u2019s financial condition and results of operations. A reconciliation of non-GAAP guidance measures to corresponding GAAP measures is not available on a forward-looking basis without unreasonable effort due to the uncertainty of expenses that may be incurred in the future. For further information regarding why Cloudflare believes that these non-GAAP measures provide useful information to investors, the specific manner in which management uses these measures, and some of the limitations associated with the use of these measures, please refer to the \u201cExplanation of Non-GAAP Financial Measures"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-04",
+     "kind": "summary",
+     "text": "- `3a33a750` encryption warning (parties MSTR, COIN, PANW, NET, CRWD; site anthropic.com): PARTLY VERIFIED, 3 of 5 parts. Record: `https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities` (quotes \"Recently, American SI companies have disclosed discoveries that..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.3060567711999749,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "OKTA",
+      0.64,
+      0.00846
+     ],
+     [
+      "CRWD",
+      0.64,
+      0.02045
+     ],
+     [
+      "ZS",
+      0.59,
+      0.01634
+     ],
+     [
+      "RBRK",
+      0.57,
+      0.02461
+     ],
+     [
+      "DDOG",
+      0.56,
+      0.01257
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "HBAN",
+   "score": 0.23421365586188103,
+   "attention": 0.008458147966866343,
+   "reasons": [
+    "186 stocks moved closely with it over the year",
+    "in the last note's theme \"Security and outages: Principal restores viewing access and rises; Meta's and Microsoft's outages are called technical; the list of incidents keeps growing\""
+   ]
+  },
+  {
+   "t": "EXP",
+   "score": 0.2333926550618414,
+   "attention": 0.008400477587373138,
+   "reasons": [
+    "125 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "MSFT",
+   "score": 0.2229720943510562,
+   "attention": 0.007701772937271399,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.22204752020320473,
+   "attention": 0.007642660452924103,
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ORCL",
+   "score": 0.218927661294754,
+   "attention": 0.007446521012587121,
+   "reasons": [
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "DFH",
+   "score": 0.21794856122428932,
+   "attention": 0.007386010794371643,
+   "reasons": [
+    "85 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "BLDR",
+   "score": 0.21618337813204777,
+   "attention": 0.007278158804789511,
+   "reasons": [
+    "128 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "MLKN",
+   "score": 0.21519062742482598,
+   "attention": 0.007218195538343006,
+   "reasons": [
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.21391304522171853,
+   "attention": 0.007141754524389981,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "APLD",
+   "score": 0.20958242947361577,
+   "attention": 0.0068886147551109585,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "ADNT",
+   "score": 0.20924215563471404,
+   "attention": 0.006869108962081839,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "MOD",
+   "score": 0.207543508466124,
+   "attention": 0.006772558988266498,
+   "reasons": [
+    "18 stocks moved closely with it over the year",
+    "an open desk call"
+   ]
+  },
+  {
+   "t": "UAL",
+   "score": 0.2055305028436648,
+   "attention": 0.006659896594327888,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.2051255165010225,
+   "attention": 0.006637458086296652,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.2038076311228531,
+   "attention": 0.006564961830936462,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "CF",
+   "score": 0.20353268732873334,
+   "attention": 0.00654993742017746,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "RH",
+   "score": 0.20277154979881828,
+   "attention": 0.006508523871636756,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "SNOW",
+   "score": 0.20230937590729067,
+   "attention": 0.006483504833956652,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  },
+  {
+   "t": "DAL",
+   "score": 0.19534766438445647,
+   "attention": 0.006118071734984838,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close'"
+   ]
+  },
+  {
+   "t": "DDOG",
+   "score": 0.19161809686196737,
+   "attention": 0.005930848219845952,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash'"
+   ]
+  }
+ ]
+}

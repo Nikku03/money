@@ -627,3 +627,18 @@ Scheduled check. Scan recorded (`research/scans/2026-12-14.json`: 2,449 stocks, 
   `readtext.py URL START N`, prints a stretch of a page as the engine reads it.
 - Explorer Version 55 (213 strings scrubbed by hand, none with a dollar sign left).
 - Full `memory save` (30,321 passages of talk, 253 claims); the set named `2026-12-15` (17 files) is on Drive.
+
+## 2026-12-15 the before-open check of Tuesday (fired 13:10Z)
+
+Scheduled check. Watch (13:32Z, market-wide flag), case file, attention (top six ABSI, KMTS, RLAY, ESOA, KOD,
+NET), note `research/desk/2026-12-14/2026-12-15T1332Z.json` (three themes, two singles, four unexplained, no
+calls).
+- Read: the statistics office's producer-price release (a record; it came at 13:30Z, during the check),
+  Absci's and Relay's releases on their 8-Ks, the pre-market movers page, the "correction" page, Oracle's
+  resale of the Microsoft cluster (from its call, a press page), the Nvidia China-pause and Nscale reports.
+  Refused and left alone: two market pages and a broker-note page (paywall marks), Yahoo `/m/` pages.
+- A note marked `verified` must list the filing under `read` with a quote again, even when the case was
+  checked the night before: the check refused last night's Oracle and Cloudflare URLs until they were listed.
+- The watch's driver line for bitcoin (-5.9% last night, -0.1% this morning) is not reliable across the
+  evening: say the doubt rather than report it as a move.
+- Explorer Version 56 (213 strings scrubbed; one dollar sign left, a headline's deal price).

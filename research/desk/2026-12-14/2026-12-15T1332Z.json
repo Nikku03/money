@@ -1,0 +1,382 @@
+{
+ "asof": "2026-12-14",
+ "at": "2026-12-15T13:32:19Z",
+ "calls": [],
+ "case_sha": "5c1aac1b956e8e9e",
+ "check": "2026-12-15T1332Z",
+ "claims_noted": 6,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -0.1% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +1.0% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -0.7% since the close (its usual day: 3.7%)"
+  },
+  "e:ESOA": {
+   "text": "ESOA expected: before the report: into the report it kept close to the market: -0.0 of its usual months against the market over 21 sessions (+0.2 over 5, -0.9 over 63); 58% below its 52-week high; its usual report move 10.5%, last 17.9%; at its last eight reports it rose 62% of the time, mean +0.49 of its usual move; VIX 24.6, the market -7.9% over the last month. Of the 100 most similar past setups, 48% rose on the report session (all reports 51%), mean +0.39%; their kinds: surprise down 40, su"
+  },
+  "e:KMTS": {
+   "text": "KMTS expected: before the report: into the report it kept close to the market: +0.4 of its usual months against the market over 21 sessions (+0.8 over 5, +0.7 over 63); 10% below its 52-week high; its usual report move 6.4%, last 6.7%; at its last eight reports it rose 75% of the time, mean +0.63 of its usual move; VIX 24.6, the market -7.9% over the last month. Of the 100 most similar past setups, 44% rose on the report session (all reports 51%), mean -1.08%; their kinds: surprise down 42, surp"
+  },
+  "f:ABSI:1": {
+   "text": "ABSI 8-K 8.01 at 2026-12-15T12:03Z: Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss -- Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
+  },
+  "f:ESOA:1": {
+   "text": "ESOA results report (8-K 2.02) at 2026-12-14T21:30Z: Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results -- Exhibit 99.1 Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W.Va., December 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm"
+  },
+  "f:KMTS:1": {
+   "text": "KMTS results report (8-K 2.02) at 2026-12-14T21:05Z: Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results -- Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm"
+  },
+  "f:RLAY:1": {
+   "text": "RLAY 8-K 7.01, 8.01 at 2026-12-14T21:05Z: Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting -- Exhibit 99.1 Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting Volumetric response rate (VRR) increased to 75% for the dose randomization group VRR was 61% as of the 12-week scans for the 400mg",
+   "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+  },
+  "g:KMTS": {
+   "text": "KMTS promised: its promise for the year is $143.0 million (raised +1.4% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "h:ABSI": {
+   "text": "ABSI against the market, last sessions: 12-08 -8.3%, 12-09 +3.9%, 12-10 +7.9%, 12-11 -2.2%, 12-14 +0.3%"
+  },
+  "h:KMTS": {
+   "text": "KMTS against the market, last sessions: 12-08 +2.0%, 12-09 -4.3%, 12-10 +1.9%, 12-11 +1.9%, 12-14 +6.6%; flagged before: 12-15 04:26Z -14.4%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.9%, Nasdaq 100 (QQQ) +1.2%, Russell 2000 (IWM) +0.4%, S&P 500 futures +1.7%, VIX -5.2% (before the open)"
+  },
+  "m:ABSI": {
+   "text": "ABSI (Absci Corp; Services-Commercial Physical & Biological Research) -33.3% since the close (before the open), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:ESOA": {
+   "text": "ESOA (Energy Services of America CORP; Water, Sewer, Pipeline, Comm & Power Line Construction) -11.6% since the close (overnight), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:KMTS": {
+   "text": "KMTS (KESTRA MEDICAL TECHNOLOGIES, LTD.; Surgical & Medical Instruments & Apparatus) -17.0% since the close (before the open), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:KOD": {
+   "text": "KOD (Kodiak Sciences Inc.; Biological Products, (No Diagnostic Substances)) +10.9% since the close (before the open), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:RLAY": {
+   "text": "RLAY (Relay Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) +11.4% since the close (before the open), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "n:ABSI": {
+   "text": "ABSI accounts: market value $1.8 bn; cash and equivalents $13.4 m (2026-09-30; investments not counted); net income $-125.7 m over the four quarters to 2026-09-30; that cash alone covers about 0.4 quarters of such losses"
+  },
+  "s1": {
+   "text": "2026-12-15T12:38Z finance.yahoo.com: Absci shares whipsaw after hair-loss trial results, reversing 50% rally -- Investing.com -- Absci (NASDAQ: ABSI) shares plunged around 40% on Tuesday, giving up an earlier rally of roughly the same magnitude after the biotechnology company reported positive interim clinical trial results for its experimental hair-loss treatment, ABS-201.",
+   "url": "https://finance.yahoo.com/healthcare/articles/absci-shares-whipsaw-hair-loss-123823789.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-15T12:00Z finance.yahoo.com: Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss -- +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregat",
+   "url": "https://finance.yahoo.com/healthcare/articles/absci-announces-positive-interim-proof-120000186.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-15T00:20Z finance.yahoo.com: Kestra Medical Technologies Ltd (KMTS) (Q2 2027) Earnings Call Highlights: 20% Revenue Growth, ... -- AI-generated: Kestra Medical Technologies Ltd (KMTS) raised fiscal 2027 revenue guidance to $143 million while unveiling a temporary external pacing capability for its ASSURE WCD and a clear path to breakeven in",
+   "url": "https://finance.yahoo.com/healthcare/articles/kestra-medical-technologies-ltd-kmts-002021703.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-15T12:46Z finance.yahoo.com: Kodiak Sciences jumps 14% after Keyzelody meets Phase 3 trial goals -- Investing.com -- Kodiak Sciences (NASDAQ: KOD) shares rose 14% on Tuesday morning after the biotechnology company announced positive Phase 3 results for its experimental eye treatment Keyzelody, with both tested doses meeting the study\u2019s primary and key secondary endpoints.",
+   "url": "https://finance.yahoo.com/healthcare/articles/kodiak-sciences-jumps-14-keyzelody-124629344.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-15T0426Z), theme 'AI money after Oracle: the customers and the vendors pay first; Oracle says it is funded to 2030, and Cloudflare signs a seven-year contract it pays for from its own cash': Verified from Oracle's own release on its 8-K (case 03975889, first-hand). Revenue rose 38% to $22.1 billion and cloud infrastructure 146% to $10.0 billion. Free cash flow for the quarter was negative $24.4 billion against operating cash flow of $6.4 billion. It raised $20 billion in t"
+  },
+  "t2": {
+   "text": "the last note (2026-12-15T0426Z), theme 'The broad fall: building, furniture, car-parts, transport and consumer stocks ended 4% to 13% lower with no news of their own; the midday worry about growth deepened into the close': Inferred; no page I read gives a cause for these stocks. The press explains the day by AI funding, rising rates and the outages (reported), which is about technology stocks. By the close (my measures against Friday's scan): CompX -13.4%, Dream Finders Homes -11.8%, Designer B"
+  },
+  "t3": {
+   "text": "the last note (2026-12-15T0426Z), theme \"Security and outages: Principal restores viewing access and rises; Meta's and Microsoft's outages are called technical; the list of incidents keeps growing\": Reported: Principal said customers can log in and view their accounts and that call centres can verify balances; 'We are working to restore full functionality as soon as possible', with no date. Its stock closed +5.0% (my measure). Reported: Meta's products and Microsoft's cloud had outages overnight"
+  },
+  "z:ABSI": {
+   "text": "ABSI mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 2.2% (the usual stock: 0.9%; raised most by a registration to sell securities on file, a registration to sell securities filed in the last 60 sessions). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:KOD": {
+   "text": "KOD mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.1% (the usual stock: 0.3%); a sale of new shares 4.0% (the usual stock: 0.9%; raised most by a registration to sell securities on file, a registration to sell securities filed in the last 60 sessions). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Tuesday before the open. The market is bouncing: the S&P 500 fund +0.9%, the Nasdaq 100 fund +1.2%, the small-company fund +0.4% at the watch (k), and the engine flagged a market-wide move. The watch's 'S&P 500 futures +1.7%' is the known flaw of the check (it counts from an older bar); press pages show futures +0.5% to +1.0%. Monday's close left the S&P 500 under 7,000 for the first time since November 20 and 10.7% below its October record: 'back in a correction' (reported). At 13:30Z the producer-price report came (the statistics office's own release, a record): final demand prices fell 0.1% in November and are up 5.7% over twelve months; goods fell 1.4%, services rose 0.5%, and the measure without food, energy and trade rose 0.4%, the same as October. Seven minutes later the funds read +0.6%, +0.7% and 0.0% and the long-bond fund -0.3% (my readings): the bounce shrank a little on the number. Oil is -0.7%, gold +1.0%, the dollar +0.1%. Bitcoin reads -0.1% since the close (d:bitcoin) and the stocks that follow it are flat (my readings), so last night's '-5.9%' either reversed or was the same older-bar flaw; I cannot tell which, and last night's note should be read with that doubt. Three of 2,449 stocks are outside their 9-in-10 range and five outside their 2-in-3 range, all five on their own news. What changed since last night's note: (1) Oracle is +6.3% and Cloudflare +6.6% before the open, far more than in the evening; the AI builders are +1.6% to +2.1%, about twice the index funds, and Nvidia is flat on a report that it paused some shipments to China (theme 1). (2) Monday's hardest-hit cyclical and consumer stocks are not bouncing: most are flat or untraded, and last night's +5% prints in Dream Finders Homes and CompX did not hold (+0.3% and +1.1%) (theme 2). (3) Three drug companies released trial data: Kodiak and Relay rose, Absci fell a third after first rising by half (theme 3). (4) The three evening prices last night's note left unexplained were stray or faded: CF Industries -1.0%, Genuine Parts +0.1%, West Bancorporation +0.2% (my readings). (5) Security: nothing new on file; Principal +1.6%, Kodak +3.6% (a press page ties its rise to a plan to resume microfilm production as offline storage). Also: Tesla +2.4%, with a headline (page not read) on a European vote to approve its assisted driving; Anthropic's lockup ends today.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "t1",
+   "t2",
+   "t3",
+   "https://www.bls.gov/news.release/ppi.nr0.htm",
+   "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/?.tsrc=rss",
+   "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-oracle-rises-kodak-122702690.html?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-15T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-14T21:15:00Z",
+    "quote": "Oracle confirms that it is fully funded for its fiscal 2027 through fiscal 2030 investment cycle",
+    "says": "Oracle's results release on its 8-K (read last night): it says it is fully funded for fiscal 2027 to 2030, excluding refinancing of existing debt, with about $110 billion of outlays deferred through customer prepayments, customer-provided hardware and vendor financing.",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T21:21:00Z",
+    "quote": "Cloudflare has the flexibility to fully fund these capital expenditures with cash",
+    "says": "Cloudflare's release on its 8-K (read last night): a seven-year agreement for more than $8.6 billion with an unnamed U.S. AI company, the equipment paid for from its own cash.",
+    "ticker": "NET",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T13:30:00Z",
+    "quote": "The Producer Price Index for final demand fell 0.1 percent in November, seasonally adjusted",
+    "says": "The statistics office's release: producer prices for final demand fell 0.1% in November and rose 5.7% over twelve months; goods -1.4%, services +0.5%; without food, energy and trade +0.4% in the month and 4.9% over twelve months.",
+    "tier": "reported",
+    "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T12:07:05Z",
+    "quote": "That puts it back in a correction, which means a drop of 10% or more from a high",
+    "says": "Monday's close was the S&P 500's first under 7,000 since November 20 and left it 10.7% below its record close of October 6; futures were up about 0.3% in the evening, with nothing identified to explain the bounce.",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T12:27:02Z",
+    "quote": "Oracle gained in premarket trading after forecasting third-quarter revenue above Wall Street expectations",
+    "says": "Pre-market movers: futures rose as Oracle's results eased worries about AI spending; Oracle guided third-quarter revenue above expectations and announced $42 billion of new contracts; Cloudflare jumped on its agreement; Kodak rose on a plan to resume microfilm production.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-oracle-rises-kodak-122702690.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T12:32:50Z",
+    "quote": "then told Oracle months ago it would not renew",
+    "says": "From Oracle's call, as a press page reports it: Microsoft did not renew a large GPU cluster; Oracle says it resold it at a 12% premium within 6.5 hours and that its GPU fleet is 98% used; the page notes one cluster is a small sample.",
+    "ticker": "ORCL",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/15/microsoft-walked-away-from-an-oracle-gpu-cluster-oracle-resold-it-for-12-more-within-hours/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T12:40:57Z",
+    "quote": "has reportedly told Chinese customers it is suspending shipments of several AI chips",
+    "says": "A news agency reports, citing two people, that Nvidia told Chinese customers it is suspending shipments of several AI chips it is allowed to sell there; the stock was little changed.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-suspends-shipments-of-china-approved-ai-chips-in-major-strategy-shift/cN5yR1eRabI?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T05:58:21Z",
+    "quote": "Nscale has delayed its IPO and paused construction of a major Texas data center project amid financing issues",
+    "says": "A news agency reports that Nscale, which delayed its listing and paused a Texas project, discussed an equity investment from Google tied to buying Google's chips and a credit guarantee from Nvidia.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T12:03:00Z",
+    "quote": "also demonstrated a trend for increasing TAHC and THC at earlier time points",
+    "says": "Absci's release on its 8-K: interim data from its hair-loss trial; the lowest dose showed a placebo-adjusted gain of 30.6 hairs per square centimetre at 26 weeks; the two higher doses showed a trend at earlier time points; the trial stays blinded; full data in the second quarter of 2027.",
+    "ticker": "ABSI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T21:05:00Z",
+    "quote": "FDA meeting confirmed eligibility for potential accelerated approval pathway for zovegalisib",
+    "says": "Relay's release on its 8-K: the response rate in its vascular-anomalies trial rose to 75% in the first group; a meeting with the FDA confirmed it may use the accelerated-approval path; registrational data expected by the end of 2027.",
+    "ticker": "RLAY",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "No new filing since the report; the fall deepened overnight on the same news. It is now about 2.7 times its usual report move of 6.4% (e:KMTS; my arithmetic). Why a beat and a raise fell this far is my inference: the stock rose 6.6% into the report (h:KMTS) and the spending grew.",
+    "cause": "Kestra Medical -17.0% before the open (m:KMTS), outside its 9-in-10 range; it was -14.4% last night. Its results (f:KMTS:1): revenue +50%, the year's promise raised to $143 million from $141 million (g:KMTS), a wider loss; from its call, higher spending guidance (s4, a machine-written summary).",
+    "evidence": [
+     "m:KMTS",
+     "f:KMTS:1",
+     "g:KMTS",
+     "e:KMTS",
+     "h:KMTS",
+     "s4"
+    ],
+    "kind": "verified",
+    "t": "KMTS"
+   },
+   {
+    "beneath": "About its usual report move of 10.5% (e:ESOA). Nothing new this morning; the open will be its first real price.",
+    "cause": "Energy Services of America -11.6% (m:ESOA), outside its 9-in-10 range: the same price as last night, with no trade since. Its results (f:ESOA:1) showed a lower margin and profit.",
+    "evidence": [
+     "m:ESOA",
+     "f:ESOA:1",
+     "e:ESOA"
+    ],
+    "kind": "verified",
+    "t": "ESOA"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Last night's reading holds one more step: where a filing shows who pays (Oracle's customers and vendors, Cloudflare's own cash), the stock was re-priced; where nothing new shows who pays, the stock only followed the market. The Nscale report is the same pattern from the other side: a builder that markets will not fund turns to the chip sellers for equity and a guarantee, which is vendor money again. Oracle's +6.3% recovers about a third of the gap to its $116.00 share sale, which stood 15.0% above Monday's close (my arithmetic: it would need +17.6% to get back there). The resale at a 12% premium is one cluster, as the page says. All of this is my inference from two filings, three press reports and one morning's prices; the session has not traded yet.",
+    "cause": "Verified last night from the companies' own filings (cases 03975889 and 4fa703f5, first-hand; t1): Oracle says it is funded to fiscal 2030 mostly by customers' and vendors' money, and Cloudflare signed a seven-year agreement it pays for from its own cash. New this morning, all reported: Oracle guided next quarter's revenue above expectations and the press now leads with that and the $42 billion of new contracts; on its call it said it resold the cluster Microsoft gave up at a 12% premium within 6.5 hours and that its GPU fleet is 98% used. A news agency reports that Nvidia told Chinese customers it is suspending shipments of several chips it is allowed to sell there. Another report says Nscale, which paused a Texas project for lack of financing, discussed an equity investment from Google tied to buying Google's chips and a credit guarantee from Nvidia: talks, not deals.",
+    "evidence": [
+     "t1",
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+     "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-oracle-rises-kodak-122702690.html?.tsrc=rss",
+     "https://247wallst.com/investing/2026/12/15/microsoft-walked-away-from-an-oracle-gpu-cluster-oracle-resold-it-for-12-more-within-hours/?.tsrc=rss",
+     "https://stocktwits.com/news-articles/markets/equity/nvidia-suspends-shipments-of-china-approved-ai-chips-in-major-strategy-shift/cN5yR1eRabI?.tsrc=rss",
+     "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "mechanism": "Before the open (my readings at 13:35Z): Oracle +6.3% and Cloudflare +6.6%, inside their 2-in-3 ranges; CoreWeave +2.0%, Applied Digital +1.6%, Iren +1.7%, TeraWulf +2.1%; Micron +2.4%, Broadcom +1.8%, Meta +1.7%, Microsoft +1.6%; Nvidia +0.3%. The Nasdaq 100 fund was +0.9% then. So the two companies that showed funded contracts rose about seven times the index; the builders about twice it, which is roughly what such stocks do on any day the index rises; Nvidia a third of it.",
+    "members": [
+     "ORCL",
+     "NET",
+     "CRWV",
+     "APLD",
+     "IREN",
+     "WULF",
+     "NVDA",
+     "MSFT",
+     "META",
+     "AVGO",
+     "MU"
+    ],
+    "name": "AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China",
+    "read_through": [
+     {
+      "evidence": [
+       "https://stocktwits.com/news-articles/markets/equity/nscale-reportedly-eyes-arrangements-with-google-nvidia-after-delaying-ipo-amid-financing-strain/cN5UAqnRaGK?.tsrc=rss",
+       "https://stocktwits.com/news-articles/markets/equity/nvidia-suspends-shipments-of-china-approved-ai-chips-in-major-strategy-shift/cN5yR1eRabI?.tsrc=rss"
+      ],
+      "t": "NVDA",
+      "why": "If chip sellers are asked for guarantees and equity by builders (reported talks) while pausing sales in China (reported), more of Nvidia's growth rests on its own balance sheet. Untested, and my inference."
+     }
+    ],
+    "watch": "Confirm: at the close the builders have again lagged Oracle and Cloudflare; Nvidia or its customers confirm the China pause. Kill, as set last night: the builders rise together by clearly more than the market (more than their usual two-to-three times); Oracle returns to markets for new money before fiscal 2028; a builder with no strong tenant closes a bond at an ordinary rate."
+   },
+   {
+    "beneath": "The headline fall in producer prices is all goods; services rose 0.5% and the measure without food, energy and trade rose 0.4% for a second month. That is the part a central bank that raised rates last week watches, so the number does not argue for easier money (my inference). For theme 2 of last night it means neither of its tests has fired: there is no bounce 'with no news', and no weak data yet; retail sales on Wednesday is the first real test. Pre-market prices in small stocks are thin and the open may look different.",
+    "cause": "Inferred from prices; no page reports a cause for these stocks. Reported: the S&P 500 is back in a correction, 10.7% below its record. On record: producer prices fell 0.1% in November, with goods -1.4% and services +0.5%. My readings before the open: Dream Finders Homes +0.3%, CompX +1.1%, RH +0.5%, Under Armour +0.2%, Builders FirstSource +0.7%, Wolverine +1.4% (one early trade), and no trade since last night in Quanex, MillerKnoll, Adient, Trinity, Eagle Materials and Designer Brands; the airlines +1.5% to +1.9% with oil -0.7%; Gencor +5.8% after its results. The small-company fund is +0.4% at the watch and 0.0% after the price report, against +1.2% and +0.7% for the Nasdaq 100 fund.",
+    "evidence": [
+     "t2",
+     "k",
+     "d:oil",
+     "d:10-year yield",
+     "https://www.bls.gov/news.release/ppi.nr0.htm",
+     "https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "The bounce comes from Oracle's report and sits in large technology stocks. The stocks that fell 4% to 13% on Monday with no news have recovered almost nothing before the open, on little trading. The price report did not help them: the long-bond fund slipped 0.3% after it, so yields edged up rather than down.",
+    "members": [
+     "DFH",
+     "CIX",
+     "RH",
+     "UAA",
+     "BLDR",
+     "WWW",
+     "GENC",
+     "JBLU",
+     "DAL",
+     "UAL",
+     "NX",
+     "MLKN",
+     "ADNT"
+    ],
+    "name": "The bounce is in technology, not in Monday's fallers: cyclical and consumer stocks are flat before the open, and the price report trimmed the bounce",
+    "watch": "Confirm: weak retail sales on Wednesday, December 16, and these stocks fall again on a day yields fall. Kill: they recover most of Monday's fall today with no news, or a named cause appears."
+   },
+   {
+    "beneath": "Absci's fall is about 6.1 of its usual days (the attention step) and about $0.6 billion of a $1.8 billion company (n:ABSI; my arithmetic). The release calls the data positive and reports no serious side effects tied to the drug; nothing in it is negative. The price had run up on expectation, then met a result that leaves the main question open until 2027: that reading is my inference, and it is the same shape as SELLAS on Monday (positive data on nine patients, -14.5%). The case file's 'cash covers about 0.4 quarters' for Absci counts only cash and equivalents, not investments (n:ABSI), so it understates what it holds; the engine's chance of a share-sale filing in 20 sessions was 2.2% for Absci and 4.0% for Kodiak against 0.9% usually (z:ABSI, z:KOD), each with a registration on file. That is a chance a filing comes, not a direction (P1b FAIL).",
+    "cause": "Verified from Absci's own 8-K (f:ABSI:1): interim data from an early trial of its hair-loss antibody; the lowest dose showed a placebo-adjusted gain of 30.6 hairs per square centimetre at 26 weeks, the two higher doses 'a trend' at earlier time points, the trial stays blinded and full data come in the second quarter of 2027. Reported (s1): the stock first rose by roughly half, then fell; it is -33.3% (m:ABSI), outside its 9-in-10 range, and -35.7% at my later reading. Verified from Relay's own 8-K (f:RLAY:1): the response rate in its vascular-anomalies trial rose to 75% and a meeting with the FDA confirmed it may use the accelerated-approval path; +11.4% (m:RLAY), +7.8% at my later reading. Reported (s9): Kodiak's eye drug met the primary and key secondary endpoints at both doses in a late-stage trial, with safety like the sham treatment; +10.9% (m:KOD), +12.4% later.",
+    "evidence": [
+     "m:ABSI",
+     "f:ABSI:1",
+     "s1",
+     "s2",
+     "n:ABSI",
+     "z:ABSI",
+     "h:ABSI",
+     "m:RLAY",
+     "f:RLAY:1",
+     "m:KOD",
+     "s9",
+     "z:KOD",
+     "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+     "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Each moved on its own release (the engine found no wave: their partners moved between -2% and +3%). What differs is how complete the evidence is. Kodiak: a finished late-stage cohort, both doses, endpoints met. Relay: a higher response rate plus the regulator's agreement on a path. Absci: one dose of three at the full 26 weeks, no patient-level data, an early trial whose main aim is safety.",
+    "members": [
+     "ABSI",
+     "RLAY",
+     "KOD"
+    ],
+    "name": "Three drug readouts in one morning: the two with a path to approval rise about a tenth; the early, partial one falls a third after first rising by half",
+    "watch": "Confirm the reading: Absci's call or a later filing gives the higher doses' numbers and the stock responds to them; Kodiak or Absci files a share sale. Kill: a safety finding or a negative detail in Absci's fuller data, which would make the fall about the drug rather than about expectations."
+   }
+  ],
+  "threads": [
+   "Today: whether the builders lag Oracle and Cloudflare at the close; Anthropic's lockup ends; Heico and Nordson report after the close (cards recorded); Absci's fuller data from its call.",
+   "Wednesday Dec 16: retail sales; Jabil before the open (card recorded; against the analysts); Perimeter joins the S&P SmallCap 600; the Nu Skin and Modexus calls are judged at the close.",
+   "Thursday Dec 17: Micron after the close; Japan's central bank Dec 17-18. Friday Dec 18: against-analyst readout 3. Monday Dec 21: the Nasdaq-100 changes.",
+   "AI money: Oracle's quarterly report (where the customer prepayments show); Cloudflare's unnamed customer; Nvidia's China pause (one agency report); Nscale's talks with Google and Nvidia (reported, not deals).",
+   "Monday's fallers (theme 2): no bounce before the open; retail sales is the test.",
+   "Security: Principal's date for full restoration (case 2f369590); Athene's count (case ee4b08f4); Huntington (no 8-K).",
+   "Bitcoin: last night's -5.9% does not show this morning; reversed, or the watch's older-bar flaw.",
+   "Unexplained from Monday: Damora, Bally's, Bristow, CompX, United States Lime, Kura and Syndax."
+  ],
+  "unexplained": [
+   {
+    "t": "DMRA",
+    "tried": "Damora Therapeutics, +22.8% on Monday: still no filing and no readable page; no trade this morning."
+   },
+   {
+    "t": "BALY",
+    "tried": "Bally's, -16.8% on Monday: no filing, no story; no trade this morning."
+   },
+   {
+    "t": "VTOL",
+    "tried": "Bristow Group, -9.3% on Monday: no filing, no story; no trade this morning."
+   },
+   {
+    "t": "USLM",
+    "tried": "United States Lime & Minerals, -7.8% on Monday and -2.9% on one evening trade: nothing that explains it."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-15T13:39:49Z",
+ "sourced": {
+  "AI money, the morning after: Oracle and Cloudflare rise about 6%; the builders rise with the market; Nvidia is flat on a report that it paused shipments to China": "the company's own filing or release",
+  "ESOA": "the company's own filing or release",
+  "KMTS": "the company's own filing or release",
+  "The bounce is in technology, not in Monday's fallers: cyclical and consumer stocks are flat before the open, and the price report trimmed the bounce": "an independent record",
+  "Three drug readouts in one morning: the two with a path to approval rise about a tenth; the early, partial one falls a third after first rising by half": "the company's own filing or release"
+ }
+}
