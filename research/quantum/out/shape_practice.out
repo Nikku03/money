@@ -1,0 +1,20 @@
+DOES THE SHAPE OF THE LINKS SAVE MEMORY? (experiment 40)   [practice]
+
+P1  the shapes are what they are called (16 units)
+    line       15 links, 1 to 2 a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): 1.966
+    ring       16 links, 2 to 2 a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): 1.848
+    band       24 links, 3 to 3 a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): 2.414
+    Moebius    24 links, 3 to 3 a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): 2.848
+    Ramanujan  24 links, 3 to 3 a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): 1.732
+    the twist is real (the plain band can be two-coloured, the Moebius band cannot): True;  the Ramanujan pattern passes Ramanujan's bound (mixing number at most 2.828): True
+    P1 holds
+
+P2-P4  numbers that small tables need to hold 99% of the state (mean of 3 algorithms; the list is 65,536 numbers)
+    layers |       line       ring       band    Moebius  Ramanujan | the tables' size needed (middle algorithm): line, ring, band, Moebius, Ramanujan
+         1 |        120        323      1,875      2,557      2,557 |    2    4    4    8    8
+         2 |        424      1,448     15,016     11,603     43,688 |    4    8   32   32   64
+         3 |        424      3,667     43,688     43,688    109,224 |    4   16   64   64  128
+         4 |        765      3,667     87,379     87,379    131,069 |    4   16  128  128  128
+    P2 (the twist changes nothing) holds   P3 (more links, more memory; the well-mixing pattern no cheaper) holds   P4 (by 4 layers no three-link shape is far under the list) holds
+
+Reading: P1 holds, P2 holds, P3 holds, P4 holds.   [89 s]

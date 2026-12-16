@@ -1,184 +1,110 @@
-"""Shapes (experiment 28).
+"""Does the SHAPE of the links save memory? A Moebius band and a Ramanujan graph (experiment 40).
 
-The person (2026-12-13): "what if instead of storing the numbers, we map out a field graph, in 3d, and each
-number instead of being a number is stored as graph shape?"
+The person (2026-12-16), after experiment 39 (short algorithms held without the list; long ones not): "can we do
+something with mobius strip like using it to store the list or something? or any ramanujan equations?"
 
-The list of a machine with n units has 2^n numbers. Fold it into a box: a third of the units count along each
-side, so 18 units make a field of 64 x 64 x 64 points, and the number at each point is the height of the field
-there. The folding loses and gains nothing: it is the same list.
-'Storing the shape' means describing the field in pieces in place of point by point. Six descriptions, each
-exact when every piece is kept:
-   peaks          the points one by one, largest first (the list itself, sorted)
-   flat + peaks   one level for the whole field, then the points that stand out from it
-   waves          smooth waves of every length along each side (cosine waves)
-   boxes          the average of the field, then corrections on boxes of every size (Haar)
-   unit waves     plus/minus patterns over the units (every unit mixed once)
-   cut in two     a sum of (pattern on the first half of the units) x (pattern on the second half)
-A description is short when a few pieces carry nearly everything. For every field and description: how many
-pieces hold 99% of the state, and 99.9% (what is left out is 1%, or 0.1%, of the sum of squares). A piece is a
-place and a value, two numbers to store. For the cut a piece is a pattern on each half, and it is counted in
-numbers: pieces x 2 x 2^(n/2).
+What can be tested of it. The memory a state needs as small tables depends on how its units are linked, so five
+ways to link 16 units are set side by side, each run with the same kind of algorithm (a layer: a turn on every
+unit, any angle, then a link along every edge of the shape):
+  line      15 links, two neighbours each;
+  ring      the line closed;
+  band      two rings of 8 joined by 8 rungs (a ribbon closed the plain way): 24 links, three a unit;
+  Moebius   the same ribbon closed with a half twist (the top row runs into the bottom row): 24 links, three a unit;
+  Ramanujan 24 links, three a unit, in the pattern of the Moebius-Kantor graph: a 'Ramanujan graph', the family of
+            link patterns (named after Ramanujan's conjecture) that mix as well as a pattern with that many links
+            can.
+For each the numbers that small tables need to hold 99% of the state are counted (experiment 23's way; the units
+are laid in a row in the shape's natural order and in 10 shuffled orders, and the best is kept) and set against
+the list (65,536 numbers).
+Known beforehand, nothing new to science: a strip with a twist has no more room than a strip without one; what
+tables need is set by how much tangling a cut through the shape must carry, so a well-mixing pattern is the worst
+for storing and the best for spreading. Where twists and Ramanujan graphs do matter in quantum computing is the
+opposite job: protecting what is stored from errors (codes on twisted surfaces; codes built on such graphs), and
+the same number theory gives the shortest way to build any turn from a fixed set of moves. None of that is tested
+here.
 
-Four fields:
-   search    the search on 18 units halfway (201 rounds: the marked item's chance is one half)
-   water     small water's lowest-energy state (14 units: a field of 16 x 32 x 32)
-   magnets   the lowest-energy state of a chain of 18 magnets: neighbours linked, against a sideways pull of the
-             same strength
-   general   18 units on a line after 18 layers of turns and links (experiment 24's line)
+Known before the readings were fixed (practice, seed 900, 3 algorithms a cell; out/shape_practice.out is kept):
+  the practice pass ran in 89 seconds. Numbers needed for 99% at 1, 2, 3, 4 layers: line 120, 424, 424, 765; ring
+  323, 1,448, 3,667, 3,667; band 1,875, 15,016, 43,688, 87,379; Moebius 2,557, 11,603, 43,688, 87,379; Ramanujan
+  2,557, 43,688, 109,224, 131,069 (tables that large hold more numbers than the list itself). The tables' sizes
+  are tried in doublings, so the counts move in coarse steps.
+
+Settings, fixed before the run: seed 40; 16 units; 1 to 4 layers; 5 random algorithms a cell (the same turns for
+every shape); tables of 1, 2, 4, ... 256, the smallest that holds 99%.
 
 Readings, fixed before the run:
-  F1  every description is exact with all its pieces: there and back gives the field again (1e-10).
-  F2  the search's field is flat with one spike: 'flat + peaks' holds 99.9% of it in 2 pieces, while 'peaks'
-      alone needs more than half of the list.
-  F3  water's field is a few peaks: its shortest description holds 99% in pieces numbering under 1% of the list.
-  F4  the general field has no shape these descriptions can use: each of the six needs more than half of the
-      list's count to hold 99%.
-  The magnets are reported as measured, with no pass mark: which description suits them was not known.
-
-Why no way of writing can be short for every field (counting, not a measurement): descriptions of a given length
-are only so many, and the fields that differ from each other are far more, so most fields have no short
-description in any language fixed beforehand. A shape is short only when the field is simple in that language.
-
-After the first run (2026-12-13; out/shape_run_first.out): F1, F2 and F3 held and F4 FAILED. The line after 18
-layers is not a general field: cut in two, 53 patterns of 512 hold 99% of it (54,272 numbers, a fifth of the list).
-On a line only one pair of neighbours joins the two halves, so 18 layers link them less than the reading assumed.
-F4 stays as declared and failed. Added after the fact, measured with no pass mark: the same line after 36, 54,
-72 and 108 layers, and a field of random numbers. That run also printed 'for a general linked field none of them
-is shorter than the list' whatever the result; the sentence now follows what was measured.
-
-Run:  python shape_run.py > out/shape_run.out      (also draws out/shape_fields.png)
+  P1  the shapes are what they are called: the band, the Moebius band and the Ramanujan pattern each give every
+      unit three links; the twist is real (the plain band can be two-coloured, the Moebius band cannot); the
+      Ramanujan pattern passes Ramanujan's bound (its mixing number is at most 2 x root 2 = 2.828).
+  P2  the twist changes nothing: at every number of layers the Moebius band needs within a factor 1.5 of what
+      the plain band needs.
+  P3  more links, more memory, and the well-mixing pattern is no cheaper: at 2 and 3 layers line <= ring <=
+      either band; and at every number of layers the Ramanujan pattern needs at least two thirds of what the
+      costlier band needs.
+  P4  no shape stores a long algorithm small: at 4 layers each of the three shapes with three links a unit needs
+      at least a quarter of the list's 65,536 numbers.
+Run:  python shape_run.py > out/shape_run.out      (a few minutes)
 """
 import sys, time, numpy as np
-from scipy.fft import dctn, idctn
-from join_run import k_h, k_ry, k_cz
-from open_run import one_round
+from net_lib import tables
 
-S2 = 2 ** -0.5
-def box(n): a = n // 3; b = (n - a + 1) // 2; return 1 << a, 1 << b, 1 << (n - a - b)
-def haar_axis(x, ax, back=False):
-    x = np.moveaxis(x, ax, 0).copy(); L = x.shape[0]
-    if not back:
-        m = L
-        while m > 1: a = (x[0:m:2] + x[1:m:2]) * S2; d = (x[0:m:2] - x[1:m:2]) * S2; x[:m // 2] = a; x[m // 2:m] = d; m //= 2
-    else:
-        m = 1
-        while m < L: a = x[:m].copy(); d = x[m:2 * m].copy(); x[0:2 * m:2] = (a + d) * S2; x[1:2 * m:2] = (a - d) * S2; m *= 2
-    return np.moveaxis(x, 0, ax)
-def haar(F, back=False):
-    for ax in range(F.ndim): F = haar_axis(F, ax, back)
-    return F
-def unit_waves(psi, n):
-    v = psi.copy()
-    for q in range(n): k_h(v, q)
-    return v
-def need(c, share, have=0.0):
-    """How many of the largest pieces of c are needed for their squares, with `have`, to reach `share`."""
-    if have >= share - 1e-13: return 0
-    cum = have + np.cumsum(np.sort(np.asarray(c).ravel() ** 2)[::-1]); return int(np.searchsorted(cum, share - 1e-13) + 1)
-
-NAMES = ['peaks', 'flat + peaks', 'waves', 'boxes', 'unit waves', 'cut in two']
-def describe(psi, n):
-    """For each description: (pieces for 99%, pieces for 99.9%, the largest there-and-back error)."""
-    N = 1 << n; F = psi.reshape(box(n)); out = {}; m = psi.mean(); r = psi - m; h = n // 2
-    out['peaks'] = [need(psi, s) for s in (.99, .999)] + [0.0]
-    out['flat + peaks'] = [1 + need(r, s, have=N * m * m) for s in (.99, .999)] + [float(np.abs(m + r - psi).max())]
-    W = dctn(F, norm='ortho'); out['waves'] = [need(W, s) for s in (.99, .999)] + [float(np.abs(idctn(W, norm='ortho') - F).max())]
-    B = haar(F); out['boxes'] = [need(B, s) for s in (.99, .999)] + [float(np.abs(haar(B, back=True) - F).max())]
-    U = unit_waves(psi, n); out['unit waves'] = [need(U, s) for s in (.99, .999)] + [float(np.abs(unit_waves(U, n) - psi).max())]
-    M = psi.reshape(1 << (n - h), 1 << h); u, sv, vt = np.linalg.svd(M, full_matrices=False)
-    out['cut in two'] = [need(sv, s) for s in (.99, .999)] + [float(np.abs((u * sv) @ vt - M).max())]
-    for k, v in out.items(): assert abs((np.asarray({'peaks': psi, 'flat + peaks': psi, 'waves': W, 'boxes': B, 'unit waves': U, 'cut in two': sv}[k]) ** 2).sum() - 1) < 1e-9, k
-    return out
-
-def search_field(n, w, rounds):
-    psi = np.full(1 << n, 2.0 ** (-n / 2))
-    for _ in range(rounds): one_round(psi, w)
+N = 16
+def shapes():
+    line = [(i, i + 1) for i in range(N - 1)]; ring = line + [(N - 1, 0)]; C = N // 2; band = []; moeb = []
+    for c in range(C):                                       # column c: unit 2c on the top row, 2c+1 on the bottom row
+        d = (c + 1) % C; twist = c == C - 1
+        band += [(2 * c, 2 * c + 1), (2 * c, 2 * d), (2 * c + 1, 2 * d + 1)]
+        moeb += [(2 * c, 2 * c + 1), (2 * c, 2 * d + (1 if twist else 0)), (2 * c + 1, 2 * d + (0 if twist else 1))]
+    rama = [(2 * i, 2 * ((i + 1) % 8)) for i in range(8)] + [(2 * i, 2 * i + 1) for i in range(8)] + [(2 * i + 1, 2 * ((i + 3) % 8) + 1) for i in range(8)]   # outer ring on even units, a spoke to each odd unit, the inner units joined three apart
+    return {'line': line, 'ring': ring, 'band': band, 'Moebius': moeb, 'Ramanujan': rama}
+def spectrum(edges):
+    A = np.zeros((N, N))
+    for a, b in edges: A[a, b] = A[b, a] = 1
+    return np.sort(np.linalg.eigvalsh(A))[::-1], A.sum(1)
+def run(edges, turns):
+    """The full list after the layers: turns[l, i] on unit i, then a link along every edge."""
+    psi = np.zeros((2,) * N); psi[(0,) * N] = 1
+    for th in turns:
+        for i in range(N):
+            c, s = np.cos(th[i] / 2), np.sin(th[i] / 2); a = np.moveaxis(psi, i, 0); a0, a1 = a[0].copy(), a[1].copy(); a[0] = c * a0 - s * a1; a[1] = s * a0 + c * a1
+        for a, b in edges: sl = [slice(None)] * N; sl[a] = 1; sl[b] = 1; psi[tuple(sl)] *= -1
     return psi
-def magnets_field(n, pull=1.0):
-    from scipy.sparse.linalg import LinearOperator, eigsh
-    N = 1 << n; idx = np.arange(N); s = [1 - 2 * ((idx >> q) & 1) for q in range(n)]; d = -sum(s[q] * s[q + 1] for q in range(n - 1)).astype(float)
-    def mv(v):
-        v = np.asarray(v).reshape(-1); out = d * v
-        for q in range(n): out -= pull * v.reshape(-1, 2, 1 << q)[:, ::-1, :].reshape(-1)
-        return out
-    e, v = eigsh(LinearOperator((N, N), matvec=mv, dtype=float), k=1, which='SA', tol=1e-10, v0=np.full(N, N ** -0.5)); v = v[:, 0]
-    return v / np.linalg.norm(v) * np.sign(v.sum()), float(e[0])
-def general_field(n, layers, rng):
-    v = np.zeros(1 << n); v[0] = 1
-    for l in range(layers):
-        for q in range(l % 2, n - 1, 2): k_ry(v, q, float(rng.uniform(0.4, 2.7))); k_ry(v, q + 1, float(rng.uniform(0.4, 2.7))); k_cz(v, q, q + 1)
-    return v
+def needed(psi, rng, orders=10):
+    """The fewest numbers small tables need to hold 99% of the state, over the natural order and shuffled ones."""
+    best = None
+    for k in range(orders + 1):
+        v = (psi if k == 0 else np.transpose(psi, rng.permutation(N))).reshape(-1)
+        for chi in (1, 2, 4, 8, 16, 32, 64, 128, 256):
+            sh, num = tables(v, N, chi)
+            if sh >= 0.99: break
+        if best is None or num < best[0]: best = (num, chi, k)
+    return best
 
-def oklab_L(hexs):
-    out = []
-    for h in hexs:
-        c = np.array([int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]); c = np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
-        l = 0.4122214708 * c[0] + 0.5363325363 * c[1] + 0.0514459929 * c[2]; m = 0.2119034982 * c[0] + 0.6806995451 * c[1] + 0.1073969566 * c[2]; s = 0.0883024619 * c[0] + 0.2817188376 * c[1] + 0.6299787005 * c[2]
-        out.append(0.2104542553 * l ** (1 / 3) + 0.7936177850 * m ** (1 / 3) - 0.0040720468 * s ** (1 / 3))
-    return out
-# blue (below zero) <-> red (above zero), a neutral grey for zero; three steps an arm, lightness rising to the middle
-STOPS = ['#0e3d7e', '#257de0', '#9dc8f7', '#efefef', '#f6b3b0', '#dc3c3d', '#7d1418']
-def picture(views, path):
-    import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-    from matplotlib.colors import LinearSegmentedColormap
-    L = oklab_L(STOPS); assert all(L[i] < L[i + 1] for i in range(3)) and all(L[i] > L[i + 1] for i in range(3, 6)), L
-    ink, ink2, hair = '#191919', '#666666', '#e7e7e7'; plt.rcParams.update({'font.family': 'sans-serif', 'font.size': 11, 'text.color': ink})
-    cmap = LinearSegmentedColormap.from_list('minus_plus', STOPS); rows = (len(views) + 1) // 2; fig, axs = plt.subplots(rows, 2, figsize=(8.4, 4.55 * rows + 1.2)); fig.patch.set_facecolor('#ffffff')
-    for ax in axs.ravel()[len(views):]: ax.axis('off')
-    for ax, (title, sub, S, mark) in zip(axs.ravel(), views):
-        im = ax.imshow(S, cmap=cmap, vmin=-3, vmax=3, interpolation='nearest'); ax.set_xticks([]); ax.set_yticks([])
-        for sp in ax.spines.values(): sp.set_color(hair); sp.set_linewidth(1)
-        ax.set_title(title, loc='left', fontsize=13, fontweight='bold', color=ink, pad=22); ax.text(0, 1.025, sub, transform=ax.transAxes, fontsize=10.5, color=ink2, va='bottom')
-        if mark:
-            (r, c), label = mark; side = -1 if c > S.shape[1] * 0.55 else 1
-            ax.annotate(label, xy=(c, r), xytext=(c + side * S.shape[1] * 0.16, r - S.shape[0] * 0.16), fontsize=10, color=ink, ha='left' if side > 0 else 'right', va='center', arrowprops=dict(arrowstyle='-', color=ink2, lw=0.8, shrinkA=2, shrinkB=5))
-    top = 1 - 0.5 / (4.55 * rows + 1.2); fig.suptitle('One slice through each field', x=0.06, y=top, ha='left', va='top', fontsize=15, fontweight='bold', color=ink)
-    fig.text(0.06, top - 0.42 / (4.55 * rows + 1.2), "Every small square is one number of the list. Colour is its height, in the field's usual size.\n'Describe it' means: hold 99% of it.", fontsize=10.5, color=ink2, ha='left', va='top')
-    H = 4.55 * rows + 1.2; fig.subplots_adjust(left=0.06, right=0.94, top=1 - 2.05 / H, bottom=1.15 / H, hspace=0.32, wspace=0.12)
-    cax = fig.add_axes([0.25, 0.6 / H, 0.5, 0.13 / H]); cb = fig.colorbar(im, cax=cax, orientation='horizontal', ticks=[-3, 0, 3]); cb.outline.set_edgecolor(hair); cb.ax.tick_params(length=0, labelsize=10, labelcolor=ink2)
-    cb.ax.set_xticklabels(['3 or more below zero (minus)', 'zero', '3 or more above zero (plus)']); fig.savefig(path, dpi=200, facecolor='#ffffff'); plt.close(fig)
-
-def main():
-    from seal_lib import _water_state
-    t0 = time.time(); rng = np.random.default_rng(28); n = 18; N = 1 << n; w = (20 << 12) | (40 << 6) | 25
-    print("SHAPES (experiment 28): the list folded into a 3D field, and how short a description of its shape can be")
-    print("A piece is a place and a value (two numbers). The cut is counted in numbers. 'share' is of the list's count.\n")
-    s = search_field(n, w, 201); mg, e = magnets_field(n); g = general_field(n, n, rng); wa = np.real(_water_state()); wa = wa / np.linalg.norm(wa)
-    fields = [('search', n, s, f"18 units, 201 rounds, the marked item's chance {s[w] ** 2:.4f}"), ('water', 14, wa, "14 units, small water's lowest-energy state"),
-              ('magnets', n, mg, f"18 magnets in a chain, lowest energy {e:.6f}"), ('general', n, g, "18 units on a line, 18 layers of turns and links")]
+def main(practice=False):
+    t00 = time.time(); seed = 900 if practice else 40; rng = np.random.default_rng(seed); S = shapes(); draws = 3 if practice else 5; LAYERS = (1, 2, 3, 4)
+    print("DOES THE SHAPE OF THE LINKS SAVE MEMORY? (experiment 40)" + ("   [practice]" if practice else "") + "\n")
+    print("P1  the shapes are what they are called (16 units)")
+    sp = {k: spectrum(v) for k, v in S.items()}
+    for k in S: e, deg = sp[k]; print(f"    {k:<10} {len(S[k]):>2} links, {int(deg.min())} to {int(deg.max())} a unit; mixing number (second largest size among the pattern's own numbers; smaller mixes better): {np.sort(np.abs(e))[::-1][np.sort(np.abs(e))[::-1] < deg.max() - 1e-9][0]:.3f}")
+    eb, em, er = sp['band'][0], sp['Moebius'][0], sp['Ramanujan'][0]; second = lambda e: np.sort(np.abs(e))[::-1][np.sort(np.abs(e))[::-1] < 3 - 1e-9][0]
+    twisted = abs(eb[-1] + 3) < 1e-9 and em[-1] > -3 + 1e-6; is_rama = second(er) <= 2 * np.sqrt(2) + 1e-9 and all(sp[k][1].min() == 3 == sp[k][1].max() for k in ('band', 'Moebius', 'Ramanujan'))
+    print(f"    the twist is real (the plain band can be two-coloured, the Moebius band cannot): {twisted};  the Ramanujan pattern passes Ramanujan's bound (mixing number at most 2.828): {is_rama}")
+    ok1 = twisted and is_rama; print(f"    P1 {'holds' if ok1 else 'FAILS'}\n")
     res = {}
-    for name, m, psi, what in fields:
-        assert abs(psi @ psi - 1) < 1e-9; res[name] = describe(psi, m); M = 1 << m; a, b, c = box(m)
-        print(f"{name}: {what}. The list: {M:,} numbers, a field of {a} x {b} x {c}.")
-        print(f"   {'description':<14}{'for 99%':>12}{'share':>9}{'for 99.9%':>13}{'share':>9}   counted in")
-        for k in NAMES:
-            p1, p2, err = res[name][k]; f = 2 * (1 << (m // 2)) if k == 'cut in two' else 1
-            print(f"   {k:<14}{p1 * f:>12,}{p1 * f / M:>9.4f}{p2 * f:>13,}{p2 * f / M:>9.4f}   {'numbers (' + str(p1) + ' and ' + str(p2) + ' pieces)' if f > 1 else 'pieces'}")
-        best = min(NAMES, key=lambda k: res[name][k][0] * (2 * (1 << (m // 2)) if k == 'cut in two' else 2)); print(f"   shortest for 99%, in numbers to store: {best}\n")
-    f1 = max(v[2] for r in res.values() for v in r.values()); print(f"F1  there and back, the largest difference over all fields and descriptions: {f1:.1e}  -> {'holds' if f1 < 1e-10 else 'FAILS'}")
-    a, b = res['search']['flat + peaks'][1], res['search']['peaks'][0]; print(f"F2  search: 'flat + peaks' holds 99.9% in {a} pieces; 'peaks' alone needs {b:,} of {N:,} for 99%  -> {'holds' if a == 2 and b > N / 2 else 'FAILS'}")
-    cnt = {k: res['water'][k][0] * (2 * 128 if k == 'cut in two' else 1) for k in NAMES}; k = min(cnt, key=cnt.get); print(f"F3  water: shortest is '{k}', {cnt[k]:,} of {1 << 14:,} ({cnt[k] / (1 << 14):.4%})  -> {'holds' if cnt[k] < 0.01 * (1 << 14) else 'FAILS'}")
-    cnt = {k: res['general'][k][0] * (2 * 512 if k == 'cut in two' else 1) for k in NAMES}; k = min(cnt, key=cnt.get); print(f"F4  general: the least any description needs for 99% is {cnt[k]:,} of {N:,} ('{k}', {cnt[k] / N:.4f} of the list)  -> {'holds' if cnt[k] > N / 2 else 'FAILS'}")
-    cnt = {k: res['magnets'][k][0] * (2 * 512 if k == 'cut in two' else 1) for k in NAMES}; k = min(cnt, key=cnt.get); print(f"    magnets (as measured): shortest is '{k}', {cnt[k]:,} of {N:,} ({cnt[k] / N:.4%}); the peaks alone need {res['magnets']['peaks'][0]:,}")
-    print("\nAfter the fact (added because F4 failed; measured, no pass mark). For 99%, of a list of 262,144 numbers:")
-    print(f"   {'field':<22}{'peaks':>10}{'cut: patterns of 512':>23}{'cut: numbers':>15}{'least of the six':>19}{'share':>8}")
-    deep = {}
-    for name, psi in [('line, 18 layers', g)] + [(f'line, {L} layers', general_field(n, L, np.random.default_rng(28 + L))) for L in (36, 54, 72, 108)] + [('random numbers', (lambda x: x / np.linalg.norm(x))(np.random.default_rng(2028).standard_normal(N)))]:
-        r = describe(psi, n); c = {k: r[k][0] * (1024 if k == 'cut in two' else 1) for k in NAMES}; k = min(c, key=c.get); deep[name] = (psi, r, c[k])
-        print(f"   {name:<22}{r['peaks'][0]:>10,}{r['cut in two'][0]:>23,}{c['cut in two']:>15,}{c[k]:>19,}{c[k] / N:>8.4f}")
-    print("   (a sparse piece is a place and a value, so pieces over half the list's count are longer than the list)")
-    print("\nWhat it says: a shape is a description. It is short when the field is simple in the words of that description")
-    print("(flat with a spike; a few peaks; two halves that hardly depend on each other), and which words work differs")
-    print("from field to field. The line after 18 layers still had such a shape, which the reading F4 had not expected:")
-    print("its two halves depend little on each other. With more layers that shape goes, and the count for the line")
-    print("after 108 layers and for random numbers is given above. The tables of experiments 8-17, 'keep each piece")
-    print("once' (23) and the arrows (24, 26) are descriptions of this kind too.")
-    views = []; last = 'line, 108 layers'
-    for name, m, psi, r in [(f[0], f[1], f[2], res[f[0]]) for f in fields[:3]] + [('general', n, g, res['general']), ('deep', n, deep[last][0], deep[last][1])]:
-        F = psi.reshape(box(m)) * np.sqrt(1 << m); i, rr, c = np.unravel_index(np.abs(F).argmax(), F.shape); f = lambda k: 2 * (1 << (m // 2)) if k == 'cut in two' else 2
-        best = min(NAMES, key=lambda k: r[k][0] * f(k)); nums = r[best][0] * f(best)
-        title = {'search': 'The search, halfway', 'water': 'Water', 'magnets': 'A chain of magnets', 'general': 'A line, 18 layers of links', 'deep': 'The same line, 108 layers'}[name]
-        sub = f"{nums:,} numbers describe it, not {1 << m:,}" if nums < (1 << m) else f"nothing shorter than its {1 << m:,} numbers"
-        views.append((title, sub, F[i], ((rr, c), 'the marked item') if name == 'search' else None))
-    path = 'out/shape_fields.png'; picture(views, path); print(f"\nPicture: {path} (for each field, the slice that holds its largest point). {time.time() - t0:.0f} s in all.")
-if __name__ == '__main__': main()
+    for L in LAYERS:
+        for d in range(draws):
+            turns = rng.uniform(-np.pi, np.pi, (L, N))
+            for k in S: res.setdefault((k, L), []).append(needed(run(S[k], turns), rng))
+    print(f"P2-P4  numbers that small tables need to hold 99% of the state (mean of {draws} algorithms; the list is {1 << N:,} numbers)")
+    print(f"    {'layers':>6} | " + " ".join(f"{k:>10}" for k in S) + " | the tables' size needed (middle algorithm): " + ", ".join(S))
+    mean = {}
+    for L in LAYERS:
+        for k in S: mean[k, L] = float(np.mean([r[0] for r in res[k, L]]))
+        print(f"    {L:>6} | " + " ".join(f"{mean[k, L]:>10,.0f}" for k in S) + " | " + " ".join(f"{int(np.median([r[1] for r in res[k, L]])):>4}" for k in S))
+    ok2 = all(0.67 <= mean['Moebius', L] / mean['band', L] <= 1.5 for L in LAYERS)
+    ok3 = all(mean['line', L] <= mean['ring', L] <= min(mean['band', L], mean['Moebius', L]) for L in (2, 3)) and all(mean['Ramanujan', L] >= 0.67 * max(mean['band', L], mean['Moebius', L]) for L in LAYERS)
+    ok4 = all(mean[k, 4] >= (1 << N) / 4 for k in ('band', 'Moebius', 'Ramanujan'))
+    print(f"    P2 (the twist changes nothing) {'holds' if ok2 else 'FAILS'}   P3 (more links, more memory; the well-mixing pattern no cheaper) {'holds' if ok3 else 'FAILS'}   P4 (by 4 layers no three-link shape is far under the list) {'holds' if ok4 else 'FAILS'}")
+    print(f"\nReading: P1 {'holds' if ok1 else 'FAILS'}, P2 {'holds' if ok2 else 'FAILS'}, P3 {'holds' if ok3 else 'FAILS'}, P4 {'holds' if ok4 else 'FAILS'}.   [{time.time() - t00:.0f} s]")
+
+if __name__ == '__main__': main(practice=len(sys.argv) > 1 and sys.argv[1] == 'practice')
