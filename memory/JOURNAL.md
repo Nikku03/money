@@ -690,3 +690,30 @@ calls).
   events of 73 companies; Corcept's Dec 17 line is still the stale date). Bank check: 0 errors, 29 warnings.
 - Explorer Version 58 (213 strings scrubbed; five dollar signs left, all headlines or a filing's own figure).
 
+## 2026-12-16 the before-open check of Wednesday (fired 13:10Z)
+
+- **The scan of Tuesday's close (Dec 15) was never recorded.** Yahoo's daily bars for stocks had an empty
+  close from 03:57Z until some time between 13:11Z and 13:33Z on Dec 16 (polled at 04:45Z, 07:02Z, 10:00Z,
+  13:11Z, 13:14Z: 0 of 20 each time; 13:33Z: 20 of 20). The engine writes no scan after 13:30Z on the next
+  weekday (`scan.OPEN_UTC`), and a run takes 33 minutes, so there was no way to record it. W1c and the
+  moonshot record have no reading for Dec 15. The prices were re-read afterwards (`scan run --refresh`), so
+  the bank holds Tuesday's close. Three checks in a row (after the close, before the open, and the watch of
+  each) were made against the Dec 14 scan. A fix in code (use the chart's regular-market price when the
+  daily bar's close is empty) was put to the person at 10:00Z and is unanswered.
+- Desk note `research/desk/2026-12-14/2026-12-16T1333Z.json`: four themes, twelve singles, nine unexplained,
+  no calls. The test named for the consumer theme arrived (Census, 13:30Z): flat sales, but gasoline -5.3%
+  and everything outside cars and gasoline +0.7%. The Census table is a PDF the engine's reader will not
+  open (`not a web page`); it was read with `brain.net.fetch` and pypdf, and the note says so.
+- Cases: 249bb8a0 (Jabil, first-hand), d1a76f80 (Icahn Enterprises' tender, first-hand), eaf1278e (Praxis's
+  complete response letter: press only, with leads: the page read is the company's wire release on a press
+  site and no 8-K was on file at 13:40Z). **A correction to the note, which cannot be edited:** its theme 4
+  says 'verified from the companies' own releases'; that holds for Alkermes (its filing). For Xenon and
+  Praxis the pages read are copies of their releases on a press site, which the detective grades as press.
+  Check for their 8-Ks at the next check and say so in the next note.
+- A new retail-sales case could not be opened: the detective needs a company as a party. The Census page is
+  cited in the note as a record with a quote the engine found.
+- Dividend dates explain part of three lenders' falls (ARCC 2.6 points, OCSL 2.8, TSLX 2.5, all ex-dividend
+  on Dec 15); FSK's last date was Dec 1, so its fall is not that.
+- Desk score unchanged: 7 calls, 5 judged, 5 right; under 30 it says nothing. Explorer Version 59 (213
+  strings scrubbed; one headline withheld because it stated a share price; the six dollar signs left are
+  company figures, deal sizes or market forecasts).

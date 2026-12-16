@@ -604,8 +604,35 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T0428Z.json`, after Tuesday's close)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T1333Z.json`, before Wednesday's open)
 
+- Wed 2026-12-16, before the open (watch 13:33Z, **still against the Dec 14 scan: the Dec 15 scan was never
+  recorded**, see the journal). SPY -0.6%, QQQ +0.6%, IWM -1.2% since Monday's close (about +0.7%, +1.4%,
+  +0.5% on Tuesday's close); 13 outside 9-in-10 (ANNX -39.4%, ABSI -29.8%, XENE +24.6%, IEP -22.7%, ALKS
+  +13.4%, JBL +20.0%, KMTS, ACI, WOR +13.8%, FSK -6.4%, RLAY, IMMR, IRDM), 116 outside 2-in-3; no market-wide
+  move or rising fear flagged. Four themes, no calls. (1) **Jabil (verified, case 249bb8a0 first-hand)**:
+  revenue $12.5bn against a promise of $10.6-11.4bn (habit's guess $11.59bn; top of its 9-in-10 range
+  $12.48bn); year raised from $44.5bn to $50.4bn; AI-related revenue about $27.6bn, +92% (from ~40% to ~55%
+  of revenue: nine tenths of the year's growth); balance sheet +$7.7bn in a quarter, payables $20.0bn on
+  $1.3bn of equity. FLEX +11.3%, SANM +9.3% with it (Flex spins off its cloud and power business Jan 4,
+  2027). (2) **Chips (reported)**: China's state agency, relayed second-hand, said the U.S. president is
+  open to more chip exports (no list, no U.S. statement); AMD about +7%, MU +4.7%, NVDA +1.6% before the
+  open; my inference: if the November rules behind Oracle's $13.3bn refunds are export rules, this bears on
+  them. Reported: 56% of surveyed fund managers expect a cloud giant to cut capital spending within six
+  months; MU reports Thu with ~$62bn expected. (3) **The consumer, after the test (inferred)**: Census,
+  13:30Z: November retail sales 0.0% ($748.7bn, +6.2% on the year), but gasoline stations -5.3%; excluding
+  cars and gasoline +0.7% (Oct +0.4%); restaurants +0.8%; car dealers 0.0% and +0.3% on the year; building
+  materials -0.1%. So the two-day fall of stores and restaurants was not a weak November; what is left is
+  the cost of money and credit (my inference). The group had not recovered minutes after the release.
+  (4) **Drug data (verified for Alkermes; Xenon and Praxis from their releases as carried by a press
+  site)**: XENE Phase 3 depression met its endpoint (19.8% stopped for side effects against 1.7%); ALKS
+  Phase 2 hypersomnia; **PRAX: FDA complete response letter for relutrigine on Dec 15, eleven days before
+  its Dec 27 date** (case eaf1278e, press only until it files; its Jan 29, 2027 date stands). Singles: IEP
+  (case d1a76f80, first-hand: tender for up to $300m of its 2029/2030 notes at $500-570 per $1,000;
+  reported: cut to B3, negative; the $1.4bn due May 2027 is not in the offer), WOR, IRDM, KMTS, ACI, HEI
+  -7.0% (flight-support growth slowing), PFE, ARCC (dividend), EYPT (cuts 59% of staff). Unexplained: FSK,
+  IMMR, VIRT, GYRE, TOP, SGP, BKD, MCS; SIGA's reading is one trade. No new filing from ORCL, NVDA, COF,
+  AXP, ALL, MET, PFG, APO, PRU, LNC, BHF. Explorer Version 59.
 - Tue 2026-12-15, after the close (watch read 04:28Z Dec 16 **against the Dec 14 scan**: Yahoo had not posted
   Tuesday's closing bars for stocks, each close empty, so the Dec 15 scan was not made at the usual hour; see
   the journal). Reported: S&P 500 -1.3% to 6,893, Dow -1.6%, Nasdaq Composite -0.9%; the Dow and the Nasdaq

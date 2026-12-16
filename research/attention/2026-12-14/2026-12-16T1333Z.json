@@ -1,0 +1,916 @@
+{
+ "check": "2026-12-16T1333Z",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-16T13:39:26Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 154,
+ "focus": [
+  {
+   "t": "ABSI",
+   "company": "Absci Corp",
+   "move": -0.29752918287937735,
+   "z": -4.696729295730127,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7864437027193428,
+   "parts": {
+    "surprise": 0.937,
+    "unexplained": 0.944,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-15T12:03Z",
+    "4 stories name it",
+    "in the last note's theme \"Drug data: Annexon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\"",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.16845182501394834,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-15T12:03:08Z",
+     "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+     "key": [
+      "ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL).",
+      "If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive.",
+      "Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+      "Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m.",
+      "A webcast of the conference call can be accessed at investors.absci.com.",
+      "Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy."
+     ],
+     "text": "EX-99.1 2 exhibit991-26x12x15pr.htm EX-99.1 Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregate interim data ABS-201 has the potential to be the first regenerative mechanism for pattern hair loss Conference call and webcast scheduled for 8:00 a.m. ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL). Key interim data from the ongoing trial, which remains blinded at the participant-level, are summarized below: Interim Proof-of-Concept Data \u2022The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm\u00b2 in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm\u00b2 in total hair count (THC) at 26 weeks. \u2022The higher dose cohorts (600mg and 1200mg) also demonstrated a trend for increasing TAHC and THC at earlier time points consistent with the mechanism of action. \u2022These data support a regenerative, biphasic effect of ABS-201 on all key hair growth parameters. Safety, Pharmacokinetics (PK), and Immunogenicity \u2022Blinded, aggregate interim data suggest study drug was well-tolerated and exhibited a favorable safety and tolerability profile. \u2022No treatment-related serious adverse events were reported. \u2022The majority of the reported adverse events in the SAD and MAD cohorts were graded as mild. \u2022PK data continue to support an estimated half-life for ABS-201 of at least 65 days, consistent with the potential for dosing two or three times for a course of treatment. \u2022No apparent impact of anti-drug antibodies (ADAs) on PK was observed based on the interim data. Additional data for these parameters from all dose cohorts will be shared on a live conference call today beginning at 8:00 a.m. Eastern Time. Exhibit 99.1 \u201cThis interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive. The totality of these data support the potential for a new, regenerative therapy for pattern hair loss and build on prior preclinical studies demonstrating the effects of ABS-201 on hair follicle stem and progenitor cells in human scalp tissue. To me, these findings suggest that prolactin receptor inhibition may not only increase non-vellus hair growth but also have the potential to reverse follicular miniaturization and reactivate dormant hair follicles. This is particularly exciting given the significant unmet need for more effective treatment options for pattern hair loss.\u201d \u2014 Dr. Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027. Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m. Eastern Time / 5:00 a.m. Pacific Time. A webcast of the conference call can be accessed at investors.absci.com. The webcast will be archived and available for replay for at least 90 days after the event. About Pattern Hair Loss (PHL) Male-pattern and female-pattern hair loss affects approximately 80 million Americans. The condition causes crown balding and receding hairlines in men, and progressive hair thinning in women. Current FDA-approved treatments show limited efficacy, require daily administration, and carry notable side effects, leaving patients with limited therapeutic options. Despite dissatisfaction with standard of care, there has been little innovation in PHL treatment options over the past three decades. About ABS-201 ABS-201 is a novel therapeutic antibody AI-designed to inhibit prolactin receptor signaling. In preclinical studies, ABS-201 has shown the ability to regenerate and protect hair follicle stem cells and to upregulate key hair growth factors in human scalp biopsies. Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy. The safety and efficacy of ABS-201 is currently being evaluated in the ongoing Phase 1/2a HEADLINE clinical trial. About the HEADLINE Trial The HEADLINE trial (NCT07317544) is a Phase 1/2a, randomized, double-blind, placebo-controlled, first-in-human clinical trial evaluating the safety, tolerability, and preliminary proof-of-concept of an investigational treatment in participants with or without pattern hair loss. In the single ascending dose (SAD) phase of the trial, participants received IV doses of 150 mg, 450 mg, 900 mg, or 1800 mg of ABS-201 or placebo. The multiple-ascending dose (MAD) phase is evaluating doses of 300 mg, 600 mg, and 1200 mg SC (subcutaneous), or matching placebo. The primary endpoints are safety and tolerability. Secondary endpoints include pharmacokinetics, pharmacodynamics, immunogenicity, target area hair count (TAHC), total hair count (THC) which includes non-vellus as well as thin(vellus+new) hairs, target area hair width (TAHW), target area da"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/absci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trialabsci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trial/cN56HHdRaRe?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T03:26:00Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.00% SPY0.65% QQQ1.44% Trending AG11.38% BCRX0.69% COHR4.42% EXK14.18% SCHW0.21% TTD3.96% PRAX15.09% SOXS13.24% AMD6.74% ANTD7.40% HomeNewsMarketsEquityABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares Advertisement|Remove ads.",
+      "ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds.",
+      "In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Aashika Suresh\u00b7Stocktwits Published Dec 15, 2026 | 10:26 PM EST Share \u00b7 Add us on The purchase totaled $49.8 million via its ARK Innovation ETF and ARK Genomic Revolution ETF.",
+      "Shares of Absci Corp. (ABSI) plunged more than 33% at close on Tuesday, its steepest decline on record, despite its first clinical trial results in an experimental hair growth drug showing seemingly positive results, but recovered overnight.",
+      "The asset management firm bought 5,597,595 ABSI shares worth roughly $38.4 million via its ARK Innovation ETF (ARKK) and another 1,666,635 shares worth $11.4 million via its ARK Genomic Revolution ETF (ARKG).",
+      "ABSI Stock: Retail Stance On Stocktwits, retail sentiment around ABSI stock jumped from \u2018neutral\u2019 to \u2018extremely bullish\u2019 over 24 hours amid an increase of nearly 3,742% in message volumes."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.00% SPY0.65% QQQ1.44% Trending AG11.38% BCRX0.69% COHR4.42% EXK14.18% SCHW0.21% TTD3.96% PRAX15.09% SOXS13.24% AMD6.74% ANTD7.40% HomeNewsMarketsEquityABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares Advertisement|Remove ads. ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds. In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Aashika Suresh\u00b7Stocktwits Published Dec 15, 2026 | 10:26 PM EST Share \u00b7 Add us on The purchase totaled $49.8 million via its ARK Innovation ETF and ARK Genomic Revolution ETF. The company reported positive interim Phase 2a data for its experimental pattern hair loss treatment, ABS-201. JPMorgan analyst Brian Cheng said it was surprising that the company\u2019s results focused on week 26, not week 13 from the low-dose cohort. Advertisement|Remove ads. Shares of Absci Corp. (ABSI) plunged more than 33% at close on Tuesday, its steepest decline on record, despite its first clinical trial results in an experimental hair growth drug showing seemingly positive results, but recovered overnight. However, Cathie Wood\u2019s ARK Investment Management bought into the dip, purchasing shares worth $49.8 million in the company. ARK Invest Bets Big On Absci Read Next Anthropic Will \u2018Lead The Way\u2019 Citi\u2019s Heath Terry Says \u2014 But AI Won\u2019t Be A \u2018Winner-Take-All\u2019 Market Harshita Tyagi On Tuesday, ARK Investment Management purchased 7,264,230 shares in ABSI stock across two exchange-traded funds. The asset management firm bought 5,597,595 ABSI shares worth roughly $38.4 million via its ARK Innovation ETF (ARKK) and another 1,666,635 shares worth $11.4 million via its ARK Genomic Revolution ETF (ARKG). The transactions put the total purchase value at $49.8 million. Advertisement|Remove ads. Meanwhile, the firm offloaded shares in technology companies, including Nvidia Corp. (NVDA), Meta Platforms (META), and Amazon.com Inc. (AMZN), among others. Absci\u2019s Latest Trial Results The biologics company reported positive interim Phase 2a data for its experimental pattern hair loss treatment, ABS-201. The results showed significant hair growth after about 26 weeks in patients receiving its lowest dose, although Bloomberg reported that the findings were based on just seven people who got the drug and two who received a placebo. According to The Fly, JPMorgan analyst Brian Cheng said it was surprising that the company\u2019s results focused on week 26, not week 13, from the low-dose cohort. Advertisement|Remove ads. The firm noted that the low dose delivered 29.1 non-vellus hair count growth for week 26, meeting the placebo-adjusted absolute target area hair count bar for success in the 20s range. The analyst also said ABS-201's safety profile appeared favorable. JPMorgan has an \u2018Overweight\u2019 rating on the shares. ABSI Stock: Retail Stance On Stocktwits, retail sentiment around ABSI stock jumped from \u2018neutral\u2019 to \u2018extremely bullish\u2019 over 24 hours amid an increase of nearly 3,742% in message volumes. The stock was also among the top trending tickers on Stocktwits at the time of writing. Advertisement|Remove ads. One user said, \u201c$ABSI Just imagine for a second: if someone actually cracks the code on a real hair loss cure, we aren't talking about a multi-billion dollar market\u2014we are talking about a multi-trillion dollar opportunity. Today, Absci showed real clinical proof of that potential. Looking at where the stock is trading right now after shaking out weak hands this morning, do you honestly think this valuation is justified?\u201d Another user said, \u201c$ABSI readout is on the table stock nosedive. Analyst will voice their recommendations/opinions w"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/6abee3c6-6918-3f2f-9a38-d2c5242958d9/absci-plummets%2C-helping-the.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "| **ABSI** | Absci | ABS-101 (IBD), ABS-201 (alopecia) | Ph 1 / 1-2a | $1.6B | **Beta 2.44** \u2014 highest of the group | | HK-listed | Insilico Medicine | Rentosertib (ISM001-055), IPF | **Phase 3** registered Jul 2026 | \u2014 | Positive Ph2a. $293M HK IPO, ~$100M Lilly ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| ticker | company \u00b7 AI approach | next catalyst | timing | what kind of event | |---|---|---|---|---| | **ABSI** | Absci \u00b7 generative-AI antibody design | **ABS-201 interim proof-of-concept** \u2014 the first human test of whether it regrows hair | **2H 2026** (full data early 2027) | **Real efficacy binary.** $9.54, $1.6B cap, beta 2.44, ~$34M/day. Undated \u2014 could lan..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "**Bottom line:** the one AI name with a genuine efficacy binary is **ABSI**, and its date isn't fixed. The best-*structured* opportunity is the early-November earnings cluster, where AI-bio names fall squarely inside the only universe with a measured edge. That's five weeks out \u2014 enough time to rebuild the panel and run the pro..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.696729295730127,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      0.01243
+     ],
+     [
+      "ABCL",
+      0.49,
+      -0.00352
+     ],
+     [
+      "RXRX",
+      0.48,
+      -0.01444
+     ],
+     [
+      "BEAM",
+      0.48,
+      0.03663
+     ],
+     [
+      "SANA",
+      0.44,
+      0.04933
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ANNX",
+   "company": "Annexon, Inc.",
+   "move": -0.3935802469135802,
+   "z": -8.029234682119712,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7381004243981576,
+   "parts": {
+    "surprise": 0.973,
+    "unexplained": 0.981,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.6
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-15T21:06Z",
+    "2 stories name it",
+    "in the last note's theme \"Drug data: Annexon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\"",
+    "cash covers about 2.1 quarters of losses"
+   ],
+   "attention": 0.11259408140073011,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-15T21:06:02Z",
+     "title": "Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981dex991.htm",
+     "key": [
+      "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027.",
+      "Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect.",
+      "Vonaprument continues to be generally well-tolerated and ARCHER II well-executed.",
+      "The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA.",
+      "About Vonaprument (formerly ANX007) Vonaprument is a clinical-stage investigational antigen-binding fragment (Fab) designed as a first-in-kind therapeutic to selectively inhibit C1q, the initiating molecule of the classical complement pathway and a key driver of neurodegeneration.",
+      "Food and Drug Administration (FDA) and is the first therapeutic candidate for GA to receive Priority Medicine (PRIME) designation from the EMA."
+     ],
+     "text": "EX-99.1 2 d151981dex991.htm EX-99.1 Exhibit 99.1 Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint Independent Data Monitoring Committee Determined ARCHER II Cleared Efficacy Futility Analysis and Safety Review Topline Data for the Overall Analysis and Both Substudies at Month 24 Expected in the Third Quarter of 2027 BRISBANE, Calif., December 15, 2026 \u2013 Annexon, Inc. (Nasdaq: ANNX), a biopharmaceutical company advancing the next generation platform of targeted immunotherapies for multiple neuroinflammatory diseases that impact nearly 10 million people worldwide, today announced that its Phase 3 ARCHER II trial of vonaprument for the treatment of dry age-related macular degeneration (AMD) with geographic atrophy (GA) will continue fully masked to Month 24 in accordance with the recommendation by the trial\u2019s independent Data Monitoring Committee (DMC). ARCHER II was designed with established thresholds for statistical powering at prespecified dual primary endpoints at Month 15 and 24. The DMC determined that ARCHER II did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and passed its safety review, recommending continuation to Month 24. Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027. ARCHER II remains well-positioned and powered to assess vision protection at Month 24. Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect. Based on the Phase 2 findings, Annexon anticipates greater separation between vonaprument and sham with longer treatment, particularly as patients with less severe disease experience vision loss over time. These patients demonstrated the greatest vision protection with vonaprument in Phase 2. Vonaprument continues to be generally well-tolerated and ARCHER II well-executed. Patient retention and engagement remain strong, with approximately 90% of the 659 enrolled patients remaining on study through Month 15, and active enrollment by eligible patients who have completed their Month 24 visit in the open-label extension study evaluating the long-term safety and benefit of monthly vonaprument treatment. \u201cARCHER II is designed to capture the potential for greater vision protection with longer treatment across a broad population of patients with GA,\u201d said Douglas Love, President and Chief Executive Officer of Annexon. \u201cIn Phase 2, we saw the greatest benefit in patients with more vision to preserve, underscoring the importance of intervening earlier in the course of disease. The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA. We look forward to reporting topline Month 24 data in the third quarter of 2027.\u201d GA is a neurodegenerative eye disease and a leading cause of blindness affecting more than 8 million people worldwide. The progressive disease causes irreversible damage to the retina and loss of central vision. Vonaprument is designed to protect photoreceptor cells and retinal function by blocking C1q, the initiating molecule of the classical complement cascade, and a key driver of neurodegeneration. Vonaprument has received Fast Track designation from the U.S. Food and Drug Administration and is the only GA program to receive PRIME designation from the European Medicines Agency (EMA). If approved, vonaprument would be the first and only vision-preserving treatment for GA with the potential to serve millions of patients worldwide. About Vonaprument (formerly ANX007) Vonaprument is a clinical-stage investigational antigen-binding fragment (Fab) designed as a first-in-kind therapeutic to selectively inhibit C1q, the initiating molecule of the classical complement pathway and a key driver of neurodegeneration. It is formulated for intravitreal (IVT) administration, with the potential to be the first targeted vision-preserving therapy for GA. Vonaprument involves a differentiated neuroprotective approach designed to protect photoreceptor cells and retinal function by blocking C1q and the entire classical pathway, while allowing for normal immune activity of the lectin and alternative complement pathways. Vonaprument has been granted Fast Track designation from the U.S. Food and Drug Administration (FDA) and is the first therapeutic candidate for GA to receive Priority Medicine (PRIME) designation from the EMA. Vonaprument was also selected by the EMA for the exclusive Product Development Coordinator (PDC) pilot launched in July 2025 to assist PRIME designation holders in navigating regulatory interactions, including expedited scientific advice, Marketing Authorisation Application submission readiness activities, and ad-hoc queries throughout the development program. About the Phase 2 ARCHER Trial ARCHER is a successfully completed, randomized, multi-center, double-masked, sham-controlled Phase 2 trial that evaluated vonaprument in a broad population of patients with GA. Across multiple measures, vonaprument consistently preserved visual function and ellipsoid zone retinal structure, reinforcing the therapeutic potential of protecting photoreceptor health early in disease progression. Vonaprument provided significant, time and dose-dependent protection from vision loss as measured by confirmed best corrected visual acuity (BCVA) \u226515-letter loss, a widely accepted and clinically meaningful functional endpoint. Significant protection from vision loss was also shown in other prespecified measures of BCVA and visual function, including low luminance visual acuity (LLVA) and low luminance visual deficit (LLVD). Vonaprument was generally well-"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/why-did-annx-stock-slump-36-after-hours/cN56pWvRaRG?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T00:01:57Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.00% SPY0.62% QQQ1.45% Trending AG11.38% BCRX0.69% COHR4.46% EXK14.18% SCHW0.21% TTD3.96% PRAX15.68% SOXS13.09% AMD6.71% ANTD8.78% HomeNewsMarketsEquityWhy Did ANNX Stock Slump 36% After-Hours?",
+      "Why Did ANNX Stock Slump 36% After-Hours?",
+      "Shares of Annexon (ANNX) slumped in after-hours trading on Tuesday after the company said its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold.",
+      "Read Next Anthropic Will \u2018Lead The Way\u2019 Citi\u2019s Heath Terry Says \u2014 But AI Won\u2019t Be A \u2018Winner-Take-All\u2019 Market Harshita Tyagi ANNX stock closed the regular session down 2.3% before slipping 36% after hours.",
+      "How Did ANNX Retail Traders React?",
+      "On Stocktwits, retail sentiment around ANNX stock remained \u2018extremely bullish\u2019 over the past 24 hours, with chatter staying at \u2018extremely high\u2019 levels."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.00% SPY0.62% QQQ1.45% Trending AG11.38% BCRX0.69% COHR4.46% EXK14.18% SCHW0.21% TTD3.96% PRAX15.68% SOXS13.09% AMD6.71% ANTD8.78% HomeNewsMarketsEquityWhy Did ANNX Stock Slump 36% After-Hours? Advertisement|Remove ads. Why Did ANNX Stock Slump 36% After-Hours? Annexon said that its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold. In this photo illustration, the Annexon Biosciences logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images) Anan Ashraf\u00b7Stocktwits Published Dec 15, 2026 | 7:01 PM EST Share \u00b7 Add us on An independent Data Monitoring Committee has recommended that the study continue fully masked to the Month 24 primary analysis, the company said. Annexon said the progressive nature of geographic atrophy means additional vision-loss events are expected to accumulate over the final nine months, which could improve the chance of detecting a treatment effect at Month 24. The delay pushes a major value-inflection point for Annexon\u2019s ophthalmology program further into 2027. Advertisement|Remove ads. Shares of Annexon (ANNX) slumped in after-hours trading on Tuesday after the company said its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold. An independent Data Monitoring Committee has recommended the study continue fully masked to the Month 24 primary analysis, the company said. Annexon is developing vonaprument in geographic atrophy, an advanced, late-stage form of dry age-related macular degeneration (AMD), where patches of light-sensitive cells and supporting tissue in the eye\u2019s macula break down and cause gradual, irreversible central vision loss. Read Next Anthropic Will \u2018Lead The Way\u2019 Citi\u2019s Heath Terry Says \u2014 But AI Won\u2019t Be A \u2018Winner-Take-All\u2019 Market Harshita Tyagi ANNX stock closed the regular session down 2.3% before slipping 36% after hours. Advertisement|Remove ads. What The Data Monitoring Committee Found ARCHER II is a global, double-masked, sham-controlled trial that enrolled 659 patients with geographic atrophy secondary to dry age-related macular degeneration. The trial\u2019s dual primary endpoints measure how many patients lose at least 15 letters of visual acuity by Month 15 and Month 24. The data monitoring committee said the study missed the Month 15 threshold but did not hit futility criteria and raised no safety concerns that would stop the trial. About 90% of patients remained on study through Month 15, and the company said vonaprument continued to be generally well tolerated. Why the Company Is Continuing Vonaprument Testing? Annexon said the progressive nature of geographic atrophy means additional vision-loss events are expected to accumulate over the final nine months, which could improve the chance of detecting a treatment effect at Month 24. The company also pointed to mid-stage trial data in which greater separation between vonaprument and placebo appeared with longer treatment, particularly in patients with less advanced disease. Advertisement|Remove ads. Topline results from the overall study and two substudies, structured to support potential European and U.S. registration pathways, are now expected in the third quarter of 2027. A successful Month 24 result would support vonaprument as a potential first vision-preserving therapy for the condition; it already carries Fast Track designation from the FDA and PRIME designation from the EMA. The delay pushes a major value-inflection point for Annexon\u2019s ophthalmology program further into 2027, leaving the company\u2019s other late-stage asset, tanruprubart for Guillain-Barr\u00e9 syndrome, as the nearer-term regulatory focus. How Did ANNX Retail Traders React? On Stocktwits, retail sentiment around ANNX stock remained \u2018extremely bullish\u2019 over the past 24 hours, with chatter staying at \u2018extremely high\u2019 levels. A Stocktwit"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/annexon-announces-vonaprument-phase-3-210100258.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T21:01:00Z",
+     "key": [
+      "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027.",
+      "Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect.",
+      "Vonaprument continues to be generally well-tolerated and ARCHER II well-executed.",
+      "The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,001.75 +42.00 +0.60% Dow Futures 48,125.00 -18.00 -0.04% Nasdaq Futures 26,389.00 +372.75 +1.43% Russell 2000 Futures 2,617.30 +10.20 +0.39% 10-Yr Bond 4.8710 +0.0320 +0.66% VIX 24.49 -0.91 -3.58% Bitcoin USD 43,839.34 -1,928.88 -4.21% Gold 3,658.90 -79.20 -2.12% Crude Oil 77.96 +1.88 +2.47% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint Annexon Biosciences Tue, December 15, 2026 at 1:01 PM PST 8 min read ANNX -35.38% Annexon Biosciences Independent Data Monitoring Committee Determined ARCHER II Cleared Efficacy Futility Analysis and Safety Review Topline Data for the Overall Analysis and Both Substudies at Month 24 Expected in the Third Quarter of 2027 BRISBANE, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Annexon, Inc. (Nasdaq: ANNX), a biopharmaceutical company advancing the next generation platform of targeted immunotherapies for multiple neuroinflammatory diseases that impact nearly 10 million people worldwide, today announced that its Phase 3 ARCHER II trial of vonaprument for the treatment of dry age-related macular degeneration (AMD) with geographic atrophy (GA) will continue fully masked to Month 24 in accordance with the recommendation by the trial's independent Data Monitoring Committee (DMC). ARCHER II was designed with established thresholds for statistical powering at prespecified dual primary endpoints at Month 15 and 24. The DMC determined that ARCHER II did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and passed its safety review, recommending continuation to Month 24. Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027. ARCHER II remains well-positioned and powered to assess vision protection at Month 24. Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect. Based on the Phase 2 findings, Annexon anticipates greater separation between vonaprument and sham with longer treatment, particularly as patients with less severe disease experience vision loss over time. These patients demonstrated the greatest vision protection with vonaprument in Phase 2. Vonaprument continues to be generally well-tolerated and ARCHER II well-executed. Patient retention and engagement remain strong, with approximately 90% of the 659 enrolled patients remaining on study through Month 15, and active enrollment by eligible patients who have completed their Month 24 visit in the open-label extension study evaluating the long-term safety and benefit of monthly vonaprument treatment. \"ARCHER II is designed to capture the potential for greater vision protection with longer treatment across a broad population of patients with GA,\" said Douglas Love, President and Chief Executive Officer of Annexon. \"In Phase 2, we saw the greatest benefit in patients with more vision to preserve, underscoring the importance of intervening earlier in the course of disease. The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA. We look forward to reporting topline Month 24 data in the third quarter of 2027.\" GA is a neurodegenerative eye disease and a leading cause of blindness affecting more than 8 million people worldwide. The prog"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...filings for several companies before the scan's refresh (stale cache); after the refresh `desk.filing_text` found LULU, SNPS, AVAV, GME, BRZE, CASY results 8-Ks. SAIL, NVDA, COGT, ANNX, MOD still show no new filings as of ~04:30Z Dec 9. - WebSearch found no cause for Annexon (\"no company news\") or Jack Henry; O-I Glass put down by press to sector-wide weakness in materials and packaging. Search summaries carried prices: do not copy pric..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "me",
+     "text": "- \"NLST 2 in 3: -14.3%.. +18.9% \u2026 20%+ day 6.1% why: \u2026 25 days of 10%+ in a year\" - \"ANNX 2 in 3: -14.2%.. +18.7% \u2026 20%+ day 15.3% why: moved about 16.5% a day over its last five sessions, 31% against the market on the last one\" - \"SLNH \u2026 20%+ day 15.6%\" - \"FWDI \u2026 20%+ day 12.2% \u2026 results due within eight days\" - Score: \"2026-12-01 to 2026-12-..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...: Annexon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\" (ANNX, ABSI, MANE, RLAY, KOD, SLS). - (t4, verified) \"Security: Allstate is the fourth insurance or retirement company in five days with an incident on file, the first to say it believes the attacks were AI-driven, and it found them on the same day as MetLife\" ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -8.029234682119712,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.46,
+      0.00431
+     ],
+     [
+      "PTCT",
+      0.44,
+      -0.00932
+     ],
+     [
+      "DNTH",
+      0.43,
+      0.00061
+     ],
+     [
+      "VNDA",
+      0.42,
+      0.00644
+     ],
+     [
+      "IRON",
+      0.42,
+      0.00903
+     ]
+    ]
+   }
+  },
+  {
+   "t": "JBL",
+   "company": "JABIL INC",
+   "move": 0.2003053874146341,
+   "z": 8.581301683523353,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6589286821020914,
+   "parts": {
+    "surprise": 0.49,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.864
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "2 stories name it",
+    "76 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 4.4% against 0.3% usually"
+   ],
+   "attention": 0.05820810650944103,
+   "bars": null,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T12:33:12Z",
+     "title": "Jabil Posts First Quarter Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+     "key": [
+      "EX-99.1 2 jbl-20261216ex991.htm EX-99.1 Exhibit 99.1 Jabil Posts First Quarter Results Raises Fiscal 2027 Outlook ST.",
+      "PETERSBURG, Fla. \u2013 December 16, 2026 \u2013 Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027.",
+      "We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\u201d Second Quarter of Fiscal Year 2027 Outlook: \u2022Net revenue $11.5 billion to $12.5 billion \u2022U.S.",
+      "GAAP operating income $660 million to $740 million \u2022U.S.",
+      "Fiscal Year 2027 Outlook: \u2022Net revenue $50.4 billion \u2022Core operating margin (Non-GAAP) 6.5% \u2022Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \u201cU.S.",
+      "The statements in this release are based on current expectations, forecasts and assumptions involving risks and uncertainties that could cause actual outcomes and results to differ materially from our current expectations."
+     ],
+     "text": "EX-99.1 2 jbl-20261216ex991.htm EX-99.1 Exhibit 99.1 Jabil Posts First Quarter Results Raises Fiscal 2027 Outlook ST. PETERSBURG, Fla. \u2013 December 16, 2026 \u2013 Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027. First Quarter of Fiscal Year 2027 Highlights: \u2022Net revenue: $12.5 billion \u2022U.S. GAAP operating income: $598 million \u2022U.S. GAAP diluted earnings per share: $3.88 \u2022Core operating income (Non-GAAP): $735 million \u2022Core diluted earnings per share (Non-GAAP): $4.96 \u201cFiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS,\u201d said CEO Mike Dastoor. \u201cAccelerating customer demand, strong supply chain execution, share gains and new capacity performing better than planned drove the upside. Importantly, the strength was broad, with seven of our eight end markets growing year over year.\" \u201cGiven that momentum, we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow,\u201d Dastoor added. \u201cWe now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets. We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\u201d Second Quarter of Fiscal Year 2027 Outlook: \u2022Net revenue $11.5 billion to $12.5 billion \u2022U.S. GAAP operating income $660 million to $740 million \u2022U.S. GAAP diluted earnings per share $4.28 to $4.88 per diluted share \u2022Core operating income (Non-GAAP)(1) $715 million to $795 million \u2022Core diluted earnings per share (Non-GAAP)(1) $4.79 to $5.39 per diluted share (1)Core operating income and core diluted earnings per share exclude anticipated adjustments of $24 million for amortization of intangibles (or $0.21 per diluted share) and $31 million for stock-based compensation expense and related charges (or $0.30 per diluted share). Fiscal Year 2027 Outlook: \u2022Net revenue $50.4 billion \u2022Core operating margin (Non-GAAP) 6.5% \u2022Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \u201cU.S. GAAP\u201d means U.S. generally accepted accounting principles. Jabil defines core operating income as U.S. GAAP operating income less amortization of intangibles, stock-based compensation expense and related charges, restructuring, severance and related charges, distressed customer charges, loss on disposal of subsidiaries, settlement of receivables and related charges, impairment of notes receivable and related charges, goodwill impairment charges, business interruption and impairment charges, net, (gain) loss from the divestiture of businesses, acquisition and divestiture related charges, plus other components of net periodic benefit cost. Jabil defines core earnings as core operating income, less loss on debt extinguishment, loss (gain) on securities, other components of net periodic benefit cost, income (loss) from discontinued operations, gain (loss) on sale of discontinued operations and certain other expenses, net of tax and certain deferred tax valuation allowance charges. Jabil defines core diluted earnings per share as core earnings divided by the weighted average number of outstanding diluted shares as determined under U.S. GAAP. Jabil defines adjusted free cash flow as net cash provided by (used in) operating activities less net capital expenditures (acquisition of property, plant and equipment less proceeds and advances from sale of property, plant and equipment). Jabil reports core operating income, core earnings, core diluted earnings per share and adjusted free cash flow to provide investors an additional method for assessing operating income, earnings, diluted earnings per share and free cash flow from what it believes are its core manufacturing operations. See the accompanying reconciliation of Jabil\u2019s core operating income to its U.S. GAAP operating income, its calculation of core earnings and core diluted earnings per share to its U.S. GAAP net income and U.S. GAAP earnings per share and additional information in the supplemental information.) Forward Looking Statements: This release contains forward-looking statements, including those regarding our anticipated financial results for our first quarter of fiscal year 2027 and our guidance for future financial performance in our second quarter of fiscal year 2027 (including, net revenue, U.S. GAAP operating income, U.S. GAAP diluted earnings per share, core operating income (Non-GAAP), core diluted earnings per share (Non-GAAP) results and the components thereof, including but not limited to amortization of intangibles and stock-based compensation expense and related charges); our full year 2027 (including net revenue, core operating margin (Non-GAAP), core diluted earnings per share (Non-GAAP), the components thereof and adjusted free cash flow (Non-GAAP)) and our expectations for AI-related revenue. The statements in this release are based on current expectations, forecasts and assumptions involving risks and uncertainties that could cause actual outcomes and results to differ materially from our current expectations. Such factors include, but are not limited to: our determination as we finalize our financial results for our first quarter of fiscal year 2027 that our financial results and conditions differ from our current preliminary unaudited numbers set forth herein; scheduling production, managing growth and capital expenditures and maximizing the efficiency of our manufacturing capacity effectively; managing rapid declines or increases in customer demand and other related customer challenges that may occur; our dependence on a limited number of customers; our ability to purchase components efficiently and reliance on a limited number of suppliers for critical components"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-posts-first-quarter-results-123000632.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T12:30:00Z",
+     "key": [
+      "Jabil Posts First Quarter Results Business Wire Wed, December 16, 2026 at 4:30 AM PST 13 min read JBL +18.98% Raises Fiscal 2027 Outlook ST.",
+      "PETERSBURG, Fla., December 16, 2026--(BUSINESS WIRE)--Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027.",
+      "We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\" Second Quarter of Fiscal Year 2027 Outlook: \u2022 Net revenue $11.5 billion to $12.5 billion \u2022 U.S.",
+      "GAAP operating income $660 million to $740 million \u2022 U.S.",
+      "Fiscal Year 2027 Outlook: \u2022 Net revenue $50.4 billion \u2022 Core operating margin (Non-GAAP) 6.5% \u2022 Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022 Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \"U.S.",
+      "Jabil defines core operating income as U.S."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,002.25 +42.50 +0.61% Dow Futures 48,127.00 -16.00 -0.03% Nasdaq Futures 26,387.00 +370.75 +1.43% Russell 2000 Futures 2,617.40 +10.30 +0.40% 10-Yr Bond 4.8690 +0.0300 +0.62% VIX 24.49 -0.91 -3.58% Bitcoin USD 43,824.78 -1,943.44 -4.25% Gold 3,660.20 -77.90 -2.08% Crude Oil 77.95 +1.87 +2.46% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Jabil Posts First Quarter Results Business Wire Wed, December 16, 2026 at 4:30 AM PST 13 min read JBL +18.98% Raises Fiscal 2027 Outlook ST. PETERSBURG, Fla., December 16, 2026--(BUSINESS WIRE)--Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027. First Quarter of Fiscal Year 2027 Highlights: Net revenue: $12.5 billion U.S. GAAP operating income: $598 million U.S. GAAP diluted earnings per share: $3.88 Core operating income (Non-GAAP): $735 million Core diluted earnings per share (Non-GAAP): $4.96 \"Fiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS,\" said CEO Mike Dastoor. \"Accelerating customer demand, strong supply chain execution, share gains and new capacity performing better than planned drove the upside. Importantly, the strength was broad, with seven of our eight end markets growing year over year.\" \"Given that momentum, we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow,\" Dastoor added. \"We now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets. We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\" Second Quarter of Fiscal Year 2027 Outlook: \u2022 Net revenue $11.5 billion to $12.5 billion \u2022 U.S. GAAP operating income $660 million to $740 million \u2022 U.S. GAAP diluted earnings per share $4.28 to $4.88 per diluted share \u2022 Core operating income (Non-GAAP)(1) $715 million to $795 million \u2022 Core diluted earnings per share (Non-GAAP)(1) $4.79 to $5.39 per diluted share (1) Core operating income and core diluted earnings per share exclude anticipated adjustments of $24 million for amortization of intangibles (or $0.21 per diluted share) and $31 million for stock-based compensation expense and related charges (or $0.30 per diluted share). Fiscal Year 2027 Outlook: \u2022 Net revenue $50.4 billion \u2022 Core operating margin (Non-GAAP) 6.5% \u2022 Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022 Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \"U.S. GAAP\" means U.S. generally accepted accounting principles. Jabil defines core operating income as U.S. GAAP operating income less amortization of intangibles, stock-based compensation expense and related charges, restructuring, severance and related charges, distressed customer charges, loss on disposal of subsidiaries, settlement of receivables and related charges, impairment of notes receivable and related charges, goodwill impairment charges, business interruption and impairment charges, net, (gain) loss from the divestiture of businesses, acquisition and divestiture related charges, plus other components of net periodic benefit cost. Jabil defines core earnings as core operating income, less loss on debt extinguishment, loss (gain) on securities, other components of net periodic benefit cost, income (loss) from discontinued operations, gain (loss) on sale of discontinued operations and certain other expenses, net of tax and certain deferred tax valuation "
+    },
+    {
+     "url": "https://www.trefis.com/stock/jbl/articles/634844/how-will-jabil-stock-react-to-its-upcoming-earnings-3/2026-12-15?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T15:36:56Z",
+     "key": [
+      "December 15th, 2026 \u00b7 by Trefis Team JBLYTD+4.3%SPYYTD+1.8%QQQYTD+2.3% Analyze JBL \u2192 Jabil (NYSE:JBL) is set to report its earnings on Wednesday, December 16, 2026.",
+      "Over the last twelve months it generated $36.0 billion in revenue and $1.8 billion in operating profit, with net income of $1.0 billion.",
+      "What we can measure is how Jabil stock has reacted to its past earnings releases, which is useful context for anyone trading around the event.",
+      "See the earnings reaction history of all stocks Image from Unsplash The Post-Earnings Record For Jabil Stock Some observations on one-day (1D) post-earnings returns, measured from the last close before each release: There are 20 earnings releases in the last five years, with 11 positive and 9 negative one-day (1D) returns.",
+      "The median of the 11 positive 1D returns is 7.3%, and the median of the 9 negative ones is -6.7%.",
+      "The largest one-day reactions were 18.8% and -16.5%."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines How Will Jabil Stock React To Its Upcoming Earnings? December 15th, 2026 \u00b7 by Trefis Team JBLYTD+4.3%SPYYTD+1.8%QQQYTD+2.3% Analyze JBL \u2192 Jabil (NYSE:JBL) is set to report its earnings on Wednesday, December 16, 2026. The company has a market value of about $24.5 billion. Over the last twelve months it generated $36.0 billion in revenue and $1.8 billion in operating profit, with net income of $1.0 billion. Nobody knows how the market will take the numbers. What we can measure is how Jabil stock has reacted to its past earnings releases, which is useful context for anyone trading around the event. See the earnings reaction history of all stocks Image from Unsplash The Post-Earnings Record For Jabil Stock Some observations on one-day (1D) post-earnings returns, measured from the last close before each release: There are 20 earnings releases in the last five years, with 11 positive and 9 negative one-day (1D) returns. Positive 1D returns were seen 55% of the time. Over the last three years that share falls to 45%, across 11 releases. The median of the 11 positive 1D returns is 7.3%, and the median of the 9 negative ones is -6.7%. The largest one-day reactions were 18.8% and -16.5%. The table below shows the 1D, 5-day (5D) and 21-day (21D) returns after each release, followed by summary statistics. Earnings Date 1D 5D 21D 9/30/2026 -10.0% -3.0% -8.8% 6/17/2026 -0.1% -1.0% -19.8% 3/18/2026 -1.4% 5.7% 18.2% 12/17/2025 1.8% 10.6% 18.2% 9/25/2025 -6.7% -4.6% -8.3% 6/17/2025 8.9% 17.2% 22.9% 3/20/2025 3.1% 3.1% -3.2% 12/18/2024 7.3% 10.3% 25.1% 9/26/2024 11.7% 4.9% 10.2% 6/20/2024 -11.4% -11.1% -12.4% 3/15/2024 -16.5% -12.4% -10.0% 12/14/2023 13.1% 6.6% 4.0% 9/28/2023 18.8% 23.8% 15.9% 6/15/2023 5.0% 4.2% 13.1% 3/16/2023 -2.4% 2.5% 4.3% 12/15/2022 -5.9% -3.2% 7.9% 9/27/2022 2.2% 4.7% 15.2% 6/16/2022 -9.8% -10.1% -10.3% 3/16/2022 9.7% 10.6% 4.4% 12/16/2021 1.1% 7.2% 10.9% Statistic 1D 5D 21D # Positive 11 13 13 # Negative 9 7 7 Median Positive 7.3% 6.6% 13.1% Median Negative -6.7% -4.6% -10.0% Max Positive 18.8% 23.8% 25.1% Max Negative -16.5% -12.4% -19.8% Does The First Move Carry On? Another approach is to wait for the initial reaction and ask whether it tends to continue. The table below shows the correlation between the 1D return and the return over the following 5 and 21 trading days, and between the 5D return and the following 21 trading days. A value near 1 means the first move has tended to continue; near -1, to reverse; near 0, no consistent pattern. None of these correlations is strong enough to trade on: all are below 0.40 in absolute terms over five years, so the early post-earnings move has not reliably predicted what followed. History 1D vs next 5D 1D vs next 21D 5D vs next 21D 5 Years -0.24 -0.18 0.12 3 Years -0.13 0.10 0.48 Trading around earnings is a bet on a single event. If you want upside with a smoother ride than an individual stock such as JBL can offer, consider the Trefis High Quality (HQ) Portfolio: about 30 stocks selected for consistent cash generation, strong margins and resilient balance sheets, with a track record of outperforming a benchmark that combines the S&P 500, the S&P MidCap 400, and the Russell 2000. Invest with Trefis \u2192More Ideas \u2192 Active Movers # Ticker Company 1D Rtn YTD Rtn Highlights 1 SMMT Summit Therapeut"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-14",
+     "kind": "summary",
+     "text": "- Later: NUS and MOD desk calls judged at the close of Wed Dec 16; readout 3 on Fri Dec 18 (JBL, MU); rebuild the rest of the bank after the reset (accounts/releases for the universe, `mosaic read`, earnings index, full FDA history) \u2014 not by `brain ingest` over a universe; say what is missing rather than quote empty cards. 8. Current Work:..."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "- Later: NUS and MOD desk calls judged at the close of Wed Dec 16; JBL reports before the open Wed Dec 16 and MU on Thu Dec 17 (against-analyst readout 3 on Fri Dec 18); rebuild the rest of the bank after the reset (accounts/releases for the universe, `mosaic read`, earnings index, full FDA history) \u2014 not by `brain ingest` ov..."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "- Later: readout 3 on Dec 18 (JBL, MU); NUS and MOD desk calls judged at the close of Wed Dec 16; rebuild the rest of the bank after the reset (accounts/releases for the universe \u2014 hours; `mosaic read` 1\u20132 h; full FDA-dates history since 2011) \u2014 not to be run over a universe by `brain inge..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 8.581301683523353,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FLEX",
+      0.74,
+      0.11294
+     ],
+     [
+      "AEIS",
+      0.67,
+      0.03386
+     ],
+     [
+      "SANM",
+      0.67,
+      0.09326
+     ],
+     [
+      "BHE",
+      0.67,
+      -0.006
+     ],
+     [
+      "PLXS",
+      0.62,
+      0.00238
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RLAY",
+   "company": "Relay Therapeutics, Inc.",
+   "move": 0.1677681307456589,
+   "z": 4.744037135367272,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6390091381750056,
+   "parts": {
+    "surprise": 0.401,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-14T21:05Z",
+    "4 stories name it",
+    "in the last note's theme \"Drug data: Annexon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\"",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.04930514480727037,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-14T21:05:23Z",
+     "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+     "key": [
+      "All dose randomization data reported are as of the November 9, 2026 data cut-off date.",
+      "The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date."
+     ],
+     "text": "EX-99.1 2 rlay-ex99_1.htm EX-99.1 Exhibit 99.1 Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting Volumetric response rate (VRR) increased to 75% for the dose randomization group VRR was 61% as of the 12-week scans for the 400mg once-daily dose with initial tolerability data supporting its potential for chronic dosing FDA meeting confirmed eligibility for potential accelerated approval pathway for zovegalisib in a pooled patient population across PIK3CA-related overgrowth spectrum (PROS) and lymphatic malformations (LMs) Company anticipates topline registrational data by end 2027 Company to host conference call today, Monday, December 14, 2026, at 4:45 p.m. ET Cambridge, Mass. \u2013 December 14, 2026 \u2013 Relay Therapeutics, Inc. (Nasdaq: RLAY), a clinical-stage, small molecule precision medicine company developing potentially life-changing therapies for patients living with cancer and genetic disease, today announced that updated interim clinical data from the ongoing Phase 2 ReInspire trial of zovegalisib in vascular anomalies are being presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition taking place December 12-15, 2026 in New Orleans, LA. The company will host a conference call today at 4:45 pm ET following the ASH presentation. \u201cThe encouraging initial safety and efficacy data for our once-daily dose reinforce our confidence in the potential for zovegalisib to offer a differentiated clinical profile,\u201d said Don Bergstrom, M.D., Ph.D., President of R&D at Relay Therapeutics. \u201cWith our recommended Phase 2 dose selected and a potential accelerated approval pathway identified for PROS and lymphatic malformations, we are focused on advancing ReInspire toward potential topline registrational data by the end of 2027. Building on this progress, we are leveraging our expertise in mutant-selective inhibition to expand our vascular anomalies portfolio and address additional genetically defined patient populations.\u201d ReInspire \u2013 Zovegalisib Study in PIK3CA-Driven Vascular Anomalies Zovegalisib is currently being evaluated in an ongoing Phase 2 study designed to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, and efficacy of zovegalisib in adults and children with vascular anomalies driven by PIK3CA mutations. The study consists of three age groups: adults and adolescents 12 years or older, pediatric patients 6-11 years old, and pediatric patients 2-5 years old. For each age group, there is a dose finding portion followed by a dose expansion portion. The data reported today are from the adults and adolescents cohort (patients 12 years or older) and include patients from the dose randomization group and the dose expansion group. The dose randomization group includes data from the same 32 patients for whom data were previously reported: N=11 at 100mg twice daily (BID), N=11 at 300mg BID, and N=10 at 400mg BID, with median follow-up of 44 weeks (10.1 months). Of the 32 patients enrolled in the dose randomization group, 22 had PIK3CA-related overgrowth spectrum (PROS), 8 had a lymphatic malformation (LM), and 2 had a venous malformation (VeM). All dose randomization data reported are as of the November 9, 2026 data cut-off date. The dose expansion group includes 38 patients at 400mg once daily (QD) with a median follow-up of 8 weeks. The 400mg QD dose expansion VRR data reported are as of the December 11, 2026 data cut-off date, and all other data for this dose are as of the November 9, 2026 data cut-off date. Dose Randomization Efficacy and Symptoms Data Improve from ISSVA with Consistent Safety and Tolerability Data All 32 patients enrolled into the dose randomization group have been evaluated for efficacy per volumetric response assessment by blinded independent central review (BICR), which is assessed by MRI every 12 weeks. A response is defined by a 20% or greater reduction in target lesion(s) volume from baseline. \u2022 Volumetric response rate (VRR) was 75% (24/32) as of the data cut-off date and for all doses evaluated, showed improvement over time, with durable lesion reductions and clinical benefit o VRR was 56% (18/32) as of the 12-week scans and 69% (22/32) as of the 24-week scans o Lesion reductions were durable, with median duration of response not yet reached after 10.1 months median follow-up (range: 4 to 16 months) o At the time of data cut-off, 20 of 24 volumetric responses had been confirmed \u2022 Response rate was consistent across different sub-groups as of the data cut-off date: o Of the 72% (23/32) patients previously treated with alpelisib and/or sirolimus, 74% (17/23) had a volumetric response o VRR was 73% (16/22) for PIK3CA-related overgrowth spectrum (PROS) and 75% (6/8) for lymphatic malformations (LMs) o Responses were observed across a spectrum of PIK3CA mutations \u2022 Symptomatic benefit deepened over time, with improvement seen across the following measures: o Investigator-Global Impression of Change (IGIC): 78% at week 12 and 90% at week 24 o Patient-Global Impression of Change (PGIC): 73% at week 12 and 87% at week 24 o Pain as measured by investigator assessment of disease-related signs and symptoms (IADRSS): 73% at week 12 and 94% at week 24 The overall interim safety and tolerability data continued to be consistent with mutant-selective inhibition: \u2022 Vast majority of adverse events were low grade, manageable, and reversible \u2022 Importantly, with greater follow-up, minimal accumulation of toxicities was observed Dose Expansion \u2013 400mg QD Has Been Selected as the Recommended Phase 2 Dose, with Initial Safety and Efficacy Data Supporting Potential for Chronic Dosing Enrollment into 400mg QD was prioritized, and as of the November 9, 2026 data cut-off date, 38 patients were enrolled and were safety-evaluable, with median follow-up of 8 weeks. Of these 38 safety-evaluable patients, 23 patients were VRR-evaluable as of the Dece"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-rlay-soars-fda-032431770.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T03:24:31Z",
+     "key": [
+      "Relay Therapeutics extended its winning streak to a third consecutive day on Tuesday, jumping 16.5 percent to close at $22.81 following news that its treatment candidate for vascular anomalies may be accelerated for approval to treat patients with PROS and lymphatic malformations with just a single clinical trial.",
+      "Investor optimism was particularly buoyed by zovegalisib's total addressable market of $6 billion to $8 billion, with roughly 25,000 patients in the US alone.",
+      "Photo by Tima Miroshnichenko on Pexels During the first stage of its phase 2 study, Relay Therapeutics Inc. (NASDAQ:RLAY) said that 75 percent of the 32 adolescent and adult patients given randomized doses of zovegalisib responded to the treatment with durable lesion reductions and clinical benefits observed as of the November 9 cutoff date.",
+      "Relay Therapeutics Inc. (NASDAQ:RLAY) also prioritized testing a 400mg dose in the next stage of its phase 2 trial, with 61 percent experiencing at least a 20 percent reduction in their vascular lesions after 12 weeks of treatment.",
+      "Relay Therapeutics Inc. (NASDAQ:RLAY) said that it will continue to enroll adults and adolescents aged 12 and above in support of the expected accelerated approval.",
+      "While we acknowledge the risk and potential of RLAY as an investment, we believe certain AI infrastructure stocks offer far stronger long-term potential at a much more attractive entry point."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,001.25 +41.50 +0.60% Dow Futures 48,124.00 -19.00 -0.04% Nasdaq Futures 26,385.75 +369.50 +1.42% Russell 2000 Futures 2,616.90 +9.80 +0.38% 10-Yr Bond 4.8710 +0.0320 +0.66% VIX 24.48 -0.92 -3.62% Bitcoin USD 43,853.42 -1,914.80 -4.18% Gold 3,662.00 -76.10 -2.04% Crude Oil 78.05 +1.97 +2.59% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval Angelica Ballesteros Tue, December 15, 2026 at 7:24 PM PST 2 min read RLAY +0.24% Relay Therapeutics Inc. (NASDAQ:RLAY) is one of the 10 Stocks Stealing the Spotlight. Relay Therapeutics extended its winning streak to a third consecutive day on Tuesday, jumping 16.5 percent to close at $22.81 following news that its treatment candidate for vascular anomalies may be accelerated for approval to treat patients with PROS and lymphatic malformations with just a single clinical trial. Investor optimism was particularly buoyed by zovegalisib's total addressable market of $6 billion to $8 billion, with roughly 25,000 patients in the US alone. Photo by Tima Miroshnichenko on Pexels During the first stage of its phase 2 study, Relay Therapeutics Inc. (NASDAQ:RLAY) said that 75 percent of the 32 adolescent and adult patients given randomized doses of zovegalisib responded to the treatment with durable lesion reductions and clinical benefits observed as of the November 9 cutoff date. Some 56 percent responded to zovegalisib in the first 12 weeks alone, with the number notably increasing to 69 percent after 24 weeks. After six months, 90 percent of the patients were considered improved based on their doctors' assessment; 87 percent felt better; and 94 percent showed improvements in disease-related symptoms, including pain. The study is also evaluating the same treatment candidate in younger children, although results from their study were not included. Relay Therapeutics Inc. (NASDAQ:RLAY) also prioritized testing a 400mg dose in the next stage of its phase 2 trial, with 61 percent experiencing at least a 20 percent reduction in their vascular lesions after 12 weeks of treatment. Relay Therapeutics Inc. (NASDAQ:RLAY) said that it will continue to enroll adults and adolescents aged 12 and above in support of the expected accelerated approval. Preliminary results are targeted by the end of 2027. While we acknowledge the risk and potential of RLAY as an investment, we believe certain AI infrastructure stocks offer far stronger long-term potential at a much more attractive entry point. If you are looking for an AI stock more promising than RLAY that operates as a critical AI tollbooth and stands as the most important company in the world, check out our report about this must-own AI stock. Insider Monkey is now on YouTube. Click to subscribe and check out our latest video below: READ NEXT: 10 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027. This article was originally published at Insider Monkey. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/relay-therapeutics-stock-bull-case-232633478.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T23:26:33Z",
+     "key": [
+      "The selection of a 400 mg once daily dose, together with early signals of tolerability suitable for chronic treatment, gives Relay Therapeutics a clearer development path.",
+      "We will now look at how Relay Therapeutics' broader investment narrative could be affected by the FDA's accelerated approval feedback.",
+      "Scan beyond Relay Therapeutics and line up other mutant driven or targeted therapy opportunities using the curated 36 healthcare AI stocks that could sit beside zovegalisib in a high conviction watchlist.",
+      "Relay Therapeutics' current analyst narrative points to US$117.0 million in revenue and US$20.2 million in earnings by 2029.",
+      "That outlook leans on revenue growing at 124.4% per year and an earnings swing of about US$306.2 million from a loss of US$286.0 million today.",
+      "Uncover why Relay Therapeutics' fair value indicates a 21% potential upside to its current price that could narrow quickly."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,001.25 +41.50 +0.60% Dow Futures 48,124.00 -19.00 -0.04% Nasdaq Futures 26,385.75 +369.50 +1.42% Russell 2000 Futures 2,616.90 +9.80 +0.38% 10-Yr Bond 4.8710 +0.0320 +0.66% VIX 24.48 -0.92 -3.62% Bitcoin USD 43,853.42 -1,914.80 -4.18% Gold 3,662.00 -76.10 -2.04% Crude Oil 78.05 +1.97 +2.59% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT Relay Therapeutics Stock Has The Bull Case Changed After FDA Pathway Support Sasha Jovanovic Tue, December 15, 2026 at 3:26 PM PST 5 min read RLAY +0.24% Relay Therapeutics reported updated interim Phase 2 ReInspire data for zovegalisib in PIK3CA driven vascular anomalies, including a 75% volumetric response rate in the dose randomization group and FDA feedback that the program is eligible for a potential accelerated approval pathway using pooled PROS and lymphatic malformation patients. The selection of a 400 mg once daily dose, together with early signals of tolerability suitable for chronic treatment, gives Relay Therapeutics a clearer development path. This could align a rare disease opportunity with its broader ambition to build a multi indication zovegalisib franchise across oncology and vascular anomalies. We will now look at how Relay Therapeutics' broader investment narrative could be affected by the FDA's accelerated approval feedback. Scan beyond Relay Therapeutics and line up other mutant driven or targeted therapy opportunities using the curated 36 healthcare AI stocks that could sit beside zovegalisib in a high conviction watchlist. Relay Therapeutics Investment Narrative Recap To own Relay Therapeutics, you need to be comfortable with a single core idea. Zovegalisib has to evolve into a multi indication product across HR+/HER2 breast cancer and PIK3CA driven vascular anomalies while the business remains funded and unprofitable. The analyst consensus narrative on Simply Wall St leans on that trajectory, with revenue forecast to grow quickly but profits still some way off. The latest ReInspire update and FDA feedback help clarify the near term path in vascular anomalies and appear supportive for an accelerated approval plan rather than a reset. The biggest swing factor still sits in breast cancer Phase 3 execution, while key risks remain trial setbacks, higher than expected trial demands, and competition in PI3K and CDK4/6 based regimens. The other recent announcement that ties directly into this zovegalisib story is the planned Phase 3 program in front line HR+/HER2 breast cancer using the triplet of zovegalisib, atirmociclib and endocrine therapy. That effort aims at both endocrine sensitive and endocrine resistant disease and is built on the ongoing ReDiscover trial. For you as an investor, that means Relay Therapeutics is lining up a rare disease opportunity in PIK3CA driven vascular anomalies alongside larger breast cancer trials that could be long dated but material catalysts. Execution risk across several late stage studies, plus the reality that the business is forecast to remain loss making for at least three years, keep the story high risk and tightly linked to clinical data flow. Relay Therapeutics' current analyst narrative points to US$117.0 million in revenue and US$20.2 million in earnings by 2029. That outlook leans on revenue growing at 124.4% per year and an earnings swing of about US$306.2 million from a loss of US$286.0 million today. Uncover why Relay Therapeutics' fair value indicates a 21% potential upside to its current price that could narrow quickly. NasdaqGM:RLAY 1-Year Stock Price Chart Exploring Other Perspectives One bullish twist on this Relay Therapeutics story focuses on the vascular anomalies orphan franchise. The most optimistic analysts were already building in faster expansion, with revenue reach"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...ing. --- ## AI companies in medicine with clinical-stage trials **Publicly traded:** | ticker | company | lead clinical asset | phase | cap | notes | |---|---|---|---|---|---| | **RLAY** | Relay Therapeutics | RLY-2608 (zovegalisib), PI3K\u03b1-mutant breast cancer | **Phase 3 / pivotal**, Breakthrough Therapy | $3.9B | 11.0-mo median PFS. Furthest along. $17.69 \u2192 target $27.08 | | **RXRX** | Recursion | REC-4881 (FAP), REC-617, REC-1245, RE..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...ecursion \u00b7 phenomics platform | REC-4881 (FAP): FDA update on the registrational path | 2H 2026 | Regulatory clarity, not efficacy. REC-617 and REC-3565 data are **1H 2027** | | **RLAY** | Relay \u00b7 protein-dynamics modelling | zovegalisib Phase 3 vs capivasertib (Breakthrough Therapy) | No dated readout \u2014 December's San Antonio breast-cancer meeting is the usual venue | Updates, not topline |..."
+    },
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "...eaths. **No AI-discovered drug has been approved yet** \u2014 consensus puts the first at roughly 60% likely in 2027\u201328. Worth being blunt: \"AI-discovered\" is partly a marketing label. RLAY and Insilico have genuine physics/generative-model provenance on their lead assets; several others use AI at the margin of otherwise conventional programs. That distinction doesn't change the binary payoff, but it should change how much weight you put on ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.744037135367272,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "TRVI",
+      0.46,
+      0.02988
+     ],
+     [
+      "RCUS",
+      0.45,
+      -0.0513
+     ],
+     [
+      "DFTX",
+      0.44,
+      0.0543
+     ],
+     [
+      "KURA",
+      0.43,
+      0.02804
+     ],
+     [
+      "IMVT",
+      0.41,
+      0.00796
+     ]
+    ]
+   }
+  },
+  {
+   "t": "XENE",
+   "company": "Xenon Pharmaceuticals Inc.",
+   "move": 0.24578313253012052,
+   "z": 5.894388425123281,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6245837072482909,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.04372047414822848,
+   "bars": null,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/xenon-shares-jump-20-positive-130803522.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T13:08:03Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb Xenon said azetukalner was generally well tolerated in the study.",
+      "Existing patients continued treatment while Xenon evaluated potential dosing adjustments.",
+      "The company said it plans to meet with the FDA in the first quarter of 2027 to discuss the results and the further development of azetukalner in psychiatric disorders."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,001.50 +41.75 +0.60% Dow Futures 48,122.00 -21.00 -0.04% Nasdaq Futures 26,384.50 +368.25 +1.42% Russell 2000 Futures 2,617.10 +10.00 +0.38% 10-Yr Bond 4.8730 +0.0340 +0.70% VIX 24.41 -0.99 -3.89% Bitcoin USD 43,801.01 -1,967.21 -4.30% Gold 3,661.50 -76.60 -2.05% Crude Oil 78.05 +1.97 +2.59% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT Xenon shares jump 20% after positive phase 3 depression trial results Louis Juricic Wed, December 16, 2026 at 5:08 AM PST 2 min read XENE +23.09% Investing.com -- Xenon Pharmaceuticals (NASDAQ:XENE) shares surged 20% on Wednesday after the company announced positive topline results from a Phase 3 trial evaluating its experimental drug azetukalner in patients with major depressive disorder. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The X-NOVA2 study met its primary endpoint, with patients receiving azetukalner showing a statistically significant improvement in depression symptoms compared with placebo after six weeks of treatment. Patients treated with the drug recorded an average 12.28-point improvement on the Hamilton Depression Rating Scale (HAMD-17), compared with an 8.33-point improvement in the placebo group. Statistically significant benefits were also observed after just one week of treatment. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Xenon said azetukalner was generally well tolerated in the study. The results come after the company voluntarily paused enrollment in its Phase 3 psychiatric studies in September following reports of neuropsychiatric adverse events, including confusion, speech and coordination difficulties, and a small number of psychosis cases. Existing patients continued treatment while Xenon evaluated potential dosing adjustments. The company said it plans to meet with the FDA in the first quarter of 2027 to discuss the results and the further development of azetukalner in psychiatric disorders. Original Article Xenon shares jump 20% after positive phase 3 depression trial results Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/xenon-announces-positive-topline-data-120000555.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T12:00:00Z",
+     "key": [
+      "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder Xenon Pharmaceuticals Inc.",
+      "Wed, December 16, 2026 at 4:00 AM PST 10 min read XENE +23.09% Xenon Pharmaceuticals Inc.",
+      "Food and Drug Administration (FDA) as a potential new treatment for focal seizures and in late-stage clinical development in MDD and bipolar depression (BPD)."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,001.50 +41.75 +0.60% Dow Futures 48,122.00 -21.00 -0.04% Nasdaq Futures 26,384.50 +368.25 +1.42% Russell 2000 Futures 2,617.10 +10.00 +0.38% 10-Yr Bond 4.8730 +0.0340 +0.70% VIX 24.41 -0.99 -3.89% Bitcoin USD 43,801.01 -1,967.21 -4.30% Gold 3,661.50 -76.60 -2.05% Crude Oil 78.05 +1.97 +2.59% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder Xenon Pharmaceuticals Inc. Wed, December 16, 2026 at 4:00 AM PST 10 min read XENE +23.09% Xenon Pharmaceuticals Inc. X-NOVA2 met primary endpoint with statistically significant -3.94-point difference from placebo in HAMD-17 score at week six (p=0.00000052) Study showed statistically significant improvement in anhedonia as measured by SHAPS score (-3.28-point difference from placebo, p=0.000033) Azetukalner demonstrated a statistically significant difference from placebo across multiple efficacy endpoints, including at week one, reinforcing its rapid onset of effect Azetukalner was generally well tolerated in X-NOVA2 with a safety profile consistent with the azetukalner clinical development program Xenon to meet with FDA in Q1 2027 to discuss ongoing development of azetukalner in psychiatry, including resuming enrollment in ongoing Phase 3 psychiatry trials Company to host conference call and webcast today at 8:00 am EST VANCOUVER, BC and BOSTON, MA, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Xenon Pharmaceuticals Inc. (Nasdaq: XENE), a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need, today announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Azetukalner is a novel, potent, KV7 potassium channel opener currently under review with the U.S. Food and Drug Administration (FDA) as a potential new treatment for focal seizures and in late-stage clinical development in MDD and bipolar depression (BPD). The study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052). Treatment with azetukalner also led to a statistically significant -3.28-point difference from placebo at week six (p=0.000033) in the Snaith-Hamilton Pleasure Scale, or SHAPS, measuring anhedonia. Azetukalner also showed a statistically significant -3.22-point difference from placebo at week one (p=0.00000003) in HAMD-17 score, and this rapidity of onset was also seen at week one across multiple efficacy endpoints in the study. Azetukalner was generally well tolerated with a safety profile consistent with the azetukalner clinical development program. \"People living with MDD continue to be in need of novel treatment options, and the Phase 3 data for azetukalner suggest KV7 modulation may offer a potential new way to treat this challenging health disorder,\" said Maurizio Fava, MD, Chair of the Mass General Brigham Psychiatry Department, Executive Director of the Clinical Trials Network & Institute at Massachusetts General Hospital, Slater Family Professor of Psychiatry at Harvard Medical School, and investigator in the X-NOVA2 trial. \"Beyond demonstrating a statistically significant and clinically meaningful impact on depression symptoms, the rapid onset of effect and positive impact on anhedonia are also notable and further reinforce the potential of the KV7 mechanism of action.\" \"We are incredibly pleased to deliver the first successful Phase 3 clinical trial "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "... cell), ARQT (vitiligo), SLS (AML). ## Q1 2027 / early 2027 | ticker | trial | phase | |---|---|---| | **RNAC** | **AURORA, Descartes-08 in myasthenia gravis** | **Phase 3** | | **XENE** | **X-NOVA2, azetukalner in depression** | **Phase 3** | | **OCGN** | **liMeliGhT, retinitis pigmentosa** | **Phase 3** | | PHVS | CREAATE Part 1, acquired angioedema | Phase 3 | | BMY | ALOFT-PPF, pulmonary fibrosis | Phase 3 | | HROW | TRIESENCE, post..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...checked six. One was usable. | calendar | verdict | |---|---| | **Merlintrader** | **Best.** Most complete, and correctly *omits* SRRK | | biotech-edge | **Wrong on three.** Lists XENE and PRAX as Q3 2026 PDUFAs \u2014 Xenon only *submitted* on Sept 17, Praxis's date is **Jan 29, 2027**. Calls SMMT \"Sumitomo\" (it's Summit) | | biopharmawatch | **Stale** \u2014 still shows SRRK on Sept 30 | | MarketBeat | **Incomplete** \u2014 misses nearly every Novem..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.894388425123281,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.47,
+      0.00431
+     ],
+     [
+      "DNTH",
+      0.46,
+      0.00061
+     ],
+     [
+      "IMVT",
+      0.43,
+      0.00796
+     ],
+     [
+      "CLDX",
+      0.43,
+      -0.01281
+     ],
+     [
+      "ARQT",
+      0.42,
+      0.00561
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RICK",
+   "company": "RCI HOSPITALITY HOLDINGS, INC.",
+   "move": -0.12307692307692308,
+   "z": -5.1541130071733905,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5456753971254438,
+   "parts": {
+    "surprise": 0.281,
+    "unexplained": 0.987,
+    "news": 1.0,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.907
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of late or unreliable accounts 5.7% against 0.4% usually"
+   ],
+   "attention": 0.022651979818995298,
+   "bars": null,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:22:58Z",
+     "title": "RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today",
+     "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
+     "key": [
+      "This reflects reduced legal accrual, lower taxes, sales growth, and higher year-end non-cash depreciation, amortization and impairments.\" \"As previously reported, despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs.",
+      "Operating income was $11.6 million compared to $16.3 million or 19.4% of segment revenues compared to 26.8%.",
+      "Non-GAAP operating income, which 1 excludes impairments and other net charges, was $16.7 million compared to $19.1 million or 28.0% of segment revenues compared to 31.3%.",
+      "Bombshells segment: Revenues of $11.1 million increased 18.3%, reflecting $7.7 million from nine locations in same-store sales and $3.4 million from three new locations not in same-store sales.2 By revenue type, alcoholic beverages increased 29.0% and food and other increased 7.3%.",
+      "Operating expenses included a combined 12.6% increase in cost of goods (COGs), salaries and wages (S&W), and selling, general and administrative (SG&A) expenses, reflecting increased leverage on 18.3% sales growth and the addition of the Rowlett location for a full quarter; 183.0% increase in depreciation and amortization (D&A); and 90.1% decline in impairments and other net charges.",
+      "Non-GAAP operating loss, which excludes impairments and other net charges, was $29,000 compared to operating profit of $29,000 or -0.3% of segment revenues compared to 0.3%."
+     ],
+     "text": "EX-99.1 2 ex991_pressreleasefor09302.htm EX-99.1 RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today HOUSTON\u2014December 14, 2026\u2014RCI Hospitality Holdings, Inc. (Nasdaq: RICK) today filed its Form 10-K and reported results for the fiscal 2026 fourth quarter and year ended September 30, 2026. Summary Financials (in millions, except EPS) 4Q26 4Q25 FY26 FY25 Total revenues $71.4 $70.9 $284.9 $279.4 EPS $0.11 $(0.63) $0.27 $1.23 Non-GAAP EPS1 $0.29 $(0.12) $2.72 $2.12 Impairments and other charges, net $4.5 $3.7 $12.4 $5.9 Net cash provided by operating activities $8.2 $13.7 $37.1 $49.4 Free cash flow1 $6.8 $13.1 $32.5 $45.4 Net income (loss) attributable to RCIHH common stockholders $0.9 $(5.5) $2.1 $10.8 Adjusted EBITDA1 $13.7 $7.4 $61.9 $52.6 Weighted average shares used in computing EPS \u2013 basic and diluted 7.64 8.72 7.83 8.82 1 See \u201cNon-GAAP Financial Measures\u201d below. 4Q26 Summary (Comparisons are to year-ago periods unless indicated otherwise) Travis Reese, Interim President and CEO, said: \"We reported higher sales, EPS, non-GAAP EPS, net income attributable to RCIHH common stockholders, and adjusted EBITDA, including adjusted EBITDA as a percentage of revenues. This reflects reduced legal accrual, lower taxes, sales growth, and higher year-end non-cash depreciation, amortization and impairments.\" \"As previously reported, despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs. Bombshells' sales growth reflects new strategies and leadership implemented mid-FY26, while Nightclubs quickly implemented operational adjustments mid-fourth quarter that helped improve sales sequentially from August to September.\" \"Instead of buying back shares in 4Q26, we used our strong cash position to reduce debt, paying down $7.2 million, to $232.9 million, the lowest level since 2Q24, with our debt/adjusted EBITDA ratio falling by 12.8% sequentially, to 3.76 from 4.32. Net cash provided by operating activities and free cash flow declined primarily due to timing, specifically lower accounts payable. Collectively, other sources of net cash provided by operating activities increased.\" X Spaces Conference Call at 4:30 PM ET Today \u2022Call link: https://x.com/i/spaces/1AMpYBVPMOvdON (X log in required). \u2022Presentation link: https://www.rcihospitality.com/investor-relations/. \u2022To ask questions: Participants must join the X Space using a mobile device. \u2022To listen only: Participants can access the X Space from a computer. \u2022There will be no other types of telephone or webcast access. 4Q26 Results (Comparisons are to year-ago periods unless indicated otherwise) Nightclubs segment: Revenues of $59.8 million declined by 1.8%, reflecting $57.6 million from 55 clubs in same-store sales, $1.8 million from a newly reformatted club not in same-store sales, and the absence of $1.0 million in sales from four clubs closed subsequent to the year-ago quarter.2 By revenue type, service increased 2.6%; food, merchandise and other declined 0.5%; and alcoholic beverages declined 6.6%. Impairments and other charges, net were $4.5 million compared to $2.1 million. Operating income was $11.6 million compared to $16.3 million or 19.4% of segment revenues compared to 26.8%. Non-GAAP operating income, which 1 excludes impairments and other net charges, was $16.7 million compared to $19.1 million or 28.0% of segment revenues compared to 31.3%. Bombshells segment: Revenues of $11.1 million increased 18.3%, reflecting $7.7 million from nine locations in same-store sales and $3.4 million from three new locations not in same-store sales.2 By revenue type, alcoholic beverages increased 29.0% and food and other increased 7.3%. Operating expenses included a combined 12.6% increase in cost of goods (COGs), salaries and wages (S&W), and selling, general and administrative (SG&A) expenses, reflecting increased leverage on 18.3% sales growth and the addition of the Rowlett location for a full quarter; 183.0% increase in depreciation and amortization (D&A); and 90.1% decline in impairments and other net charges. Bombshells is working to reduce COGs, S&W, and SG&A in its effort to improve profitability. Operating loss was $189,000 compared to $1.6 million or -1.7% of segment revenues compared to -16.9%. Non-GAAP operating loss, which excludes impairments and other net charges, was $29,000 compared to operating profit of $29,000 or -0.3% of segment revenues compared to 0.3%. Corporate segment: Expenses totaled $7.4 million compared to $15.4 million or 10.4% of total revenues compared to 21.8%. Non-GAAP expenses totaled $7.6 million compared to $15.0 million or 10.6% of total revenues compared to 21.2%. Most of the year over year change reflects the establishment of a legal accrual in 4Q25. Impairments and other charges, net within consolidated operations were $4.5 million compared to $3.7 million. Income tax was a benefit of $1.1 million compared to an expense of $1.0 million. Net cash provided by operating activities and free cash flow declined $5.6 million and $6.3 million, respectively, primarily reflecting a $12.9 million reduction in accounts payable, largely due to the amount of cash operating expenses paid in 4Q26 compared to 4Q25. All other sources of net cash provided by operating activities increased $7.3 million. Weighted average shares outstanding of 7.64 million declined 12.3% due to share buybacks prior to 4Q26. Debt of $232.9 million at September 30, 2026 declined $7.2 million or 3.0% from $240.1 million at June 30, 2026, reflecting debt paydowns. Compared to a year ago, debt declined $2.9 million or 1.2%. 2 See our October 8, 2026 news release on 4Q26 sales for more details. Non-GAAP Financial Measures In addition to our financial information presented in accordance with GAAP, management uses certain non-GAAP financial measures, within the meaning of the SEC Regulation G, to clarify and enhance understanding of past performance"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-know-about-rci-hospitality-s-q4-earnings/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T10:08:31Z",
+     "key": [
+      "RCI Hospitality paused buybacks to cut debt to $232.9 million.",
+      "Bombshells same-store sales rose 12.1% after new strategies and leadership. 10 stocks we like better than RCI Hospitality \u203a On its fiscal 2026 fourth-quarter earnings call, held on Dec. 14, RCI Hospitality (RICK -12.27%) reported a swing to a $0.9 million profit from a $5.5 million loss a year earlier, helped largely by a smaller legal accrual (money set aside for legal costs).",
+      "The Clubs Are Working Harder for Less Money Nightclubs segment revenue slipped to $59.8 million from $60.9 million, and alcohol sales dropped 6.6%.",
+      "Segment revenue rose 18.3% to $11.1 million, yet it only broke even on a non-GAAP basis, far from management's 15% operating-margin goal.",
+      "With Bombshells beginning to grow again, we would hold off on any potential sale unless it's an offer we can't refuse. -- Travis Reese, Interim President and Chief Executive Officer Looking Ahead The fiscal 2029 targets still stand: $400 million in revenue, $75 million in free cash flow, and 7.5 million shares outstanding.",
+      "Two years in, revenue must still climb by $115 million, and the company has banked 31% of its $250 million cumulative free cash flow goal."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,893.46 -1.3% -91.12 DJI 47,713.51 -1.6% -786.04 NASDAQ 23,106.43 -0.9% -202.32 Bitcoin $43,847.00 -4.2% -$1,944.14 ANT $129.22 +4.9% +$6.01 SPCX $149.25 +1.6% +$2.30 AAPL $327.68 -1.5% -$4.99 AMZN $250.87 -1.0% -$2.41 GOOG $258.92 -1.6% -$4.12 META $657.72 -0.2% -$1.42 MSFT $422.28 -1.4% -$5.91 NVDA $119.22 -3.6% -$4.40 TSLA $366.18 +1.0% +$3.61 Free ArticleExplore Premium Services 3 Things Investors Should Know About RCI Hospitality's Q4 Earnings Debt-cutting and the 2029 targets hinge on clubs recovering, so the sports-bar rebound cannot carry the plan alone. By The Motley Fool Team \u2013 Dec 16, 2026 at 5:08AM EST Key Points Nightclub same-store sales fell 2.7% in the fiscal fourth quarter. RCI Hospitality paused buybacks to cut debt to $232.9 million. Bombshells same-store sales rose 12.1% after new strategies and leadership. 10 stocks we like better than RCI Hospitality \u203a On its fiscal 2026 fourth-quarter earnings call, held on Dec. 14, RCI Hospitality (RICK -12.27%) reported a swing to a $0.9 million profit from a $5.5 million loss a year earlier, helped largely by a smaller legal accrual (money set aside for legal costs). Beneath that one-off, same-store sales in its Nightclubs segment, which counts only clubs open in both periods, fell 2.7%. Three things management said stand out. 1. The Clubs Are Working Harder for Less Money Nightclubs segment revenue slipped to $59.8 million from $60.9 million, and alcohol sales dropped 6.6%. Non-GAAP operating margin, the profit kept per dollar of sales after stripping out one-time charges, fell to 28% from 31.3%. Management blamed challenging macroeconomic conditions. The fix is parties and discounts. Clubs were flat in October and November, so the slide has stopped without reversing. Founder Eric Langan said the club business has shifted from chasing big spenders to chasing headcount. We need more people in the building because they are spending less money. So now we have to push harder to put more people into the building. -- Eric Langan, Founder and Head of M&A 2. Buybacks Are on Hold Until the Expensive Debt Is Gone RCI Hospitality bought back no stock in the quarter. It used the cash to cut debt to $232.9 million, the lowest since the second quarter of fiscal 2024. Debt now sits at 3.76 times trailing adjusted EBITDA, a cash-profit measure, so the burden is shrinking against what the business earns. The target is debt carrying 12% interest, including about $12 million owed to lender ADW Capital as of Sept. 30. Langan said buybacks restart next October at the latest, sooner if the company sells about $30 million of real estate carrying roughly $16 million of debt. Free cash flow fell to 9% of revenue from 18%, which management pinned on the timing of bill payments. 3. Bombshells Is Growing Again, Putting a Sale on Hold The Bombshells segment, the company's sports-bar chain, posted 12.1% same-store sales growth after management implemented new strategies and leadership. Segment revenue rose 18.3% to $11.1 million, yet it only broke even on a non-GAAP basis, far from management's 15% operating-margin goal. Sales were still up about 15% in October and November. With Bombshells beginning to grow again, we would hold off on any potential sale unless it's an offer we can't refuse. -- Travis Reese, Interim President and Chief Executive Officer Looking Ahead The fiscal 2029 targets still stand: $400 million in revenue, $75 million in free cash flow, and 7.5 million shares outstanding. Two years in, revenue must still climb by $115 million, and the company has banked 31% of its $250 million cumulative free cash flow goal. Hitting those numbers depends on the clubs recovering, because a sports-bar turnaround and debt paydown can't carry the plan alone. Where to invest $1,000 right now When our analyst team has a st"
+    },
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/rci-hospitality-rick-q4-2026-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-15T16:22:46Z",
+     "key": [
+      "DATE Mon, Dec. 14, 2026 CALL PARTICIPANTS Interim President and Chief Executive Officer - Travis Reese Interim Chief Financial Officer - Albert Molina Founder and Head of M&A - Eric Langan Investor Relations - Bradley Chhay TAKEAWAYS Total Revenues -- $71.4 million, growing 1% year over year as gains in the Bombshells segment offset declines in Nightclubs.",
+      "Non-GAAP EPS -- $0.29, compared to a loss of $0.12 in the prior-year fourth quarter, primarily reflecting reduced legal accruals and lower taxes.",
+      "Nightclubs Revenue -- $59.8 million, a 1.8% decline reflecting the absence of $1 million in sales from four closed locations.",
+      "Adjusted EBITDA -- $13.7 million, up from $7.4 million, with the adjusted EBITDA margin expanding to 19.2% from 10.4%.",
+      "Free Cash Flow -- $6.8 million, down from $13.1 million due to a $12.9 million reduction in accounts payable.",
+      "Nightclubs Non-GAAP Operating Income -- $16.7 million, yielding a 28% segment margin compared to 31.3% last year."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,893.46 -1.3% -91.12 DJI 47,713.51 -1.6% -786.04 NASDAQ 23,106.43 -0.9% -202.32 Bitcoin $43,847.00 -4.2% -$1,944.14 ANT $129.22 +4.9% +$6.01 SPCX $149.25 +1.6% +$2.30 AAPL $327.68 -1.5% -$4.99 AMZN $250.87 -1.0% -$2.41 GOOG $258.92 -1.6% -$4.12 META $657.72 -0.2% -$1.42 MSFT $422.28 -1.4% -$5.91 NVDA $119.22 -3.6% -$4.40 TSLA $366.18 +1.0% +$3.61 Free ArticleExplore Premium Services Earnings Call Transcript RCI Hospitality (RICK) Q4 2026 Earnings Call Transcript Nightclubs softened while Bombshells surged, and debt hit a multiyear low. By Motley Fool Transcribing \u2013 Dec 15, 2026 at 11:22AM EST Image source: The Motley Fool. DATE Mon, Dec. 14, 2026 CALL PARTICIPANTS Interim President and Chief Executive Officer - Travis Reese Interim Chief Financial Officer - Albert Molina Founder and Head of M&A - Eric Langan Investor Relations - Bradley Chhay TAKEAWAYS Total Revenues -- $71.4 million, growing 1% year over year as gains in the Bombshells segment offset declines in Nightclubs. Non-GAAP EPS -- $0.29, compared to a loss of $0.12 in the prior-year fourth quarter, primarily reflecting reduced legal accruals and lower taxes. GAAP EPS -- $0.11, a significant improvement from a loss of $0.63 in the year-ago period. Nightclubs Revenue -- $59.8 million, a 1.8% decline reflecting the absence of $1 million in sales from four closed locations. Nightclubs Same-Store Sales -- Decreased 2.7% due to challenging macroeconomic conditions affecting consumer spending. Bombshells Revenue -- $11.1 million, an 18.3% increase driven by new leadership and the addition of three locations not in the same-store base. Bombshells Same-Store Sales -- Increased 12.1%, reflecting the successful implementation of new operational strategies mid-fiscal 2026. Adjusted EBITDA -- $13.7 million, up from $7.4 million, with the adjusted EBITDA margin expanding to 19.2% from 10.4%. Free Cash Flow -- $6.8 million, down from $13.1 million due to a $12.9 million reduction in accounts payable. Total Debt -- $232.9 million, a $7.2 million sequential reduction from June 30, 2026, reaching the lowest level since the second quarter of fiscal 2024. Debt-to-Adjusted EBITDA Ratio -- 3.76x, representing a 12.8% sequential decline from 4.32x. Weighted Average Interest Rate -- 6.99%, down from 7.05% in the third quarter of fiscal 2026. Nightclubs Non-GAAP Operating Income -- $16.7 million, yielding a 28% segment margin compared to 31.3% last year. Bombshells Non-GAAP Operating Loss -- $29,000, representing a significant improvement from the prior year's $29,000 loss as the segment approached a break-even point. Corporate Expenses -- $7.4 million, declining from $15.4 million following the settlement of previous legal accruals. Bombshells Alcoholic Beverage Sales -- Increased 29% as the segment focused on increasing operating leverage and bar traffic. Cash and Cash Equivalents -- $24.1 million, a decrease of $2.3 million from the previous quarter. Assets Held for Sale -- Approximately $30 million in non-income-producing real estate identified for potential divestiture. Fiscal 2029 Revenue Target -- $400 million, requiring an increase of $115 million from current levels. Fiscal 2029 Free Cash Flow Target -- $75 million annually, with 31% of the $250 million cumulative goal achieved to date. Share Repurchase Target -- 7.5 million shares outstanding by the end of fiscal 2029, with 90% of the goal already reached. Weighted Average Shares Outstanding -- 7.64 million, a 12.3% decrease resulting from share repurchases executed prior to the fourth quarter. Need a quote from a Motley Fool analyst? Email [email protected] RISKS Langan stated, \"everybody is down,\" in reference to the broader nightclub industry's performance amid current macroeconomic challenges. Molina noted that the Nightclubs segment continues to reflec"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "- Singles: IEP (inferred), KMTS, ACI (reported), CAPR (inferred), RICK, ESOA, WOR, IRDM, PFE, ARCC (inferred; dividend). Unexplained: VIRT (two days), TOP, SGP, BKD, DHX, BSY, PSMT, MCS, ADC, IMMR...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.1541130071733905,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GRBK",
+      0.47,
+      -0.04997
+     ],
+     [
+      "DFH",
+      0.46,
+      -0.09608
+     ],
+     [
+      "UPBD",
+      0.45,
+      0.02329
+     ],
+     [
+      "MHO",
+      0.45,
+      -0.03545
+     ],
+     [
+      "PHM",
+      0.44,
+      -0.0312
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "KMTS",
+   "score": 0.5402013756082724,
+   "attention": 0.021641881839555174,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "cash covers about 1.2 quarters of losses"
+   ]
+  },
+  {
+   "t": "ARCC",
+   "score": 0.5178189409868763,
+   "attention": 0.017959336569389,
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "31 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "PFE",
+   "score": 0.4932069275631261,
+   "attention": 0.014629060724924342,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-15T12:05Z",
+    "6 stories name it",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "IEP",
+   "score": 0.4858376522799186,
+   "attention": 0.013757709853989728,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an acquisition or sale",
+    "filed 8-K 8.01 at 2026-12-16T11:01Z",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "ESOA",
+   "score": 0.4707816916976152,
+   "attention": 0.01213547577728094,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "moved against its wave (-2.8 usual days against a wave of +0.4)"
+   ]
+  },
+  {
+   "t": "IRDM",
+   "score": 0.4691770825546116,
+   "attention": 0.011974283428846195,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-15T21:22Z",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "ALKS",
+   "score": 0.4652485629619988,
+   "attention": 0.011588620662953231,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-16T12:08Z",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.45,
+   "attention": 0.01020576014803115,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money at the close: Oracle +9.9% and Cloudflare +10.3%, the builders a quarter of that, Nvidia at its low for the year; and Oracle's own report says $13.3 billion of customers' prepayments will be refunded\""
+   ]
+  },
+  {
+   "t": "BHRB",
+   "score": 0.45,
+   "attention": 0.01020576014803115,
+   "reasons": [
+    "217 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\""
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.449550868476982,
+   "attention": 0.010167633803145084,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "in the last note's open questions",
+    "chance of late or unreliable accounts 3.2% against 0.4% usually",
+    "chance of a sale of new shares 3.5% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "WOR",
+   "score": 0.44906479087224316,
+   "attention": 0.010126531612197637,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "HGV",
+   "score": 0.4377348407274334,
+   "attention": 0.009214170959730802,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\""
+   ]
+  },
+  {
+   "t": "DIN",
+   "score": 0.43355279977523403,
+   "attention": 0.008898585036340346,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\""
+   ]
+  },
+  {
+   "t": "NET",
+   "score": 0.42629347951689583,
+   "attention": 0.008376230094924577,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money at the close: Oracle +9.9% and Cloudflare +10.3%, the builders a quarter of that, Nvidia at its low for the year; and Oracle's own report says $13.3 billion of customers' prepayments will be refunded\""
+   ]
+  },
+  {
+   "t": "ACI",
+   "score": 0.418415987904151,
+   "attention": 0.007844025666849648,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "WULF",
+   "score": 0.41032122456786746,
+   "attention": 0.0073323482003945515,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money at the close: Oracle +9.9% and Cloudflare +10.3%, the builders a quarter of that, Nvidia at its low for the year; and Oracle's own report says $13.3 billion of customers' prepayments will be refunded\""
+   ]
+  },
+  {
+   "t": "SRI",
+   "score": 0.4044890531704747,
+   "attention": 0.006984506864784621,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\"",
+    "chance of late or unreliable accounts 1.3% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "V",
+   "score": 0.3999630313349217,
+   "attention": 0.006725979345139142,
+   "reasons": [
+    "50 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\""
+   ]
+  },
+  {
+   "t": "RBRK",
+   "score": 0.3924156310898782,
+   "attention": 0.006315977540216365,
+   "reasons": [
+    "31 stocks moved closely with it over the year",
+    "in the last note's theme \"AI money at the close: Oracle +9.9% and Cloudflare +10.3%, the builders a quarter of that, Nvidia at its low for the year; and Oracle's own report says $13.3 billion of customers' prepayments will be refunded\""
+   ]
+  },
+  {
+   "t": "AZO",
+   "score": 0.392374512580709,
+   "attention": 0.006313813714456245,
+   "reasons": [
+    "in the last note's theme \"The consumer and its lenders, a second day: car dealers, builders, restaurants, staffing firms and card lenders fall 3% to 9% while bond yields fall; Capital One's card write-offs jump, with its own caveat\""
+   ]
+  }
+ ]
+}
