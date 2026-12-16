@@ -1,0 +1,38 @@
+A CALCULATOR THAT IS TOLD THE ALGORITHM (experiment 38, part B)   [practice]
+
+U1  (third part) the batch simulator against the plainest loop, 6 algorithms of 3 layers on 8 units: largest difference 0.0e+00   holds
+
+The Reader: a ring of 8 units (the list: 256 numbers); tables of 8 x 8; it stores 168,833 numbers, the same for a ring of any size.
+Trained once on 12,000 algorithms (3,000 of each length), 40,000 steps, 26 minutes on one core.
+    training (step, loss): 5,000 0.483  10,000 0.608  15,000 0.174  20,000 0.287  25,000 0.082  30,000 0.179  35,000 0.214  40,000 0.194
+
+U5, U6  algorithms it never saw, by their number of layers (share of the true state; 1 = exact)
+    layers | seen in training | NEVER SEEN: mean   middle  worst of 100  above 0.99 |  tables of 8 cut to fit each one alone
+         1 |           0.9999 |           0.9999   0.9999        0.9996     100 of 100 |                                 1.0000
+         2 |           0.9979 |           0.9975   0.9978        0.9876      99 of 100 |                                 1.0000
+         3 |           0.9698 |           0.9160   0.9256        0.6901       1 of 100 |                                 0.9998
+         4 |           0.4482 |           0.0583   0.0204        0.0000       0 of 100 |                                 0.9997
+    U5 holds   U6 holds
+
+U7  the same trained Reader, unchanged, on larger rings it never saw (20 unseen algorithms of each length)
+    layers |    8 units (256) |   12 units (4,096)    worst  cut to fit |  16 units (65,536)    worst  cut to fit
+         1 |           0.9999 |             0.9999   0.9997      1.0000 |             0.9998   0.9997      1.0000
+         2 |           0.9975 |             0.9966   0.9851      1.0000 |             0.9941   0.9852      1.0000
+         3 |           0.9160 |             0.9038   0.7964      1.0000 |             0.8332   0.6400      0.9998
+         4 |           0.0583 |             0.0104   0.0000      0.9984 |             0.0098   0.0000      0.9957
+    ('cut to fit': tables of 8 on a line, cut to fit each algorithm on its own, with the full list in hand)
+    U7 holds
+
+U8  how many examples it takes (the same Reader and steps; training algorithms of each length)
+    examples | 1 layer : seen  unseen | 2 layers: seen  unseen | 3 layers: seen  unseen | 4 layers: seen  unseen
+          30 |          1.0000  0.9994 |          0.9999  0.0261 |          0.9999  0.0042 |          0.9999  0.0043
+         300 |          1.0000  0.9999 |          0.9988  0.9817 |          0.9933  0.0090 |          0.9940  0.0040
+        3000 |          0.9999  0.9999 |          0.9979  0.9975 |          0.9698  0.9160 |          0.4482  0.0583
+    U8 holds
+
+U9  an ordinary network told the same thing (no tables inside; 858,625 numbers, 6,000 steps, 42 minutes)
+    training (step, loss): 750 1.000  1,500 1.000  2,250 1.000  3,000 0.986  3,750 0.980  4,500 0.934  5,250 0.902  6,000 0.913
+    share by layers:  seen 0.2449 0.0048 0.0051 0.0046   never seen 0.2591 0.0028 0.0037 0.0037
+    U9 FAILS
+
+Reading (part B): U1 (third part) holds, U5 holds, U6 holds, U7 holds, U8 holds, U9 FAILS.   [2552 s]

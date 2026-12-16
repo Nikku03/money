@@ -1,0 +1,30 @@
+A CALCULATOR THAT IS TOLD THE PROBLEM (experiment 38, part A)   [practice]
+
+U1  the tools, on small cases where the full list can be stored
+    free fermions against the full list, 8, 10 and 12 magnets, random links and fields: largest difference 2.1e-14
+    the sampler on the exact state of 12 magnets with random links and fields: every walker's local energy within 4.5e-11 of the exact -9.375028
+    (U1's first two parts hold; the third is in part B)
+
+The found network: a ring of 32 magnets, told the field on every magnet; it stores 326,124 numbers (the list: 2^32 = 4.29e+09)
+
+U2  new problems of the kind it was taught (a field between 0 and 1 drawn for every magnet)
+    problem                    |      exact    network       +- |     off by | rounds
+    T1                         |  -17.62966  -17.62941  0.00019 |   +0.0014% | -17.630 -17.629 -17.630 -17.628 -17.630 -17.629   [44 s]
+    T2                         |  -18.45925  -18.45888  0.00038 |   +0.0020% | -18.459 -18.459 -18.459 -18.459 -18.458 -18.459   [39 s]
+    largest miss 0.0020%   U2 holds
+
+U3  problems of another kind, which it IS told
+    problem                    |      exact    network       +- |     off by | rounds
+    S  all 0.25                |  -13.17611  -13.17628  0.00026 |   -0.0013% | -13.176 -13.176 -13.176 -13.177 -13.178 -13.176   [58 s]
+    O  T1 sorted               |  -18.47632  -18.47646  0.00035 |   -0.0007% | -18.476 -18.477 -18.476 -18.476 -18.477 -18.477   [57 s]
+    W  wide 1                  |  -27.39020  -27.34601  0.00761 |   +0.1613% | -27.330 -27.344 -27.352 -27.363 -27.329 -27.358   [62 s]
+    H  high 1                  |  -48.60378  -48.55352  0.00896 |   +0.1034% | -48.567 -48.581 -48.564 -48.557 -48.509 -48.544   [66 s]
+    mean miss: the same field everywhere 0.0013%, T1-T3 in rising order 0.0007%, twice as wide (0 to 2) 0.1613%, larger than taught (1 to 2) 0.1034%; the taught kind's largest 0.0020%   U3 FAILS
+
+U4  a change it is NOT told: the links' strength (taught at 1/e = 0.368)
+    problem                    |      exact    network       +- |     off by | rounds
+    T1, links at 0.5           |  -20.44996  -20.08093  0.01748 |   +1.8045% | -20.074 -20.108 -20.061 -20.080 -20.079 -20.083   [62 s]
+    T1, links at 0.25          |  -15.84216  -15.45361  0.01527 |   +2.4526% | -15.478 -15.443 -15.471 -15.462 -15.460 -15.408   [61 s]
+    mean miss: links at 0.5 1.8045%, links at 0.25 2.4526%   U4 holds
+
+Reading (part A): U1 (first two parts) holds, U2 holds, U3 FAILS, U4 holds.   [452 s]
