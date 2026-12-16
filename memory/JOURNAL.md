@@ -823,3 +823,20 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   100 magnets is right to about five digits at every field it was trained on and wrong by 5% and 50% outside;
   the 10 x 10 sheet gives the energy its card states (-0.4977 +- 0.0001 here, -0.4975 there).
 - Memory notes: "Experiment 37" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 a universal calculator? (quantum machine, experiment 38)
+
+- The person: "what if we make a universal calculator out of existingg one. like notice alll the links and
+  sort by using the algorithm?"
+- Part A: the same group's `ising_disorder_fnqs` (a ring of 32 magnets, told the field on every magnet),
+  written again in `research/quantum/uni_lib.py` from its published description, weights read as data, its
+  code not run. Part B: `uni_mini.py`, a small network that is told an algorithm (turns and links, layer by
+  layer) and writes small tables for every unit; trained once, asked about algorithms it never saw.
+- Practice on other draws first (seed 900): two ordinary designs learned nothing, the tables-inside design
+  learned layer by layer; two of my first guesses were wrong (a found network told another kind of problem
+  stays right; a plain network does begin on one layer) and the readings were written after seeing that.
+- Readings U1-U10 committed (7d4cceb), then run once: all hold. Told new problems the found network is within
+  0.003%; told other kinds within 0.13%; not told a change of the links, 2% off. The small one: unseen
+  algorithms of 1, 2, 3 layers at 0.9999, 0.9985, 0.9505 and 4 layers at 0.04; unchanged on rings of 12 and
+  16 units 0.9999/0.9972/0.94 and 0.9999/0.9966/0.89; an ordinary network 0.24 at one layer.
+- Memory notes: "Experiment 38" under the quantum machine. No Drive upload, as before.

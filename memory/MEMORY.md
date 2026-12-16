@@ -1599,6 +1599,63 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     days on many large graphics cards to train, each answers one family of questions (the lowest-energy state
     of one kind of magnet) and breaks outside it, and none is a machine that runs any quantum algorithm. The
     gap between my 7.7% and their 0.001% is training skill and computer time, not a different idea.
+- Experiment 38, a universal calculator? (2026-12-16; `research/quantum/uni_lib.py`, `uni_mini.py`,
+  `uni_run.py`, `out/uni_found.out`, `out/uni_mini.out`; readings U1-U10 committed in 7d4cceb before the run,
+  written AFTER one practice pass on other draws (seed 900; `out/uni_found_practice.out`,
+  `out/uni_practice.out`), so that all ten hold is not a surprise; 25 and 46 minutes). The person, after
+  experiment 37: "what if we make a universal calculator out of existingg one. like notice alll the links and
+  sort by using the algorithm?" Two parts.
+  - Part A, the existing one that comes closest: `ising_disorder_fnqs` of the same group (the makers' own next
+    step, 'foundation' networks: Nature Communications 16, 7213 (2025)): a ring of 32 magnets, a field of its
+    own on every magnet (drawn between 0 and 1), links at 1/e; the network is TOLD the 32 fields along with
+    the arrangement; 326,124 numbers; its card: trained on 2,000 draws, 4 large graphics cards, two hours.
+    Revision `L=32_h=1.0` (commit 4b043fac). Its code was not run: written again from the published
+    description, weights read as data (kept outside git). Judged by energy against the exact answer (the
+    magnets as free fermions, checked against the full list to 1e-14), 3,072 samples a problem.
+    U2 holds: ten new draws of the taught kind, each within 0.0032% (most under 0.001%).
+    U3 holds: patterns it was never taught, fields still in the taught range: the same field everywhere
+    (0.25, 0.5, 0.75) within 0.0006%; three draws put in rising order within 0.0017%.
+    U4 holds: fields larger than any taught: draws between 0 and 2 off by 0.05% to 0.09%; between 1 and 2 off
+    by 0.12% to 0.13%: further off (20 to 40 times the taught kind's worst miss), not lost.
+    U5 holds: a change it is NOT told (the links at 0.5 or 0.25 instead of 0.368): off by 1.4% to 2.6% (mean
+    1.9% and 2.2%), fifteen times the worst miss of anything it was told.
+  - Part B, the person's idea in miniature (torch, the repo's environment). An algorithm: a ring of units, a
+    layer is a turn (ry, any angle) on every unit and then links (cz) between some neighbours. The Reader:
+    ONE small network, the same for every unit, is told what the algorithm does to a unit (its turn in every
+    layer, its links right and left) and writes two 8 x 8 tables for it; an arrangement's number is its
+    units' tables multiplied round the ring. 168,833 numbers, the same for a ring of any size. Trained once
+    on 12,000 random algorithms of 1 to 4 layers on 8 units (40,000 steps, 27 minutes on one core), judged by
+    the share of the true state on algorithms it never saw.
+    U6 holds: unseen algorithms of 1 and 2 layers: 0.9999 and 0.9985 (worst of 100: 0.9998 and 0.9961).
+    U7 holds, the wall: 3 layers 0.9505 (worst 0.84; 1 of 100 above 0.99); 4 layers 0.0422 (0.37 even on the
+    ones it trained on). The known exact rule of this kind needs tables of 2^layers: 8 holds three layers, 16
+    would be needed for four, a million by twenty.
+    U8 holds, a rule and not a size: the same trained Reader, unchanged, on rings it never saw: 12 units
+    0.9999, 0.9972, 0.9359, 0.0058; 16 units 0.9999, 0.9966, 0.8860, 0.0019 (1 to 4 layers). The 3-layer
+    share falls as the ring grows (0.95, 0.94, 0.89): small errors a unit multiply.
+    U9 holds, it takes many examples: unseen 2-layer share 0.039 with 30 training algorithms a length (it
+    learned them by heart: 0.9999 on those), 0.980 with 300, 0.9985 with 3,000; three layers needed 3,000
+    (0.013 with 300). One layer was learned from 30.
+    U10 holds: an ordinary network told the same thing (no tables inside, 858,625 numbers, 6,000 steps, 46
+    minutes): 0.24 on unseen 1-layer algorithms and 0.003 on the rest. In practice a small transformer
+    learned nothing either. The signs defeat them.
+    Beside it: tables of 8 cut to fit each algorithm alone, with its full list in hand, hold every one of
+    these at 0.997 or more: the lists are not hard to hold; the RULE that writes tables from an algorithm is
+    what had to be learned, and for short algorithms a formula already gives that rule with no training (the
+    tables method read layer by layer). Tables of 16 learn four times slower and were not tried.
+  - Limits: one found network, one kind of problem, energies only; the miniature is 8 units, one kind of
+    algorithm (turns about one axis, links drawn by coin), one seed, one design that worked; nothing at 100
+    units was judged (no full list there); the readings were fixed after practice. Nothing here is new to
+    science (foundation networks; hypernetworks; matrix product states), and nothing ran on a quantum
+    computer.
+  - How to say it: partly yes. A calculator that is told everything can answer things it never saw: the found
+    one is right on new problems of its kind and stays close even on kinds it was never taught, and my small
+    one read algorithms it had never seen, on rings larger than any it trained on. Two walls. What it is not
+    told it cannot know (the found one is 2% off when a link changes; so "notice all the links" is exactly
+    right). And it is universal only for SHORT algorithms: 1 to 3 layers here, nothing at 4, because the
+    tables the rule needs double with every layer. That is the depth wall of experiments 23-36 again, and it
+    is believed to be unavoidable: a quick calculator for every algorithm would make quantum computers
+    unnecessary. Never say the Reader runs any algorithm, or that it was judged at 100 units.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
