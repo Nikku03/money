@@ -858,3 +858,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   4; the secret 100-letter word read whole in 0.71 of runs, 99.5% of letters right, found by majority for 10
   of 10.
 - Memory notes: "Experiment 39" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 does the shape of the links save memory? (quantum machine, experiment 40)
+
+- The person, after asking which algorithms have how many steps and whether a ready-made calculator handles
+  billions (answered from what is known: only by giving something up; nothing was run for those two): "can we
+  do something with mobius strip like using it to store the list or something? or any ramanujan equations?"
+- `research/quantum/shape_run.py`: 16 units as a line, a ring, a plain band, a Moebius band and a Ramanujan
+  graph; the numbers small tables need for 99% of the state by layers. Practice on another seed, readings
+  P1-P4 committed (a9901ff), run once: all hold. The Moebius band needed exactly what the plain band needed
+  at every layer; the Ramanujan pattern needed the most (148,546 numbers at 4 layers; the list is 65,536).
+- Memory notes: "Experiment 40" under the quantum machine. No Drive upload, as before.

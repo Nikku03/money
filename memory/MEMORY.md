@@ -1696,6 +1696,33 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     'sees' a combination when asked, never all at once; and more layers break it (half right at 3 layers,
     nothing at 4), because each layer doubles the tables. Never say it removes the memory problem in general,
     that a 100-qubit quantum computer was simulated, or that the network beats the exact tables.
+- Experiment 40, does the shape of the links save memory? (2026-12-16; `research/quantum/shape_run.py`,
+  `out/shape_run.out`; readings P1-P4 committed in a9901ff before the run, written after a practice pass on
+  another seed (`out/shape_practice.out`); 155 seconds). The person: "can we do something with mobius strip
+  like using it to store the list or something? or any ramanujan equations?" What could be tested of it: 16
+  units linked five ways (a line; a ring; a plain band of two rings of 8 with rungs; the same band closed
+  with a half twist, a Moebius band; and a Ramanujan graph, the Moebius-Kantor pattern, the family of link
+  patterns that mix best), the same kind of algorithm on each (a turn on every unit, then a link along every
+  edge), and the numbers small tables need to hold 99% of the state (best of the natural order and 10
+  shuffled ones), against the list of 65,536.
+  - Numbers needed at 1, 2, 3, 4 layers (mean of 5 algorithms): line 120, 424, 424, 1,243; ring 363, 1,448,
+    3,445, 6,824; band 3,445, 10,920, 37,954, 83,010; Moebius band the same as the band at every layer;
+    Ramanujan 8,872, 37,954, 109,224, 148,546 (more than the list itself).
+  - P1 holds (the shapes are what they are called; the Ramanujan pattern passes Ramanujan's bound, mixing
+    number 1.732 against 2.828). P2 holds: the twist changes nothing. P3 holds: more links, more memory, and
+    the best-mixing pattern is the costliest. P4 holds: by 4 layers no three-link shape is under a quarter
+    of the list.
+  - Not tested, from what is known: twists and Ramanujan graphs matter in quantum computing for the opposite
+    job, protecting stored qubits from errors (codes on twisted surfaces; codes built on such graphs), and
+    related number theory gives short ways to build any turn from a fixed set of moves. 'A formula in place
+    of a list' exists where a problem has a hidden pattern (the magnet ring's formula of experiments 37-38 is
+    one); a general algorithm has none known.
+  - Limits: 16 units, one kind of algorithm, table sizes tried in doublings (coarse counts), 5 algorithms a
+    cell. Nothing new to science; nothing ran on a quantum computer.
+  - How to say it: no. A strip with a twist has exactly as much room as one without (the same numbers at
+    every layer here), and a Ramanujan pattern, which mixes best, needs the MOST memory, not the least. A
+    formula can replace a list only where the list has a hidden pattern. Where these ideas do help is in
+    keeping qubits safe from errors. Never say a shape or a formula shrinks the list for a general algorithm.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
