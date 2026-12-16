@@ -1,0 +1,23 @@
+WHAT IF THE MACHINE IS MADE TO MAKE PATTERNS? (experiment 41)
+
+Q1  the tools: the tables along a line against the full list, 12 units, 30 steps, each unit looked at with chance 0.2 (tables free to grow)
+    after 30 steps and 73 looks: share of the full list's state 0.999999999999; the chance of every look's result within 7.7e-07   Q1 holds
+
+Q2  CUT: force a pattern by cutting the memory back to tables of 8 after every step (16 units; the list is 65,536 numbers)
+    the memory never passes 1,448 numbers. How much of the machine's true state it still holds (mean of 3 algorithms):
+    steps         2       4       8      12      20      40      80
+    share    1.0000  0.9993  0.9909  0.9188  0.7468  0.3275  0.0578
+    Q2 holds
+
+Q3-Q5  LOOK: the machine tidies itself: 100 units, 1,000 steps, each unit looked at with chance p after every step (the list: 2^100 = 1.27e+30 numbers)
+        p | steps run exactly |  largest memory  usual memory  largest table | lost in all | units looked at a step | time
+     0.00 |          9 of 1,000 |         571,018        71,134             64 |         nan |                    0.0 | 1 s
+     0.05 |         10 of 1,000 |         494,324        63,080             64 |         nan |                    4.8 | 1 s
+     0.10 |         15 of 1,000 |         394,334        74,110             64 |         nan |                   10.3 | 1 s
+     0.20 |      1,000 of 1,000 |         249,666        66,017             64 |     4.7e-08 |                   19.9 | 31 s
+     0.30 |      1,000 of 1,000 |          20,932         6,362             32 |     7.6e-09 |                   29.9 | 8 s
+     0.50 |      1,000 of 1,000 |           2,360         1,073             10 |     1.9e-10 |                   50.1 | 6 s
+    (a run stops at the step where tables of 64 would no longer hold the state: the pattern is lost)
+    Q3 (left alone, the pattern is lost within 10 steps) holds   Q4 (looked at enough, all 1,000 steps from a small memory) holds   Q5 (more looking, more pattern) holds
+
+Reading: Q1 holds, Q2 holds, Q3 holds, Q4 holds, Q5 holds.   [49 s]

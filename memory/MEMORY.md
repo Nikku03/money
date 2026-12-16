@@ -1723,6 +1723,32 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     every layer here), and a Ramanujan pattern, which mixes best, needs the MOST memory, not the least. A
     formula can replace a list only where the list has a hidden pattern. Where these ideas do help is in
     keeping qubits safe from errors. Never say a shape or a formula shrinks the list for a general algorithm.
+- Experiment 41, what if the machine is made to make patterns? (2026-12-16; `research/quantum/pat_run.py`,
+  `out/pat_run.out`; readings Q1-Q5 committed in f916234 before the run, written after practice passes on
+  another seed (`out/pat_practice.out`; two first guesses were wrong there and are named in the docstring);
+  49 seconds). The person, after experiment 40: "what if we make it to make patterns?" Two known ways, on a
+  line of units (a step: a turn on every unit, then a link between every two neighbours).
+  - CUT, force a pattern: the memory is cut back to tables of 8 after every step (16 units; never more than
+    1,448 numbers; the list is 65,536). The share of the true state it still holds at 2, 4, 8, 12, 20, 40, 80
+    steps: 1.0000, 0.9993, 0.9909, 0.9188, 0.7468, 0.3275, 0.0578. Q2 holds: small for ever, and wrong.
+  - LOOK, let the machine tidy itself: after every step each unit is looked at (measured) with chance p; 100
+    units, 1,000 steps, tables exact up to a cap of 64 (a run stops when the cap costs more than 1e-8). Steps
+    run: p = 0: 9; 0.05: 10; 0.1: 15 (Q3 holds: left alone the pattern is lost within 10 steps); p = 0.2: all
+    1,000 with tables at the cap (largest memory 249,666 numbers, usual 66,017); p = 0.3: all 1,000, largest
+    memory 20,932, usual 6,362, largest table 32, 8 seconds; p = 0.5: all 1,000, largest 2,360, usual 1,073,
+    largest table 10 (Q4 and Q5 hold). The tables with looks agree with the full list at 12 units (Q1).
+  - Known, not tested: this is the 'measurement-induced transition' (Li, Chen and Fisher 2018; Skinner,
+    Ruhman and Nahum 2019). A machine whose state always has such a pattern is imitated step for step by an
+    ordinary computer (here: 100 units, 1,000 steps, exactly, in 8 seconds), so it cannot beat one. The
+    algorithms hoped to beat ordinary computers pass through states with no such pattern and only END in one
+    (the answer); making that end pattern is what designing a quantum algorithm is.
+  - Limits: one kind of algorithm on a line, one run a value of p, the cap of 64 (p = 0.2 sat at it), looks
+    drawn at random rather than chosen; nothing ran on a quantum computer; nothing new to science.
+  - How to say it: yes, a machine can be made to keep a pattern, and then 100 qubits run a thousand steps
+    from a few thousand numbers. But the price is the whole point: forced on it, the pattern makes the answer
+    wrong (6% right after 80 steps); made by looking at 3 qubits in 10 every step, the machine is one an
+    ordinary computer copies exactly, so it is no longer worth building. Never say this stores a useful
+    quantum computer's state, or that looking is free.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

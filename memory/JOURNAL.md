@@ -869,3 +869,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   P1-P4 committed (a9901ff), run once: all hold. The Moebius band needed exactly what the plain band needed
   at every layer; the Ramanujan pattern needed the most (148,546 numbers at 4 layers; the list is 65,536).
 - Memory notes: "Experiment 40" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 what if the machine is made to make patterns? (quantum machine, experiment 41)
+
+- The person: "what if we make it to make patterns?"
+- `research/quantum/pat_run.py`: small tables along a line with turns, links and looks (checked against the
+  full list at 12 units). CUT: the memory cut to tables of 8 every step, 16 units. LOOK: each unit looked at
+  with chance p after every step, 100 units, 1,000 steps.
+- The session's worker restarted after the first practice pass; the files were on disk and the work went on.
+  Practice showed two wrong first guesses (a forced pattern fails more slowly on a line than I thought; the
+  stopping rule counted negligible drops), both fixed before the readings were committed (f916234).
+- Run once: all five hold. Forced: 0.99 of the true state at 8 steps, 0.75 at 20, 0.06 at 80. Looked at with
+  chance 0.3 or 0.5: all 1,000 steps exactly from a usual memory of 6,362 or 1,073 numbers; with 0.1 or less
+  the pattern was lost within 15 steps.
+- Memory notes: "Experiment 41" under the quantum machine. No Drive upload, as before.
