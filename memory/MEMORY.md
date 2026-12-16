@@ -1749,6 +1749,46 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     wrong (6% right after 80 steps); made by looking at 3 qubits in 10 every step, the machine is one an
     ordinary computer copies exactly, so it is no longer worth building. Never say this stores a useful
     quantum computer's state, or that looking is free.
+- Experiment 42, a formula for the list and the world's disks (2026-12-16; `research/quantum/disk_run.py`,
+  `out/disk_run.out`; readings D1-D10 committed in a597ea5 before the run, written after practice passes on
+  another seed (`out/disk_practice.out`; four first-guess marks were wrong there and are named in the
+  docstring); 407 seconds). The person: "look at our numbers table and analyse them and see if you can comeup
+  with the formula to manage them and not exceed the total disk size of the world." All ten readings hold.
+  - LOOK (20 units, 1,048,576 numbers, after 2, 8, 20 steps): one number at a time it looks like noise: plus
+    signs 0.4999 to 0.5003 of the numbers, no size twice, a zip program keeps 0.963 to 0.969 of the size (dice-
+    thrown numbers: 0.959). But it is not noise: the largest 1% of the combinations hold 0.81, 0.62, 0.42 of
+    all the chance (dice: 0.08), and folded in the middle the list needs 4, 47, 349 patterns of 1,024.
+  - The formula (known: the row of small tables, a matrix product state): the number of a combination = one
+    small table for each unit, picked by its 0 or 1, multiplied along the row; bytes = 16 x units x side x
+    side, where the side is how many patterns a cut carries (checked: 1.27 to 1.44 times the real count, under
+    one step's growth). One link across a cut can at most double the side (the sure rule: side <= 2^steps).
+  - GROWTH (100 units, exact tables up to a side of 512, the 40 middle cuts): the side for 12 digits was 2, 4,
+    8, 14, 21, 30, 41, 53 at steps 1 to 8, then grew by 1.21 to 1.31 a step: 321 at step 16 (the doubling
+    rule allows 65,536; 14,267,366 numbers held). With a millionth dropped at a cut: 115 at step 20, growing
+    by 1.09 to 1.22 a step, and slowing (1.203 a step over steps 8 to 11, 1.115 over the last four). The
+    tangling at a cut rose by 0.14 bits a step early and 0.07 late. Dropping a millionth at each cut cost what
+    it says (20 units, 12 steps: 5.6e-05 lost against 7.4e-05 dropped; 28,200 numbers against 242,656).
+  - SHAPE (24 units, full list): at step 4 the line's middle cut needed a side of 9 and 13, a 4 x 6 grid's
+    (four links cross) 2,773 and 2,814; the grid's side grew about 7 times a step.
+  - BUDGET (printed, not a reading: the last measured growth carried forward; the world's disks taken as IDC's
+    installed base of storage, about 13 zettabytes in 2026, as a web search gave it). The plain list: 36 units
+    on a 1 TB disk, 70 on the world's disks. 100 units in a line with the formula: a 1 TB disk holds 35 steps
+    and the world's disks 87 (to 12 digits); 64 and 160 with a millionth dropped at a cut (about 1.6% lost in
+    all); 14 and 31 by the sure rule. 1,000 units: 30 and 82. A thousand worlds: 103. A 10 x 10 grid: 3 steps
+    on the world's disks by the sure rule, about 4.5 by the small grid's growth (a guess). Each step multiplies
+    the memory by about 1.56, so a disk 13 billion times larger buys 52 more steps. Time runs out first: a
+    step at the 1 TB side would take this computer about 47 days, at the world's side about 2e14 years.
+  - Limits: the budget is an extrapolation from 16 to 20 measured steps to 87 or 160; the growth was slowing,
+    so the true count may be higher, and nobody measured it; one kind of algorithm (turns of any angle, links
+    on a line), one draw; other turns can grow up to the doubling rule; the world's figure was not read from
+    IDC's page itself (halving or doubling it moves the answer by about two steps); nothing ran on a quantum
+    computer; nothing new to science.
+  - How to say it: yes, there is a formula, and it is the one this thread already uses: do not store the
+    numbers, store one small table for each qubit and multiply. With it 100 qubits in a line run about 35
+    steps on a laptop's disk and about 87 on every disk in the world (160 with a hair of rounding). It is a
+    budget, not a cure: every step multiplies the memory by about one and a half, so all the world's disks buy
+    only about 50 steps more than one laptop's, on a grid they are gone in 3 to 5 steps, and the time runs out
+    before the disks. No formula keeps any machine under the world's disks for any number of steps.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

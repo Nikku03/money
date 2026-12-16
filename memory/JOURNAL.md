@@ -883,3 +883,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   chance 0.3 or 0.5: all 1,000 steps exactly from a usual memory of 6,362 or 1,073 numbers; with 0.1 or less
   the pattern was lost within 15 steps.
 - Memory notes: "Experiment 41" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 a formula for the list and the world's disks (quantum machine, experiment 42)
+
+- The person: "ok, look at our numbers table and analyse them and see if you can comeup with the formula to
+  manage them and not exceed the total disk size of the world."
+- `research/quantum/disk_run.py`: looks at a 20-unit list (signs, repeats, sizes, a zip program, the fold),
+  measures on 100 units how the side of the row of tables grows with the steps (exact up to a side of 512),
+  compares a line with a 4 x 6 grid on 24 units, and prints a budget against a 1 TB disk and the world's
+  disks (about 13 zettabytes, IDC's 2026 installed base as a web search gave it).
+- Practice on another seed showed four first-guess marks wrong (the tool's tolerance, 'steady' growth that in
+  fact slows, a forecast that overshoots because of it, the memory formula's margin); all were changed before
+  the readings were committed (a597ea5). Two practice programs run at once slowed each other badly; I stopped
+  my own and ran them one after the other.
+- Run once: all ten hold. The list looks like noise one number at a time and a zip saves nothing, but a few
+  combinations hold most of the chance and the fold needs few patterns. With the tables formula 100 units in
+  a line fit a 1 TB disk for 35 steps and the world's disks for 87 (64 and 160 with a millionth dropped at a
+  cut; 14 and 31 by the sure doubling rule); the plain list fits the world's disks up to 70 units. Each step
+  multiplies the memory by about 1.56. A grid needs far more: about 3 to 5 steps for 10 x 10.
+- Memory notes: "Experiment 42" under the quantum machine. No Drive upload, as before.
