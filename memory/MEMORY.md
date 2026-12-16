@@ -1789,6 +1789,56 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     budget, not a cure: every step multiplies the memory by about one and a half, so all the world's disks buy
     only about 50 steps more than one laptop's, on a grid they are gone in 3 to 5 steps, and the time runs out
     before the disks. No formula keeps any machine under the world's disks for any number of steps.
+- The aim, as the person set it (2026-12-16): "i want this model to be fast, multi step capcble and all that
+  should be on a laptop and also able to run 100 or 1000s of qubits heavily tangled." Told plainly: all four at
+  once is what is believed impossible for an ordinary computer; any three can be had. Ways to stop the memory
+  growing were listed (a fixed table size with a meter; a machine that tidies itself; following the question
+  backwards; keeping only the recipe; gentler steps). The person chose following the question (experiment 43).
+  A fibre loop as storage was also asked about: real (delay-line memory), but 1 km holds about 60 MB, so it
+  moves no wall; the storage medium was never the problem. Earlier steps are already discarded: only the
+  machine as it is now is held.
+- Experiment 43, follow the question, not the machine (2026-12-16; `research/quantum/ask_run.py`,
+  `out/ask_run.out`; readings A1-A11 committed in 19f30ac before the run, after practice on other seeds
+  (`out/ask_practice.out` is the first pass as it ran; the marks it showed wrong are named in the docstring);
+  425 seconds). The person: "i like the follow the question method ... Build the test". Ten readings hold,
+  one FAILS (A8).
+  - The method (known: Pauli propagation, sparse Pauli dynamics; Begusic and Chan 2023 matched IBM's 127-qubit
+    experiment with it on one laptop core, by their own account in hours): the question asked at the end (the
+    chance that unit q reads 1) is walked backwards through the steps as a sum of strings (I, X, Y or Z for
+    each unit) with weights; a link moves a string, a turn splits it in two; only the largest strings are kept
+    (budgets of 10,000 and 100,000). It touches only the units within k links of the asked one after k steps.
+  - Right: with nothing thrown away it gives the full list's answer (2.2e-16; A1).
+  - Where the tables give up (A2 holds): a 4 x 5 grid with wild turns (any angle), where the fold needs 1,020
+    to 1,024 of the 1,024 patterns from step 4 on. With 100,000 strings the chance was off by 0.0001, 0.0008,
+    0.0010, 0.0024 at 4, 6, 8, 10 steps (the blind guess, every chance a half: 0.061, 0.066, 0.037, 0.020),
+    0.2 to 3.5 seconds a question. Two neighbours at once (the chance they read the same): off by 0.0013 at
+    most (A6). With wild turns a unit's own chance drifts to a coin flip (A3).
+  - Gentle turns (up to pi/4) keep something to ask and are easy (A4): blind guess off by 0.24 to 0.39, the
+    walk by 0.0000 to 0.0006. The gauge (A5): the larger budget's error was never more than twice the change
+    between the two budgets. The share thrown away was large where the error was small: it is no error meter.
+  - 100 units in a line, wild turns, against the row of tables: 0.0000, 0.0000, 0.0002, 0.0005, 0.0030 at 4,
+    8, 12, 16, 20 steps (A7 holds). A8 FAILS: I had declared that the tables go further on a line, the walk
+    being off by more than 0.001 at 16 steps; it was off by 0.0005 (in practice 0.0025 and 0.0040). After the
+    fact: at 20 steps it was off by 0.0030 while the tables had cut 4e-12; the tables give every unit and
+    whole outcomes at once (77 seconds, 191 MB), the walk one question at a time (5.6 seconds, a few MB).
+  - Size is free (A9): the same turns around the asked unit in a line of 1,000,000 units gave the line of
+    100's answer to 12 digits in the same 2.1 seconds (25 units touched); a 32 x 32 grid gave the 10 x 10's.
+  - The 10 x 10 grid (100 units, the list would be 2^100 numbers): exact at 3 steps (A10); at 4, 6, 8, 10
+    steps the two budgets' answers differed by at most 0.0014 (wild) and 0.0028 (gentle) (A11; a gauge, there
+    is no truth to check against), 0.5 to 12 seconds a question. Wild chances were within 0.022 of a half at
+    8 and 10 steps; gentle ones ran from 0.11 to 0.48.
+  - Limits: questions about one unit or two neighbours only, never a whole outcome of all units; with wild
+    turns the answer is close to a coin flip, so a small error is easy and what matters is the margin over
+    the blind guess (8 times at 10 steps on the small grid); no truth on the 10 x 10 grid past 3 steps; one
+    draw a setting; budgets to 100,000 (a million brought little at 20 to 54 seconds a question in practice);
+    quarter turns (where no string splits and the walk is exact at any size) were not tested; nothing ran on
+    a quantum computer; nothing new to science.
+  - How to say it: it works, and it is the first thing in this thread that answers about a heavily tangled
+    machine on a grid from a laptop: one qubit's chance to a fraction of a point, in seconds, from a few MB,
+    and a million qubits cost the same as a hundred. The price is the size of the question, not of the
+    machine: it tells what one or two qubits do, not what all of them do together, and with wild turns each
+    qubit alone soon looks like a coin flip, because what the machine knows has moved into the joint pattern.
+    Say A8 plainly: I expected the tables to beat it on a line by 16 steps and on this draw they did not.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

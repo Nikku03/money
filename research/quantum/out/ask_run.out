@@ -1,0 +1,53 @@
+FOLLOW THE QUESTION, NOT THE MACHINE (experiment 43)
+
+TOOL  nothing thrown away, 8 units in a line and a 3 x 3 grid, 5 steps, every unit's chance against the full list: largest difference 2.2e-16   A1 holds
+
+GRID  4 x 5 grid, 20 units, the truth from the full list (1,048,576 numbers); 8 questions (the chance that a unit reads 1); errors are root mean square
+    wild turns (up to 3.14):
+    steps | the fold needs | blind guess is off | 10,000 strings off | 100,000 strings off   change thrown away  most rows time each
+        4 |  1020 of 1,024 |             0.0611 |             0.0010 |              0.0001   0.0010       0.000    624,000     0.2 s
+        6 |  1023 of 1,024 |             0.0662 |             0.0020 |              0.0008   0.0017       0.084    633,195     1.2 s
+          two neighbours at once (the chance they read the same; 4 pairs, 6 steps, 100,000 strings): truth 0.4857 0.5249 0.4994 0.4961; largest error 0.0013
+        8 |  1023 of 1,024 |             0.0369 |             0.0033 |              0.0010   0.0029       0.284    668,240     2.5 s
+       10 |  1024 of 1,024 |             0.0204 |             0.0038 |              0.0024   0.0027       0.621    640,461     3.5 s
+    gentle turns (up to 0.79):
+    steps | the fold needs | blind guess is off | 10,000 strings off | 100,000 strings off   change thrown away  most rows time each
+        4 |   525 of 1,024 |             0.3898 |             0.0001 |              0.0000   0.0001       0.000    624,000     0.2 s
+        6 |   822 of 1,024 |             0.3063 |             0.0009 |              0.0002   0.0007       0.000    624,000     1.2 s
+          two neighbours at once (the chance they read the same; 4 pairs, 6 steps, 100,000 strings): truth 0.6118 0.7948 0.7449 0.5850; largest error 0.0006
+        8 |   965 of 1,024 |             0.2955 |             0.0017 |              0.0005   0.0013       0.001    624,000     2.2 s
+       10 |  1009 of 1,024 |             0.2407 |             0.0033 |              0.0006   0.0033       0.021    647,429     3.3 s
+    A2 (it answers where the tables give up: wild turns, the fold needs 1023 of 1,024 at 8 steps) holds   A3 (with wild turns a unit's own chance drifts to a coin flip: blind error 0.061 at 4 steps, 0.020 at 10) holds
+    A4 (gentle turns keep something to ask and are easy) holds   A5 (the gauge: the larger budget's error is no more than twice the change between budgets) holds   A6 (two units at once) holds
+
+LINE  100 units in a line, wild turns, 5 questions, against the row of tables (exact up to a side of 512; 77 s for its 20 steps, every unit at once)
+    steps | tables hold cut by the 512 | blind guess is off | 10,000 strings off | 100,000 strings off   worst thrown away units touched time each
+        4 |      35,988        0.0e+00 |             0.1499 |             0.0000 |              0.0000  0.0000       0.000             9     0.0 s
+        8 |     538,170        0.0e+00 |             0.0693 |             0.0003 |              0.0000  0.0000       0.000            17     0.7 s
+       12 |   2,889,396        0.0e+00 |             0.0800 |             0.0051 |              0.0002  0.0003       0.004            25     2.3 s
+       16 |   9,296,112        0.0e+00 |             0.0328 |             0.0044 |              0.0005  0.0007       0.016            33     3.9 s
+       20 |  23,896,828        4.1e-12 |             0.0641 |             0.0082 |              0.0030  0.0050       0.085            41     5.6 s
+    A7 (100,000 strings agree with the tables through 12 steps) holds   A8 (on a line the tables go further: at 16 steps they have cut nothing and the walk is off by 0.0005) FAILS
+
+SIZE  the same turns around the asked unit, 12 steps: a line of 100 units 0.545218889667 in 2.1 s; a line of 1,000,000 units 0.545218889667 in 2.1 s (25 units touched of 1,000,000)
+      4 steps: a 10 x 10 grid 0.368837071252; a 32 x 32 grid (1,024 units) 0.368837071252 (41 units touched)   A9 holds
+
+BIG  a 10 x 10 grid, 100 units, 3 questions about middle units. No truth exists here beyond a few steps: the gauge is the change between the two budgets
+    wild turns:  steps | the three chances, 100,000 strings | change from 10,000 | thrown away units touched  most rows time each
+                       3 |               0.4953 0.4120 0.3277 |             0.0000 |       0.000            25      9,860     0.0 s   (nothing was thrown away: the answer is exact)
+                       4 |               0.5232 0.5696 0.6752 |             0.0013 |       0.008            41    653,708     0.5 s
+                       6 |               0.5244 0.4926 0.4596 |             0.0008 |       0.397            75    619,383     3.3 s
+                       8 |               0.4959 0.5002 0.4777 |             0.0014 |       0.777            95    680,540     7.5 s
+                      10 |               0.4981 0.5020 0.4934 |             0.0003 |       0.915           100    672,030    11.8 s
+    gentle turns:  steps | the three chances, 100,000 strings | change from 10,000 | thrown away units touched  most rows time each
+                       3 |               0.0159 0.1109 0.2595 |             0.0000 |       0.000            25      9,860     0.0 s   (nothing was thrown away: the answer is exact)
+                       4 |               0.1140 0.1449 0.4775 |             0.0007 |       0.000            41    590,661     0.4 s
+                       6 |               0.1143 0.2607 0.2393 |             0.0024 |       0.012            75    599,144     3.2 s
+                       8 |               0.2590 0.3962 0.3234 |             0.0028 |       0.075            95    600,610     6.4 s
+                      10 |               0.2321 0.3201 0.3575 |             0.0015 |       0.096           100    628,588     9.3 s
+    with wild turns the three chances are within 0.0223 of a half at 8 and 10 steps; with gentle turns they run from 0.114 to 0.478
+    A10 (at 3 steps nothing is thrown away: exact) holds   A11 (at 6, 8, 10 steps the two budgets agree within 0.005; a gauge, not a truth) holds
+
+    memory: 100,000 strings of up to 100 units are 4 MB, and four times that while a step is worked; the row of tables at step 20 of the line held 191 MB; a 10 x 10 grid's list would be 2^100 numbers
+
+Reading: A1 holds, A2 holds, A3 holds, A4 holds, A5 holds, A6 holds, A7 holds, A8 FAILS, A9 holds, A10 holds, A11 holds.   [425 s]

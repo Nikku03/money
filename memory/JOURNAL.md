@@ -902,3 +902,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   cut; 14 and 31 by the sure doubling rule); the plain list fits the world's disks up to 70 units. Each step
   multiplies the memory by about 1.56. A grid needs far more: about 3 to 5 steps for 10 x 10.
 - Memory notes: "Experiment 42" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 the aim, and follow the question (quantum machine, experiment 43)
+
+- The person set an aim ("fast, multi step capcble ... on a laptop ... 100 or 1000s of qubits heavily
+  tangled") and asked what we suffer with and surf with; then whether earlier steps can be discarded (they
+  already are), whether a fibre loop could hold the numbers (real, but far smaller than a disk), and for ways
+  to stop the memory growing. Of the ways listed the person chose "follow the question" and said "Build the
+  test".
+- `research/quantum/ask_run.py`: the question (the chance that a unit reads 1) walked backwards through the
+  steps as a sum of strings, the largest kept. Checked against the full list (small machines, a 4 x 5 grid),
+  against the row of tables (a line of 100), and by the change between two budgets on a 10 x 10 grid.
+- Practice (other seeds) showed three marks to change before declaring (19f30ac): my 'nothing thrown away'
+  reference on the big grid did throw something at 4 steps (moved to 3 steps), and two marks sat on the
+  practice values. A web search confirmed the published work behind the method (Begusic and Chan 2023).
+- Run once: ten of eleven hold. On a grid as tangled as it can be the walk gave a unit's chance within 0.0024
+  through 10 steps from 100,000 strings; a line of a million units cost the same as a line of 100; on the
+  10 x 10 grid the two budgets agreed within 0.003. A8 FAILS: I declared the tables would beat the walk on a
+  line at 16 steps (off by more than 0.001) and it was off by 0.0005.
+- Memory notes: "The aim" and "Experiment 43" under the quantum machine. No Drive upload, as before.
