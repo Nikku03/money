@@ -1,0 +1,1066 @@
+{
+ "asof": "2026-12-14",
+ "at": "2026-12-16T17:36:15Z",
+ "calls": [],
+ "case_sha": "f321d9e7d86d10cf",
+ "check": "2026-12-16T1736Z",
+ "claims_noted": 9,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ABSI, CAPR (ABSI~CAPR by s20)"
+  },
+  "c2": {
+   "text": "movers tied together: XENE, AXSM (AXSM~XENE by s11; AXSM~XENE by s54)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -6.3% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.6% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.2% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +0.8% since the close (its usual day: 3.7%)"
+  },
+  "e:KMTS": {
+   "text": "KMTS expected: before the report: into the report it kept close to the market: +0.4 of its usual months against the market over 21 sessions (+0.8 over 5, +0.7 over 63); 10% below its 52-week high; its usual report move 6.4%, last 6.7%; at its last eight reports it rose 75% of the time, mean +0.63 of its usual move; VIX 24.6, the market -7.9% over the last month. Of the 100 most similar past setups, 44% rose on the report session (all reports 51%), mean -1.08%; their kinds: surprise down 42, surp"
+  },
+  "e:WOR": {
+   "text": "WOR expected: before the report: into the report it kept close to the market: +0.0 of its usual months against the market over 21 sessions (+0.1 over 5, +0.1 over 63); 16% below its 52-week high; its usual report move 4.9%, last 0.3%; at its last eight reports it rose 38% of the time, mean -0.31 of its usual move; VIX 25.4, the market -8.7% over the last month. Of the 100 most similar past setups, 46% rose on the report session (all reports 51%), mean -0.41%; their kinds: surprise down 43, surpr"
+  },
+  "f:ABSI:1": {
+   "text": "ABSI 8-K 8.01 at 2026-12-15T12:03Z: Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss -- Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair",
+   "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm"
+  },
+  "f:ALKS:1": {
+   "text": "ALKS 8-K 7.01, 8.01 at 2026-12-16T12:08Z: Alkermes Contacts: -- Exhibit 99.1 Alkermes Contacts: For Investors: Sandy Coombs, +1 781 609 6377 For Media: Gretchen Murphy,+1 781 609 6419 Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia \u2013 Alixorexton is the First Orexin 2 Receptor Agonist to Demonstrate Efficacy in a Phase 2 Study in Patients With Idiopathic Hypersomnia (IH), Supporting Advancement to Phase 3 \u2013 \u2013 Alixore",
+   "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm"
+  },
+  "f:ANNX:1": {
+   "text": "ANNX 8-K 7.01, 8.01 at 2026-12-15T21:06Z: Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to -- Exhibit 99.1 Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint Independent Data Monitoring Committee Determined ARCHER II Cleared Efficacy Futility Analysis and Safety Review Topline Data for the Overall Analysis and Both Substudies at Month 24 Expected in the Third Quarter of 2027 BRISBANE, Calif., ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981dex991.htm"
+  },
+  "f:CLDT:1": {
+   "text": "CLDT share-sale filing (S-3) at 2026-12-14T22:30Z: Chatham Lodging Trust -- S-3 S-3 EX-FILING FEES 0001476045 Chatham Lodging Trust N/A N/A 0001476045 2026-12-14 2026-12-14 0001476045 1 2026-12-14 2026-12-14 iso4217:USD xbrli:pure xbrli:shares Calculation of Filing Fee Tables S-3 Chatham Lodging Trust Table 1: Newly Registered and Carry Forward Securities \u2610Not Applicable Security Type Security Class Title Fee Calculation or Carry Forward Rule Amount Registered Proposed Maximum Offering Price Per",
+   "url": "https://www.sec.gov/Archives/edgar/data/1476045/000110465926137023/tm2631609d2_ex-filingfees.htm"
+  },
+  "f:CLDT:2": {
+   "text": "CLDT share-sale filing (S-3) at 2026-12-14T22:30Z: Chatham Lodging Trust -- S-3 S-3 EX-FILING FEES 0001476045 Chatham Lodging Trust N/A 0.000087 0.000087 0.000087 0.000087 Y N 0001476045 2026-12-14 2026-12-14 0001476045 1 2026-12-14 2026-12-14 0001476045 2 2026-12-14 2026-12-14 0001476045 3 2026-12-14 2026-12-14 0001476045 4 2026-12-14 2026-12-14 0001476045 5 2026-12-14 2026-12-14 0001476045 1 2026-12-14 2026-12-14 0001476045 2 2026-12-14 2026-12-14 iso4217:USD xbrli:pure xbrli:shares Calculatio",
+   "url": "https://www.sec.gov/Archives/edgar/data/1476045/000110465926137025/tm2631609d1_ex-filingfees.htm"
+  },
+  "f:EGHT:1": {
+   "text": "EGHT 8-K 1.01, 1.02, 2.03 at 2026-12-15T22:11Z: 8x8 Secures New Term Loan Facility of Up to $300 Million -- 8x8 Secures New Term Loan Facility of Up to $300 Million Agreement with Kennedy Lewis refinances the Company's existing 2024 term loan and provides a delayed draw facility to address its 2028 convertible notes. CAMPBELL, Calif.\u2014 December 15, 2026 \u2014 8x8, Inc. (NASDAQ: EGHT) a leading global business communications platform provider, today announced it has secured a new senior secured term l",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000190/fy27_q3xex991xprdebtrefina.htm"
+  },
+  "f:IEP:1": {
+   "text": "IEP 8-K 1.02, 2.01, 7.01 at 2026-12-15T22:24Z: CVR ENERGY COMPLETES -- Exhibit 99.1 CVR ENERGY COMPLETES TRANSFORMATIVE ACQUISITION OF ST. PAUL PARK AND MANDAN REFINERIES AND RELATED MARKETING BUSINESS FROM MARATHON PETROLEUM Transaction nearly doubles CVR Energy\u2019s refining capacity and extends its footprint across the Upper Midwest and Northern Great Plains SUGAR LAND, Texas (December 15, 2026) \u2013 CVR Energy, Inc. (NYSE: CVI) (\u201cCVR Energy\u201d) today announced the completion of its previously announ",
+   "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_ex99-1.htm"
+  },
+  "f:IEP:2": {
+   "text": "IEP 8-K 8.01 at 2026-12-16T11:01Z: ICAHN ENTERPRISES -- Exhibit 99.1 ICAHN ENTERPRISES L.P. ANNOUNCES CASH TENDER OFFER FOR UP TO $300,000,000 IN MAXIMUM AGGREGATE PURCHASE PRICE OF CERTAIN OUTSTANDING SENIOR NOTES SUNNY ISLES BEACH, Fla. (December 15, 2026) \u2013 Icahn Enterprises L.P. (the \u201cCompany\u201d) announced today that it has commenced a cash tender offer (the \u201cTender Offer\u201d) to purchase for cash its outstanding 4.375% Senior Notes due 2029, 9.750% Senior Notes due 2029, 10.000% Senior Secured N",
+   "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/tm2629898d4_ex99-1.htm"
+  },
+  "f:KMTS:1": {
+   "text": "KMTS results report (8-K 2.02) at 2026-12-14T21:05Z: Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results -- Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm"
+  },
+  "f:PFE:1": {
+   "text": "PFE 8-K 7.01 at 2026-12-15T12:05Z: Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance -- EXHIBIT 99.1 Pfizer Reaffirms Full-Year 2026 Guidance and Provides Full-Year 2027 Guidance \u25aaContinued Growth from Launched and Acquired Products(1) and Progress Across R&D Pipeline \u25aaReaffirms All Components of its Full-Year 2026 Guidance(2) \u25aaFull-Year 2027 Revenue Guidance(2) Range of $58.0 to $61.0 Billion \u25aaFull-Year 2027 Adjusted(3) Diluted EPS Guidance(2) Range of $2.70 to $2.90",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm"
+  },
+  "f:RICK:1": {
+   "text": "RICK results report (8-K 2.02) at 2026-12-14T21:22Z: RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today -- RCI Files 10-K, Reports Results for 4Q26 and FY26, Hosts X Spaces Call at 4:30 PM ET Today HOUSTON\u2014December 14, 2026\u2014RCI Hospitality Holdings, Inc. (Nasdaq: RICK) today filed its Form 10-K and reported results for the fiscal 2026 fourth quarter and year ended September 30, 2026. Summary Financials (in millions, except EPS) 4Q26 4Q25 FY26 FY25 Total re",
+   "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm"
+  },
+  "f:WOR:1": {
+   "text": "WOR results report (8-K 2.02) at 2026-12-15T21:23Z: Worthington Enterprises Reports Second Quarter Fiscal 2027 Results -- Worthington Enterprises Reports Second Quarter Fiscal 2027 Results COLUMBUS, Ohio (December 15, 2026) \u2013 Worthington Enterprises, Inc. (NYSE: WOR), a designer and manufacturer of market-leading products and solutions for building, trade and specialty applications, today reported results for its fiscal 2027 second quarter ended November 30, 2026. Recent Developments and Second ",
+   "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm"
+  },
+  "f:XENE:1": {
+   "text": "XENE 8-K 7.01 at 2026-12-16T14:18Z: Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner -- Exhibit 99.1 Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder \u2022 X-NOVA2 met primary endpoint with statistically significant -3.94-point difference from placebo in HAMD-17 score at week six (p=0.00000052) \u2022 Study showed statistically significantly greater improvement in anhedonia as measured by SHAPS score (-3.28-point d",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm"
+  },
+  "g:1000": {
+   "text": "Metal Mining: the median of its 9 checked stocks moved -5.1%"
+  },
+  "g:1040": {
+   "text": "Gold and Silver Ores: the median of its 9 checked stocks moved -4.2%"
+  },
+  "g:1531": {
+   "text": "Operative Builders: the median of its 13 checked stocks moved -4.7%"
+  },
+  "g:3576": {
+   "text": "Computer Communications Equipment: the median of its 8 checked stocks moved +4.6%"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved +6.7%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +3.1%"
+  },
+  "g:3714": {
+   "text": "Motor Vehicle Parts & Accessories: the median of its 22 checked stocks moved -4.6%"
+  },
+  "g:3825": {
+   "text": "Instruments For Meas & Testing of  Electricity & Elec Signals: the median of its 8 checked stocks moved +3.7%"
+  },
+  "g:3826": {
+   "text": "Laboratory Analytical Instruments: the median of its 11 checked stocks moved +3.6%"
+  },
+  "g:4512": {
+   "text": "Air Transportation, Scheduled: the median of its 10 checked stocks moved -4.0%"
+  },
+  "g:5500": {
+   "text": "Retail-Auto Dealers & Gasoline Stations: the median of its 12 checked stocks moved -3.1%"
+  },
+  "g:7011": {
+   "text": "Hotels & Motels: the median of its 17 checked stocks moved -3.7%"
+  },
+  "g:8071": {
+   "text": "Services-Medical Laboratories: the median of its 14 checked stocks moved +3.1%"
+  },
+  "g:KMTS": {
+   "text": "KMTS promised: its promise for the year is $143.0 million (raised +1.4% against its last promise for the same year). Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "h:ALKS": {
+   "text": "ALKS against the market, last sessions: 12-08 -4.3%, 12-09 +3.1%, 12-10 -1.2%, 12-11 +5.2%, 12-14 +0.3%; flagged before: 12-16 13:33Z +13.4%"
+  },
+  "h:CAPR": {
+   "text": "CAPR against the market, last sessions: 12-08 +2.2%, 12-09 -1.6%, 12-10 -1.5%, 12-11 -1.5%, 12-14 +1.8%; flagged before: 12-15 17:34Z -14.0%; 12-16 04:28Z -20.5%; 12-16 13:33Z -19.0%"
+  },
+  "h:IEP": {
+   "text": "IEP against the market, last sessions: 12-08 +10.0%, 12-09 -7.1%, 12-10 +15.9%, 12-11 +16.7%, 12-14 -3.4%; flagged before: 12-15 17:34Z -21.9%; 12-16 04:28Z -21.8%; 12-16 13:33Z -22.7%"
+  },
+  "h:JBL": {
+   "text": "JBL against the market, last sessions: 12-08 -1.2%, 12-09 +1.7%, 12-10 +2.1%, 12-11 +0.3%, 12-14 +2.4%; flagged before: 12-16 13:33Z +20.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.7%, Nasdaq 100 (QQQ) +0.3%, Russell 2000 (IWM) -1.4%, S&P 500 futures +0.1%, VIX -0.2% (in session)"
+  },
+  "m:ABSI": {
+   "text": "ABSI (Absci Corp; Services-Commercial Physical & Biological Research) -23.9% since the close (in session), OUTSIDE its 9-in-10 range (-9%..+11%)"
+  },
+  "m:ACI": {
+   "text": "ACI (Albertsons Companies, Inc.; Retail-Grocery Stores) -11.7% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "m:ALKS": {
+   "text": "ALKS (Alkermes plc.; Pharmaceutical Preparations) +23.7% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:ANNX": {
+   "text": "ANNX (Annexon, Inc.; Pharmaceutical Preparations) -41.8% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:AXSM": {
+   "text": "AXSM (Axsome Therapeutics, Inc.; Pharmaceutical Preparations) -9.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:BHRB": {
+   "text": "BHRB (Burke & Herbert Financial Services Corp.; National Commercial Banks) -5.4% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:CAPR": {
+   "text": "CAPR (CAPRICOR THERAPEUTICS, INC.; Pharmaceutical Preparations) -23.8% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:CLDT": {
+   "text": "CLDT (Chatham Lodging Trust; Real Estate Investment Trusts) -8.3% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:EGHT": {
+   "text": "EGHT (8X8 INC /DE/; Services-Computer Processing & Data Preparation) -12.7% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:FFIV": {
+   "text": "FFIV (F5, INC.; Computer Communications Equipment) +10.2% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:FSK": {
+   "text": "FSK (name unknown; industry unknown) -5.9% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:HEI": {
+   "text": "HEI (HEICO CORP; Aircraft Engines & Engine Parts) -9.2% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "m:HGV": {
+   "text": "HGV (Hilton Grand Vacations Inc.; Hotels, Rooming Houses, Camps & Other Lodging Places) -9.4% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:IEP": {
+   "text": "IEP (ICAHN ENTERPRISES L.P.; Petroleum Refining) -29.5% since the close (in session), OUTSIDE its 9-in-10 range (-10%..+12%)"
+  },
+  "m:JBL": {
+   "text": "JBL (JABIL INC; Printed Circuit Boards) +15.8% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:KMTS": {
+   "text": "KMTS (KESTRA MEDICAL TECHNOLOGIES, LTD.; Surgical & Medical Instruments & Apparatus) -18.7% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:PFE": {
+   "text": "PFE (PFIZER INC; Pharmaceutical Preparations) -7.9% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:PNNT": {
+   "text": "PNNT (name unknown; industry unknown) -8.5% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+5%)"
+  },
+  "m:PSMT": {
+   "text": "PSMT (PRICESMART INC; Retail-Variety Stores) -7.9% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:RICK": {
+   "text": "RICK (RCI HOSPITALITY HOLDINGS, INC.; Retail-Eating  Places) -14.6% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:WOR": {
+   "text": "WOR (WORTHINGTON ENTERPRISES, INC.; Steel Works, Blast Furnaces & Rolling & Finishing Mills) +14.6% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+7%)"
+  },
+  "m:XENE": {
+   "text": "XENE (Xenon Pharmaceuticals Inc.; Pharmaceutical Preparations) +25.5% since the close (in session), OUTSIDE its 9-in-10 range (-6%..+6%)"
+  },
+  "n:ABSI": {
+   "text": "ABSI accounts: market value $1.2 bn; cash and equivalents $13.4 m (2026-09-30; investments not counted); net income $-125.7 m over the four quarters to 2026-09-30; that cash alone covers about 0.4 quarters of such losses"
+  },
+  "n:ANNX": {
+   "text": "ANNX accounts: market value $566.9 m; cash and equivalents $102.4 m (2026-09-30; investments not counted); long-term debt $49.3 m (2026-09-30); net income $-199.0 m over the four quarters to 2026-09-30; that cash alone covers about 2.1 quarters of such losses"
+  },
+  "n:CAPR": {
+   "text": "CAPR accounts: market value $92.4 m; cash and equivalents $44.3 m (2026-09-30; investments not counted); net income $-147.5 m over the four quarters to 2026-09-30; that cash alone covers about 1.2 quarters of such losses"
+  },
+  "n:KMTS": {
+   "text": "KMTS accounts: market value $1.5 bn; cash and equivalents $45.1 m (2026-10-31; investments not counted); long-term debt $72.6 m (2026-10-31); revenue $118.0 m over the four quarters to 2026-10-31; net income $-153.1 m over the four quarters to 2026-10-31; that cash alone covers about 1.2 quarters of such losses"
+  },
+  "n:XENE": {
+   "text": "XENE accounts: market value $4.2 bn; cash and equivalents $82.6 m (2026-09-30; investments not counted); net income $-428.7 m over the four quarters to 2026-09-30; that cash alone covers about 0.8 quarters of such losses"
+  },
+  "p:ACI~KR": {
+   "text": "ACI and KR: market-adjusted daily returns correlated 0.69 over the last 250 sessions; KR -1.9% since the close"
+  },
+  "p:AXSM~XENE": {
+   "text": "AXSM and XENE: market-adjusted daily returns correlated 0.37 over the last 250 sessions; XENE +25.5% since the close"
+  },
+  "p:CLDT~INN": {
+   "text": "CLDT and INN: market-adjusted daily returns correlated 0.57 over the last 250 sessions; INN -5.8% since the close"
+  },
+  "p:CLDT~PEB": {
+   "text": "CLDT and PEB: market-adjusted daily returns correlated 0.62 over the last 250 sessions; PEB -4.8% since the close"
+  },
+  "p:CLDT~RLJ": {
+   "text": "CLDT and RLJ: market-adjusted daily returns correlated 0.70 over the last 250 sessions; RLJ -6.0% since the close"
+  },
+  "p:FSK~ARCC": {
+   "text": "FSK and ARCC: market-adjusted daily returns correlated 0.72 over the last 250 sessions; ARCC -4.0% since the close"
+  },
+  "p:FSK~OBDC": {
+   "text": "FSK and OBDC: market-adjusted daily returns correlated 0.74 over the last 250 sessions; OBDC -4.1% since the close"
+  },
+  "p:FSK~OCSL": {
+   "text": "FSK and OCSL: market-adjusted daily returns correlated 0.71 over the last 250 sessions; OCSL -5.3% since the close"
+  },
+  "p:HEI~GE": {
+   "text": "HEI and GE: market-adjusted daily returns correlated 0.62 over the last 250 sessions; GE -4.7% since the close"
+  },
+  "p:HEI~RTX": {
+   "text": "HEI and RTX: market-adjusted daily returns correlated 0.57 over the last 250 sessions; RTX -4.8% since the close"
+  },
+  "p:HGV~MAR": {
+   "text": "HGV and MAR: market-adjusted daily returns correlated 0.55 over the last 250 sessions; MAR -3.5% since the close"
+  },
+  "p:HGV~VAC": {
+   "text": "HGV and VAC: market-adjusted daily returns correlated 0.58 over the last 250 sessions; VAC -5.4% since the close"
+  },
+  "p:JBL~AEIS": {
+   "text": "JBL and AEIS: market-adjusted daily returns correlated 0.67 over the last 250 sessions; AEIS +3.0% since the close"
+  },
+  "p:JBL~FLEX": {
+   "text": "JBL and FLEX: market-adjusted daily returns correlated 0.74 over the last 250 sessions; FLEX +11.2% since the close"
+  },
+  "p:JBL~SANM": {
+   "text": "JBL and SANM: market-adjusted daily returns correlated 0.67 over the last 250 sessions; SANM +8.8% since the close"
+  },
+  "p:JBL~TER": {
+   "text": "JBL and TER: market-adjusted daily returns correlated 0.60 over the last 250 sessions; TER +4.5% since the close"
+  },
+  "p:JBL~TTMI": {
+   "text": "JBL and TTMI: market-adjusted daily returns correlated 0.60 over the last 250 sessions; TTMI +4.5% since the close"
+  },
+  "p:PFE~BMY": {
+   "text": "PFE and BMY: market-adjusted daily returns correlated 0.59 over the last 250 sessions; BMY -2.3% since the close"
+  },
+  "p:PFE~MRK": {
+   "text": "PFE and MRK: market-adjusted daily returns correlated 0.46 over the last 250 sessions; MRK -3.5% since the close"
+  },
+  "p:PNNT~FSK": {
+   "text": "PNNT and FSK: market-adjusted daily returns correlated 0.54 over the last 250 sessions; FSK -5.9% since the close"
+  },
+  "p:PSMT~PHM": {
+   "text": "PSMT and PHM: market-adjusted daily returns correlated 0.40 over the last 250 sessions; PHM -4.2% since the close"
+  },
+  "p:RICK~DFH": {
+   "text": "RICK and DFH: market-adjusted daily returns correlated 0.46 over the last 250 sessions; DFH -14.7% since the close"
+  },
+  "s1": {
+   "text": "2026-12-16T15:37Z finance.yahoo.com: ANNX Stock Falls 37% as Eye Drug Misses Goal in Phase III Study -- Annexon shares slide 37% after hours after month 15 data miss a statistical threshold, though ARCHER II continues to month 24.",
+   "url": "https://finance.yahoo.com/healthcare/articles/annx-stock-falls-37-eye-153700700.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-16T14:49Z www.tikr.com: Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push \u201cInto Psychiatry\u201d -- Key TakeawaysXenon Pharmaceuticals stock jumped 25% after azetukalner met its main goal in a Phase 3 depression trial. That opens a larger market for a drug the FDA is already reviewing for focal seizures.",
+   "url": "https://www.tikr.com/blog/xenon-pharmaceuticals-soars-25-on-positive-phase-3-depression-data-ceo-eyes-push-into-psychiatry?ref=yahoofinance&tlnk=yf-261216-rc73cprx&.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-16T12:12Z 247wallst.com: Icahn Enterprises Stock Plunges 25% After Moody\u2019s Cuts It 2 Notches Deeper Into Junk -- A looming May 2027 maturity, organized bondholders, and a chairman the ratings agency calls a risk in himself. Icahn Enterprises is paying a distribution in new units while the clock runs down on its refinancing.",
+   "url": "https://247wallst.com/investing/2026/12/16/icahn-enterprises-stock-plunges-25-after-moodys-cuts-it-2-notches-deeper-into-junk/?.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-15T19:08Z 247wallst.com: Ex-Billionaire Carl Icahn Is Selling Stocks at a Loss With a $1.4 Billion Bond Due in May -- Carl Icahn's funds are dumping stocks, one at less than half what they paid, while a big debt deadline looms. The filings stay silent on why, but IEP unitholders have a theory worth examining.",
+   "url": "https://247wallst.com/investing/2026/12/15/ex-billionaire-carl-icahn-is-selling-stocks-at-a-loss-with-a-1-4-billion-bond-due-in-may/?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-16T10:58Z www.fool.com: Kestra Medical Is Adding Pacing to Its Wearable Defibrillator: 3 Takeaways From Its Earnings -- Kestra's pacing feature rides on a software update to rented devices, so the existing fleet could carry the upgrade without new hardware.",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/16/kestra-medical-is-adding-pacing-to-its-wearable-defibrillator-3-takeaways-from-its-earnings/?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-16T15:13Z www.biopharmadive.com: Absci dips on \u2018noisy\u2019 hair loss data; Capricor CEO resigns -- An AI-designed drug demonstrated \u201cproof-of-concept\u201d in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
+   "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/?.tsrc=rss"
+  },
+  "s21": {
+   "text": "2026-12-16T03:26Z stocktwits.com: ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares -- On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/absci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trialabsci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trial/cN56HHdRaRe?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-16T10:28Z www.fool.com: 3 Things Investors Should Know About RCI Hospitality's Q4 Earnings -- Debt-cutting and the 2029 targets hinge on clubs recovering, so the sports-bar rebound cannot carry the plan alone.",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-know-about-rci-hospitality-s-q4-earnings/?.tsrc=rss"
+  },
+  "s28": {
+   "text": "2026-12-16T15:42Z finance.yahoo.com: PFE Down 5% on Soft 2027 Outlook, Expects $5B Hit From Patent Losses -- Pfizer's 2027 outlook falls short of estimates as patent losses rise to $5 billion, with management expecting 2028 to mark the trough.",
+   "url": "https://finance.yahoo.com/healthcare/articles/pfe-down-5-soft-2027-154200897.html?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-16T02:12Z finance.yahoo.com: Why Albertsons Stock Is Down 11.2% And What's Next -- Albertsons Companies has withdrawn its fiscal 2026 outlook following a comprehensive business review, after reporting a 0.8% decline in identical sales in the second quarter and an 11% rise in digital sales. The combination of softer in-store sales and faster-growing online demand puts Albertsons Companies' mix, cost structure, and pricing strategy under closer scrutiny. We will now look at how Al",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-albertsons-stock-down-11-021210346.html?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-15T22:10Z finance.yahoo.com: 8x8 Secures New Term Loan Facility of Up to $300 Million -- CAMPBELL, Calif., December 15, 2026--8x8, Inc. (NASDAQ: EGHT) announces it has secured a new senior secured term loan credit facility arranged by Kennedy Lewis Investment Management LLC.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/8x8-secures-term-loan-facility-221000891.html?.tsrc=rss"
+  },
+  "s40": {
+   "text": "2026-12-16T16:31Z www.proactiveinvestors.com: Worthington Enterprises jumps 17% after $25 million revenue beat -- Worthington Industries (NYSE:WOR) shares jumped 17% to $63.70 in Wednesday morning trading after the maker of building and trade products beat Wall Street\u2019s quarterly revenue forecast by about $25 million. Sales rose 16.4% year over year to $381.1 million in the second quarter of fiscal year...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103689/worthington-enterprises-jumps-17-after-25-million-revenue-beat-1103689.html?.tsrc=rss"
+  },
+  "s43": {
+   "text": "2026-12-16T12:26Z finance.yahoo.com: 5 stocks poised to gain from data center post-quantum cryptography upgrades -- Investing.com -- William Blair told clients in a note Wednesday that it sees five stocks as the most significant potential beneficiaries of the shift to post-quantum cryptography in data centers.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-poised-gain-data-122619343.html?.tsrc=rss"
+  },
+  "s44": {
+   "text": "2026-12-15T06:12Z www.marketbeat.com: F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows -- F5 (NASDAQ:FFIV) expects the shift to post-quantum cryptography to accelerate customer upgrades and capacity purchases, while artificial intelligence is driving demand for application delivery and security products, executives said during a discussion with Barclays analyst Tim Long. CEO, Chairman a",
+   "url": "https://www.marketbeat.com/instant-alerts/event-f5-sees-quantum-security-driving-faster-upgrades-as-ai-demand-grows-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "s50": {
+   "text": "2026-12-16T17:02Z finance.yahoo.com: Jabil Stocks Surge 13.66% After Raising Fiscal 2027 AI Revenue Outlook to $27.6 Billion -- First-quarter revenue rose 51% to $12.5 billion and core earnings beat estimates by 22%; AI now exceeds half of forecast sales.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stocks-surge-13-66-170233675.html?.tsrc=rss"
+  },
+  "s51": {
+   "text": "2026-12-16T16:58Z stocktwits.com: JBL Stock Hits Over One-Month High After Q1 Beat: CEO Says AI Revenue Set To Hit $27.6B In 2027 -- CEO Mike Dastoor said Jabil expects the strength reported in the first quarter to continue through the remainder of fiscal 2027.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-hits-over-one-month-high-after-q1-beat-ceo-says-ai-revenue-set-to-hit-27-6-b-in-2027/cNdGh1CRaTF?.tsrc=rss"
+  },
+  "s54": {
+   "text": "2026-12-16T16:51Z www.tikr.com: Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change \u201cOptically Negative\u201d -- Key TakeawaysAxsome Therapeutics stock fell 10% after the company said its chief commercial officer will leave by Jan. 10.",
+   "url": "https://www.tikr.com/blog/axsome-sinks-10-as-chief-commercial-officer-resigns-rbc-calls-change-optically-negative?ref=yahoofinance&tlnk=yf-261216-pc7mwqc3&.tsrc=rss"
+  },
+  "s57": {
+   "text": "2026-12-16T15:08Z 247wallst.com: Is the Aerospace Aftermarket Peaking? HEICO Stock Slips After Record Results -- HEICO posted the best quarter in its history, yet shares tumbled after the bell. One number inside its biggest business hints at why investors flinched, and what could make a pricey stock harder to hold.",
+   "url": "https://247wallst.com/investing/2026/12/16/is-the-aerospace-aftermarket-peaking-heico-stock-slips-after-record-results/?.tsrc=rss"
+  },
+  "s59": {
+   "text": "2026-12-16T16:12Z finance.yahoo.com: Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal | Stock Movers -- On this episode of Stock Movers: - Anthropic (ANT) shares are rebounding along with the general tech sector this morning. Technology stocks drove US equity futures higher in the latest attempt at a recovery after strong early gains gave way to losses in each of the past two sessions. - STMicroelectronics (STM) sis moving after it announced it has expanded its relationship with Amazo",
+   "url": "https://finance.yahoo.com/video/anthropic-rebounds-stmicroelectronics-moves-amazon-161231132.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-16T16:50Z www.biopharmadive.com: Xenon bounces back with surprise win in depression study -- A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future.",
+   "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-16T1333Z), theme \"Jabil's report: revenue of $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\": Verified from Jabil's results release on its 8-K, filed at 12:33Z (f:JBL:1): net revenue of $12.5 billion in the quarter to November 30; the year's outlook raised to $50.4 billion of revenue and $22.25 of core earnings a share; 'We now expect AI-related revenue of approximately $27.6 billion, up"
+  },
+  "t2": {
+   "text": "the last note (2026-12-16T1333Z), theme \"Chips before the open: a reported opening for chip exports to China lifts chip makers 3% at the middle stock; Oracle and Cloudflare add to Tuesday's gains; Nvidia is still below Monday's close\": Reported (the chip page under read): China's state news agency, as relayed, said the U.S. president was open to exporting more chips to China after the two presidents met on Tuesday; it did not say which chips, and there is no U.S. statement on the page. Reported "
+  },
+  "t3": {
+   "text": "the last note (2026-12-16T1333Z), theme 'The consumer, after the test: November retail sales were flat only because gasoline sales fell 5.3%; outside cars and gasoline they rose 0.7%; the stocks that fell have not come back before the open': On record (the Census Bureau, 13:30Z): retail and food services sales were 'virtually unchanged' in November, $748.7 billion, 6.2% above a year before, with October revised up to +0.3%. From the report's table 2: excluding gasoline +0.5%; excluding cars and "
+  },
+  "t4": {
+   "text": "the last note (2026-12-16T1333Z), theme 'Drug data, both ways: Xenon +25% on a late-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold': Verified from the companies' own releases. Alkermes (f:ALKS:1, filed 12:08Z): its Phase 2 study in idiopathic hypersomnia met its primary and secondary endpoints and supports moving to Phase 3; +13.4% (m:ALKS). Xenon (its release, under read): "
+  },
+  "x:ACI": {
+   "text": "ACI: the market carried +0.2% (beta -0.31); left over after the market and its drivers -11.9%"
+  },
+  "x:AXSM": {
+   "text": "AXSM: the market carried -0.6% (beta 0.85); its industry (Pharmaceutical Preparations, 145 stocks) moved -0.5%; left over after the market and its drivers -8.5%"
+  },
+  "x:BHRB": {
+   "text": "BHRB: the market carried -0.3% (beta 0.40); 10-year yield carried -0.2% (-5.68% per point, t -3.2); its industry (National Commercial Banks, 66 stocks) moved -2.0%; left over after the market and its drivers -4.9%"
+  },
+  "x:CLDT": {
+   "text": "CLDT: the market carried -0.3% (beta 0.47); its industry (Real Estate Investment Trusts, 116 stocks) moved -1.6%; left over after the market and its drivers -8.0%"
+  },
+  "x:EGHT": {
+   "text": "EGHT: the market carried -0.6% (beta 0.88); its industry (Services-Computer Processing & Data Preparation, 25 stocks) moved -1.6%; left over after the market and its drivers -12.1%"
+  },
+  "x:FFIV": {
+   "text": "FFIV: the market carried -0.8% (beta 1.25); its industry (Machinery and computer equipment, group 357, 33 stocks) moved +2.4%; left over after the market and its drivers +11.1%"
+  },
+  "x:FSK": {
+   "text": "FSK: the market carried -0.4% (beta 0.60); left over after the market and its drivers -5.5%"
+  },
+  "x:HEI": {
+   "text": "HEI: the market carried -0.7% (beta 1.00); 10-year yield carried -0.3% (-9.03% per point, t -3.8); its industry (Transportation equipment, group 372, 15 stocks) moved -4.1%; left over after the market and its drivers -8.3%"
+  },
+  "x:HGV": {
+   "text": "HGV: the market carried -0.4% (beta 0.64); 10-year yield carried -0.5% (-16.36% per point, t -5.1); its industry (Hotels (broad), 18 stocks) moved -3.7%; left over after the market and its drivers -8.5%"
+  },
+  "x:IEP": {
+   "text": "IEP: the market carried -0.3% (beta 0.52); its industry (Petroleum Refining, 11 stocks) moved -1.6%; left over after the market and its drivers -29.2%"
+  },
+  "x:JBL": {
+   "text": "JBL: the market carried -1.4% (beta 2.16); its industry (Electronic equipment, group 367, 80 stocks) moved +2.9%; left over after the market and its drivers +17.2%"
+  },
+  "x:PFE": {
+   "text": "PFE: the market carried -0.1% (beta 0.21); 10-year yield carried -0.2% (-6.23% per point, t -3.4); its industry (Pharmaceutical Preparations, 145 stocks) moved -0.5%; left over after the market and its drivers -7.5%"
+  },
+  "x:PNNT": {
+   "text": "PNNT: the market carried -0.4% (beta 0.67); 10-year yield carried -0.3% (-8.64% per point, t -3.2); left over after the market and its drivers -7.8%"
+  },
+  "x:PSMT": {
+   "text": "PSMT: the market carried -0.3% (beta 0.41); 10-year yield carried -0.3% (-8.13% per point, t -3.6); its industry (Retail-Variety Stores, 8 stocks) moved -1.3%; left over after the market and its drivers -7.3%"
+  },
+  "x:RICK": {
+   "text": "RICK: the market carried -0.4% (beta 0.60); 10-year yield carried -0.3% (-10.58% per point, t -3.3); its industry (Retail-Eating  Places, 22 stocks) moved -2.4%; left over after the market and its drivers -13.9%"
+  },
+  "x:WOR": {
+   "text": "WOR: the market carried -0.6% (beta 0.93); its industry (Primary metals, group 331, 12 stocks) moved -0.9%; left over after the market and its drivers +15.2%"
+  },
+  "x:XENE": {
+   "text": "XENE: the market carried -0.4% (beta 0.64); its industry (Pharmaceutical Preparations, 145 stocks) moved -0.5%; left over after the market and its drivers +26.0%"
+  },
+  "z:CAPR": {
+   "text": "CAPR mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.3% (the usual stock: 0.4%); a restructuring or a write-off 15.0% (the usual stock: 0.3%; raised most by 94% below its 52-week high, 1 restructuring or write-off notice in three years); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:IEP": {
+   "text": "IEP mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.3% (the usual stock: 0.4%); a restructuring or a write-off 0.9% (the usual stock: 0.3%; raised most by 53% below its 52-week high, -46% against the market over 60 sessions); a sale of new shares 0.4% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:RICK": {
+   "text": "RICK mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 5.7% (the usual stock: 0.4%; raised most by 3 late-filing notices in a year, 3 late-filing notices in three years); a restructuring or a write-off 0.2% (the usual stock: 0.3%); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:XENE": {
+   "text": "XENE mosaic: at the close of 2026-12-14, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.1% (the usual stock: 0.4%); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 0.5% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Midday on Wednesday. This note still holds Monday's scan against the latest trades, two and a half sessions in, because the scan of Tuesday's close was never recorded (see the first thread). At the watch (17:36Z) the S&P 500 fund is -0.7%, the Nasdaq 100 fund +0.3% and the small-company fund -1.4% since Monday's close, and the VIX -0.2% (k). Against Tuesday's close that is about +0.5%, +1.0% and +0.2% by my readings at 17:18Z: a small gain on the day after two falls. The 10-year yield is +0.03 point since Monday (down 0.02 on Tuesday, up about 0.05 today), the dollar +0.6%, gold -1.2%, oil +0.8% and bitcoin -6.3%. The market is split in two. Up: makers of AI hardware (circuit boards +6.7% at the middle stock, network equipment +4.6%, test instruments +3.7%, chips +3.1%), laboratory instruments +3.6% and medical laboratories +3.1%. Down: metal miners -5.1%, home builders -4.7%, car parts -4.6%, gold miners -4.2%, airlines -4.0%, hotels -3.7%, car dealers -3.1%. Of the 223 stocks the watch flagged, 175 are down and 48 up. Twenty-three of 2,449 stocks are outside their 9-in-10 range (0.9%) and 204 outside their 2-in-3 range (8.3%); over five full sessions about 10% and 32% end outside, so the pace is ordinary. No market-wide move and no rising fear were flagged. What changed since this morning's note: (1) The gains before the open held at midday in AI hardware, which they had not on Monday or Tuesday; the day's test is the close (theme 2). (2) Micron and Apple announced a supply agreement of about $8.5 billion; Micron reports on Thursday (theme 2). (3) Jabil gave back a third of its pre-open jump (theme 1). (4) The test I named for the consumer theme came in split: yields rose and the home builders fell again, but stores, restaurants and car dealers took back part of Tuesday's fall (theme 3). (5) A wider set of stocks that live on borrowed money fell for a second day with no news of their own: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies (theme 4). (6) Xenon's release is now on file at the SEC, which settles a correction this note owes (theme 5). (7) Reported: an AI company is in talks to buy about $17 billion of Nvidia chips with money raised by three financial firms, the first deal out of Nvidia's own $500 billion financing arrangement (theme 2). (8) No new filing since this morning from Oracle, Nvidia, AMD, Micron, Broadcom, Capital One, American Express, Synchrony, Allstate, MetLife, Principal, Apollo, Prudential, Lincoln, Brighthouse, Icahn Enterprises or Praxis. Reported on market pages: the Fed raised its rate on December 9 to 4.00%-4.25% and has hinted at two more rises in 2027; Tuesday's wholesale prices excluding food and energy rose 0.4% in November against 0.2% expected; oil rose on attacks on tankers near the Strait of Hormuz and a fall in U.S. inventories; November industrial production was -0.1%. The December business surveys and the home builders' survey were due this morning and I have not read them.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "g:3672",
+   "g:3576",
+   "g:3825",
+   "g:3674",
+   "g:3826",
+   "g:8071",
+   "g:1000",
+   "g:1531",
+   "g:3714",
+   "g:1040",
+   "g:4512",
+   "g:7011",
+   "g:5500",
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss",
+   "https://finance.yahoo.com/markets/articles/pre-markets-try-again-over-143700245.html?.tsrc=rss",
+   "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-16T1736Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-16T15:24:00Z",
+    "quote": "rose 0.4% sequentially in November, higher than the consensus estimate of a rise of 0.2%",
+    "says": "A market summary of Tuesday: the S&P 500 fell 1.3%, the Dow 1.6% and the Nasdaq 0.9%; the VIX rose to 25.40; all eleven sectors fell, energy, materials and industrials most; Oracle rose 9.9% on its results. November producer prices fell 0.1% on a 15.6% fall in energy prices, but excluding food and energy they rose 0.4% against 0.2% expected, which raised fears of several rate rises in 2027; the Fed has hinted at two, after two quarter-point rises this year.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T14:37:00Z",
+    "quote": "Continued attacks on oil tankers near the Strait of Hormuz and an unexpected drop in domestic crude oil inventories",
+    "says": "Before the open: oil up more than 2.5% on continued attacks on tankers near the Strait of Hormuz and an unexpected drop in U.S. crude inventories; a flattening yield curve and the wholesale-price figure weigh on the indexes; November industrial production -0.1% and capacity use 76.7%; December business surveys and the home builders' index due after the open.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/articles/pre-markets-try-again-over-143700245.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T16:37:35Z",
+    "quote": "The Fed hiked 25 bps on Dec. 9, taking rates to 4.00%",
+    "says": "A chart commentary: for three sessions U.S. stocks opened higher and gave the gain back; by 11:05 New York time today's open had faded too; the Fed raised rates by a quarter point on December 9 to 4.00%-4.25% and stocks, gold and bitcoin have fallen since; the S&P 500 is about 7% lower over a month.",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T17:13:27Z",
+    "quote": "is working with Apollo Global Management, Goldman Sachs, and Blackstone to raise the required funding",
+    "says": "Relaying a news agency: an AI company is in talks to buy about $17 billion of Nvidia chips, working with Apollo, Goldman Sachs and Blackstone to raise the money; the page calls it the first deal to come out of the $500 billion financing arrangement Nvidia announced with banks earlier this year. Second-hand and not confirmed by any party on the page.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html?.tsrc=rss"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-16T14:15:00Z",
+    "quote": "Production is expected to begin in 2028 and last beyond 2030",
+    "says": "Micron's and Apple's joint release, as carried by a press site: agreements with about $8.5 billion of direct financial commitments for memory bought from Micron's plant in Manassas, Virginia, for Apple's own modems; production expected to begin in 2028 and last beyond 2030; Micron to invest more than $1 billion to expand the plant. No prices or yearly volumes are given. Detective case 939191a9: press only until Micron's filing or own page is read.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/micron-apple-expand-partnership-american-141500232.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-16T12:33:00Z",
+    "quote": "we are raising our fiscal 2027 outlook to $50.4 billion in revenue",
+    "says": "Jabil's results release on its 8-K: net revenue of $12.5 billion in the quarter to November 30; second-quarter revenue expected at $11.5 to $12.5 billion; the year's outlook raised to $50.4 billion of revenue, a 6.5% core operating margin and $22.25 of core earnings a share; AI-related revenue expected at about $27.6 billion, up 92%. Detective case 249bb8a0.",
+    "ticker": "JBL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-15T23:00:00Z",
+    "quote": "FDA has issued a complete response letter for the relutrigine New Drug Application",
+    "says": "Praxis's release as carried by a press site (not its filing: it has filed no 8-K on this by 17:30Z on Wednesday): the FDA issued a complete response letter for relutrigine, finding one study could not serve as an adequate and well-controlled study; no safety or manufacturing issues; a second study reads out in the first quarter of 2027. Detective case eaf1278e: press only.",
+    "ticker": "PRAX",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-medicines-provides-regulatory-230000260.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T16:12:00Z",
+    "quote": "declined to approve relutrigine for two genetic epilepsy disorders",
+    "says": "A press report of Wednesday morning: Praxis shares fell about 8% after the FDA declined to approve relutrigine; the letter names a second study as a possible source of the evidence needed; the company began a quiet period it expects to last through early 2027.",
+    "ticker": "PRAX",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103688/praxis-precision-drops-after-fda-turns-down-epilepsy-drug-1103688.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-15T21:30:00Z",
+    "quote": "decision to resign effective no later than January 10, 2027",
+    "says": "Axsome's 8-K, Item 5.02: on December 10 its chief commercial officer notified the company of a decision to resign, effective no later than January 10, 2027; the filing says the decision is not related to any disagreement with the company.",
+    "ticker": "AXSM",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-15T22:11:00Z",
+    "quote": "bear interest at an annual rate equal to Term SOFR (subject to a 2.00% floor), plus a margin of 6.25%",
+    "says": "8x8's 8-K on its new credit agreement: the term loan maturing in 2031 bears interest at Term SOFR with a 2.00% floor plus 6.25%, stepping down to 5.75% and 5.25% as leverage falls; a prepayment premium of 2% in the first year and 1% in the second; $95 million had been outstanding under the bank loan it repaid.",
+    "ticker": "EGHT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000190/eght-20261214.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T14:43:00Z",
+    "quote": "raised its 2026 profit and revenue forecasts but set a cautious 2027 revenue target",
+    "says": "A press report: UnitedHealth, the largest U.S. health insurer, raised its 2026 profit and revenue forecasts and set a cautious revenue target for 2027.",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103678/unitedhealth-lifts-2026-profit-forecast-sets-cautious-revenue-target-1103678.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T15:19:35Z",
+    "quote": "Morgan Stanley double downgraded General Dynamics (GD) to Underweight from Overweight",
+    "says": "A list of the day's broker calls: Morgan Stanley cut General Dynamics two steps, from Overweight to Underweight, on a moderate growth outlook relative to its peers; KeyBanc cut Salesforce to Underweight; Baird cut Nebius on data-center execution risk; Barclays raised Caterpillar; HSBC raised General Motors while calling 2027 a tough year for cars.",
+    "ticker": "GD",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html?.tsrc=rss"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T07:49:14Z",
+    "quote": "The 30-year mortgage was 6.00% in early March and is 7.23% now",
+    "says": "A research note on home builders: the 30-year mortgage rate was 6.00% in early March and 7.23% in the week of December 10; on a $500,000 home with 20% down the monthly payment went from $2,398 to $2,723; Lennar already gives buyers about 12% of the price in incentives, so the next cut comes out of the price or the profit.",
+    "ticker": "LEN",
+    "tier": "opinion",
+    "url": "https://www.trefis.com/stock/len/articles/635144/500-000-home-325-more-a-month-will-builders-pay/2026-12-16?.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Since this morning it has fallen further, after the offer was read. My inference: an issuer bidding about half of face for its own bonds tells holders what it thinks they are worth, and the $1.4 billion due in May 2027 is not in the offer (reported, s15). The mosaic gave a 0.9% chance of a restructuring filing before the move against 0.3% usually (z:IEP): a chance that a filing comes, not a direction.",
+    "cause": "Icahn Enterprises -29.5% since Monday (m:IEP): by my readings -24.7% on Tuesday and a further -9.1% today. Verified (f:IEP:2; case d1a76f80): it offers to buy up to $300 million of its notes due 2029 and 2030 for cash at $500 to $570 per $1,000 of face. Reported (s12): Moody's cut it two steps to B3 with a negative outlook.",
+    "evidence": [
+     "m:IEP",
+     "x:IEP",
+     "h:IEP",
+     "z:IEP",
+     "f:IEP:1",
+     "f:IEP:2",
+     "s12",
+     "s15"
+    ],
+    "kind": "verified",
+    "t": "IEP"
+   },
+   {
+    "beneath": "My arithmetic: with the Fed's rate at 4.00%-4.25% (reported), SOFR plus 6.25% is a little over 10% a year against 4.00% on the notes it replaces, about $13 million more interest a year on $201.9 million once drawn. The refinancing removes the 2028 deadline and takes the rate on that debt from 4% to a little over 10%; the stock took the cost. It is also a small instance of theme 4: a bank loan replaced by private credit at a higher rate.",
+    "cause": "8x8 -12.7%, outside its 9-in-10 range (m:EGHT): -3.5% on Tuesday and -8.8% today by my readings. Verified (f:EGHT:1 and its 8-K under read): a new loan facility of up to $300 million from a private lender, $100 million drawn to repay its bank loan and up to $200 million held to repay its 4.00% convertible notes of about $201.9 million due 2028, at Term SOFR with a 2% floor plus 6.25%.",
+    "evidence": [
+     "m:EGHT",
+     "x:EGHT",
+     "f:EGHT:1",
+     "s36",
+     "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000190/eght-20261214.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss"
+    ],
+    "kind": "verified",
+    "t": "EGHT"
+   },
+   {
+    "beneath": "Network equipment is +4.6% at the middle stock (g:3576), so part of it is theme 2; F5's own part is about +11% (x:FFIV). A broker's note is a view, not a fact about orders.",
+    "cause": "F5 +10.2%, outside its 9-in-10 range (m:FFIV): +4.2% on Tuesday and +7.2% today by my readings. Reported, an opinion (s43): a broker's note this morning names F5, Arista, Cisco, Rambus and Lattice as the main gainers from the move to new encryption standards in data centers, with a faster replacement cycle at F5; the day before, F5 had said the same at an investor event (s44). No filing.",
+    "evidence": [
+     "m:FFIV",
+     "x:FFIV",
+     "s43",
+     "s44",
+     "g:3576"
+    ],
+    "kind": "reported",
+    "t": "FFIV"
+   },
+   {
+    "beneath": "Its cash and equivalents cover about 1.2 quarters of its losses, investments not counted (n:KMTS). The release was read this morning; nothing new is on file since.",
+    "cause": "Kestra Medical -18.7% (m:KMTS), a further -4.8% today by my reading, after Monday evening's results (f:KMTS:1); it raised its promise for the year by 1.4% (g:KMTS) and fell anyway.",
+    "evidence": [
+     "m:KMTS",
+     "n:KMTS",
+     "g:KMTS",
+     "e:KMTS",
+     "f:KMTS:1",
+     "s16"
+    ],
+    "kind": "verified",
+    "t": "KMTS"
+   },
+   {
+    "beneath": "A second day of selling on the same filing; its partners fell less (Merck -3.5%, Bristol -2.3%; p:PFE~MRK, p:PFE~BMY).",
+    "cause": "Pfizer -7.9%, outside its 9-in-10 range (m:PFE): -4.9% on Tuesday and -3.5% more today by my readings, on its 2027 guidance (f:PFE:1). Reported (s28): the outlook is short of estimates and patent losses rise to $5 billion.",
+    "evidence": [
+     "m:PFE",
+     "x:PFE",
+     "f:PFE:1",
+     "s28",
+     "p:PFE~MRK",
+     "p:PFE~BMY"
+    ],
+    "kind": "verified",
+    "t": "PFE"
+   },
+   {
+    "beneath": "Unchanged since this morning: the fall was Tuesday's and it has neither extended nor recovered.",
+    "cause": "Albertsons -11.7% (m:ACI), flat today by my reading. Reported (s34): it withdrew its fiscal 2026 outlook after a business review. No filing since Monday's close in the case file.",
+    "evidence": [
+     "m:ACI",
+     "x:ACI",
+     "s34",
+     "p:ACI~KR"
+    ],
+    "kind": "reported",
+    "t": "ACI"
+   },
+   {
+    "beneath": "It kept the pre-open gain (+13.8% then). Its own report; the steel industry is -0.9% (x:WOR).",
+    "cause": "Worthington Enterprises +14.6% (m:WOR) on Tuesday evening's results (f:WOR:1); reported (s40): revenue was about $25 million above estimates.",
+    "evidence": [
+     "m:WOR",
+     "x:WOR",
+     "e:WOR",
+     "f:WOR:1",
+     "s40"
+    ],
+    "kind": "verified",
+    "t": "WOR"
+   },
+   {
+    "beneath": "Its closest partners are home builders (p:RICK~DFH), which fell again today; the mosaic gave a 5.7% chance of late accounts before the move, raised by three late-filing notices in a year (z:RICK): a chance of a filing, not a direction.",
+    "cause": "RCI Hospitality -14.6% (m:RICK) after Monday evening's results and annual report (f:RICK:1); reported (s24): its debt plan depends on its clubs recovering.",
+    "evidence": [
+     "m:RICK",
+     "x:RICK",
+     "z:RICK",
+     "f:RICK:1",
+     "s24",
+     "p:RICK~DFH"
+    ],
+    "kind": "verified",
+    "t": "RICK"
+   },
+   {
+    "beneath": "The mosaic gave a 15.0% chance of a restructuring filing before this move, raised by a stock 94% below its high (z:CAPR); cash and equivalents cover about 1.2 quarters of losses (n:CAPR). A headline is not a record: the lead is its 8-K under Item 5.02.",
+    "cause": "Capricor -23.8% (m:CAPR): -18.5% on Tuesday and -7.2% today by my readings. Reported by a headline only (s20; the page refuses automated readers): its chief executive resigned. No 8-K on it is in the case file.",
+    "evidence": [
+     "m:CAPR",
+     "h:CAPR",
+     "n:CAPR",
+     "z:CAPR",
+     "s20",
+     "c1"
+    ],
+    "kind": "reported",
+    "t": "CAPR"
+   },
+   {
+    "beneath": "A record quarter and a fall: the price had paid for 19%. Its partners in aircraft parts fell with it today (GE -4.7%, RTX -4.8% since Monday; p:HEI~GE, p:HEI~RTX), which joins the unexplained fall in defence stocks.",
+    "cause": "HEICO -9.2% since Monday (m:HEI), -7.3% today by my reading, after record results on Tuesday evening. Reported (s57): organic growth in its largest business, parts and repairs for airlines, slowed from 19% in the second quarter to 9% in the fourth.",
+    "evidence": [
+     "m:HEI",
+     "x:HEI",
+     "s57",
+     "p:HEI~GE",
+     "p:HEI~RTX"
+    ],
+    "kind": "reported",
+    "t": "HEI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Why it gave back a third of the jump, by my arithmetic from the release: $50.4 billion for the year less $12.5 billion already delivered leaves about $37.9 billion for three quarters, about $12.6 billion each, which is the first quarter's level (s50 says the same). The second quarter is guided to $11.5 to $12.5 billion, a midpoint of $12.0 billion, so the second half must average about $12.9 billion. The raise is real (the old outlook implied about $11.2 billion a quarter for the rest of the year, so the remaining quarters are raised about 13% too), but it promises no growth from here until the second half. Profit leans on the second half as well: reported from the call (s51), the core operating margin was 5.9% in the quarter and is expected at about 6.1% in the first half and 6.9% in the second, for 6.5% over the year. And the open question from this morning stands: payables of $20.0 billion against equity of $1.3 billion at November 30. That the fade reflects this arithmetic is my inference; no source says why it faded.",
+    "cause": "Verified from Jabil's results release on its 8-K (under read; detective case 249bb8a0): revenue of $12.5 billion in the quarter against a promise of $10.6 to $11.4 billion, and the year raised from $44.5 billion to $50.4 billion. Jabil is +15.8% since Monday's close at the watch (m:JBL), now inside its 9-in-10 range; before the open it was +20.0% (h:JBL). By my readings at 17:18Z it is +13.7% on the day, Flex +6.1%, Sanmina +4.0%, TTM +6.0%, Teradyne +5.9%, Advanced Energy +2.1%; the middle circuit-board stock is +6.7% since Monday (g:3672).",
+    "evidence": [
+     "m:JBL",
+     "x:JBL",
+     "h:JBL",
+     "s50",
+     "s51",
+     "g:3672",
+     "p:JBL~FLEX",
+     "p:JBL~SANM",
+     "p:JBL~TTMI",
+     "p:JBL~AEIS",
+     "p:JBL~TER",
+     "t1",
+     "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Jabil builds servers, racks and networking gear for the large cloud companies; its report is a reading of their orders. The stocks that moved with it for a year (Flex 0.74, Sanmina 0.67, TTM 0.60) do the same work, so they rise on its numbers without reports of their own (p:JBL~FLEX, p:JBL~SANM, p:JBL~TTMI). Reported from its call (s51): volumes at a second large cloud customer keep growing, a third is coming on board, and seven customers of that segment are each expected to bring more than $1 billion this year.",
+    "members": [
+     "JBL",
+     "FLEX",
+     "SANM",
+     "TTMI",
+     "AEIS",
+     "KEYS",
+     "TER"
+    ],
+    "name": "Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it",
+    "read_through": [
+     {
+      "evidence": [
+       "p:JBL~FLEX"
+      ],
+      "t": "FLEX",
+      "why": "Jabil's closest partner (0.74), +11.2% since Monday with no report of its own. A read-through from one maker to another is untested."
+     },
+     {
+      "evidence": [
+       "p:JBL~SANM"
+      ],
+      "t": "SANM",
+      "why": "The same trade, partner 0.67, +8.8% since Monday with no news of its own. Untested."
+     }
+    ],
+    "watch": "Confirm: Jabil's quarterly report shows payables and inventories turning into cash; its second quarter lands above the $12.0 billion midpoint; Micron's report on Thursday shows the same demand. Kill: the second-half margin step does not arrive; a large cloud customer cuts its capital spending; Flex and Sanmina do not raise their own outlooks at their next reports."
+   },
+   {
+    "beneath": "In proportion. The Apple agreement is about $2.8 billion a year over three years, 2% of Micron's revenue of the last four quarters, starting in 2028 (case 939191a9): too small and too far off to carry a 5% day by itself. My inference is that the move is about Thursday's report, with the agreement as the occasion. On the $17 billion: if the page is right, the seller's own financing arrangement pays for the buyer's order. That is the question this desk has had open on Nvidia's receivables, guarantees and loan commitments (case a53fc2ec): sales that depend on credit the seller helped arrange are worth less than sales paid in cash, and the stock at the centre gains least again (-3.0% since Monday by my reading, against +3.1% for the middle chip stock). A headline in Oracle's feed says banks are pushing back on another AI company's request for more credit; that page is paywalled and I did not read it, so it is a lead, not evidence.",
+    "cause": "Three reported causes, none verified. (a) This morning's (t2): China's state news agency, as relayed, said the U.S. president was open to exporting more chips to China. (b) Micron and Apple announced agreements with about $8.5 billion of commitments for memory made in Virginia, production from 2028 (their release as carried by a press site, under read; case 939191a9, press only). (c) A news agency, as relayed, says an AI company is in talks to buy about $17 billion of Nvidia chips with money raised by Apollo, Goldman Sachs and Blackstone, the first deal out of Nvidia's $500 billion financing arrangement (under read). The middle chip stock is +3.1% since Monday (g:3674) against +3.2% before the open, and network equipment +4.6% (g:3576). By my readings at 17:18Z, on the day: Micron +5.2%, AMD +5.2%, Western Digital +6.7%, CoreWeave +7.1%, Arista +4.9%, Broadcom +2.0%, Intel +1.7%, Nvidia +0.6%; Oracle -0.4% and Cloudflare -0.1% keep Tuesday's jumps of about 10%. F5 is +10.2% since Monday, outside its 9-in-10 range (m:FFIV): a broker's note this morning names it, Arista, Cisco, Rambus and Lattice as the main gainers from new encryption standards in data centers (s43, an opinion), and it has no filing.",
+    "evidence": [
+     "k",
+     "g:3674",
+     "g:3576",
+     "g:3825",
+     "t2",
+     "m:FFIV",
+     "x:FFIV",
+     "s43",
+     "s44",
+     "s59",
+     "https://finance.yahoo.com/technology/articles/micron-apple-expand-partnership-american-141500232.html",
+     "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "The morning's kill test was that chip makers give the gain back within the session. At midday they had not. A market page says the S&P 500's opening gain had faded by 11:05 New York time, as on the three sessions before (the chart commentary under read); by 17:18Z it was back to about +0.5% on the day by my reading. The close decides it.",
+    "members": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "AVGO",
+     "INTC",
+     "ORCL",
+     "NET",
+     "CRWV",
+     "FSLY",
+     "WOLF",
+     "WDC",
+     "ANET",
+     "NTAP",
+     "LSCC",
+     "FFIV"
+    ],
+    "name": "AI hardware keeps the morning's gain at midday: Micron +5% on an Apple agreement a day before its report, AMD and network gear +5% to +7%, Nvidia +0.6%; a reported $17 billion chip purchase would be paid for through Nvidia's own financing arrangement",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/technology/articles/micron-apple-expand-partnership-american-141500232.html"
+      ],
+      "t": "SNDK",
+      "why": "Rose about 8% on the day with no part in Micron's agreement; the same memory trade ahead of Micron's report. Untested."
+     }
+    ],
+    "watch": "Confirm: the gain holds at the close for the first time this week; Micron's report on Thursday; Micron files the agreement; a party confirms the $17 billion purchase and says who lends. Kill: the session ends red again; a U.S. statement that nothing changed on exports; Micron disappoints."
+   },
+   {
+    "beneath": "The builders' number, from a research note (under read, an opinion page with dated figures): the 30-year mortgage rate was 6.00% in early March and 7.23% in the week of December 10; on a $500,000 home with 20% down the monthly payment went from $2,398 to $2,723, $325 or about 14% more, and one large builder already gives about 12% of the price in incentives. A buyer shops by payment, so each rise in rates comes out of the builder's price or margin. Dream Finders has now fallen 14.7% in two and a half sessions by my reading with no filing (the case file has it only as a partner, p:RICK~DFH); I have not read its accounts, so why it falls most is open.",
+    "cause": "This morning I named a test (t3): if this is a story about rates and credit rather than spending, yields rise and these stocks fall again today. Yields rose about 0.05 point on the day (the 10-year is +0.03 since Monday, d:10-year yield). The result is split. Home builders fell again: the middle builder is -4.7% since Monday against -3.5% before the open (g:1531); by my readings at 17:18Z, on the day, Dream Finders -6.7%, Lennar -3.1%, D.R. Horton -1.6%, Pulte -1.3%, Toll -1.0%. The spending side recovered in part: CarMax +3.8%, Dine Brands +3.7%, Kohl's +3.6%, Manpower +3.4%, Ulta +3.3%, Target +3.1%, Bloomin' +2.8%, Lithia +1.4%; car dealers are -3.1% since Monday against -3.7% before the open (g:5500). Not all of it: Brinker -2.6% and Texas Roadhouse -0.9% fell again, AutoZone and Home Depot are flat, and the card lenders are flat (American Express -0.1%, Capital One -0.4%, Synchrony +0.8%).",
+    "evidence": [
+     "t3",
+     "d:10-year yield",
+     "g:1531",
+     "g:5500",
+     "g:3714",
+     "m:PSMT",
+     "x:PSMT",
+     "p:RICK~DFH",
+     "p:PSMT~PHM",
+     "https://www.trefis.com/stock/len/articles/635144/500-000-home-325-more-a-month-will-builders-pay/2026-12-16?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference: Tuesday's fall mixed two things. One was a worry about spending, which the Census detail answered this morning (sales outside cars and gasoline rose 0.7%), and those stocks are coming back. The other is the cost of borrowing, which the retail report did not touch, and the stocks that depend on it kept falling; they belong with theme 4.",
+    "members": [
+     "DFH",
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "GRBK",
+     "NVR",
+     "LAD",
+     "AN",
+     "KMX",
+     "AZO",
+     "ORLY",
+     "BLMN",
+     "DIN",
+     "CBRL",
+     "TXRH",
+     "EAT",
+     "MAN",
+     "SYF",
+     "AXP",
+     "COF",
+     "V",
+     "MA",
+     "HD",
+     "LOW",
+     "TGT",
+     "WMT",
+     "COST",
+     "KSS",
+     "ULTA",
+     "PSMT"
+    ],
+    "name": "The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall",
+    "watch": "Confirm the split: builders keep falling on days yields rise while stores and restaurants do not; a builder reports weaker orders or larger incentives. Kill: builders recover with yields still rising; the stores give back today's recovery at the close, which would say the spending worry is not answered; Capital One's December card figures worsen."
+   },
+   {
+    "beneath": "The weak point of this reading, stated plainly: the 10-year yield has barely moved since Monday (+0.03 point), so by the engine's own measure rates carried only 0.2% to 0.5% of these moves (x:HGV, x:PNNT, x:BHRB); what is left over is -8.5% for Hilton Grand Vacations, -7.8% for PennantPark and -8.0% for Chatham. If rates are the root, it is the short end and the expected path of the Fed, which the case file does not measure. The other candidate is a worry about credit itself: Icahn Enterprises' downgrade and its offer to buy bonds at about half of face (f:IEP:2), and a headline that banks are resisting more credit to an AI company (not read). I cannot tell the two apart from here. This morning I put Ares's fall down to its dividend date. Net of dividends, by my arithmetic, the nine funds are down between about 1.6% (Ares, Capital Southwest) and 8.5% (Prospect), with FS KKR, PennantPark, Golub and Blue Owl between 3.7% and 5.6%: dividends explain between a third and three fifths of five falls and none of the other four, so a group fall remains, smaller than the watch shows.",
+    "cause": "No source states a cause; the tie is mine. The watch flags nine private-credit funds (FS KKR -5.9%, m:FSK; PennantPark -8.5%, outside its 9-in-10 range, m:PNNT; with Prospect, Oaktree, Sixth Street, Blue Owl, Ares, Golub and Capital Southwest), eight mortgage trusts (AGNC, Rithm and six others), seven hotel property trusts (Chatham -8.3%, outside its 9-in-10 range, m:CLDT; RLJ -6.0%, Summit -5.8%, Pebblebrook -4.8%, p:CLDT~RLJ, p:CLDT~INN, p:CLDT~PEB), Hilton Grand Vacations -9.4%, outside its 9-in-10 range (m:HGV), Marriott Vacations -5.4%, the hotel industry -3.7% at the middle stock (g:7011), and eight small banks (m:BHRB). None of the four movers in the case file has a story, and only Chatham has a filing: two registrations to sell securities on Monday evening (f:CLDT:1, f:CLDT:2), which is a second cause for it alone; a registration is not a sale. By my readings at 17:40Z the funds fell on both days: Prospect -5.1% then -3.6%, PennantPark -4.3% then -4.6%, FS KKR -2.1% then -3.5%. Part of this is dividends, which the watch does not allow for: by the price service's record five of the nine went ex-dividend on Tuesday (PennantPark about 3.1%, Oaktree 2.8%, Ares 2.6%, Sixth Street 2.5%, Capital Southwest 1.1%). Without its dividend PennantPark is about -5.6%, inside its 9-in-10 range, so its flag is partly that weakness. Prospect (-8.5%) and FS KKR had no dividend date this week.",
+    "evidence": [
+     "m:FSK",
+     "x:FSK",
+     "m:PNNT",
+     "x:PNNT",
+     "m:CLDT",
+     "x:CLDT",
+     "f:CLDT:1",
+     "f:CLDT:2",
+     "m:HGV",
+     "x:HGV",
+     "m:BHRB",
+     "x:BHRB",
+     "g:7011",
+     "p:FSK~OBDC",
+     "p:FSK~ARCC",
+     "p:FSK~OCSL",
+     "p:PNNT~FSK",
+     "p:CLDT~RLJ",
+     "p:CLDT~INN",
+     "p:CLDT~PEB",
+     "p:HGV~VAC",
+     "p:HGV~MAR",
+     "d:10-year yield",
+     "f:IEP:2",
+     "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss",
+     "https://finance.yahoo.com/markets/articles/pre-markets-try-again-over-143700245.html?.tsrc=rss",
+     "https://finance.yahoo.com/markets/stocks/articles/p-500-intraday-reversals-point-163735075.html?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "These companies either borrow heavily or lend to those who do. Reported (the market pages under read): the Fed raised its rate on December 9 and has hinted at two more rises in 2027, and Tuesday's wholesale prices excluding food and energy came in at twice the expected rise. Higher rates for longer raise what borrowers pay and what a leveraged owner of hotels or mortgages earns after its own interest.",
+    "members": [
+     "FSK",
+     "PNNT",
+     "PSEC",
+     "OCSL",
+     "TSLX",
+     "OBDC",
+     "ARCC",
+     "GBDC",
+     "CSWC",
+     "AGNC",
+     "RITM",
+     "MFA",
+     "ARR",
+     "CIM",
+     "ORC",
+     "DX",
+     "CLDT",
+     "RLJ",
+     "INN",
+     "PEB",
+     "DRH",
+     "XHR",
+     "HGV",
+     "VAC",
+     "MAR",
+     "H",
+     "BHRB",
+     "STBA"
+    ],
+    "name": "Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own",
+    "watch": "Confirm rates: the two-year Treasury yield rose on Tuesday and Wednesday (to check on the Treasury's own curve after the close); Thursday's decisions by Britain's and the euro area's central banks push yields up and these groups fall again. Confirm credit: a fund marks loans down, cuts its dividend or limits withdrawals; junk-bond prices fall. Kill: the groups recover while yields keep rising and no credit story appears."
+   },
+   {
+    "beneath": "Praxis: by my readings it rose 7.0% on Tuesday and fell 6.8% today, so it stands about where it closed on Monday. The rejection took back one day's gain and no more, which reads as a delay priced, not a failure: the letter itself points to the second study, due in the first quarter (reported). Absci fell 33.3% on Tuesday and is up about 12% today; reported (s21), a fund bought about 7.3 million shares on Tuesday. Cash, from the case file, with investments not counted: Xenon's cash and equivalents cover under one quarter of its losses (n:XENE), Annexon's about two (n:ANNX), Absci's under one (n:ABSI). A company whose stock has just jumped and which needs money often sells shares; the mosaic gave Xenon a 0.5% chance of such a filing before the jump (z:XENE). That is a chance that a filing comes, not a direction (P1b FAIL).",
+    "cause": "A correction first. This morning's note called Xenon's and Praxis's facts verified from the companies' own releases; the pages I had read were copies on a press site, which grade as press. Xenon's release is now on file as an exhibit to its 8-K of 14:18Z (f:XENE:1), so its result is first-hand: its Phase 3 trial in major depressive disorder met its primary endpoint, a 3.94-point difference from placebo at week six; Xenon is +25.5% (m:XENE). Praxis has filed nothing on the FDA's letter by 17:30Z; its facts stay reported, press only (under read; case eaf1278e). Verified from filings: Alkermes's sleep-disorder trial met its endpoints (f:ALKS:1), +23.7%, up from +13.4% before the open (m:ALKS, h:ALKS); Annexon's eye trial continues to month 24 after missing the month-15 threshold (f:ANNX:1, s1), -41.8% (m:ANNX); Absci's interim hair-loss data (f:ABSI:1), -23.9% since Monday (m:ABSI). Axsome is -9.1% (m:AXSM): its 8-K says its chief commercial officer gave notice on December 10 of a decision to resign by January 10 (under read).",
+    "evidence": [
+     "m:XENE",
+     "x:XENE",
+     "n:XENE",
+     "z:XENE",
+     "f:XENE:1",
+     "s8",
+     "s11",
+     "m:ALKS",
+     "h:ALKS",
+     "f:ALKS:1",
+     "m:ANNX",
+     "n:ANNX",
+     "f:ANNX:1",
+     "s1",
+     "m:ABSI",
+     "n:ABSI",
+     "f:ABSI:1",
+     "s21",
+     "m:AXSM",
+     "x:AXSM",
+     "s54",
+     "c2",
+     "p:AXSM~XENE",
+     "t4",
+     "https://finance.yahoo.com/healthcare/articles/praxis-precision-medicines-provides-regulatory-230000260.html?.tsrc=rss",
+     "https://www.proactiveinvestors.com/companies/news/1103688/praxis-precision-drops-after-fda-turns-down-epilepsy-drug-1103688.html?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/axsm-20261210.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Each is its own news; what ties them is that small drug companies are being repriced hard on single results this week. Two links between them are reported: stories set Axsome beside Xenon (c2, s11, s54), since Xenon's chief executive talks of a push into psychiatry and Axsome sells a depression drug; a broker called the officer's exit 'optically negative' six months into a launch (s54). That a rival's success is part of Axsome's fall is my inference.",
+    "members": [
+     "XENE",
+     "ALKS",
+     "ANNX",
+     "ABSI",
+     "PRAX",
+     "AXSM"
+    ],
+    "name": "Drug data, the afternoon after, with a correction: Xenon and Alkermes hold about +23% on the day, Annexon -42%, Praxis gives back only Tuesday's gain, Axsome -9% as its commercial chief leaves",
+    "watch": "Confirm: Xenon's meeting with the FDA and Praxis's second study, both in the first quarter of 2027; Praxis's January 29 date; Praxis files the letter's terms. Kill: a safety finding at any of them; the FDA acting early again on Praxis's second application. Watch for a share sale at Xenon or Alkermes after the jump (a filing, not a direction)."
+   }
+  ],
+  "threads": [
+   "The scan of Tuesday's close was not recorded (the price service posted Tuesday's closes after the engine's cut-off), so this check still counts from Monday. Tonight's scan of Wednesday's close will be the first recorded since Monday.",
+   "Wednesday's close: does the market keep a gain for the first time this week; do the stores keep their recovery and the builders their fall; the Nu Skin and Modexus calls are judged at the close. Not read today: the December business surveys and the home builders' index.",
+   "Thursday Dec 17: Micron after the close; Britain's central bank at 12:00Z and the euro area's at 13:15Z (a data service's calendar); Japan's Dec 17-18; the Iridium and Rocket Lab deal is expected to close. Friday Dec 18: options expiry and against-analyst readout 3. Monday Dec 21: the Nasdaq-100 changes.",
+   "AI money: a party's confirmation of the reported $17 billion chip purchase and who lends (case a53fc2ec); Micron's filing of the Apple agreement (case 939191a9); the headline on banks resisting more credit to an AI company (not read); Oracle's $13.3 billion of refunds (case 7c43ea2d); Jabil's payables of $20.0 billion.",
+   "Borrowed money (theme 4): rates or credit? Check the two-year yield for Tuesday and Wednesday on the Treasury's curve; look for any filing from Prospect, PennantPark or FS KKR; Capital One's December card figures.",
+   "Security: no new filing since this morning from Allstate, MetLife, Principal, Apollo, Prudential, Lincoln or Brighthouse (cases 7fac10c5, 60812a95, dbce890d).",
+   "Icahn Enterprises: the tender's results; the $1.4 billion due May 2027; who runs the funds.",
+   "Praxis: no 8-K on the FDA's letter yet (case eaf1278e); January 29, 2027 for its second application. Capricor: its 8-K on the change of chief executive.",
+   "Groups with no cause found: defence for a third session; cinemas, parks and Disney; software (Salesforce was cut by a broker; ServiceTitan, Unity and SPS fell 7% to 8% since Monday by my readings); laboratory-instrument makers and health insurers rising (reported: UnitedHealth raised its 2026 forecast).",
+   "The watch's known weaknesses, to fix in code with the person's yes: no allowance for dividend dates; no scan record when the price service posts a close late.",
+   "Unexplained: TOP Financial (four checks), Immersion (three), Marcus, Angel Studios, PriceSmart, Fossil, Chaince Digital, Lockheed and the defence group."
+  ],
+  "unexplained": [
+   {
+    "t": "TOP",
+    "tried": "TOP Financial -17.7%, outside its 9-in-10 range, flagged at four checks now: no filing, no story."
+   },
+   {
+    "t": "MCS",
+    "tried": "Marcus -8.8%, outside its 9-in-10 range: no filing, no story. The cinema and park stocks fell with it (AMC -7.6% since Monday, p:MCS~AMC; by my readings AMC -11.8% today, SeaWorld's owner -9.8% and Six Flags -11.3% since Monday, Disney -4.7%) in the week a large film opens; no page I could read says why."
+   },
+   {
+    "t": "ANGX",
+    "tried": "Angel Studios -16.0%, nearly all of it today: no filing, no story. A film studio falling with the cinema stocks above."
+   },
+   {
+    "t": "PSMT",
+    "tried": "PriceSmart -7.9%, outside its 9-in-10 range, -6.5% of it on Tuesday: no filing, no story; its partners are home builders (p:PSMT~PHM)."
+   },
+   {
+    "t": "IMMR",
+    "tried": "Immersion +10.6%, outside its 9-in-10 range: no filing, no story, for the third check."
+   },
+   {
+    "t": "FOSL",
+    "tried": "Fossil -11.3%, outside its 9-in-10 range: -6.7% on Tuesday and -5.0% today by my readings; no filing, no story."
+   },
+   {
+    "t": "CD",
+    "tried": "Chaince Digital +26.6%, outside its 9-in-10 range: +10.1% on Tuesday and +15.9% today by my readings, while bitcoin fell 6.3%; no filing, no story."
+   },
+   {
+    "t": "LMT",
+    "tried": "Lockheed -6.2% since Monday, and the defence group with it for a third session (Northrop -5.3%, RTX -4.8%, General Dynamics -4.4%, Huntington Ingalls -4.9%, L3Harris -3.9%, CACI -4.1%; p:LMT~NOC and the rest). Reported: a broker cut General Dynamics two steps today, but the same broker's note calls the group's backdrop favourable (s60) and the others fell as much, on Tuesday too. No filing and no story gives a cause for the group."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-16T17:49:42Z",
+ "sourced": {
+  "ACI": "press only",
+  "AI hardware keeps the morning's gain at midday: Micron +5% on an Apple agreement a day before its report, AMD and network gear +5% to +7%, Nvidia +0.6%; a reported $17 billion chip purchase would be paid for through Nvidia's own financing arrangement": "press only",
+  "Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own": "the company's own filing or release",
+  "CAPR": "press only",
+  "Drug data, the afternoon after, with a correction: Xenon and Alkermes hold about +23% on the day, Annexon -42%, Praxis gives back only Tuesday's gain, Axsome -9% as its commercial chief leaves": "the company's own filing or release",
+  "EGHT": "the company's own filing or release",
+  "FFIV": "press only",
+  "HEI": "press only",
+  "IEP": "the company's own filing or release",
+  "Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it": "the company's own filing or release",
+  "KMTS": "the company's own filing or release",
+  "PFE": "the company's own filing or release",
+  "RICK": "the company's own filing or release",
+  "The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall": "press only",
+  "WOR": "the company's own filing or release"
+ }
+}

@@ -604,8 +604,32 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T1333Z.json`, before Wednesday's open)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T1736Z.json`, midday Wednesday)
 
+- Wed 2026-12-16, midday (watch 17:36Z, **still against the Dec 14 scan**). SPY -0.7%, QQQ +0.3%, IWM -1.4%
+  since Monday's close (about +0.5%, +1.0%, +0.2% on the day); 23 outside 9-in-10, 204 outside 2-in-3 (175 of
+  the 223 flagged are down); no market-wide move, no rising fear. Note: five themes, ten singles, eight
+  unexplained, no calls. (t1, verified) Jabil +13.7% on the day, a third off its pre-open +20%: the raised
+  year ($50.4bn) asks the next three quarters to average about $12.6bn, the first quarter's level, with Q2
+  guided to a $12.0bn midpoint and the margin step (6.1% to 6.9%) in the second half. (t2, reported) AI
+  hardware kept the morning's gain at midday: Micron +5% on an Apple agreement of about $8.5bn from 2028
+  (case 939191a9, press only; 2% of Micron's revenue a year), AMD, Western Digital, Arista +5% to +7%, F5
+  +10% on a broker's note, Nvidia +0.6%; reported: an AI company in talks to buy about $17bn of Nvidia chips
+  with money raised by Apollo, Goldman Sachs and Blackstone, the first deal out of Nvidia's $500bn financing
+  arrangement (ties to case a53fc2ec). (t3, inferred) the consumer theme split at its test: yields +0.05 on
+  the day, builders fell again (DFH -6.7%, LEN -3.1%), stores, restaurants and car dealers took back part of
+  Tuesday (KMX, DIN, KSS, MAN, ULTA, TGT +3% to +4%), card lenders flat. (t4, inferred) borrowed money:
+  nine private-credit funds, eight mortgage trusts, seven hotel trusts, timeshare and hotels, eight small
+  banks down a second day with no news; five funds went ex-dividend Tuesday (PNNT 3.1%, OCSL 2.8%, ARCC
+  2.6%, TSLX 2.5%, CSWC 1.1%), PSEC -8.5% and FSK had none; rates (short end) or credit, not told apart.
+  (t5, verified) drug data with the correction owed: Xenon's release is on file (8-K 14:18Z), so first-hand;
+  Praxis still has no 8-K (press only, case eaf1278e) and stands where it closed Monday (+7.0% Tue, -6.8%
+  Wed); Axsome -9% on its commercial chief's notice (8-K 5.02). Singles: IEP -29.5% (a further -9% after
+  the tender), EGHT -12.7% (verified: refinanced at SOFR + 6.25% against a 4% convertible), FFIV, KMTS, PFE,
+  ACI, WOR, RICK, CAPR (chief executive resigned: headline only), HEI. Unexplained: TOP (four checks), MCS
+  and ANGX with cinemas and parks, PSMT, IMMR (three), FOSL, CD, LMT and the defence group (third session;
+  a broker cut GD two steps, the rest have nothing). Not read: December business surveys, builders' index.
+  Explorer Version 60.
 - Wed 2026-12-16, before the open (watch 13:33Z, **still against the Dec 14 scan: the Dec 15 scan was never
   recorded**, see the journal). SPY -0.6%, QQQ +0.6%, IWM -1.2% since Monday's close (about +0.7%, +1.4%,
   +0.5% on Tuesday's close); 13 outside 9-in-10 (ANNX -39.4%, ABSI -29.8%, XENE +24.6%, IEP -22.7%, ALKS

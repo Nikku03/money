@@ -717,3 +717,31 @@ calls).
 - Desk score unchanged: 7 calls, 5 judged, 5 right; under 30 it says nothing. Explorer Version 59 (213
   strings scrubbed; one headline withheld because it stated a share price; the six dollar signs left are
   company figures, deal sizes or market forecasts).
+
+## 2026-12-16 the midday check of Wednesday (fired 17:13Z)
+
+- Watch 17:36Z against the Dec 14 scan (the Dec 15 scan does not exist): 23 outside 9-in-10 (0.9%), 204
+  outside 2-in-3 (8.3%); market_wide false, fear_up false. Desk note
+  `research/desk/2026-12-14/2026-12-16T1736Z.json`: five themes, ten singles, eight unexplained, no calls.
+- **The correction owed from the morning is in this note's theme 5:** Xenon's release is on file as an
+  exhibit to its 8-K of 14:18Z (first-hand now); Praxis had filed nothing on the FDA's letter by 17:30Z, so
+  its facts stay press only (case eaf1278e).
+- New case 939191a9 (Micron and Apple, about $8.5bn of commitments, production from 2028): press only; the
+  page read is their release on a press site; leads: Micron's 8-K or its own investor site (front page had
+  no link; `investors.micron.com/news-releases` is a 404; a web search did not find the newswire page). In
+  proportion: $2.83bn a year, 2% of Micron's revenue of the last four quarters.
+- **A mistake caught before recording:** the draft said Prospect, PennantPark and FS KKR had no dividend
+  date this week. The price service's record (the chart with its dividend events) shows PennantPark went
+  ex-dividend on Dec 15 (about 3.1%) and Capital Southwest too (1.1%); Prospect's last was Nov 25 and FS
+  KKR's Dec 1. The note was corrected: net of dividends the nine funds are down 1.6% to 8.5%. Check the
+  dividend dates before writing about any income fund's fall.
+- The morning's test of the consumer theme came in split (builders down again with yields up; stores and
+  restaurants partly back), so the note moves the builders to a new theme on borrowed money and says its
+  weak point: the 10-year is only +0.03 pt since Monday, so the engine's rate links carry 0.2% to 0.5% of
+  moves of 8% to 9%.
+- Pages refused and respected: Jabil's call highlights (bot check), the Praxis broker page, the OpenAI
+  credit page, Jabil's guidance page and the defence page (paywalled marks), two Yahoo `/m/` pages
+  (robots), biopharmadive and thestreet and hoteldive (403). A helper `moves3.py` in the scratchpad splits
+  a move into Tuesday's and today's parts in percent.
+- Desk score unchanged: 7 calls, 5 judged, 5 right; under 30 it says nothing. Explorer Version 60 (213
+  strings scrubbed; two headlines withheld, one for a price target and one for a bitcoin price).

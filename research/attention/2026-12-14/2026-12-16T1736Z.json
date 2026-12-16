@@ -1,0 +1,896 @@
+{
+ "check": "2026-12-16T1736Z",
+ "asof": "2026-12-14",
+ "built_at": "2026-12-16T17:41:37Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 177,
+ "focus": [
+  {
+   "t": "XENE",
+   "company": "Xenon Pharmaceuticals Inc.",
+   "move": 0.25526501758989073,
+   "z": 6.123493396833327,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.799583707248291,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-16T14:18Z",
+    "4 stories name it",
+    "in the last note's theme 'Drug data, both ways: Xenon +25% on a late-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold'",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.1462958296467804,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-16T14:18:04Z",
+     "title": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+     "key": [
+      "Food and Drug Administration (FDA) as a potential new treatment for focal seizures and in late-stage clinical development in MDD and bipolar depression (BPD)."
+     ],
+     "text": "EX-99.1 2 d155590dex991.htm EX-99.1 Exhibit 99.1 Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder \u2022 X-NOVA2 met primary endpoint with statistically significant -3.94-point difference from placebo in HAMD-17 score at week six (p=0.00000052) \u2022 Study showed statistically significantly greater improvement in anhedonia as measured by SHAPS score (-3.28-point difference from placebo, p=0.000033) \u2022 Azetukalner demonstrated a statistically significant difference from placebo across multiple efficacy endpoints, including at week one, reinforcing its rapid onset of effect \u2022 Azetukalner was generally well tolerated in X-NOVA2 with a safety profile consistent with the azetukalner clinical development program \u2022 Xenon to meet with FDA in Q1 2027 to discuss ongoing development of azetukalner in psychiatry, including resuming enrollment in ongoing Phase 3 psychiatry trials \u2022 Company to host conference call and webcast today at 8:00 am EST VANCOUVER, BC and BOSTON, MA, December 16, 2026 (GLOBE NEWSWIRE) \u2014 Xenon Pharmaceuticals Inc. (Nasdaq: XENE), a neuroscience-focused biopharmaceutical company dedicated to drug discovery, clinical development, and commercialization of life-changing therapeutics for patients in need, today announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Azetukalner is a novel, potent, KV7 potassium channel opener currently under review with the U.S. Food and Drug Administration (FDA) as a potential new treatment for focal seizures and in late-stage clinical development in MDD and bipolar depression (BPD). The study met its primary endpoint of change from baseline in the Hamilton Depression Rating Scale, or HAMD-17, score at week six compared with placebo (-3.94-point difference from placebo, p=0.00000052). Treatment with azetukalner also led to a statistically significant -3.28-point difference from placebo at week six (p=0.000033) in the Snaith-Hamilton Pleasure Scale, or SHAPS, measuring anhedonia. Azetukalner also showed a statistically significant -3.22-point difference from placebo at week one (p=0.00000003) in HAMD-17 score, and this rapidity of onset was also seen at week one across multiple efficacy endpoints in the study. Azetukalner was generally well tolerated with a safety profile consistent with the azetukalner clinical development program. \u201cPeople living with MDD continue to be in need of novel treatment options, and the Phase 3 data for azetukalner suggests KV7 modulation may offer a potential new way to treat this challenging health disorder,\u201d said Maurizio Fava, MD, Chair of the Mass General Brigham Psychiatry Department, Executive Director of the Clinical Trials Network & Institute at Massachusetts General Hospital, and Slater Family Professor of Psychiatry at Harvard Medical School, and investigator in the X-NOVA2 trial. \u201cBeyond demonstrating a statistically significant and clinically meaningful impact on depression symptoms, the rapid onset of effect and positive impact on anhedonia are also notable and further reinforce the potential of the KV7 mechanism of action.\u201d \u201cWe are incredibly pleased to deliver the first successful Phase 3 clinical trial demonstrating the potential of KV7 modulation in MDD. Based on the efficacy data, including statistically significant separation from placebo across all primary and secondary endpoints, as well as a generally well-tolerated safety profile, we have great confidence in azetukalner\u2019s potential for the psychiatry field, where new mechanisms of action and differentiated treatments are needed. We look forward to meeting with FDA in the first quarter of 2027 to review the X-NOVA2 data and align on next steps for the program,\u201d said Chris Kenney, MD, Chief Medical Officer of Xenon. \u201cWe are grateful to the X-NOVA2 study participants and investigators for their contributions to this important study that may help support a potential new therapeutic approach in MDD.\u201d \u201cWe are thrilled with the X-NOVA2 data for azetukalner in MDD and believe they support the potential to broaden the opportunity for azetukalner into psychiatry,\u201d said Ian Mortimer, President and Chief Executive Officer of Xenon. \u201cThe data we\u2019ve shared this year for azetukalner, across two Phase 3 studies in two therapeutic areas, a show strong placebo-adjusted efficacy in their respective primary endpoints, as well as rapid onset of effect and consistent safety and tolerability profiles. 2027 will be a transformative year as we continue approval and launch preparations in epilepsy, where azetukalner is poised to bring a differentiated profile to the epilepsy treatment armamentarium, as well as continue our Phase 3 psychiatry program and advance our novel, non-opioid pain programs into Phase 2 proof-of-concept studies.\u201d Study Design and Participant Disposition The X-NOVA2 clinical trial (NCT06775379) was a Phase 3, randomized, double-blind, placebo-controlled, multicenter study evaluating the efficacy, safety, and tolerability of azetukalner (AZK), administered as an oral monotherapy once-daily with food in adult patients with MDD. The study randomized participants in a blinded manner to either AZK 20 mg or placebo (PBO) and included a total of 357 randomized participants in the intent-to-treat population and 354 participants in the safety population. All patients were in a moderate to severe major depressive episode (MDE) at baseline. The mean duration of the current MDE was >9 months with a mean of 6.5 previous depressive episodes. Primary and Secondary Endpoint Results AZK 20 mg (n=179) PBO (n=178) Mean PBO-Adjusted Difference Primary Endpoint: Change from baseline in the Hamilton Depression Rating Scale, 17-item (HAMD-17) score at week six -12.28-point mean reduction from baseline -8.33-point mean reduction from baseline -3.94 (p=0.00000052) Secondary Endpoint: Change from baseline in the Snaith-Hamilton Pleasure Scale (SHAPS) "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/?.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/aac09bee-3d05-3b58-b465-659c6b0d94a3/the-surprise-reason-xenon.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-10-21",
+     "kind": "me",
+     "text": "... cell), ARQT (vitiligo), SLS (AML). ## Q1 2027 / early 2027 | ticker | trial | phase | |---|---|---| | **RNAC** | **AURORA, Descartes-08 in myasthenia gravis** | **Phase 3** | | **XENE** | **X-NOVA2, azetukalner in depression** | **Phase 3** | | **OCGN** | **liMeliGhT, retinitis pigmentosa** | **Phase 3** | | PHVS | CREAATE Part 1, acquired angioedema | Phase 3 | | BMY | ALOFT-PPF, pulmonary fibrosis | Phase 3 | | HROW | TRIESENCE, post..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...checked six. One was usable. | calendar | verdict | |---|---| | **Merlintrader** | **Best.** Most complete, and correctly *omits* SRRK | | biotech-edge | **Wrong on three.** Lists XENE and PRAX as Q3 2026 PDUFAs \u2014 Xenon only *submitted* on Sept 17, Praxis's date is **Jan 29, 2027**. Calls SMMT \"Sumitomo\" (it's Summit) | | biopharmawatch | **Stale** \u2014 still shows SRRK on Sept 30 | | MarketBeat | **Incomplete** \u2014 misses nearly every Novem..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 6.123493396833327,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.47,
+      -0.03068
+     ],
+     [
+      "DNTH",
+      0.46,
+      0.00657
+     ],
+     [
+      "IMVT",
+      0.43,
+      0.0064
+     ],
+     [
+      "CLDX",
+      0.43,
+      -0.02805
+     ],
+     [
+      "ARQT",
+      0.42,
+      -0.00686
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ANNX",
+   "company": "Annexon, Inc.",
+   "move": -0.4179894263992444,
+   "z": -8.528835498367446,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7449919014249629,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 0.982,
+    "news": 0.8,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.6
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-15T21:06Z",
+    "3 stories name it",
+    "in the last note's theme 'Drug data, both ways: Xenon +25% on a late-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold'",
+    "cash covers about 2.1 quarters of losses"
+   ],
+   "attention": 0.09282343005217182,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-15T21:06:02Z",
+     "title": "Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to",
+     "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526497468/d151981dex991.htm",
+     "key": [
+      "Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027.",
+      "Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect.",
+      "Vonaprument continues to be generally well-tolerated and ARCHER II well-executed.",
+      "The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA.",
+      "About Vonaprument (formerly ANX007) Vonaprument is a clinical-stage investigational antigen-binding fragment (Fab) designed as a first-in-kind therapeutic to selectively inhibit C1q, the initiating molecule of the classical complement pathway and a key driver of neurodegeneration.",
+      "Food and Drug Administration (FDA) and is the first therapeutic candidate for GA to receive Priority Medicine (PRIME) designation from the EMA."
+     ],
+     "text": "EX-99.1 2 d151981dex991.htm EX-99.1 Exhibit 99.1 Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint Independent Data Monitoring Committee Determined ARCHER II Cleared Efficacy Futility Analysis and Safety Review Topline Data for the Overall Analysis and Both Substudies at Month 24 Expected in the Third Quarter of 2027 BRISBANE, Calif., December 15, 2026 \u2013 Annexon, Inc. (Nasdaq: ANNX), a biopharmaceutical company advancing the next generation platform of targeted immunotherapies for multiple neuroinflammatory diseases that impact nearly 10 million people worldwide, today announced that its Phase 3 ARCHER II trial of vonaprument for the treatment of dry age-related macular degeneration (AMD) with geographic atrophy (GA) will continue fully masked to Month 24 in accordance with the recommendation by the trial\u2019s independent Data Monitoring Committee (DMC). ARCHER II was designed with established thresholds for statistical powering at prespecified dual primary endpoints at Month 15 and 24. The DMC determined that ARCHER II did not reach the Month 15 threshold but cleared its prespecified efficacy futility analysis and passed its safety review, recommending continuation to Month 24. Annexon expects to report topline efficacy and safety data for the Month 24 primary analyses of the overall study and two substudies in the third quarter of 2027. ARCHER II remains well-positioned and powered to assess vision protection at Month 24. Given the progressive nature of GA, additional 15-letter vision loss events are expected to accrue over the final nine months of the study, increasing the likelihood of observing a significant treatment effect. Based on the Phase 2 findings, Annexon anticipates greater separation between vonaprument and sham with longer treatment, particularly as patients with less severe disease experience vision loss over time. These patients demonstrated the greatest vision protection with vonaprument in Phase 2. Vonaprument continues to be generally well-tolerated and ARCHER II well-executed. Patient retention and engagement remain strong, with approximately 90% of the 659 enrolled patients remaining on study through Month 15, and active enrollment by eligible patients who have completed their Month 24 visit in the open-label extension study evaluating the long-term safety and benefit of monthly vonaprument treatment. \u201cARCHER II is designed to capture the potential for greater vision protection with longer treatment across a broad population of patients with GA,\u201d said Douglas Love, President and Chief Executive Officer of Annexon. \u201cIn Phase 2, we saw the greatest benefit in patients with more vision to preserve, underscoring the importance of intervening earlier in the course of disease. The strength of our ongoing study execution, generally well-tolerated safety profile and positive Phase 2 results reinforce our confidence in the potential of vonaprument to meaningfully change the course of vision loss in GA. We look forward to reporting topline Month 24 data in the third quarter of 2027.\u201d GA is a neurodegenerative eye disease and a leading cause of blindness affecting more than 8 million people worldwide. The progressive disease causes irreversible damage to the retina and loss of central vision. Vonaprument is designed to protect photoreceptor cells and retinal function by blocking C1q, the initiating molecule of the classical complement cascade, and a key driver of neurodegeneration. Vonaprument has received Fast Track designation from the U.S. Food and Drug Administration and is the only GA program to receive PRIME designation from the European Medicines Agency (EMA). If approved, vonaprument would be the first and only vision-preserving treatment for GA with the potential to serve millions of patients worldwide. About Vonaprument (formerly ANX007) Vonaprument is a clinical-stage investigational antigen-binding fragment (Fab) designed as a first-in-kind therapeutic to selectively inhibit C1q, the initiating molecule of the classical complement pathway and a key driver of neurodegeneration. It is formulated for intravitreal (IVT) administration, with the potential to be the first targeted vision-preserving therapy for GA. Vonaprument involves a differentiated neuroprotective approach designed to protect photoreceptor cells and retinal function by blocking C1q and the entire classical pathway, while allowing for normal immune activity of the lectin and alternative complement pathways. Vonaprument has been granted Fast Track designation from the U.S. Food and Drug Administration (FDA) and is the first therapeutic candidate for GA to receive Priority Medicine (PRIME) designation from the EMA. Vonaprument was also selected by the EMA for the exclusive Product Development Coordinator (PDC) pilot launched in July 2025 to assist PRIME designation holders in navigating regulatory interactions, including expedited scientific advice, Marketing Authorisation Application submission readiness activities, and ad-hoc queries throughout the development program. About the Phase 2 ARCHER Trial ARCHER is a successfully completed, randomized, multi-center, double-masked, sham-controlled Phase 2 trial that evaluated vonaprument in a broad population of patients with GA. Across multiple measures, vonaprument consistently preserved visual function and ellipsoid zone retinal structure, reinforcing the therapeutic potential of protecting photoreceptor health early in disease progression. Vonaprument provided significant, time and dose-dependent protection from vision loss as measured by confirmed best corrected visual acuity (BCVA) \u226515-letter loss, a widely accepted and clinically meaningful functional endpoint. Significant protection from vision loss was also shown in other prespecified measures of BCVA and visual function, including low luminance visual acuity (LLVA) and low luminance visual deficit (LLVD). Vonaprument was generally well-"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/annx-stock-falls-37-eye-153700700.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T15:37:00Z",
+     "key": [
+      "Over the past year, the stock has lost 43.4% against the industry's 8.2% growth.",
+      "ANNX's Vonaprument Misses Month 15 Statistical Threshold The main goal of the ARCHER II study was to assess the proportion of GA patients with confirmed loss of at least 15 letters in best-corrected visual acuity at two consecutive visits through months 15 and 24.",
+      "Management believes that the additional nine months of treatment will therefore be an important catalyst for Annexon, providing further insight into vonaprument's clinical potential in GA, a condition affecting more than 8 million people worldwide.",
+      "ANNX's Zacks Rank & Stock to Consider Annexoncurrently carries a Zacks Rank #3 (Hold).",
+      "Over the past 60 days, earnings per share (EPS) estimates for Eton Pharmaceuticals have increased from $1.13 to $1.97 for 2026.",
+      "Over the same period, estimates for 2027 EPS have risen from $1.94 to $2.92."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 6,935.12 +41.66 +0.60% Dow 30 47,849.47 +135.96 +0.28% Nasdaq 23,243.98 +137.55 +0.60% Russell 2000 2,594.18 +8.63 +0.33% 10-Yr Bond 4.8930 +0.0540 +1.12% VIX 24.34 -1.06 -4.17% Bitcoin USD 42,824.22 -2,150.13 -4.78% Gold 3,643.20 -94.90 -2.54% Crude Oil 78.13 +2.05 +2.69% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT ANNX Stock Falls 37% as Eye Drug Misses Goal in Phase III Study Zacks Equity Research Wed, December 16, 2026 at 7:37 AM PST 4 min read ANNX -42.06% ADPT +4.94% ACIU -1.78% ETON -1.25% Annexon ANNX shares declined 37% in after hours on Dec. 15, 2026, after the company provided an update on its ongoing phase III ARCHER II study evaluating its investigational drug, vonaprument in patients with geographic atrophy (GA), an advanced form of dry age-related macular degeneration. Over the past year, the stock has lost 43.4% against the industry's 8.2% growth. Zacks Investment Research Image Source: Zacks Investment Research Vonaprument is designed to block C1q, the initiating molecule of the classical complement pathway, which plays a role in retinal damage and neurodegeneration. ANNX's Vonaprument Misses Month 15 Statistical Threshold The main goal of the ARCHER II study was to assess the proportion of GA patients with confirmed loss of at least 15 letters in best-corrected visual acuity at two consecutive visits through months 15 and 24. However, vonaprument did not reach the prespecified statistical threshold at month 15 raising uncertainty about the drug's ability to preserve vision. The update appears to have weighed on investor confidence in the candidate's prospects. However, the study cleared its planned futility analysis and safety review, supporting continued evaluation. Following a recommendation from an independent data monitoring committee, the ARCHER II study will continue through month 24. Vonaprument remains generally well-tolerated. Nearly 90% of the enrolled patients remained in the study through month 15. Patients who complete the month 24 visit and meet eligibility requirements will have the option to enter an open-label extension study to evaluate the long-term safety and potential benefits of monthly treatment. Annexon expects to report top line efficacy and safety results from the overall study and two substudies in the third quarter of 2027. As GA progresses, retinal cells continue to deteriorate, increasing the risk of significant vision loss. Management believes that the additional nine months of treatment will therefore be an important catalyst for Annexon, providing further insight into vonaprument's clinical potential in GA, a condition affecting more than 8 million people worldwide. The FDA previously granted Fast Track designation to vonaprument. It also holds the distinction of being the only GA program to receive PRIME designation from the European Medicines Agency. ANNX's Zacks Rank & Stock to Consider Annexoncurrently carries a Zacks Rank #3 (Hold). Some better-ranked stocks in the biotech sector are Eton Pharmaceuticals ETON, currently sporting a Zacks Rank #1 (Strong Buy), and AC Immune ACIU and Adaptive Biotechnologies ADPT, each carrying a Zacks Rank #2 (Buy). You can see the complete list of today's Zacks #1 Rank stocks here. Over the past 60 days, earnings per share (EPS) estimates for Eton Pharmaceuticals have increased from $1.13 to $1.97 for 2026. Over the same period, estimates for 2027 EPS have risen from $1.94 to $2.92. ETON's shares have skyrocketed 324.2% over the past year. Eton Pharmaceuticals' earnings beat estimates in two of the trailing four quarters while missing in the remaining occasions, delivering an average surprise of 80.40%. Over the past 60 days, loss per share estimates for AC Immune have narrowed from 60"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/why-did-annx-stock-slump-36-after-hours/cN56pWvRaRG?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T00:01:57Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.20% SPY0.52% QQQ0.97% Trending RKLB11.08% MSTR7.49% NVAX3.55% SCHW0.58% COIN5.38% GOOG0.10% BA0.89% AXSM10.20% AG14.40% FRVO20.67% HomeNewsMarketsEquityWhy Did ANNX Stock Slump 36% After-Hours?",
+      "Why Did ANNX Stock Slump 36% After-Hours?",
+      "Shares of Annexon (ANNX) slumped in after-hours trading on Tuesday after the company said its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold.",
+      "Read Next Axsome Commercial Chief Exit Could Hurt Optics During Drug Launch, RBC Says, While Calling AXSM Stock Selloff A Buying Opportunity Arnab Paul ANNX stock closed the regular session down 2.3% before slipping 36% after hours.",
+      "How Did ANNX Retail Traders React?",
+      "On Stocktwits, retail sentiment around ANNX stock remained \u2018extremely bullish\u2019 over the past 24 hours, with chatter staying at \u2018extrem"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.20% SPY0.52% QQQ0.97% Trending RKLB11.08% MSTR7.49% NVAX3.55% SCHW0.58% COIN5.38% GOOG0.10% BA0.89% AXSM10.20% AG14.40% FRVO20.67% HomeNewsMarketsEquityWhy Did ANNX Stock Slump 36% After-Hours? Advertisement|Remove ads. Why Did ANNX Stock Slump 36% After-Hours? Annexon said that its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold. In this photo illustration, the Annexon Biosciences logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images) Anan Ashraf\u00b7Stocktwits Published Dec 15, 2026 | 7:01 PM EST Share \u00b7 Add us on An independent Data Monitoring Committee has recommended that the study continue fully masked to the Month 24 primary analysis, the company said. Annexon said the progressive nature of geographic atrophy means additional vision-loss events are expected to accumulate over the final nine months, which could improve the chance of detecting a treatment effect at Month 24. The delay pushes a major value-inflection point for Annexon\u2019s ophthalmology program further into 2027. Advertisement|Remove ads. Shares of Annexon (ANNX) slumped in after-hours trading on Tuesday after the company said its late-stage ARCHER II trial of vonaprument in geographic atrophy did not meet the Month 15 primary endpoint threshold. An independent Data Monitoring Committee has recommended the study continue fully masked to the Month 24 primary analysis, the company said. Annexon is developing vonaprument in geographic atrophy, an advanced, late-stage form of dry age-related macular degeneration (AMD), where patches of light-sensitive cells and supporting tissue in the eye\u2019s macula break down and cause gradual, irreversible central vision loss. Read Next Axsome Commercial Chief Exit Could Hurt Optics During Drug Launch, RBC Says, While Calling AXSM Stock Selloff A Buying Opportunity Arnab Paul ANNX stock closed the regular session down 2.3% before slipping 36% after hours. Advertisement|Remove ads. What The Data Monitoring Committee Found ARCHER II is a global, double-masked, sham-controlled trial that enrolled 659 patients with geographic atrophy secondary to dry age-related macular degeneration. The trial\u2019s dual primary endpoints measure how many patients lose at least 15 letters of visual acuity by Month 15 and Month 24. The data monitoring committee said the study missed the Month 15 threshold but did not hit futility criteria and raised no safety concerns that would stop the trial. About 90% of patients remained on study through Month 15, and the company said vonaprument continued to be generally well tolerated. Why the Company Is Continuing Vonaprument Testing? Annexon said the progressive nature of geographic atrophy means additional vision-loss events are expected to accumulate over the final nine months, which could improve the chance of detecting a treatment effect at Month 24. The company also pointed to mid-stage trial data in which greater separation between vonaprument and placebo appeared with longer treatment, particularly in patients with less advanced disease. Advertisement|Remove ads. Topline results from the overall study and two substudies, structured to support potential European and U.S. registration pathways, are now expected in the third quarter of 2027. A successful Month 24 result would support vonaprument as a potential first vision-preserving therapy for the condition; it already carries Fast Track designation from the FDA and PRIME designation from the EMA. The delay pushes a major value-inflection point for Annexon\u2019s ophthalmology program further into 2027, leaving the company\u2019s other late-stage asset, tanruprubart for Guillain-Barr\u00e9 syndrome, as the nearer-term regulatory focus. How Did ANNX Retail Traders React? On Stocktwits, retail sentiment around ANNX stock remained \u2018extremely bullish\u2019 over the past 24 hours, with chatter staying at \u2018extrem"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...filings for several companies before the scan's refresh (stale cache); after the refresh `desk.filing_text` found LULU, SNPS, AVAV, GME, BRZE, CASY results 8-Ks. SAIL, NVDA, COGT, ANNX, MOD still show no new filings as of ~04:30Z Dec 9. - WebSearch found no cause for Annexon (\"no company news\") or Jack Henry; O-I Glass put down by press to sector-wide weakness in materials and packaging. Search summaries carried prices: do not copy pric..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...: Annexon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\" (ANNX, ABSI, MANE, RLAY, KOD, SLS). - (t4, verified) \"Security: Allstate is the fourth insurance or retirement company in five days with an incident on file, the first to say it believes the attacks were AI-driven, and it found them on the same day as MetLife\" ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -8.528835498367446,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DYN",
+      0.46,
+      -0.03068
+     ],
+     [
+      "PTCT",
+      0.44,
+      -0.02157
+     ],
+     [
+      "DNTH",
+      0.43,
+      0.00657
+     ],
+     [
+      "VNDA",
+      0.42,
+      -0.01058
+     ],
+     [
+      "IRON",
+      0.42,
+      -0.00726
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ABSI",
+   "company": "Absci Corp",
+   "move": -0.23916340801966332,
+   "z": -3.698778147367476,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.7206305504027732,
+   "parts": {
+    "surprise": 0.688,
+    "unexplained": 0.926,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-15T12:03Z",
+    "4 stories name it",
+    "in the last note's theme 'Drug data, both ways: Xenon +25% on a late-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold'",
+    "cash covers about 0.4 quarters of losses"
+   ],
+   "attention": 0.07576889319581132,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-15T12:03:08Z",
+     "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss",
+     "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm",
+     "key": [
+      "ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL).",
+      "If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive.",
+      "Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027.",
+      "Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m.",
+      "A webcast of the conference call can be accessed at investors.absci.com.",
+      "Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy."
+     ],
+     "text": "EX-99.1 2 exhibit991-26x12x15pr.htm EX-99.1 Exhibit 99.1 Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE\u2122 Trial of ABS-201 in Pattern Hair Loss +30.6 hairs/cm\u00b2 placebo-adjusted mean increase in non-vellus target area hair count (TAHC) observed in lowest dose cohort (300mg) at 26 weeks +52.3 hairs/cm\u00b2 placebo-adjusted mean increase in total hair count (THC) observed in lowest dose cohort (300mg) at 26 weeks Favorable safety and tolerability profile observed in blinded, aggregate interim data ABS-201 has the potential to be the first regenerative mechanism for pattern hair loss Conference call and webcast scheduled for 8:00 a.m. ET today VANCOUVER, Wash. and NEW YORK, December 15, 2026 -- Absci Corporation (Nasdaq: ABSI), a regenerative health company empowering people to live fuller lives, today reported positive interim proof-of-concept Phase 2a data from its Phase 1/2a HEADLINE clinical trial of ABS-201, an investigational anti-prolactin receptor (PRLR) antibody, for the treatment of pattern hair loss (PHL). Key interim data from the ongoing trial, which remains blinded at the participant-level, are summarized below: Interim Proof-of-Concept Data \u2022The lowest dose (300mg) cohort demonstrated an increase across all key hair growth parameters over time, including a mean placebo-adjusted increase of 30.6 hairs/cm\u00b2 in non-vellus target area hair count (TAHC) and a mean placebo-adjusted increase of 52.3 hairs/cm\u00b2 in total hair count (THC) at 26 weeks. \u2022The higher dose cohorts (600mg and 1200mg) also demonstrated a trend for increasing TAHC and THC at earlier time points consistent with the mechanism of action. \u2022These data support a regenerative, biphasic effect of ABS-201 on all key hair growth parameters. Safety, Pharmacokinetics (PK), and Immunogenicity \u2022Blinded, aggregate interim data suggest study drug was well-tolerated and exhibited a favorable safety and tolerability profile. \u2022No treatment-related serious adverse events were reported. \u2022The majority of the reported adverse events in the SAD and MAD cohorts were graded as mild. \u2022PK data continue to support an estimated half-life for ABS-201 of at least 65 days, consistent with the potential for dosing two or three times for a course of treatment. \u2022No apparent impact of anti-drug antibodies (ADAs) on PK was observed based on the interim data. Additional data for these parameters from all dose cohorts will be shared on a live conference call today beginning at 8:00 a.m. Eastern Time. Exhibit 99.1 \u201cThis interim look exceeded our expectations. ABS-201 produced a treatment effect that grows over time and is consistent across every key measure of hair growth, which supports its mechanism of action. If these results hold, we believe ABS-201 could become a best-in-class option for people with pattern hair loss.\u201d \u2014 Ransi Somaratne MD, Absci\u2019s Chief Medical Officer, Head of R&D. \u201cThe interim HEADLINE trial data are impressive. The totality of these data support the potential for a new, regenerative therapy for pattern hair loss and build on prior preclinical studies demonstrating the effects of ABS-201 on hair follicle stem and progenitor cells in human scalp tissue. To me, these findings suggest that prolactin receptor inhibition may not only increase non-vellus hair growth but also have the potential to reverse follicular miniaturization and reactivate dormant hair follicles. This is particularly exciting given the significant unmet need for more effective treatment options for pattern hair loss.\u201d \u2014 Dr. Lilit Garibyan, Associate Professor of Dermatology at Harvard Medical School and Physician-Scientist at the Wellman Center for Photomedicine Absci anticipates reporting full 26-week proof-of-concept data in the second quarter of 2027. Webcast Information Absci will host a conference call to discuss these data on Tuesday, December 15, 2026 at 8:00 a.m. Eastern Time / 5:00 a.m. Pacific Time. A webcast of the conference call can be accessed at investors.absci.com. The webcast will be archived and available for replay for at least 90 days after the event. About Pattern Hair Loss (PHL) Male-pattern and female-pattern hair loss affects approximately 80 million Americans. The condition causes crown balding and receding hairlines in men, and progressive hair thinning in women. Current FDA-approved treatments show limited efficacy, require daily administration, and carry notable side effects, leaving patients with limited therapeutic options. Despite dissatisfaction with standard of care, there has been little innovation in PHL treatment options over the past three decades. About ABS-201 ABS-201 is a novel therapeutic antibody AI-designed to inhibit prolactin receptor signaling. In preclinical studies, ABS-201 has shown the ability to regenerate and protect hair follicle stem cells and to upregulate key hair growth factors in human scalp biopsies. Absci is developing ABS-201 as a potential new regenerative category of durable, convenient PHL therapy. The safety and efficacy of ABS-201 is currently being evaluated in the ongoing Phase 1/2a HEADLINE clinical trial. About the HEADLINE Trial The HEADLINE trial (NCT07317544) is a Phase 1/2a, randomized, double-blind, placebo-controlled, first-in-human clinical trial evaluating the safety, tolerability, and preliminary proof-of-concept of an investigational treatment in participants with or without pattern hair loss. In the single ascending dose (SAD) phase of the trial, participants received IV doses of 150 mg, 450 mg, 900 mg, or 1800 mg of ABS-201 or placebo. The multiple-ascending dose (MAD) phase is evaluating doses of 300 mg, 600 mg, and 1200 mg SC (subcutaneous), or matching placebo. The primary endpoints are safety and tolerability. Secondary endpoints include pharmacokinetics, pharmacodynamics, immunogenicity, target area hair count (TAHC), total hair count (THC) which includes non-vellus as well as thin(vellus+new) hairs, target area hair width (TAHW), target area da"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/?.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/absci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trialabsci-stock-cathie-wood-ark-invest-50-million-buy-hair-loss-trial/cN56HHdRaRe?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T03:26:00Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.20% SPY0.52% QQQ0.97% Trending RKLB11.08% MSTR7.49% NVAX3.55% SCHW0.58% COIN5.38% GOOG0.10% BA0.89% AXSM10.20% AG14.40% FRVO20.67% HomeNewsMarketsEquityABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares Advertisement|Remove ads.",
+      "ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds.",
+      "In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Aashika Suresh\u00b7Stocktwits Published Dec 15, 2026 | 10:26 PM EST Share \u00b7 Add us on The purchase totaled $49.8 million via its ARK Innovation ETF and ARK Genomic Revolution ETF.",
+      "Shares of Absci Corp. (ABSI) plunged more than 33% at close on Tuesday, its steepest decline on record, despite its first clinical trial results in an experimental hair growth drug showing seemingly positive results, but recovered overnight.",
+      "The asset management firm bought 5,597,595 ABSI shares worth roughly $38.4 million via its ARK Innovation ETF (ARKK) and another 1,666,635 shares worth $11.4 million via its ARK Genomic Revolution ETF (ARKG).",
+      "ABSI Stock: Retail Stance On Stocktwits, retail sentiment around ABSI stock jumped from \u2018neutral\u2019 to \u2018extremely bullish\u2019 over 24 hours amid an increase of nearly 3,742% in message volumes."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.20% SPY0.52% QQQ0.97% Trending RKLB11.08% MSTR7.49% NVAX3.55% SCHW0.58% COIN5.38% GOOG0.10% BA0.89% AXSM10.20% AG14.40% FRVO20.67% HomeNewsMarketsEquityABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares Advertisement|Remove ads. ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood\u2019s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds. In this photo illustration, the Absci logo is displayed on the screen of a tablet. (Photo Illustration by Sheldon Cooper/SOPA Images/LightRocket via Getty Images) Aashika Suresh\u00b7Stocktwits Published Dec 15, 2026 | 10:26 PM EST Share \u00b7 Add us on The purchase totaled $49.8 million via its ARK Innovation ETF and ARK Genomic Revolution ETF. The company reported positive interim Phase 2a data for its experimental pattern hair loss treatment, ABS-201. JPMorgan analyst Brian Cheng said it was surprising that the company\u2019s results focused on week 26, not week 13 from the low-dose cohort. Advertisement|Remove ads. Shares of Absci Corp. (ABSI) plunged more than 33% at close on Tuesday, its steepest decline on record, despite its first clinical trial results in an experimental hair growth drug showing seemingly positive results, but recovered overnight. However, Cathie Wood\u2019s ARK Investment Management bought into the dip, purchasing shares worth $49.8 million in the company. ARK Invest Bets Big On Absci Read Next Axsome Commercial Chief Exit Could Hurt Optics During Drug Launch, RBC Says, While Calling AXSM Stock Selloff A Buying Opportunity Arnab Paul On Tuesday, ARK Investment Management purchased 7,264,230 shares in ABSI stock across two exchange-traded funds. The asset management firm bought 5,597,595 ABSI shares worth roughly $38.4 million via its ARK Innovation ETF (ARKK) and another 1,666,635 shares worth $11.4 million via its ARK Genomic Revolution ETF (ARKG). The transactions put the total purchase value at $49.8 million. Advertisement|Remove ads. Meanwhile, the firm offloaded shares in technology companies, including Nvidia Corp. (NVDA), Meta Platforms (META), and Amazon.com Inc. (AMZN), among others. Absci\u2019s Latest Trial Results The biologics company reported positive interim Phase 2a data for its experimental pattern hair loss treatment, ABS-201. The results showed significant hair growth after about 26 weeks in patients receiving its lowest dose, although Bloomberg reported that the findings were based on just seven people who got the drug and two who received a placebo. According to The Fly, JPMorgan analyst Brian Cheng said it was surprising that the company\u2019s results focused on week 26, not week 13, from the low-dose cohort. Advertisement|Remove ads. The firm noted that the low dose delivered 29.1 non-vellus hair count growth for week 26, meeting the placebo-adjusted absolute target area hair count bar for success in the 20s range. The analyst also said ABS-201's safety profile appeared favorable. JPMorgan has an \u2018Overweight\u2019 rating on the shares. ABSI Stock: Retail Stance On Stocktwits, retail sentiment around ABSI stock jumped from \u2018neutral\u2019 to \u2018extremely bullish\u2019 over 24 hours amid an increase of nearly 3,742% in message volumes. The stock was also among the top trending tickers on Stocktwits at the time of writing. Advertisement|Remove ads. One user said, \u201c$ABSI Just imagine for a second: if someone actually cracks the code on a real hair loss cure, we aren't talking about a multi-billion dollar market\u2014we are talking about a multi-trillion dollar opportunity. Today, Absci showed real clinical proof of that potential. Looking at where the stock is trading right now after shaking out weak hands this morning, do you honestly think this valuation is justified?\u201d Another user said, \u201c$ABSI readout is on the table stock nosedive. Analyst will voice the"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-28",
+     "kind": "me",
+     "text": "| **ABSI** | Absci | ABS-101 (IBD), ABS-201 (alopecia) | Ph 1 / 1-2a | $1.6B | **Beta 2.44** \u2014 highest of the group | | HK-listed | Insilico Medicine | Rentosertib (ISM001-055), IPF | **Phase 3** registered Jul 2026 | \u2014 | Positive Ph2a. $293M HK IPO, ~$100M Lilly ..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...xon falls 35% after the close on a late-stage trial that missed its first checkpoint; Absci's fall holds at a third while a fund buys; Relay and its rival keep their gains\" (ANNX, ABSI, MANE, RLAY, KOD, SLS). - (t4, verified) \"Security: Allstate is the fourth insurance or retirement company in five days with an incident on file, the first to say it believes the attacks were AI-driven, and it found them on the same day as MetLife\" (ALL, ..."
+    },
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "| ticker | company \u00b7 AI approach | next catalyst | timing | what kind of event | |---|---|---|---|---| | **ABSI** | Absci \u00b7 generative-AI antibody design | **ABS-201 interim proof-of-concept** \u2014 the first human test of whether it regrows hair | **2H 2026** (full data early 2027) | **Real efficacy binary.** $9.54, $1.6B cap, beta 2.44, ~$34M/day. Undated \u2014 could lan..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.698778147367476,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      -0.0123
+     ],
+     [
+      "ABCL",
+      0.49,
+      -0.01109
+     ],
+     [
+      "RXRX",
+      0.48,
+      -0.06137
+     ],
+     [
+      "BEAM",
+      0.48,
+      -0.01239
+     ],
+     [
+      "SANA",
+      0.44,
+      -0.05157
+     ]
+    ]
+   }
+  },
+  {
+   "t": "JBL",
+   "company": "JABIL INC",
+   "move": 0.15775040320048972,
+   "z": 6.893422189500117,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.715197192767376,
+   "parts": {
+    "surprise": 0.315,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.864
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "76 stocks moved closely with it over the year",
+    "in the last note's theme \"Jabil's report: revenue of $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\"",
+    "chance of a restructuring or a write-off 4.4% against 0.3% usually"
+   ],
+   "attention": 0.07241473842801491,
+   "bars": null,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T12:33:12Z",
+     "title": "Jabil Posts First Quarter Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+     "key": [
+      "EX-99.1 2 jbl-20261216ex991.htm EX-99.1 Exhibit 99.1 Jabil Posts First Quarter Results Raises Fiscal 2027 Outlook ST.",
+      "PETERSBURG, Fla. \u2013 December 16, 2026 \u2013 Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027.",
+      "We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\u201d Second Quarter of Fiscal Year 2027 Outlook: \u2022Net revenue $11.5 billion to $12.5 billion \u2022U.S.",
+      "GAAP operating income $660 million to $740 million \u2022U.S.",
+      "Fiscal Year 2027 Outlook: \u2022Net revenue $50.4 billion \u2022Core operating margin (Non-GAAP) 6.5% \u2022Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \u201cU.S.",
+      "The statements in this release are based on current expectations, forecasts and assumptions involving risks and uncertainties that could cause actual outcomes and results to differ materially from our current expectations."
+     ],
+     "text": "EX-99.1 2 jbl-20261216ex991.htm EX-99.1 Exhibit 99.1 Jabil Posts First Quarter Results Raises Fiscal 2027 Outlook ST. PETERSBURG, Fla. \u2013 December 16, 2026 \u2013 Today, Jabil Inc. (NYSE: JBL), reported preliminary, unaudited financial results for its first quarter of fiscal year 2027. First Quarter of Fiscal Year 2027 Highlights: \u2022Net revenue: $12.5 billion \u2022U.S. GAAP operating income: $598 million \u2022U.S. GAAP diluted earnings per share: $3.88 \u2022Core operating income (Non-GAAP): $735 million \u2022Core diluted earnings per share (Non-GAAP): $4.96 \u201cFiscal 2027 is off to an exceptional start, with first quarter results well ahead of our expectations across revenue, core operating margin and core EPS,\u201d said CEO Mike Dastoor. \u201cAccelerating customer demand, strong supply chain execution, share gains and new capacity performing better than planned drove the upside. Importantly, the strength was broad, with seven of our eight end markets growing year over year.\" \u201cGiven that momentum, we are raising our fiscal 2027 outlook to $50.4 billion in revenue, 6.5% core operating margin, $22.25 in core EPS and more than $1.8 billion in adjusted free cash flow,\u201d Dastoor added. \u201cWe now expect AI-related revenue of approximately $27.6 billion, up an impressive 92%, across a broader set of customers, capabilities and markets. We remain focused on profitable growth, capital efficiency and delivering long-term value for our shareholders.\u201d Second Quarter of Fiscal Year 2027 Outlook: \u2022Net revenue $11.5 billion to $12.5 billion \u2022U.S. GAAP operating income $660 million to $740 million \u2022U.S. GAAP diluted earnings per share $4.28 to $4.88 per diluted share \u2022Core operating income (Non-GAAP)(1) $715 million to $795 million \u2022Core diluted earnings per share (Non-GAAP)(1) $4.79 to $5.39 per diluted share (1)Core operating income and core diluted earnings per share exclude anticipated adjustments of $24 million for amortization of intangibles (or $0.21 per diluted share) and $31 million for stock-based compensation expense and related charges (or $0.30 per diluted share). Fiscal Year 2027 Outlook: \u2022Net revenue $50.4 billion \u2022Core operating margin (Non-GAAP) 6.5% \u2022Core diluted earnings per share (Non-GAAP) $22.25 per diluted share \u2022Adjusted free cash flow (Non-GAAP) $1.8+ billion (Definitions: \u201cU.S. GAAP\u201d means U.S. generally accepted accounting principles. Jabil defines core operating income as U.S. GAAP operating income less amortization of intangibles, stock-based compensation expense and related charges, restructuring, severance and related charges, distressed customer charges, loss on disposal of subsidiaries, settlement of receivables and related charges, impairment of notes receivable and related charges, goodwill impairment charges, business interruption and impairment charges, net, (gain) loss from the divestiture of businesses, acquisition and divestiture related charges, plus other components of net periodic benefit cost. Jabil defines core earnings as core operating income, less loss on debt extinguishment, loss (gain) on securities, other components of net periodic benefit cost, income (loss) from discontinued operations, gain (loss) on sale of discontinued operations and certain other expenses, net of tax and certain deferred tax valuation allowance charges. Jabil defines core diluted earnings per share as core earnings divided by the weighted average number of outstanding diluted shares as determined under U.S. GAAP. Jabil defines adjusted free cash flow as net cash provided by (used in) operating activities less net capital expenditures (acquisition of property, plant and equipment less proceeds and advances from sale of property, plant and equipment). Jabil reports core operating income, core earnings, core diluted earnings per share and adjusted free cash flow to provide investors an additional method for assessing operating income, earnings, diluted earnings per share and free cash flow from what it believes are its core manufacturing operations. See the accompanying reconciliation of Jabil\u2019s core operating income to its U.S. GAAP operating income, its calculation of core earnings and core diluted earnings per share to its U.S. GAAP net income and U.S. GAAP earnings per share and additional information in the supplemental information.) Forward Looking Statements: This release contains forward-looking statements, including those regarding our anticipated financial results for our first quarter of fiscal year 2027 and our guidance for future financial performance in our second quarter of fiscal year 2027 (including, net revenue, U.S. GAAP operating income, U.S. GAAP diluted earnings per share, core operating income (Non-GAAP), core diluted earnings per share (Non-GAAP) results and the components thereof, including but not limited to amortization of intangibles and stock-based compensation expense and related charges); our full year 2027 (including net revenue, core operating margin (Non-GAAP), core diluted earnings per share (Non-GAAP), the components thereof and adjusted free cash flow (Non-GAAP)) and our expectations for AI-related revenue. The statements in this release are based on current expectations, forecasts and assumptions involving risks and uncertainties that could cause actual outcomes and results to differ materially from our current expectations. Such factors include, but are not limited to: our determination as we finalize our financial results for our first quarter of fiscal year 2027 that our financial results and conditions differ from our current preliminary unaudited numbers set forth herein; scheduling production, managing growth and capital expenditures and maximizing the efficiency of our manufacturing capacity effectively; managing rapid declines or increases in customer demand and other related customer challenges that may occur; our dependence on a limited number of customers; our ability to purchase components efficiently and reliance on a limited number of suppliers for critical components"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stocks-surge-13-66-170233675.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T17:02:33Z",
+     "key": [
+      "Jabil (NYSE:JBL) raised its fiscal 2027 outlook to $50.4 billion of revenue and $22.25 of core earnings per share, and shares surged 13.66% to $270.01 at 9:45 a.m.",
+      "Core earnings of $4.96 a share compared with a $4.05 consensus, Yahoo Finance reported, and the full-year core earnings target rose from $17.55.",
+      "The revenue outlook moved up from $44.5 billion, and adjusted free cash flow is now expected above $1.8 billion.",
+      "Management projects about $27.6 billion of AI-related revenue this fiscal year, up 92%, against a 54% growth forecast in September.",
+      "For the second quarter Jabil guided revenue to between $11.5 billion and $12.5 billion and core earnings to between $4.79 and $5.39 a share.",
+      "AI would be roughly 55% of forecast sales, and the remaining three quarters need to average about $12.6 billion, almost exactly the first-quarter level."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 6,935.59 +42.13 +0.61% Dow 30 47,849.51 +136.00 +0.29% Nasdaq 23,252.42 +145.99 +0.63% Russell 2000 2,594.12 +8.56 +0.33% 10-Yr Bond 4.8910 +0.0520 +1.07% VIX 24.35 -1.05 -4.13% Bitcoin USD 42,811.60 -2,162.75 -4.81% Gold 3,643.80 -94.30 -2.52% Crude Oil 78.12 +2.04 +2.68% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT Jabil Stocks Surge 13.66% After Raising Fiscal 2027 AI Revenue Outlook to $27.6 Billion Khac Phu Nguyen Wed, December 16, 2026 at 9:02 AM PST 2 min read JBL +13.40% This article first appeared on GuruFocus. Jabil (NYSE:JBL) raised its fiscal 2027 outlook to $50.4 billion of revenue and $22.25 of core earnings per share, and shares surged 13.66% to $270.01 at 9:45 a.m. ET in regular trading on Wednesday, December 16. The contract manufacturer, which builds servers, networking gear and other hardware for cloud customers, also posted preliminary first-quarter revenue of $12.5 billion, up 51% from a year earlier. Chief Executive Mike Dastoor credited accelerating demand, supply-chain execution and new capacity. See JBL's GF Value and GF Score on GuruFocus. Is JBL fairly valued? Test your thesis with our free DCF calculator. The beat was wide. Core earnings of $4.96 a share compared with a $4.05 consensus, Yahoo Finance reported, and the full-year core earnings target rose from $17.55. The revenue outlook moved up from $44.5 billion, and adjusted free cash flow is now expected above $1.8 billion. Management projects about $27.6 billion of AI-related revenue this fiscal year, up 92%, against a 54% growth forecast in September. For the second quarter Jabil guided revenue to between $11.5 billion and $12.5 billion and core earnings to between $4.79 and $5.39 a share. The first-quarter figures are preliminary and unaudited. Run the numbers and the guide looks more about margin than acceleration. AI would be roughly 55% of forecast sales, and the remaining three quarters need to average about $12.6 billion, almost exactly the first-quarter level. The upside therefore depends on holding a 6.5% core operating margin while most growth comes from a few hyperscale customers. At $270.01, shares trade near 12.1 times the new core earnings target. GuruFocus scores Jabil 94/100, reflecting strong profitability and healthy momentum with an average balance sheet. Shares sit 5.7% above the $255.52 GF Value, still within the fairly valued band, so today's jump has used up the model's cushion. Second-quarter core margin is the next test. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-hits-over-one-month-high-after-q1-beat-ceo-says-ai-revenue-set-to-hit-27-6-b-in-2027/cNdGh1CRaTF?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T16:58:28Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.28% SPY0.61% QQQ1.05% Trending RKLB11.01% MSTR7.36% SCHW0.64% NVAX3.55% COIN5.06% AXSM10.10% AG14.32% FRVO21.56% BA0.78% GOOG0.04% HomeNewsMarketsEquityJBL Stock Hits Over One-Month High After Q1 Beat: CEO Says AI Revenue Set To Hit $27.6B In 2027 Advertisement|Remove ads.",
+      "The logo of Jabil Inc. is displayed on a smartphone screen, with the company's stock market chart in the background. (Photo Illustration by Cheng Xin/Getty Images) Heera Hari\u00b7Stocktwits Published Dec 16, 2026 | 11:58 AM EST Share \u00b7 Add us on Jabil reported first-quarter FY2027 revenue of $12.55 billion, up 51% year over year, and adjusted EPS of $4.96, both above analyst estimates.",
+      "CFO Greg Hebard said Jabil expects margins to improve through the year, from approximately 6.1% in the first half to 6.9% in the second half.",
+      "For the second quarter (Q2), Jabil expects revenue of $11.5 billion to $12.5 billion and EPS of $4.79 to $5.39.",
+      "The company also raised its fiscal 2027 outlook, now projecting revenue of $50.4 billion, EPS of $22.25 and adjusted free cash flow of more than $1.8 billion.",
+      "Jabil Expects Another $1B Customer, Sees Growth Beyond AI Jabil expects seven customers in its Intelligent Infrastructure segment to each generate more than $1 billion in revenue this year, up from six in its previous outlook."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.28% SPY0.61% QQQ1.05% Trending RKLB11.01% MSTR7.36% SCHW0.64% NVAX3.55% COIN5.06% AXSM10.10% AG14.32% FRVO21.56% BA0.78% GOOG0.04% HomeNewsMarketsEquityJBL Stock Hits Over One-Month High After Q1 Beat: CEO Says AI Revenue Set To Hit $27.6B In 2027 Advertisement|Remove ads. JBL Stock Hits Over One-Month High After Q1 Beat: CEO Says AI Revenue Set To Hit $27.6B In 2027 CEO Mike Dastoor said Jabil expects the strength reported in the first quarter to continue through the remainder of fiscal 2027. The logo of Jabil Inc. is displayed on a smartphone screen, with the company's stock market chart in the background. (Photo Illustration by Cheng Xin/Getty Images) Heera Hari\u00b7Stocktwits Published Dec 16, 2026 | 11:58 AM EST Share \u00b7 Add us on Jabil reported first-quarter FY2027 revenue of $12.55 billion, up 51% year over year, and adjusted EPS of $4.96, both above analyst estimates. The company expects AI-related revenue to reach approximately $27.6 billion in FY2027, up 92% year over year, with seven Intelligent Infrastructure customers each projected to generate more than $1 billion in revenue. CFO Greg Hebard said Jabil expects margins to improve through the year, from approximately 6.1% in the first half to 6.9% in the second half. Advertisement|Remove ads. Jabil Inc.(JBL) shares climbed in midday trade on Wednesday after the company reported first-quarter fiscal 2027 results that beat analyst estimates, with CEO Mike Dastoor citing accelerating customer demand, strong supply chain execution, market-share gains and better-than-planned capacity as drivers of the upside. \u201cWe expect the strength we saw in the first quarter to carry through to the rest of the year,\u201d Dastoor said during Jabil\u2019s earnings call. He added that the company expects AI-related revenue to reach approximately $27.6 billion in fiscal 2027, up 92% year over year. Read Next Axsome Commercial Chief Exit Could Hurt Optics During Drug Launch, RBC Says, While Calling AXSM Stock Selloff A Buying Opportunity Arnab Paul Dastoor also noted that the company's business now spans multiple hyperscalers, with volumes at its second hyperscaler continuing to scale and a third hyperscaler coming on board. Advertisement|Remove ads. At the time of writing, JBL shares traded 14% higher, hitting an over one-month high in intra-day trade. Q1 Results At A Glance The company reported first-quarter (Q1) revenue of $12.55 billion, up 51% year over year, compared with analyst estimates of approximately $11.01 billion, according to Fiscal.ai. While its adjusted earnings per share (EPS) came in at $4.96, up from $2.85 a year earlier and beating the analyst estimate of $4.05. Similarly, its core operating income rose to $735 million from $454 million in the year-ago quarter, and core operating margin improved to 5.9% from 5.5%. Advertisement|Remove ads. For the second quarter (Q2), Jabil expects revenue of $11.5 billion to $12.5 billion and EPS of $4.79 to $5.39. The company also raised its fiscal 2027 outlook, now projecting revenue of $50.4 billion, EPS of $22.25 and adjusted free cash flow of more than $1.8 billion. Jabil Expects Another $1B Customer, Sees Growth Beyond AI Jabil expects seven customers in its Intelligent Infrastructure segment to each generate more than $1 billion in revenue this year, up from six in its previous outlook. Advertisement|Remove ads. Dastoor also said Jabil has strong visibility into its AI business beyond fiscal 2027, while identifying automotive, defense and aerospace, healthcare, energy infrastructure, and robotics and automation as additional growth markets. On profitability, CFO Greg Hebard said Jabil expects margins to improve through the year, from approximately 6.1% in the first half to 6.9% in the second half. The company expects a full-year fiscal 2027 core operating margin of approximately 6.5%. Retail Turns \u2018Extremely Bullish\u2019 On JBL On Stocktwits, retail sentiment toward the stock turned 'extremely bullish' from \u2018"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...rified) \"Jabil's report: revenue of $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\" (members JBL, FLEX, SANM, TTMI, AEIS, KEYS, TER). Watch \u2014 Confirm: Jabil's quarterly report shows payables and inventories turning into cash; Flex and Sanmina raise their outlooks; Micron's report Thursday shows the same demand. Kill: Jabil's next quarter at or under i..."
+    },
+    {
+     "at": "2026-12-14",
+     "kind": "summary",
+     "text": "- Later: NUS and MOD desk calls judged at the close of Wed Dec 16; readout 3 on Fri Dec 18 (JBL, MU); rebuild the rest of the bank after the reset (accounts/releases for the universe, `mosaic read`, earnings index, full FDA history) \u2014 not by `brain ingest` over a universe; say what is missing rather than quote empty cards. 8. Current Work:..."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "- Later: NUS and MOD desk calls judged at the close of Wed Dec 16; JBL reports before the open Wed Dec 16 and MU on Thu Dec 17 (against-analyst readout 3 on Fri Dec 18); rebuild the rest of the bank after the reset (accounts/releases for the universe, `mosaic read`, earnings index, full FDA history) \u2014 not by `brain ingest` ov..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 6.893422189500117,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "FLEX",
+      0.74,
+      0.11155
+     ],
+     [
+      "AEIS",
+      0.67,
+      0.02973
+     ],
+     [
+      "SANM",
+      0.67,
+      0.08841
+     ],
+     [
+      "BHE",
+      0.67,
+      0.02179
+     ],
+     [
+      "PLXS",
+      0.62,
+      0.01519
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ALKS",
+   "company": "Alkermes plc.",
+   "move": 0.23659540840781126,
+   "z": 9.80385646550317,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.67,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.8,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-16T12:08Z",
+    "4 stories name it",
+    "in the last note's theme 'Drug data, both ways: Xenon +25% on a late-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold'"
+   ],
+   "attention": 0.0496881550170368,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-16T12:08:01Z",
+     "title": "Alkermes Contacts:",
+     "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm",
+     "key": [
+      "Alixorexton is the company\u2019s novel, investigational, oral, selective orexin 2 receptor (OX2R) agonist in development for the treatment of narcolepsy type 1 (NT1), narcolepsy type 2 (NT2) and IH."
+     ],
+     "text": "EX-99.1 2 alks-ex99_1.htm EX-99.1 Exhibit 99.1 Alkermes Contacts: For Investors: Sandy Coombs, +1 781 609 6377 For Media: Gretchen Murphy,+1 781 609 6419 Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia \u2013 Alixorexton is the First Orexin 2 Receptor Agonist to Demonstrate Efficacy in a Phase 2 Study in Patients With Idiopathic Hypersomnia (IH), Supporting Advancement to Phase 3 \u2013 \u2013 Alixorexton Met the Study\u2019s Primary and Secondary Endpoints, Demonstrating Nominally Statistically Significant and Clinically Meaningful Improvements in Excessive Daytime Sleepiness and IH Symptom Severity Compared to Placebo \u2013 \u2013 Vibrance-3 Provides First Evidence of the Potential for a Split-Dose Alixorexton Regimen to Extend Duration of Wakefulness \u2013 \u2013 Alixorexton Was Generally Well Tolerated at All Doses Tested \u2013 DUBLIN, Dec. 16, 2026 -- Alkermes plc (Nasdaq: ALKS) today announced positive topline results from the Vibrance-3 dose-ranging phase 2 study evaluating alixorexton in adults with idiopathic hypersomnia (IH). Alixorexton is the company\u2019s novel, investigational, oral, selective orexin 2 receptor (OX2R) agonist in development for the treatment of narcolepsy type 1 (NT1), narcolepsy type 2 (NT2) and IH. In Vibrance-3, alixorexton met the primary and secondary endpoints tested, demonstrating nominally statistically significant and clinically meaningful improvements from baseline compared to placebo on the Epworth Sleepiness Scale (ESS) and Idiopathic Hypersomnia Severity Scale (IHSS) at week eight. In addition, at all doses tested, alixorexton demonstrated clinically meaningful and nominally statistically significant improvement from baseline compared to placebo in mean sleep latency on the Maintenance of Wakefulness Test (MWT), which was an exploratory endpoint in the study. Alixorexton was generally well tolerated at all doses tested. Results from Vibrance-3 support initiation of a global phase 3 program of alixorexton in patients with IH. \u201cThe Vibrance-3 results in idiopathic hypersomnia are an exciting development for the field of orexin agonism. Alixorexton demonstrated improvements in excessive daytime sleepiness and broader IH symptoms in a large phase 2 study. This builds upon findings observed in narcolepsy type 2, a related pathology where improved daytime sleepiness was also observed subjectively and objectively. These findings provide further evidence that orexin agonists may improve wakefulness in patients without known orexin deficiency. The results were particularly encouraging in the split-dose regimen, highlighting the potential importance of dosing flexibility. These findings support advancing the development of alixorexton as a novel treatment approach for people living with IH, an area of critical clinical need,\u201d said Emmanuel Mignot, M.D., Ph.D., Craig Reynolds Professor of Sleep Medicine in the Department of Psychiatry and Behavioral Sciences at Stanford University and the Director of the Stanford Center for Narcolepsy. In Vibrance-3, participants with IH (n=141) were enrolled in one of two parts for eight weeks. In the once-daily part, participants were randomized (1:1:1:1) to receive placebo or once-daily alixorexton (10, 14, or 18 mg). In the split-dose part, participants were randomized (1:4) to receive placebo or a split-dose regimen of alixorexton (24 mg total daily dose). Placebo groups from both parts were pooled for all analyses. At baseline, participants demonstrated severe excessive daytime sleepiness and IH symptom burden, with a mean ESS1 score of approximately 17, a mean IHSS2 score of approximately 35, and a mean sleep latency of approximately 11 minutes on the MWT. Based on the pre-specified analyses, no adjustments for multiplicity were performed; therefore, all reported p-values are nominal. In the split-dose group, participants received a total daily dose of 24 mg. On the primary and secondary endpoints, the split-dose group receiving alixorexton demonstrated clinically meaningful and nominally statistically significant improvements in excessive daytime sleepiness and IH symptom severity. \u2022 Primary Endpoint: On the ESS, alixorexton demonstrated an 8.3-point improvement from baseline (least squares mean (LSM)) in excessive daytime sleepiness at week eight (5.3-point improvement from baseline compared to placebo (LSM) (p<0.0001)). \u2022 Secondary Endpoint: On the IHSS, alixorexton demonstrated a 14-point improvement from baseline (LSM) in IH severity at week eight (8.5-point improvement from baseline compared to placebo (LSM) (p=0.0002)). \u2022 Exploratory Endpoint: At week eight, observed mean sleep latency on the MWT for the split-dose group was approximately 26 minutes (15-minute improvement from baseline in mean sleep latency compared to placebo (LSM) (p<0.0001)). Mean sleep latency in the split-dose group was maintained in the normative range (\u226520 minutes) over the course of the eight-hour MWT. In the once-daily dose groups (10 mg, 14 mg or 18 mg), alixorexton demonstrated clinically meaningful improvements in excessive daytime sleepiness and IH symptom severity on the primary and secondary endpoints at all doses tested. \u2022 Primary Endpoint: On the ESS, alixorexton demonstrated clinically meaningful improvements from baseline compared to placebo in excessive daytime sleepiness across all once-daily doses tested at week eight. The 14 mg dose demonstrated a 7.1-point improvement from baseline, with nominal statistical significance compared to placebo (4.1-point improvement from baseline compared to placebo (LSM) (p=0.001)). \u2022 Secondary Endpoint: On the IHSS, alixorexton demonstrated clinically meaningful improvements from baseline compared to placebo in IH severity across all doses tested at week eight. The 14 mg dose demonstrated an 11.8-point improvement from baseline, with nominal statistical significance compared to placebo (6.3-point improvement from baseline compared to placebo (LSM) (p=0"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/?.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/d1652bec-4852-35d5-adaa-24b10c50e878/alkermes-rises-and-shines-on.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "",
+     "kind": "note",
+     "text": "...urnal). SPY -0.6%, QQQ +0.6%, IWM -1.2% since Monday's close (about +0.7%, +1.4%, +0.5% on Tuesday's close); 13 outside 9-in-10 (ANNX -39.4%, ABSI -29.8%, XENE +24.6%, IEP -22.7%, ALKS +13.4%, JBL +20.0%, KMTS, ACI, WOR +13.8%, FSK -6.4%, RLAY, IMMR, IRDM), 116 outside 2-in-3; no market-wide move or rising fear flagged. Four themes, no calls. (1) **Jabil (verified, case 249bb8a0 first-hand)**: revenue $12.5bn against a promise of $10.6-..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "- **Correction owed in the next note** (the recorded note cannot be edited): theme 4 says \"verified from the companies' own releases\"; true for Alkermes (its filing f:ALKS:1); for Xenon and Praxis the pages read are copies of their wire releases on a press site (detective grades \"press\"). Check for their 8-Ks at the next check and say so...."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...e-stage depression trial and Alkermes +13% on a sleep trial; Praxis down as the FDA turns down its first drug eleven days before its date; Annexon -39% and Absci -30% hold\" (XENE, ALKS, PRAX, ANNX, ABSI, RLAY, MANE, SLS). Confirm: Xenon's FDA meeting and Praxis's second study in Q1 2027; Praxis's Jan 29 date; Annexon's cash and Month 24 data Q3 2027. Kill: a safety finding; the FDA acting early again on Praxis's second application. - Si..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 9.80385646550317,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IONS",
+      0.41,
+      -0.0058
+     ],
+     [
+      "NBIX",
+      0.41,
+      -0.05432
+     ],
+     [
+      "COGT",
+      0.39,
+      -0.00425
+     ],
+     [
+      "ACAD",
+      0.37,
+      -0.01737
+     ],
+     [
+      "AXSM",
+      0.36,
+      -0.09055
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KMTS",
+   "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+   "move": -0.18734710984456104,
+   "z": -4.695940355331952,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6319979766861207,
+   "parts": {
+    "surprise": 0.767,
+    "unexplained": 0.951,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "cash covers about 1.2 quarters of losses"
+   ],
+   "attention": 0.03620086622615756,
+   "bars": null,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-14T21:05:59Z",
+     "title": "Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/ck0001877184-ex99_1.htm",
+     "key": [
+      "Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26.",
+      "This compares to prior FY27 revenue guidance of $141 million.",
+      "Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m.",
+      "About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected.",
+      "For more information, visit www.kestramedical.com.",
+      "The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP."
+     ],
+     "text": "EX-99.1 2 ck0001877184-ex99_1.htm EX-99.1 Exhibit 99.1 Kestra Medical Technologies Reports Second Quarter Fiscal 2027 Financial Results KIRKLAND, Wash., December 14, 2026 (GLOBE NEWSWIRE) -- Kestra Medical Technologies, Ltd. (Nasdaq: KMTS), a leading wearable medical device and digital healthcare company, today reported financial results for the second quarter of fiscal year 2027, which ended October 31, 2026. Financial Highlights \u2022 Generated revenue of $33.8 million in Q2 FY27, an increase of 50% compared to the prior year period. \u2022 Expanded gross margin to 58.2% in Q2 FY27 compared to 50.6% in the prior year period. \u2022 Increased FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. \u201cKestra delivered another strong quarter of financial performance, generating revenue growth of 50% while expanding gross margin to over 58%,\u201d said Brian Webster, President and CEO. \u201cWe also continued to execute on several key organizational objectives, including announcing the publication of primary results from our FDA post-approval study in the JCE. As we progress on our journey to category leadership, our team remains focused on growing the wearable defibrillator market and executing on our commitments to prescribers and their patients.\u201d Second Quarter Fiscal 2027 Financial Results \u2022 Total revenue was $33.8 million, an increase of 50% compared to the prior year period. o Revenue growth was driven by several factors, including wearable cardioverter defibrillator (WCD) market expansion, competitive share gains, new sales territories, and higher revenue per fitting. \u2022 Gross profit was $19.7 million compared to $11.4 million in the prior year period. o Gross margin expanded to 58.2% compared to 50.6% in the prior year period, driven by volume leverage, higher revenue per fitting and execution of planned cost improvement programs. \u2022 GAAP operating expenses were $55.7 million compared to $43.2 million in the prior year period. o Excluding non-recurring costs and share-based compensation expense, adjusted operating expenses* were $43.7 million compared to $33.5 million in the prior year period. The increase was primarily attributable to growth in expenses related to the company\u2019s commercial expansion. \u2022 GAAP net loss was $36.0 million compared to GAAP net loss of $32.8 million in the prior year period. o Adjusted EBITDA* loss was $21.0 million compared to an adjusted EBITDA loss of $19.7 million in the prior year period. \u2022 Cash and cash equivalents, and investments totaled $225 million as of October 31, 2026. o Including committed unused availability under the company\u2019s term loan agreement, Kestra has total liquidity of approximately $300 million. *Adjusted operating expenses and adjusted EBITDA are non-GAAP financial measures. See \u201cUse of Non-GAAP Financial Measures\u201d below for additional information. Reconciliations of adjusted operating expenses and adjusted EBITDA to the most directly comparable GAAP measure are included in this press release. Fiscal Year 2027 Revenue Guidance Kestra is increasing its FY27 revenue guidance to $143 million, representing growth of 50% compared to FY26. This compares to prior FY27 revenue guidance of $141 million. Webcast and Conference Call Kestra will host a conference call today at 4:30 p.m. Eastern Time to discuss financial results. A live and archived webcast of the event will be available in the \u201cEvents\u201d section of the investor relations website. About Kestra Kestra Medical Technologies, Ltd. is a leading wearable medical device and digital healthcare company focused on transforming patient outcomes in cardiovascular disease using monitoring and therapeutic intervention technologies that are intuitive, intelligent, and connected. For more information, visit www.kestramedical.com. Use of Non-GAAP Financial Measures This press release contains certain financial information that is not presented in conformity with U.S. generally accepted accounting principles (\u201cGAAP\u201d), including adjusted operating expense and adjusted EBITDA. The non-GAAP financial measures are provided as supplemental information to Kestra\u2019s financial measures presented in this press release that are calculated and presented in accordance with GAAP. Adjusted operating expense is calculated as operating expenses, as adjusted to exclude share-based compensation expense and non-recurring expenses. Adjusted EBITDA is calculated as net income (loss), as adjusted to exclude other income/expense (including interest), income tax expense (benefit), depreciation and amortization expense, share-based compensation expense, and non-recurring expenses. Both metrics are presented because management believes they will allow investors to view Kestra\u2019s performance in a manner similar to the method used by management to evaluate Kestra\u2019s performance for both strategic and annual operating planning. Management believes that in order to properly understand short-term and long-term financial trends, it is helpful for investors to understand the impact of the items excluded from the calculation of adjusted operating expenses and adjusted EBITDA, in addition to considering Kestra\u2019s GAAP financial measures. The excluded items vary in frequency and/or impact on our results of operations and management believes that the excluded items are not reflective of our ongoing core business operations and financial condition. Excluding such items allows investors and analysts to compare our operating performance to other companies in our industry and to compare our period-over-period results. The non-GAAP financial measures used by Kestra may not be the same or calculated in the same manner as those used and calculated by other companies. Non-GAAP financial measures have limitations as analytical tools and should not be considered in isolation or as a substitute for Kestra\u2019s financial results prepared and reported in accordance with GAAP. We urge investors to review the reconciliation of these non-GAAP financial m"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/16/kestra-medical-is-adding-pacing-to-its-wearable-defibrillator-3-takeaways-from-its-earnings/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T10:38:02Z",
+     "key": [
+      "By The Motley Fool Team \u2013 Dec 16, 2026 at 5:38AM EST Key Points Kestra expects to launch its pacing feature in fiscal 2028.",
+      "Gross margin rose to 58.2% from 50.6% a year earlier.",
+      "It also raised its full-year operating expense forecast to $230 million, a cost long-term investors have to weigh against 50% revenue growth.",
+      "Kestra Medical's registry data show that slow-rhythm events occur about one-third as often as episodes that require a shock, so this isn't a rounding error.",
+      "Kestra Raised Its Spending Plan as Losses Widened The net loss grew to $36 million from $32.8 million.",
+      "The new $230 million expense forecast includes an additional $5 million for the pacing launch and $5 million in noncash stock pay, and management plans another $15 million to $20 million in capital spending on additional devices."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,933.96 +0.6% +40.50 DJI 47,836.62 +0.3% +123.11 NASDAQ 23,238.99 +0.6% +132.56 Bitcoin $42,834.00 -4.4% -$1,962.34 ANT $130.08 +0.7% +$0.86 SPCX $146.79 -1.6% -$2.46 AAPL $325.05 -0.8% -$2.64 AMZN $247.89 -1.2% -$2.98 GOOG $259.10 +0.1% +$0.18 META $666.81 +1.4% +$9.09 MSFT $423.38 +0.3% +$1.10 NVDA $119.77 +0.5% +$0.55 TSLA $362.04 -1.1% -$4.14 Free ArticleExplore Premium Services Kestra Medical Is Adding Pacing to Its Wearable Defibrillator: 3 Takeaways From Its Earnings Kestra's pacing feature rides on a software update to rented devices, so the existing fleet could carry the upgrade without new hardware. By The Motley Fool Team \u2013 Dec 16, 2026 at 5:38AM EST Key Points Kestra expects to launch its pacing feature in fiscal 2028. Gross margin rose to 58.2% from 50.6% a year earlier. Kestra raised its full-year operating expense forecast to $230 million. 10 stocks we like better than Kestra Medical Technologies \u203a On its second quarter of fiscal 2027 earnings call, held on Dec. 14, Kestra Medical (KMTS -5.32%) announced it had built temporary external pacing (electrical pulses that keep a dangerously slow heart beating) into its ASSURE wearable defibrillator and aims to file for FDA approval by Jan. 31. It also raised its full-year operating expense forecast to $230 million, a cost long-term investors have to weigh against 50% revenue growth. Three things management said stand out. 1. A Software Update Could Redefine the Product Today's wearable defibrillators can spot a heart rhythm that's too slow but can't treat it. Kestra Medical's registry data show that slow-rhythm events occur about one-third as often as episodes that require a shock, so this isn't a rounding error. Physicians can't predict which patients will need it, so management expects every patient to be considered for the feature. Pacing is a software feature. Kestra Medical plans to load it onto each rented device when it comes back for reconditioning, with no fleet replacement. Management expects to sell it at launch under the existing billing code at the same price, win share first, and then chase higher reimbursement later. This pacing capability that we're planning to bring to market, it's the most significant innovation in the WCD category in over 20 years. -- Brian Webster, President and Chief Executive Officer 2. Every Fitting Now Keeps More of Each Dollar Revenue rose 50% to $33.8 million. Gross margin, the share of revenue left after the cost of providing devices, climbed to 58.2% from 50.6% a year earlier, its 12th straight quarter of sequential gains. Two forces drove it: revenue per fitting rose by mid-single digits as more patients came through insurers with Kestra Medical contracts, and cost per fitting fell by double digits as volume spread fixed costs. Management repeated its target of a mid-70s gross margin within the next few years. That's the engine that has to pay for everything below. 3. Kestra Raised Its Spending Plan as Losses Widened The net loss grew to $36 million from $32.8 million. The new $230 million expense forecast includes an additional $5 million for the pacing launch and $5 million in noncash stock pay, and management plans another $15 million to $20 million in capital spending on additional devices. Chief Financial Officer Vaseem Mahboob said roughly $300 million in cash and loan capacity would get the company to break even in the second half of fiscal 2029. Looking Ahead The business is heading toward a two-therapy device that management expects to launch in fiscal 2028. Its advantages are a widening margin, a market that management estimates is only mid-teens penetrated, and a pacing feature delivered by software. The bet rests on spending discipline: expense growth has to slow to the high teens, as management plans, or the fiscal 2029 breakeven slips"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kestra-medical-technologies-kmts-lifted-042519331.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T04:25:19Z",
+     "key": [
+      "Mitch Lawler Tue, December 15, 2026 at 8:25 PM PST 4 min read KMTS -5.99% Kestra Medical Technologies (KMTS) is back in focus after reporting second quarter results that combined higher sales with a wider net loss, while management also lifted revenue guidance for fiscal 2027.",
+      "The share price reaction has been sharp, with a 1-day share price return of down 14.23% and a 7-day move of down 13.22% even as Kestra Medical Technologies raised its fiscal 2027 revenue outlook and highlighted new pacing capabilities for its ASSURE device.",
+      "Over the past quarter the stock's 90-day share price return of up 1.91%, alongside a 1-year total shareholder return of down 9.11%, points to momentum that had been improving but has now cooled as investors reassess both growth ambitions and ongoing losses at a latest share price of $24.54.",
+      "Most Popular Narrative: 21% Undervalued Kestra Medical Technologies' analyst consensus Narrative on Simply Wall St points to a fair value of $31.13 compared with the latest close at $24.54, which frames the recent pullback as a gap between price and those modeled assumptions.",
+      "The WCD market is growing from a low baseline, with recent data pointing to a 14% dollar growth rate over 12 months while Kestra Medical Technologies holds an estimated 15% U.S. share and reports many eligible patients still not covered.",
+      "That framework leans heavily on assumptions around high revenue growth, margin improvement from a loss making base, and the ability to scale ASSURE fittings economically, so readers may want to weigh those inputs against Kestra Medical Technologies' current annual revenue of $118.0 million and reported net loss of $153.1 million."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 6,934.70 +41.24 +0.60% Dow 30 47,835.32 +121.81 +0.26% Nasdaq 23,250.56 +144.13 +0.62% Russell 2000 2,594.50 +8.95 +0.35% 10-Yr Bond 4.8930 +0.0540 +1.12% VIX 24.34 -1.06 -4.17% Bitcoin USD 42,800.92 -2,173.43 -4.83% Gold 3,641.90 -96.20 -2.57% Crude Oil 78.16 +2.08 +2.73% US Private Equity 10,535.89 -33.52 -0.32% ADVERTISEMENT Kestra Medical Technologies (KMTS) Lifted Guidance, Is It Still 21% Undervalued? Mitch Lawler Tue, December 15, 2026 at 8:25 PM PST 4 min read KMTS -5.99% Kestra Medical Technologies (KMTS) is back in focus after reporting second quarter results that combined higher sales with a wider net loss, while management also lifted revenue guidance for fiscal 2027. The share price reaction has been sharp, with a 1-day share price return of down 14.23% and a 7-day move of down 13.22% even as Kestra Medical Technologies raised its fiscal 2027 revenue outlook and highlighted new pacing capabilities for its ASSURE device. Over the past quarter the stock's 90-day share price return of up 1.91%, alongside a 1-year total shareholder return of down 9.11%, points to momentum that had been improving but has now cooled as investors reassess both growth ambitions and ongoing losses at a latest share price of $24.54. Seize this pullback in Kestra Medical Technologies to review other clinically focused device stocks with strong balance sheets and fundamentals using our curated list of solid balance sheet and fundamentals (26 results). So after a sharp pullback on the back of wider losses and a higher 2027 revenue bar, is most of Kestra Medical Technologies' rerating already behind it, or does valuation still leave meaningful upside on the table? Most Popular Narrative: 21% Undervalued Kestra Medical Technologies' analyst consensus Narrative on Simply Wall St points to a fair value of $31.13 compared with the latest close at $24.54, which frames the recent pullback as a gap between price and those modeled assumptions. The WCD market is growing from a low baseline, with recent data pointing to a 14% dollar growth rate over 12 months while Kestra Medical Technologies holds an estimated 15% U.S. share and reports many eligible patients still not covered. This leaves room for future volume gains that can support revenue and earnings. See why 1 investors see Kestra Medical Technologies as 21% undervalued. The analyst consensus Narrative on Simply Wall St builds this valuation using a discount rate of 7.78%, applying that required return to analysts' revenue and earnings forecasts out to 2029, then comparing the resulting $31.13 fair value to today's share price. That framework leans heavily on assumptions around high revenue growth, margin improvement from a loss making base, and the ability to scale ASSURE fittings economically, so readers may want to weigh those inputs against Kestra Medical Technologies' current annual revenue of $118.0 million and reported net loss of $153.1 million. Result: Fair Value of $31.13 (UNDERVALUED) Still, the Kestra Medical Technologies story hinges on high operating expenses and continued GAAP losses eventually narrowing, as well as on WCD prescription growth proving strong enough to justify that larger cost base. Find out about the key risks to this Kestra Medical Technologies narrative. Another View: Kestra Medical Technologies Looks Expensive On Sales The analyst narrative frames Kestra Medical Technologies as undervalued on a fair value of $31.13, yet the P/S ratio tells a tougher story. KMTS trades on 12.4x sales, compared with 2.5x for the US Medical Equipment sector, 3.5x for peers, and a fair ratio of 3.9x. That is a wide gap. If the market leans back toward that fair ratio, how comfortable are you with the valuation risk on the downside? To see wha"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "- Singles: IEP (inferred), KMTS, ACI (reported), CAPR (inferred), RICK, ESOA, WOR, IRDM, PFE, ARCC (inferred; dividend). Unexplained: VIRT (two days), TOP, SGP, BKD, DHX, BSY, PSMT, MCS, ADC, IMMR...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -4.695940355331952,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BBNX",
+      0.4,
+      0.10041
+     ],
+     [
+      "LIVN",
+      0.4,
+      -0.00036
+     ],
+     [
+      "CBLL",
+      0.39,
+      0.03435
+     ],
+     [
+      "RAPP",
+      0.35,
+      0.00413
+     ],
+     [
+      "GMED",
+      0.34,
+      0.00269
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "RICK",
+   "score": 0.5668488737794914,
+   "attention": 0.02103470844669233,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "chance of late or unreliable accounts 5.7% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.5561316377058151,
+   "attention": 0.019237539567293415,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "1 story names it",
+    "in the last note's open questions",
+    "chance of late or unreliable accounts 3.2% against 0.4% usually",
+    "chance of a sale of new shares 3.5% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "IEP",
+   "score": 0.5529407342500934,
+   "attention": 0.018732738101983323,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an acquisition or sale",
+    "filed 8-K 8.01 at 2026-12-16T11:01Z",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "PFE",
+   "score": 0.534120077077212,
+   "attention": 0.016013528304757278,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-15T12:05Z",
+    "6 stories name it",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "EGHT",
+   "score": 0.5089267559309724,
+   "attention": 0.012981036233150686,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "10 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ESOA",
+   "score": 0.47308425337640136,
+   "attention": 0.009629218018489158,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "moved against its wave (-2.8 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "HGV",
+   "score": 0.4717997514816235,
+   "attention": 0.009526694804420584,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme 'The consumer, after the test: November retail sales were flat only because gasoline sales fell 5.3%; outside cars and gasoline they rose 0.7%; the stocks that fell have not come back before the open'"
+   ]
+  },
+  {
+   "t": "CAPR",
+   "score": 0.46725769223055585,
+   "attention": 0.009172843667002401,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 15.0% against 0.3% usually",
+    "cash covers about 1.2 quarters of losses"
+   ]
+  },
+  {
+   "t": "WOR",
+   "score": 0.4595831856506598,
+   "attention": 0.008604567114729126,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "RTX",
+   "score": 0.45809768856673483,
+   "attention": 0.008498706536863961,
+   "reasons": [
+    "1 story names it",
+    "13 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "FLEX",
+   "score": 0.45,
+   "attention": 0.007944129607292311,
+   "reasons": [
+    "115 stocks moved closely with it over the year",
+    "in the last note's theme \"Jabil's report: revenue of $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\""
+   ]
+  },
+  {
+   "t": "DFH",
+   "score": 0.4498574126739917,
+   "attention": 0.00793469577818615,
+   "reasons": [
+    "85 stocks moved closely with it over the year",
+    "in the last note's theme 'The consumer, after the test: November retail sales were flat only because gasoline sales fell 5.3%; outside cars and gasoline they rose 0.7%; the stocks that fell have not come back before the open'"
+   ]
+  },
+  {
+   "t": "HEI",
+   "score": 0.4489131472830478,
+   "attention": 0.007872503635202482,
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "10 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "KRP",
+   "score": 0.44198217606149026,
+   "attention": 0.007430684955048799,
+   "reasons": [
+    "60 stocks moved closely with it over the year",
+    "moved against its wave (-2.9 usual days against a wave of +0.5)"
+   ]
+  },
+  {
+   "t": "TRMB",
+   "score": 0.4328101658022776,
+   "attention": 0.006883894985818097,
+   "reasons": [
+    "63 stocks moved closely with it over the year",
+    "moved against its wave (+2.8 usual days against a wave of -0.5)"
+   ]
+  },
+  {
+   "t": "ACI",
+   "score": 0.42833881567785403,
+   "attention": 0.0066321124434819325,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "PNW",
+   "score": 0.4256257797592453,
+   "attention": 0.006483851750529496,
+   "reasons": [
+    "56 stocks moved closely with it over the year",
+    "moved against its wave (+2.7 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "SANM",
+   "score": 0.424164718543776,
+   "attention": 0.006405386196270568,
+   "reasons": [
+    "63 stocks moved closely with it over the year",
+    "in the last note's theme \"Jabil's report: revenue of $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\""
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.41889021982598323,
+   "attention": 0.006129940684336359,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips before the open: a reported opening for chip exports to China lifts chip makers 3% at the middle stock; Oracle and Cloudflare add to Tuesday's gains; Nvidia is still below Monday's close\""
+   ]
+  },
+  {
+   "t": "DMLP",
+   "score": 0.41819140380138914,
+   "attention": 0.006094346917985936,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "moved against its wave (-2.6 usual days against a wave of +0.4)"
+   ]
+  }
+ ]
+}
