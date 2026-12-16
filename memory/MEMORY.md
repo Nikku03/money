@@ -1656,6 +1656,46 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     tables the rule needs double with every layer. That is the depth wall of experiments 23-36 again, and it
     is believed to be unavoidable: a quick calculator for every algorithm would make quantum computers
     unnecessary. Never say the Reader runs any algorithm, or that it was judged at 100 units.
+- Experiment 39, the network as the machine's memory at 100 units (2026-12-16; `research/quantum/mem_lib.py`,
+  `mem_run.py`, `out/mem_run.out`; readings M1-M6 committed in c45b389 before the run, written AFTER a
+  practice pass with the other seed's Reader (`out/mem_practice.out`), so that all six hold is no surprise;
+  one minute, after 27 minutes of training). The person: "imagine our quantum computer given a problem, so it
+  arranges its qubit links ... we tell or link neural network like the one we tested. So it can see how each
+  qubit is linked and what output they have. So they can virtually se all the combinations without storing
+  all the numbers, and then run the algorithm so we get an answer." That is experiment 38's Reader put to
+  work, with the two steps not taken there: 100 units, and an answer.
+  - The Reader is the tested one (seed 38, trained again the same way so its weights could be kept; its
+    8-unit shares came out the same to four digits; weights outside git). Told an algorithm on a ring of 100
+    units it writes two 8 x 8 tables a unit: 12,800 numbers are the machine's whole memory (plus the Reader's
+    own 168,833, the same for any ring); the list would be 1.27e30. A combination is 'seen' only when asked
+    for (its tables multiplied round the ring); answers are drawn as a measurement gives them, unit by unit.
+    Judged exactly with no list: for a short algorithm the known rule writes exact tables (size 2^layers)
+    and the share of one table-state in another is a product of small matrices (checked against full lists
+    at 8 and 12 units to 1e-6 or better: M1 holds).
+  - M2 holds: unseen random algorithms at 100 units: 0.9994 of the true state at 1 layer, 0.9772 at 2 (worst
+    of 20: 0.9991 and 0.9713).
+  - M3 holds, small errors multiply: 3 layers 0.9519, 0.9043, 0.7132, 0.5273 at 8, 16, 50, 100 units (worst
+    at 100: 0.34). The share at 100 is what the loss a unit at 16 units gives when it simply repeats (0.9994,
+    0.9810, 0.5335 against the measured 0.9994, 0.9772, 0.5273).
+  - M4 holds: each unit's chance of reading 1 against the exact chance, at 100 units: off by 0.0009 as a rule
+    (0.0073 at most) at 1 layer; 0.0063 (0.058 at most) at 2; at 3 layers 0.033 (0.33 at most).
+  - M5 holds, an answer: an algorithm with a sure answer (turns and links, the same links again, the turns
+    undone plus half a turn on the units of a secret word; unlike the Reader's training). At 100 units one
+    run reads the whole 100-letter word 0.71 of the time (0.98, 0.96, 0.87 at 8, 16, 50), gets 99.5% of the
+    letters right, and the letter-by-letter majority of 100 runs found the word for 10 words of 10.
+  - M6 holds, the wall is where it was: 4 layers at 100 units 0.0000.
+  - Limits: for these short algorithms the known rule writes exact tables with no network at all (it is the
+    judge here), so the network adds no power, only a learned copy that is slightly wrong; the memory saved
+    is the tables' doing, as in experiments 23-35; one kind of algorithm (turns about one axis, links on a
+    ring), one Reader; the majority vote only means something when the answer is one sure word; readings
+    fixed after practice. Nothing new to science (matrix product states and their sampling), nothing ran on a
+    quantum computer.
+  - How to say it: yes, it works as pictured, for SHORT algorithms: the machine held 100 qubits in 12,800
+    numbers, looked up any combination on demand, was run, and gave the right answer (a hidden 100-letter
+    word, found every time by majority; 1 and 2 layers 99.9% and 98% right). And the two limits stand: it
+    'sees' a combination when asked, never all at once; and more layers break it (half right at 3 layers,
+    nothing at 4), because each layer doubles the tables. Never say it removes the memory problem in general,
+    that a 100-qubit quantum computer was simulated, or that the network beats the exact tables.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

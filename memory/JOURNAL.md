@@ -840,3 +840,21 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   algorithms of 1, 2, 3 layers at 0.9999, 0.9985, 0.9505 and 4 layers at 0.04; unchanged on rings of 12 and
   16 units 0.9999/0.9972/0.94 and 0.9999/0.9966/0.89; an ordinary network 0.24 at one layer.
 - Memory notes: "Experiment 38" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-16 the network as the machine's memory at 100 units (quantum machine, experiment 39)
+
+- The person: "imagine our quantum computer given a problem ... we tell or link neural network like the one
+  we tested ... so they can virtually se all the combinations without storing all the numbers, and then run
+  the algorithm so we get an answer."
+- `research/quantum/mem_lib.py`: everything worked out from the Reader's tables with no list (any
+  arrangement's number, each unit's chance, answers drawn as a measurement gives them, the exact share of
+  the true state), the exact tables of a short algorithm by the known rule as the judge, and an algorithm
+  with a sure answer (a secret word). Experiment 38's Reader was trained again for both seeds (the same
+  shares to four digits) so its weights could be kept, outside git.
+- A first check of the sampler asked for 10 GB and was killed for lack of memory; the sampler now works a
+  few answers at a time.
+- Practice with the other seed's Reader, then readings M1-M6 committed (c45b389), then run once: all hold.
+  At 100 units, from 12,800 numbers: 0.9994 and 0.9772 of the true state at 1 and 2 layers, 0.53 at 3, 0 at
+  4; the secret 100-letter word read whole in 0.71 of runs, 99.5% of letters right, found by majority for 10
+  of 10.
+- Memory notes: "Experiment 39" under the quantum machine. No Drive upload, as before.

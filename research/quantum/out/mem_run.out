@@ -1,0 +1,37 @@
+THE NETWORK AS THE MACHINE'S MEMORY, AT 100 UNITS (experiment 39)
+
+M1  the tools, where the full list can still be stored
+    the exact tables against the full list, 8 and 12 units, 1 to 4 layers: numbers within 2.2e-16, each unit's chance of reading 1 within 1.2e-15
+    the Reader trained again is the one tested: experiment 38's unseen 8-unit algorithms, by layers: 0.9999 0.9985 0.9505 0.0422  (there: 0.9999 0.9985 0.9505 0.0422)   the same
+    share worked out from tables against share worked out from lists, those 400 algorithms: within 6.6e-07
+    20,000 answers drawn from the Reader's tables (8 units): 0.0235 from its own list's chances (20,000 draws from that list itself: 0.0267)
+    M1 holds
+
+The machine's memory for a ring of 100 units: the Reader's 168,833 numbers (the same for any ring and any algorithm) and the tables it writes,
+100 x 2 x 8 x 8 = 12,800 numbers. The list would be 2^100 = 1.27e+30 numbers.
+
+M2, M3, M6  unseen random algorithms: the share of the true state the machine's memory holds (mean of 20; 1 = exact)
+    layers |    8 units   16 units   50 units  100 units | worst at 100 |  if the loss a unit at 16 simply repeats, at 100
+         1 |     0.9999     0.9999     0.9997     0.9994 |       0.9991 |                                           0.9994
+         2 |     0.9980     0.9969     0.9895     0.9772 |       0.9713 |                                           0.9810
+         3 |     0.9519     0.9043     0.7132     0.5273 |       0.3410 |                                           0.5335
+         4 |     0.0768     0.0084     0.0000     0.0000 |       0.0000 |                                           0.0000
+    M2 holds   M3 holds   M6 holds
+
+M4  what the machine would show: each unit's chance of reading 1, against the exact chance (100 units; 20 algorithms x 100 units a row)
+    layers | usual miss  largest miss
+         1 |     0.0009        0.0073
+         2 |     0.0063        0.0582
+         3 |     0.0329        0.3340
+         4 |     0.1976        0.9045
+    M4 holds
+
+M5  an algorithm with a sure answer: a secret word of one letter a unit (10 words a size, 100 runs a word)
+     units | chance one run reads the whole word |  letters right in a run |   words found by the letter-by-letter majority of 100 runs
+         8 |                              0.9769 |                   99.6% |                                                   10 of 10
+        16 |                              0.9587 |                   99.7% |                                                   10 of 10
+        50 |                              0.8674 |                   99.6% |                                                   10 of 10
+       100 |                              0.7116 |                   99.5% |                                                   10 of 10
+    M5 holds
+
+Reading: M1 holds, M2 holds, M3 holds, M4 holds, M5 holds, M6 holds.   [58 s]
