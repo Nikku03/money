@@ -663,3 +663,30 @@ calls).
   moved on Dec 15 when a newspaper named two customers. Check the filing before calling a report new.
 - Explorer Version 57 (213 strings scrubbed; no dollar sign left).
 
+## 2026-12-15 the after-close check of Tuesday (fired 03:23Z Dec 16)
+
+- The scan read Monday's close and wrote nothing: at 03:57Z Yahoo's daily chart held Tuesday's bar for the
+  index but an empty close for every stock and fund (the engine rightly drops such a bar). Still empty at
+  04:45Z. On 2026-11-19 the same thing lasted until about 06:30Z. So the order was changed: the watch (04:28Z),
+  the case file, attention and the desk note were made against the Dec 14 scan
+  (`research/desk/2026-12-14/2026-12-16T0428Z.json`: four themes, ten singles, ten unexplained, no calls), and
+  the Dec 15 scan waits for the bars (a background poll, `pollbars2.py` in the scratchpad, and a scheduled
+  wake-up). When they are posted: clear the cached daily charts fetched tonight, `scan run --refresh --record`,
+  `scan score`, `ripple record`, `expect radar` for Dec 16 and 17, judge S1 calls, explorer, `memory save`.
+- Tuesday's closing moves were read from the chart's regular-market price against Monday's close
+  (`closemoves.py` in the scratchpad: close and latest trade, percents only), since the daily bars were empty.
+- Three detective cases: 7c43ea2d (Oracle's 10-Q: $13.3bn of prepayments to be refunded under U.S. rules of
+  November 2026; a $15.7bn supplier loan at 5.50%, undrawn; the supplier's name is press only, second-hand),
+  60812a95 (Allstate: AI-driven cyberattacks from Nov 18, its own belief, regulators asking) and dbce890d
+  (Principal's blackout Dec 3 to Dec 15). MetLife and Allstate give the same day, Nov 18: a lead to check, not
+  a finding.
+- A results release and the quarterly report can differ in what they show: Oracle's release (Dec 14) said
+  "fully funded" and counted customers' prepayments; the refund of $13.3bn of them was in the 10-Q a day
+  later, after the stock had risen 9.9%. Read the 10-Q when it comes, not only the release.
+- Not recorded, on purpose: personal matters about an executive carried by two press pages; a person's
+  private finances in the pages on Icahn Enterprises (only the company's facts and the public-role
+  resignation are kept, with no name); details of an internal Allstate meeting relayed by a press page.
+- Desk score unchanged: 7 calls, 5 judged, 5 right; under 30 it says nothing. FDA calendar re-read (113 dated
+  events of 73 companies; Corcept's Dec 17 line is still the stale date). Bank check: 0 errors, 29 warnings.
+- Explorer Version 58 (213 strings scrubbed; five dollar signs left, all headlines or a filing's own figure).
+

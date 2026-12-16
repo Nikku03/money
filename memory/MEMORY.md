@@ -604,8 +604,42 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-15T1734Z.json`, Tuesday midday)
+## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T0428Z.json`, after Tuesday's close)
 
+- Tue 2026-12-15, after the close (watch read 04:28Z Dec 16 **against the Dec 14 scan**: Yahoo had not posted
+  Tuesday's closing bars for stocks, each close empty, so the Dec 15 scan was not made at the usual hour; see
+  the journal). Reported: S&P 500 -1.3% to 6,893, Dow -1.6%, Nasdaq Composite -0.9%; the Dow and the Nasdaq
+  Composite are now down for the year. At the watch SPY -1.4%, QQQ -1.0%, IWM -1.8%, VIX +3.2%; builders,
+  car dealers, car parts, restaurants and staffing each -3% to -4% at the middle stock; 8 outside 9-in-10
+  (ABSI -33.3%, ANNX -35.1%, IEP -21.8%, KMTS -12.9%, ACI -11.0%, CAPR -20.5%, VIRT -11.3%, RLAY +17.0%),
+  94 outside 2-in-3. Treasury curve: 10-year 4.84% (5.01% on Dec 8, before the Fed's rise), 2-year 4.67%
+  (4.83%): stocks and yields fell together, a growth-and-credit worry, not inflation (my inference). Four
+  themes, no calls. (1) **AI money (verified)**: at the close ORCL +9.9%, NET +10.3%, the builders' middle
+  rise +2.6% (midday's confirm fired), NVDA -3.6% at its low for the year. Case 7c43ea2d (4 of 5 first-hand),
+  Oracle's 10-Q filed 21:10Z: $11.9bn of net customer prepayments in the half; **$13.3bn of prepayments
+  ($6.5bn current, $6.8bn non-current) "will be refunded" because of "U.S. regulatory requirements published
+  in November 2026"** (rule and customers not named); a supplier committed up to $15.7bn of equipment loans at
+  5.50%, undrawn (press, second-hand: the supplier is Nvidia); cash from operations $29.5bn against capital
+  spending $59.3bn in the half; RPO $638bn (press: down on the quarter). Whether the $40bn of prepayments in
+  Monday's funding statement counts the refunds, neither document says. (2) **The consumer and its lenders
+  (inferred)**: LAD -5.9%, AZO -5.7%, DFH -8.6%, BLMN -9.3%, CBRL -6.6%, MAN -4.4%, AXP -3.5%, SYF -3.6%, V
+  -2.7%. Capital One's November figures (first-hand, 23:59Z): card charge-offs 4.64% against 4.02% in
+  October, which its footnote puts down to the Discover platform conversion ("in-line with seasonal
+  expectations" without it); late card payments 3.94% against 3.87%; car loans 1.69% and 4.88% against 1.84%
+  and 4.68%. The stocks have moved more than the data; retail sales on Wed Dec 16 are the test. (3) **Drug
+  data (verified)**: Annexon -35% after hours (its Phase 3 "did not reach the Month 15 threshold", continues
+  to Month 24, data in Q3 2027; it had fallen 31.1% on Dec 8 with no news found); Absci held -33.3% while a
+  fund bought about 7.3m shares (reported). (4) **Security (verified)**: Allstate's 8-K (case 60812a95,
+  first-hand): from Nov 18 it identified activity it "now believes were artificial intelligence-driven
+  cyberattacks", took applications offline, not material, regulators asking; **the same Nov 18 date as
+  MetLife, both filed Dec 15** (a lead, not a finding: no filing ties them). Principal's blackout ran Dec 3
+  to Dec 15 (case dbce890d). ALL about -1% on its filing; security sellers +1.9% to +5.2%. Singles: IEP
+  (after the close: the manager of its funds' portfolios resigned and takes a co-investment out; CVR Energy
+  closed a $4,844m refinery purchase on new debt; a downgrade, headline only), KMTS, ACI (a downgrade on a
+  company that had withdrawn its outlook), CAPR, RICK, ESOA, WOR +9.7% after hours (results), IRDM (FCC
+  approval; the deal is expected to close Dec 17), PFE, ARCC (dividend). After hours: Heico about -3.5% on
+  record results, Nordson about +1.4%. Unexplained: VIRT (two days), TOP, SGP, BKD, DHX, BSY, PSMT, MCS, ADC,
+  IMMR.
 - Tue 2026-12-15, midday (watch read 17:34Z against the Dec 14 scan): the bounce is gone outside technology.
   SPY -0.5%, QQQ +0.2%, IWM -0.9% at the watch; ten minutes later -0.7%, 0.0%, -1.0% and the Dow fund -1.3%;
   no market-wide move or rising fear flagged; 10-year yield 0.02 pt lower, oil -2.2%, bitcoin -2.0%.
