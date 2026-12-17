@@ -1,0 +1,40 @@
+THE BRANCHES HELD IN OUR TABLES, AND MEETING IN THE MIDDLE (experiment 44)   [practice]
+
+TOOLS  nothing dropped, every unit's chance against the full list: the question's tables (10 units, 6 steps) 2.4e-15; meeting in the middle (12 units, 8 steps, three splits) 6.4e-12   B1 holds
+
+MACHINE  100 units in a line, wild turns, run forward 20 steps in its own tables: exact up to a side of 512 (the truth; it had cut 7e-09 by step 20) and light (1e-8 dropped at a cut; for meeting)   [149 s for both]
+    steps forward            8         10         12         14         16         20
+    exact: side             74        132        267        349        512        512
+    exact: numbers     445,268  1,248,172  3,254,872  7,398,410 14,247,320 34,622,830
+    light: side             46         67        120        160        222        402
+    light: numbers     139,336    336,976    732,372  1,415,324  2,380,586  6,814,368
+
+GROW  the side the question's tables need for 12 digits (unit 50), by steps walked back, beside the machine's largest side after as many steps forward
+    steps          1     2     3     4     5     6     7     8     9    10    11    12    13
+    question       1     2     4     8    16    32    64   116   199   342   426   631   689
+    machine        2     4     8    16    32    51    58    74   100   132   194   267   279
+    B2 (the question tangles faster than the machine: its side doubles at each of the first 7 steps and is larger at 8 and 12) holds
+
+SAME MEMORY  the question walked back all the way, its branches held as a list of strings or as a row of tables; error of the chance against the machine's tables, 5 questions
+    steps | blind guess | list 10,000 | list 100,000   numbers time each | tables, side 64   numbers time each | tables, side 128   numbers thrown away time each
+       12 |      0.0321 |     0.00221 |      0.00029   300,000     2.1 s |         0.00246   145,096     0.4 s |          0.00015   428,376       0.000     1.0 s
+       16 |      0.0339 |     0.00714 |      0.00137   300,000     3.7 s |         0.00169   237,544     0.9 s |          0.00023   785,000       0.004     3.1 s
+       20 |      0.0278 |     0.00573 |      0.00087   300,000     5.4 s |         0.00311   281,584     1.5 s |          0.00077   990,464       0.013     5.7 s
+    B3 (at the same memory the tables do about as well as the list) FAILS   B4 (more memory helps the tables: a side of 128 is under 0.0015 at 20 steps) holds
+
+MEET  the machine forward through the first steps in its tables (light), the question backward through the rest in its tables (side up to 128), joined in the middle
+    16 steps as 8 + 8: off the machine's tables by 0.000004 (blind guess 0.0339); machine's half 139,336 numbers, question's side 94; 0.1 s a question
+    20 steps as 10 + 10: off the machine's tables by 0.000009 (blind guess 0.0278); machine's half 336,976 numbers, question's side 128; 0.4 s a question
+    the 41 units around unit 50, run alone: 0.44498306; inside the 100 units: 0.44498306
+    B5 (close to exact where the truth is known) holds   B6 (under a tenth of the error of either walk alone at 20 steps: the list 0.00087, the tables 0.00077) holds   B7 (size is free) holds
+
+BEYOND  past the 20 steps where the truth is known: the same number worked out by two different splits (a gauge, not a truth)
+    24 steps as 12 + 12: 0.55789 0.49691 0.51719 0.49297 0.48138  (1.2 s a question)
+    24 steps as 14 + 10: 0.55789 0.49681 0.51719 0.49295 0.48134  (0.8 s a question)   largest difference 0.00009
+    32 steps as 16 + 16: 0.52086 0.50131 0.50207 0.49600 0.49751  (4.5 s a question)
+    32 steps as 20 + 12: 0.52095 0.50130 0.50179 0.49576 0.49716  (5.7 s a question)   largest difference 0.00036
+    40 steps as 20 + 20: 0.48672 0.50183 0.50535 0.49804 0.49858  (13.7 s a question; nothing to check it against)
+    B8 (two splits agree within 0.0005 at 24 and at 32 steps) holds
+    for scale: the machine's own tables had a largest side of 512 at 16 steps; by experiment 42's growth (about 1.25 a step) 32 steps would ask for a side of about 18,190 and 40 steps 108,420
+
+Reading: B1 holds, B2 holds, B3 FAILS, B4 holds, B5 holds, B6 holds, B7 holds, B8 holds.   [416 s]
