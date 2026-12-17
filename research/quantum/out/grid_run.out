@@ -1,0 +1,73 @@
+MEETING IN THE MIDDLE ON A GRID (experiment 45)
+
+TOOLS  a 2 x 6 grid (5 steps) and a 3 x 4 grid (4 steps), every unit's chance against the full list, nothing dropped: the machine's column tables 2.0e-10; the question's column tables 1.6e-15; their meeting at every split 2.0e-10; the walk with a free first step 2.2e-16   G1 holds
+
+2 WIDE  a 2 x 50 grid, 100 units, wild turns; questions about units 38, 47, 53, 60
+      steps forward                 1           2           3           4           5           6           7           8
+      exact: side                   4          16          62         162         415         800           -           -
+      exact: numbers            3,104      44,876     371,704   1,900,620   8,563,028  33,778,720           -           -
+      exact: seconds              0.0         0.0         0.1         0.9         4.3        27.1           -           -
+      light: side                   4          16          47          95         226         389         591         861      (* the cap bit)
+      light: seconds              0.0         0.0         0.0         0.3         1.1         4.5        18.6        69.5
+      the question's side by layers walked back (the four questions; cap 600): 1: 1; 2: 2; 3: 8; 4: 32; 5: 128   [0.2 s a question]
+    5 steps as 3 + 2 against the full list of the 22 units that matter: largest difference 9.2e-10
+    10 steps as 5 + 5: 0.472887 0.518184 0.468717 0.493467   (2.0 s a question; the question's side 128; nothing cut)
+    10 steps as 6 + 4: 0.472887 0.518184 0.468717 0.493467   (3.3 s a question; the question's side 32; nothing cut)   largest difference 6.0e-09
+    11 steps as 6 + 5: 0.511368 0.482878 0.530170 0.493515   (10.4 s a question; the question's side 128; nothing cut)
+    12 steps as 7 + 5: 0.488275 0.521972 0.510829 0.507754   (5.0 s a question; the question's side 128; nothing cut)
+    12 steps as 6 + 6: 0.488275 0.521972 0.510828 0.507750   (6.7 s a question; the question's side 256)   largest difference 4.6e-06
+    13 steps as 8 + 5: 0.511234 0.521246 0.515211 0.502118   (14.7 s a question; the question's side 128; nothing cut)
+    13 steps as 7 + 6: 0.511234 0.521246 0.515202 0.502116   (18.1 s a question; the question's side 256)   largest difference 8.8e-06
+    the walk (a list of 100,000 strings) at 10 steps, against the meeting: plain off by 0.00158 (3.0 s a question), with a free first step 0.00076 (2.6 s); a blind guess of a half is off by 0.0228
+    at 13 steps the four chances are within 0.0212 of a half
+    G5 (12 and 13 steps: two splits agree within 0.0001, under 60 s a question) holds   G8 (the walk with 100,000 strings is off the meeting by more than 0.0003 at 10 steps) holds
+
+3 WIDE  a 3 x 33 grid, 99 units, wild turns; questions about units 30, 44, 52, 63
+      steps forward                 1           2           3           4
+      exact: side                   8          64         319           -
+      exact: numbers           16,000     775,216  12,982,064           -
+      exact: seconds              0.0         0.2         5.7           -
+      light: side                   8          63         179         500      (* the cap bit)
+      light: seconds              0.0         0.1         1.9        20.6
+      the question's side by layers walked back (the four questions; cap 600): 1: 1; 2: 2; 3: 8 to 16; 4: 56 to 111   [0.1 s a question]
+    3 steps as 2 + 1 against the full list of the 21 units that matter: largest difference 1.3e-12
+     7 steps as 3 + 4: 0.543396 0.364155 0.330018 0.475167   (1.5 s a question; the question's side 128; nothing cut)
+     7 steps as 4 + 3: 0.543396 0.364154 0.330018 0.475167   (1.1 s a question; the question's side 16; nothing cut)   largest difference 6.8e-07
+     8 steps as 4 + 4: 0.495977 0.389216 0.660778 0.523056   (3.7 s a question; the question's side 128; nothing cut)   (one split only: nothing to check it against)
+    G6 (7 steps as 3 + 4, nothing cut, and as 4 + 3 agree within 0.0001) holds
+
+4 WIDE  a 4 x 25 grid, 100 units, wild turns; questions about units 24, 43, 54, 68
+      steps forward                 1           2
+      exact: side                  16         256
+      exact: numbers           94,720  13,683,776
+      exact: seconds              0.0         3.8
+      the question's side by layers walked back (the four questions; cap 600): 1: 1; 2: 2; 3: 8 to 16; 4: 56 to 224   [2.0 s a question]
+    2 steps as 1 + 1 against the full list of the 20 units that matter: largest difference 3.3e-15
+     5 steps as 2 + 3: 0.591946 0.389907 0.537920 0.709051   (0.6 s a question; the question's side 16; nothing cut)
+     5 steps as 1 + 4: 0.591946 0.389907 0.537920 0.709051   (2.4 s a question; the question's side 224; nothing cut)   largest difference 1.9e-09
+     5 steps by the walk with a free first step, 1,000,000 strings: 0.591946 0.389907 0.537920 0.709051   (1.0 s a question; something thrown away)   largest difference from the meeting 2.0e-08
+     6 steps as 2 + 4: 0.553822 0.570127 0.531773 0.737357   (6.3 s a question; the question's side 224; nothing cut)
+     6 steps by the walk, against the meeting: 1,000,000 strings with a free first step, largest difference 1.0e-04 (8.6 s a question; it kept 0.9971 of the question); 100,000 strings: plain off by 1.1e-03, with a free first step 3.5e-04 (root mean square)
+    G7 (5 steps two ways within 1e-6, nothing cut; 6 steps as 2 + 4 with nothing cut; the walk within 0.002 of the meeting at 5 and 6) holds   G10 (at 6 steps the free first step lowers the walk's error) holds
+
+10 x 10  100 units, wild turns; questions about units 44, 45, 55. One column has 1,024 states and after one step its table a side of up to 1,024: the machine's half is the one free step, and the question is a list of strings (experiment 43's walk)
+    steps |    plain walk, 100,000 strings      kept       rows   time | free first step, 100,000 strings         kept       rows   time
+        3 |     0.391322 0.285995 0.355816  1.000000      9,860  0.0 s |       0.391322 0.285995 0.355816  1.000000000         34  0.0 s
+        4 |     0.696457 0.420739 0.556835  0.997385    564,083  0.5 s |       0.696358 0.420716 0.556831  1.000000000      9,860  0.0 s
+        5 |     0.459361 0.444728 0.443823  0.816520    577,761  1.1 s |       0.459897 0.444013 0.443853  0.996089888    557,183  0.6 s
+        6 |     0.475955 0.440071 0.456192  0.382682    648,264  3.4 s |       0.476919 0.439319 0.456344  0.861287693    638,887  2.2 s
+        5 | with a free first step and 3,000,000 strings: 0.459798 0.444071 0.443851   kept 0.999990813   15.6 s a question; largest difference from 100,000 strings 9.9e-05
+    G9 (with a free first step the walk is exact at 4 steps where the plain walk is not; at 5 steps its two budgets agree within 0.0003) holds
+
+    G2 (right against the full list on the grids of 100: 9e-10, 1e-12, 3e-15; 10 steps on the 2-wide grid two ways, nothing cut: 6e-09) holds
+    G3 (the width is paid by the machine's tables: an exact side of 200 or more after 5, 3 and 2 steps) holds   G4 (the question's tables hardly notice it: 4 layers back need a side of 32, 111, 224, under 600) holds
+
+HOW FAR  about 100 units, wild turns, one unit's chance
+        grid |                      the machine carries |     the question carries | exact (nothing cut) |                    deepest checked | slowest question
+     1 x 100 | experiment 44, a line: the machine's tables exact to 20 steps, 20 steps as 10 + 10 within 0.000008 of them, 32 steps with two splits agreeing to 0.0004
+      2 x 50 |      6 steps exactly (side 800), 8 light |   5 layers, 6 with a cut |            11 steps |      13: two splits agree to 9e-06 |             18 s
+      3 x 33 |      3 steps exactly (side 319), 4 light |                 4 layers |             7 steps |       7: two splits agree to 7e-07 |              4 s
+      4 x 25 |               2 steps exactly (side 256) |                 4 layers |             6 steps |           6: the walk within 1e-04 |              6 s
+     10 x 10 |                            1 step (free) |      3 layers, as a list |             4 steps |      5: two budgets agree to 1e-04 |             16 s
+
+Reading: G1 holds, G2 holds, G3 holds, G4 holds, G5 holds, G6 holds, G7 holds, G8 holds, G9 holds, G10 holds.   [625 s]

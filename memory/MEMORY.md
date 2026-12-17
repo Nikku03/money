@@ -1877,6 +1877,53 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     about doubles: 20 steps to five digits in half a second, 32 steps with two splits agreeing to 0.0004,
     for one qubit's chance on a line. Say B2 plainly: I said the question's tables double for seven steps
     and they doubled for six.
+- Experiment 45, meeting in the middle on a grid (2026-12-17; `research/quantum/grid_run.py`,
+  `out/grid_run.out`; readings G1-G10 committed in 5a9743f before the run, after practice on another seed
+  (`out/grid_practice.out` is the first pass as it ran: three first-guess marks failed there and were changed
+  before declaring, named in the docstring); 625 seconds). The person, after experiment 44: "now make it work
+  on a grid". All ten readings hold. Wild turns, about 100 units, one unit's chance.
+  - COLUMNS (known: how lines of tables are used on strips; the cost is known to grow exponentially with the
+    width): the grid is folded into a line of columns, each column of r units one big unit (2^r states for the
+    machine, 4^r strings of letters for the question), and experiment 44's meeting runs as on the line. Right
+    against the full list on small grids (2e-10; G1) and on the grids of 100 where the list of the units that
+    matter fits (9e-10 at 5 steps 2 wide, 1e-12 at 3 steps 3 wide, 3e-15 at 2 steps 4 wide; G2).
+  - 2 x 50: the machine's exact side 4, 16, 62, 162, 415, 800 after 1 to 6 steps (27 seconds for the sixth),
+    light 591 at 7 and 861 at 8 (70 seconds); the question's side 1, 2, 8, 32, 128 after 1 to 5 layers. 10 steps
+    as 5 + 5 and as 6 + 4 with nothing cut: 6e-9 apart, 2 to 3 seconds a question. 11 steps as 6 + 5: nothing
+    cut. 12 steps as 7 + 5 and 6 + 6: 0.000005 apart; 13 steps as 8 + 5 and 7 + 6: 0.000009 apart, 15 to 18
+    seconds a question (G5). At 10 steps the walk with 100,000 strings was off the meeting by 0.0016 (plain)
+    and 0.0008 (free first step); a blind guess of a half by 0.023 (G8).
+  - 3 x 33: the machine's exact side 8, 64, 319 (3 steps), light 500 at 4; the question's side 56 to 111 at 4
+    layers. 7 steps as 3 + 4 (nothing cut) and 4 + 3: 7e-7 apart, 1.5 seconds a question (G6). 8 steps as
+    4 + 4: one split only, nothing to check it against.
+  - 4 x 25: the machine's exact side 16, 256 (2 steps); the question's side 56 to 224 at 4 layers. 5 steps as
+    2 + 3 and 1 + 4: 2e-9 apart; 6 steps as 2 + 4: nothing cut, 6 seconds a question; the walk with a free
+    first step and 1,000,000 strings was within 0.0001 of it (G7).
+  - The price of width (G3, G4): the machine's exact side is 200 or more after 5 steps (2 wide), 3 (3 wide),
+    2 (4 wide); on the line it was 192 after 13. The question's side at 4 layers stayed under 600 at every
+    width (32, 111, 224): what it touches is a small diamond, whatever the width.
+  - FREE, for the 10 x 10 (a column has 1,024 states; the machine's tables carry one step at most): after one
+    step every string of the question can be read off the machine directly, so the walk skips its last
+    splitting. Exact at 4 steps with 9,860 rows (the plain walk with 100,000 strings threw something away
+    there; it was exact to 3 in experiment 43). At 5 steps 100,000 and 3,000,000 strings agree to 0.0001 (G9).
+    Practice: 16,000,000 strings at 5 steps were still not exact (94 million rows, 9 GB, 100 seconds a
+    question). On the 4-wide grid at 6 steps the free first step took the walk's error from 0.0011 to 0.00035
+    (G10; in practice the help was sometimes small, and on the 2-wide grid at 9 steps it was not there).
+  - How far, exactly then checked: line (experiment 44) 20 and 32; 2 wide 11 and 13; 3 wide 7 (8 by one
+    split); 4 wide 6; 10 x 10 4 exactly and 5 to four digits.
+  - Limits: one unit's chance, never a whole outcome; wild turns only; 'nothing cut' is no cap biting (1e-12,
+    or 1e-8 for a light half, is still dropped at a cut); past the exact the check is two splits agreeing, the
+    method against itself; the column way was not tried past 4 wide (a column of 5 has 1,024 strings of
+    letters, of 10 over a million); at 13 steps on the 2-wide grid the chances were within 0.02 of a half; one
+    draw; a sheet of tables for wide grids is not built; nothing ran on a quantum computer; nothing new to
+    science. Checked after the run: the 3-wide light half's largest side was exactly its cap of 500; with a
+    cap of 4,000 the sides were the same, so the cap did not bite.
+  - How to say it: yes, it runs on a grid, and the grid's width is the price. On a line a cut of the tables
+    crosses one link; on a grid it crosses one link for every row, and every crossed link multiplies the
+    machine's tables at every step. So 100 qubits in a line went 20 steps exactly (32 checked), 2 wide 11
+    (13), 3 wide 7, 4 wide 6, and the full 10 x 10 4 (5 to four digits). The question's half barely notices
+    the width; the machine's half is what breaks. Do not say the grid is solved: a wide grid with many steps
+    is exactly where an ordinary computer runs out, which is why the real chips are grids.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

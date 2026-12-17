@@ -937,3 +937,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   middle gave 20 steps to 0.000008 in 0.4 seconds a question, and 32 steps with two splits agreeing to
   0.0004. B2 FAILS: I declared the question's tables double their side for 7 steps; they doubled for 6.
 - Memory notes: "Experiment 44" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-17 meeting in the middle on a grid (quantum machine, experiment 45)
+
+- The person: "now make it work on a grid".
+- `research/quantum/grid_run.py`: the grid folded into a line of columns (each column one big unit), the
+  machine forward and the question backward in column tables, joined as in experiment 44; grids 2 x 50, 3 x 33
+  and 4 x 25. For the 10 x 10 grid, where a column is too big, the walk of experiment 43 with its first step
+  free. The join first ran out of memory (13 GB) and was made all-real and done in pieces.
+- Practice pass on seed 900 kept as it ran: three first-guess marks failed there (a side of exactly 250 against
+  'over 250'; the walk used as an exact check on the 4-wide grid; 'the free first step halves the walk's
+  error') and were changed before the readings were committed (5a9743f).
+- Run once: all ten hold. Exact reach: 11 steps 2 wide, 7 steps 3 wide, 6 steps 4 wide, 4 steps on the 10 x 10
+  (5 to four digits); 13 steps 2 wide with two splits agreeing to 0.000009. The line had 20 and 32.
+- Memory notes: "Experiment 45" under the quantum machine. No Drive upload, as before.
