@@ -1,0 +1,832 @@
+{
+ "check": "2026-12-17T1332Z",
+ "asof": "2026-12-16",
+ "built_at": "2026-12-17T13:36:43Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 119,
+ "focus": [
+  {
+   "t": "LEN",
+   "company": "LENNAR CORP /NEW/",
+   "move": -0.0747819247819248,
+   "z": -3.3966028076972656,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.571712569393782,
+   "parts": {
+    "surprise": 0.087,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "113 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ],
+   "attention": 0.11049915055604977,
+   "bars": 27,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T21:34:25Z",
+     "title": "Investor Relations",
+     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+     "key": [
+      "Fourth quarter net earnings attributable to Lennar in 2026 were $14 million, or $0.06 per diluted share, compared to $490 million, or $1.93 per diluted share in the fourth quarter of 2025.",
+      "Excluding mark-to-market losses on technology investments of $66 million and inventory impairments of $163 million, fourth quarter net earnings attributable to Lennar in 2026 were $186 million, or $0.79 per diluted share.",
+      "Excluding mark-to-market gains on technology investments of $123 million and a one-time loss of $156 million on the Millrose Properties, Inc. (\"Millrose\") exchange offer, fourth quarter net earnings attributable to Lennar in 2025 were $514 million, or $2.03 per diluted share.",
+      "Net earnings attributable to Lennar for the year ended November 30, 2026 were $832 million, or $3.44 per diluted share, compared to $2.1 billion, or $7.98 per diluted share, for the year ended November 30, 2025.",
+      "Excluding mark-to-market losses of $128 million on technology investments, inventory impairments of $263 million and one-time items of $39 million, net, in the Company's Financial Services segment, net earnings attributable to Lennar for the year ended November 30, 2026 were $1.1 billion, or $4.53 per diluted share.",
+      "Excluding mark-to-market gains on technology investments of $130 million and one-time loss of $156 million on the Millrose exchange offer, net earnings attributable to Lennar for the year ended November 30, 2025 were $2.1 billion, or $8.06 per diluted share."
+     ],
+     "text": "EX-99.1 2 ex991-20261130x8kq4.htm EX-99.1 Exhibit 99.1 Contact: Jorge Almeida Investor Relations Lennar Corporation (305) 485-4129 FOR IMMEDIATE RELEASE Lennar Reports Fourth Quarter and Fiscal 2026 Results 2026 Fourth Quarter Highlights \u2022Net earnings per diluted share of $0.06 ($0.79 excluding mark-to-market losses on technology investments and inventory impairments) \u2022Net earnings of $14 million \u2022New orders decreased 20% year over year to 15,954 homes \u2022Backlog of 13,363 homes with a dollar value of $4.7 billion \u2022Deliveries decreased 16% year over year to 19,448 homes \u2022Total revenues of $7.6 billion \u2022Homebuilding operating earnings of $177 million \u25e6Gross margin on home sales of 12.2% (14.4% excluding inventory impairments) \u25e6S,G&A expenses as a % of revenues from home sales of 10.1% \u2022Financial Services operating earnings of $65 million \u2022Multifamily operating loss of $6 million \u2022Lennar Other operating loss of $85 million \u2022Homebuilding cash and cash equivalents of $1.3 billion \u2022No outstanding borrowings under the Company's $3.795 billion revolving credit facility \u2022Issued $300 million of 5.700% senior notes due 2029 and $300 million of 5.950% senior notes due 2032 \u2022Homebuilding debt to total capital of 16.6% 2026 Fiscal Year Highlights \u2022Net earnings per diluted share of $3.44 ($4.53 excluding mark-to-market losses on technology investments, inventory impairments and one-time items in the Company's Financial Services segment) \u2022Net earnings of $832 million \u2022New orders decreased 8% year over year to 77,097 homes \u2022Deliveries decreased 6% year over year to 77,670 homes \u2022Total revenues of $30.3 billion \u2022Homebuilding operating earnings of $1.5 billion \u25e6Gross margin on home sales of 14.7% (15.6% excluding inventory impairments) \u25e6S,G&A expenses as a % of revenues from home sales of 9.6% \u2022Redeemed $400 million of 5.25% senior notes due June 2026 \u2022Repurchased 10 million shares of Lennar common stock for $940 million (more) 2-2-2 Miami, December 16, 2026 -- Lennar Corporation (NYSE: LEN and LEN.B), one of the nation\u2019s largest homebuilders, today reported results for its fourth quarter and fiscal year ended November 30, 2026. Fourth quarter net earnings attributable to Lennar in 2026 were $14 million, or $0.06 per diluted share, compared to $490 million, or $1.93 per diluted share in the fourth quarter of 2025. Excluding mark-to-market losses on technology investments of $66 million and inventory impairments of $163 million, fourth quarter net earnings attributable to Lennar in 2026 were $186 million, or $0.79 per diluted share. Excluding mark-to-market gains on technology investments of $123 million and a one-time loss of $156 million on the Millrose Properties, Inc. (\"Millrose\") exchange offer, fourth quarter net earnings attributable to Lennar in 2025 were $514 million, or $2.03 per diluted share. Net earnings attributable to Lennar for the year ended November 30, 2026 were $832 million, or $3.44 per diluted share, compared to $2.1 billion, or $7.98 per diluted share, for the year ended November 30, 2025. Excluding mark-to-market losses of $128 million on technology investments, inventory impairments of $263 million and one-time items of $39 million, net, in the Company's Financial Services segment, net earnings attributable to Lennar for the year ended November 30, 2026 were $1.1 billion, or $4.53 per diluted share. Excluding mark-to-market gains on technology investments of $130 million and one-time loss of $156 million on the Millrose exchange offer, net earnings attributable to Lennar for the year ended November 30, 2025 were $2.1 billion, or $8.06 per diluted share. Stuart Miller, Executive Chairman, Chief Executive Officer, and President of Lennar, stated, \"In a housing market that weakened throughout the year, Lennar stayed true to its operating strategy in fiscal 2026. We delivered 77,670 homes, generated $28.9 billion of home sales revenues and earned $832 million, or $3.44 per share, and excluding one-time items, $4.53 per share. By maintaining volume, we lowered our construction cost per square foot by approximately 6% for the year, shortened our cycle time to 120 days from 130 days, but held our incentives below last year's level at 12.9% of revenues. We also returned $1.4 billion to shareholders through $940 million of share repurchases and $484 million of dividends.\u201d \u201cOur fourth quarter results reflect a market that continued to materially deteriorate. Average mortgage rates rose meaningfully through the quarter, while homebuyer confidence eroded, driven by interest rates, inflation, and a combative mid-term election. Both our primary retail buyers as well as commercial \u2018single-family for rent\u2019 and \u2018build-to-rent\u2019 purchasers slowed purchase decisions.\u201d \u201cAgainst that backdrop, we delivered 19,448 homes at an average sales price of $378,000 and generated 15,954 new orders. Gross margin was 12.2%, or 14.4% before $163 million of community impairments, and earnings were $0.06 per share, or $0.79 per share excluding one-time items. As volume has been held back by market conditions, homesites are being held materially longer under our various option agreements, which has increased our land costs, lowered our margins and contributed to impairments. Additionally, we saw a small uptick in cycle time and building costs in the quarter as immigration enforcement became more prevalent.\u201d \u201cOur balance sheet remains a source of stability. We ended the year with $1.3 billion of cash, no borrowings on our revolver and homebuilding debt to total capital of 16.6%. Additionally, we control 97% of our 488,000 homesites through option agreements and pending purchase contracts rather than owning them. With a continued 3-3-3 focus on building volume with the highest quality, at a cost that enables us to meet demand at affordability, we are well positioned to manage through this difficult market, and to benefit as conditions stabilize.\u201d \u201cAs we look ahead to 2027, we will give very limited guidance as the market c"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/42043/lennar-shares-fall-nearly-8-as-fourth-quarter-earnings-and-revenue-miss-estimates?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:15:00Z",
+     "key": [
+      "Quarterly revenue declined 14% year-on-year to $7.65 billion from $8.9 billion, falling below the consensus forecast of $8.73 billion.",
+      "Home Deliveries and New Orders Decline Lennar delivered 19,448 homes during the fourth quarter, representing a 16% decline from the corresponding period last year.",
+      "Gross margin on home sales stood at 12.2%, or 14.4% excluding $163 million in inventory impairments, compared with 17.0% a year earlier.",
+      "Average mortgage rates rose meaningfully through the quarter, while homebuyer confidence eroded, driven by interest rates, inflation, and a combative mid-term election.\u201d Lennar Forecasts First-Quarter Gross Margin of Approximately 11% For the first quarter of fiscal 2027, Lennar expects to deliver approximately 15,500 homes at an average sales price of around $350,000.",
+      "Full-Year Revenue Reaches $30.3 Billion For fiscal 2026, Lennar reported adjusted earnings per share of $4.53, excluding mark-to-market losses, inventory impairments and one-time items.",
+      "Lennar ended the year with $1.3 billion in homebuilding cash and no outstanding borrowings under its $3.795 billion revolving credit facility."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 6,974.08 0.00% US Tech 100 26,028.00 2.99% Dow Jones 47,916.42 0.00% Brent Oil 87.09 2.69% Bitcoin 45,479.10 3.40% Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started Lennar Shares Fall Nearly 8% as Fourth-Quarter Earnings and Revenue Miss Estimates Fiona Craig NYSE:LEN Latest News December 17 2026 6:15AM Add as preferred source \u00a9 Adobe Stock Images Lennar Corporation Class A (NYSE:LEN) reported fourth-quarter fiscal 2026 earnings and revenue below analyst expectations, alongside year-on-year declines in home deliveries, new orders and gross margins. Shares of the US homebuilder fell nearly 8% in premarket trading on Thursday following the announcement. Adjusted earnings per share came in at $0.79, compared with the analyst consensus estimate of $1.43. Quarterly revenue declined 14% year-on-year to $7.65 billion from $8.9 billion, falling below the consensus forecast of $8.73 billion. Home Deliveries and New Orders Decline Lennar delivered 19,448 homes during the fourth quarter, representing a 16% decline from the corresponding period last year. New orders decreased 20% year-on-year to 15,954 homes. The average sales price of homes delivered fell to $378,000 from $386,000 in the prior-year quarter. Gross margin on home sales stood at 12.2%, or 14.4% excluding $163 million in inventory impairments, compared with 17.0% a year earlier. Stuart Miller, Executive Chairman, CEO and President, said, \u201cOur fourth quarter results reflect a market that continued to materially deteriorate. Average mortgage rates rose meaningfully through the quarter, while homebuyer confidence eroded, driven by interest rates, inflation, and a combative mid-term election.\u201d Lennar Forecasts First-Quarter Gross Margin of Approximately 11% For the first quarter of fiscal 2027, Lennar expects to deliver approximately 15,500 homes at an average sales price of around $350,000. The company anticipates a gross margin of approximately 11%, with selling, general and administrative expenses also expected to represent approximately 11% of home sales. Operating earnings from its Financial Services division are forecast to reach approximately $70 million. Raymond James analysts indicated that pressure on Lennar\u2019s shares \u201ccould be sustained until LEN can provide more clarity on the projected 1Q margin erosion and further implications for its land banking take-down schedules.\u201d For the full fiscal year 2027, Lennar is planning for approximately 70,000 home deliveries. Full-Year Revenue Reaches $30.3 Billion For fiscal 2026, Lennar reported adjusted earnings per share of $4.53, excluding mark-to-market losses, inventory impairments and one-time items. Total annual revenue reached $30.3 billion, while home deliveries declined 6% year-on-year to 77,670. During the financial year, the company repurchased 10 million shares for $940 million and distributed $484 million in dividends. Lennar ended the year with $1.3 billion in homebuilding cash and no outstanding borrowings under its $3.795 billion revolving credit facility. Lennar stock price Join the discussion: Connect with other investors on your favorite stocks or explore the top-talked-about stocks on our Breakout Boards. This article was written by the editorial team at InvestorsH"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/17/the-housing-market-just-flashed-a-warning-not-seen-since-2011-is-lennar-stock-a-buy-at-its-lowest-price-since-2022/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T10:48:50Z",
+     "key": [
+      "Builder confidence fell to a 15-year low the same day Lennar reported a 17% drop in home sales.",
+      "By Jonathan Ponciano \u2013 Dec 17, 2026 at 5:48AM EST Key Points Lennar's home sales revenue fell 17% last quarter, and the builder plans to deliver about 10% fewer homes in 2027.",
+      "The stock trades below the value of its assets, but a recovery likely depends on mortgage rates coming down. 10 stocks we like better than Lennar \u203a Shares of Lennar (LEN -2.14%), one of the country's largest homebuilders, closed Wednesday at $69.93, hitting their lowest price since 2022 and plunging another 7.5% in pre-market trading on Thursday.",
+      "A Weak Quarter, and a Weaker Outlook Lennar's revenue from home sales fell 17% to $7.3 billion in the quarter that ended Nov. 30, as it delivered 16% fewer homes.",
+      "It expects its gross margin on home sales to slip to about 11% this quarter and the average price of a delivered home to fall to about $350,000.",
+      "About 42% of them cut prices in December, and the average cut grew to 7%, the largest since December 2022."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 6,974.08 +1.2% +80.62 DJI 47,916.42 +0.4% +202.91 NASDAQ 23,448.50 +1.5% +342.07 Bitcoin $45,566.00 +4.0% +$1,731.50 ANT $131.40 +1.7% +$2.18 SPCX $147.21 -1.4% -$2.04 AAPL $326.57 -0.3% -$1.11 AMZN $250.29 -0.2% -$0.58 GOOG $261.96 +1.2% +$3.04 META $677.91 +3.1% +$20.19 MSFT $422.29 +0.0% +$0.01 NVDA $123.28 +3.4% +$4.06 TSLA $363.56 -0.7% -$2.62 Free ArticleExplore Premium Services The Housing Market Just Flashed a Warning Not Seen Since 2011. Is Lennar Stock a Buy at Its Lowest Price Since 2022? Builder confidence fell to a 15-year low the same day Lennar reported a 17% drop in home sales. Here's what it means for the housing market in 2027 and for investors. By Jonathan Ponciano \u2013 Dec 17, 2026 at 5:48AM EST Key Points Lennar's home sales revenue fell 17% last quarter, and the builder plans to deliver about 10% fewer homes in 2027. A closely watched gauge of homebuilder confidence just fell to its lowest level since December 2011. The stock trades below the value of its assets, but a recovery likely depends on mortgage rates coming down. 10 stocks we like better than Lennar \u203a Shares of Lennar (LEN -2.14%), one of the country's largest homebuilders, closed Wednesday at $69.93, hitting their lowest price since 2022 and plunging another 7.5% in pre-market trading on Thursday. The stock is down about 38% this year. The latest drop came after Lennar said in its fourth-quarter earnings release that the housing market \"continued to materially deteriorate.\" Earlier that day, a survey of builders had shown the industry's mood at its worst level in 15 years. Image source: Getty Images. A Weak Quarter, and a Weaker Outlook Lennar's revenue from home sales fell 17% to $7.3 billion in the quarter that ended Nov. 30, as it delivered 16% fewer homes. Profit nearly disappeared, falling to $0.06 per share, or $0.79 excluding write-downs and investment losses. CEO Stuart Miller pointed to rising mortgage rates and to buyer confidence weighed down by \"interest rates, inflation, and a combative mid-term election.\" Both families buying homes to live in and investors buying them to rent out \"slowed purchase decisions,\" he said. Slower sales are also raising costs. Lennar is holding land under option contracts longer than planned, which pushes up what it pays for lots, and Miller said tougher immigration enforcement nudged up construction costs and build times in the quarter. The company offered \"very limited guidance\" for 2027. It expects its gross margin on home sales to slip to about 11% this quarter and the average price of a delivered home to fall to about $350,000. For the full year, it plans to deliver about 70,000 homes, roughly 10% fewer than in 2026. What the Housing Market Is Signaling for 2027 Lennar isn't alone. The National Association of Home Builders' confidence index fell to 24 in December. Any reading below 50 means more builders see conditions as poor than good, and the index hasn't been this low since December 2011, when the market was still climbing out of the housing crash. Builders are also discounting harder. About 42% of them cut prices in December, and the average cut grew to 7%, the largest since December 2022. Nearly two-thirds offered sales incentives. Borrowing costs explain much of it. The average 30-year mortgage rate stood at 7.23% in Freddie Mac's latest weekly survey, up a full percentage point from a year earlier. Redfin forecasts a 7.1% average next year, along with flat prices and only a small increase in sales. Put together, the picture for 2027 is a slow market rather than a crash. Prices for existing homes may hold steady, but builders are likely to keep cutting prices and offering deals on new homes to keep sales moving. That's good news for buyers and bad news for builder profits until rates fall. Is Lennar Stock a Buy? On paper,"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- **`research/attention/2026-12-16/2026-12-17T0426Z.json`** (top six: LEN 16%, MLKN 15%, TE, DHI, TOL, PHM), **`research/earn_calls.jsonl`** (cards for ACN, LEN [already out], FDS, GIS for the session of Dec 17), **`research/ripple_calls.jsonl`** (\"recorded 2026-12-16: 30 stocks moved against their waves (1 with company news), 2..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "..., verified) \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\" \u2014 members LEN, DHI, PHM, TOL, KBH, MTH, GRBK, NVR, CCS, MHO, DFH, BLDR, UWMC, MRP, LPX, TREX; read-through (untested) DHI, MRP, BLDR, INVH. Facts (first-hand, case b8bd3607): orders -20% to 15,954; deliveries -16%; gross margin 12.2% (14.4% before $163M impairments) vs ..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...urprise Reason Xenon ... Catapulted 27%\"; \"Axsome Sinks 10% as Chief Commercial Officer Resigns\" (a public-role fact only); \"$500,000 Home, $325 More A Month: Will Builders Pay?\" (LEN feed). No new headlines for LAD; few for AXP/COF/HD/IEP/ALL/MET. None of these pages has been read yet. 6. All user messages:..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.3966028076972656,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DHI",
+      0.88,
+      -0.02132
+     ],
+     [
+      "PHM",
+      0.86,
+      -0.02354
+     ],
+     [
+      "KBH",
+      0.82,
+      -0.02421
+     ],
+     [
+      "MTH",
+      0.81,
+      -0.01772
+     ],
+     [
+      "TOL",
+      0.8,
+      -0.02236
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MLKN",
+   "company": "MILLERKNOLL, INC.",
+   "move": -0.1679757805423433,
+   "z": -6.339289892888525,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5548203653812813,
+   "parts": {
+    "surprise": 0.419,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "91 stocks moved closely with it over the year"
+   ],
+   "attention": 0.09598956300713479,
+   "bars": 30,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T21:06:41Z",
+     "title": "MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
+     "key": [
+      "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc.",
+      "Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026.",
+      "Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg.",
+      "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+      "Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook.",
+      "We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer."
+     ],
+     "text": "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg. November 28, 2026 November 29, 2025 % Chg. (13 weeks) (13 weeks) (26 weeks) (26 weeks) Net sales $ 940.1 $ 955.2 (1.6) % $ 1,863.5 $ 1,910.9 (2.5) % Gross margin % 38.1 % 39.0 % 39.9 % 38.7 % Adjusted gross margin %* 38.2 % 39.0 % 40.0 % 38.7 % Operating expenses $ 312.6 $ 323.7 (3.4) % $ 646.1 $ 638.3 1.2 % Adjusted operating expenses* $ 301.0 $ 316.3 (4.8) % $ 621.1 $ 624.3 (0.5) % Operating earnings % 4.9 % 5.1 % 5.2 % 5.3 % Adjusted operating earnings %* 6.2 % 5.9 % 6.6 % 6.1 % Earnings per share - diluted $ 0.30 $ 0.35 (14.3) % $ 0.68 $ 0.64 6.3 % Adjusted earnings per share - diluted* $ 0.43 $ 0.43 \u2014 % $ 0.96 $ 0.88 9.1 % *Items indicated represent Non-GAAP measurements; see the reconciliations of Non-GAAP financial measures and related explanations below. \"Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets. Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management. Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook. Complementing this work on cost transformation, we are prioritizing a set of growth initiatives that leverage our leading brands, products, and channels to market. We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer. Second Quarter Fiscal 2027 \u2022Net sales of $940.1 million, down 1.6% as reported and down 1.2% organically*, year-over-year \u2022Orders of $976.5 million, up 0.4% as reported and up 0.9% organically*, year-over-year \u2022Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization \u2022Operating expenses decreased to $312.6 million, and adjusted operating expenses* decreased to $301.0 million, driven primarily by lower incentive compensation, lower selling expense from the lower sales volume, and improved cost management, partially offset by higher new store expense and higher compensation expense \u2022Operating expense special charges of $11.6 million: \u25e6$5.9 million of restructuring charges related to targeted workforce reductions and facility consolidations \u25e6$5.7 million of purchase accounting amortization \u2022Operating margin of 4.9%, compared to 5.1% in the prior year, and adjusted operating margin* of 6.2%, compared to 5.9% in the prior year \u2022Diluted earnings per share of $0.30, compared to $0.35 in the prior year, and adjusted diluted earnings per share* of $0.43, flat with the prior year 1 Second Quarter Fiscal 2027 Cash Flow, Debt, and Liquidity \u2022Liquidity, as of November 28, 2026, of $549.7 million reflected cash on hand and revolving credit facility availability \u2022Cash flow from operations of $59.8 million, compared to $64.6 million in the prior year \u2022Net debt-to-adjusted EBITDA ratio, as defined by our credit facility, of 2.84x \u2022Near-term scheduled debt maturities: \u25e6$14.0 million in fiscal 2027 \u25e6$25.8 million in fiscal 2028 \u25e6$69.6 million in fiscal 2029 Dividend \u2022On October 13, 2026, MillerKnoll's Board of Directors declared a quarterly cash dividend of $0.1875 per share. The dividend is payable on January 15, 2027, to shareholders of record on November 28, 2026 Second Quarter Fiscal 2027 Results by Segment North America Contract \u2022Net sales of $502.2 million, down 1.2%, year-over-year \u2022Orders of $511.4 million, up 0.9%, year-over-year \u2022Operating margin of 9.2% compared to 8.7% in the prior year \u2022Adjusted operating margin* of 10.5%, up 80 basis points compared to prior year, primarily from pricing realization, lower incentive compensation expense, and lower variable selling expense, partially offset by deleverage on lower sales and inflationary cost pressure International Contract \u2022Net sales of $163.0 million, down 4.6% as reported and down 3.5% organically*, year-over-year \u2022Orders of $167.2 million, up 3.2% as reported and up 4.6% organically*, year-over-year \u2022Operating margin of 4.8% compared to 9.3% in the prior year \u2022Adjusted operating margin* of 6.4%, down 330 basis points year-over-year, primarily from deleverage on lower sales and inflationary cost pressure Global Retail \u2022Net sales of $274.9 million, down 0.3% as reported and up 0.1% organically*, year-over-year \u2022Orders of $297.9 million, down 1.9% as reported and down 1.3% organically*, year-over-year \u25e6Orders were down 1.3% in the North America region, year-over-year \u2022Operating margin of 1.9% compared to 1.5% in the prior year \u2022Adjusted operating margin* of 3.1%, up 100 basis points year-over-year, primarily from pricing realization, cost savings, and lower incentive compensation expense, partially offset by the impact from opening new stores \u2022New retail store openings in Q2: DWR store in Tigard, OR, and Herman Miller stores in Palm Desert, CA, Tigard, OR, Cleveland, OH, Jacksonville, FL, and an eighth location in Japan. 2 Third Quarter and Full Fiscal 2027 Outlook The table below presents our selected expectations for the third quarter and full fiscal year 2027 financial operating results: Q3 FY2027 Net sales $928 million to $968 million Gross margin % 37.5% to 38.5% Adjusted operating expenses* $310 million to $320 million Interest and other"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/42045/millerknoll-shares-fall-16-as-second-quarter-results-miss-estimates-and-full-year-guidance-is-reduced?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:16:02Z",
+     "key": [
+      "Quarterly revenue declined 1.6% year-on-year to $940.1 million from $955.2 million, falling short of the consensus forecast of $986.57 million.",
+      "Third-Quarter Outlook Falls Below Analyst Expectations For the third quarter of fiscal 2027, MillerKnoll expects revenue of between $928 million and $968 million.",
+      "Adjusted earnings per share are forecast to range between $0.28 and $0.34, with a midpoint of $0.31, compared with consensus expectations of $0.42.",
+      "MillerKnoll Lowers Full-Year Fiscal 2027 Guidance The company reduced its full-year revenue guidance to between $3.76 billion and $3.86 billion.",
+      "The midpoint of $3.81 billion compares with the analyst consensus forecast of $3.925 billion.",
+      "Full-year adjusted earnings per share guidance was also lowered to a range of $1.65 to $1.85."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 6,974.08 0.00% US Tech 100 26,038.00 3.03% Dow Jones 47,916.42 0.00% Brent Oil 87.51 3.19% Bitcoin 45,478.11 3.40% Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started MillerKnoll Shares Fall 16% as Second-Quarter Results Miss Estimates and Full-Year Guidance Is Reduced Fiona Craig NASDAQ:MLKN Latest News December 17 2026 6:16AM Add as preferred source \u00a9 Adobe Stock Images MillerKnoll Inc (NASDAQ:MLKN) reported second-quarter fiscal 2027 earnings and revenue below analyst expectations, while lowering its full-year financial guidance and issuing third-quarter forecasts below consensus estimates. Shares of the company fell approximately 16% in premarket trading on Thursday following the announcement. Adjusted earnings per share reached $0.43, compared with the analyst consensus estimate of $0.46. Quarterly revenue declined 1.6% year-on-year to $940.1 million from $955.2 million, falling short of the consensus forecast of $986.57 million. Third-Quarter Outlook Falls Below Analyst Expectations For the third quarter of fiscal 2027, MillerKnoll expects revenue of between $928 million and $968 million. The midpoint of $948 million is below the analyst consensus estimate of $963 million. Adjusted earnings per share are forecast to range between $0.28 and $0.34, with a midpoint of $0.31, compared with consensus expectations of $0.42. MillerKnoll Lowers Full-Year Fiscal 2027 Guidance The company reduced its full-year revenue guidance to between $3.76 billion and $3.86 billion. The midpoint of $3.81 billion compares with the analyst consensus forecast of $3.925 billion. Full-year adjusted earnings per share guidance was also lowered to a range of $1.65 to $1.85. The midpoint of $1.75 is below the consensus estimate of $2.02. Adjusted Gross Margin Narrows as Orders Increase MillerKnoll\u2019s adjusted gross margin declined by 80 basis points during the second quarter compared with the corresponding period last year. However, orders increased by 0.4% year-on-year on a reported basis and by 0.9% on an organic basis. Cash and Debt Position At the end of the second quarter, MillerKnoll reported cash of $168 million and total debt of $1.264 billion. The company\u2019s ratio of net debt to adjusted bank covenant EBITDA stood at 2.84 times. MillerKnoll stock price Join the discussion: Connect with other investors on your favorite stocks or explore the top-talked-about stocks on our Breakout Boards. This article was written by the editorial team at InvestorsHub/ADVFN and is provided for informational purposes only. In some cases, editorial staff may use artificial intelligence\u2013based tools to assist in the research, drafting, or editing of content, under human review and oversight. This article does not constitute investment advice, a recommendation, or an offer to buy or sell any securities. The views expressed are based on publicly available information believed to be reliable at the time of publication, but accuracy or completeness is not guaranteed. Readers should conduct their own independent research and consult a qualified financial professional before making any investment decisions. Categories: Latest News Top Stories More News Harena Rare Earths Ships 18-Tonne Bulk Sample as Ampasindava Development Gather"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/millerknoll-fiscal-q2-earnings-snapshot-065910197.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T06:59:10Z",
+     "key": [
+      "The results fell short of Wall Street expectations.",
+      "The furniture maker posted revenue of $940.1 million in the period, also missing Street forecasts.",
+      "Three analysts surveyed by Zacks expected $984.9 million.",
+      "The company said it expects revenue in the range of $928 million to $968 million for the fiscal third quarter.",
+      "MillerKnoll expects full-year earnings in the range of $1.65 to $1.85 per share, with revenue ranging from $3.76 billion to $3.86 billion. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research.",
+      "Access a Zacks stock report on MLKN at https://www.zacks.com/ap/MLKN Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 57m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 57m S&P Futures 7,117.00 +84.25 +1.20% Dow Futures 48,609.00 +290.00 +0.60% Nasdaq Futures 26,990.00 +469.75 +1.77% Russell 2000 Futures 2,644.20 +18.80 +0.72% 10-Yr Bond 4.8950 0.0000 0.00% VIX 21.98 -1.79 -7.53% Bitcoin USD 45,475.13 +1,733.58 +3.96% Gold 3,705.00 +66.20 +1.82% Crude Oil 80.47 +2.53 +3.25% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT MillerKnoll: Fiscal Q2 Earnings Snapshot Associated Press Wed, December 16, 2026 at 10:59 PM PST 1 min read MLKN -17.40% ZEELAND, Mich. (AP) \u2014 ZEELAND, Mich. (AP) \u2014 MillerKnoll, Inc. (MLKN) on Wednesday reported fiscal second-quarter net income of $21 million. The Zeeland, Michigan-based company said it had net income of 30 cents per share. Earnings, adjusted for one-time gains and costs, were 43 cents per share. The results fell short of Wall Street expectations. The average estimate of three analysts surveyed by Zacks Investment Research was for earnings of 45 cents per share. The furniture maker posted revenue of $940.1 million in the period, also missing Street forecasts. Three analysts surveyed by Zacks expected $984.9 million. For the current quarter ending in February, MillerKnoll expects its per-share earnings to range from 28 cents to 34 cents. The company said it expects revenue in the range of $928 million to $968 million for the fiscal third quarter. MillerKnoll expects full-year earnings in the range of $1.65 to $1.85 per share, with revenue ranging from $3.76 billion to $3.86 billion. _____ This story was generated by Automated Insights (http://automatedinsights.com/ap) using data from Zacks Investment Research. Access a Zacks stock report on MLKN at https://www.zacks.com/ap/MLKN Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- Singles: MLKN (verified, f:MLKN:1: sales $940.1M, -1.6%, 3.3% under the low end of its promise; year's sales cut $3.88\u20134.03bn \u2192 $3.76\u20133.86bn (-3.7% midpoint), adjusted EPS $1.85\u20132.15 \u2192 $1.65\u20131.85 (-12.5%); orders +0.4%; retail orders -1.9%; net debt 2.84x by lenders' m..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- **`research/attention/2026-12-16/2026-12-17T0426Z.json`** (top six: LEN 16%, MLKN 15%, TE, DHI, TOL, PHM), **`research/earn_calls.jsonl`** (cards for ACN, LEN [already out], FDS, GIS for the session of Dec 17), **`research/ripple_calls.jsonl`** (\"recorded 2026-12-16: 30 stocks moved against their waves (1 with company news), 294 matche..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.339289892888525,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HNI",
+      0.72,
+      -0.01121
+     ],
+     [
+      "MAS",
+      0.61,
+      -0.0
+     ],
+     [
+      "TILE",
+      0.59,
+      0.0
+     ],
+     [
+      "BLDR",
+      0.59,
+      -0.01194
+     ],
+     [
+      "UFPI",
+      0.57,
+      0.00169
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MRNA",
+   "company": "Moderna, Inc.",
+   "move": 0.22438073428084282,
+   "z": 1.6240650951826507,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.44173669351327605,
+   "parts": {
+    "surprise": 0.334,
+    "unexplained": 0.918,
+    "news": 0.3,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.03740766143514679,
+   "bars": 20,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-soars-encouraging-interim-124827301.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T12:48:27Z",
+     "key": [
+      "Merck shares rose more than 6%.",
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "The study pairs intismeran autogene, a personalized mRNA therapy built from each patient's own tumor, with Merck's immunotherapy Keytruda in patients treated surgically for advanced bladder cancer.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb The companies said safety profiles were consistent with previously reported studies, with no new safety signals. \"For the first time in another tumor type, we have an encouraging Phase 2 analysis supporting the potential of intismeran plus KEYTRUDA in bladder cancer,\" said Moderna Chief Executive St\u00e9phane Bancel."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 56m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 56m S&P Futures 7,117.50 +84.75 +1.21% Dow Futures 48,618.00 +299.00 +0.62% Nasdaq Futures 26,996.00 +475.75 +1.79% Russell 2000 Futures 2,644.10 +18.70 +0.71% 10-Yr Bond 4.8950 0.0000 0.00% VIX 21.98 -1.79 -7.53% Bitcoin USD 45,460.93 +1,719.38 +3.93% Gold 3,706.20 +67.40 +1.85% Crude Oil 80.53 +2.59 +3.32% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT Moderna stock soars on encouraging interim bladder cancer vaccine data with Merck Sam Boughedda Thu, December 17, 2026 at 4:48 AM PST 2 min read MRK +2.87% MRNA +22.17% Investing.com -- Moderna (NASDAQ: MRNA) shares have surged more than 31% in premarket trading Thursday after the company and Merck (NYSE: MRK) said their experimental cancer vaccine met an interim efficacy threshold in bladder cancer. Merck shares rose more than 6%. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The companies said the Phase 2 INTerpath-005 trial met the criteria for clinical program expansion and will continue to its final analysis. The study pairs intismeran autogene, a personalized mRNA therapy built from each patient's own tumor, with Merck's immunotherapy Keytruda in patients treated surgically for advanced bladder cancer. At a pre-specified interim analysis conducted without formal statistical testing, the combination is said to have met the threshold for disease-free survival, the trial's primary endpoint. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The companies said safety profiles were consistent with previously reported studies, with no new safety signals. \"For the first time in another tumor type, we have an encouraging Phase 2 analysis supporting the potential of intismeran plus KEYTRUDA in bladder cancer,\" said Moderna Chief Executive St\u00e9phane Bancel. Dean Y. Li, president of Merck Research Laboratories, said the result \"adds to the growing body of evidence supporting the potential of intismeran in some earlier-stage cancers, where the goal after surgery is to prevent disease recurrence and help more patients remain cancer-free for longer.\" In the part of the trial testing treatment after surgery, 210 patients were split evenly between intismeran plus Keytruda and placebo plus Keytruda. The wider INTerpath program spans nine Phase 2 and Phase 3 trials across melanoma, non-small cell lung cancer, bladder cancer and renal cell carcinoma. Original Article Moderna stock soars on encouraging interim bladder cancer vaccine data with Merck U.S. futures gain, bonds retreat amid revived AI optimism Premarket movers: CarMax jumps; Lennar, MillerKnoll fall Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/merck%2C-moderna-unveil-new.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-12",
+     "kind": "me",
+     "text": "Tonight's scan is recorded: Wednesday's close, 2,449 stocks covered, 88 left out. The drug and biotech clue is back too (MRNA is tagged again). Committing, then scoring and the after-hours check...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.6240650951826507,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "NVAX",
+      0.55,
+      0.05476
+     ],
+     [
+      "CRSP",
+      0.5,
+      0.03303
+     ],
+     [
+      "NTLA",
+      0.44,
+      0.04357
+     ],
+     [
+      "VIR",
+      0.4,
+      0.0361
+     ],
+     [
+      "RXRX",
+      0.39,
+      0.06691
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SSNC",
+   "company": "SS&C Technologies Holdings Inc",
+   "move": 0.077087780017562,
+   "z": 3.9502805624050854,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.44017987194650465,
+   "parts": {
+    "surprise": 0.381,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "2 stories name it",
+    "113 stocks moved closely with it over the year"
+   ],
+   "attention": 0.03692548716118586,
+   "bars": 3,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-miami-international-kbr-233846442.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T23:38:46Z",
+     "key": [
+      "SS&C climbed 5.3% after hours, while Miami International gained 5.2% and KBR added 4.1% following the release.",
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Effective prior to the opening of trading on Tuesday, December 22, SS&C Technologies will join the S&P MidCap 400, replacing KBR in the Industrials sector.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "The index provider noted that KBR has an upcoming spin-off distribution, after which its market capitalization is expected to align more closely with the small-cap segment."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 55m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 55m S&P Futures 7,116.75 +84.00 +1.19% Dow Futures 48,622.00 +303.00 +0.63% Nasdaq Futures 26,989.25 +469.00 +1.77% Russell 2000 Futures 2,643.90 +18.50 +0.70% 10-Yr Bond 4.9470 +0.0520 +1.06% VIX 22.00 -1.77 -7.45% Bitcoin USD 45,463.55 +1,722.00 +3.94% Gold 3,708.60 +69.80 +1.92% Crude Oil 80.52 +2.58 +3.31% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes Luke Juricic Wed, December 16, 2026 at 3:38 PM PST 2 min read KBR 0.00% SSNC +6.44% MIAX +8.51% ^SP400 +0.87% MKTX -0.02% Investing.com -- Shares of SS&C Technologies Holdings Inc (NASDAQ:SSNC), Miami International Holdings Inc (NYSE:MIAX), and KBR Inc (NYSE:KBR) rose in extended trading Wednesday after S&P Dow Jones Indices announced a series of upcoming constituent changes across its mid-cap and small-cap benchmarks. SS&C climbed 5.3% after hours, while Miami International gained 5.2% and KBR added 4.1% following the release. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Effective prior to the opening of trading on Tuesday, December 22, SS&C Technologies will join the S&P MidCap 400, replacing KBR in the Industrials sector. Inclusion in a major equity benchmark typically serves as a near-term catalyst for shares, as passive funds and institutional strategies tracking the index must rebalance their holdings to mirror the updated composition. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb For its part, KBR is moving to the S&P SmallCap 600, where it will take the place of MarketAxess Holdings Inc (NASDAQ:MKTX). The index provider noted that KBR has an upcoming spin-off distribution, after which its market capitalization is expected to align more closely with the small-cap segment. Meanwhile, Miami International Holdings will enter the S&P SmallCap 600 in the Financials sector, replacing Iridium Communications Inc (NASDAQ:IRDM). Both departures from the small-cap benchmark stem from pending acquisitions, with S&P 500 constituent Intercontinental Exchange Inc (NYSE:ICE) set to acquire MarketAxess and Rocket Lab Corp (NASDAQ:RKLB) finalizing its purchase of Iridium. Original Article SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes U.S. stock futures upbeat after tech rebound boosts Wall St Santos, JV partners approve ~$14 bln investment in Papua LNG project Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-technologies-holdings-set-233000092.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T23:30:00Z",
+     "key": [
+      "KBR has an upcoming spin-off distribution, after which its market capitalization is expected to be more representative of the small-cap market space.",
+      "S&P 500 constituent Intercontinental Exchange Inc. (NYSE: ICE) is acquiring MarketAxess Holdings in a deal expected to be completed soon pending final conditions.",
+      "Rocket Lab Corp. (NASD: RKLB) is acquiring Iridium Communications in a deal expected to be completed soon pending final conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 55m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 55m S&P Futures 7,116.75 +84.00 +1.19% Dow Futures 48,622.00 +303.00 +0.63% Nasdaq Futures 26,989.25 +469.00 +1.77% Russell 2000 Futures 2,643.90 +18.50 +0.70% 10-Yr Bond 4.9470 +0.0520 +1.06% VIX 22.00 -1.77 -7.45% Bitcoin USD 45,463.55 +1,722.00 +3.94% Gold 3,708.60 +69.80 +1.92% Crude Oil 80.52 +2.58 +3.31% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600 PR Newswire Wed, December 16, 2026 at 3:30 PM PST 2 min read KBR 0.00% MIAX +8.51% ^SP600 +0.97% ^SP400 +0.87% SSNC +6.44% NEW YORK, Dec. 16, 2026 /PRNewswire/ -- S&P Dow Jones Indices will make the following changes to the S&P MidCap 400 and S&P SmallCap 600 effective prior to the opening of trading on Tuesday, December 22: SS&C Technologies Holdings Inc. (NASD: SSNC) will replace KBR Inc. (NYSE: KBR) in the S&P MidCap 400, and KBR will replace MarketAxess Holdings Inc. (NASD: MKTX) in the S&P SmallCap 600. KBR has an upcoming spin-off distribution, after which its market capitalization is expected to be more representative of the small-cap market space. S&P 500 constituent Intercontinental Exchange Inc. (NYSE: ICE) is acquiring MarketAxess Holdings in a deal expected to be completed soon pending final conditions. Miami International Holdings Inc. (NYSE: MIAX) will replace Iridium Communications Inc. (NASD: IRDM) in the S&P SmallCap 600. Rocket Lab Corp. (NASD: RKLB) is acquiring Iridium Communications in a deal expected to be completed soon pending final conditions. Following is a summary of the changes that will take place prior to the open of trading on the effective date: Effective Date Index Name Action Company Name Ticker GICS Sector Dec 22, 2026 S&P MidCap 400 Addition SS&C Technologies Holdings SSNC Industrials Dec 22, 2026 S&P MidCap 400 Deletion KBR KBR Industrials Dec 22, 2026 S&P SmallCap 600 Addition KBR KBR Industrials Dec 22, 2026 S&P SmallCap 600 Deletion MarketAxess Holdings MKTX Financials Dec 22, 2026 S&P SmallCap 600 Addition Miami International Holdings MIAX Financials Dec 22, 2026 S&P SmallCap 600 Deletion Iridium Communications IRDM Communication Services ABOUT S&P DOW JONES INDICES S&P Dow Jones Indices is the largest global resource for essential index-based concepts, data and research, and home to iconic financial market indicators, such as the S&P 500\u00ae and the Dow Jones Industrial Average\u00ae. More assets are invested in products based on our indices than products based on indices from any other provider in the world. Since Charles Dow invented the first index in 1884, S&P DJI has been innovating and developing indices across the spectrum of asset classes helping to define the way investors measure and trade the markets. S&P Dow Jones Indices is a division of S&P Global (NYSE: SPGI), which provides essential intelligence for individuals, companies, and governments to make decisions with confidence. For more information, visit www.spglobal.com/spdji/en/. FOR MORE INFORMATION: S&P Dow Jones Indices index_services@spglobal.com Media Inquiries spdji.comms@spglobal.com Cision View original content:https://www.prnewswire.com/news-releases/ssc-technologies-holdings-set-to-join-sp-midcap-400-kbr-and-miami-international-holdings-to-join-sp-smallcap-600-302969959.html Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.9502805624050854,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "G",
+      0.73,
+      0.0108
+     ],
+     [
+      "EXLS",
+      0.71,
+      0.0
+     ],
+     [
+      "ADP",
+      0.71,
+      -0.0001
+     ],
+     [
+      "CTSH",
+      0.69,
+      0.03986
+     ],
+     [
+      "EFX",
+      0.67,
+      -0.00311
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TE",
+   "company": "T1 Energy Inc.",
+   "move": -0.1413888888888889,
+   "z": -2.7694249194849196,
+   "wave": -0.1775774359703064,
+   "mover": true,
+   "score": 0.39370069682560604,
+   "parts": {
+    "surprise": 0.075,
+    "unexplained": 1.0,
+    "news": 0.5,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-17T11:07Z",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.025067584623893784,
+   "bars": 21,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-17T11:07:16Z",
+     "title": "Filed Pursuant to Rule 424(b)(5)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm",
+     "key": [
+      "424B5 1 ea0315572-02.htm PRELIMINARY PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed.",
+      "A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission.",
+      "This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities, and we are not soliciting offers to buy these securities, in any jurisdiction where the offer or sale is not permitted.",
+      "The securities are expected to be issued in a single closing and the public offering price per Share or Pre-Funded Warrant (and, in each case, accompanying Common Warrant(s)) will be fixed for the duration of this offering.",
+      "Our common stock is listed on The New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cTE.\u201d On December 16, 2026, the last reported sale price of our common stock was $1.08 per share.",
+      "Per Share and accompanying Common Warrant(s) Per Pre-Funded Warrant and accompanying Common Warrant(s) Total Offering price $ $ $ Placement Agent fee(1) $ $ $ Proceeds to us, before expenses(2) $ $ $ ____________ (1) The Placement Agent fee represents a fee of 7.0% of the aggregate gross proceeds being raised in this offering."
+     ],
+     "text": "424B5 1 ea0315572-02.htm PRELIMINARY PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities, and we are not soliciting offers to buy these securities, in any jurisdiction where the offer or sale is not permitted. SUBJECT TO COMPLETION, DATED DECEMBER 16, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (To Prospectus dated January 21, 2026) T1 Energy Inc. Shares of Common Stock Pre-Funded Warrants to Purchase Up to Shares of Common Stock Warrants to Purchase up to Shares of Common Stock We are offering (i) shares (the \u201cShares\u201d) of our common stock, par value $0.01 per share (\u201ccommon stock\u201d), and (ii) warrants (the \u201cCommon Warrants\u201d) to purchase up to shares of common stock. Each Share is being sold together with a Common Warrant to purchase Warrant Share(s) (as defined herein). The combined public offering price for each Share and accompanying Common Warrant(s) to purchase Warrant Share(s) is $ . The Common Warrants will be immediately exercisable at an exercise price of $ per Warrant Share and will expire on the anniversary of the original issuance date. For a more detailed description of the Common Warrants, see the section entitled \u201cDescription of Securities We are Offering \u2014 Common Warrants\u201d We are also offering to those purchasers, if any, whose purchase of Shares in this offering would otherwise result in the purchaser, together with its affiliates and certain related parties, beneficially owning more than 4.99% (or, at the election of the purchaser, 9.99%) of shares of our outstanding common stock immediately following the consummation of this offering, pre-funded warrants (the \u201cPre-Funded Warrants\u201d and, together with the Common Warrants, the \u201cWarrants\u201d) in lieu of shares of common stock that would otherwise result in such purchaser\u2019s beneficial ownership exceeding 4.99% (or, at the election of the purchaser, 9.99%) of our outstanding shares. Each Pre-Funded Warrant is being sold together with a Common Warrant to purchase Warrant Share(s). The combined public offering price for each Pre-Funded Warrant and accompanying Common Warrant(s) to purchase Warrant Share(s) is $ (equal to the combined price per Share (and accompanying Common Warrant(s)) being sold in this offering, minus $0.01), and the exercise price of each Pre-Funded Warrant is $0.01 per share. The Pre-Funded Warrants will be immediately exercisable and may be exercised at any time until the Pre-Funded Warrants are exercised in full. For a more detailed description of the Pre-Funded Warrants, see the section entitled \u201cDescription of Securities We are Offering \u2014 Pre-Funded Warrants.\u201d This prospectus supplement also relates to the offering of the shares of common stock issuable upon exercise of the Warrants (the \u201cWarrant Shares\u201d and, collectively with the Shares and Warrants, the \u201csecurities\u201d). The securities are expected to be issued in a single closing and the public offering price per Share or Pre-Funded Warrant (and, in each case, accompanying Common Warrant(s)) will be fixed for the duration of this offering. Our common stock is listed on The New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cTE.\u201d On December 16, 2026, the last reported sale price of our common stock was $1.08 per share. There is no established trading market for the Common Warrants or the Pre-Funded Warrants, and we do not intend to apply for listing of the Common Warrants or Pre-Funded Warrants on any national securities exchange or other nationally recognized trading system. Table of Contents We have engaged D. Boral Capital LLC (the \u201cPlacement Agent\u201d) as our exclusive placement agent with respect to this offering. The Placement Agent has agreed to use its reasonable best efforts to arrange for the sale of the securities in this offering. The Placement Agent is not purchasing or selling any securities in this offering. We have agreed to pay the Placement Agent the placement agent fee set forth in the table below. See \u201cPlan of Distribution\u201d in this prospectus supplement for more information regarding these arrangements. Per Share and accompanying Common Warrant(s) Per Pre-Funded Warrant and accompanying Common Warrant(s) Total Offering price $ $ $ Placement Agent fee(1) $ $ $ Proceeds to us, before expenses(2) $ $ $ ____________ (1) The Placement Agent fee represents a fee of 7.0% of the aggregate gross proceeds being raised in this offering. We have also agreed to reimburse the Placement Agent up to $150,000 for fees and expenses of its legal counsel and other out-of-pocket expenses. See \u201cPlan of Distribution.\u201d (2) The amount of the offering proceeds to us presented in this table does not give effect to the exercise, if any, of the Warrants being issued in connection with this offering. Investing in our securities involves a high degree of risk. You should carefully consider the risks and uncertainties described under the heading \u201cRisk Factors\u201d on page S-5 of this prospectus supplement and page 2 of the accompanying prospectus, as well as those contained in the other documents that are incorporated by reference into this prospectus supplement and any related free writing prospectus. You should carefully read this entire prospectus supplement and the accompanying prospectus, including any information incorporated by reference herein and therein, before deciding whether to purchase our securities. Neither the Securities and Exchange Commission (the \u201cSEC\u201d) nor any other regulatory body has approved or disapproved of these securities or passed upon the adequacy or accuracy of this prospectus supplement or the accompanying prospectus. Any representation to the contrary"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:59:00Z",
+     "key": [
+      "T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering T1 Energy Inc.",
+      "Thu, December 17, 2026 at 3:59 AM PST 6 min read TE -14.02% T1 Energy Inc.",
+      "Each common warrant is immediately exercisable for one share of common stock at an exercise price of $1.08 per share and expires seven years from the date of issuance.",
+      "The gross proceeds from the Offering, before deducting the placement agent's fees and other offering expenses, are expected to be approximately $80.25 million.",
+      "The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production equipment relating to Phase 1 of G2_Austin, the Company's 2.1GW solar cell fab development.",
+      "The Offering is expected to close on or about December 18, 2026, subject to the satisfaction of customary closing conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,116.75 +84.00 +1.19% Dow Futures 48,625.00 +306.00 +0.63% Nasdaq Futures 26,988.50 +468.25 +1.77% Russell 2000 Futures 2,644.20 +18.80 +0.72% 10-Yr Bond 4.9450 +0.0500 +1.02% VIX 22.00 -1.77 -7.45% Bitcoin USD 45,458.08 +1,716.53 +3.92% Gold 3,709.60 +70.80 +1.95% Crude Oil 80.51 +2.57 +3.30% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering T1 Energy Inc. Thu, December 17, 2026 at 3:59 AM PST 6 min read TE -14.02% T1 Energy Inc. AUSTIN, Texas and NEW YORK, Dec. 17, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\"T1,\" \"T1 Energy,\" or the \"Company\") today announced the pricing of its public offering (the \"Offering\") of an aggregate of 52,568,538 shares of its common stock at a purchase price of $1.08 per share and 21,737,037 pre-funded warrants to purchase shares of its common stock at a purchase price of $1.07 per pre-funded warrant, which equals the per share purchase price less the $0.01 per share exercise price of each pre-funded warrant. Each share and pre-funded warrant is accompanied by two common warrants. Each common warrant is immediately exercisable for one share of common stock at an exercise price of $1.08 per share and expires seven years from the date of issuance. The gross proceeds from the Offering, before deducting the placement agent's fees and other offering expenses, are expected to be approximately $80.25 million. The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production equipment relating to Phase 1 of G2_Austin, the Company's 2.1GW solar cell fab development. D. Boral Capital LLC is acting as exclusive placement agent for the Offering. The Offering is expected to close on or about December 18, 2026, subject to the satisfaction of customary closing conditions. The securities described above, including the shares of common stock underlying the pre-funded warrants and the common warrants, are being offered pursuant to a shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026. The Offering is being made only by means of a prospectus supplement and accompanying prospectus that form a part of the effective registration statement. A preliminary prospectus supplement and accompanying prospectus relating to the Offering have been filed with the SEC. A final prospectus supplement and accompanying prospectus relating to the Offering will be filed with the SEC and, when available, may be obtained from D. Boral Capital LLC, Attention: Capital Markets, 590 Madison Avenue, 39th Floor, New York, NY 10022, by telephone at (212) 404-7002, or by email at dbccapitalmarkets@dboralcapital.com. Electronic copies of the preliminary prospectus supplement and accompanying prospectus will also be available on the website of the SEC at http://www.sec.gov. This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. Disclosures This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any stat"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-launch-proposed-004100616.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T00:41:00Z",
+     "key": [
+      "T1 Energy Announces Launch of Proposed Public Offering T1 Energy Inc.",
+      "Wed, December 16, 2026 at 4:41 PM PST 7 min read TE -13.44% T1 Energy Inc.",
+      "The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering.",
+      "The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2_Austin.",
+      "The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026.",
+      "The Offering is being made only by means of a prospectus which is a part of the effective registration statement."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,116.75 +84.00 +1.19% Dow Futures 48,625.00 +306.00 +0.63% Nasdaq Futures 26,988.50 +468.25 +1.77% Russell 2000 Futures 2,644.20 +18.80 +0.72% 10-Yr Bond 4.9450 +0.0500 +1.02% VIX 22.00 -1.77 -7.45% Bitcoin USD 45,458.08 +1,716.53 +3.92% Gold 3,709.60 +70.80 +1.95% Crude Oil 80.51 +2.57 +3.30% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. T1 Energy Announces Launch of Proposed Public Offering T1 Energy Inc. Wed, December 16, 2026 at 4:41 PM PST 7 min read TE -13.44% T1 Energy Inc. AUSTIN, Texas and NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\"T1,\" \"T1 Energy,\" or the \"Company\") today announced that it has commenced a public offering (the \"Offering\"), subject to market and other conditions, to offer and sell shares of its common stock (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase shares of its common stock. All of the shares of common stock (or pre-funded warrants in lieu thereof) and accompanying common warrants are being offered by the Company. The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering. D. Boral Capital LLC is acting as exclusive placement agent for the Offering on a reasonable best-efforts basis. The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2_Austin. The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026. The Offering is being made only by means of a prospectus which is a part of the effective registration statement. A preliminary prospectus supplement related to the Offering will be filed with the SEC on December 16, 2026. Copies of the preliminary prospectus supplement and accompanying prospectus, when available, will be filed with the SEC and may be obtained from D. Boral Capital LLC, Attention: Capital Markets, 590 Madison Avenue, 39th Floor, New York, NY 10022, by telephone at (212) 404-7002, or by email at dbccapitalmarkets@dboralcapital.com. Electronic copies of the preliminary prospectus supplement and accompanying prospectus will also be available on the website of the SEC at http://www.sec.gov. Disclosures This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. About T1 Energy T1 Energy Inc. (NYSE: TE) is an energy solutions provider building an integrated U.S. supply chain for solar. In December 2024, T1 completed a transformative transaction, positioning the Company as one of the leading solar manufacturing companies in the U.S., with a complementary solar and storage strategy. Based in the U.S. with plans to expand its operations in America, the Company is also exploring value optimization opportunities across its portfolio of assets in Europe. To learn more about T1, plea"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": -0.1775774359703064,
+    "own": -2.7694249194849196,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "SPXC",
+      -0.1
+     ],
+     [
+      "SSNC",
+      -0.07
+     ],
+     [
+      "TRUP",
+      -0.06
+     ],
+     [
+      "OSK",
+      0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "IREN",
+      0.42,
+      0.07282
+     ],
+     [
+      "RDW",
+      0.42,
+      0.04462
+     ],
+     [
+      "USAR",
+      0.4,
+      0.0517
+     ],
+     [
+      "ASTS",
+      0.4,
+      0.053
+     ],
+     [
+      "EOSE",
+      0.39,
+      0.0475
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TOL",
+   "company": "Toll Brothers, Inc.",
+   "move": -0.02236,
+   "z": -1.6875550030280753,
+   "wave": -0.6771711111068726,
+   "mover": false,
+   "score": 0.34062958358567297,
+   "parts": {
+    "surprise": 0.563,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "135 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ],
+   "attention": 0.01610800390236605,
+   "bars": 9,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "...barely moved\"). Themes: (1) \"AI hardware: the day closed where midday left it\" (reported); (2) \"Housing: Toll Brothers says buyers pulled back as mortgage rates rose\" (verified, f:TOL:1; members TOL, KBH, DHI, PHM, LEN); (3) \"Security software: the fall held to the close\" (inferred). Singles: COGT (reported; company release on Yahoo s2, no 8-K yet), USNA (verified, case 371a85da), AGCO (verified, case 7e4521f5). Unexplained: GBDC, AVPT ..."
+    },
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "- Rates and big purchases (continuing, verified on f:THO:1): THO \u221210.6%, FOXF \u22126.3% (c2, p:FOXF~THO), WGO \u22124.7%, PHM \u22124.0%, TOL \u22125.2%, DHI \u22123.0%, LEN \u22123.6%, LTH \u22124.0%; Reuters (wifc URL, read; quotes \"The PHLX Housing Index was at two-week lows, down 1.9%\", \"industrials and materials lost nearly\"; Toll \u22124.7%, D.R. Horton \u22122.5%, Lennar \u22123.4%). The 10-year yield is slightly lower tod..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...using: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\" \u2014 members LEN, DHI, PHM, TOL, KBH, MTH, GRBK, NVR, CCS, MHO, DFH, BLDR, UWMC, MRP, LPX, TREX; read-through (untested) DHI, MRP, BLDR, INVH. Facts (first-hand, case b8bd3607): orders -20% to 15,954; deliveries -16%; gross margin 12.2% (14.4% before $163M impairments) vs 17.0%; SG&A 10...."
+    }
+   ],
+   "pond": {
+    "wave": -0.6771711111068726,
+    "own": -1.6875550030280753,
+    "how": "with the water",
+    "from": [
+     [
+      "LEN",
+      -0.38
+     ],
+     [
+      "MLKN",
+      -0.11
+     ],
+     [
+      "OSK",
+      -0.07
+     ],
+     [
+      "MCHB",
+      -0.06
+     ]
+    ],
+    "reaches": [
+     [
+      "PHM",
+      0.9,
+      -0.02354
+     ],
+     [
+      "DHI",
+      0.87,
+      -0.02132
+     ],
+     [
+      "MTH",
+      0.85,
+      -0.01772
+     ],
+     [
+      "KBH",
+      0.83,
+      -0.02421
+     ],
+     [
+      "GRBK",
+      0.8,
+      -0.00921
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "PHM",
+   "score": 0.3248059519490905,
+   "attention": 0.01411802977922739,
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "NHI",
+   "score": 0.3204400421063816,
+   "attention": 0.013613611070347137,
+   "reasons": [
+    "31 stocks moved closely with it over the year",
+    "moved against its wave (+1.9 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "SPXC",
+   "score": 0.319031757379131,
+   "attention": 0.013454779555333434,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "50 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "APLE",
+   "score": 0.31785574581329146,
+   "attention": 0.013323565424625865,
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "moved against its wave (+1.1 usual days against a wave of -0.5)",
+    "in the last note's theme 'Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong'"
+   ]
+  },
+  {
+   "t": "KBH",
+   "score": 0.31035436378259496,
+   "attention": 0.0125161872543552,
+   "reasons": [
+    "121 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.3083574603505221,
+   "attention": 0.012309630517971418,
+   "reasons": [
+    "135 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.2989743986389342,
+   "attention": 0.01138378237690034,
+   "reasons": [
+    "91 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the gain was kept at the close and widened. Jabil ended +21%; memory, optical and power-equipment makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions'"
+   ]
+  },
+  {
+   "t": "NVR",
+   "score": 0.298620593339126,
+   "attention": 0.011350268119712554,
+   "reasons": [
+    "130 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "KMX",
+   "score": 0.2970644709631626,
+   "attention": 0.01120403162519825,
+   "reasons": [
+    "moved against its wave (+2.3 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "MTH",
+   "score": 0.29488663079460303,
+   "attention": 0.011002527421452236,
+   "reasons": [
+    "152 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "MRK",
+   "score": 0.2847446743651577,
+   "attention": 0.010110845993503682,
+   "reasons": [
+    "moved against its wave (+1.8 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "BLDR",
+   "score": 0.27983545539178056,
+   "attention": 0.009705556439332172,
+   "reasons": [
+    "129 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "TREX",
+   "score": 0.2793257718311609,
+   "attention": 0.009664420838722152,
+   "reasons": [
+    "93 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "GRBK",
+   "score": 0.27615199901950965,
+   "attention": 0.009412165743660583,
+   "reasons": [
+    "164 stocks moved closely with it over the year",
+    "in the last note's theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\""
+   ]
+  },
+  {
+   "t": "XHR",
+   "score": 0.2758025603106613,
+   "attention": 0.00938479748566207,
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong'"
+   ]
+  },
+  {
+   "t": "TKO",
+   "score": 0.2694163380664315,
+   "attention": 0.008898409675197812,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "POWL",
+   "score": 0.269329327384608,
+   "attention": 0.008891959874711941,
+   "reasons": [
+    "109 stocks moved closely with it over the year",
+    "in the last note's theme 'AI hardware: the gain was kept at the close and widened. Jabil ended +21%; memory, optical and power-equipment makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions'"
+   ]
+  },
+  {
+   "t": "SHOP",
+   "score": 0.2648138026004703,
+   "attention": 0.008563578144733006,
+   "reasons": [
+    "18 stocks moved closely with it over the year",
+    "moved against its wave (-1.5 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "OXSQ",
+   "score": 0.2614792197675474,
+   "attention": 0.008328887718736636,
+   "reasons": [
+    "in the last note's theme 'Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong'"
+   ]
+  },
+  {
+   "t": "OBDC",
+   "score": 0.2609375539361378,
+   "attention": 0.008291376826539206,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong'"
+   ]
+  }
+ ]
+}

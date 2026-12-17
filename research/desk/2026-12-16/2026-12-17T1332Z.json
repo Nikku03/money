@@ -1,0 +1,737 @@
+{
+ "asof": "2026-12-16",
+ "at": "2026-12-17T13:32:11Z",
+ "calls": [],
+ "case_sha": "2fb3aca8043b8864",
+ "check": "2026-12-17T1332Z",
+ "claims_noted": 7,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +3.3% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.5% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +1.9% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +2.6% since the close (its usual day: 3.7%)"
+  },
+  "e:LEN": {
+   "text": "LEN expected: before the report: into the report it kept close to the market: -0.9 of its usual months against the market over 21 sessions (-1.4 over 5, -0.2 over 63); 42% below its 52-week high; its usual report move 4.8%, last 5.4%; at its last eight reports it rose 12% of the time, mean -1.00 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean -0.47%; their kinds: surprise up 29, surpris"
+  },
+  "e:MLKN": {
+   "text": "MLKN expected: before the report: into the report it sold off: -1.2 of its usual months against the market over 21 sessions (-1.9 over 5, -0.6 over 63); 31% below its 52-week high; its usual report move 10.0%, last 3.8%; at its last eight reports it rose 50% of the time, mean +0.14 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean -0.75%; their kinds: no reaction 23, relief 21, surprise u"
+  },
+  "f:LEN:1": {
+   "text": "LEN results report (8-K 2.02) at 2026-12-16T21:34Z: Investor Relations -- Exhibit 99.1 Contact: Jorge Almeida Investor Relations Lennar Corporation (305) 485-4129 FOR IMMEDIATE RELEASE Lennar Reports Fourth Quarter and Fiscal 2026 Results 2026 Fourth Quarter Highlights \u2022Net earnings per diluted share of $0.06 ($0.79 excluding mark-to-market losses on technology investments and inventory impairments) \u2022Net earnings of $14 million \u2022New orders decreased 20% year over year to 15,954 homes \u2022Backlog of",
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+  },
+  "f:MLKN:1": {
+   "text": "MLKN results report (8-K 2.02) at 2026-12-16T21:06Z: MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results -- MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Mon",
+   "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+  },
+  "f:TE:1": {
+   "text": "TE share-sale filing (424B5) at 2026-12-17T11:07Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission. This preliminary prospectus supplement and the accompanying prospectus are not an offer to ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved +3.5%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +3.4%"
+  },
+  "g:6199": {
+   "text": "Finance Services: the median of its 35 checked stocks moved +4.4%"
+  },
+  "g:MLKN": {
+   "text": "MLKN promised: for the quarter it has just reported it had promised revenue of $972.0 million to $1.01 billion (on 2026-09-22); its record over its last 8 quarterly promises: kept 88%, beat 38%; its habit (-0.4% against the midpoint over its last 4 deliveries on file) put the delivery near $988.2 million; its new promise for the next quarter is $928.0 million to $968.0 million, which asks for +2% over the year-ago quarter after -3% in its last quarter on file; its promise for the year is $3.76 b"
+  },
+  "h:LEN": {
+   "text": "LEN against the market, last sessions: 12-10 -2.2%, 12-11 +0.1%, 12-14 -3.1%, 12-15 -0.9%, 12-16 -2.7%; flagged before: 12-17 04:26Z -7.3%"
+  },
+  "h:MLKN": {
+   "text": "MLKN against the market, last sessions: 12-10 -3.4%, 12-11 +2.5%, 12-14 -8.5%, 12-15 +0.2%, 12-16 -1.8%; flagged before: 12-17 04:26Z -17.9%"
+  },
+  "h:MRNA": {
+   "text": "MRNA against the market, last sessions: 12-10 +0.3%, 12-11 -3.2%, 12-14 -2.2%, 12-15 -2.3%, 12-16 -2.5%"
+  },
+  "h:SSNC": {
+   "text": "SSNC against the market, last sessions: 12-10 +0.1%, 12-11 -1.5%, 12-14 -0.4%, 12-15 -1.0%, 12-16 +0.8%"
+  },
+  "h:TE": {
+   "text": "TE against the market, last sessions: 12-10 +6.1%, 12-11 -5.9%, 12-14 +0.8%, 12-15 +3.1%, 12-16 +4.4%; flagged before: 12-17 04:26Z -13.9%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +1.3%, Nasdaq 100 (QQQ) +1.9%, Russell 2000 (IWM) +0.8%, S&P 500 futures +2.2%, VIX -7.7% (before the open)"
+  },
+  "m:LEN": {
+   "text": "LEN (LENNAR CORP /NEW/; General Bldg Contractors - Residential Bldgs) -7.5% since the close (before the open), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:MLKN": {
+   "text": "MLKN (MILLERKNOLL, INC.; Office Furniture) -16.8% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:MRNA": {
+   "text": "MRNA (Moderna, Inc.; Biological Products, (No Diagnostic Substances)) +22.4% since the close (before the open), OUTSIDE its 9-in-10 range (-10%..+13%)"
+  },
+  "m:SSNC": {
+   "text": "SSNC (SS&C Technologies Holdings Inc; Services-Prepackaged Software) +7.7% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:TE": {
+   "text": "TE (T1 Energy Inc.; Semiconductors & Related Devices) -14.1% since the close (before the open), outside its 2-in-3 range (-13%..+17%)"
+  },
+  "n:MLKN": {
+   "text": "MLKN accounts: market value $1.2 bn; cash and equivalents $178.6 m (2026-08-29; investments not counted); revenue $3.8 bn over the four quarters to 2026-08-29; net income $97.9 m over the four quarters to 2026-08-29"
+  },
+  "n:MRNA": {
+   "text": "MRNA accounts: market value $95.0 bn; cash and equivalents $1.2 bn (2026-09-30; investments not counted); long-term debt $591.0 m (2026-06-30); revenue $2.5 bn over the four quarters to 2026-09-30; net income $-2.8 bn over the four quarters to 2026-09-30; that cash alone covers about 1.7 quarters of such losses"
+  },
+  "n:SSNC": {
+   "text": "SSNC accounts: market value $18.0 bn; cash and equivalents $525.4 m (2026-09-30; investments not counted); long-term debt $7.2 bn (2026-09-30); revenue $6.7 bn over the four quarters to 2026-09-30; net income $852.9 m over the four quarters to 2026-09-30"
+  },
+  "n:TE": {
+   "text": "TE accounts: market value $314.4 m; cash and equivalents $59.5 m (2026-09-30; investments not counted); long-term debt $703.5 m (2026-09-30); revenue $982.9 m over the four quarters to 2026-09-30; net income $-293.6 m over the four quarters to 2026-09-30; that cash alone covers about 0.8 quarters of such losses"
+  },
+  "p:LEN~BLDR": {
+   "text": "LEN and BLDR: market-adjusted daily returns correlated 0.77 over the last 250 sessions; BLDR -1.2% since the close"
+  },
+  "p:LEN~DHI": {
+   "text": "LEN and DHI: market-adjusted daily returns correlated 0.88 over the last 250 sessions; DHI -2.1% since the close"
+  },
+  "p:LEN~GRBK": {
+   "text": "LEN and GRBK: market-adjusted daily returns correlated 0.77 over the last 250 sessions; GRBK -0.9% since the close"
+  },
+  "p:LEN~KBH": {
+   "text": "LEN and KBH: market-adjusted daily returns correlated 0.82 over the last 250 sessions; KBH -2.4% since the close"
+  },
+  "p:LEN~MTH": {
+   "text": "LEN and MTH: market-adjusted daily returns correlated 0.81 over the last 250 sessions; MTH -1.8% since the close"
+  },
+  "p:LEN~PHM": {
+   "text": "LEN and PHM: market-adjusted daily returns correlated 0.86 over the last 250 sessions; PHM -2.4% since the close"
+  },
+  "p:LEN~TOL": {
+   "text": "LEN and TOL: market-adjusted daily returns correlated 0.80 over the last 250 sessions; TOL -2.2% since the close"
+  },
+  "p:MLKN~HNI": {
+   "text": "MLKN and HNI: market-adjusted daily returns correlated 0.72 over the last 250 sessions; HNI -1.1% since the close"
+  },
+  "p:MRNA~CRSP": {
+   "text": "MRNA and CRSP: market-adjusted daily returns correlated 0.50 over the last 250 sessions; CRSP +3.3% since the close"
+  },
+  "p:MRNA~NTLA": {
+   "text": "MRNA and NTLA: market-adjusted daily returns correlated 0.44 over the last 250 sessions; NTLA +4.4% since the close"
+  },
+  "p:MRNA~NVAX": {
+   "text": "MRNA and NVAX: market-adjusted daily returns correlated 0.55 over the last 250 sessions; NVAX +5.5% since the close"
+  },
+  "p:MRNA~RXRX": {
+   "text": "MRNA and RXRX: market-adjusted daily returns correlated 0.39 over the last 250 sessions; RXRX +6.7% since the close"
+  },
+  "p:SSNC~ACN": {
+   "text": "SSNC and ACN: market-adjusted daily returns correlated 0.67 over the last 250 sessions; ACN +5.3% since the close"
+  },
+  "p:SSNC~CTSH": {
+   "text": "SSNC and CTSH: market-adjusted daily returns correlated 0.69 over the last 250 sessions; CTSH +4.0% since the close"
+  },
+  "p:TE~IREN": {
+   "text": "TE and IREN: market-adjusted daily returns correlated 0.42 over the last 250 sessions; IREN +7.3% since the close"
+  },
+  "s1": {
+   "text": "2026-12-17T11:16Z investorshub.advfn.com: MillerKnoll Shares Fall 16% as Second-Quarter Results Miss Estimates and Full-Year Guidance Is Reduced -- MillerKnoll Inc (NASDAQ:MLKN) reported second-quarter fiscal 2027 earnings and revenue below analyst expectations, while lowering its full-year financial guidance and issuing third-quarter forecasts below consensus estimates. Shares of the company fell approximately 16% in premarket trading on Thursday following the announcement.",
+   "url": "https://investorshub.advfn.com/market-news/article/42045/millerknoll-shares-fall-16-as-second-quarter-results-miss-estimates-and-full-year-guidance-is-reduced?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-17T11:15Z investorshub.advfn.com: Lennar Shares Fall Nearly 8% as Fourth-Quarter Earnings and Revenue Miss Estimates -- Lennar Corporation Class A (NYSE:LEN) reported fourth-quarter fiscal 2026 earnings and revenue below analyst expectations, alongside year-on-year declines in home deliveries, new orders and gross margins. Shares of the US homebuilder fell nearly 8% in premarket trading on Thursday following the announcement.",
+   "url": "https://investorshub.advfn.com/market-news/article/42043/lennar-shares-fall-nearly-8-as-fourth-quarter-earnings-and-revenue-miss-estimates?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-17T11:08Z www.fool.com: The Housing Market Just Flashed a Warning Not Seen Since 2011. Is Lennar Stock a Buy at Its Lowest Price Since 2022? -- Builder confidence fell to a 15-year low the same day Lennar reported a 17% drop in home sales. Here's what it means for the housing market in 2027 and for investors.",
+   "url": "https://www.fool.com/investing/2026/12/17/the-housing-market-just-flashed-a-warning-not-seen-since-2011-is-lennar-stock-a-buy-at-its-lowest-price-since-2022/?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-17T10:46Z finance.yahoo.com: Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings -- Lennar reports fiscal fourth-quarter earnings of 6 cents a share, missing the $1.41 a share expected by analysts polled by FactSet.",
+   "url": "https://finance.yahoo.com/m/19a4b048-f1ea-34d8-b69e-138f74660c6b/lennar-stock-sinks-as-housing.html?.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-17T11:59Z finance.yahoo.com: T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering -- AUSTIN, Texas and NEW YORK, Dec. 17, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\u201cT1,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced the pricing of its public offering (the \u201cOffering\u201d) of an aggregate of 52,568,538 shares of its common stock at a purchase price of $1.08 per share and 21,737,037 pre-funded warrants to purchase shares of its common stock",
+   "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-17T00:41Z finance.yahoo.com: T1 Energy Announces Launch of Proposed Public Offering -- AUSTIN, Texas and NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\u201cT1,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced that it has commenced a public offering (the \u201cOffering\u201d), subject to market and other conditions, to offer and sell shares of its common stock (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase sha",
+   "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-launch-proposed-004100616.html?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-17T12:01Z finance.yahoo.com: Tech Rebound, AI Deals Buoy US Futures Premarket Thursday -- US futures were tracking higher pre-bell Thursday, buoyed by a technology rebound, artificial intell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tech-rebound-ai-deals-buoy-120140205.html?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-17T11:52Z finance.yahoo.com: Micron, Nvidia, Lennar, and More Stocks That Explain Today\u2019s Market -- Stock futures climb Thursday, helped by tech names.",
+   "url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/micron%2C-nvidia%2C-lennar%2C-and.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-16T23:38Z finance.yahoo.com: SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes -- Investing.com -- Shares of SS&C Technologies Holdings Inc (NASDAQ:SSNC), Miami International Holdings Inc (NYSE:MIAX), and KBR Inc (NYSE:KBR) rose in extended trading Wednesday after S&P Dow Jones Indices announced a series of upcoming constituent changes across its mid-cap and small-cap benchmarks. SS&C climbed 5.3% after hours, while Miami International gained 5.2% and KBR add",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-miami-international-kbr-233846442.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-16T23:30Z finance.yahoo.com: SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600 -- S&P Dow Jones Indices will make the following changes to the S&P MidCap 400 and S&P SmallCap 600 effective prior to the opening of trading on Tuesday, December 22:",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-technologies-holdings-set-233000092.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-17T12:48Z finance.yahoo.com: Moderna stock soars on encouraging interim bladder cancer vaccine data with Merck -- Investing.com -- Moderna (NASDAQ: MRNA) shares have surged more than 31% in premarket trading Thursday after the company and Merck (NYSE: MRK) said their experimental cancer vaccine met an interim efficacy threshold in bladder cancer. Merck shares rose more than 6%.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-soars-encouraging-interim-124827301.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-17T12:00Z finance.yahoo.com: Merck, Moderna Unveil New Cancer Vaccine Results \u2014 But Not In Kidney Cancer -- Merck and Moderna said Thursday promising results in bladder cancer give them confidence to move their cancer vaccine forward.",
+   "url": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/merck%2C-moderna-unveil-new.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-17T11:45Z finance.yahoo.com: Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA\u00ae (pembrolizumab) in Patients With Radically Resected High-Risk Muscle-Invasive Urothelial Cancer Met Criteria to Support Clinical Program Expansion -- RAHWAY, N.J. & CAMBRIDGE, Mass., December 17, 2026--Merck (NYSE: MRK), known as MSD outside of the United States and Canada, and Moderna, Inc. (NASDAQ: MRNA) today announced that the Phase 2 INTerpath-005 trial m",
+   "url": "https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-17T0426Z), theme \"Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\": At midday I named what would confirm the builders' fall (t3): a builder reports weaker orders or larger incentives. Lennar reported half an hour after the close. Verified from its release on its 8-K (f:LEN:1; under read; detective case b8bd3607, first-hand): fourth-quarter new orders down 20% to 15,9"
+  },
+  "t2": {
+   "text": "the last note (2026-12-17T0426Z), theme 'AI hardware: the gain was kept at the close and widened. Jabil ended +21%; memory, optical and power-equipment makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions': The midday test (t2) was whether the gain would hold at the close for the first time this week. It did. By the engine's closes: Jabil +21.0% (+23.1% over two sessions), above its level before the open, so the midday fade reversed (t1); Celestica +13.1%, TTM +12.0%, Fabrinet +1"
+  },
+  "t3": {
+   "text": "the last note (2026-12-17T0426Z), theme 'Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong': A correction first. The midday note said FS KKR had no dividend date this week. It did: the price service's record now shows it went ex-dividend on Wednesday, about 4.3% of its price, so most of its Wednesday fall was the dividend. ARMOUR also went ex-dividend on Tuesday (about 2.1%). Tonight every figure"
+  },
+  "t4": {
+   "text": "the last note (2026-12-17T0426Z), theme \"Drug data at the close: Praxis's letter is now first-hand; Xenon and Alkermes ended +25% and +27%; one company sold shares into its good news the same evening\": Praxis filed its 8-K at 21:01Z (under read): the FDA issued a complete response letter for relutrigine, saying one study could not serve as an adequate and well-controlled study and that a second might on resubmission; no safety or manufacturing issues; the second study reads out in the first quar"
+  },
+  "x:LEN": {
+   "text": "LEN: the market carried +0.8% (beta 0.63); 10-year yield carried -0.0% (-28.56% per point, t -9.7); its industry (Building contractors (broad), 16 stocks) moved -0.5%; left over after the market and its drivers -8.3%"
+  },
+  "x:MLKN": {
+   "text": "MLKN: the market carried +1.5% (beta 1.11); 10-year yield carried -0.0% (-20.60% per point, t -6.1); its industry (Furniture (broad), 9 stocks) moved +0.0%; left over after the market and its drivers -18.3%"
+  },
+  "x:MRNA": {
+   "text": "MRNA: the market carried +1.8% (beta 1.37); its industry (Biological Products, (No Diagnostic Substances), 48 stocks) moved +0.2%; left over after the market and its drivers +20.6%"
+  },
+  "x:SSNC": {
+   "text": "SSNC: the market carried +0.4% (beta 0.34); its industry (Services-Prepackaged Software, 104 stocks) moved +1.0%; left over after the market and its drivers +7.3%"
+  },
+  "x:TE": {
+   "text": "TE: the market carried +4.5% (beta 3.34); its industry (Semiconductors & Related Devices, 58 stocks) moved +3.5%; left over after the market and its drivers -18.6%"
+  },
+  "z:TE": {
+   "text": "TE mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.9% (the usual stock: 0.4%; raised most by 91% below its 52-week high, 1 late-filing notice in three years); a restructuring or a write-off 1.8% (the usual stock: 0.3%; raised most by 91% below its 52-week high, -72% against the market over 60 sessions); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P"
+  }
+ },
+ "note": {
+  "backdrop": "Before the open on Thursday. The index funds are up for a second morning: the S&P 500 fund +1.3%, the Nasdaq 100 fund +1.9%, the small-company fund +0.8%, and the fear index -7.7% (k). The watch flags a market-wide move; this time the funds themselves show it, though its futures line (+2.2%) again reads higher than the funds and than the +1.2% to +1.3% a market page gives for the same futures (under read): that line counts from an older bar. Bitcoin +3.3%, gold +1.9%, oil +2.6%, the dollar -0.5% (d:bitcoin, d:gold, d:oil, d:dollar). Of 2,453 stocks, 4 are outside their 9-in-10 range and 10 outside their 2-in-3 range (k). Three things are on the day's clock. Britain's central bank kept its rate at 4% (its own site, under read); the euro area's decision was due at 13:15Z and its site still showed September's rates when I read it, so I have not read that decision. The Senate's banking committee holds a hearing on export controls at 9:00 in Washington, half an hour before the open, with the Commerce Secretary as its witness (the committee's page, under read). Micron reports after the close. Four companies reported before the open (theme 3). Since last night nothing new is on file from the companies of last night's themes except T1 Energy's priced share sale.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "s17",
+   "s18",
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "https://www.bankofengland.co.uk/",
+   "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-17T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:00:00Z",
+    "quote": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "says": "The Bank of England kept Bank Rate at 4% at its December meeting; its next decision is due on 4 February 2027.",
+    "tier": "reported",
+    "url": "https://www.bankofengland.co.uk/"
+   },
+   {
+    "direction": "none",
+    "quote": "The witness will be: The Honorable Howard Lutnick, Secretary, Department of Commerce.",
+    "says": "The Senate Committee on Banking, Housing, and Urban Affairs holds an open hearing, 'Oversight of U.S. Export Controls', on Thursday December 17, 2026 at 9:00 AM; the witness is the Secretary of Commerce.",
+    "tier": "reported",
+    "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:41:00Z",
+    "quote": "Company continues to expect full-year revenue growth to be 3% to 6% in local currency",
+    "says": "Accenture's results release on its 8-K: first-quarter new bookings $21.5 billion against $20.9 billion (+2% in dollars, +4% in local currency), with consulting bookings $10.79 billion and managed services $10.66 billion; revenue $19.4 billion, +4% in dollars and +5% in local currency; operating margin 17.2% against an adjusted 17.0%; earnings per share $4.06, 3% above the adjusted $3.94; it keeps the year's revenue growth at 3% to 6% in local currency and lowers the year's earnings range only for currency.",
+    "ticker": "ACN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:02:00Z",
+    "quote": "with profit and earnings likely to land toward the lower end of our initial ranges due to the higher cost outlook",
+    "says": "General Mills' results release on its 8-K: second-quarter net sales $4.7 billion, down 4%; organic sales down 2% and one point behind retail sales; adjusted gross margin down 150 basis points on higher input costs; adjusted operating profit down 15% in constant currency; it reaffirms the year, with profit and earnings likely toward the lower end of its ranges.",
+    "ticker": "GIS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:00:00Z",
+    "quote": "comparable store used unit sales increased 13.5%",
+    "says": "CarMax's results release on its 8-K: third-quarter revenue up 15.3% to $6.7 billion; comparable-store used unit sales up 13.5%, driven primarily by more competitive pricing and more saleable inventory; gross profit per retail used unit $2,161, down $74; income from its loan arm down 17.7%; it financed 23% of its second-tier loan volume against 11% a year ago and made its first sale of whole second-tier loans in November; earnings per share $0.58 against $0.43.",
+    "ticker": "KMX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:05:00Z",
+    "says": "FactSet's 8-K of this morning, furnishing its first-quarter results release. I read only the filing's cover, not the release.",
+    "ticker": "FDS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fds-20261216.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:59:00Z",
+    "quote": "are expected to be approximately $80.25 million",
+    "says": "T1 Energy's release, as copied by a news site: it priced 52,568,538 shares and 21,737,037 pre-funded warrants, each with two seven-year warrants, for gross proceeds of about $80.25 million; closing expected on or about December 18.",
+    "ticker": "TE",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:45:00Z",
+    "quote": "an administrative interim analysis without formal statistical testing",
+    "says": "Merck's and Moderna's release, as copied by a news site: in a Phase 2 trial after surgery for high-risk muscle-invasive bladder cancer, their individualized cancer vaccine with Keytruda met a pre-set interim threshold for disease-free survival, at an administrative interim analysis without formal statistical testing, done to decide on expanding the program.",
+    "ticker": "MRNA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T23:30:00Z",
+    "quote": "effective prior to the opening of trading on Tuesday, December 22",
+    "says": "The index provider's release, as copied by a news site: SS&C Technologies joins the S&P MidCap 400, replacing KBR, before the open on Tuesday December 22.",
+    "ticker": "SSNC",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-technologies-holdings-set-233000092.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:52:17Z",
+    "quote": "Production is expected to start in 2028 and continue beyond 2030.",
+    "says": "Reported: Apple and Micron agreed a partnership worth about $8.5 billion for memory made at Micron's plant in Manassas, Virginia; production is expected to start in 2028; Micron said it would invest more than $1 billion to expand the plant. The page quotes both companies' chief executives.",
+    "tier": "reported",
+    "url": "https://www.verdict.co.uk/apple-micron-agree-8-5bn-deal/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:45:49Z",
+    "quote": "intends to reimburse $13.3 billion in client prepayments",
+    "says": "Reported: Oracle intends to refund $13.3 billion of customer prepayments after cloud contracts were cancelled under stricter U.S. chip-export rules, and says it replaced most of the cancelled value.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/oracle-refund-13-3-billion-114549627.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T09:06:48Z",
+    "quote": "is suspending shipments of the L20, RTX Pro 5000 and RTX Pro 6000D",
+    "says": "Reported, citing a news agency's report of December 15: Nvidia told Chinese customers it is suspending shipments of three products and cancelled small December deliveries of a fourth; the reason and the length of the pause are unknown. In its last quarter customers based in China and Hong Kong were 9.5% of revenue.",
+    "tier": "reported",
+    "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:32:27Z",
+    "quote": "The firm said Micron lacked a clear catalyst path",
+    "says": "A bank's outlook for 2027, as relayed: chip stocks could keep bouncing, but it lowered its price targets on ten chip companies and lowered its rating on Micron to neutral on the morning of Micron's report.",
+    "tier": "opinion",
+    "url": "https://stocktwits.com/news-articles/markets/equity/semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/cNdcLlDRa2a"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T12:58:58Z",
+    "quote": "That leaves roughly $1.8 trillion in external financing needs over just two years.",
+    "says": "A partner at a large credit investor, as reported: the largest AI builders could spend about $3.5 trillion in 2027 and 2028, less than half of it from their own cash flow, leaving about $1.8 trillion to be financed, mostly with credit; the whole U.S. junk-bond market is about $1.5 trillion. The page also repeats a report that an AI company is in talks to raise about $17 billion to buy Nvidia chips.",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/article/ais-biggest-bottleneck-may-be-a-18-trillion-financing-gap-125858704.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T13:13:11Z",
+    "quote": "Samsung Electronics said it was preparing to invest as much as $133 billion",
+    "says": "A pre-market summary: futures rose on AI-related deals: the Apple and Micron partnership, a report that an AI company is in talks with lenders to raise about $17 billion to buy Nvidia chips, and Samsung saying it is preparing to invest as much as $133 billion in U.S. chipmaking; CarMax's adjusted earnings of $0.76 a share against about $0.40 expected.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T09:15:48Z",
+    "quote": "This kind of transition may be more challenging for markets than for the economy",
+    "says": "A market live page: futures up 1.2% to 1.9% before the open; the Commerce Secretary faces the Senate banking committee on Nvidia chips reaching China; a bank's strategist warns that a slowing of the growth of AI spending may be harder on markets than on the economy.",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Nothing new since last night. In proportion: about 1.7 of its usual report move of 10% (e:MLKN). Its nearest partner HNI is -1.1% (p:MLKN~HNI).",
+    "cause": "MillerKnoll -16.8% before the open, outside its 9-in-10 range (m:MLKN), against -17.9% after hours: the same report as last night (f:MLKN:1). Sales came in under the low end of its promise and it cut the year's sales to $3.76-3.86 billion (g:MLKN) and the year's earnings.",
+    "evidence": [
+     "m:MLKN",
+     "x:MLKN",
+     "h:MLKN",
+     "e:MLKN",
+     "g:MLKN",
+     "n:MLKN",
+     "f:MLKN:1",
+     "s1",
+     "p:MLKN~HNI"
+    ],
+    "kind": "verified",
+    "t": "MLKN"
+   },
+   {
+    "beneath": "My arithmetic: $80.25 million is about a quarter of its $314 million market value at last night's close (n:TE), and the 74.3 million shares and pre-funded warrants carry 148.6 million further warrants. Its cash covered about 0.8 quarter of its losses (n:TE), so the sale was a need. The money is for working capital and its solar-cell plant.",
+    "cause": "T1 Energy -14.1% before the open (m:TE): the share sale it filed for last night (f:TE:1) is priced. From its release as a news site copied it (under read): 52.6 million shares and 21.7 million pre-funded warrants, each with two seven-year warrants, for about $80.25 million before fees.",
+    "evidence": [
+     "m:TE",
+     "x:TE",
+     "h:TE",
+     "n:TE",
+     "z:TE",
+     "f:TE:1",
+     "s15",
+     "s16",
+     "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "Funds that track the index must buy it by that date. My arithmetic: on $18.0 billion of market value (n:SSNC), +7.7% is about $1.4 billion, large for an index change; part of the morning's rise may be Accenture's report, since the two have moved together (p:SSNC~ACN). That split is my inference.",
+    "cause": "SS&C +7.7% before the open, outside its 9-in-10 range (m:SSNC): the index provider said last night that it joins the S&P MidCap 400 before the open on Tuesday December 22, replacing KBR (s6; the release as a news site copied it, under read).",
+    "evidence": [
+     "m:SSNC",
+     "x:SSNC",
+     "h:SSNC",
+     "n:SSNC",
+     "s5",
+     "s6",
+     "p:SSNC~ACN",
+     "https://finance.yahoo.com/markets/stocks/articles/ss-c-technologies-holdings-set-233000092.html"
+    ],
+    "kind": "reported",
+    "t": "SSNC"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference. The three announcements are a partnership that starts producing in 2028, talks about a loan, and an investment being prepared: none adds to anyone's sales this quarter. What they share is that someone else's money pays: a partner at a large credit investor puts the AI builders' need for outside financing at about $1.8 trillion over two years, 'mostly' credit, against a junk-bond market of about $1.5 trillion (opinion, under read). So this theme and the borrowed-money theme are one chain: the suppliers' orders depend on lenders. The first hard number comes tonight from Micron. In proportion: Wednesday's gain and this morning's +2% to +6% follow two sessions in which early gains were given back, and Nvidia was still -0.3% over Tuesday's and Wednesday's sessions together at last night's close (t2). The hearing matters because the witness runs the department that writes the export rules; I have not read any testimony.",
+    "cause": "Last night's test (t2) was whether Wednesday's gain would be given back, as Monday's and Tuesday's were. Before the open it is extending: the chip makers' median is +3.4% and the circuit-board makers' +3.5% (g:3674, g:3672); Nvidia +4.8%, AMD +3.8%, Micron +2.3%, Broadcom +2.0%, the equipment makers +4.6% to +4.9%, Sandisk +4.8%, Ichor +6.6%, TTM +6.2%, CoreWeave +5.2%, Oracle +3.4% (the watch's readings). Reported causes, none of them on file from a party (under read): Apple and Micron agreed a partnership worth about $8.5 billion, with production starting in 2028 (case 939191a9 stays press-only: neither company has filed it); an AI company is in talks with lenders to raise about $17 billion to buy Nvidia chips (talks, not a deal; case a53fc2ec); Samsung said it is preparing to invest as much as $133 billion in U.S. chipmaking. Against it, also reported: Nvidia has suspended shipments of three products to Chinese customers, reason unknown; a bank cut its price targets on ten chip companies and lowered its rating on Micron this morning; Oracle is to refund $13.3 billion of prepayments for contracts cancelled under the export rules.",
+    "evidence": [
+     "k",
+     "g:3674",
+     "g:3672",
+     "s17",
+     "s18",
+     "t2",
+     "https://www.verdict.co.uk/apple-micron-agree-8-5bn-deal/",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html",
+     "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+     "https://stocktwits.com/news-articles/markets/equity/semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/cNdcLlDRa2a",
+     "https://finance.yahoo.com/technology/ai/articles/oracle-refund-13-3-billion-114549627.html",
+     "https://finance.yahoo.com/markets/article/ais-biggest-bottleneck-may-be-a-18-trillion-financing-gap-125858704.html",
+     "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Each announcement is a promise to spend on chips, memory or plants, so the suppliers rise on it. Export rules cut the other way: they decide whether chips already ordered can be shipped, and whether cloud contracts that rent them out stand.",
+    "members": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "AVGO",
+     "INTC",
+     "JBL",
+     "FLEX",
+     "SANM",
+     "TTMI",
+     "CLS",
+     "FN",
+     "CIEN",
+     "CRDO",
+     "ALAB",
+     "LITE",
+     "WDC",
+     "STX",
+     "SNDK",
+     "SMCI",
+     "CRWV",
+     "ORCL",
+     "ICHR",
+     "UCTT",
+     "AEHR",
+     "TER",
+     "ANET",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "GEV",
+     "FLNC",
+     "VRT",
+     "DELL",
+     "AAPL"
+    ],
+    "name": "AI hardware, third morning: the gain extends on three more announcements, none of them revenue yet; a Senate hearing on chip exports starts before the open and Micron reports tonight",
+    "watch": "Tonight: Micron's report. The engine's card, a size and not a direction: its next report's move, either way, middle 6.0%, half the time 2.9%-10.7%, with a 36% chance of more than the 8.2% the options were reported to price (that chance showed no skill against the options in its first 99 live calls). Confirm: Micron's results and outlook; Micron or Apple files the agreement; a party confirms the $17 billion financing; the hearing ends with no new limit on shipments. Kill: the gain is given back by the close; the hearing or a rule adds limits; a large AI spender announces a cut."
+   },
+   {
+    "beneath": "My arithmetic: with the index fund +1.3%, builders at about -2% are some 3.4 points behind the market this morning, on top of about 4% lost over the two sessions before the report (t1). The 10-year yield has not moved since the close (d:10-year yield), so this morning's gap is the report, not rates. Last night's test stands unjudged: the confirming case was a fall on Thursday larger than the -1.4% to -2.7% seen after hours; before the open they are inside that band.",
+    "cause": "Lennar is -7.5% before the open (m:LEN), about where it stood after hours (-7.3%), on the report read last night: orders down 20%, a gross margin of 12.2%, and a first-quarter guide of about 11% gross margin with about 11% selling and administrative costs (f:LEN:1; t1; case b8bd3607, first-hand). The others before the open: Pulte -2.4%, KB Home -2.4%, Toll -2.2%, D.R. Horton -2.1%, Meritage -1.8%, NVR -1.7%, Builders FirstSource -1.2%, Green Brick -0.9% (p:LEN~PHM, p:LEN~KBH, p:LEN~TOL, p:LEN~DHI, p:LEN~MTH, p:LEN~BLDR, p:LEN~GRBK; the watch's readings). No builder has filed anything since the close.",
+    "evidence": [
+     "m:LEN",
+     "x:LEN",
+     "h:LEN",
+     "e:LEN",
+     "f:LEN:1",
+     "s11",
+     "s12",
+     "s13",
+     "p:LEN~DHI",
+     "p:LEN~PHM",
+     "p:LEN~KBH",
+     "p:LEN~TOL",
+     "p:LEN~MTH",
+     "p:LEN~BLDR",
+     "p:LEN~GRBK",
+     "d:10-year yield",
+     "k",
+     "t1"
+    ],
+    "kind": "verified",
+    "mechanism": "Lennar sets prices to keep its volume, so its price cuts are the competition every other builder in its markets must meet: its margin is a reading of theirs one quarter ahead.",
+    "members": [
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "KBH",
+     "MTH",
+     "NVR",
+     "GRBK",
+     "BLDR",
+     "DFH",
+     "MRP",
+     "CCS",
+     "MHO"
+    ],
+    "name": "Housing, the morning after: Lennar -7.5% and the other builders about 2% lower while the market is up 1.3%; nothing new on file from any of them",
+    "read_through": [
+     {
+      "evidence": [
+       "p:LEN~DHI",
+       "t1"
+      ],
+      "t": "DHI",
+      "why": "Untested. D.R. Horton is the stock that moved most closely with Lennar over the year (0.88); it is -2.1% before the open and has said nothing."
+     }
+    ],
+    "watch": "Confirm: the builders close lower than their -1.4% to -2.7% after-hours marks; another builder cuts its outlook; long yields rise. Kill: the builders close higher, which would say the report was already in a group down 4% in two sessions."
+   },
+   {
+    "beneath": "My inference, tying this to last night. Where a seller cut its price, buyers came: CarMax sold 13.5% more cars per store for $74 less profit on each; Lennar kept its volume by cutting to about no margin (t1). Where costs rose and the price could not follow, the margin went: General Mills lost 150 basis points and its sales still trailed the shelves by a point. November's retail sales were flat (last night's note). That is a buyer who responds to price and little else. In proportion: Accenture's +5.2% is about 1.3 of its usual report move (4.0%) and FactSet's +6.1% about twice its own (3.0%), by the cards recorded before the reports; none of the four is outside its scan range. One more line from CarMax's release belongs to the borrowed-money thread: its loan arm now funds 23% of its second-tier loans against 11%, raised its provision, and sold whole loans of that tier to an investor for the first time.",
+    "cause": "Verified from the releases on their 8-Ks (under read). Accenture +5.2%: new bookings $21.5 billion against $20.9 billion, revenue +5% in local currency, the year's revenue growth kept at 3% to 6%, and the year's earnings range lowered only for currency. CarMax +7.8%: revenue +15.3%, comparable used-unit sales +13.5%, 'driven primarily by more competitive pricing and an increase in saleable inventory', with gross profit per used car down $74 and earnings per share $0.58 against $0.43. General Mills +0.6%: sales -4%, organic sales -2%, adjusted gross margin down 150 basis points on input costs, the year reaffirmed with profit 'toward the lower end'. FactSet +6.1%: it filed its results this morning; I have not read its release. Reported (under read): CarMax's adjusted $0.76 a share against about $0.40 expected.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+     "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
+     "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
+     "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fds-20261216.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html",
+     "p:SSNC~ACN",
+     "k",
+     "t1"
+    ],
+    "kind": "verified",
+    "mechanism": "A report moves a stock by the gap between what it says and what the price had assumed. Accenture and FactSet came in 21% and 12% below their highs; CarMax's release credits its unit growth to lower prices.",
+    "members": [
+     "ACN",
+     "FDS",
+     "KMX",
+     "GIS"
+    ],
+    "name": "Four reports before the open: the two that sell to companies rose 5% to 6%; the used-car seller rose 8% on volume it bought with price; the food maker kept its year but at the low end",
+    "read_through": [
+     {
+      "evidence": [
+       "p:SSNC~CTSH",
+       "p:SSNC~ACN"
+      ],
+      "t": "CTSH",
+      "why": "Untested. Another seller of technology services; it is +4.0% before the open with Accenture, which says how the stocks move together, not that its orders are the same."
+     }
+    ],
+    "watch": "Confirm: the gains hold at the close; other sellers of services and of used cars rise with them. Kill: Accenture gives the gain back during its call. For CarMax: the provision on the loans it now keeps."
+   },
+   {
+    "beneath": "My arithmetic: on a market value of $95.0 billion (n:MRNA), +22.4% is about $21 billion added on an interim look whose own release says it carried no formal statistical test. Its partners rose with it: Novavax +5.5%, Recursion +6.7%, Intellia +4.4%, CRISPR +3.3% (p:MRNA~NVAX, p:MRNA~RXRX, p:MRNA~NTLA, p:MRNA~CRSP), which is the group moving together, not news of theirs. From last night's list: Xenon +3.3% more, GRAIL -2.8% after filing to sell $300 million of stock (t4); no share sale filed by Xenon or Alkermes, and still no 8-K from Capricor.",
+    "cause": "Moderna is +22.4% before the open, outside its 9-in-10 range (m:MRNA), and Merck +3.7%. From the two companies' release as a news site copied it (under read; s9): in a Phase 2 trial after surgery for high-risk bladder cancer, their individualized vaccine with Keytruda 'met the pre-specified interim efficacy threshold for disease-free survival', at 'an administrative interim analysis without formal statistical testing', made to decide whether to expand the program. I found no figure for the size of the benefit in what I read. A headline adds that results in kidney cancer were not shown (s8; not read). No 8-K from either company yet.",
+    "evidence": [
+     "m:MRNA",
+     "x:MRNA",
+     "h:MRNA",
+     "n:MRNA",
+     "s7",
+     "s8",
+     "s9",
+     "p:MRNA~NVAX",
+     "p:MRNA~RXRX",
+     "p:MRNA~NTLA",
+     "p:MRNA~CRSP",
+     "https://finance.yahoo.com/healthcare/articles/merck-moderna-announce-phase-2-114500833.html",
+     "t4"
+    ],
+    "kind": "reported",
+    "mechanism": "The release presents the result as the vaccine's step into a new tumor type beyond melanoma, so the market values the whole program higher.",
+    "members": [
+     "MRNA",
+     "MRK",
+     "NVAX",
+     "RXRX",
+     "NTLA",
+     "CRSP",
+     "XENE",
+     "GRAL"
+    ],
+    "name": "Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics",
+    "watch": "Confirm: the companies publish the size of the benefit; a Phase 3 trial in bladder cancer is registered. Kill: the full data show a small or uncertain benefit; the kidney-cancer result is weak."
+   },
+   {
+    "beneath": "My inference: the link to theme 1. Two of these lenders and a bank are reported to be in talks to arrange the financing for the AI company (under read), and the same page puts the builders' outside financing need above the size of the whole junk-bond market. A central bank governor is reported to have warned that AI debt could deepen a market fall, and a bank's strategist wrote this morning that a slowing of AI spending growth may be harder on markets than on the economy (relayed, under read). And CarMax's release shows a consumer lender keeping more second-tier loans and selling some whole to an investor (theme 3). None of this is a credit event; it says where the credit is going.",
+    "cause": "Before the open the credit funds and property trusts I track are between -1.3% and +2.3% in thin trading, so last night's test (t3: do the three groups recover together) is not yet readable. One possible correction. Last night I named Oxford Square (-5.5% on Wednesday) as one of three funds that had not stopped falling. The price service's dividend record shows its last three dividend dates on the 16th of September, October and November, each about 5.1% of its price, and no December date yet. It is -5.8% before the open. A fall of that size on the 16th or the 17th is what its dividend alone would do, so either Wednesday's fall or this morning's is probably the dividend and I cannot yet say which. I withdraw Oxford Square from that list until its December date is posted; Prospect and PennantPark remain (their figures were dividend-adjusted). Ares Management is -4.3% with no filing and no story, which I cannot explain. The large lenders are up with the market: KKR +2.5%, Blue Owl +2.0%, Apollo +1.6%, Blackstone +1.6%.",
+    "evidence": [
+     "k",
+     "t3",
+     "https://finance.yahoo.com/markets/article/ais-biggest-bottleneck-may-be-a-18-trillion-financing-gap-125858704.html",
+     "https://stocktwits.com/news-articles/markets/equity/semiconductor-stocks-could-keep-bouncing-but-2028-visibility-limited-says-wells-fargo-nvda-intc-sndk-targets-cut/cNdcLlDRa2a",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "A fund's price falls by its dividend on the day the dividend is no longer attached; the watch does not allow for it. Lenders' shares rise when large borrowers announce they need them.",
+    "members": [
+     "OXSQ",
+     "PSEC",
+     "PNNT",
+     "FSK",
+     "ARCC",
+     "OBDC",
+     "AGNC",
+     "NLY",
+     "RITM",
+     "STWD",
+     "CLDT",
+     "APLE",
+     "BHF",
+     "ARES",
+     "APO",
+     "KKR",
+     "BX",
+     "OWL"
+    ],
+    "name": "Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public",
+    "watch": "Confirm credit stress: a fund marks loans down or cuts its dividend; the junk-bond funds fall. Confirm the dividend reading: the price service posts a December date for Oxford Square near the 16th. Kill: the three groups recover together by the close with yields unchanged."
+   },
+   {
+    "beneath": "My inference: gold +1.9% and the dollar -0.5% moved the same way at the same time (d:gold, d:dollar), which reads as a weaker-dollar morning more than as crypto news. Several miners also rent their sites to AI companies (IREN, Applied Digital), so part of their rise belongs to theme 1.",
+    "cause": "The watch's 'Finance Services' group, where most bitcoin holders and miners are filed, has a median of +4.4% across 35 stocks (g:6199) with bitcoin +3.3% since the close (d:bitcoin): Strategy +6.2%, Coinbase +5.1%, Galaxy +6.7%, IREN +7.3%, Applied Digital +8.2%, Riot +5.1%, MARA +4.8%. I have read nothing on why bitcoin rose.",
+    "evidence": [
+     "g:6199",
+     "d:bitcoin",
+     "d:gold",
+     "d:dollar",
+     "p:TE~IREN",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "These companies hold or mine bitcoin, so they move with it and by more than it.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "GLXY",
+     "IREN",
+     "APLD",
+     "RIOT",
+     "MARA",
+     "CLSK",
+     "BMNR",
+     "SBET"
+    ],
+    "name": "Bitcoin-linked stocks rose 5% to 10% with bitcoin up 3.3%",
+    "watch": "Confirm: they fall back with bitcoin. Kill: they hold while bitcoin falls, which would point at theme 1."
+   }
+  ],
+  "threads": [
+   "Today, Thursday Dec 17: the Senate hearing on export controls at 14:00Z; pending home sales and the weekly jobless claims (not read); the euro area's rate decision (not read); Micron and Nike after the close; Japan's inflation at 23:30Z and its central bank on Dec 17-18. Friday Dec 18: options expiry and against-analyst readout 3 (Jabil, Micron). Monday Dec 21: the Nasdaq-100 changes. Tuesday Dec 22: the S&P MidCap 400 changes.",
+   "AI money (theme 1): Micron's report and whether it or Apple files the agreement (case 939191a9); a party's confirmation of the $17 billion financing (case a53fc2ec); the hearing's testimony; Oracle's refunds against its own filing (case 7c43ea2d); the SEC staff letter on data-center bonds.",
+   "Housing (theme 2): where the builders close; any builder's statement; Dream Finders' accounts.",
+   "Reports (theme 3): FactSet's release, not read; CarMax's provision and its loan sales; whether Accenture's gain holds through its call.",
+   "Borrowed money (theme 5): Oxford Square's December dividend date, to settle whether Wednesday's fall was the dividend; Prospect's next net asset value; Ares Management's fall; whether the groups recover by the close. Read dividend dates afresh at every check.",
+   "Drug data (theme 4): the size of the benefit in Merck's and Moderna's trial; a share sale at Xenon or Alkermes; Capricor's 8-K; Praxis on January 29, 2027.",
+   "Not read this morning: Methode's two 8-Ks (an agreement to sell a business; +8.6%) and FuelCell's results (+3.6%), both among the scan's likeliest 20%+ days.",
+   "The watch's known weaknesses, to fix in code with the person's yes: its futures line counts from an older bar (+2.2% this morning against the funds' +1.3%); no allowance for dividend dates (Oxford Square this morning, FS KKR yesterday); no scan record when a close posts late.",
+   "Unexplained, carried: Trupanion, TKO, SPX Technologies, Oshkosh, Mechanics and Ares before the open; Cogent, Chaince Digital and TOP Financial from Wednesday; Immersion's rise; Chatham's size; cinemas and parks; laboratory tools; defence; small software companies."
+  ],
+  "unexplained": [
+   {
+    "t": "TRUP",
+    "tried": "Trupanion +10.8% before the open, outside its 9-in-10 range: no filing since the close, no story in its feed and none in a second news service (m:TRUP). Prices before the open can rest on a few trades."
+   },
+   {
+    "t": "TKO",
+    "tried": "TKO -6.1% before the open: no story since Tuesday in two news services; one insider form filed overnight, not read (m:TKO)."
+   },
+   {
+    "t": "SPXC",
+    "tried": "SPX Technologies -6.0% before the open: no filing, no story in two news services (m:SPXC)."
+   },
+   {
+    "t": "OSK",
+    "tried": "Oshkosh -6.6%, the same overnight mark as last night's check: no filing, no story (m:OSK). It has not traded since; the open will say whether the mark was real."
+   },
+   {
+    "t": "MCHB",
+    "tried": "Mechanics Bancorp -5.4% before the open, as last night: no filing, no story (m:MCHB)."
+   },
+   {
+    "t": "ARES",
+    "tried": "Ares Management -4.3% before the open: no filing since the close and no story in its feed."
+   },
+   {
+    "t": "CD",
+    "tried": "Chaince Digital -5.3% before the open after +21.4% on Wednesday: still no story and no filing."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-17T13:42:45Z",
+ "sourced": {
+  "AI hardware, third morning: the gain extends on three more announcements, none of them revenue yet; a Senate hearing on chip exports starts before the open and Micron reports tonight": "an independent record",
+  "Bitcoin-linked stocks rose 5% to 10% with bitcoin up 3.3%": "no source: the reasoner's own",
+  "Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public": "an independent record",
+  "Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics": "press only",
+  "Four reports before the open: the two that sell to companies rose 5% to 6%; the used-car seller rose 8% on volume it bought with price; the food maker kept its year but at the low end": "the company's own filing or release",
+  "Housing, the morning after: Lennar -7.5% and the other builders about 2% lower while the market is up 1.3%; nothing new on file from any of them": "the company's own filing or release",
+  "MLKN": "the company's own filing or release",
+  "SSNC": "press only",
+  "TE": "the company's own filing or release"
+ }
+}
