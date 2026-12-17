@@ -604,8 +604,26 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T0426Z.json`, the close of Wednesday)
+## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T1332Z.json`, before the open Thursday)
 
+- Thu 2026-12-17, before the open (watch 13:32Z against the Dec 16 scan). SPY +1.3%, QQQ +1.9% before
+  the open; 4 outside 9-in-10 (MillerKnoll -16.8%, Moderna +22.4%, Trupanion +10.8%, SS&C +7.7%), 10
+  outside 2-in-3. Note: six themes, three singles, seven unexplained, no calls. **AI hardware (reported)**
+  extends a third morning on announcements that are not revenue yet (Apple and Micron about $8.5bn from
+  2028, case 939191a9 still press-only; an AI company in talks for about $17bn to buy Nvidia chips, case
+  a53fc2ec; Samsung preparing up to $133bn); against it Nvidia's suspended China shipments, a bank's
+  downgrade of Micron, and a Senate hearing on export controls at 14:00Z. **Housing (verified):** Lennar
+  -7.5%, other builders about -2% with the market +1.3%. **Four reports (verified from their 8-Ks):**
+  Accenture +5.2% (bookings $21.5bn, year kept), CarMax +7.8% (comparable used units +13.5% on lower
+  prices), General Mills +0.6% (year kept at the low end), FactSet +6.1% (release not read). **Drug data
+  (reported):** Moderna on an interim look at its cancer vaccine with Merck, taken without formal
+  statistics. **Borrowed money (inferred):** quiet; **Oxford Square's falls (Wed -5.5%, this morning
+  -5.8%) match its monthly dividend (about 5.1%, dated the 16th in Sep, Oct, Nov; no December date
+  posted yet), so I withdrew it from last night's list of three funds that kept falling.** Bitcoin-linked
+  stocks +5% to +10% with bitcoin +3.3%. Singles: MillerKnoll (carried), T1 Energy (-14.1%; sale priced at
+  about $80.25M, a quarter of its market value), SS&C (joins the S&P MidCap 400 on Tue Dec 22). Britain's
+  central bank held at 4%; the euro area's decision not read. Explorer Version 62. Desk score unchanged
+  (7 judged, Brier 0.209).
 - Wed 2026-12-16, the close (scan of Dec 16 recorded: 2,453 stocks, 84 left out; **the first recorded scan
   since Dec 14**; watch 04:26Z Dec 17). The market kept a gain at the close for the first time this week
   (SPY +1.1% after -1.3%; QQQ +2.0%). After hours: 1 outside 9-in-10 (MillerKnoll -17.9% on a cut year), 5

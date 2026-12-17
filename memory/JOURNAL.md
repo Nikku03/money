@@ -784,3 +784,26 @@ calls).
 - Desk score: 7 judged, 5 right of 7, Brier 0.209. "Right" counts the event happening: the two newest calls
   gave a 5% move in Nu Skin and Modexus a 6% and 7% chance and neither moved that much.
 
+## 2026-12-17 the before-open check of Thursday (fired 13:10Z)
+
+- Watch 13:32Z against the Dec 16 scan: 4 outside 9-in-10, 10 outside 2-in-3; a market-wide move flagged
+  (the funds +1.3% and +1.9% do show it; the futures line read +2.2% against +1.2% to +1.3% on a market
+  page: the older-bar weakness again).
+- Desk note `research/desk/2026-12-16/2026-12-17T1332Z.json`: six themes, three singles, seven
+  unexplained, no calls. Builder `mknote_pre1217.py` in the scratchpad; new helper `pre.py` prints any
+  stock's move since the close from the latest explorer build (percent only; `--top N` for the extremes).
+- Read first-hand: Accenture's, General Mills' and CarMax's results releases on their 8-Ks; T1 Energy's
+  prospectus supplement. Read as copied by a news site: Merck's and Moderna's release, T1's pricing
+  release, the index provider's release on SS&C. Records: the Bank of England's site (rate held at 4%),
+  the Senate banking committee's hearing page (export controls, 9:00 in Washington).
+- Not read: the euro area's decision (its site still showed September's rates), FactSet's release,
+  Methode's 8-Ks, FuelCell's results, jobless claims. Three Yahoo pages marked themselves paywalled and
+  were left alone.
+- **Dividend lesson again:** a fresh read of dividend dates showed Oxford Square's monthly pattern (the
+  16th, about 5.1% of its price) with no December date posted, while it fell 5.5% on Wednesday and 5.8%
+  before the open. Last night's note counted it among three funds still falling; this note withdraws it
+  until the date is posted.
+- The Artifact tool refused the explorer publish until the published `data.json` had been read in this
+  session (after a context summary it no longer counts the earlier publish): read it with action read
+  and path data.json, then publish. Version 62.
+
