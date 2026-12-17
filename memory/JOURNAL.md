@@ -745,3 +745,42 @@ calls).
   a move into Tuesday's and today's parts in percent.
 - Desk score unchanged: 7 calls, 5 judged, 5 right; under 30 it says nothing. Explorer Version 60 (213
   strings scrubbed; two headlines withheld, one for a price target and one for a bitcoin price).
+
+## 2026-12-16 the after-close check of Wednesday (fired 03:23Z Dec 17)
+
+- Wednesday's closes were posted (20 of 20), so the scan recorded: `research/scans/2026-12-16.json`, 2,453
+  stocks, 84 left out, the first since Dec 14. `scan score`: 22 judged, mean 62.0% / 88.2%; the Dec 9-16
+  reading held 42.7% / 75.1%. `scan score` took over ten minutes this time: run it in the background.
+- Watch 04:26Z: 1 outside 9-in-10 (MLKN), 5 outside 2-in-3 (MLKN, MCHB, OSK, LEN, TE). It flagged a
+  market-wide move because its futures line read +2.5% (an older bar) while the index funds were +0.1% to
+  +0.3% after hours; the oil line (+5.1%) has the same weakness. Said so in the note.
+- Desk note `research/desk/2026-12-16/2026-12-17T0426Z.json`: four themes (housing verified; AI hardware
+  reported; borrowed money inferred; drug data verified), five singles (MLKN, TE, IEP, EGHT, BKV), eleven
+  unexplained, no calls.
+- Cases: eaf1278e (Praxis's FDA letter) moved from press only to FIRST-HAND on its 8-K of 21:01Z; new case
+  b8bd3607 (Lennar's quarter and guidance), first-hand on its release exhibit.
+- **The test named at midday for the borrowed-money theme failed to confirm either cause.** Treasury's own
+  curve (read through the engine's source module; the Treasury's page shows no rows to the page reader and
+  its CSV is refused as "not a web page", so the note cites the page without a quote): two-year 4.72, 4.67,
+  4.71 on Dec 14, 15, 16; 10-year 4.86, 4.84, 4.90. HYG and JNK were flat on both days. A market page gave
+  Wednesday's 10-year as 4.84% (Tuesday's figure): the record contradicts it.
+- **A mistake of mine, corrected in the note:** the midday note said FS KKR had no dividend date this
+  week; the chart's dividend events now show Dec 16 (about 4.3%). ARMOUR was ex-dividend Dec 15 too. From
+  now on use dividend-adjusted closes for every group table: `daymoves.py` in the scratchpad reads the
+  bank's adjusted closes for all scan stocks (Tuesday, Wednesday, two sessions) and `divs.py` lists
+  dividend dates as a percent of price. `qcheck.py` tests quotes with the detective's reader before
+  `desk check`.
+- Read and used: Lennar's 8-K exhibit, MillerKnoll's, Praxis's 8-K, Prospect's 424B5, Brighthouse's 8-K
+  (a loan), Flex's 8-K (Axiom's $2.0bn preferred done; separation Jan 4), 8x8's S-3, an exit Schedule 13D
+  on Immersion (the holder is not named in the note), BKV's and EyePoint's 8-Ks, GRAIL's 424B5, the Census
+  retail-sales page, the builders' index page. Several market pages carried claims about a chief
+  executive's private life: not recorded, not repeated.
+- Refused and respected: the Yahoo page marked paywalled (the close's market summary), Yahoo `/m/` pages
+  (robots), marketbeat (bot check).
+- Other records: `ripple record` (30 stocks against their waves); `expect radar --report 2026-12-17
+  --confirmed --record` (ACN, FDS, GIS; LEN already out); `fdadates read/build/calendar/score` (2
+  decisions closed; says nothing; Corcept's and Praxis's stale dates still listed); `brain check` 0 errors,
+  29 warnings. Explorer Version 61 (206 strings scrubbed, no dollar signs left).
+- Desk score: 7 judged, 5 right of 7, Brier 0.209. "Right" counts the event happening: the two newest calls
+  gave a 5% move in Nu Skin and Modexus a 6% and 7% chance and neither moved that much.
+

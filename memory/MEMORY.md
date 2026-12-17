@@ -604,8 +604,33 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-14/2026-12-16T1736Z.json`, midday Wednesday)
+## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T0426Z.json`, the close of Wednesday)
 
+- Wed 2026-12-16, the close (scan of Dec 16 recorded: 2,453 stocks, 84 left out; **the first recorded scan
+  since Dec 14**; watch 04:26Z Dec 17). The market kept a gain at the close for the first time this week
+  (SPY +1.1% after -1.3%; QQQ +2.0%). After hours: 1 outside 9-in-10 (MillerKnoll -17.9% on a cut year), 5
+  outside 2-in-3 (Lennar -7.3%). The watch flagged a market-wide move that rests on its futures line
+  (+2.5%, counting from an older bar): not taken at its word. Note: four themes, five singles, eleven
+  unexplained, no calls. **Housing (verified, case b8bd3607 first-hand):** Lennar's orders -20%, gross
+  margin 12.2% against 17.0%, and it guides the first quarter to a gross margin of about 11% with selling
+  costs of about 11% (about break-even on homes, my arithmetic), 70,000 deliveries in fiscal 2027 against
+  77,670; builders' index 24; the 10- and 30-year yields +0.06 on Wednesday. **AI hardware (reported):** the
+  gain held and widened (Jabil +21.0% at the close; Nvidia +3.4%, still -0.3% over two sessions); a survey
+  has 56% of fund managers expecting a large AI spender to cut within six months. **Borrowed money, tested
+  (inferred):** the two-year yield FELL on Tuesday (4.72 -> 4.67 -> 4.71 by the Treasury's curve) and the
+  junk-bond funds were flat both days, so neither rates nor a broad credit scare explains it; on Wednesday
+  the group split three ways (credit funds mostly stopped except Prospect, PennantPark and Oxford Square;
+  mortgage trusts fell with long yields; hotel trusts fell with no news). Prospect sells $25M more of its
+  8.95% notes due 2031; Brighthouse arranged a $750M bank loan to repay its 3.70% notes due June 2027; 8x8
+  registered a $75M shelf. **My midday statement that FS KKR had no dividend date was wrong** (ex-dividend
+  Dec 16, about 4.3%); the note says so. **Drug data (verified):** Praxis's 8-K is on file, case eaf1278e
+  now first-hand; GRAIL filed to sell $300M of stock hours after rising 14%. Still not on file: Micron's
+  Apple agreement (case 939191a9), Capricor's 8-K. Desk score: 7 judged, 5 right of 7, Brier 0.209 (the Nu
+  Skin and Modexus calls gave a 5% move a 6% and 7% chance and no such move came); under 30 it says nothing.
+  Scan score: 22 judged, mean 62.0% and 88.2%; Dec 9-16 held 42.7% and 75.1%, the fifth poor reading in a
+  row. Explorer Version 61. Thursday: Accenture, FactSet, General Mills before the open; Britain's and the
+  euro area's central banks; Micron after the close (M1: middle 6.0%, 36% chance of more than the 8.2%
+  priced).
 - Wed 2026-12-16, midday (watch 17:36Z, **still against the Dec 14 scan**). SPY -0.7%, QQQ +0.3%, IWM -1.4%
   since Monday's close (about +0.5%, +1.0%, +0.2% on the day); 23 outside 9-in-10, 204 outside 2-in-3 (175 of
   the 223 flagged are down); no market-wide move, no rising fear. Note: five themes, ten singles, eight
