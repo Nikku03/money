@@ -921,3 +921,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   10 x 10 grid the two budgets agreed within 0.003. A8 FAILS: I declared the tables would beat the walk on a
   line at 16 steps (off by more than 0.001) and it was off by 0.0005.
 - Memory notes: "The aim" and "Experiment 43" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-17 the branches in our tables, and meeting in the middle (quantum machine, experiment 44)
+
+- The person: "But our model can handle branching, so can we use our model capabilities to handle large
+  branchings".
+- `research/quantum/branch_run.py`: the walked-back question held as a row of small tables (four letters a
+  unit) instead of a list of strings; and the machine run forward half-way in its tables joined with the
+  question walked back half-way in its tables. Checked against the full list (small machines) and against the
+  machine's own tables on a line of 100 (20 steps).
+- Practice showed one first guess wrong (that the tables match the list within a factor of two at equal
+  memory: in one draw they were 8.5 times worse at one depth), changed before the readings were committed
+  (1301771).
+- Run once: seven of eight hold. At equal memory neither way of holding the branches wins; meeting in the
+  middle gave 20 steps to 0.000008 in 0.4 seconds a question, and 32 steps with two splits agreeing to
+  0.0004. B2 FAILS: I declared the question's tables double their side for 7 steps; they doubled for 6.
+- Memory notes: "Experiment 44" under the quantum machine. No Drive upload, as before.

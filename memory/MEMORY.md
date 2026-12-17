@@ -1839,6 +1839,44 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     machine: it tells what one or two qubits do, not what all of them do together, and with wild turns each
     qubit alone soon looks like a coin flip, because what the machine knows has moved into the joint pattern.
     Say A8 plainly: I expected the tables to beat it on a line by 16 steps and on this draw they did not.
+- Experiment 44, the branches held in our tables, and meeting in the middle (2026-12-17;
+  `research/quantum/branch_run.py`, `out/branch_run.out`; readings B1-B8 committed in 1301771 before the run,
+  after practice on another seed (`out/branch_practice.out` is the first pass as it ran; the marks it showed
+  wrong are named in the docstring); 322 seconds). The person, after experiment 43: "But our model can handle
+  branching, so can we use our model capabilities to handle large branchings". Seven readings hold, one
+  FAILS (B2). 100 units in a line, wild turns, five one-unit questions; the truth is the machine's tables.
+  - TABLES (known: a matrix product operator in the Heisenberg picture): the walked-back question's branches
+    held as a row of small tables (one for each unit, picked by its letter I, X, Z or Y) instead of a list of
+    strings. Right with nothing dropped (1.8e-15; B1). At the same memory neither way won (B3 holds): a side
+    of 64 (128,000 to 272,000 numbers) was off by 0.00015, 0.00121, 0.00304 at 12, 16, 20 steps, 100,000
+    strings (300,000 numbers) by 0.00012, 0.00242, 0.00168. More memory helps the tables (B4): a side of 128
+    (up to 901,000 numbers) 0.00001, 0.00014, 0.00071, 6 seconds a question at 20 steps.
+  - B2 FAILS as declared: the side the question's tables need (12 digits) was 1, 2, 4, 8, 16, 32, 44, 75, 112,
+    155, 225, 329, 479 after 1 to 13 steps back; I had declared that it doubles through 7 steps and it gave
+    44, not 64, at the seventh. The other half of B2 was so: it was larger than the machine's largest side at
+    8 steps (75 against 64) and at 12 (329 against 165). The question tangles faster than the machine.
+  - MEET (known: the mixed Schroedinger-Heisenberg picture): the machine run forward through the first half
+    of the steps in its own tables (light: 1e-8 dropped at a cut), the question walked back through the
+    second half in its tables (side up to 128), joined in the middle. 16 steps as 8 + 8: off the truth by
+    0.000004, 0.1 seconds a question; 20 steps as 10 + 10: 0.000008, 0.4 seconds, from 223,180 numbers for
+    the machine's half (its full exact tables at 20 steps: 29.7 million) (B5). At 20 steps that is about 200
+    times closer than the list and 90 times closer than the question's tables alone (B6). The 41 units around
+    the asked one, run alone, give the same eight digits (B7: size is free).
+  - BEYOND the truth (B8, a gauge): 24 steps worked out as 12 + 12 and as 14 + 10 agreed to 0.00006; 32 steps
+    as 16 + 16 and as 20 + 12 to 0.00041 (4 seconds a question). 40 steps as 20 + 20 took 9 seconds a question
+    and has nothing to be checked against. For scale: the machine's own tables held 10 million numbers at 16
+    steps and by experiment 42's growth would ask for about 1.2e10 at 32 steps and 4.3e11 at 40.
+  - Limits: a line only (on a grid the tables want a sheet, not built here); one-unit questions, never a
+    whole outcome; with wild turns the chances at 24 to 40 steps were within 0.03 of a half, so the answers
+    are small leans; no truth past 20 steps (two splits agreeing is a check of the method against itself);
+    one draw; gentle turns not run; nothing ran on a quantum computer; nothing new to science.
+  - How to say it: yes, and the good part is not where it first looks. Holding the question's branches in
+    our tables instead of a list is no clear gain at the same memory, because the question tangles faster
+    than the machine does. The gain is sharing the work: the machine goes forward half-way in its tables,
+    the question comes back half-way in its tables, and they meet. Each carries half the steps, so the reach
+    about doubles: 20 steps to five digits in half a second, 32 steps with two splits agreeing to 0.0004,
+    for one qubit's chance on a line. Say B2 plainly: I said the question's tables double for seven steps
+    and they doubled for six.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
