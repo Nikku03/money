@@ -807,3 +807,22 @@ calls).
   session (after a context summary it no longer counts the earlier publish): read it with action read
   and path data.json, then publish. Version 62.
 
+
+## 2026-12-17 the midday check of Thursday (fired 17:13Z)
+
+- Watch 17:34Z against the Dec 16 scan (2,453 checked; 7 outside 9-in-10, 46 outside 2-in-3; market-wide
+  flagged). Desk note `research/desk/2026-12-16/2026-12-17T1734Z.json`: six themes, nine singles, eleven
+  unexplained, no calls. Desk score unchanged: 7 judged, 5 right, Brier 0.209, says nothing under 30.
+- What I got wrong this morning and said so in the note: I called Accenture's report good from its
+  bookings and its unchanged year and did not set its next-quarter revenue range against expectations;
+  the stock turned on that range (+5.2% before the open, -2.5% at midday). I also wrote the builders
+  were 2% lower before the open; by midday they were flat (thin pre-market prints).
+- Corrected before recording: "five new stocks outside 9-in-10" was six (T1 Energy too); I dropped a
+  claim that Methode had recovered its whole Dec 10 fall, because the case file's daily moves and its
+  market value figures did not agree; Lennar's delivery plan is a news page's figure, not first-hand.
+- New helper in the scratchpad: `links.py URL PATTERN` lists a page's links (used to find the ECB's
+  decision page and the Senate testimony PDF from the pages themselves, never from memory).
+- A second price source (the Stocklake connector, delayed quotes) is a quick check that a large
+  unexplained move is not a stray print; used for Arbor and Rackspace.
+- The explorer needed one headline withheld by hand (it stated a share-price target). Version 63.
+- Commit 2595e42 (watch, note, attention record).

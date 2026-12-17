@@ -604,8 +604,32 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T1332Z.json`, before the open Thursday)
+## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T1734Z.json`, midday Thursday)
 
+- Thu 2026-12-17, midday (watch 17:34Z against the Dec 16 scan). SPY +2.8%, QQQ +3.8%, IWM +2.1%, VIX
+  -12.3%; market-wide flagged, fear not; 7 outside 9-in-10 and 46 outside 2-in-3 of 2,453. The gain came
+  with HIGHER yields (10-year +0.08 pt, reported 4.98%; jobless claims 181,000; import prices +0.8%;
+  housing starts 1.19M, -7.1% y/y) and the ECB raised its three rates 25bp (deposit 2.75% from Dec 23; its
+  release, read). Note has no calls. Themes: (1) AI hardware extended (chip median +6.1%) on Beijing's
+  account of a leaders' call that a U.S. official is reported to say changes no policy; Micron-Wolfspeed
+  is on file from Wolfspeed's 8-K ($200.0M equity at a 20% premium + $125M prepaid fees = $325M of the
+  $600M; rest not found), Micron's $25bn New York packaging plan (2031); nothing of it is revenue; Micron
+  reports tonight. (2) Housing: the pre-market gap closed (builders flat, Lennar -2.1%): about what the
+  market and the yield imply; starts and permits fell. (3) Reports: ACCENTURE REVERSED +5.2% -> -2.5% on
+  its next-quarter range ($17.85-18.5bn, midpoint 2.6% under the $18.66bn expected; in its own release,
+  which I had read without weighing that table) - the morning's kill, met; FactSet +1.1%; CarMax +14.2%;
+  General Mills flat. Lesson: read the outlook table against expectations; a pre-market move is
+  provisional. (4) Moderna +22.1% still with no figure for the benefit. (5) Borrowed money, my main
+  inference: relief, not repair - lenders' median +3.1% and the most indebted, most fallen stocks rose
+  most with nothing on file (Arbor +37.1%, Rackspace +22.1%, Uniti +14.4%, Xerox +13.5%; a second price
+  source confirmed Arbor and Rackspace) while credit funds mostly lag and Prospect pays 8.95% ($25M more
+  notes, on file). OXFORD SQUARE -11.3% after -6.0%: about 17% in two sessions, no dividend date, no
+  filing - not a dividend; unexplained. (6) Bitcoin stocks +6% to +14% with bitcoin +5.1%. Singles
+  verified: MillerKnoll -23.3%, Methode +38.4% (sells Hetronic for about $100M cash, about half its
+  market value), Innovative Aerosystems +25.2% (results; the scan did not know its report date),
+  Wolfspeed +35.7%, T1 Energy -27.8%. This morning's unexplained pre-market marks (Trupanion, TKO, SPX,
+  Oshkosh, Mechanics) faded: prints on few trades. Leads: Senate testimony is a PDF the reader does not
+  open; the Census page gave no figures. Explorer Version 63.
 - Thu 2026-12-17, before the open (watch 13:32Z against the Dec 16 scan). SPY +1.3%, QQQ +1.9% before
   the open; 4 outside 9-in-10 (MillerKnoll -16.8%, Moderna +22.4%, Trupanion +10.8%, SS&C +7.7%), 10
   outside 2-in-3. Note: six themes, three singles, seven unexplained, no calls. **AI hardware (reported)**
