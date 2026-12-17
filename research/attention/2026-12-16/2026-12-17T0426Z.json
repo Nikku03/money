@@ -1,0 +1,745 @@
+{
+ "check": "2026-12-17T0426Z",
+ "asof": "2026-12-16",
+ "built_at": "2026-12-17T04:31:21Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 102,
+ "focus": [
+  {
+   "t": "LEN",
+   "company": "LENNAR CORP /NEW/",
+   "move": -0.07331474331474341,
+   "z": -3.022830625591985,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5696516248255056,
+   "parts": {
+    "surprise": 0.079,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "113 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ],
+   "attention": 0.15544753987260598,
+   "bars": 17,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T21:34:25Z",
+     "title": "Investor Relations",
+     "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+     "key": [
+      "Fourth quarter net earnings attributable to Lennar in 2026 were $14 million, or $0.06 per diluted share, compared to $490 million, or $1.93 per diluted share in the fourth quarter of 2025.",
+      "Excluding mark-to-market losses on technology investments of $66 million and inventory impairments of $163 million, fourth quarter net earnings attributable to Lennar in 2026 were $186 million, or $0.79 per diluted share.",
+      "Excluding mark-to-market gains on technology investments of $123 million and a one-time loss of $156 million on the Millrose Properties, Inc. (\"Millrose\") exchange offer, fourth quarter net earnings attributable to Lennar in 2025 were $514 million, or $2.03 per diluted share.",
+      "Net earnings attributable to Lennar for the year ended November 30, 2026 were $832 million, or $3.44 per diluted share, compared to $2.1 billion, or $7.98 per diluted share, for the year ended November 30, 2025.",
+      "Excluding mark-to-market losses of $128 million on technology investments, inventory impairments of $263 million and one-time items of $39 million, net, in the Company's Financial Services segment, net earnings attributable to Lennar for the year ended November 30, 2026 were $1.1 billion, or $4.53 per diluted share.",
+      "Excluding mark-to-market gains on technology investments of $130 million and one-time loss of $156 million on the Millrose exchange offer, net earnings attributable to Lennar for the year ended November 30, 2025 were $2.1 billion, or $8.06 per diluted share."
+     ],
+     "text": "EX-99.1 2 ex991-20261130x8kq4.htm EX-99.1 Exhibit 99.1 Contact: Jorge Almeida Investor Relations Lennar Corporation (305) 485-4129 FOR IMMEDIATE RELEASE Lennar Reports Fourth Quarter and Fiscal 2026 Results 2026 Fourth Quarter Highlights \u2022Net earnings per diluted share of $0.06 ($0.79 excluding mark-to-market losses on technology investments and inventory impairments) \u2022Net earnings of $14 million \u2022New orders decreased 20% year over year to 15,954 homes \u2022Backlog of 13,363 homes with a dollar value of $4.7 billion \u2022Deliveries decreased 16% year over year to 19,448 homes \u2022Total revenues of $7.6 billion \u2022Homebuilding operating earnings of $177 million \u25e6Gross margin on home sales of 12.2% (14.4% excluding inventory impairments) \u25e6S,G&A expenses as a % of revenues from home sales of 10.1% \u2022Financial Services operating earnings of $65 million \u2022Multifamily operating loss of $6 million \u2022Lennar Other operating loss of $85 million \u2022Homebuilding cash and cash equivalents of $1.3 billion \u2022No outstanding borrowings under the Company's $3.795 billion revolving credit facility \u2022Issued $300 million of 5.700% senior notes due 2029 and $300 million of 5.950% senior notes due 2032 \u2022Homebuilding debt to total capital of 16.6% 2026 Fiscal Year Highlights \u2022Net earnings per diluted share of $3.44 ($4.53 excluding mark-to-market losses on technology investments, inventory impairments and one-time items in the Company's Financial Services segment) \u2022Net earnings of $832 million \u2022New orders decreased 8% year over year to 77,097 homes \u2022Deliveries decreased 6% year over year to 77,670 homes \u2022Total revenues of $30.3 billion \u2022Homebuilding operating earnings of $1.5 billion \u25e6Gross margin on home sales of 14.7% (15.6% excluding inventory impairments) \u25e6S,G&A expenses as a % of revenues from home sales of 9.6% \u2022Redeemed $400 million of 5.25% senior notes due June 2026 \u2022Repurchased 10 million shares of Lennar common stock for $940 million (more) 2-2-2 Miami, December 16, 2026 -- Lennar Corporation (NYSE: LEN and LEN.B), one of the nation\u2019s largest homebuilders, today reported results for its fourth quarter and fiscal year ended November 30, 2026. Fourth quarter net earnings attributable to Lennar in 2026 were $14 million, or $0.06 per diluted share, compared to $490 million, or $1.93 per diluted share in the fourth quarter of 2025. Excluding mark-to-market losses on technology investments of $66 million and inventory impairments of $163 million, fourth quarter net earnings attributable to Lennar in 2026 were $186 million, or $0.79 per diluted share. Excluding mark-to-market gains on technology investments of $123 million and a one-time loss of $156 million on the Millrose Properties, Inc. (\"Millrose\") exchange offer, fourth quarter net earnings attributable to Lennar in 2025 were $514 million, or $2.03 per diluted share. Net earnings attributable to Lennar for the year ended November 30, 2026 were $832 million, or $3.44 per diluted share, compared to $2.1 billion, or $7.98 per diluted share, for the year ended November 30, 2025. Excluding mark-to-market losses of $128 million on technology investments, inventory impairments of $263 million and one-time items of $39 million, net, in the Company's Financial Services segment, net earnings attributable to Lennar for the year ended November 30, 2026 were $1.1 billion, or $4.53 per diluted share. Excluding mark-to-market gains on technology investments of $130 million and one-time loss of $156 million on the Millrose exchange offer, net earnings attributable to Lennar for the year ended November 30, 2025 were $2.1 billion, or $8.06 per diluted share. Stuart Miller, Executive Chairman, Chief Executive Officer, and President of Lennar, stated, \"In a housing market that weakened throughout the year, Lennar stayed true to its operating strategy in fiscal 2026. We delivered 77,670 homes, generated $28.9 billion of home sales revenues and earned $832 million, or $3.44 per share, and excluding one-time items, $4.53 per share. By maintaining volume, we lowered our construction cost per square foot by approximately 6% for the year, shortened our cycle time to 120 days from 130 days, but held our incentives below last year's level at 12.9% of revenues. We also returned $1.4 billion to shareholders through $940 million of share repurchases and $484 million of dividends.\u201d \u201cOur fourth quarter results reflect a market that continued to materially deteriorate. Average mortgage rates rose meaningfully through the quarter, while homebuyer confidence eroded, driven by interest rates, inflation, and a combative mid-term election. Both our primary retail buyers as well as commercial \u2018single-family for rent\u2019 and \u2018build-to-rent\u2019 purchasers slowed purchase decisions.\u201d \u201cAgainst that backdrop, we delivered 19,448 homes at an average sales price of $378,000 and generated 15,954 new orders. Gross margin was 12.2%, or 14.4% before $163 million of community impairments, and earnings were $0.06 per share, or $0.79 per share excluding one-time items. As volume has been held back by market conditions, homesites are being held materially longer under our various option agreements, which has increased our land costs, lowered our margins and contributed to impairments. Additionally, we saw a small uptick in cycle time and building costs in the quarter as immigration enforcement became more prevalent.\u201d \u201cOur balance sheet remains a source of stability. We ended the year with $1.3 billion of cash, no borrowings on our revolver and homebuilding debt to total capital of 16.6%. Additionally, we control 97% of our 488,000 homesites through option agreements and pending purchase contracts rather than owning them. With a continued 3-3-3 focus on building volume with the highest quality, at a cost that enables us to meet demand at affordability, we are well positioned to manage through this difficult market, and to benefit as conditions stabilize.\u201d \u201cAs we look ahead to 2027, we will give very limited guidance as the market c"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-reports-q4-earnings-233002604.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T23:30:02Z",
+     "key": [
+      "EPS came in at $0.79, compared to $2.03 in the year-ago quarter.",
+      "The reported revenue represents a surprise of -11.23% over the Zacks Consensus Estimate of $8.61 billion.",
+      "With the consensus EPS estimate being $1.44, the EPS surprise was -45.14%.",
+      "Here is how Lennar performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Backlog - Homes: 13,363 compared to the 14,353 average estimate based on four analysts.",
+      "Revenue- Lennar Other: $19.62 million compared to the $22.6 million average estimate based on three analysts.",
+      "View all Key Company Metrics for Lennar here>>> Shares of Lennar have returned -13.2% over the past month versus the Zacks S&P 500 composite's -8.7% change."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,071.00 +38.25 +0.54% Dow Futures 48,424.00 +105.00 +0.22% Nasdaq Futures 26,766.00 +245.75 +0.93% Russell 2000 Futures 2,631.20 +5.80 +0.22% 10-Yr Bond 4.8950 +0.0560 +1.16% VIX 23.77 -1.63 -6.42% Bitcoin USD 45,015.96 +24.05 +0.05% Gold 3,701.20 +62.40 +1.71% Crude Oil 79.97 +1.63 +2.08% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT Lennar (LEN) Reports Q4 Earnings: What Key Metrics Have to Say Zacks Equity Research Wed, December 16, 2026 at 3:30 PM PST 3 min read LEN -8.90% For the quarter ended November 2026, Lennar (LEN) reported revenue of $7.65 billion, down 18.4% over the same period last year. EPS came in at $0.79, compared to $2.03 in the year-ago quarter. The reported revenue represents a surprise of -11.23% over the Zacks Consensus Estimate of $8.61 billion. With the consensus EPS estimate being $1.44, the EPS surprise was -45.14%. While investors scrutinize revenue and earnings changes year-over-year and how they compare with Wall Street expectations to determine their next move, some key metrics always offer a more accurate picture of a company's financial health. Since these metrics play a crucial role in driving the top- and bottom-line numbers, comparing them with the year-ago numbers and what analysts estimated about them helps investors better project a stock's price performance. Here is how Lennar performed in the just reported quarter in terms of the metrics most widely monitored and projected by Wall Street analysts: Backlog - Homes: 13,363 compared to the 14,353 average estimate based on four analysts. Deliveries - Average sales price - Total: $378.00 versus the four-analyst average estimate of $373.82. Active Communities - Total: 1,778 versus the four-analyst average estimate of 1,772. Deliveries - Homes: 19,448 compared to the 22,732 average estimate based on four analysts. New orders - Homes: 15,954 compared to the 19,853 average estimate based on four analysts. Revenue- Financial Services: $204.22 million compared to the $241.92 million average estimate based on five analysts. The reported number represents a change of -33.9% year over year. Revenue- Homebuilding- Sales of homes: $7.34 billion versus $8.27 billion estimated by five analysts on average. Compared to the year-ago quarter, this number represents a -17.1% change. Revenue- Homebuilding: $7.38 billion compared to the $8.38 billion average estimate based on four analysts. The reported number represents a change of -17% year over year. Revenue- Homebuilding- Other homebuilding: $7.42 million versus $7.7 million estimated by three analysts on average. Compared to the year-ago quarter, this number represents a -19.6% change. Revenue- Multifamily: $47.13 million versus $92.67 million estimated by three analysts on average. Compared to the year-ago quarter, this number represents a -70.3% change. Revenue- Lennar Other: $19.62 million compared to the $22.6 million average estimate based on three analysts. The reported number represents a change of +32.2% year over year. Revenue- Homebuilding- Sales of land: $28.21 million versus $18.02 million estimated by three analysts on average. Compared to the year-ago quarter, this number represents a +33.1% change. View all Key Company Metrics for Lennar here>>> Shares of Lennar have returned -13.2% over the past month versus the Zacks S&P 500 composite's -8.7% change. The stock currently has a Zacks Rank #5 (Strong Sell), indicating that it could underperform the broader market in the near term. Want the latest recommendations from Zacks Investment Research? Today, you can download 7 Best Stocks for the Next 30 Days. Click to get this free report Lennar Corporation (LEN) : Free Stock Analysis Report This article originally published on Zacks Investment Research (zack"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/19a4b048-f1ea-34d8-b69e-138f74660c6b/lennar-stock-sinks-as-housing.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...urprise Reason Xenon ... Catapulted 27%\"; \"Axsome Sinks 10% as Chief Commercial Officer Resigns\" (a public-role fact only); \"$500,000 Home, $325 More A Month: Will Builders Pay?\" (LEN feed). No new headlines for LAD; few for AXP/COF/HD/IEP/ALL/MET. None of these pages has been read yet. 6. All user messages:..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...); none from ORCL, NVDA, NET, CRWV, AMD, MU, AVGO, COF, AXP, SYF, ALL, MET, PFG, APO, PRU, LNC, BHF, CVI, ANNX, ABSI, XENE, PRAX, HEI, NDSN, WOR, IRDM, RKLB, FSK, ARCC, ACI, KMTS, LEN, GIS, WOLF. - `ripple record` for 2026-12-15 done; `ripple score` printed its counts (not to be interpreted before 30 weekly readings). - `memory save` EXIT 0 (1,016 new passages embedded); Drive set 2026-12-16 uploaded (18 files). - Explorer Version 59 pu..."
+    },
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "- Rates and big purchases (continuing, verified on f:THO:1): THO \u221210.6%, FOXF \u22126.3% (c2, p:FOXF~THO), WGO \u22124.7%, PHM \u22124.0%, TOL \u22125.2%, DHI \u22123.0%, LEN \u22123.6%, LTH \u22124.0%; Reuters (wifc URL, read; quotes \"The PHLX Housing Index was at two-week lows, down 1.9%\", \"industrials and materials lost nearly\"; Toll \u22124.7%, D.R. Horton \u22122.5%, Lennar \u22123.4%). The 10-year yield is slightly lower today, so today's falls a..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.022830625591985,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DHI",
+      0.88,
+      -0.0266
+     ],
+     [
+      "PHM",
+      0.86,
+      -0.01787
+     ],
+     [
+      "KBH",
+      0.82,
+      -0.01379
+     ],
+     [
+      "MTH",
+      0.81,
+      -0.00333
+     ],
+     [
+      "TOL",
+      0.8,
+      -0.01931
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MLKN",
+   "company": "MILLERKNOLL, INC.",
+   "move": -0.1787431527941482,
+   "z": -6.267420694280438,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5668811571696756,
+   "parts": {
+    "surprise": 0.468,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "91 stocks moved closely with it over the year"
+   ],
+   "attention": 0.15189979804436235,
+   "bars": 20,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T21:06:41Z",
+     "title": "MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
+     "key": [
+      "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc.",
+      "Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026.",
+      "Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg.",
+      "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+      "Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook.",
+      "We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer."
+     ],
+     "text": "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg. November 28, 2026 November 29, 2025 % Chg. (13 weeks) (13 weeks) (26 weeks) (26 weeks) Net sales $ 940.1 $ 955.2 (1.6) % $ 1,863.5 $ 1,910.9 (2.5) % Gross margin % 38.1 % 39.0 % 39.9 % 38.7 % Adjusted gross margin %* 38.2 % 39.0 % 40.0 % 38.7 % Operating expenses $ 312.6 $ 323.7 (3.4) % $ 646.1 $ 638.3 1.2 % Adjusted operating expenses* $ 301.0 $ 316.3 (4.8) % $ 621.1 $ 624.3 (0.5) % Operating earnings % 4.9 % 5.1 % 5.2 % 5.3 % Adjusted operating earnings %* 6.2 % 5.9 % 6.6 % 6.1 % Earnings per share - diluted $ 0.30 $ 0.35 (14.3) % $ 0.68 $ 0.64 6.3 % Adjusted earnings per share - diluted* $ 0.43 $ 0.43 \u2014 % $ 0.96 $ 0.88 9.1 % *Items indicated represent Non-GAAP measurements; see the reconciliations of Non-GAAP financial measures and related explanations below. \"Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets. Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management. Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook. Complementing this work on cost transformation, we are prioritizing a set of growth initiatives that leverage our leading brands, products, and channels to market. We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer. Second Quarter Fiscal 2027 \u2022Net sales of $940.1 million, down 1.6% as reported and down 1.2% organically*, year-over-year \u2022Orders of $976.5 million, up 0.4% as reported and up 0.9% organically*, year-over-year \u2022Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization \u2022Operating expenses decreased to $312.6 million, and adjusted operating expenses* decreased to $301.0 million, driven primarily by lower incentive compensation, lower selling expense from the lower sales volume, and improved cost management, partially offset by higher new store expense and higher compensation expense \u2022Operating expense special charges of $11.6 million: \u25e6$5.9 million of restructuring charges related to targeted workforce reductions and facility consolidations \u25e6$5.7 million of purchase accounting amortization \u2022Operating margin of 4.9%, compared to 5.1% in the prior year, and adjusted operating margin* of 6.2%, compared to 5.9% in the prior year \u2022Diluted earnings per share of $0.30, compared to $0.35 in the prior year, and adjusted diluted earnings per share* of $0.43, flat with the prior year 1 Second Quarter Fiscal 2027 Cash Flow, Debt, and Liquidity \u2022Liquidity, as of November 28, 2026, of $549.7 million reflected cash on hand and revolving credit facility availability \u2022Cash flow from operations of $59.8 million, compared to $64.6 million in the prior year \u2022Net debt-to-adjusted EBITDA ratio, as defined by our credit facility, of 2.84x \u2022Near-term scheduled debt maturities: \u25e6$14.0 million in fiscal 2027 \u25e6$25.8 million in fiscal 2028 \u25e6$69.6 million in fiscal 2029 Dividend \u2022On October 13, 2026, MillerKnoll's Board of Directors declared a quarterly cash dividend of $0.1875 per share. The dividend is payable on January 15, 2027, to shareholders of record on November 28, 2026 Second Quarter Fiscal 2027 Results by Segment North America Contract \u2022Net sales of $502.2 million, down 1.2%, year-over-year \u2022Orders of $511.4 million, up 0.9%, year-over-year \u2022Operating margin of 9.2% compared to 8.7% in the prior year \u2022Adjusted operating margin* of 10.5%, up 80 basis points compared to prior year, primarily from pricing realization, lower incentive compensation expense, and lower variable selling expense, partially offset by deleverage on lower sales and inflationary cost pressure International Contract \u2022Net sales of $163.0 million, down 4.6% as reported and down 3.5% organically*, year-over-year \u2022Orders of $167.2 million, up 3.2% as reported and up 4.6% organically*, year-over-year \u2022Operating margin of 4.8% compared to 9.3% in the prior year \u2022Adjusted operating margin* of 6.4%, down 330 basis points year-over-year, primarily from deleverage on lower sales and inflationary cost pressure Global Retail \u2022Net sales of $274.9 million, down 0.3% as reported and up 0.1% organically*, year-over-year \u2022Orders of $297.9 million, down 1.9% as reported and down 1.3% organically*, year-over-year \u25e6Orders were down 1.3% in the North America region, year-over-year \u2022Operating margin of 1.9% compared to 1.5% in the prior year \u2022Adjusted operating margin* of 3.1%, up 100 basis points year-over-year, primarily from pricing realization, cost savings, and lower incentive compensation expense, partially offset by the impact from opening new stores \u2022New retail store openings in Q2: DWR store in Tigard, OR, and Herman Miller stores in Palm Desert, CA, Tigard, OR, Cleveland, OH, Jacksonville, FL, and an eighth location in Japan. 2 Third Quarter and Full Fiscal 2027 Outlook The table below presents our selected expectations for the third quarter and full fiscal year 2027 financial operating results: Q3 FY2027 Net sales $928 million to $968 million Gross margin % 37.5% to 38.5% Adjusted operating expenses* $310 million to $320 million Interest and other"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.marketbeat.com/instant-alerts/transcript-what-millerknoll-mlkn-said-on-its-q2-earnings-call-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "refused": "blocked: the page is a bot check; not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/millerknoll-inc-mlkn-q2-2027-222021930.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-16T22:20:21Z",
+     "key": [
+      "GuruFocus News Wed, December 16, 2026 at 2:20 PM PST 4 min read MLKN -18.81% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors.",
+      "Positive Points MillerKnoll Inc (NASDAQ:MLKN) reported strong order growth in the second quarter, with consolidated orders increasing year-over-year.",
+      "MillerKnoll Inc (NASDAQ:MLKN) made progress on its transformation initiative, including the consolidation of brands and streamlining of operations.",
+      "Negative Points MillerKnoll Inc (NASDAQ:MLKN) experienced a decline in net sales year-over-year, reflecting macroeconomic headwinds and softer demand in certain markets.",
+      "MillerKnoll Inc (NASDAQ:MLKN) faced continued challenges in the Americas contract segment, with sales and orders down in the quarter.",
+      "GuruFocus has detected 5 Warning Signs with MLKN."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,071.25 +38.50 +0.55% Dow Futures 48,426.00 +107.00 +0.22% Nasdaq Futures 26,766.75 +246.50 +0.93% Russell 2000 Futures 2,631.20 +5.80 +0.22% 10-Yr Bond 4.8950 +0.0560 +1.16% VIX 23.77 -1.63 -6.42% Bitcoin USD 44,975.45 -16.46 -0.04% Gold 3,700.40 +61.60 +1.69% Crude Oil 79.97 +1.63 +2.08% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT MillerKnoll Inc (MLKN) (Q2 2027) Earnings Call Highlights: Order Growth and Margin Gains Offset ... GuruFocus News Wed, December 16, 2026 at 2:20 PM PST 4 min read MLKN -18.81% This article was generated with AI from the company's earnings call transcript and GuruFocus data, and reviewed by GuruFocus editors. This article first appeared on GuruFocus. Release Date: December 16, 2026 For the complete transcript of the earnings call, please refer to the full earnings call transcript. Positive Points MillerKnoll Inc (NASDAQ:MLKN) reported strong order growth in the second quarter, with consolidated orders increasing year-over-year. The company's gross margin improved compared to the prior year, driven by pricing actions and cost management. MillerKnoll Inc (NASDAQ:MLKN) made progress on its transformation initiative, including the consolidation of brands and streamlining of operations. The company generated solid operating cash flow and reduced its debt balance during the quarter. Management expressed confidence in the long-term outlook, citing healthy demand in key segments and a robust pipeline of projects. Negative Points MillerKnoll Inc (NASDAQ:MLKN) experienced a decline in net sales year-over-year, reflecting macroeconomic headwinds and softer demand in certain markets. The company's operating margin decreased compared to the prior year, impacted by lower sales volume and higher operating expenses. MillerKnoll Inc (NASDAQ:MLKN) faced continued challenges in the Americas contract segment, with sales and orders down in the quarter. The company noted ongoing inflationary pressures and supply chain disruptions that could affect future profitability. Management provided cautious guidance for the third quarter, citing uncertainty in the global economic environment and potential currency headwinds. Q & A Highlights Warning! GuruFocus has detected 5 Warning Signs with MLKN. Is MLKN fairly valued? Test your thesis with our free DCF calculator. Q: Can you walk us through the drivers behind the Q2 results and how you're thinking about the second half of the fiscal year? A: Management (CEO/CFO) noted that Q2 performance reflected continued softness in the contract and international segments, partially offset by resilience in the retail business, with margins supported by cost actions and integration synergies from the Knoll combination. Guidance for the second half assumes gradual improvement in order trends and continued execution on cost-out initiatives. Q: What are you seeing in the contract channel, and how are order trends tracking relative to your expectations? A: Leadership (CEO) indicated that contract demand remains uneven across geographies, with large project activity still delayed by clients' cautious capital spending. The pipeline remains intact, and management expects a slower ramp in the second half rather than a sharp recovery. Q: How much progress have you made on integration synergies, and what's left to capture? A: The CFO highlighted that cost synergies from the MillerKnoll combination are tracking ahead of plan, with savings coming from procurement, footprint consolidation, and SG&A reductions. Additional synergy capture is expected in the coming quarters, with the company reiterating its multi-year synergy target. Q: Can you discuss gross margin performance and the puts and takes for the remainder of the year? A: The CFO attributed margin perfor"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -6.267420694280438,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HNI",
+      0.72,
+      -0.00204
+     ],
+     [
+      "MAS",
+      0.61,
+      -0.0
+     ],
+     [
+      "TILE",
+      0.59,
+      0.0
+     ],
+     [
+      "BLDR",
+      0.59,
+      -0.00814
+     ],
+     [
+      "UFPI",
+      0.57,
+      0.00169
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TE",
+   "company": "T1 Energy Inc.",
+   "move": -0.13888888888888895,
+   "z": -2.1098259415690275,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3168965587677859,
+   "parts": {
+    "surprise": 0.068,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.018916150734762983,
+   "bars": 4,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-launch-proposed-004100616.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T00:41:00Z",
+     "key": [
+      "T1 Energy Announces Launch of Proposed Public Offering T1 Energy Inc.",
+      "Wed, December 16, 2026 at 4:41 PM PST 7 min read TE -9.25% T1 Energy Inc.",
+      "The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering.",
+      "The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2_Austin.",
+      "The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026.",
+      "The Offering is being made only by means of a prospectus which is a part of the effective registration statement."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,070.75 +38.00 +0.54% Dow Futures 48,424.00 +105.00 +0.22% Nasdaq Futures 26,764.50 +244.25 +0.92% Russell 2000 Futures 2,631.20 +5.80 +0.22% 10-Yr Bond 4.8950 +0.0560 +1.16% VIX 23.77 -1.63 -6.42% Bitcoin USD 44,981.48 -10.43 -0.02% Gold 3,700.70 +61.90 +1.70% Crude Oil 79.97 +1.63 +2.08% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. T1 Energy Announces Launch of Proposed Public Offering T1 Energy Inc. Wed, December 16, 2026 at 4:41 PM PST 7 min read TE -9.25% T1 Energy Inc. AUSTIN, Texas and NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\"T1,\" \"T1 Energy,\" or the \"Company\") today announced that it has commenced a public offering (the \"Offering\"), subject to market and other conditions, to offer and sell shares of its common stock (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase shares of its common stock. All of the shares of common stock (or pre-funded warrants in lieu thereof) and accompanying common warrants are being offered by the Company. The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering. D. Boral Capital LLC is acting as exclusive placement agent for the Offering on a reasonable best-efforts basis. The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2_Austin. The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026. The Offering is being made only by means of a prospectus which is a part of the effective registration statement. A preliminary prospectus supplement related to the Offering will be filed with the SEC on December 16, 2026. Copies of the preliminary prospectus supplement and accompanying prospectus, when available, will be filed with the SEC and may be obtained from D. Boral Capital LLC, Attention: Capital Markets, 590 Madison Avenue, 39th Floor, New York, NY 10022, by telephone at (212) 404-7002, or by email at dbccapitalmarkets@dboralcapital.com. Electronic copies of the preliminary prospectus supplement and accompanying prospectus will also be available on the website of the SEC at http://www.sec.gov. Disclosures This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. About T1 Energy T1 Energy Inc. (NYSE: TE) is an energy solutions provider building an integrated U.S. supply chain for solar. In December 2024, T1 completed a transformative transaction, positioning the Company as one of the leading solar manufacturing companies in the U.S., with a complementary solar and storage strategy. Based in the U.S. with plans to expand its operations in America, the Company is also exploring value optimization opportunities across its portfolio of assets in Europe. To learn more about T1, please visit www.T1"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -2.1098259415690275,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IREN",
+      0.42,
+      0.00461
+     ],
+     [
+      "RDW",
+      0.42,
+      0.01431
+     ],
+     [
+      "USAR",
+      0.4,
+      -0.00224
+     ],
+     [
+      "ASTS",
+      0.4,
+      0.01173
+     ],
+     [
+      "EOSE",
+      0.39,
+      -0.00694
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DHI",
+   "company": "HORTON D R INC /DE/",
+   "move": -0.0266,
+   "z": -1.233384395813484,
+   "wave": -0.6442326307296753,
+   "mover": false,
+   "score": 0.302782032984457,
+   "parts": {
+    "surprise": 0.411,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "135 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ],
+   "attention": 0.016817080144180957,
+   "bars": 7,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "- Rates and big purchases (continuing, verified on f:THO:1): THO \u221210.6%, FOXF \u22126.3% (c2, p:FOXF~THO), WGO \u22124.7%, PHM \u22124.0%, TOL \u22125.2%, DHI \u22123.0%, LEN \u22123.6%, LTH \u22124.0%; Reuters (wifc URL, read; quotes \"The PHLX Housing Index was at two-week lows, down 1.9%\", \"industrials and materials lost nearly\"; Toll \u22124.7%, D.R. Horton \u22122.5%, Lennar \u22123.4%). The 10-year yield is slightly lower today, so toda..."
+    }
+   ],
+   "pond": {
+    "wave": -0.6442326307296753,
+    "own": -1.233384395813484,
+    "how": "with the water",
+    "from": [
+     [
+      "LEN",
+      -0.45
+     ],
+     [
+      "MLKN",
+      -0.1
+     ],
+     [
+      "MCHB",
+      -0.05
+     ],
+     [
+      "OSK",
+      -0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "PHM",
+      0.92,
+      -0.01787
+     ],
+     [
+      "LEN",
+      0.88,
+      -0.07331
+     ],
+     [
+      "KBH",
+      0.87,
+      -0.01379
+     ],
+     [
+      "TOL",
+      0.87,
+      -0.01931
+     ],
+     [
+      "MTH",
+      0.87,
+      -0.00333
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TOL",
+   "company": "Toll Brothers, Inc.",
+   "move": -0.01931,
+   "z": -1.005063002827515,
+   "wave": -0.6437049508094788,
+   "mover": false,
+   "score": 0.28375525023562626,
+   "parts": {
+    "surprise": 0.335,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "135 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ],
+   "attention": 0.014351271180465985,
+   "bars": 6,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "...barely moved\"). Themes: (1) \"AI hardware: the day closed where midday left it\" (reported); (2) \"Housing: Toll Brothers says buyers pulled back as mortgage rates rose\" (verified, f:TOL:1; members TOL, KBH, DHI, PHM, LEN); (3) \"Security software: the fall held to the close\" (inferred). Singles: COGT (reported; company release on Yahoo s2, no 8-K yet), USNA (verified, case 371a85da), AGCO (verified, case 7e4521f5). Unexplained: GBDC, AVPT ..."
+    },
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "- Rates and big purchases (continuing, verified on f:THO:1): THO \u221210.6%, FOXF \u22126.3% (c2, p:FOXF~THO), WGO \u22124.7%, PHM \u22124.0%, TOL \u22125.2%, DHI \u22123.0%, LEN \u22123.6%, LTH \u22124.0%; Reuters (wifc URL, read; quotes \"The PHLX Housing Index was at two-week lows, down 1.9%\", \"industrials and materials lost nearly\"; Toll \u22124.7%, D.R. Horton \u22122.5%, Lennar \u22123.4%). The 10-year yield is slightly lower tod..."
+    }
+   ],
+   "pond": {
+    "wave": -0.6437049508094788,
+    "own": -1.005063002827515,
+    "how": "with the water",
+    "from": [
+     [
+      "LEN",
+      -0.39
+     ],
+     [
+      "MLKN",
+      -0.11
+     ],
+     [
+      "OSK",
+      -0.08
+     ],
+     [
+      "MCHB",
+      -0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "PHM",
+      0.9,
+      -0.01787
+     ],
+     [
+      "DHI",
+      0.87,
+      -0.0266
+     ],
+     [
+      "MTH",
+      0.85,
+      -0.00333
+     ],
+     [
+      "KBH",
+      0.83,
+      -0.01379
+     ],
+     [
+      "GRBK",
+      0.8,
+      -0.00921
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PHM",
+   "company": "PULTEGROUP INC/MI/",
+   "move": -0.01787,
+   "z": -0.8882285266098956,
+   "wave": -0.6772757768630981,
+   "mover": false,
+   "score": 0.274019043884158,
+   "parts": {
+    "surprise": 0.296,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ],
+   "attention": 0.01323286448904505,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-08",
+     "kind": "summary",
+     "text": "- Rates and big purchases (continuing, verified on f:THO:1): THO \u221210.6%, FOXF \u22126.3% (c2, p:FOXF~THO), WGO \u22124.7%, PHM \u22124.0%, TOL \u22125.2%, DHI \u22123.0%, LEN \u22123.6%, LTH \u22124.0%; Reuters (wifc URL, read; quotes \"The PHLX Housing Index was at two-week lows, down 1.9%\", \"industrials and materials lost nearly\"; Toll \u22124.7%, D.R. Horton \u22122.5%, Lennar \u22123.4%). The 10-year yield is slightl..."
+    },
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...7%, SNPS +7.8%, AVAV +29.3%, GME +0.2%, NVDA +2.1%, AMD +3.4%, MU +9.7%, AVGO +0.1%, ADBE \u22124.6%, MSFT \u22124.0%, META \u22122.3%, TSLA \u22122.4%, CHTR +2.2%, CMCSA \u22120.5%, THO +1.4%, TOL +2.1%, PHM +2.1%, LEN +0.8%, HELE \u22120.4%, MDGL +7.9%, BLCO \u22121.0%, INSW \u22124.3%, FNF +0.7%, ROP \u22120.0%, SW +1.4%, HLF \u22122.5%, ANNX +6.6%, COGT +1.8%, MSTR +8.6%, COIN +8.9%. (Three of last night's stray prints \u2014 FNF, ROP, SW \u2014 were stray.)..."
+    }
+   ],
+   "pond": {
+    "wave": -0.6772757768630981,
+    "own": -0.8882285266098956,
+    "how": "with the water",
+    "from": [
+     [
+      "LEN",
+      -0.42
+     ],
+     [
+      "MLKN",
+      -0.11
+     ],
+     [
+      "OSK",
+      -0.08
+     ],
+     [
+      "MCHB",
+      -0.06
+     ]
+    ],
+    "reaches": [
+     [
+      "DHI",
+      0.92,
+      -0.0266
+     ],
+     [
+      "TOL",
+      0.9,
+      -0.01931
+     ],
+     [
+      "MTH",
+      0.89,
+      -0.00333
+     ],
+     [
+      "KBH",
+      0.88,
+      -0.01379
+     ],
+     [
+      "LEN",
+      0.86,
+      -0.07331
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "NVR",
+   "score": 0.2652871195350568,
+   "attention": 0.012304160203456378,
+   "reasons": [
+    "130 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ]
+  },
+  {
+   "t": "PEB",
+   "score": 0.25022489264980935,
+   "attention": 0.010852754033374908,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "TSLX",
+   "score": 0.2484528684176192,
+   "attention": 0.01069367031558854,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "PLMR",
+   "score": 0.24736262964879288,
+   "attention": 0.010596954876698678,
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "GRBK",
+   "score": 0.24141772710138612,
+   "attention": 0.01008476459963934,
+   "reasons": [
+    "164 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ]
+  },
+  {
+   "t": "DX",
+   "score": 0.24099390750416394,
+   "attention": 0.010049209749518317,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "ABM",
+   "score": 0.237694911475189,
+   "attention": 0.0097767035406925,
+   "reasons": [
+    "23 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "ARCC",
+   "score": 0.23350035504415034,
+   "attention": 0.009440866149039748,
+   "reasons": [
+    "31 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "LSCC",
+   "score": 0.23269223048788776,
+   "attention": 0.009377501451154213,
+   "reasons": [
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware keeps the morning's gain at midday: Micron +5% on an Apple agreement a day before its report, AMD and network gear +5% to +7%, Nvidia +0.6%; a reported $17 billion chip purchase would be paid for through Nvidia's own financing arrangement\""
+   ]
+  },
+  {
+   "t": "SHOE",
+   "score": 0.2324805905591676,
+   "attention": 0.00936097724587177,
+   "reasons": [
+    "moved against its wave (+1.4 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "RITM",
+   "score": 0.23121459427097174,
+   "attention": 0.009262738345338969,
+   "reasons": [
+    "42 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "AGNC",
+   "score": 0.22397163727665334,
+   "attention": 0.008720196286862072,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "GBDC",
+   "score": 0.22269733546477719,
+   "attention": 0.008628084876954606,
+   "reasons": [
+    "23 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "ORC",
+   "score": 0.2209042635576428,
+   "attention": 0.008500120160879154,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "COF",
+   "score": 0.2207785368195913,
+   "attention": 0.00849121905479876,
+   "reasons": [
+    "75 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ]
+  },
+  {
+   "t": "TTMI",
+   "score": 0.2205391699574757,
+   "attention": 0.008474298299354161,
+   "reasons": [
+    "117 stocks moved closely with it over the year",
+    "in the last note's theme 'Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it'"
+   ]
+  },
+  {
+   "t": "LOW",
+   "score": 0.21880358896040653,
+   "attention": 0.008352615123952026,
+   "reasons": [
+    "181 stocks moved closely with it over the year",
+    "in the last note's theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\""
+   ]
+  },
+  {
+   "t": "FLEX",
+   "score": 0.21767160298837313,
+   "attention": 0.008274193563011262,
+   "reasons": [
+    "117 stocks moved closely with it over the year",
+    "in the last note's theme 'Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it'"
+   ]
+  },
+  {
+   "t": "CLDT",
+   "score": 0.21558145146611873,
+   "attention": 0.008131322118509081,
+   "reasons": [
+    "in the last note's theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.21437333797120275,
+   "attention": 0.008049869821708395,
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme 'Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it'"
+   ]
+  }
+ ]
+}

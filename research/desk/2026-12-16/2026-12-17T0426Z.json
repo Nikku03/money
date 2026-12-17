@@ -1,0 +1,701 @@
+{
+ "asof": "2026-12-16",
+ "at": "2026-12-17T04:26:36Z",
+ "calls": [],
+ "case_sha": "7992e72eacadeb39",
+ "check": "2026-12-17T0426Z",
+ "claims_noted": 12,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +1.8% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.7% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.0% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +5.1% since the close (its usual day: 3.7%)"
+  },
+  "e:LEN": {
+   "text": "LEN expected: before the report: into the report it kept close to the market: -0.9 of its usual months against the market over 21 sessions (-1.4 over 5, -0.2 over 63); 42% below its 52-week high; its usual report move 4.8%, last 5.4%; at its last eight reports it rose 12% of the time, mean -1.00 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 49% rose on the report session (all reports 51%), mean -0.47%; their kinds: surprise up 29, surpris"
+  },
+  "e:MLKN": {
+   "text": "MLKN expected: before the report: into the report it sold off: -1.2 of its usual months against the market over 21 sessions (-1.9 over 5, -0.6 over 63); 31% below its 52-week high; its usual report move 10.0%, last 3.8%; at its last eight reports it rose 50% of the time, mean +0.14 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean -0.75%; their kinds: no reaction 23, relief 21, surprise u"
+  },
+  "f:LEN:1": {
+   "text": "LEN results report (8-K 2.02) at 2026-12-16T21:34Z: Investor Relations -- Exhibit 99.1 Contact: Jorge Almeida Investor Relations Lennar Corporation (305) 485-4129 FOR IMMEDIATE RELEASE Lennar Reports Fourth Quarter and Fiscal 2026 Results 2026 Fourth Quarter Highlights \u2022Net earnings per diluted share of $0.06 ($0.79 excluding mark-to-market losses on technology investments and inventory impairments) \u2022Net earnings of $14 million \u2022New orders decreased 20% year over year to 15,954 homes \u2022Backlog of",
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+  },
+  "f:MLKN:1": {
+   "text": "MLKN results report (8-K 2.02) at 2026-12-16T21:06Z: MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results -- MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Mon",
+   "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+  },
+  "g:MLKN": {
+   "text": "MLKN promised: for the quarter it has just reported it had promised revenue of $972.0 million to $1.01 billion (on 2026-09-22); its record over its last 8 quarterly promises: kept 88%, beat 38%; its habit (-0.4% against the midpoint over its last 4 deliveries on file) put the delivery near $988.2 million; its new promise for the next quarter is $928.0 million to $968.0 million, which asks for +2% over the year-ago quarter after -3% in its last quarter on file; its promise for the year is $3.76 b"
+  },
+  "h:LEN": {
+   "text": "LEN against the market, last sessions: 12-10 -2.2%, 12-11 +0.1%, 12-14 -3.1%, 12-15 -0.9%, 12-16 -2.7%"
+  },
+  "h:MLKN": {
+   "text": "MLKN against the market, last sessions: 12-10 -3.4%, 12-11 +2.5%, 12-14 -8.5%, 12-15 +0.2%, 12-16 -1.8%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.2%, Nasdaq 100 (QQQ) +0.3%, Russell 2000 (IWM) +0.1%, S&P 500 futures +2.5%, VIX +0.0% (after the close)"
+  },
+  "m:LEN": {
+   "text": "LEN (LENNAR CORP /NEW/; General Bldg Contractors - Residential Bldgs) -7.3% since the close (after the close), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:MLKN": {
+   "text": "MLKN (MILLERKNOLL, INC.; Office Furniture) -17.9% since the close (after the close), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:TE": {
+   "text": "TE (T1 Energy Inc.; Semiconductors & Related Devices) -13.9% since the close (after the close), outside its 2-in-3 range (-13%..+17%)"
+  },
+  "n:LEN": {
+   "text": "LEN accounts: market value $16.6 bn; revenue $32.0 bn over the four quarters to 2026-08-31; net income $1.3 bn over the four quarters to 2026-08-31"
+  },
+  "n:MLKN": {
+   "text": "MLKN accounts: market value $1.2 bn; cash and equivalents $178.6 m (2026-08-29; investments not counted); revenue $3.8 bn over the four quarters to 2026-08-29; net income $97.9 m over the four quarters to 2026-08-29"
+  },
+  "n:TE": {
+   "text": "TE accounts: market value $314.4 m; cash and equivalents $59.5 m (2026-09-30; investments not counted); long-term debt $703.5 m (2026-09-30); revenue $982.9 m over the four quarters to 2026-09-30; net income $-293.6 m over the four quarters to 2026-09-30; that cash alone covers about 0.8 quarters of such losses"
+  },
+  "p:LEN~BLDR": {
+   "text": "LEN and BLDR: market-adjusted daily returns correlated 0.77 over the last 250 sessions; BLDR -0.8% since the close"
+  },
+  "p:LEN~DHI": {
+   "text": "LEN and DHI: market-adjusted daily returns correlated 0.88 over the last 250 sessions; DHI -2.7% since the close"
+  },
+  "p:LEN~KBH": {
+   "text": "LEN and KBH: market-adjusted daily returns correlated 0.82 over the last 250 sessions; KBH -1.4% since the close"
+  },
+  "p:LEN~PHM": {
+   "text": "LEN and PHM: market-adjusted daily returns correlated 0.86 over the last 250 sessions; PHM -1.8% since the close"
+  },
+  "p:LEN~TOL": {
+   "text": "LEN and TOL: market-adjusted daily returns correlated 0.80 over the last 250 sessions; TOL -1.9% since the close"
+  },
+  "p:MLKN~HNI": {
+   "text": "MLKN and HNI: market-adjusted daily returns correlated 0.72 over the last 250 sessions; HNI -0.2% since the close"
+  },
+  "s3": {
+   "text": "2026-12-16T21:52Z finance.yahoo.com: MillerKnoll stock sinks 17% on weak guidance and earnings miss -- Investing.com -- MillerKnoll Inc (NASDAQ:MLKN) reported second quarter fiscal 2027 adjusted earnings per share (EPS) of $0.43, missing the analyst consensus of $0.46 by $0.03. Revenue came in at $940.1 million, below the consensus estimate of $986.57 million and down 1.6% YoY from $955.2 million in the same quarter last year.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/millerknoll-stock-sinks-17-weak-215242601.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-16T22:23Z finance.yahoo.com: Lennar stock drops 9% after Q4 earnings and revenue miss -- Investing.com -- Lennar Corporation Class A (NYSE:LEN) reported fourth-quarter fiscal 2026 adjusted earnings per share (EPS) of $0.79, missing the analyst consensus estimate of $1.43 by $0.64. Revenue for the quarter came in at $7.65 billion, below the consensus estimate of $8.73 billion and down 14% YoY from $8.9 billion in the fourth quarter of fiscal 2025.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-stock-drops-9-q4-222350449.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-16T22:22Z www.tikr.com: Lennar Sinks 8% on Steep Q4 Miss as CEO Says Market \u201cContinued to Materially Deteriorate\u201d -- Key TakeawaysLennar shares fell 8% after hours as fiscal fourth-quarter adjusted EPS of $0. 79 missed the $1.",
+   "url": "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate?ref=yahoofinance&tlnk=yf-261216-mmpm65v9&.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-17T00:41Z finance.yahoo.com: T1 Energy Announces Launch of Proposed Public Offering -- AUSTIN, Texas and NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\u201cT1,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced that it has commenced a public offering (the \u201cOffering\u201d), subject to market and other conditions, to offer and sell shares of its common stock (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase sha",
+   "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-launch-proposed-004100616.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-16T1736Z), theme 'Jabil, six hours on: +13.7% on the day, a third off its pre-open peak; the raised year asks the next three quarters to match the first, not to beat it': Verified from Jabil's results release on its 8-K (under read; detective case 249bb8a0): revenue of $12.5 billion in the quarter against a promise of $10.6 to $11.4 billion, and the year raised from $44.5 billion to $50.4 billion. Jabil is +15.8% since Monday's close at the watch (m:JBL), now inside its 9-"
+  },
+  "t2": {
+   "text": "the last note (2026-12-16T1736Z), theme \"AI hardware keeps the morning's gain at midday: Micron +5% on an Apple agreement a day before its report, AMD and network gear +5% to +7%, Nvidia +0.6%; a reported $17 billion chip purchase would be paid for through Nvidia's own financing arrangement\": Three reported causes, none verified. (a) This morning's (t2): China's state news agency, as relayed, said the U.S. president was open to exporting more chips to China. (b) Micron and Apple announced agreem"
+  },
+  "t3": {
+   "text": "the last note (2026-12-16T1736Z), theme \"The consumer theme splits at its test: yields rose and the home builders fell again; stores, restaurants and car dealers took back part of Tuesday's fall\": This morning I named a test (t3): if this is a story about rates and credit rather than spending, yields rise and these stocks fall again today. Yields rose about 0.05 point on the day (the 10-year is +0.03 since Monday, d:10-year yield). The result is split. Home builders fell again: the middle builde"
+  },
+  "t4": {
+   "text": "the last note (2026-12-16T1736Z), theme 'Borrowed money: private-credit funds, mortgage and hotel property trusts, timeshare and hotel companies and small banks fall for a second day with no news of their own': No source states a cause; the tie is mine. The watch flags nine private-credit funds (FS KKR -5.9%, m:FSK; PennantPark -8.5%, outside its 9-in-10 range, m:PNNT; with Prospect, Oaktree, Sixth Street, Blue Owl, Ares, Golub and Capital Southwest), eight mortgage trusts (AGNC, Rithm and six o"
+  },
+  "t5": {
+   "text": "the last note (2026-12-16T1736Z), theme \"Drug data, the afternoon after, with a correction: Xenon and Alkermes hold about +23% on the day, Annexon -42%, Praxis gives back only Tuesday's gain, Axsome -9% as its commercial chief leaves\": A correction first. This morning's note called Xenon's and Praxis's facts verified from the companies' own releases; the pages I had read were copies on a press site, which grade as press. Xenon's release is now on file as an exhibit to its 8-K of 14:18Z (f:XENE:1"
+  },
+  "x:LEN": {
+   "text": "LEN: the market carried +0.1% (beta 0.63); 10-year yield carried -0.0% (-28.58% per point, t -9.7); its industry (Building contractors (broad), 16 stocks) moved -0.4%; left over after the market and its drivers -7.4%"
+  },
+  "x:MLKN": {
+   "text": "MLKN: the market carried +0.2% (beta 1.11); 10-year yield carried -0.0% (-20.63% per point, t -6.2); its industry (Furniture (broad), 9 stocks) moved +0.0%; left over after the market and its drivers -18.1%"
+  },
+  "x:TE": {
+   "text": "TE: the market carried +0.6% (beta 3.35); its industry (Semiconductors & Related Devices, 58 stocks) moved +0.4%; left over after the market and its drivers -14.4%"
+  },
+  "z:TE": {
+   "text": "TE mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.9% (the usual stock: 0.4%; raised most by 91% below its 52-week high, 1 late-filing notice in three years); a restructuring or a write-off 1.8% (the usual stock: 0.3%; raised most by 91% below its 52-week high, -72% against the market over 60 sessions); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P"
+  }
+ },
+ "note": {
+  "backdrop": "The close of Wednesday. Tonight's scan is the first recorded since Monday's (2,453 stocks, 84 left out), so this check counts from Wednesday's close. The market kept a gain at the close for the first time this week: by the engine's dividend-adjusted closes the S&P 500 fund rose 1.1% after -1.3% on Tuesday (-0.2% over the two sessions), the Nasdaq 100 fund +2.0% and the small-company fund +0.8%; reported, the S&P 500 +1.2%, the Nasdaq 100 +2% and the Dow +0.4%. The day was led by AI hardware (theme 2); home builders, mortgage and hotel property trusts, cinemas and defence fell again. Three records came out. The Treasury's own curve: the 10-year yield 4.90% on Wednesday (4.84% Tuesday, 4.86% Monday), the two-year 4.71% (4.67%, 4.72%), the 30-year 5.30% (5.24%, 5.24%). The Census Bureau: retail sales in November were $748.7 billion, 'virtually unchanged' from October and 6.2% above a year earlier, not adjusted for prices. The builders' association: its index fell one point to 24 in December, and the average price cut rose to 7% from 6%. One market page I read gave Wednesday's 10-year yield as 4.84%, which is Tuesday's figure on the Treasury's curve: the record says yields rose on Wednesday. After the close Lennar and MillerKnoll reported (theme 1). The watch (04:26Z) has the three index funds +0.1% to +0.3% since the close and 1 of 2,453 stocks outside its 9-in-10 range, 5 outside their 2-in-3 range (k). It also flags a market-wide move. I do not take that at its word: it rests on the watch's futures line (+2.5%), which counts from an older bar, a known weakness; a page written at 00:34Z has S&P 500 futures +0.3%. The oil line (+5.1%, d:oil) has the same weakness. How the day settled what the midday note left open. (1) The gain held at the close (t2): yes. (2) Jabil closed +21.0%, above its level before the open; the midday fade to +13.7% reversed (t1). (3) The consumer split (t3) held and its confirming event came the same evening: eleven of the thirteen builders I track fell again and Lennar then reported orders down a fifth, while most stores kept their recovery (Target +2.4%, Kohl's +3.2%, Ulta +3.2%, TJX +2.6%; Walmart -0.8%, Home Depot -0.5%) and the card lenders were flat (theme 1). (4) Borrowed money (t4): both tests I named failed to explain it. The two-year yield fell on Tuesday, when the whole group fell, and the junk-bond funds were flat on both days by my readings; and one statement of mine at midday was wrong (theme 3). (5) Praxis filed its 8-K on the FDA's letter, so that fact is now first-hand (theme 4). (6) Still not on file: Micron's agreement with Apple, and Capricor's change of chief executive. (7) Brighthouse filed an 8-K, on a loan, not on a security incident (theme 3).",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "t1",
+   "t2",
+   "t3",
+   "t4",
+   "t5",
+   "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "https://www.census.gov/retail/sales.html",
+   "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+   "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-17T0426Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:30:00Z",
+    "says": "The Treasury's daily par yield curve, read from its own data file by the engine's reader: Dec 14, 15 and 16: two-year 4.72, 4.67, 4.71; five-year 4.70, 4.66, 4.73; 10-year 4.86, 4.84, 4.90; 30-year 5.24, 5.24, 5.30. The page itself shows no rows to the engine's page reader, so no quote is given.",
+    "tier": "reported",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T13:30:00Z",
+    "quote": "were $748.7 billion, virtually unchanged",
+    "says": "Advance retail and food services sales for November 2026 were $748.7 billion, virtually unchanged from October and up 6.2% from November 2025; October revised to +0.3%. Not adjusted for price changes.",
+    "tier": "reported",
+    "url": "https://www.census.gov/retail/sales.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T15:00:00Z",
+    "quote": "Builder confidence in the market for newly built single-family homes fell one point to 24 in December",
+    "says": "The builders' index fell one point to 24 in December; the share of builders cutting prices fell to 42% from 46%, and the average price cut rose to 7% from 6%, the largest since December 2022.",
+    "tier": "reported",
+    "url": "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:34:00Z",
+    "quote": "deliver approximately 15,500 homes with a gross margin of approximately 11%",
+    "says": "Lennar's results release on its 8-K: fourth-quarter new orders down 20% to 15,954 homes, deliveries down 16%, gross margin on home sales 12.2% (14.4% before impairments) against 17.0%, selling and administrative costs 10.1% of home revenue; for the first quarter about 15,500 deliveries at a gross margin of about 11%, an average price of about $350,000 and selling and administrative costs of about 11%; about 70,000 deliveries planned for fiscal 2027.",
+    "ticker": "LEN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T22:22:16Z",
+    "quote": "was barely more than half the $1.43 analysts expected",
+    "says": "Lennar's adjusted earnings of $0.79 a share were barely more than half the $1.43 analysts expected; D.R. Horton, PulteGroup and Builders FirstSource report next.",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:55:36Z",
+    "quote": "Chipmakers rallied after reports indicated the U.S. is willing to export more semiconductor chips to China",
+    "says": "A market summary of Wednesday: chipmakers rallied after reports that the U.S. is willing to export more chips to China following a meeting of the two presidents, and on Apple's $8.5 billion agreement with Micron; AMD +9.3%, Micron +7.9%; home builder sentiment at a 15-year low; Micron reports Thursday after the close with options implying a move of 8.2%. It gives the 10-year yield as 4.84%, which is Tuesday's figure on the Treasury's curve.",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T00:34:19Z",
+    "quote": "The S&P 500 gained about 1.2%, the Nasdaq 100 added 2%, and the Dow Jones index rose 0.4% on Wednesday",
+    "says": "Wednesday's close: S&P 500 about +1.2%, Nasdaq 100 +2%, Dow +0.4%; the chip funds +5.5% and +6.5%; in the evening S&P 500 futures +0.3% and Nasdaq-100 futures +0.5%; a report says an AI company is negotiating about $17 billion of financing to buy Nvidia processors; a report says SpaceX is developing a custom AI chip with Broadcom; a report says Meta will cap its staff's use of AI computing from January to control costs.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T19:20:24Z",
+    "quote": "56% said they expect at least one AI hyperscaler",
+    "says": "A bank's December survey of 161 fund managers, taken Dec 4-10: 56% expect at least one of the large AI spenders to announce a capital-spending cut within six months (52% in November, 30% in October); 14% want companies to raise capital spending; no such company has announced a cut.",
+    "tier": "opinion",
+    "url": "https://247wallst.com/investing/2026/12/16/56-of-fund-managers-now-expect-big-tech-to-cut-ai-spending/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T02:21:52Z",
+    "quote": "has witnessed an average 4.1% daily move",
+    "says": "A market commentator's count, as relayed: the chip index has moved an average 4.1% a day, up or down, over the last 20 sessions; an investor names Micron's report as the next test.",
+    "tier": "opinion",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:37:40Z",
+    "says": "Reported, not checked against the record: the SEC's staff agreed in a July 29 letter that bonds from data-center securitizations fall outside the definition of asset-backed securities; the cost of insuring Oracle's debt is above 400 basis points; CoreWeave closed a $4.3 billion loan on Dec 14.",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/the-sec-loosened-the-rules-for-data-center-bonds-more-debt-is-coming-for-oracle-and-coreweave"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T23:59:00Z",
+    "quote": "On December 15, 2026, Axiom completed the Preferred Investment and issued 200,000 shares of the Convertible Preferred Stock",
+    "says": "Flex's 8-K: the cloud and power business it is separating, Axiom, completed a $2.0 billion sale of convertible preferred stock on Dec 15 and will use the money to repay borrowings Flex took on for an acquisition; the separation is expected on January 4, 2027.",
+    "ticker": "FLEX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/flex-20261215.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:01:00Z",
+    "quote": "The FDA has issued a complete response letter for the relutrigine NDA for SCN2A and SCN8A DEEs",
+    "says": "Praxis's 8-K: the FDA issued a complete response letter for relutrigine, saying one study could not serve as an adequate and well-controlled study and that a second, EMERALD, might; no safety or manufacturing issues; EMERALD reads out in the first quarter of 2027; its other application keeps its January 29, 2027 date.",
+    "ticker": "PRAX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:24:00Z",
+    "quote": "This is an offering by Prospect Capital Corporation of $25,000,000 in aggregate principal amount of its 8.95% Notes due 2031",
+    "says": "Prospect Capital's prospectus supplement: it offers $25 million more of its 8.95% notes due 2031, adding to $300 million issued on November 5, for $325 million outstanding.",
+    "ticker": "PSEC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000358/ck0001287032-20261216.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T22:10:00Z",
+    "quote": "a senior unsecured delayed-draw term loan facility in an aggregate principal amount of up to $750 million",
+    "says": "Brighthouse Financial's 8-K: banks agreed to lend up to $750 million, to be drawn once by June 22, 2027 and used solely to refinance its 3.700% notes due that day.",
+    "ticker": "BHF",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1685040/000119312526499562/d143075d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T22:13:00Z",
+    "quote": "up to an aggregate initial offering price of $75,000,000",
+    "says": "8x8 registered to sell up to $75 million of shares, preferred stock, debt, warrants or units over time.",
+    "ticker": "EGHT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000196/a8x8_s-3december2026.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T02:49:00Z",
+    "quote": "ceased to be the beneficial owners of more than five percent of the Common Stock on December 16, 2026",
+    "says": "An amended Schedule 13D on Immersion: a holder that had owned more than 5% sold down to a few hundred shares and stopped being a 5% holder on December 16; it says the sales were to move its capital into other investments.",
+    "ticker": "IMMR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526500196/xslSCHEDULE_13D_X02/primary_doc.xml"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T13:00:00Z",
+    "quote": "ANNOUNCES CASH TENDER OFFER",
+    "says": "Icahn Enterprises' release on its 8-K: a cash tender for its notes due 2029 and 2030, up to $300 million in total purchase price.",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/tm2629898d4_ex99-1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T19:24:33Z",
+    "quote": "Icahn Enterprises has $1.4 billion in bonds coming due in May",
+    "says": "Reported: the manager the company had said it expected to take over its investment business resigned from the company, its investment arm and two funds, as disclosed after Tuesday's close; the company has $1.4 billion of bonds due in May and has said it could use those funds to repay creditors; its units had lost 69% this year by Tuesday's close.",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/brett-icahn-quits-father-firm-192433238.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T14:03:00Z",
+    "quote": "to invest $300 million in a new series of convertible preferred stock of the Company",
+    "says": "BKV's 8-K: its parent's U.S. arm signed a commitment letter to invest $300 million in a new convertible preferred stock, on a non-binding term sheet; no definitive agreement yet.",
+    "ticker": "BKV",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/tm2632053d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T12:05:00Z",
+    "quote": "existing workforce by approximately 59% of employees",
+    "says": "EyePoint's 8-K: a further workforce cut of about 59%, about 80% in total since October, to preserve cash for one late-stage eye-disease program; it is exploring ways to extend its cash.",
+    "ticker": "EYPT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/eypt-20261216.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:06:00Z",
+    "quote": "We are offering $300,000,000 of shares of our common stock",
+    "says": "GRAIL's preliminary prospectus supplement: it offers $300 million of common stock and pre-funded warrants.",
+    "ticker": "GRAL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079715/grailinc-prelim424b5dec2026.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T19:25:39Z",
+    "quote": "None of them had news big enough to explain it",
+    "says": "10x Genomics, Twist and Bruker rose together; the writer finds no company news big enough to explain it and reads it as a trade in the whole group of laboratory-tool makers.",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/10x-genomics-soars-15-as-life-science-tools-stocks-rally"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T19:01:47Z",
+    "quote": "lowered her price target on Lockheed Martin stock in particular",
+    "says": "A broker lowered its price target on Lockheed in a note that was broadly positive on defence stocks and kept its positive rating.",
+    "tier": "opinion",
+    "url": "https://www.fool.com/investing/2026/12/16/why-lockheed-martin-stock-dropped-today/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-16T18:28:18Z",
+    "quote": "at least four suppliers of the automotive group have had payments pushed back to next year",
+    "says": "Reported: at least four of Stellantis's suppliers have had payments pushed back to next year after production stoppages; its shares fell 9% in Milan.",
+    "tier": "reported",
+    "url": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "My arithmetic: sales came in 3.3% under the low end of its promise; the year is cut 3.7% at the midpoint for sales and 12.5% for earnings. Its orders rose 0.4%, so this is customers taking longer to turn orders into sales and the retail arm's orders falling 1.9%, not a collapse. In proportion: -17.9% is 1.8 of its usual report moves (10.0%, e:MLKN), more than the earnings cut, for a company with net debt at 2.84 times its yearly cash earnings by its lenders' measure. Its partners barely moved after hours (HNI -0.2%, p:MLKN~HNI). The engine's test says the days after a cut do not follow the cut (G2d FAIL).",
+    "cause": "MillerKnoll -17.9% since the close, the one stock outside its 9-in-10 range (m:MLKN). Verified from its results release (f:MLKN:1): sales of $940.1 million, down 1.6%, below the $972 million to $1.01 billion it had promised (g:MLKN); it says sales 'were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets'; it cut its year's sales outlook from $3.88-$4.03 billion to $3.76-$3.86 billion and adjusted earnings from $1.85-$2.15 a share to $1.65-$1.85.",
+    "evidence": [
+     "m:MLKN",
+     "x:MLKN",
+     "h:MLKN",
+     "e:MLKN",
+     "g:MLKN",
+     "n:MLKN",
+     "f:MLKN:1",
+     "s3",
+     "p:MLKN~HNI"
+    ],
+    "kind": "verified",
+    "t": "MLKN"
+   },
+   {
+    "beneath": "Its cash covered about 0.8 quarters of its losses (n:TE), so a sale was the likely next filing; the mosaic gave that only 0.2% (z:TE), but the bank's prospectus pieces have not been rebuilt since the machine was reset, so that reading is incomplete. At -13.9% it is inside its 9-in-10 range.",
+    "cause": "T1 Energy -13.9% since the close (m:TE). Reported, from its release as carried by a press site (s9): it launched a public offering of shares and warrants to fund working capital and a plant.",
+    "evidence": [
+     "m:TE",
+     "x:TE",
+     "n:TE",
+     "z:TE",
+     "s9"
+    ],
+    "kind": "reported",
+    "t": "TE"
+   },
+   {
+    "beneath": "The second day's fall followed the resignation, which bears on the question the last note left open: who runs the funds the company has said it could draw on to repay creditors. Tonight's scan gives it a 2-in-3 range of -14%..+19% for five sessions.",
+    "cause": "Icahn Enterprises -15.5% on Wednesday, -36.4% in two sessions by the engine's closes. Verified (under read; case d1a76f80): its cash tender for its notes due 2029 and 2030, up to $300 million. Reported (under read): the manager it had said it expected to take over its investment business resigned, disclosed after Tuesday's close, and it has $1.4 billion of bonds due in May.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/tm2629898d4_ex99-1.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/brett-icahn-quits-father-firm-192433238.html"
+    ],
+    "kind": "verified",
+    "t": "IEP"
+   },
+   {
+    "beneath": "A registration is not a sale, but it is the second filing in two days that says money costs it more; it sits in theme 3.",
+    "cause": "8x8 -10.3% on Wednesday, -13.4% in two sessions. Verified (under read): the day after announcing the loan that replaces its 4.00% notes at a little over 10%, it registered to sell up to $75 million of securities over time.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000196/a8x8_s-3december2026.htm",
+     "t4"
+    ],
+    "kind": "verified",
+    "t": "EGHT"
+   },
+   {
+    "beneath": "New preferred stock ranks ahead of the common shares and converts into them; the terms are not final, so the dilution cannot be sized yet.",
+    "cause": "BKV -12.0% on Wednesday. Verified from its 8-K (under read): its parent's U.S. arm signed a commitment letter to invest $300 million in a new convertible preferred stock, on a non-binding term sheet.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/tm2632053d1_8k.htm"
+    ],
+    "kind": "verified",
+    "t": "BKV"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The numbers, and my arithmetic on them. Gross margin less selling and administrative costs was 2.1% of home revenue this quarter (12.2% less 10.1%) against 9.1% a year earlier (17.0% less 7.9%). The first-quarter guidance puts both at about 11%: about 15,500 homes at about $350,000 is roughly $5.4 billion of home sales with nothing left after the cost of building and selling them, before the finance arm. The guided price is 7.4% below the fourth quarter's $378,000, and 70,000 deliveries is 9.9% below this year's 77,670. So one of the country's largest builders is saying it will sell fewer homes, for less, at about break-even on the homes themselves. It is an earnings problem, not a solvency one: no borrowings on its credit line, $1.3 billion of cash, homebuilding debt at 16.6% of capital. In proportion: -7.3% is about 1.5 of its usual report moves (4.8%), and it had risen at only one of its last eight reports (e:LEN), so a fall is its habit; the size is the news. The group had already fallen about 4% in the two sessions before the report, so part of this was in the price. What I have not read: Dream Finders' accounts; its fall of 17% in two sessions has no filing and no story, and I cannot say why it is twice the group's. MillerKnoll, the same evening (single below), said demand weakened across its markets and cut its year: a second company selling large purchases for homes and offices. That tie is my inference.",
+    "cause": "At midday I named what would confirm the builders' fall (t3): a builder reports weaker orders or larger incentives. Lennar reported half an hour after the close. Verified from its release on its 8-K (f:LEN:1; under read; detective case b8bd3607, first-hand): fourth-quarter new orders down 20% to 15,954 homes, deliveries down 16%, gross margin on home sales 12.2% (14.4% before $163 million of impairments) against 17.0% a year earlier, and its own words that the market 'continued to materially deteriorate'. For the first quarter it expects about 15,500 deliveries at a gross margin of about 11%, an average price of about $350,000 and selling and administrative costs of about 11%; it plans about 70,000 deliveries in fiscal 2027. Lennar is -7.3% since the close (m:LEN) after -2.7% in the session (h:LEN). Reported (under read): adjusted earnings of $0.79 a share against about $1.43 expected. Before the report, in Wednesday's session, eleven of the thirteen builders I track fell again (LGI and Hovnanian rose): Dream Finders -9.3% (-17.1% in two sessions), Century -2.2%, KB Home -2.0%, D.R. Horton -1.3%, Pulte -1.2%, Toll -0.9%; Builders FirstSource -2.6%, the mortgage lender UWM -7.5%, and Millrose, which holds land for Lennar, -4.8%. After the report: D.R. Horton -2.7%, Toll -1.9%, Pulte -1.8%, KB Home -1.4% (p:LEN~DHI, p:LEN~TOL, p:LEN~PHM, p:LEN~KBH). The records fit: the builders' index fell to 24 with the average price cut at 7%, and the 10- and 30-year yields rose 0.06 point on the day (under read).",
+    "evidence": [
+     "m:LEN",
+     "x:LEN",
+     "h:LEN",
+     "e:LEN",
+     "n:LEN",
+     "f:LEN:1",
+     "s7",
+     "s8",
+     "p:LEN~DHI",
+     "p:LEN~PHM",
+     "p:LEN~KBH",
+     "p:LEN~TOL",
+     "p:LEN~BLDR",
+     "t3",
+     "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+     "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate",
+     "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+    ],
+    "kind": "verified",
+    "mechanism": "Mortgage rates set what a buyer can pay each month. Lennar's stated strategy is to keep building and let the price fall to where homes sell, so weak demand shows up in its margin rather than its volume; this quarter it showed up in both. A second channel is in its own words: it controls 97% of its homesites through options rather than owning them, and with sales slower the sites 'are being held materially longer' under those agreements, which raised land costs and led to impairments. The other builders move with it because they sell into the same market (p:LEN~DHI 0.88, p:LEN~PHM 0.86).",
+    "members": [
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "KBH",
+     "MTH",
+     "GRBK",
+     "NVR",
+     "CCS",
+     "MHO",
+     "DFH",
+     "BLDR",
+     "UWMC",
+     "MRP",
+     "LPX",
+     "TREX"
+    ],
+    "name": "Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell",
+    "read_through": [
+     {
+      "evidence": [
+       "p:LEN~DHI",
+       "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate"
+      ],
+      "t": "DHI",
+      "why": "Untested. Its next report is some weeks off; reported (under read): its orders fell 7% in its quarter to September and it expects incentives to stay high. Customer and peer read-throughs have failed their tests here (C1b, the news-drift tests)."
+     },
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+      ],
+      "t": "MRP",
+      "why": "Untested. Millrose holds homesites for Lennar under option agreements; Lennar says sites are being held materially longer, which lengthens the option fees Millrose collects and raises the question of sites Lennar may not take."
+     },
+     {
+      "evidence": [
+       "p:LEN~BLDR",
+       "https://www.tikr.com/blog/lennar-sinks-8-on-steep-q4-miss-as-ceo-says-market-continued-to-materially-deteriorate"
+      ],
+      "t": "BLDR",
+      "why": "Untested. Fewer planned deliveries at the largest builders means fewer starts for a lumber and materials supplier."
+     },
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+      ],
+      "t": "INVH",
+      "why": "Untested. Lennar says buyers of homes built to rent slowed their purchases; what that means for the large landlords I have not read."
+     }
+    ],
+    "watch": "Confirm: the other builders fall on Thursday by more than their -1.4% to -2.7% after hours; another builder cuts its outlook before its report; long yields keep rising after Thursday's central-bank decisions in Britain and the euro area. Kill: the builders close higher on Thursday, which would say the report was already in a group down 4% in two sessions; long yields fall back and the builders recover with them."
+   },
+   {
+    "beneath": "Three things sit under a day like this. First, who was positioned how. A bank's survey of 161 fund managers, taken Dec 4-10, found 56% expecting a large AI spender to announce a capital-spending cut within six months, up from 30% in October, and only 14% wanting companies to spend more (an opinion survey, under read). A group that rises 8% to 20% in a day while most surveyed managers expect a cut reads to me as relief in stocks many had sold, not as a changed expectation; that is my inference. Second, proportion: the chip funds' +5.5% to +6.5% is large for a market but these stocks have been moving about 4% a day for a month by one page's count (under read), and tonight's scan gives Ichor, Sandisk, AXT and Ultra Clean 2-in-3 ranges of about -13%..+18% for the next five sessions. Third, the leader did not lead: Nvidia rose least, and the same evening brought a report that SpaceX is developing its own AI chip with Broadcom and a report that Meta will cap its staff's use of AI computing to control costs (both reported, under read). The money side is unchanged from the last notes: reported, the cost of insuring Oracle's debt is above 400 basis points (under read; not checked against a record).",
+    "cause": "The midday test (t2) was whether the gain would hold at the close for the first time this week. It did. By the engine's closes: Jabil +21.0% (+23.1% over two sessions), above its level before the open, so the midday fade reversed (t1); Celestica +13.1%, TTM +12.0%, Fabrinet +10.7%, Flex +9.1%, Sanmina +7.4%; Ichor +18.5%, Ciena +13.7%, Entegris +12.2%, Sandisk +11.9%, Western Digital and Seagate +11.1%, AMD +9.3%, Super Micro +9.2%, Micron +7.9%, Lam +7.9%, Arista +7.2%, CoreWeave +14.4%; power equipment for data centers too: Fluence +16.1%, GE Vernova +8.6%, Powell +8.4%, Vertiv +7.7%. Nvidia +3.4%, which leaves it -0.3% over the two sessions. Reported causes, none verified (under read): reports that the U.S. is willing to export more chips to China after a meeting of the two presidents; a report that an AI company is negotiating about $17 billion of financing to buy Nvidia processors; Apple's agreement with Micron (press only, case 939191a9: Micron has filed nothing by 03:40Z); and Jabil's raised year, which is verified (t1, case 249bb8a0). One new first-hand fact: Flex's 8-K says the cloud and power business it is separating completed a $2.0 billion sale of convertible preferred stock on Tuesday, with the separation expected on Monday January 4 (under read).",
+    "evidence": [
+     "t1",
+     "t2",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+     "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5",
+     "https://247wallst.com/investing/2026/12/16/56-of-fund-managers-now-expect-big-tech-to-cut-ai-spending/",
+     "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/flex-20261215.htm",
+     "https://www.tikr.com/blog/the-sec-loosened-the-rules-for-data-center-bonds-more-debt-is-coming-for-oracle-and-coreweave",
+     "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ"
+    ],
+    "kind": "reported",
+    "mechanism": "Jabil's report is the one verified piece: a contract maker's AI orders were far above its own promise, which speaks for its suppliers and peers (boards, optics, memory, power). The export report matters to chip sellers through the size of the market they may serve. The reported $17 billion purchase matters through who pays: it would be financed by lenders arranged with the seller's help (t2).",
+    "members": [
+     "JBL",
+     "FLEX",
+     "SANM",
+     "TTMI",
+     "CLS",
+     "FN",
+     "CIEN",
+     "CRDO",
+     "ALAB",
+     "LITE",
+     "AMD",
+     "MU",
+     "NVDA",
+     "AVGO",
+     "INTC",
+     "WDC",
+     "STX",
+     "SNDK",
+     "SMCI",
+     "CRWV",
+     "ORCL",
+     "ICHR",
+     "UCTT",
+     "ENTG",
+     "AEHR",
+     "TER",
+     "LSCC",
+     "ANET",
+     "NTAP",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "GEV",
+     "FLNC",
+     "POWL",
+     "VRT"
+    ],
+    "name": "AI hardware: the gain was kept at the close and widened. Jabil ended +21%; memory, optical and power-equipment makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions",
+    "watch": "Thursday after the close: Micron's report. The engine's card, a size and not a direction: its next report's move, either way, middle 6.0%, half the time 2.9%-10.7%, with a 36% chance of more than the 8.2% the options are reported to price (that chance showed no skill against the options in its first 99 live calls). Confirm: Micron's results and outlook; Micron files the Apple agreement; a U.S. statement on chip exports; a party confirms the $17 billion purchase. Kill: Thursday gives the gain back, as Monday's and Tuesday's sessions did; a large AI spender announces a cut."
+   },
+   {
+    "beneath": "My inference, tying verified facts: the common root is debt issued when money was cheap coming due into a 4.7% two-year and a 4.9% 10-year. The market is not marking all borrowers down together any more; on Wednesday it singled out the weakest credit funds and left the rest. In proportion: net of dividends the two-session falls are Prospect -10.3%, PennantPark -5.8%, the other funds -0.9% to -4.2%, mortgage trusts -4.5% to -7.5%, hotel trusts -3.3% to -7.1% (Chatham -14.4%), against -0.2% for the S&P 500 fund. Neither test explains the size. One explanation I cannot test yet: these are high-payout stocks sold in the last weeks of a losing year; if that is it, they recover in early January without news. Chatham's own second cause from the midday note stands: two registrations to sell securities on Monday evening (t4); a registration is not a sale.",
+    "cause": "A correction first. The midday note said FS KKR had no dividend date this week. It did: the price service's record now shows it went ex-dividend on Wednesday, about 4.3% of its price, so most of its Wednesday fall was the dividend. ARMOUR also went ex-dividend on Tuesday (about 2.1%). Tonight every figure here is from dividend-adjusted closes. Then the two tests I named (t4). Rates: by the Treasury's curve the two-year yield fell on Tuesday (4.72% to 4.67%), the day the whole group fell, and rose 0.04 on Wednesday; the 10-year fell 0.02 and then rose 0.06 (under read). So rates do not explain Tuesday. Credit: the two large junk-bond funds were flat on both days and the loan fund +0.2% by my readings, so there was no broad credit scare. What Wednesday showed instead is that the group was three things. (a) Private-credit funds mostly stopped falling: 13 of the 16 I track closed between -1.5% and +0.4% (Ares +0.2%, FS KKR -0.9%, Blue Owl -1.5%). Three did not: Oxford Square -5.5%, Prospect -5.4% (-10.3% in two sessions) and PennantPark -4.4% (-5.8%). (b) Mortgage trusts fell again, -2.3% to -4.5% (AGNC -2.8%, Annaly -2.3%, Rithm -4.0%, Starwood -4.5%), on a day the 10- and 30-year yields rose 0.06. (c) Hotel property trusts fell 3% to 5% (RLJ -4.3%, Summit -4.4%, Xenia -4.7%, Pebblebrook -3.8%) and Chatham -10.7%, with no filing and no story for any of them. Verified this evening from filings (under read): Prospect is selling $25 million more of its 8.95% notes due 2031; Brighthouse arranged a bank loan of up to $750 million solely to repay its 3.700% notes due June 2027.",
+    "evidence": [
+     "t4",
+     "d:10-year yield",
+     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+     "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000358/ck0001287032-20261216.htm",
+     "https://www.sec.gov/Archives/edgar/data/1685040/000119312526499562/d143075d8k.htm",
+     "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000196/a8x8_s-3december2026.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "For (b) the link is direct and of the right sign on Wednesday: mortgage trusts hold long-dated mortgage bonds with borrowed money, and long yields rose. For (a) and (c) I have no mechanism a source states. What the filings show is the price of new money: Prospect pays 8.95% for five years; 8x8 replaced 4.00% notes with a loan at a little over 10% (the midday note) and the next day registered to sell up to $75 million of securities (under read); Brighthouse lined up banks six months ahead to repay 3.70% notes.",
+    "members": [
+     "PSEC",
+     "PNNT",
+     "OXSQ",
+     "FSK",
+     "OCSL",
+     "TSLX",
+     "OBDC",
+     "ARCC",
+     "GBDC",
+     "CSWC",
+     "BXSL",
+     "MAIN",
+     "AGNC",
+     "NLY",
+     "RITM",
+     "MFA",
+     "ARR",
+     "CIM",
+     "ORC",
+     "DX",
+     "IVR",
+     "STWD",
+     "CLDT",
+     "RLJ",
+     "INN",
+     "PEB",
+     "DRH",
+     "XHR",
+     "APLE",
+     "PK",
+     "BHF",
+     "EGHT"
+    ],
+    "name": "Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong",
+    "watch": "Confirm credit: a fund marks loans down or cuts its dividend; Prospect's next net asset value; the junk-bond funds fall. Confirm rates for the mortgage trusts: they rise on a day long yields fall. Confirm year-end selling: the groups recover in the first sessions of January with no news. Kill: all three recover together on Thursday with yields unchanged."
+   },
+   {
+    "beneath": "At midday I wrote to watch for a share sale at Xenon or Alkermes. Neither company has filed one by 03:40Z; each has a notice of a proposed sale by an insider (Form 144) on file since the jump, which is a holder's sale, not the company's. The engine's tested piece here is the chance that a share-sale filing comes after a jump (P1a PASS); the flagged stocks did not lag their peers (P1b FAIL), so it is a filing to expect, not a direction. Praxis in proportion: -8.6% took back Tuesday's +7.0% and little more, on a letter with no safety finding and a second study three months off. Capricor: reported by headline that an interim chief executive was named; no 8-K on it is on file, so it stays a lead.",
+    "cause": "Praxis filed its 8-K at 21:01Z (under read): the FDA issued a complete response letter for relutrigine, saying one study could not serve as an adequate and well-controlled study and that a second might on resubmission; no safety or manufacturing issues; the second study reads out in the first quarter of 2027; its other application keeps its January 29, 2027 date. The case that was press-only at midday (eaf1278e) now stands first-hand. At the close, by the engine's figures: Xenon +24.9%, Alkermes +27.2%, Annexon -44.4%, Absci +14.8% after -33.3% on Tuesday, Praxis -8.6%, Axsome -9.8%, Capricor -10.1% (t5). GRAIL rose 14.2% and after the close filed to sell $300 million of stock (verified, under read; reported by headline only: an FDA approval of its test). EyePoint fell 12.5%: its 8-K says it is cutting about 59% of its remaining staff, about 80% in total since October, to preserve cash for one program (verified, under read).",
+    "evidence": [
+     "t5",
+     "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+     "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079715/grailinc-prelim424b5dec2026.htm",
+     "https://www.sec.gov/Archives/edgar/data/1314102/000119312526498454/eypt-20261216.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "Each is its own trial, letter or filing; they share a date, not a cause. The link worth keeping is what follows a jump: a company with a higher price and a need for cash sells shares. GRAIL did it within hours.",
+    "members": [
+     "PRAX",
+     "XENE",
+     "ALKS",
+     "ANNX",
+     "ABSI",
+     "AXSM",
+     "CAPR",
+     "GRAL",
+     "EYPT"
+    ],
+    "name": "Drug data at the close: Praxis's letter is now first-hand; Xenon and Alkermes ended +25% and +27%; one company sold shares into its good news the same evening",
+    "watch": "Confirm: Praxis's second study and Xenon's FDA meeting, both in the first quarter of 2027; Praxis's January 29 date (a Friday); a share-sale filing at Xenon or Alkermes. Kill: a safety finding at any of them. The FDA calendar's group record applies to Praxis's January date as a group's record, not a call."
+   }
+  ],
+  "threads": [
+   "Thursday Dec 17: Accenture, FactSet and General Mills report before the open (cards recorded); Britain's central bank at 12:00Z and the euro area's at 13:15Z (a data service's calendar); Micron after the close; Japan's inflation figures at 23:30Z and its central bank on Dec 17-18. Friday Dec 18: options expiry and against-analyst readout 3 (Jabil, Micron). Monday Dec 21: the Nasdaq-100 changes.",
+   "Housing (theme 1): how the other builders trade on Thursday; Dream Finders' accounts; whether D.R. Horton or Pulte says anything before their reports; Millrose and the option agreements.",
+   "AI money (theme 2): Micron's report and its filing of the Apple agreement (case 939191a9); a party's confirmation of the reported $17 billion purchase (case a53fc2ec); a U.S. statement on chip exports; the SEC staff letter on data-center bonds, to check against the SEC's own site; Oracle's refunds (case 7c43ea2d); Jabil's payables.",
+   "Borrowed money (theme 3): Prospect's notes and next net asset value; the pricing of Brighthouse's loan (not read); any credit fund marking loans down; whether the groups recover in early January without news. Check dividend dates with a fresh read at every check: my midday statement on FS KKR was wrong.",
+   "Drug data (theme 4): a share sale at Xenon or Alkermes; Capricor's 8-K on its chief executive; Praxis on January 29, 2027; the FDA calendar still lists Praxis's spent December 27 date and Corcept's old date.",
+   "Icahn Enterprises: the tender's results; the $1.4 billion due May 2027; who runs the funds now.",
+   "Security: nothing new tonight from Allstate, MetLife, Principal, Apollo, Prudential or Lincoln; Brighthouse's filing was a loan (cases 7fac10c5, 60812a95, dbce890d).",
+   "Stellantis: a report that payments to at least four suppliers were pushed into next year (under read). On the day the U.S. parts makers did not follow (BorgWarner +2.6%, Dana +6.3%, Lear flat): a read-through to watch, untested.",
+   "The scan's own record: Dec 9-16 is the fifth reading in a row in which the 2-in-3 range held well under two thirds (42.7%; the 9-in-10 range 75.1%). In storms the ranges run narrow.",
+   "The watch's known weaknesses, to fix in code with the person's yes: its futures and oil lines count from an older bar (tonight they flagged a market-wide move that the index funds do not show); no allowance for dividend dates; no scan record when the price service posts a close late.",
+   "Unexplained, carried: Oshkosh and Mechanics after hours; Cogent; Chaince Digital; TOP Financial (five checks); Immersion's rise; Dream Finders' and Chatham's size; cinemas and parks; laboratory tools rising; defence for a fourth session; small software companies falling while chips rose."
+  ],
+  "unexplained": [
+   {
+    "t": "OSK",
+    "tried": "Oshkosh -6.6% after the close, outside its 2-in-3 range: no filing, no story (m:OSK). After-hours prices can rest on a few trades."
+   },
+   {
+    "t": "MCHB",
+    "tried": "Mechanics Bancorp -5.7% after the close, outside its 2-in-3 range: no filing, no story (m:MCHB); the same caution about thin after-hours trading."
+   },
+   {
+    "t": "CCOI",
+    "tried": "Cogent Communications +36.6% on Wednesday, the day's largest rise in the scan: no story in its feed; its only filings are insiders' notices and a Form 4."
+   },
+   {
+    "t": "CD",
+    "tried": "Chaince Digital +21.4% on Wednesday, +33.7% in two sessions: no filing, no story, for another check."
+   },
+   {
+    "t": "TOP",
+    "tried": "TOP Financial -12.3% on Wednesday, -23.5% in two sessions: no filing, no story, for the fifth check."
+   },
+   {
+    "t": "IMMR",
+    "tried": "Immersion +4.3% on Wednesday, +13.5% in two sessions. A filing now shows who was selling, not why it rose: a holder of more than 5% sold nearly all its shares by December 16 (under read). Its quarterly report of December 14 I have not read."
+   },
+   {
+    "t": "DFH",
+    "tried": "Dream Finders -9.3% on Wednesday, -17.1% in two sessions, twice the builders' fall: no filing, no story; its accounts not read tonight."
+   },
+   {
+    "t": "CLDT",
+    "tried": "Chatham Lodging -10.7% on Wednesday, twice the other hotel trusts: no filing since Monday's two registrations, no story."
+   },
+   {
+    "t": "AMC",
+    "tried": "AMC -9.8%, Angel Studios -9.7%, United Parks -6.9% and Marcus -2.5% on Wednesday: cinemas, a film studio and parks fell for a second day with no filing and no story. Las Vegas Sands -6.1% and Wynn -2.9% fell while MGM and Caesars were flat, which points at their Asian business, not at this group; not read."
+   },
+   {
+    "t": "TXG",
+    "tried": "10x Genomics +17.5%, Twist +14.4%, Natera +9.6%, Illumina +6.7%, Thermo Fisher +5.4%: laboratory-tool makers rose together; a page I read finds no company news big enough to explain it (under read)."
+   },
+   {
+    "t": "LMT",
+    "tried": "Lockheed -1.7%, Northrop -2.5%, L3Harris -2.2%, RTX -1.5%, General Dynamics -1.3%: defence fell for a fourth session. Reported: one broker lowered its target on Lockheed in a note positive on the group (under read). That does not explain a group down about 4% to 5% in two sessions."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-17T04:39:50Z",
+ "sourced": {
+  "AI hardware: the gain was kept at the close and widened. Jabil ended +21%; memory, optical and power-equipment makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions": "the company's own filing or release",
+  "BKV": "the company's own filing or release",
+  "Borrowed money, tested: neither rates nor a broad credit scare explains it, the group was three things, and one statement in the midday note was wrong": "an independent record",
+  "Drug data at the close: Praxis's letter is now first-hand; Xenon and Alkermes ended +25% and +27%; one company sold shares into its good news the same evening": "the company's own filing or release",
+  "EGHT": "the company's own filing or release",
+  "Housing: the confirming event came the same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell": "an independent record",
+  "IEP": "the company's own filing or release",
+  "MLKN": "the company's own filing or release",
+  "TE": "press only"
+ }
+}
