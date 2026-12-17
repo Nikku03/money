@@ -1,0 +1,896 @@
+{
+ "check": "2026-12-17T1734Z",
+ "asof": "2026-12-16",
+ "built_at": "2026-12-17T17:40:04Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 132,
+ "focus": [
+  {
+   "t": "MLKN",
+   "company": "MILLERKNOLL, INC.",
+   "move": -0.2333231920824944,
+   "z": -9.155218848059041,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6280175676386992,
+   "parts": {
+    "surprise": 0.712,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "91 stocks moved closely with it over the year"
+   ],
+   "attention": 0.10422823926737118,
+   "bars": 55,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-16T21:06:41Z",
+     "title": "MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results",
+     "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm",
+     "key": [
+      "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc.",
+      "Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026.",
+      "Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg.",
+      "Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management.",
+      "Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook.",
+      "We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer."
+     ],
+     "text": "EX-99.1 2 mlkn8k_11282026ex991.htm EX-99.1 MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Months Ended Six Months Ended (Dollars in millions, except per share data) November 28, 2026 November 29, 2025 % Chg. November 28, 2026 November 29, 2025 % Chg. (13 weeks) (13 weeks) (26 weeks) (26 weeks) Net sales $ 940.1 $ 955.2 (1.6) % $ 1,863.5 $ 1,910.9 (2.5) % Gross margin % 38.1 % 39.0 % 39.9 % 38.7 % Adjusted gross margin %* 38.2 % 39.0 % 40.0 % 38.7 % Operating expenses $ 312.6 $ 323.7 (3.4) % $ 646.1 $ 638.3 1.2 % Adjusted operating expenses* $ 301.0 $ 316.3 (4.8) % $ 621.1 $ 624.3 (0.5) % Operating earnings % 4.9 % 5.1 % 5.2 % 5.3 % Adjusted operating earnings %* 6.2 % 5.9 % 6.6 % 6.1 % Earnings per share - diluted $ 0.30 $ 0.35 (14.3) % $ 0.68 $ 0.64 6.3 % Adjusted earnings per share - diluted* $ 0.43 $ 0.43 \u2014 % $ 0.96 $ 0.88 9.1 % *Items indicated represent Non-GAAP measurements; see the reconciliations of Non-GAAP financial measures and related explanations below. \"Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets. Despite softer sales, earnings per share met the low end of our guidance range, supported by disciplined cost management. Looking forward, we see further opportunities for cost transformation, including recent actions expected to generate approximately $20 million in annualized cost savings that are reflected in our second-half outlook. Complementing this work on cost transformation, we are prioritizing a set of growth initiatives that leverage our leading brands, products, and channels to market. We are confident these collective efforts will help us emerge from this environment with strength and momentum,\" said Jeff Stutz, Chief Executive Officer. Second Quarter Fiscal 2027 \u2022Net sales of $940.1 million, down 1.6% as reported and down 1.2% organically*, year-over-year \u2022Orders of $976.5 million, up 0.4% as reported and up 0.9% organically*, year-over-year \u2022Gross margin decreased 90 basis points and adjusted gross margin* decreased 80 basis points, primarily from inflationary cost pressure and deleverage from lower sales, partially offset by price realization \u2022Operating expenses decreased to $312.6 million, and adjusted operating expenses* decreased to $301.0 million, driven primarily by lower incentive compensation, lower selling expense from the lower sales volume, and improved cost management, partially offset by higher new store expense and higher compensation expense \u2022Operating expense special charges of $11.6 million: \u25e6$5.9 million of restructuring charges related to targeted workforce reductions and facility consolidations \u25e6$5.7 million of purchase accounting amortization \u2022Operating margin of 4.9%, compared to 5.1% in the prior year, and adjusted operating margin* of 6.2%, compared to 5.9% in the prior year \u2022Diluted earnings per share of $0.30, compared to $0.35 in the prior year, and adjusted diluted earnings per share* of $0.43, flat with the prior year 1 Second Quarter Fiscal 2027 Cash Flow, Debt, and Liquidity \u2022Liquidity, as of November 28, 2026, of $549.7 million reflected cash on hand and revolving credit facility availability \u2022Cash flow from operations of $59.8 million, compared to $64.6 million in the prior year \u2022Net debt-to-adjusted EBITDA ratio, as defined by our credit facility, of 2.84x \u2022Near-term scheduled debt maturities: \u25e6$14.0 million in fiscal 2027 \u25e6$25.8 million in fiscal 2028 \u25e6$69.6 million in fiscal 2029 Dividend \u2022On October 13, 2026, MillerKnoll's Board of Directors declared a quarterly cash dividend of $0.1875 per share. The dividend is payable on January 15, 2027, to shareholders of record on November 28, 2026 Second Quarter Fiscal 2027 Results by Segment North America Contract \u2022Net sales of $502.2 million, down 1.2%, year-over-year \u2022Orders of $511.4 million, up 0.9%, year-over-year \u2022Operating margin of 9.2% compared to 8.7% in the prior year \u2022Adjusted operating margin* of 10.5%, up 80 basis points compared to prior year, primarily from pricing realization, lower incentive compensation expense, and lower variable selling expense, partially offset by deleverage on lower sales and inflationary cost pressure International Contract \u2022Net sales of $163.0 million, down 4.6% as reported and down 3.5% organically*, year-over-year \u2022Orders of $167.2 million, up 3.2% as reported and up 4.6% organically*, year-over-year \u2022Operating margin of 4.8% compared to 9.3% in the prior year \u2022Adjusted operating margin* of 6.4%, down 330 basis points year-over-year, primarily from deleverage on lower sales and inflationary cost pressure Global Retail \u2022Net sales of $274.9 million, down 0.3% as reported and up 0.1% organically*, year-over-year \u2022Orders of $297.9 million, down 1.9% as reported and down 1.3% organically*, year-over-year \u25e6Orders were down 1.3% in the North America region, year-over-year \u2022Operating margin of 1.9% compared to 1.5% in the prior year \u2022Adjusted operating margin* of 3.1%, up 100 basis points year-over-year, primarily from pricing realization, cost savings, and lower incentive compensation expense, partially offset by the impact from opening new stores \u2022New retail store openings in Q2: DWR store in Tigard, OR, and Herman Miller stores in Palm Desert, CA, Tigard, OR, Cleveland, OH, Jacksonville, FL, and an eighth location in Japan. 2 Third Quarter and Full Fiscal 2027 Outlook The table below presents our selected expectations for the third quarter and full fiscal year 2027 financial operating results: Q3 FY2027 Net sales $928 million to $968 million Gross margin % 37.5% to 38.5% Adjusted operating expenses* $310 million to $320 million Interest and other"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/millerknoll-mlkn-q2-2027-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T15:23:41Z",
+     "key": [
+      "Consolidated Orders -- $976.5 million, reflecting a 0.4% increase on a reported basis and a 0.9% increase on an organic basis.",
+      "Adjusted Operating Margin -- 6.2%, an improvement from 5.9% in the prior year supported by lower incentive compensation and variable selling expenses.",
+      "International Contract Orders -- $167.2 million, up 3.2% as reported and 4.6% organically, supported by growth in the United Kingdom and Latin America.",
+      "Full Year Revenue Guidance -- $3.76 billion to $3.86 billion, representing a 1% decline at the midpoint and a reduction from the previous range of $3.88 billion to $4.03 billion.",
+      "Full Year Adjusted EPS Guidance -- $1.65 to $1.85, lowered from the previous range of $1.85 to $2.15 to reflect current demand trends.",
+      "Q3 Revenue Guidance -- $928 million to $968 million, representing approximately 2% year-over-year growth at the mi"
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,159.81 +2.7% +185.73 DJI 48,784.42 +1.8% +868.00 NASDAQ 24,270.92 +3.5% +822.42 Bitcoin $46,290.00 +7.9% +$3,376.86 ANT $134.58 +2.4% +$3.18 SPCX $150.08 +1.9% +$2.87 AAPL $329.20 +0.8% +$2.63 AMZN $258.82 +3.4% +$8.53 GOOG $273.62 +4.5% +$11.66 META $707.36 +4.3% +$29.45 MSFT $440.41 +4.3% +$18.12 NVDA $135.68 +10.1% +$12.40 TSLA $375.96 +3.4% +$12.40 Free ArticleExplore Premium Services Earnings Call Transcript MillerKnoll (MLKN) Q2 2027 Earnings Call Transcript Orders edged up in North America while retail sales softened and full-year guidance came down. By Motley Fool Transcribing \u2013 Dec 17, 2026 at 10:23AM EST Image source: The Motley Fool. DATE Wednesday, Dec. 16, 2026 CALL PARTICIPANTS Vice President of Investor Relations - Wendy Watson Chief Executive Officer - Jeffrey (Jeff) Stutz Chief Financial Officer - Kevin J. Veltman President of North America Contract - John Michael President of Global Retail - Debbie F. Propst TAKEAWAYS Net Sales -- $940.1 million, representing a 1.6% decrease from last year due to softer order patterns across each business segment. Adjusted EPS -- $0.43, remaining flat to the prior year as disciplined cost management offset lower sales volume. Consolidated Orders -- $976.5 million, reflecting a 0.4% increase on a reported basis and a 0.9% increase on an organic basis. Adjusted Gross Margin -- 38.2%, a decline of 80 basis points primarily driven by inflationary cost pressures and deleverage on lower sales. Adjusted Operating Margin -- 6.2%, an improvement from 5.9% in the prior year supported by lower incentive compensation and variable selling expenses. North America Contract Revenue -- $502.2 million, declining 1.2% year over year amid extended customer decision time lines. North America Contract Orders -- $511.4 million, growing 0.9% year over year with specific demand seen in the financial services, technology, and healthcare sectors. International Contract Revenue -- $163.0 million, down 4.6% as reported reflecting project-based timing and geopolitical challenges in mainland Europe and the Middle East. International Contract Orders -- $167.2 million, up 3.2% as reported and 4.6% organically, supported by growth in the United Kingdom and Latin America. Global Retail Revenue -- $274.9 million, essentially flat year over year with comparable sales declining 2.2%. Global Retail Adjusted Operating Margin -- 3.1%, expanding 100 basis points due to pricing realization and lower incentive compensation despite new store investment costs. Project Funnel -- Mid-single digit growth in North America, though management indicated customers are taking longer to finalize specifications. Won Projects Awaiting Order -- 21% higher than last year in North America, representing a growing pool of business that has been awarded but not yet formally booked. Cost Savings -- $20 million in annualized savings identified in the first phase of a transformation initiative, with benefits expected in the second half of the fiscal year. Net Debt-to-EBITDA -- 2.84x, with a midterm target to reduce this ratio to between 2.0x and 2.5x through debt repayment and improved earnings. Available Liquidity -- $549.7 million, consisting of cash on hand and available revolving credit facility capacity. Store Openings -- Six new locations opened during the second quarter, including locations in Oregon, California, Ohio, Florida, and Japan. Full Year Revenue Guidance -- $3.76 billion to $3.86 billion, representing a 1% decline at the midpoint and a reduction from the previous range of $3.88 billion to $4.03 billion. Full Year Adjusted EPS Guidance -- $1.65 to $1.85, lowered from the previous range of $1.85 to $2.15 to reflect current demand trends. Q3 Revenue Guidance -- $928 million to $968 million, representing approximately 2% year-over-year growth at the mi"
+    },
+    {
+     "url": "https://www.tikr.com/blog/millerknoll-sinks-22-on-guidance-cut-as-ceo-says-sales-were-below-our-expectations?ref=yahoofinance&tlnk=yf-261217-9ccq8jcf&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T15:26:21Z",
+     "key": [
+      "Rival HNI grew its office-furniture orders 6% last quarter, while RH cut its outlook on a housing slowdown.",
+      "MillerKnoll (MLKN) stock sank 22% this morning after the Herman Miller owner missed estimates for its fiscal second quarter and cut its outlook.",
+      "RH (RH), which cut its own outlook a week ago, rose 0.7%.",
+      "Orders grew, sales didn\u2019t Sales for the quarter ended Nov. 28 fell 1.6% to $940.1 million, short of the $986.6 million analysts expected.",
+      "The estimates have to come down Analysts went into the report expecting fiscal 2027 (the year to May) normalized EPS of $2.02: MillerKnoll (MLKN): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (years to May) (TIKR) The new $1.65-$1.85 adjusted range sits well below that.",
+      "At the last close, the stock traded at 8.1x forward earnings, against a five-year average of 10.9x: MillerKnoll (MLKN): forward (NTM) P/E, last 5 years (TIKR) At today\u2019s price it\u2019s even lower, though lower estimates will push it back up some."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Earnings Updates MillerKnoll Sinks 22% on Guidance Cut as CEO Says Sales Were \u201cBelow Our Expectations\u201d Bobby Sankhagowit \u2022 4 minute read Reviewed by: Bobby Sankhagowit Last updated Dec 17, 2026 PeskyMonkey from Getty Images via Canva Key Takeaways MillerKnoll fell 22% after its fiscal second-quarter sales missed estimates and the company cut its full-year adjusted EPS outlook to $1.65-$1.85 from $1.85-$2.15. Orders still rose 0.4%, and management says won projects are taking longer to turn into sales. Rival HNI grew its office-furniture orders 6% last quarter, while RH cut its outlook on a housing slowdown. Even before the drop, the stock traded below its five-year average forward P/E. MillerKnoll (MLKN) stock sank 22% this morning after the Herman Miller owner missed estimates for its fiscal second quarter and cut its outlook. CEO Jeff Stutz put it plainly in the earnings release: \u201cSecond quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets.\u201d Office-furniture rival HNI (HNI), which bought Steelcase last December, fell 5% too. RH (RH), which cut its own outlook a week ago, rose 0.7%. Orders grew, sales didn\u2019t Sales for the quarter ended Nov. 28 fell 1.6% to $940.1 million, short of the $986.6 million analysts expected. Adjusted EPS of $0.43 missed the $0.46 consensus. Even so, orders rose 0.4%. On the earnings call, Stutz said the value of won projects \u201cawaiting the formal order\u201d is \u201cup 21% to last year,\u201d as customers take longer to decide. That delay still costs MillerKnoll. It guided fiscal third-quarter adjusted EPS to $0.28-$0.34, against a $0.43 consensus. The estimates have to come down Analysts went into the report expecting fiscal 2027 (the year to May) normalized EPS of $2.02: MillerKnoll (MLKN): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2028 (years to May) (TIKR) The new $1.65-$1.85 adjusted range sits well below that. At the last close, the stock traded at 8.1x forward earnings, against a five-year average of 10.9x: MillerKnoll (MLKN): forward (NTM) P/E, last 5 years (TIKR) At today\u2019s price it\u2019s even lower, though lower estimates will push it back up some. See analyst ratings on MillerKnoll (it\u2019s free): See the full breakdown of Buy, Hold, and Sell ratings on MillerKnoll, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See MillerKnoll\u2019s Analyst Ratings HNI and RH point different ways HNI\u2019s Workplace Furnishings orders rose 6% in the quarter ended Oct. 3, and it expects revenue in its legacy office business to grow in the fourth quarter. If its orders hold up when it reports early next year, MillerKnoll\u2019s problem looks like its own. RH\u2019s third-quarter revenue rose 2.9%, short of the 5.5% midpoint of its guidance, and it tied its slowdown to rising mortgage rates. MillerKnoll\u2019s Global Retail orders fell 1.3% in North America. Cheap, if the projects show up Debt is the main risk: net debt is 2.84x adjusted EBITDA, and the company still has a $0.1875 quarterly dividend to fund. The way I see it, customers are taking their time, and at this multiple much of the bad news looks priced in. MillerKnoll reports again in March. Sales near the $948 million midpoint of its third-quarter guide would show those projects turning into revenue. So what is MillerKnoll stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what MillerKnoll could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value MillerKnoll for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create ou"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- Singles: MLKN (verified, f:MLKN:1: sales $940.1M, -1.6%, 3.3% under the low end of its promise; year's sales cut $3.88\u20134.03bn \u2192 $3.76\u20133.86bn (-3.7% midpoint), adjusted EPS $1.85\u20132.15 \u2192 $1.65\u20131.85 (-12.5%); orders +0.4%; retail orders -1.9%; net debt 2.84x by lenders' m..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- **`research/attention/2026-12-16/2026-12-17T0426Z.json`** (top six: LEN 16%, MLKN 15%, TE, DHI, TOL, PHM), **`research/earn_calls.jsonl`** (cards for ACN, LEN [already out], FDS, GIS for the session of Dec 17), **`research/ripple_calls.jsonl`** (\"recorded 2026-12-16: 30 stocks moved against their waves (1 with company news), 294 matche..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "groups recover together by the close with yields unchanged); (t6, inferred) \"Bitcoin-linked stocks rose 5% to 10% with bitcoin up 3.3%\". Singles: MLKN (verified, carried), TE (verified: priced 52,568,538 shares + 21,737,037 pre-funded warrants each with two seven-year warrants, ~$80.25M gross \u2248 a quarter of its $314M market value), SSNC (reported: joins S&P MidCap 400 before the open Tue Dec 22, replaci..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -9.155218848059041,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "HNI",
+      0.72,
+      -0.0475
+     ],
+     [
+      "MAS",
+      0.61,
+      -0.00389
+     ],
+     [
+      "TILE",
+      0.59,
+      0.00741
+     ],
+     [
+      "BLDR",
+      0.59,
+      0.0014
+     ],
+     [
+      "UFPI",
+      0.57,
+      0.00929
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MRNA",
+   "company": "Moderna, Inc.",
+   "move": 0.22062268451766465,
+   "z": 1.3464880734116083,
+   "wave": -0.30082783102989197,
+   "mover": true,
+   "score": 0.5757187298910177,
+   "parts": {
+    "surprise": 0.323,
+    "unexplained": 0.828,
+    "news": 0.3,
+    "reach": 0.296,
+    "against": 0.549,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "5 stories name it",
+    "moved against its wave (+1.3 usual days against a wave of -0.3)",
+    "in the last note's theme 'Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics'",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.06740771349720229,
+   "bars": 56,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.ibtimes.com/moderna-merck-personalized-bladder-cancer-vaccine-results-3811011",
+     "title": null,
+     "published": "2026-12-17T16:57:54Z",
+     "key": [
+      "The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development.",
+      "By Matias Civita Published 12/17/26 AT 11:57 AM EST Share on Facebook Share on Twitter Share on LinkedIn Share on Reddit Share on Flipboard Share on Pocket The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development, though formal statistical analysis is still pending.",
+      "The announcement sent Moderna shares soaring over 25% at 11:54 a.m.",
+      "Read more A Third Of Americans Are Skipping Needed Healthcare Because They Can't Afford It, Study Finds From FDA Rejection To An 80% Stock Surge In 15 Days."
+     ],
+     "text": "INTERNATIONAL BUSINESS TIMES NEWSLETTER SIGNUP My account Log Out Dec 17, 11:57 AM EST U.S. World Politics Economy & Markets Business Crypto Technology Opinion Deals & Reviews NEWSLETTER My account Log Out US Edition Business Health Moderna\u2019s Personalized Cancer Vaccine Showed Promise in Bladder Cancer Trial. Its Shares Are Soaring. The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development. Formal statistical analysis is still pending. By Matias Civita Published 12/17/26 AT 11:57 AM EST Share on Facebook Share on Twitter Share on LinkedIn Share on Reddit Share on Flipboard Share on Pocket The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development, though formal statistical analysis is still pending. Getty Images Moderna and Merck announced Thursday that their experimental personalized cancer vaccine showed promising early results in patients with an aggressive form of bladder cancer. The announcement sent Moderna shares soaring over 25% at 11:54 a.m. ET as investors welcomed evidence that the companies' experimental treatment could apply beyond melanoma. The vaccine, known as intismeran autogene, is being developed alongside Merck's blockbuster immunotherapy Keytruda. A preliminary analysis of the companies' Phase 2 clinical trial suggested the combination could help patients stay cancer-free longer after surgery. Read more A Third Of Americans Are Skipping Needed Healthcare Because They Can't Afford It, Study Finds From FDA Rejection To An 80% Stock Surge In 15 Days. Summit's Cancer Drug Just Outperformed Keytruda. The findings were encouraging enough for both pharmaceutical companies to move forward with plans to expand their clinical development program. However, Moderna and Merck stopped short of releasing specific figures showing how much the treatment reduced the risk of cancer recurrence. Researchers have yet to conduct a formal statistical analysis, and the trial will continue until sufficient information becomes available to determine its effectiveness. \"We're not telling specific results because it's not public; this is the interim, but it's definitely done what it needs to do at this first analysis,\" Marjorie Green, Merck's head of oncology clinical development, told CNBC. \"And it's amazing because this is the first tumor other than melanoma where we have randomized data, so that's what's so exciting about it.\" The clinical trial, called INTerpath-005, enrolled 210 patients in its randomized postoperative group. Participants had undergone surgery to remove aggressive tumors and faced a considerable risk of developing cancer again. Half of the participants received the experimental vaccine alongside Keytruda, while the remaining patients received Keytruda and a placebo. The treatment schedule extended for approximately one year, with patients eligible to receive up to nine doses of the personalized vaccine. Researchers also found that the treatment's safety profile was consistent with observations from previous clinical studies. Muscle-invasive bladder cancer develops when malignant cells penetrate the muscular layer of the bladder wall. Approximately half of patients who undergo bladder removal experience a recurrence within five years, according to Merck. Bladder cancer affects more than 635,000 people worldwide annually, with approximately a quarter of newly diagnosed cases classified as muscle-invasive. In the United States, estimates for 2026 indicate more than 84,000 new diagnoses and 17,000 deaths. The experimental vaccine relies on messenger RNA technology, the same scientific platform that helped Moderna become a household name during the COVID-19 pandemic. Scientists analyze genetic material from each patient's tumor and compare it with healthy DNA to identify mutations specific to their cancer. They subsequently manufacture a personalized vaccine capable of targeting up to 34 cancer-specific"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/8abbb36b-0a56-36b4-8c3c-337492d6ce65/moderna%E2%80%99s-bladder-cancer.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-12",
+     "kind": "me",
+     "text": "Tonight's scan is recorded: Wednesday's close, 2,449 stocks covered, 88 left out. The drug and biotech clue is back too (MRNA is tagged again). Committing, then scoring and the after-hours check...."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...l: \"Accenture gives the gain back during its call\"**); (t4, reported) \"Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics\" (MRNA, MRK, NVAX, RXRX, NTLA, CRSP, XENE, GRAL); (t5, inferred) \"Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public\" (OXSQ withd..."
+    }
+   ],
+   "pond": {
+    "wave": -0.30082783102989197,
+    "own": 1.3464880734116083,
+    "how": "against its wave",
+    "from": [
+     [
+      "GYRE",
+      -0.13
+     ],
+     [
+      "MSGE",
+      -0.07
+     ],
+     [
+      "PSEC",
+      -0.06
+     ],
+     [
+      "MEI",
+      -0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "NVAX",
+      0.55,
+      0.08285
+     ],
+     [
+      "CRSP",
+      0.5,
+      0.06517
+     ],
+     [
+      "NTLA",
+      0.44,
+      0.08878
+     ],
+     [
+      "VIR",
+      0.4,
+      0.04175
+     ],
+     [
+      "RXRX",
+      0.39,
+      0.10781
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MEI",
+   "company": "METHODE ELECTRONICS INC",
+   "move": 0.38447970099339823,
+   "z": 4.074478291637819,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5656109500042664,
+   "parts": {
+    "surprise": 0.748,
+    "unexplained": 0.754,
+    "news": 1.0,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.483
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "filed 8-K 7.01 at 2026-12-17T11:45Z",
+    "3 stories name it",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually"
+   ],
+   "attention": 0.06196241279068117,
+   "bars": 34,
+   "filings": [
+    {
+     "what": "8-K 1.01, 7.01",
+     "at": "2026-12-17T11:40:05Z",
+     "title": "Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon",
+     "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/mei-ex99_1.htm",
+     "key": [
+      "Methode expects the transaction to close in the Spring of 2027, subject to customary closing conditions including completion of the carve-out.",
+      "Methode expects to use the net proceeds from the sale to reduce debt.",
+      "The transaction also contemplates transition services and manufacturing arrangements between Methode and the acquired business following closing.",
+      "Since Methode acquired the business in 2008, Hetronic has expanded its global footprint, establishing a strong presence across Europe and North America, building close customer relationships through custom and co-developed solutions, and securing significant program wins.",
+      "This announcement follows Methode\u2019s successful divestiture of its dataMate business in March of 2026 as part of the Company's ongoing efforts to focus its portfolio and resources on its highest-priority growth opportunities.",
+      "Stifel is serving as financial advisor and Dechert LLP is serving as legal counsel to Methode in connection with the transaction."
+     ],
+     "text": "EX-99.1 2 mei-ex99_1.htm EX-99.1 Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon Transaction Focuses Portfolio on Core Growth Platforms; Net Proceeds Expected to Reduce Debt SOUTHFIELD, Mich., December 17, 2026 - Methode Electronics, Inc. (NYSE: MEI) (\u201cMethode\u201d or the \u201cCompany\u201d), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, today announced that it has entered into a definitive agreement for the sale of its Hetronic business, a provider of industrial wireless radio remote control solutions, to Allgon AB (\u201cAllgon\u201d), a group focused on industrial radio remote control, for approximately $100 million in cash, subject to customary purchase price adjustments. Methode expects the transaction to close in the Spring of 2027, subject to customary closing conditions including completion of the carve-out. Methode expects to use the net proceeds from the sale to reduce debt. The transaction also contemplates transition services and manufacturing arrangements between Methode and the acquired business following closing. Until closing, Hetronic will remain part of Methode. \u201cThis agreement to sell Hetronic marks a decisive next step in Methode\u2019s transformation as we sharpen our portfolio around our core capabilities and markets where we see the greatest opportunities for long-term value creation,\u201d said Jon DeGaynor, president and CEO of Methode. \u201cWe expect to use the net proceeds to reduce debt which will strengthen our balance sheet and, importantly, provide flexibility and optionality as we prioritize investment in our power solutions and lighting solutions businesses, where we see the strongest growth potential. We are proud of what the Hetronic team achieved during our ownership, and I want to thank the Hetronic leadership for their consistent focus on doing what is best for customers, employees and shareholders during this sale process. We are confident that Allgon is the right home to carry that success forward.\" Hetronic serves customers across the industrial, material handling, oil and gas, agriculture, and forestry sectors. Since Methode acquired the business in 2008, Hetronic has expanded its global footprint, establishing a strong presence across Europe and North America, building close customer relationships through custom and co-developed solutions, and securing significant program wins. Hetronic\u2019s solutions are designed to support industrial automation and help customers improve productivity and workplace safety. In fiscal 2026, Hetronic generated revenue of approximately $57 million and employed approximately 400 people. This announcement follows Methode\u2019s successful divestiture of its dataMate business in March of 2026 as part of the Company's ongoing efforts to focus its portfolio and resources on its highest-priority growth opportunities. Stifel is serving as financial advisor and Dechert LLP is serving as legal counsel to Methode in connection with the transaction. About Methode Electronics, Inc. Methode Electronics, Inc. (NYSE: MEI) is a global electronics and industrial technology leader with more than 80 years of innovation. With 6,600+ employees across 30 global facilities, the company designs and manufactures advanced electronics that enable a smarter, more connected, and more electrified world. Through its Power Solutions, Lighting Solutions, and UI/UX & Sensor Technologies businesses, the company serves leading customers across transportation, industrial, data center power infrastructure, aerospace & defense, rail, and marine markets. Its technologies support the systems and infrastructure powering the future, from vehicle electrification and connectivity to mission-critical industrial and power applications. About Allgon Allgon brings together three established brands in industrial radio remote control. Tele Radio, founded in Sweden in 1955, offers a broad portfolio of wireless control solutions for industrial and mobile applications, with a strong international presence through its global network of subsidiaries. \u00c5kerstr\u00f6ms, founded in Sweden in 1918, specialises in robust, customised solutions and digital services for demanding environments, with a particularly strong presence in the Nordics. Sistematica, founded in Italy in 1987, focuses on compact and flexible control systems for mobile machinery. With a long history in wireless communication and a clear focus on radio remote control, Allgon helps customers in industry, construction and transport increase safety, efficiency and reliability in demanding environments. In 2025, Allgon had net sales of approximately SEK 760 million and around 450 employees. Allgon is owned by Bure Equity AB. www.allgon.com Forward-Looking Statements This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the expected timing and completion of the sale of Hetronic; the expected amount and use of net proceeds; anticipated debt reduction and financial flexibility; the expected benefits of the transaction and Methode\u2019s portfolio optimization efforts; transition services and manufacturing arrangements following closing; and future growth opportunities and business performance. Words such as \u201cexpect,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cbelieve,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cwill\u201d and similar expressions may identify forward-looking statements, although not all such statements contain these words. These statements are based on current expectations and assumptions and are not guarantees of future performance. Important factors that could cause actual results to differ materially include the failure to satisfy closing conditions; events that could result in termination of the definitive agreement; delay or failure to complete the transaction or receive the anticipated consideration; purchase price adjustments, transaction costs and taxes that affect net proceed"
+    },
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-17T11:45:09Z",
+     "title": "Methode Electronics Hosts First Investor Day",
+     "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/mei-ex99_1.htm",
+     "key": [
+      "EX-99.1 2 mei-ex99_1.htm EX-99.1 Exhibit 99.1 Methode Electronics Hosts First Investor Day Southfield, MI \u2013 December 17, 2026 \u2013 Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, is hosting its first Investor Day today at the New York Stock Exchange in New York City.",
+      "Investors may access the live webcast on Methode\u2019s investor relations website at https://ir.methode.com.",
+      "Methode Electronics, Inc. (NYSE: MEI) is a leading global supplier of custom engineered solutions with sales, engineering, and manufacturing locations in North America, Europe, the Middle East and Asia.",
+      "Investor Contact methodeIR@icrinc.com"
+     ],
+     "text": "EX-99.1 2 mei-ex99_1.htm EX-99.1 Exhibit 99.1 Methode Electronics Hosts First Investor Day Southfield, MI \u2013 December 17, 2026 \u2013 Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, is hosting its first Investor Day today at the New York Stock Exchange in New York City. The half-day event begins at 8:30am ET. Investors may access the live webcast on Methode\u2019s investor relations website at https://ir.methode.com. Jon DeGaynor, President and Chief Executive Officer, Laura Kowalchik, Chief Financial Officer, Brad Corrodi, Chief Strategy Officer, and Lars Ullrich, Senior Vice President, Global Automotive Business, will present. \"Today is an important milestone for Methode as we host our first Investor Day and share our strategy directly with the investment community,\" said Jon DeGaynor, President and Chief Executive Officer of Methode Electronics. \"We look forward to discussing how our businesses are working together, where we see opportunities for growth, and the priorities that will guide how we create value for shareholders.\" About Methode Electronics, Inc. Methode Electronics, Inc. (NYSE: MEI) is a leading global supplier of custom engineered solutions with sales, engineering, and manufacturing locations in North America, Europe, the Middle East and Asia. We design, engineer, and manufacture mechatronic products for OEMs and tiered suppliers across mobility, industrial, and commercial markets. Our capabilities include power distribution, including busbars, smart connect systems, battery disconnect units, and integrated circuit boards; as well as user interface components, specialized light-emitting diode (\u201cLED\u201d) lighting solutions, and sensor applications. Our products are found in the end markets of transportation (including automotive, commercial vehicle, e-bike, aerospace, bus, and rail), cloud computing and data center infrastructure, and construction equipment. Our business is managed on a segment basis, with those segments being Automotive, Industrial, and Interface. Investor Contact methodeIR@icrinc.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-hosts-first-investor-111500451.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:15:00Z",
+     "key": [
+      "Methode Electronics Hosts First Investor Day Methode Electronics, Inc.",
+      "Thu, December 17, 2026 at 3:15 AM PST 1 min read MEI +37.65% Methode Electronics, Inc.",
+      "SOUTHFIELD, Mich., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, is hosting its first Investor Day today at the New York Stock Exchange in New York City.",
+      "Investors may access the live webcast on Methode's investor relations website at https://ir.methode.com.",
+      "Methode Electronics, Inc. (NYSE: MEI) is a leading global supplier of custom engineered solutions with sales, engineering, and manufacturing locations in North America, Europe, the Middle East and Asia.",
+      "Investor Contact methodeIR@icrinc.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,168.68 +194.60 +2.79% Dow 30 48,848.97 +932.55 +1.95% Nasdaq 24,307.56 +859.07 +3.66% Russell 2000 2,660.85 +54.08 +2.07% 10-Yr Bond 4.9790 +0.0840 +1.72% VIX 20.85 -2.92 -12.28% Bitcoin USD 46,163.51 +3,521.14 +8.26% Gold 3,710.90 +72.10 +1.98% Crude Oil 80.93 +2.99 +3.84% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Methode Electronics Hosts First Investor Day Methode Electronics, Inc. Thu, December 17, 2026 at 3:15 AM PST 1 min read MEI +37.65% Methode Electronics, Inc. SOUTHFIELD, Mich., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, is hosting its first Investor Day today at the New York Stock Exchange in New York City. The half-day event begins at 8:30am ET. Investors may access the live webcast on Methode's investor relations website at https://ir.methode.com. Jon DeGaynor, President and Chief Executive Officer, Laura Kowalchik, Chief Financial Officer, Brad Corrodi, Chief Strategy Officer, and Lars Ullrich, Senior Vice President, Global Automotive Business, will present. \"Today is an important milestone for Methode as we host our first Investor Day and share our strategy directly with the investment community,\" said Jon DeGaynor, President and Chief Executive Officer of Methode Electronics. \"We look forward to discussing how our businesses are working together, where we see opportunities for growth, and the priorities that will guide how we create value for shareholders.\" About Methode Electronics, Inc. Methode Electronics, Inc. (NYSE: MEI) is a leading global supplier of custom engineered solutions with sales, engineering, and manufacturing locations in North America, Europe, the Middle East and Asia. We design, engineer, and manufacture mechatronic products for OEMs and tiered suppliers across mobility, industrial, and commercial markets. Our capabilities include power distribution, including busbars, smart connect systems, battery disconnect units, and integrated circuit boards; as well as user interface components, specialized light-emitting diode (\"LED\") lighting solutions, and sensor applications. Our products are found in the end markets of transportation (including automotive, commercial vehicle, e-bike, aerospace, bus, and rail), cloud computing and data center infrastructure, and construction equipment. Our business is managed on a segment basis, with those segments being Automotive, Industrial, and Interface. Investor Contact methodeIR@icrinc.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/methode-electronics-announces-agreement-sell-110000607.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:00:00Z",
+     "key": [
+      "Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon Methode Electronics, Inc.",
+      "Thu, December 17, 2026 at 3:00 AM PST 5 min read MEI +42.35% Methode Electronics, Inc.",
+      "Methode expects the transaction to close in the Spring of 2027, subject to customary closing conditions including completion of the carve-out.",
+      "Methode expects to use the net proceeds from the sale to reduce debt.",
+      "The transaction also contemplates transition services and manufacturing arrangements between Methode and the acquired business following closing.",
+      "Since Methode acquired the business in 2008, Hetronic has expanded its global footprint, establishing a strong presence across Europe and North America, building close customer relationships through custom and co-developed solutions, and securing significant program wins."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,168.68 +194.60 +2.79% Dow 30 48,848.97 +932.55 +1.95% Nasdaq 24,307.56 +859.07 +3.66% Russell 2000 2,660.85 +54.08 +2.07% 10-Yr Bond 4.9790 +0.0840 +1.72% VIX 20.85 -2.92 -12.28% Bitcoin USD 46,163.51 +3,521.14 +8.26% Gold 3,710.90 +72.10 +1.98% Crude Oil 80.93 +2.99 +3.84% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon Methode Electronics, Inc. Thu, December 17, 2026 at 3:00 AM PST 5 min read MEI +42.35% Methode Electronics, Inc. Transaction Focuses Portfolio on Core Growth Platforms; Net Proceeds Expected to Reduce Debt SOUTHFIELD, Mich., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Methode Electronics, Inc. (NYSE: MEI) (\"Methode\" or the \"Company\"), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, today announced that it has entered into a definitive agreement for the sale of its Hetronic business, a provider of industrial wireless radio remote control solutions, to Allgon AB (\"Allgon\"), a group focused on industrial radio remote control, for approximately $100 million in cash, subject to customary purchase price adjustments. Methode expects the transaction to close in the Spring of 2027, subject to customary closing conditions including completion of the carve-out. Methode expects to use the net proceeds from the sale to reduce debt. The transaction also contemplates transition services and manufacturing arrangements between Methode and the acquired business following closing. Until closing, Hetronic will remain part of Methode. \"This agreement to sell Hetronic marks a decisive next step in Methode's transformation as we sharpen our portfolio around our core capabilities and markets where we see the greatest opportunities for long-term value creation,\" said Jon DeGaynor, president and CEO of Methode. \"We expect to use the net proceeds to reduce debt which will strengthen our balance sheet and, importantly, provide flexibility and optionality as we prioritize investment in our power solutions and lighting solutions businesses, where we see the strongest growth potential. We are proud of what the Hetronic team achieved during our ownership, and I want to thank the Hetronic leadership for their consistent focus on doing what is best for customers, employees and shareholders during this sale process. We are confident that Allgon is the right home to carry that success forward.\" Hetronic serves customers across the industrial, material handling, oil and gas, agriculture, and forestry sectors. Since Methode acquired the business in 2008, Hetronic has expanded its global footprint, establishing a strong presence across Europe and North America, building close customer relationships through custom and co-developed solutions, and securing significant program wins. Hetronic's solutions are designed to support industrial automation and help customers improve productivity and workplace safety. In fiscal 2026, Hetronic generated revenue of approximately $57 million and employed approximately 400 people. This announcement follows Methode's successful divestiture of its dataMate business in March of 2026 as part of the Company's ongoing efforts to focus its portfolio and resources on its highest-priority growth opportunities. Stifel is serving as financial advisor and Dechert LLP is serving as legal counsel to Methode in connection with the transaction. About Methode Electronics, Inc. Methode Electronics, Inc. (NYSE: MEI) is a global electronics and industrial technology leader with more than 80 years of innovation. With 6,600+ employees across "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "...4Z); \"Oxford Industries shares reverse early slide after sharp guidance cut\" (proactiveinvestors 16:25Z); \"Coty downgraded to Sell at Goldman\" (15:55Z); \"What Methode Electronics (MEI) Said on Its Q2 Earnings Call\" (marketbeat, bot check likely) and \"Methode Electronics Inc (MEI) (Q2 2027) Earnings Call Highlights\" (Yahoo 14:20Z). Still to establish: why Methode halved (call content: the departing customer? debt/covenants?), why the mar..."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "me",
+     "text": "- \"MEI 2 in 3: -14.2%.. +18.7% 9 in 10: -24.8%.. +33.9% 20%+ day 36.2% why: moved about 39.6% a day over its last five sessions, 26% against the market on the last one; down 51% against the market in a month; its trading volume has jumped this week\" - Likeliest 2..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": ".../yr \u2248 3\u00d7 the adjusted EPS midpoint); GAAP EPS $1.89\u2013$2.09 includes $2.09 of tariff refunds; net sales guide $1.420\u2013$1.440bn; Oxford filed its 10-Q at 14:01Z Dec 10. - *Methode:* n:MEI market value $364.5m, long-term debt $309.5m, cash $112.8m; none of its three 8-Ks since mid-September (Items 5.02/5.07) mention the customer's notice; usual report move 23.9%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.074478291637819,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MTRN",
+      0.47,
+      0.04438
+     ],
+     [
+      "LFUS",
+      0.45,
+      0.03193
+     ],
+     [
+      "CTS",
+      0.45,
+      0.02959
+     ],
+     [
+      "KLIC",
+      0.44,
+      0.04427
+     ],
+     [
+      "AVT",
+      0.42,
+      0.03286
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WOLF",
+   "company": "WOLFSPEED, INC.",
+   "move": 0.3572089739575959,
+   "z": 3.833314302758326,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5635598298845035,
+   "parts": {
+    "surprise": 0.587,
+    "unexplained": 0.691,
+    "news": 1.0,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.727
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed a material deal",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 2.9% against 0.3% usually"
+   ],
+   "attention": 0.06091230995684079,
+   "bars": 31,
+   "filings": [
+    {
+     "what": "8-K 1.01, 3.02, 8.01",
+     "at": "2026-12-17T14:12:07Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/895419/000119312526500457 Parent Directory Name Size Last Modified 0001193125-26-500457-index-headers.html 2026-12-17 09:12:07 0001193125-26-500457-index.html 2026-12-17 09:12:07 0001193125-26-500457.txt 2026-12-17 09:12:07 0001193125-26-500457.zip 2026-12-17 09:12:07 0001193125-26-500457-index.json 2026-12-17 09:12:07 0001193125-26-500457-xbrl.zip 88267 2026-12-17 09:12:07 d77365d8k.htm 52837 2026-12-17 09:12:07 d77365d8k_htm.xml 3480 2026-12-17 09:12:07 d77365dex101.htm 174117 2026-12-17 09:12:07 d77365dex102.htm 145152 2026-12-17 09:12:07 d77365dex41.htm 95756 2026-12-17 09:12:07 FilingSummary.xml 1712 2026-12-17 09:12:07 MetaLinks.json 18791 2026-12-17 09:12:07 R1.htm 38067 2026-12-17 09:12:07 report.css 2767 2026-12-17 09:12:07 Show.js 1085 2026-12-17 09:12:07 wolf-20261216.xsd 3184 2026-12-17 09:12:07 wolf-20261216_lab.xml 17234 2026-12-17 09:12:07 wolf-20261216_pre.xml 10815 2026-12-17 09:12:07 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T16:56:29Z",
+     "key": [
+      "The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal By David Moadel Published December 17, 2026, 11:56am ET \u00b7 4 min read Market Movers desk.",
+      "Editor: David Moadel. \ud835\udd4f f Quick Read Micron jumps 4% despite Wells Fargo's downgrade, as a $600 million Wolfspeed packaging deal sends Wolfspeed soaring 37% and gives Micron a fresh AI catalyst.",
+      "Along with the downgrade, Wells Fargo cut its MU stock price target to $860[1] from $1,400.",
+      "Wolfspeed Deal Gives Micron a New AI Packaging Path Micron and Wolfspeed (NYSE:WOLF) announced a $600 million[3] multiyear agreement on December 17 to develop semiconductor packaging technologies for the facilities that power artificial intelligence.",
+      "Under the terms Micron and Wolfspeed disclosed, Micron will buy $200 million[3] of Wolfspeed common stock, including prefunded warrants, at a 20% premium.",
+      "Micron\u2019s new partner saw a far sharper reaction, as Wolfspeed stock is trading at $29.74 in morning dealings, up 37%."
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% S&P 5007,162.00+2.64% Dow Jones48,797.40+1.77% Nasdaq 10027,228.00+3.57% Russell 20002,660.90+2.08% Investing Wells Fargo\u2019s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal By David Moadel Published December 17, 2026, 11:56am ET \u00b7 4 min read Market Movers desk. Editor: David Moadel. \ud835\udd4f f Quick Read Micron jumps 4% despite Wells Fargo's downgrade, as a $600 million Wolfspeed packaging deal sends Wolfspeed soaring 37% and gives Micron a fresh AI catalyst. Sandisk and SK Hynix are rising even faster, showing Micron's gain owes more to a broad chip rally than to its own news. Analyst Joe Quatrochi sees peak-cycle risk and a range-bound stock, so Micron's upcoming earnings report must prove 2027 memory pricing can hold. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Read more here. In Google Search Add us as a preferred source This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. \u00a9 Thinkstock A fresh downgrade from Wells Fargo is clashing with a new artificial intelligence (AI) packaging deal at Micron Technology (NASDAQ:MU | MU Price Prediction), and so far the deal is winning. Micron stock is trading at $832.93 in morning dealings, up 4%. The move extends a rally that has MU stock up 192% year to date (YTD). Wells Fargo analyst Joe Quatrochi downgraded Micron stock to Equal Weight from Overweight on December 17 in the bank\u2019s 2027 semiconductor outlook. Along with the downgrade, Wells Fargo cut its MU stock price target to $860[1] from $1,400. Quatrochi argued that Micron lacks a clear catalyst path and that peak-cycle concerns are likely to keep the stock range-bound. 24/7 on YouTube47:32Play: One Clear Winner When Investing In AI Memory Stocks One Clear Winner When Investing In AI Memory Stocks Subscribe free on YouTube The downgrade comes after a record stretch for Micron. Its revenue reached $54.23 billion[2] in Q4 FY2026, up 379.3% year over year (YoY), and Micron has topped earnings estimates for eight straight quarters. Wolfspeed Deal Gives Micron a New AI Packaging Path Micron and Wolfspeed (NYSE:WOLF) announced a $600 million[3] multiyear agreement on December 17 to develop semiconductor packaging technologies for the facilities that power artificial intelligence. The work centers on silicon carbide technology that helps manage heat. Under the terms Micron and Wolfspeed disclosed, Micron will buy $200 million[3] of Wolfspeed common stock, including prefunded warrants, at a 20% premium. Closing is targeted for December 18. As part of the deal, Micron will lease cleanroom space at Wolfspeed\u2019s Mohawk Valley facility in New York, with packaging development and sampling expected to begin in 2028. The company will also lease land there for a planned advanced packaging facility in Marcy, New York. Scott DeBoer, Micron\u2019s President and Chief Technology and Products Officer, said the Marcy site will develop and manufacture packaging for future high-bandwidth memory (HBM) products. Micron\u2019s new partner saw a far sharper reaction, as Wolfspeed stock is trading at $29.74 in morning dealings, up 37%. Pr"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/57ef5cb6-f6d2-3fe4-a302-ac5d0e3c5df9/why-wolfspeed-stock-is.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...rget-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/`): a \"$600 million multiyear agreement\"; Wolfspeed +37%, Micron +4%; proceeds to repay first-lien debt (WOLF may not be in the scan)...."
+    },
+    {
+     "at": "2026-07-29",
+     "kind": "me",
+     "text": "It's fetching (WOLF 400s \u2014 delisted, handled gracefully). Let me write tests for the new sources while that runs...."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- Filings since 13:20Z for ~40 theme companies: only WOLF 8-K and PSEC 497AD; none from MU, AAPL, NVDA, AMD, ORCL, ACN, FDS, GIS, KMX, MRNA, MRK, LEN and builders, MLKN, TE, SSNC, TRUP, TKO, SPXC, OSK, MCHB, ARES, OXSQ, PNNT, FSK, CAPR, XENE, ALKS, GRAL, IEP, CCOI, CD, MEI, FCEL, CRWV, JBL...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.833314302758326,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "AEHR",
+      0.51,
+      0.06848
+     ],
+     [
+      "DIOD",
+      0.49,
+      0.05338
+     ],
+     [
+      "VSH",
+      0.48,
+      0.07178
+     ],
+     [
+      "SMTC",
+      0.47,
+      0.07523
+     ],
+     [
+      "ACLS",
+      0.47,
+      0.06175
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KMX",
+   "company": "CARMAX INC",
+   "move": 0.14225016283771308,
+   "z": 4.113362585331469,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.503522118223756,
+   "parts": {
+    "surprise": 0.287,
+    "unexplained": 0.815,
+    "news": 1.0,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "6 stories name it",
+    "in the last note's theme 'Four reports before the open: the two that sell to companies rose 5% to 6%; the used-car seller rose 8% on volume it bought with price; the food maker kept its year but at the low end'"
+   ],
+   "attention": 0.03693357483170418,
+   "bars": 36,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-17T12:00:32Z",
+     "title": "CARMAX REPORTS THIRD QUARTER FISCAL 2027 RESULTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
+     "key": [
+      "Third Quarter Highlights:(1) \u2022Total net revenues rose 15.3% to $6.7 billion. \u2022Combined retail and wholesale unit sales of 337,084, an increase of 13.4%. \u2022Retail used unit sales increased 14.4% and comparable store used unit sales increased 13.5%; gross profit per retail used unit of $2,161 declined by $74.",
+      "This continued growth was supported by our first ever Tier 2 whole loan sale in November, providing enhanced funding flexibility and attractive economics. \u2022Net earnings per diluted share of $0.58 versus $0.43 a year ago, an increase of 34.9%.",
+      "Total retail used vehicle revenues increased 16.9% compared with the prior year\u2019s third quarter, driven by the increase in retail used units sold and a 3.3% increase in average retail selling price to approximately $27,300.",
+      "Total wholesale revenues increased 6.4% compared with the prior year\u2019s third quarter due to an increase in wholesale units, partially offset by a decrease in average wholesale selling price of 5.6% to approximately $7,700.",
+      "Full fiscal 2027 retail unit margins are expected to be down by less than $150 per unit as compared to fiscal year 2026, an improvement from the previously communicated expectation of less than $200.",
+      "Wholesale vehicle gross profit of $115.5 million was up 0.6% from a year ago, with higher volume largely offset by lower gross profit per unit of $807, down $92 per unit."
+     ],
+     "text": "EX-99.1 2 q3fy27earningsrelease.htm EX-99.1 CARMAX REPORTS THIRD QUARTER FISCAL 2027 RESULTS Richmond, Va., December 17, 2026 \u2013 CarMax, Inc. (NYSE:KMX) today reported results for the third quarter ended November 30, 2026. Third Quarter Highlights:(1) \u2022Total net revenues rose 15.3% to $6.7 billion. \u2022Combined retail and wholesale unit sales of 337,084, an increase of 13.4%. \u2022Retail used unit sales increased 14.4% and comparable store used unit sales increased 13.5%; gross profit per retail used unit of $2,161 declined by $74. Sales performance this quarter was driven primarily by more competitive pricing and an increase in saleable inventory. \u2022Wholesale units increased 12.2%; gross profit per wholesale unit was $807, a decrease of $92. \u2022Extended Protection Plans (EPP) margin per retail unit grew to $682, an increase of $112. \u2022Bought 268,764 vehicles from consumers and dealers, an increase of 12.8%. \u2022SG&A expenses increased 1.0% to $587.2 million, leveraging $214 per total unit, or 10.9%. Ongoing cost reduction efforts and lower restructuring charges were offset as we annualized over materially reduced incentive-based compensation in the prior year and by variable costs tied to strong unit growth. \u2022CarMax Auto Finance (CAF) income decreased 17.7% to $143.8 million, reflecting the shift in timing of the residual sale from the third quarter last year to the second quarter this year and an increase in the provision related to growth in origination volume in both Tier 1 and Tier 2. CAF financed 23% of Tier 2 volume versus 11% a year ago. This continued growth was supported by our first ever Tier 2 whole loan sale in November, providing enhanced funding flexibility and attractive economics. \u2022Net earnings per diluted share of $0.58 versus $0.43 a year ago, an increase of 34.9%. Adjusted net earnings per diluted share(2) of $0.76 versus $0.52, an increase of 46.2% when excluding non-cash settlement costs related to the termination of our legacy pension plan and restructuring charges. \u2022Resumed share repurchases in the quarter, repurchasing $53.7 million in shares of common stock. (1) Comparisons to the prior year\u2019s third quarter unless otherwise stated. (2) See non-GAAP reconciliation table for details. -more- CarMax, Inc. Page 2 of 14 CEO Commentary: \u201cOur strong third quarter results are a direct reflection of the continued momentum we are building through our Shift into GEAR growth strategy,\u201d said Keith Barr, President and Chief Executive Officer. \u201cThese results were marked by double digit used unit comps, which significantly outpaced the industry, accelerating Extended Protection Plan margins, the expansion of CAF\u2019s Tier 2 portfolio, meaningful SG&A leverage, the resumption of share repurchases, and robust growth in earnings. We are well-positioned to deliver on our financial targets and unlock even more growth over the longer term.\u201d Third Quarter Business Performance Review: Sales. Total net revenues rose 15.3% to $6.7 billion compared to the prior year\u2019s third quarter. Combined retail and wholesale used vehicle unit sales were 337,084, an increase of 13.4% from the prior year\u2019s third quarter. Total retail used vehicle unit sales increased 14.4% to 193,935 compared to the prior year\u2019s third quarter driven primarily by more competitive pricing and an increase in saleable inventory. Comparable store used unit sales increased 13.5% from the prior year\u2019s third quarter. Total retail used vehicle revenues increased 16.9% compared with the prior year\u2019s third quarter, driven by the increase in retail used units sold and a 3.3% increase in average retail selling price to approximately $27,300. Total wholesale vehicle unit sales increased 12.2% to 143,149 versus the prior year\u2019s third quarter. Total wholesale revenues increased 6.4% compared with the prior year\u2019s third quarter due to an increase in wholesale units, partially offset by a decrease in average wholesale selling price of 5.6% to approximately $7,700. We bought 268,764 vehicles from consumers and dealers, up 12.8% compared to last year\u2019s third quarter. Of these vehicles, 213,383 were bought from consumers, an increase of 2.5% compared to last year\u2019s third quarter, and 55,381 were bought through dealers, an increase of 85.0%. Other sales and revenues increased by 31.6%, or $47.6 million, compared with the third quarter of fiscal 2026, primarily reflecting an increase in EPP revenues. Gross Profit. Total gross profit was $683.2 million, up 15.8% versus last year\u2019s third quarter. Retail used vehicle gross profit increased 10.6% driven by higher volume, partially offset by lower profit per used unit of $2,161. Retail gross profit per unit decreased $74 from last year\u2019s third quarter, reflecting the continuation of pricing actions to support an improved sales trend. Full fiscal 2027 retail unit margins are expected to be down by less than $150 per unit as compared to fiscal year 2026, an improvement from the previously communicated expectation of less than $200. Wholesale vehicle gross profit of $115.5 million was up 0.6% from a year ago, with higher volume largely offset by lower gross profit per unit of $807, down $92 per unit. Other gross profit was $148.6 million, an increase of 54.2% from last year\u2019s third quarter. EPP margin dollars were up $35.7 million driven by growth in both margins, up $112 per unit in the quarter, and unit volume. Full fiscal 2027 EPP margins are expected to increase approximately $60 per unit, up from the previously communicated $35 per unit. Service margin increased by $15.7 million, driven primarily by efficiency gains in cost of sales and leverage from unit volume growth. SG&A. SG&A expenses increased 1.0% to $587.2 million in the third quarter. Ongoing cost reduction efforts and lower restructuring charges were offset as we annualized over materially reduced incentive-based compensation in the prior year and by variable costs tied to strong unit growth. Adjusted SG&A(1) was $582.7 million, up 3.0% over the prior ye"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/investing/2026/12/17/carmax-s-turnaround-is-showing-up-in-the-numbers/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T16:05:01Z",
+     "key": [
+      "By Emily Flippen, CFA \u2013 Dec 17, 2026 at 11:05AM EST Key Points Gross profit per retail used unit slipped $74 to $2,161, but Extended Protection Plan profit rose $112 per unit to $682.",
+      "Comparisons get tougher next quarter, when CarMax begins to lap the price cuts that started the recovery. 10 stocks we like better than CarMax \u203a By Emily Flippen, CFA Team Rule Breakers If we had any doubts about the decision to remove CarMax (KMX +15.48%) from the Stock Advisor Penalty Box last week, those doubts were put to rest after the business reported third-quarter earnings.",
+      "Still, comparable-store used unit sales rose 13.5% in the quarter, and compared with two years ago, CarMax sold something like 5% more retail used vehicles, which is very respectable given the broader macro environment.",
+      "KMX - CarMax $57.07+$7.65 (+15.48%) NYSE \u00b7 As of 12:18 PM ET 12/17/26 Premium Feature Moneyball Superscore55/100 Key data points Market capMarket cap calculated using publicly traded shares outstanding only.",
+      "Implied market cap may vary.$7.01B Day's range$51.11 - $58.30 52wk range$35.17 - $65.28 Volume3.2M Avg volume2.9M Gross margin10.53% So how did CarMax turn its business around so quickly?",
+      "Profit from Extended Protection Plans (the service contracts CarMax sells alongside its cars) rose over $100 per unit, and selling, general, and administrative (SG&A) expense per vehicle fell roughly 10% as the company spread nearly flat costs across many more cars."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,159.81 +2.7% +185.73 DJI 48,784.42 +1.8% +868.00 NASDAQ 24,270.92 +3.5% +822.42 Bitcoin $46,290.00 +7.9% +$3,376.86 ANT $134.58 +2.4% +$3.18 SPCX $150.08 +1.9% +$2.87 AAPL $329.20 +0.8% +$2.63 AMZN $258.82 +3.4% +$8.53 GOOG $273.62 +4.5% +$11.66 META $707.36 +4.3% +$29.45 MSFT $440.41 +4.3% +$18.12 NVDA $135.68 +10.1% +$12.40 TSLA $375.96 +3.4% +$12.40 Free ArticleExplore Premium Services CarMax\u2019s Turnaround Is Showing Up in the Numbers Lower prices are moving a lot more cars and shrinking costs per vehicle. The in-house lender is taking on weaker credit to help make it happen. By Emily Flippen, CFA \u2013 Dec 17, 2026 at 11:05AM EST Key Points Gross profit per retail used unit slipped $74 to $2,161, but Extended Protection Plan profit rose $112 per unit to $682. Management is targeting mid-single-digit unit growth and mid-teens adjusted earnings growth through fiscal 2030. Comparisons get tougher next quarter, when CarMax begins to lap the price cuts that started the recovery. 10 stocks we like better than CarMax \u203a By Emily Flippen, CFA Team Rule Breakers If we had any doubts about the decision to remove CarMax (KMX +15.48%) from the Stock Advisor Penalty Box last week, those doubts were put to rest after the business reported third-quarter earnings. This morning's report showed that under CEO Keith Barr, who inherited a company that its own interim leadership admitted \"needs change\" just a year ago, this used-car dealer isn't left for dead. While there was a lot to appreciate, the adjusted earnings per share of 76 cents came in a whopping 80% higher than the market expected, sending shares up premarket. I'll be the first to admit that two things are true: first, that the car market in general is under strain thanks to rising costs and higher interest rates, and second, that CarMax is lapping some very low comps from last year. Still, comparable-store used unit sales rose 13.5% in the quarter, and compared with two years ago, CarMax sold something like 5% more retail used vehicles, which is very respectable given the broader macro environment. KMX - CarMax $57.07+$7.65 (+15.48%) NYSE \u00b7 As of 12:18 PM ET 12/17/26 Premium Feature Moneyball Superscore55/100 Key data points Market capMarket cap calculated using publicly traded shares outstanding only. Does not include unlisted, private, or dual-class non-traded shares. Implied market cap may vary.$7.01B Day's range$51.11 - $58.30 52wk range$35.17 - $65.28 Volume3.2M Avg volume2.9M Gross margin10.53% So how did CarMax turn its business around so quickly? Mostly through price. Under its Shift into GEAR strategy, which management laid out in November alongside targets for mid-single-digit unit growth and mid-teens adjusted earnings growth through fiscal 2030, CarMax has accepted thinner profits on each car in exchange for more competitive sticker prices. Gross profit per retail unit slipped from last year, but CarMax more than made up for it elsewhere. Profit from Extended Protection Plans (the service contracts CarMax sells alongside its cars) rose over $100 per unit, and selling, general, and administrative (SG&A) expense per vehicle fell roughly 10% as the company spread nearly flat costs across many more cars. This is a great sign that CarMax is making more money from selling things other than cars, which should give it more autonomy over its future performance. Of course, financing is a big part of the thesis and where I'd argue investors need to pay the most attention. CarMax Auto Finance (CAF), the company's in-house lender, historically focused on its most credit-worthy customers and left borrowers with somewhat weaker credit (what CarMax calls Tier 2) mostly to outside lenders. Under the new strategy, CAF has stepped into that gap and now finances 23% of Tier 2 volume, up from 11% a year ago. CAF's prov"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/5e45d114-eb49-3c5a-bfe0-2d947535b237/carmax%E2%80%99s-bet-on-more.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- Filings since 13:20Z for ~40 theme companies: only WOLF 8-K and PSEC 497AD; none from MU, AAPL, NVDA, AMD, ORCL, ACN, FDS, GIS, KMX, MRNA, MRK, LEN and builders, MLKN, TE, SSNC, TRUP, TKO, SPXC, OSK, MCHB, ARES, OXSQ, PNNT, FSK, CAPR, XENE, ALKS, GRAL, IEP, CCOI, CD, MEI, FCEL, CRWV, JBL...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 4.113362585331469,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "LAD",
+      0.47,
+      0.02747
+     ],
+     [
+      "GPI",
+      0.43,
+      0.01484
+     ],
+     [
+      "AN",
+      0.43,
+      0.00379
+     ],
+     [
+      "ABG",
+      0.42,
+      0.01422
+     ],
+     [
+      "UHAL",
+      0.41,
+      -0.00097
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TE",
+   "company": "T1 Energy Inc.",
+   "move": -0.2777778042687311,
+   "z": -5.52091014925353,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4921264699862399,
+   "parts": {
+    "surprise": 0.469,
+    "unexplained": 1.0,
+    "news": 0.5,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-17T11:07Z",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually",
+    "cash covers about 0.8 quarters of losses"
+   ],
+   "attention": 0.03358761134724798,
+   "bars": 37,
+   "filings": [
+    {
+     "what": "share-sale filing (424B5)",
+     "at": "2026-12-17T11:07:16Z",
+     "title": "Filed Pursuant to Rule 424(b)(5)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm",
+     "key": [
+      "424B5 1 ea0315572-02.htm PRELIMINARY PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed.",
+      "A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission.",
+      "This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities, and we are not soliciting offers to buy these securities, in any jurisdiction where the offer or sale is not permitted.",
+      "The securities are expected to be issued in a single closing and the public offering price per Share or Pre-Funded Warrant (and, in each case, accompanying Common Warrant(s)) will be fixed for the duration of this offering.",
+      "Our common stock is listed on The New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cTE.\u201d On December 16, 2026, the last reported sale price of our common stock was $1.08 per share.",
+      "Per Share and accompanying Common Warrant(s) Per Pre-Funded Warrant and accompanying Common Warrant(s) Total Offering price $ $ $ Placement Agent fee(1) $ $ $ Proceeds to us, before expenses(2) $ $ $ ____________ (1) The Placement Agent fee represents a fee of 7.0% of the aggregate gross proceeds being raised in this offering."
+     ],
+     "text": "424B5 1 ea0315572-02.htm PRELIMINARY PROSPECTUS SUPPLEMENT Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission. This preliminary prospectus supplement and the accompanying prospectus are not an offer to sell these securities, and we are not soliciting offers to buy these securities, in any jurisdiction where the offer or sale is not permitted. SUBJECT TO COMPLETION, DATED DECEMBER 16, 2026 PRELIMINARY PROSPECTUS SUPPLEMENT (To Prospectus dated January 21, 2026) T1 Energy Inc. Shares of Common Stock Pre-Funded Warrants to Purchase Up to Shares of Common Stock Warrants to Purchase up to Shares of Common Stock We are offering (i) shares (the \u201cShares\u201d) of our common stock, par value $0.01 per share (\u201ccommon stock\u201d), and (ii) warrants (the \u201cCommon Warrants\u201d) to purchase up to shares of common stock. Each Share is being sold together with a Common Warrant to purchase Warrant Share(s) (as defined herein). The combined public offering price for each Share and accompanying Common Warrant(s) to purchase Warrant Share(s) is $ . The Common Warrants will be immediately exercisable at an exercise price of $ per Warrant Share and will expire on the anniversary of the original issuance date. For a more detailed description of the Common Warrants, see the section entitled \u201cDescription of Securities We are Offering \u2014 Common Warrants\u201d We are also offering to those purchasers, if any, whose purchase of Shares in this offering would otherwise result in the purchaser, together with its affiliates and certain related parties, beneficially owning more than 4.99% (or, at the election of the purchaser, 9.99%) of shares of our outstanding common stock immediately following the consummation of this offering, pre-funded warrants (the \u201cPre-Funded Warrants\u201d and, together with the Common Warrants, the \u201cWarrants\u201d) in lieu of shares of common stock that would otherwise result in such purchaser\u2019s beneficial ownership exceeding 4.99% (or, at the election of the purchaser, 9.99%) of our outstanding shares. Each Pre-Funded Warrant is being sold together with a Common Warrant to purchase Warrant Share(s). The combined public offering price for each Pre-Funded Warrant and accompanying Common Warrant(s) to purchase Warrant Share(s) is $ (equal to the combined price per Share (and accompanying Common Warrant(s)) being sold in this offering, minus $0.01), and the exercise price of each Pre-Funded Warrant is $0.01 per share. The Pre-Funded Warrants will be immediately exercisable and may be exercised at any time until the Pre-Funded Warrants are exercised in full. For a more detailed description of the Pre-Funded Warrants, see the section entitled \u201cDescription of Securities We are Offering \u2014 Pre-Funded Warrants.\u201d This prospectus supplement also relates to the offering of the shares of common stock issuable upon exercise of the Warrants (the \u201cWarrant Shares\u201d and, collectively with the Shares and Warrants, the \u201csecurities\u201d). The securities are expected to be issued in a single closing and the public offering price per Share or Pre-Funded Warrant (and, in each case, accompanying Common Warrant(s)) will be fixed for the duration of this offering. Our common stock is listed on The New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cTE.\u201d On December 16, 2026, the last reported sale price of our common stock was $1.08 per share. There is no established trading market for the Common Warrants or the Pre-Funded Warrants, and we do not intend to apply for listing of the Common Warrants or Pre-Funded Warrants on any national securities exchange or other nationally recognized trading system. Table of Contents We have engaged D. Boral Capital LLC (the \u201cPlacement Agent\u201d) as our exclusive placement agent with respect to this offering. The Placement Agent has agreed to use its reasonable best efforts to arrange for the sale of the securities in this offering. The Placement Agent is not purchasing or selling any securities in this offering. We have agreed to pay the Placement Agent the placement agent fee set forth in the table below. See \u201cPlan of Distribution\u201d in this prospectus supplement for more information regarding these arrangements. Per Share and accompanying Common Warrant(s) Per Pre-Funded Warrant and accompanying Common Warrant(s) Total Offering price $ $ $ Placement Agent fee(1) $ $ $ Proceeds to us, before expenses(2) $ $ $ ____________ (1) The Placement Agent fee represents a fee of 7.0% of the aggregate gross proceeds being raised in this offering. We have also agreed to reimburse the Placement Agent up to $150,000 for fees and expenses of its legal counsel and other out-of-pocket expenses. See \u201cPlan of Distribution.\u201d (2) The amount of the offering proceeds to us presented in this table does not give effect to the exercise, if any, of the Warrants being issued in connection with this offering. Investing in our securities involves a high degree of risk. You should carefully consider the risks and uncertainties described under the heading \u201cRisk Factors\u201d on page S-5 of this prospectus supplement and page 2 of the accompanying prospectus, as well as those contained in the other documents that are incorporated by reference into this prospectus supplement and any related free writing prospectus. You should carefully read this entire prospectus supplement and the accompanying prospectus, including any information incorporated by reference herein and therein, before deciding whether to purchase our securities. Neither the Securities and Exchange Commission (the \u201cSEC\u201d) nor any other regulatory body has approved or disapproved of these securities or passed upon the adequacy or accuracy of this prospectus supplement or the accompanying prospectus. Any representation to the contrary"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://investorshub.advfn.com/market-news/article/42083/t1-energy-shares-fall-14-9-following-pricing-of-80-25-million-equity-offering?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T13:20:22Z",
+     "key": [
+      "Get Started T1 Energy Shares Fall 14.9% Following Pricing of $80.25 Million Equity Offering Fiona Craig NYSE:TE Latest News December 17 2026 8:20AM Add as preferred source \u00a9 Shutterstock T1 Energy Inc. (NYSE:TE) shares declined 14.9% in premarket trading on Thursday after the company announced the pricing of a public equity offering expected to raise approximately $80.25 million.",
+      "The Austin, Texas-based company is offering 52,568,538 shares of common stock at $1.08 per share, alongside 21,737,037 pre-funded warrants priced at $1.07 each.",
+      "Offering Includes Seven-Year Common Warrants Each share of common stock and pre-funded warrant is accompanied by two common warrants, exercisable at $1.08 per share and expiring seven years from the date of issuance.",
+      "Boral Capital LLC is acting as the exclusive placement agent for the offering, which is expected to close on or around 18 December 2026.",
+      "Proceeds to Support Solar Cell Manufacturing Development T1 Energy intends to allocate the net proceeds towards working capital, general corporate purposes and the development of Phase 1 of its G2_Austin solar cell manufacturing project.",
+      "Categories: Latest News T1 Energy Shares Fall 14.9% Following Pricing of $80.25 Million Equity Offering T1 Energy Inc. (NYSE:TE) shares declined 14.9% in premarket trading on..."
+     ],
+     "text": "Boards: Quotes: Favorites Popular Monitor Movers Level 2 News Menu Boards Stocks Commodities Forex Cryptocurrency The Lounge Advanced Search News All Company News iHub Market News News Scanner Price & News Alerts Market Data Monitor Level 2 Live Charts Trades Portfolio Economic Calendars Follow Feed Trader Alerts Price Alerts Options Markets Crypto Forex Commodities Futures Discover Market Movers Options Flow Breakouts Scanner Broker Review Breakout Boards Most Read Most Posted Most Followed Members Active Boards New Boards Site Stats PostStream My Stocks Activity Ticker Buzz Cloud Subscribe Login/Register Support 1-888-992-3836 help@advfn.com S&P 500 7,162.54 2.70% US Tech 100 26,521.60 4.94% Dow Jones 48,795.08 1.83% Brent Oil 87.46 3.13% Bitcoin 46,201.31 5.04% Customized watchlists with full streaming quotes from leading exchanges, such as NASDAQ, NYSE, AMEX, OTC Markets Small-Cap, LSE and more. Get Started T1 Energy Shares Fall 14.9% Following Pricing of $80.25 Million Equity Offering Fiona Craig NYSE:TE Latest News December 17 2026 8:20AM Add as preferred source \u00a9 Shutterstock T1 Energy Inc. (NYSE:TE) shares declined 14.9% in premarket trading on Thursday after the company announced the pricing of a public equity offering expected to raise approximately $80.25 million. The Austin, Texas-based company is offering 52,568,538 shares of common stock at $1.08 per share, alongside 21,737,037 pre-funded warrants priced at $1.07 each. Offering Includes Seven-Year Common Warrants Each share of common stock and pre-funded warrant is accompanied by two common warrants, exercisable at $1.08 per share and expiring seven years from the date of issuance. D. Boral Capital LLC is acting as the exclusive placement agent for the offering, which is expected to close on or around 18 December 2026. Proceeds to Support Solar Cell Manufacturing Development T1 Energy intends to allocate the net proceeds towards working capital, general corporate purposes and the development of Phase 1 of its G2_Austin solar cell manufacturing project. Funding allocated to the project will support infrastructure construction and development, alongside the purchase of production equipment. G2_Austin is the company\u2019s planned 2.1-gigawatt (GW) solar cell fabrication development. T1 Energy stock price Join the discussion: Connect with other investors on your favorite stocks or explore the top-talked-about stocks on our Breakout Boards. This article was written by the editorial team at InvestorsHub/ADVFN and is provided for informational purposes only. In some cases, editorial staff may use artificial intelligence\u2013based tools to assist in the research, drafting, or editing of content, under human review and oversight. This article does not constitute investment advice, a recommendation, or an offer to buy or sell any securities. The views expressed are based on publicly available information believed to be reliable at the time of publication, but accuracy or completeness is not guaranteed. Readers should conduct their own independent research and consult a qualified financial professional before making any investment decisions. Categories: Latest News T1 Energy Shares Fall 14.9% Following Pricing of $80.25 Million Equity Offering T1 Energy Inc. (NYSE:TE) shares declined 14.9% in premarket trading on... Login/Register Top Stories More News Harena Rare Earths Ships 18-Tonne Bulk Sample as Ampasindava Development Gathers Momentum Tech stock sentiment hits lowest levels since dot-com crash Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&P, Nasdaq Kraft Heinz Creates More Than 400 North American Jobs as Part of $700 Million Business Reinvestment General Mills Shares Rise 2% as Second-Quarter Adjusted Earnings Exceed Estimates and Full-Year Guidance Is Maintained Why Is Harley-Davidson Stock Climbing Today? More News TE Discussion View Posts ttottip 3 hours ago Yes, another opportunity. \ud83d\udc4d\ufe0f0 iHub News 4 hours a"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-17T11:59:00Z",
+     "key": [
+      "T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering T1 Energy Inc.",
+      "Thu, December 17, 2026 at 3:59 AM PST 6 min read TE -27.68% T1 Energy Inc.",
+      "Each common warrant is immediately exercisable for one share of common stock at an exercise price of $1.08 per share and expires seven years from the date of issuance.",
+      "The gross proceeds from the Offering, before deducting the placement agent's fees and other offering expenses, are expected to be approximately $80.25 million.",
+      "The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production equipment relating to Phase 1 of G2_Austin, the Company's 2.1GW solar cell fab development.",
+      "The Offering is expected to close on or about December 18, 2026, subject to the satisfaction of customary closing conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 7,167.52 +193.44 +2.77% Dow 30 48,843.56 +927.14 +1.93% Nasdaq 24,305.05 +856.55 +3.65% Russell 2000 2,661.55 +54.78 +2.10% 10-Yr Bond 4.9790 +0.0840 +1.72% VIX 20.81 -2.96 -12.45% Bitcoin USD 46,188.99 +3,546.62 +8.32% Gold 3,709.90 +71.10 +1.95% Crude Oil 80.82 +2.88 +3.70% US Private Equity 10,565.03 +29.14 +0.28% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering T1 Energy Inc. Thu, December 17, 2026 at 3:59 AM PST 6 min read TE -27.68% T1 Energy Inc. AUSTIN, Texas and NEW YORK, Dec. 17, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\"T1,\" \"T1 Energy,\" or the \"Company\") today announced the pricing of its public offering (the \"Offering\") of an aggregate of 52,568,538 shares of its common stock at a purchase price of $1.08 per share and 21,737,037 pre-funded warrants to purchase shares of its common stock at a purchase price of $1.07 per pre-funded warrant, which equals the per share purchase price less the $0.01 per share exercise price of each pre-funded warrant. Each share and pre-funded warrant is accompanied by two common warrants. Each common warrant is immediately exercisable for one share of common stock at an exercise price of $1.08 per share and expires seven years from the date of issuance. The gross proceeds from the Offering, before deducting the placement agent's fees and other offering expenses, are expected to be approximately $80.25 million. The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production equipment relating to Phase 1 of G2_Austin, the Company's 2.1GW solar cell fab development. D. Boral Capital LLC is acting as exclusive placement agent for the Offering. The Offering is expected to close on or about December 18, 2026, subject to the satisfaction of customary closing conditions. The securities described above, including the shares of common stock underlying the pre-funded warrants and the common warrants, are being offered pursuant to a shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \"SEC\") on January 21, 2026. The Offering is being made only by means of a prospectus supplement and accompanying prospectus that form a part of the effective registration statement. A preliminary prospectus supplement and accompanying prospectus relating to the Offering have been filed with the SEC. A final prospectus supplement and accompanying prospectus relating to the Offering will be filed with the SEC and, when available, may be obtained from D. Boral Capital LLC, Attention: Capital Markets, 590 Madison Avenue, 39th Floor, New York, NY 10022, by telephone at (212) 404-7002, or by email at dbccapitalmarkets@dboralcapital.com. Electronic copies of the preliminary prospectus supplement and accompanying prospectus will also be available on the website of the SEC at http://www.sec.gov. This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. Disclosures This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other juri"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.52091014925353,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IREN",
+      0.42,
+      0.1013
+     ],
+     [
+      "RDW",
+      0.42,
+      0.0653
+     ],
+     [
+      "USAR",
+      0.4,
+      0.11771
+     ],
+     [
+      "ASTS",
+      0.4,
+      0.11316
+     ],
+     [
+      "EOSE",
+      0.39,
+      0.05653
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "IA",
+   "score": 0.46469410649630016,
+   "attention": 0.026723792139653754,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "3 stories name it"
+   ]
+  },
+  {
+   "t": "GENC",
+   "score": 0.41285033420232914,
+   "attention": 0.017348791056243304,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "moved against its wave (+2.4 usual days against a wave of -0.3)",
+    "chance of late or unreliable accounts 5.2% against 0.4% usually"
+   ]
+  },
+  {
+   "t": "ABR",
+   "score": 0.40720584405395727,
+   "attention": 0.016551643570807906,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 2.8% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "MRP",
+   "score": 0.40298138293789076,
+   "attention": 0.01597909912628091,
+   "reasons": [
+    "37 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing, the morning after: Lennar -7.5% and the other builders about 2% lower while the market is up 1.3%; nothing new on file from any of them'"
+   ]
+  },
+  {
+   "t": "PSEC",
+   "score": 0.37958370724829094,
+   "attention": 0.01314841123805838,
+   "reasons": [
+    "in the last note's theme \"Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public\""
+   ]
+  },
+  {
+   "t": "GRAL",
+   "score": 0.378688677557336,
+   "attention": 0.013050707569293378,
+   "reasons": [
+    "in the last note's theme 'Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics'"
+   ]
+  },
+  {
+   "t": "CE",
+   "score": 0.37500144702680765,
+   "attention": 0.012655797759432593,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "chance of a restructuring or a write-off 3.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "HHH",
+   "score": 0.3700487926113664,
+   "attention": 0.012144098248981145,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "moved against its wave (+2.8 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "APO",
+   "score": 0.3554699205712625,
+   "attention": 0.010754805851392988,
+   "reasons": [
+    "5 stories name it",
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme \"Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public\""
+   ]
+  },
+  {
+   "t": "BMNR",
+   "score": 0.3465728521288397,
+   "attention": 0.009986263249597177,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin-linked stocks rose 5% to 10% with bitcoin up 3.3%'",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "TMC",
+   "score": 0.3445399132542811,
+   "attention": 0.009818509377665064,
+   "reasons": [
+    "20 stocks moved closely with it over the year",
+    "moved against its wave (-2.2 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "UPBD",
+   "score": 0.34052233360044276,
+   "attention": 0.009495229227224665,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "62 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "OXSQ",
+   "score": 0.33990931599670576,
+   "attention": 0.009446846724069952,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "in the last note's theme \"Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public\""
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.33326961682353395,
+   "attention": 0.0089383425900515,
+   "reasons": [
+    "113 stocks moved closely with it over the year",
+    "in the last note's theme 'Housing, the morning after: Lennar -7.5% and the other builders about 2% lower while the market is up 1.3%; nothing new on file from any of them'"
+   ]
+  },
+  {
+   "t": "RXT",
+   "score": 0.3327873528546672,
+   "attention": 0.008902492671548523,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "cash covers about 3.0 quarters of losses"
+   ]
+  },
+  {
+   "t": "SSNC",
+   "score": 0.3303118142512086,
+   "attention": 0.00872072018572875,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "113 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.32087796909267546,
+   "attention": 0.008061393628195598,
+   "reasons": [
+    "5 stories name it",
+    "in the last note's theme 'AI hardware, third morning: the gain extends on three more announcements, none of them revenue yet; a Senate hearing on chip exports starts before the open and Micron reports tonight'",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "ASYS",
+   "score": 0.3180363819929425,
+   "attention": 0.007872743120764589,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "38 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "FA",
+   "score": 0.3177682158141245,
+   "attention": 0.007855169402236146,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "43 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "HNI",
+   "score": 0.31676068323788575,
+   "attention": 0.007789492676852896,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "71 stocks moved closely with it over the year"
+   ]
+  }
+ ]
+}

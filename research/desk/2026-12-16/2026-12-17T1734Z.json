@@ -1,0 +1,1061 @@
+{
+ "asof": "2026-12-16",
+ "at": "2026-12-17T17:34:56Z",
+ "calls": [],
+ "case_sha": "fded0612b22e0b0e",
+ "check": "2026-12-17T1734Z",
+ "claims_noted": 8,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: BMNR, APO, HOOD (APO~HOOD by s40; BMNR~HOOD by p:BMNR~HOOD)"
+  },
+  "c2": {
+   "text": "movers tied together: MLKN, HNI (HNI~MLKN by p:HNI~MLKN)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.08 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +5.1% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.4% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +2.0% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +3.4% since the close (its usual day: 3.7%)"
+  },
+  "e:IA": {
+   "text": "IA expected: before the report: into the report it kept close to the market: +0.5 of its usual months against the market over 21 sessions (+0.1 over 5, +0.8 over 63); 34% below its 52-week high; its usual report move 25.3%, last 14.2%; at its last eight reports it rose 62% of the time, mean +0.05 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 47% rose on the report session (all reports 51%), mean +0.60%; their kinds: surprise down 35, surp"
+  },
+  "e:KMX": {
+   "text": "KMX expected: before the report: into the report it kept close to the market: +0.2 of its usual months against the market over 21 sessions (+0.3 over 5, -0.4 over 63); 23% below its 52-week high; its usual report move 10.1%, last 2.5%; at its last eight reports it rose 25% of the time, mean -0.91 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 47% rose on the report session (all reports 51%), mean -0.01%; their kinds: surprise down 38, surp"
+  },
+  "e:MLKN": {
+   "text": "MLKN expected: before the report: into the report it sold off: -1.2 of its usual months against the market over 21 sessions (-1.9 over 5, -0.6 over 63); 31% below its 52-week high; its usual report move 10.0%, last 3.8%; at its last eight reports it rose 50% of the time, mean +0.14 of its usual move; VIX 23.8, the market -5.9% over the last month. Of the 100 most similar past setups, 52% rose on the report session (all reports 51%), mean -0.75%; their kinds: no reaction 23, relief 21, surprise u"
+  },
+  "f:GYRE:1": {
+   "text": "GYRE 8-K 7.01, 8.01 at 2026-12-16T21:44Z: Gyre Therapeutics\u2019 CONPRAYTM (hydropirfenidone) Granted Approval in China for the Treatment of Significant Liver Fibrosis and Early-Stage Cirrhosis in Adult Patients with Chronic Hepatitis B -- Exhibit 99.1 Gyre Therapeutics\u2019 CONPRAYTM (hydropirfenidone) Granted Approval in China for the Treatment of Significant Liver Fibrosis and Early-Stage Cirrhosis in Adult Patients with Chronic Hepatitis B \u25cf First time a therapy is specifically indicated for the tre",
+   "url": "https://www.sec.gov/Archives/edgar/data/1124105/000114036126048350/ef20087846_ex99-1.htm"
+  },
+  "f:IA:1": {
+   "text": "IA results report (8-K 2.02) at 2026-12-17T13:57Z: INNOVATIVE AEROSYSTEMS -- Exhibit 99.1 INNOVATIVE AEROSYSTEMS REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS \u00b7 Fourth quarter net sales of $34.5 million, up 55.1% (22% organic); full-year net sales of $105.4 million, up 25.1% (14% organic) \u00b7 Fourth quarter net income of $4.1 million, or $0.22 per diluted share; full-year net income of $16.1 million, or $0.88 per diluted share \u00b7 Fourth quarter Adjusted EBITDA(1) of $10.1 million; full-y",
+   "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm"
+  },
+  "f:KMX:1": {
+   "text": "KMX results report (8-K 2.02) at 2026-12-17T12:00Z: CARMAX REPORTS THIRD QUARTER FISCAL 2027 RESULTS -- CARMAX REPORTS THIRD QUARTER FISCAL 2027 RESULTS Richmond, Va., December 17, 2026 \u2013 CarMax, Inc. (NYSE:KMX) today reported results for the third quarter ended November 30, 2026. Third Quarter Highlights:(1) \u2022Total net revenues rose 15.3% to $6.7 billion. \u2022Combined retail and wholesale unit sales of 337,084, an increase of 13.4%. \u2022Retail used unit sales increased 14.4% and comparable store used",
+   "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm"
+  },
+  "f:MEI:1": {
+   "text": "MEI 8-K 1.01, 7.01 at 2026-12-17T11:40Z: Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon -- Methode Electronics Announces Agreement to Sell Hetronic Business to Allgon Transaction Focuses Portfolio on Core Growth Platforms; Net Proceeds Expected to Reduce Debt SOUTHFIELD, Mich., December 17, 2026 - Methode Electronics, Inc. (NYSE: MEI) (\u201cMethode\u201d or the \u201cCompany\u201d), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interfac",
+   "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/mei-ex99_1.htm"
+  },
+  "f:MEI:2": {
+   "text": "MEI 8-K 7.01 at 2026-12-17T11:45Z: Methode Electronics Hosts First Investor Day -- Exhibit 99.1 Methode Electronics Hosts First Investor Day Southfield, MI \u2013 December 17, 2026 \u2013 Methode Electronics, Inc. (NYSE: MEI), a leading global supplier of custom-engineered solutions for power distribution, lighting, user interface, and sensor applications, is hosting its first Investor Day today at the New York Stock Exchange in New York City. The half-day event begins at 8:30am ET. Investors may access t",
+   "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/mei-ex99_1.htm"
+  },
+  "f:MLKN:1": {
+   "text": "MLKN results report (8-K 2.02) at 2026-12-16T21:06Z: MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results -- MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results Zeeland, Mich., December 16, 2026 \u2013 MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter of fiscal year 2027, ended November 28, 2026. Second Quarter Fiscal 2027 Financial Results (Unaudited) (Unaudited) Three Mon",
+   "url": "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn8k_11282026ex991.htm"
+  },
+  "f:TE:1": {
+   "text": "TE share-sale filing (424B5) at 2026-12-17T11:07Z: Filed Pursuant to Rule 424(b)(5) -- Filed Pursuant to Rule 424(b)(5) Registration Statement No. 333-292857 The information in this preliminary prospectus supplement and the accompanying prospectus is not complete and may be changed. A registration statement relating to these securities has been declared effective by the Securities and Exchange Commission. This preliminary prospectus supplement and the accompanying prospectus are not an offer to ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/ea0315572-02.htm"
+  },
+  "f:WOLF:1": {
+   "text": "WOLF 8-K 1.01, 3.02, 8.01 at 2026-12-17T14:12Z: false 0000895419 0000895419 2026-12-16 2026-12-16 -- Item 1.01. Entry into a Material Definitive Agreement. Securities Purchase Agreement On December 16, 2026, Wolfspeed, Inc. (the \u201cCompany\u201d) entered into a Securities Purchase Agreement (the \u201cPurchase Agreement\u201d) with Micron Technology, Inc., a Delaware corporation (\u201cMicron\u201d or the \u201cInvestor\u201d). The Purchase Agreement provides for the sale and issuance by the Company of an aggregate of: (i) 5,721,29",
+   "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm"
+  },
+  "g:2836": {
+   "text": "Biological Products, (No Diagnostic Substances): the median of its 49 checked stocks moved +4.1%"
+  },
+  "g:3559": {
+   "text": "Special Industry Machinery, NEC: the median of its 8 checked stocks moved +5.8%"
+  },
+  "g:3576": {
+   "text": "Computer Communications Equipment: the median of its 8 checked stocks moved +4.1%"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved +4.6%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved +6.1%"
+  },
+  "g:3825": {
+   "text": "Instruments For Meas & Testing of  Electricity & Elec Signals: the median of its 8 checked stocks moved +6.6%"
+  },
+  "g:6199": {
+   "text": "Finance Services: the median of its 35 checked stocks moved +5.1%"
+  },
+  "g:MLKN": {
+   "text": "MLKN promised: for the quarter it has just reported it had promised revenue of $972.0 million to $1.01 billion (on 2026-09-22); its record over its last 8 quarterly promises: kept 88%, beat 38%; its habit (-0.4% against the midpoint over its last 4 deliveries on file) put the delivery near $988.2 million; its new promise for the next quarter is $928.0 million to $968.0 million, which asks for +2% over the year-ago quarter after -3% in its last quarter on file; its promise for the year is $3.76 b"
+  },
+  "h:GYRE": {
+   "text": "GYRE against the market, last sessions: 12-10 +2.2%, 12-11 +1.0%, 12-14 +4.2%, 12-15 +1.6%, 12-16 -7.3%; flagged before: 12-16 13:33Z +15.8%"
+  },
+  "h:MEI": {
+   "text": "MEI against the market, last sessions: 12-10 -47.3%, 12-11 +25.0%, 12-14 +5.6%, 12-15 +6.4%, 12-16 -4.3%"
+  },
+  "h:OXSQ": {
+   "text": "OXSQ against the market, last sessions: 12-10 -2.0%, 12-11 +4.3%, 12-14 -0.4%, 12-15 +2.4%, 12-16 -6.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +2.8%, Nasdaq 100 (QQQ) +3.8%, Russell 2000 (IWM) +2.1%, S&P 500 futures +3.8%, VIX -12.3% (in session)"
+  },
+  "m:ABR": {
+   "text": "ABR (ARBOR REALTY TRUST INC; Real Estate Investment Trusts) +37.1% since the close (in session), OUTSIDE its 9-in-10 range (-12%..+16%)"
+  },
+  "m:APO": {
+   "text": "APO (Apollo Global Management, Inc.; Investment Advice) +6.4% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:ASYS": {
+   "text": "ASYS (AMTECH SYSTEMS INC; Special Industry Machinery, NEC) +16.6% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:BMNR": {
+   "text": "BMNR (BITMINE IMMERSION TECHNOLOGIES, INC.; Finance Services) +14.4% since the close (in session), outside its 2-in-3 range (-10%..+12%)"
+  },
+  "m:CE": {
+   "text": "CE (Celanese Corp; Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)) +8.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:GYRE": {
+   "text": "GYRE (GYRE THERAPEUTICS, INC.; Pharmaceutical Preparations) -10.2% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "m:HNI": {
+   "text": "HNI (HNI CORP; Office Furniture (No Wood)) -4.8% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:HOOD": {
+   "text": "HOOD (Robinhood Markets, Inc.; Security Brokers, Dealers & Flotation Companies) +9.7% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:IA": {
+   "text": "IA (INNOVATIVE SOLUTIONS & SUPPORT INC; Services-Computer Programming Services) +25.2% since the close (in session), OUTSIDE its 9-in-10 range (-7%..+9%)"
+  },
+  "m:KMX": {
+   "text": "KMX (CARMAX INC; Retail-Auto Dealers & Gasoline Stations) +14.2% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:MEI": {
+   "text": "MEI (METHODE ELECTRONICS INC; Electronic Connectors) +38.4% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+13%)"
+  },
+  "m:MLKN": {
+   "text": "MLKN (MILLERKNOLL, INC.; Office Furniture) -23.3% since the close (in session), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:MRNA": {
+   "text": "MRNA (Moderna, Inc.; Biological Products, (No Diagnostic Substances)) +22.1% since the close (in session), outside its 2-in-3 range (-10%..+13%)"
+  },
+  "m:NVDA": {
+   "text": "NVDA (NVIDIA CORP; Semiconductors & Related Devices) +9.9% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:OXSQ": {
+   "text": "OXSQ (name unknown; industry unknown) -11.3% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "m:PI": {
+   "text": "PI (IMPINJ INC; Electronic Components, NEC) +7.9% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:RXT": {
+   "text": "RXT (Rackspace Technology, Inc.; Services-Computer Programming, Data Processing, Etc.) +22.1% since the close (in session), OUTSIDE its 9-in-10 range (-10%..+12%)"
+  },
+  "m:SSNC": {
+   "text": "SSNC (SS&C Technologies Holdings Inc; Services-Prepackaged Software) +4.7% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:TE": {
+   "text": "TE (T1 Energy Inc.; Semiconductors & Related Devices) -27.8% since the close (in session), OUTSIDE its 9-in-10 range (-13%..+17%)"
+  },
+  "m:UNIT": {
+   "text": "UNIT (Uniti Group Inc.; Telephone Communications (No Radiotelephone)) +14.4% since the close (in session), outside its 2-in-3 range (-10%..+13%)"
+  },
+  "m:WOLF": {
+   "text": "WOLF (WOLFSPEED, INC.; Semiconductors & Related Devices) +35.7% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:ZETA": {
+   "text": "ZETA (Zeta Global Holdings Corp.; Services-Prepackaged Software) +7.3% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "n:ABR": {
+   "text": "ABR accounts: market value $104.7 m; cash and equivalents $439.7 m (2026-09-30; investments not counted); long-term debt $11.2 bn (2026-09-30); net income $-75.4 m over the four quarters to 2026-09-30; that cash alone covers about 23.3 quarters of such losses"
+  },
+  "n:IA": {
+   "text": "IA accounts: market value $366.9 m; cash and equivalents $10.7 m (2026-06-30; investments not counted); long-term debt $54.5 m (2026-06-30); net income $19.1 m over the four quarters to 2026-06-30"
+  },
+  "n:MEI": {
+   "text": "MEI accounts: market value $203.2 m; cash and equivalents $112.8 m (2026-10-31; investments not counted); long-term debt $309.5 m (2026-10-31); revenue $1.1 bn over the four quarters to 2026-10-31; net income $-48.0 m over the four quarters to 2026-10-31; that cash alone covers about 9.4 quarters of such losses"
+  },
+  "n:MRNA": {
+   "text": "MRNA accounts: market value $95.0 bn; cash and equivalents $1.2 bn (2026-09-30; investments not counted); long-term debt $591.0 m (2026-06-30); revenue $2.5 bn over the four quarters to 2026-09-30; net income $-2.8 bn over the four quarters to 2026-09-30; that cash alone covers about 1.7 quarters of such losses"
+  },
+  "n:RXT": {
+   "text": "RXT accounts: market value $417.8 m; cash and equivalents $108.0 m (2026-09-30; investments not counted); long-term debt $2.8 bn (2026-09-30); revenue $2.6 bn over the four quarters to 2026-09-30; net income $-145.4 m over the four quarters to 2026-09-30; that cash alone covers about 3.0 quarters of such losses"
+  },
+  "n:TE": {
+   "text": "TE accounts: market value $314.4 m; cash and equivalents $59.5 m (2026-09-30; investments not counted); long-term debt $703.5 m (2026-09-30); revenue $982.9 m over the four quarters to 2026-09-30; net income $-293.6 m over the four quarters to 2026-09-30; that cash alone covers about 0.8 quarters of such losses"
+  },
+  "n:WOLF": {
+   "text": "WOLF accounts: market value $1.2 bn; cash and equivalents $411.3 m (2026-09-27; investments not counted); long-term debt $1.7 bn (2026-09-27)"
+  },
+  "p:ABR~PSEC": {
+   "text": "ABR and PSEC: market-adjusted daily returns correlated 0.37 over the last 250 sessions; PSEC +9.5% since the close"
+  },
+  "p:APO~ARES": {
+   "text": "APO and ARES: market-adjusted daily returns correlated 0.75 over the last 250 sessions; ARES +2.9% since the close"
+  },
+  "p:APO~KKR": {
+   "text": "APO and KKR: market-adjusted daily returns correlated 0.76 over the last 250 sessions; KKR +3.4% since the close"
+  },
+  "p:APO~OWL": {
+   "text": "APO and OWL: market-adjusted daily returns correlated 0.62 over the last 250 sessions; OWL +5.8% since the close"
+  },
+  "p:BMNR~HOOD": {
+   "text": "BMNR and HOOD: market-adjusted daily returns correlated 0.53 over the last 250 sessions; HOOD +9.7% since the close"
+  },
+  "p:CE~HUN": {
+   "text": "CE and HUN: market-adjusted daily returns correlated 0.58 over the last 250 sessions; HUN +4.4% since the close"
+  },
+  "p:CE~LYB": {
+   "text": "CE and LYB: market-adjusted daily returns correlated 0.67 over the last 250 sessions; LYB +4.1% since the close"
+  },
+  "p:CE~OLN": {
+   "text": "CE and OLN: market-adjusted daily returns correlated 0.66 over the last 250 sessions; OLN +4.3% since the close"
+  },
+  "p:HNI~MLKN": {
+   "text": "HNI and MLKN: market-adjusted daily returns correlated 0.72 over the last 250 sessions; MLKN -23.3% since the close"
+  },
+  "p:KMX~AN": {
+   "text": "KMX and AN: market-adjusted daily returns correlated 0.43 over the last 250 sessions; AN +0.4% since the close"
+  },
+  "p:KMX~GPI": {
+   "text": "KMX and GPI: market-adjusted daily returns correlated 0.43 over the last 250 sessions; GPI +1.5% since the close"
+  },
+  "p:KMX~LAD": {
+   "text": "KMX and LAD: market-adjusted daily returns correlated 0.47 over the last 250 sessions; LAD +2.7% since the close"
+  },
+  "p:MRNA~BEAM": {
+   "text": "MRNA and BEAM: market-adjusted daily returns correlated 0.37 over the last 250 sessions; BEAM +5.7% since the close"
+  },
+  "p:MRNA~CRSP": {
+   "text": "MRNA and CRSP: market-adjusted daily returns correlated 0.50 over the last 250 sessions; CRSP +6.5% since the close"
+  },
+  "p:MRNA~NTLA": {
+   "text": "MRNA and NTLA: market-adjusted daily returns correlated 0.44 over the last 250 sessions; NTLA +8.9% since the close"
+  },
+  "p:MRNA~NVAX": {
+   "text": "MRNA and NVAX: market-adjusted daily returns correlated 0.55 over the last 250 sessions; NVAX +8.3% since the close"
+  },
+  "p:MRNA~RXRX": {
+   "text": "MRNA and RXRX: market-adjusted daily returns correlated 0.39 over the last 250 sessions; RXRX +10.8% since the close"
+  },
+  "p:MRNA~VIR": {
+   "text": "MRNA and VIR: market-adjusted daily returns correlated 0.40 over the last 250 sessions; VIR +4.2% since the close"
+  },
+  "p:NVDA~CRWV": {
+   "text": "NVDA and CRWV: market-adjusted daily returns correlated 0.30 over the last 250 sessions; CRWV +8.6% since the close"
+  },
+  "p:SSNC~ACN": {
+   "text": "SSNC and ACN: market-adjusted daily returns correlated 0.67 over the last 250 sessions; ACN -2.5% since the close"
+  },
+  "r:10-year yield": {
+   "text": "the stocks that moved most with 10-year yield over the year, today: TOL +1.3% (its rate implies -2.1%), DHI +0.2% (its rate implies -2.2%), RKT -1.8% (its rate implies -3.3%), PHM +0.4% (its rate implies -2.1%), MHO +1.1% (its rate implies -2.0%), MTH +1.3% (its rate implies -2.3%)"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR +9.5% (its rate implies +6.4%), SBET +10.9% (its rate implies +5.6%), COIN +6.8% (its rate implies +5.3%), BMNR +14.4% (its rate implies +5.6%), XXI +13.7% (its rate implies +5.3%), ASST +7.8% (its rate implies +7.5%)"
+  },
+  "s1": {
+   "text": "2026-12-17T15:43Z www.fool.com: MillerKnoll (MLKN) Q2 2027 Earnings Call Transcript -- Orders edged up in North America while retail sales softened and full-year guidance came down.",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/millerknoll-mlkn-q2-2027-earnings-call-transcript/?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-17T13:20Z investorshub.advfn.com: T1 Energy Shares Fall 14.9% Following Pricing of $80.25 Million Equity Offering -- T1 Energy Inc. (NYSE:TE) shares declined 14.",
+   "url": "https://investorshub.advfn.com/market-news/article/42083/t1-energy-shares-fall-14-9-following-pricing-of-80-25-million-equity-offering?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-17T11:59Z finance.yahoo.com: T1 Energy Announces At-the-Market Pricing of Approximately $80.25 Million Public Equity Offering -- AUSTIN, Texas and NEW YORK, Dec. 17, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (\u201cT1,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced the pricing of its public offering (the \u201cOffering\u201d) of an aggregate of 52,568,538 shares of its common stock at a purchase price of $1.08 per share and 21,737,037 pre-funded warrants to purchase shares of its common stock",
+   "url": "https://finance.yahoo.com/energy/articles/t1-energy-announces-market-pricing-115900103.html?.tsrc=rss"
+  },
+  "s14": {
+   "text": "2026-12-17T16:56Z 247wallst.com: Wells Fargo\u2019s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal -- Wells Fargo just warned that Micron has hit its peak, yet buyers are shrugging it off. A surprise partnership with a struggling chip company may explain why, but one upcoming report could decide whether the bears or the bulls are right.",
+   "url": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-17T14:47Z stocktwits.com: Micron, Wolfspeed Announce $600M AI Chip Packaging Deal, Including $200M Equity Investment -- Wolfspeed plans to use the proceeds to voluntarily repay its remaining first-lien debt, which it expects will cut annual interest costs by about $100 million.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/micron-wolfspeed-announce-600-m-ai-chip-packaging-deal-including-200-m-equity-investment/cNdcj3pRa2S?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-17T14:46Z finance.yahoo.com: Wolfspeed jumps 32% on $600 million Micron deal, debt relief -- Investing.com -- Wolfspeed (NYSE: WOLF) shares jumped 32% in premarket trading on Thursday after the silicon carbide semiconductor maker announced a $600 million strategic collaboration with Micron Technology (NASDAQ: MU), providing balance sheet relief and opening a new avenue into the AI semiconductor supply chain.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wolfspeed-jumps-32-600-million-144645283.html?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-17T16:25Z www.fool.com: CarMax\u2019s Turnaround Is Showing Up in the Numbers -- Lower prices are moving a lot more cars and shrinking costs per vehicle. The in-house lender is taking on weaker credit to help make it happen.",
+   "url": "https://www.fool.com/investing/2026/12/17/carmax-s-turnaround-is-showing-up-in-the-numbers/?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-17T15:26Z www.tikr.com: MillerKnoll Sinks 22% on Guidance Cut as CEO Says Sales Were \u201cBelow Our Expectations\u201d -- Key TakeawaysMillerKnoll fell 22% after its fiscal second-quarter sales missed estimates and the company cut its full-year adjusted EPS outlook to $1. 65-$1.",
+   "url": "https://www.tikr.com/blog/millerknoll-sinks-22-on-guidance-cut-as-ceo-says-sales-were-below-our-expectations?ref=yahoofinance&tlnk=yf-261217-9ccq8jcf&.tsrc=rss"
+  },
+  "s22": {
+   "text": "2026-12-17T16:57Z www.ibtimes.com: Moderna's Personalized Cancer Vaccine Showed Promise in Bladder Cancer Trial. Its Shares Are Soaring. -- The experimental mRNA vaccine, used with Keytruda after surgery, helped support plans to expand clinical development. Formal statistical analysis is still pending.",
+   "url": "https://www.ibtimes.com/moderna-merck-personalized-bladder-cancer-vaccine-results-3811011?.tsrc=rss"
+  },
+  "s24": {
+   "text": "2026-12-17T15:20Z www.fool.com: Moderna Rockets on a Win Against Bladder Cancer -- The numbers are under wraps, but this early read hints that Moderna's personalized vaccine could work beyond melanoma.",
+   "url": "https://www.fool.com/investing/2026/12/17/moderna-rockets-on-a-win-against-bladder-cancer/?.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-12-17T16:11Z finance.yahoo.com: Celanese's Deleveraging Prospects Supported by Pricing, Cost Savings, RBC Says -- Celanese (CE) is well positioned to continue deleveraging amid stronger acetyls pricing, cost saving",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/celanese-apos-deleveraging-prospects-supported-161136707.html?.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-17T16:00Z finance.yahoo.com: Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027 -- Bitcoin ETFs snapped a six-week streak of outflows, while proposed regulatory changes could help bring cryptocurrencies further into mainstream finance.",
+   "url": "https://finance.yahoo.com/m/1c6d65a1-81aa-34e4-8a6e-cf5fa882d9c2/bitcoin-reclaims-%2445%2C000-with.html?.tsrc=rss"
+  },
+  "s35": {
+   "text": "2026-12-16T23:00Z finance.yahoo.com: Zeta Global stock rises on $400M share repurchase program -- Investing.com -- Zeta Global Holdings Corp (NYSE:ZETA) stock rose 3.2% in after-hours trading Wednesday after the company\u2019s board of directors authorized a new stock repurchase program of up to $400 million of its Class A common stock through December 31, 2028.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-stock-rises-400m-230026892.html?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-16T21:05Z finance.yahoo.com: Zeta Global Announces $400 Million Stock Repurchase Program -- NEW YORK, December 16, 2026--Zeta Global Announces $400 Million Stock Repurchase Program",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zeta-global-announces-400-million-210500466.html?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-17T15:57Z www.fool.com: The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now. -- The sell-off has already knocked the market well off its highs. Apollo's chief economist says the bigger question is whether AI's customers will ever pay off the spending.",
+   "url": "https://www.fool.com/investing/2026/12/17/the-s-and-p-500-fell-nearly-12-from-its-record-apollo-s-chief-economist-warns-of-2-ai-bubble-risks-here-s-what-to-do-now/?.tsrc=rss"
+  },
+  "s42": {
+   "text": "2026-12-17T09:45Z www.ccn.com: Robinhood Applies for US Federal Bank Charter to Expand Crypto Custody Services -- Robinhood has applied for a US federal bank charter to expand its cryptocurrency custody and transactional services. The proposed Robinhood National Trust Bank would safeguard\u2026",
+   "url": "https://www.ccn.com/news/crypto/robinhood-us-bank-charter-crypto-custody/?.tsrc=rss"
+  },
+  "s46": {
+   "text": "2026-12-16T23:38Z finance.yahoo.com: SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes -- Investing.com -- Shares of SS&C Technologies Holdings Inc (NASDAQ:SSNC), Miami International Holdings Inc (NYSE:MIAX), and KBR Inc (NYSE:KBR) rose in extended trading Wednesday after S&P Dow Jones Indices announced a series of upcoming constituent changes across its mid-cap and small-cap benchmarks. SS&C climbed 5.3% after hours, while Miami International gained 5.2% and KBR add",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-miami-international-kbr-233846442.html?.tsrc=rss"
+  },
+  "s47": {
+   "text": "2026-12-16T23:30Z finance.yahoo.com: SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600 -- S&P Dow Jones Indices will make the following changes to the S&P MidCap 400 and S&P SmallCap 600 effective prior to the opening of trading on Tuesday, December 22:",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ss-c-technologies-holdings-set-233000092.html?.tsrc=rss"
+  },
+  "s48": {
+   "text": "2026-12-17T14:54Z finance.yahoo.com: Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today\u2019s Market -- Moderna jumps after its cancer vaccine, developed with Merck, shows promise in a mid-stage trial.",
+   "url": "https://finance.yahoo.com/m/3c664bdc-c722-34c8-8b0b-8dc8e1a722ef/nvidia%2C-micron%2C-moderna%2C.html?.tsrc=rss"
+  },
+  "s49": {
+   "text": "2026-12-17T13:13Z finance.yahoo.com: Premarket movers: CarMax jumps; Lennar, MillerKnoll fall -- Investing.com - U.S. stock index futures advanced on Thursday, with technology shares leading the gains as a fresh wave of artificial intelligence-related deals revived optimism around the sector following recent concerns over heavy infrastructure spending and stretched valuations.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-17T17:13Z www.marketbeat.com: Innovative Solutions and Support Q4 Earnings Call Highlights -- Innovative Solutions and Support (NASDAQ:ISSC) reported a 55% increase in fiscal fourth-quarter sales, driven by F-16 deliveries, higher service revenue and acquisitions, while projecting continued double-digit organic growth. Sales rose to $34.5 million, including 22% organic growth, the company s",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-innovative-solutions-and-support-q4-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-17T1332Z), theme 'AI hardware, third morning: the gain extends on three more announcements, none of them revenue yet; a Senate hearing on chip exports starts before the open and Micron reports tonight': Last night's test (t2) was whether Wednesday's gain would be given back, as Monday's and Tuesday's were. Before the open it is extending: the chip makers' median is +3.4% and the circuit-board makers' +3.5% (g:3674, g:3672); Nvidia +4.8%, AMD +3.8%, Micron +2.3%, Broadcom +"
+  },
+  "t2": {
+   "text": "the last note (2026-12-17T1332Z), theme 'Housing, the morning after: Lennar -7.5% and the other builders about 2% lower while the market is up 1.3%; nothing new on file from any of them': Lennar is -7.5% before the open (m:LEN), about where it stood after hours (-7.3%), on the report read last night: orders down 20%, a gross margin of 12.2%, and a first-quarter guide of about 11% gross margin with about 11% selling and administrative costs (f:LEN:1; t1; case b8bd3607, first-hand). The others bef"
+  },
+  "t3": {
+   "text": "the last note (2026-12-17T1332Z), theme 'Four reports before the open: the two that sell to companies rose 5% to 6%; the used-car seller rose 8% on volume it bought with price; the food maker kept its year but at the low end': Verified from the releases on their 8-Ks (under read). Accenture +5.2%: new bookings $21.5 billion against $20.9 billion, revenue +5% in local currency, the year's revenue growth kept at 3% to 6%, and the year's earnings range lowered only for currency. CarMax +7.8%: reven"
+  },
+  "t4": {
+   "text": "the last note (2026-12-17T1332Z), theme 'Drug data: Moderna +22% on an interim look at a cancer vaccine with Merck, taken without formal statistics': Moderna is +22.4% before the open, outside its 9-in-10 range (m:MRNA), and Merck +3.7%. From the two companies' release as a news site copied it (under read; s9): in a Phase 2 trial after surgery for high-risk bladder cancer, their individualized vaccine with Keytruda 'met the pre-specified interim efficacy threshold for disease-free survival', at "
+  },
+  "t5": {
+   "text": "the last note (2026-12-17T1332Z), theme \"Borrowed money: quiet before the open; one of last night's three falling funds may have been only its dividend; and the AI build's bill is now being put to the credit market in public\": Before the open the credit funds and property trusts I track are between -1.3% and +2.3% in thin trading, so last night's test (t3: do the three groups recover together) is not yet readable. One possible correction. Last night I named Oxford Square (-5.5% on Wednesday) as "
+  },
+  "t6": {
+   "text": "the last note (2026-12-17T1332Z), theme 'Bitcoin-linked stocks rose 5% to 10% with bitcoin up 3.3%': The watch's 'Finance Services' group, where most bitcoin holders and miners are filed, has a median of +4.4% across 35 stocks (g:6199) with bitcoin +3.3% since the close (d:bitcoin): Strategy +6.2%, Coinbase +5.1%, Galaxy +6.7%, IREN +7.3%, Applied Digital +8.2%, Riot +5.1%, MARA +4.8%. I have read nothing on why bitcoin rose."
+  },
+  "x:APO": {
+   "text": "APO: the market carried +3.1% (beta 1.13); its industry (Investment Advice, 31 stocks) moved +1.5%; left over after the market and its drivers +3.3%"
+  },
+  "x:BMNR": {
+   "text": "BMNR: the market carried +4.5% (beta 1.62); bitcoin carried +5.6% (+1.09% per 1%, t 14.2); its industry (Finance Services, 34 stocks) moved +5.0%; left over after the market and its drivers +4.4%"
+  },
+  "x:CE": {
+   "text": "CE: the market carried +1.7% (beta 0.61); its industry (Chemicals and drugs (broad), 261 stocks) moved +2.5%; left over after the market and its drivers +7.1%"
+  },
+  "x:GYRE": {
+   "text": "GYRE: the market carried +2.6% (beta 0.95); its industry (Pharmaceutical Preparations, 145 stocks) moved +2.5%; left over after the market and its drivers -12.8%"
+  },
+  "x:HNI": {
+   "text": "HNI: the market carried +2.5% (beta 0.89); 10-year yield carried -1.2% (-15.55% per point, t -5.4); its industry (Furniture (broad), 9 stocks) moved +0.4%; left over after the market and its drivers -6.0%"
+  },
+  "x:HOOD": {
+   "text": "HOOD: the market carried +4.9% (beta 1.77); bitcoin carried +3.3% (+0.64% per 1%, t 8.4); its industry (Security Brokers, Dealers & Flotation Companies, 18 stocks) moved +2.4%; left over after the market and its drivers +1.5%"
+  },
+  "x:IA": {
+   "text": "IA: the market carried +5.9% (beta 2.13); its industry (Business services and software, group 737, 183 stocks) moved +1.3%; left over after the market and its drivers +19.3%"
+  },
+  "x:KMX": {
+   "text": "KMX: the market carried +2.6% (beta 0.95); its industry (Retail-Auto Dealers & Gasoline Stations, 11 stocks) moved +0.4%; left over after the market and its drivers +11.6%"
+  },
+  "x:MEI": {
+   "text": "MEI: the market carried +9.5% (beta 3.41); its industry (Electronic equipment, group 367, 80 stocks) moved +5.7%; left over after the market and its drivers +29.0%"
+  },
+  "x:MLKN": {
+   "text": "MLKN: the market carried +3.1% (beta 1.11); 10-year yield carried -1.6% (-20.60% per point, t -6.1); its industry (Furniture (broad), 9 stocks) moved +0.4%; left over after the market and its drivers -24.8%"
+  },
+  "x:MRNA": {
+   "text": "MRNA: the market carried +3.8% (beta 1.37); its industry (Biological Products, (No Diagnostic Substances), 48 stocks) moved +4.0%; left over after the market and its drivers +18.3%"
+  },
+  "x:NVDA": {
+   "text": "NVDA: the market carried +5.2% (beta 1.87); its industry (Semiconductors & Related Devices, 58 stocks) moved +6.0%; left over after the market and its drivers +4.7%"
+  },
+  "x:OXSQ": {
+   "text": "OXSQ: the market carried +1.0% (beta 0.35); left over after the market and its drivers -12.3%"
+  },
+  "x:SSNC": {
+   "text": "SSNC: the market carried +0.9% (beta 0.34); its industry (Services-Prepackaged Software, 104 stocks) moved +1.1%; left over after the market and its drivers +3.8%"
+  },
+  "x:TE": {
+   "text": "TE: the market carried +9.3% (beta 3.34); its industry (Semiconductors & Related Devices, 58 stocks) moved +6.1%; left over after the market and its drivers -37.0%"
+  },
+  "x:WOLF": {
+   "text": "WOLF: the market carried +11.0% (beta 3.99); its industry (Semiconductors & Related Devices, 58 stocks) moved +6.0%; left over after the market and its drivers +24.7%"
+  },
+  "x:ZETA": {
+   "text": "ZETA: the market carried +5.4% (beta 1.93); its industry (Services-Prepackaged Software, 104 stocks) moved +1.1%; left over after the market and its drivers +2.0%"
+  },
+  "z:ABR": {
+   "text": "ABR mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.5% (the usual stock: 0.4%); a restructuring or a write-off 2.8% (the usual stock: 0.3%; raised most by 92% below its 52-week high, -84% against the market over 60 sessions); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:CE": {
+   "text": "CE mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.3% (the usual stock: 0.4%); a restructuring or a write-off 3.1% (the usual stock: 0.3%; raised most by 2 restructuring or write-off notices in three years, 41% below its 52-week high); a sale of new shares 0.3% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:MEI": {
+   "text": "MEI mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.5% (the usual stock: 0.4%); a restructuring or a write-off 1.4% (the usual stock: 0.3%; raised most by 71% below its 52-week high, 2 officer or director changes in sixty sessions); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:RXT": {
+   "text": "RXT mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.8% (the usual stock: 0.4%; raised most by 2 late-filing notices in three years, 78% below its 52-week high); a restructuring or a write-off 0.4% (the usual stock: 0.3%); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:TE": {
+   "text": "TE mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.9% (the usual stock: 0.4%; raised most by 91% below its 52-week high, 1 late-filing notice in three years); a restructuring or a write-off 1.8% (the usual stock: 0.3%; raised most by 91% below its 52-week high, -72% against the market over 60 sessions); a sale of new shares 0.2% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P"
+  },
+  "z:UNIT": {
+   "text": "UNIT mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.3% (the usual stock: 0.4%); a restructuring or a write-off 0.8% (the usual stock: 0.3%; raised most by 72% below its 52-week high, -58% against the market over 60 sessions); a sale of new shares 0.0% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:WOLF": {
+   "text": "WOLF mosaic: at the close of 2026-12-16, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.4% (the usual stock: 0.4%); a restructuring or a write-off 2.9% (the usual stock: 0.3%; raised most by 71% below its 52-week high, 1 restructuring or write-off notice in three years); a sale of new shares 0.4% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Midday on Thursday (12:34 in New York). The morning's gain has more than doubled: the S&P 500 fund +2.8% (+1.3% before the open), the Nasdaq 100 fund +3.8%, the small-company fund +2.1%, and the fear index -12.3% (k). The watch flags a market-wide move. Its futures line (+3.8%) again reads a point above the funds: that line counts from an older bar. By my count of the watch's readings the usual stock is +1.4% and 82% of the 2,453 are up; the tenth of stocks the scan gave the highest chance of a 20% day are a median +5.4% with 92% up. So this is a broad relief day, led by chip stocks and by what had fallen most. What is different from this morning: the gain is coming with higher interest rates, not lower. The 10-year yield is +0.08 point since the close, 1.6 times its usual day (d:10-year yield); a market page puts it at 4.98% with yields up across maturities after weekly jobless claims of 181,000, import prices up 0.8% in November against forecasts for a fall, and housing starts down 7.1% from a year ago (pages under read). The euro area's central bank raised its three rates by a quarter point today, citing a more persistent energy shock (its own release, under read); I had not read that decision this morning. Oil +3.4%, gold +2.0%, the dollar -0.4%, bitcoin +5.1% (d:oil, d:gold, d:dollar, d:bitcoin). Of 2,453 stocks, 7 are outside their 9-in-10 range and 46 outside their 2-in-3 range (k). Since this morning's note: Accenture gave back its gain (theme 3, the kill I wrote this morning); the builders' pre-market gap closed (theme 2); Micron's deal with Wolfspeed came on file (theme 1); six stocks are newly outside their 9-in-10 range (Methode, Innovative Aerosystems, Wolfspeed, Arbor, Rackspace and T1 Energy); and most of this morning's unexplained pre-market marks faded to nothing. Filings since this morning from the themes' companies: Wolfspeed's 8-K (14:12Z) and Prospect's notice of a note sale (15:37Z), and from a new mover Innovative Aerosystems' results (13:57Z); none from the others I checked.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "d:dollar",
+   "d:gold",
+   "d:bitcoin",
+   "s48",
+   "s49",
+   "t1",
+   "t2",
+   "t3",
+   "t5",
+   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html",
+   "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-17T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-17T13:15:00Z",
+    "quote": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points.",
+    "says": "The European Central Bank raised its three key rates by 25 basis points on December 17, 2026: the deposit facility to 2.75%, the main refinancing rate to 2.90% and the marginal lending rate to 3.15%, from December 23. It says the energy shock that began in March has proved more persistent; staff see inflation averaging 3.1% in 2026 and 2027. It commits to no rate path.",
+    "tier": "reported",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T16:30:58Z",
+    "quote": "Treasury yields moved higher across maturities, with the 10-year rate reaching 4.98%",
+    "says": "A market page at 16:30Z: the Nasdaq +3%, the S&P 500 +2% and the Dow +1.5% at 10:00 in New York, led by Nvidia, AMD and Dell; Treasury yields rose across maturities, the 10-year to 4.98%, the two-year to 4.80% and the 30-year to 5.37%; import prices rose 0.8% in November against forecasts for a decline; jobless claims were 181,000; housing starts fell 7.1% to an annual rate of 1.191 million.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T14:40:00Z",
+    "quote": "Housing starts, already in pretty sorry shape, are down -7.1% year over year.",
+    "says": "A data round-up: initial jobless claims 181,000, a 57-year low; November housing starts 1.19 million at an annual rate against 1.3 million expected, down 7.1% from a year earlier; building permits also 1.19 million.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T17:25:00Z",
+    "quote": "jobless claims unexpectedly fell to 181,000",
+    "says": "A live market page, updated 17:25Z: the S&P 500 +2.8%, the Nasdaq +3.6%, the Dow +1.9%; chip stocks lead, Nvidia up about 10%; jobless claims fell to 181,000; Micron reports after the close; the Commerce Secretary is testifying to the Senate banking committee on chip export controls.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T16:07:29Z",
+    "quote": "A U.S. official told CNBC there was no change to chip export policy.",
+    "says": "A news page on the chip stocks' rise: China's state news agency reported that the U.S. president told China's president the U.S. was willing to export more chips; a U.S. official told a broadcaster there was no change to chip export policy; the page says the move rests on Beijing's account, not on any new license.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-climb-6-79-160729055.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T16:31:00Z",
+    "quote": "the first deal out of a $500 billion partnership Nvidia struck this year with six asset managers",
+    "says": "A news page: Credo +12% as the reported talks for an AI developer to buy about $17 billion of Nvidia hardware extend the chip stocks' rise; the purchase would be the first deal out of a $500 billion partnership Nvidia struck this year with six asset managers; one customer was about half of Credo's revenue last quarter.",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/credo-soars-12-as-anthropics-17-billion-nvidia-chip-hunt-extends-chip-rally"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T14:05:00Z",
+    "quote": "Joint development on 300mm silicon carbide (SiC) solutions for advanced packaging",
+    "says": "Micron's and Wolfspeed's joint release, as a news site copied it: a $600 million collaboration, with joint development of 300mm silicon carbide for advanced chip packaging and a Micron investment of $200 million in Wolfspeed.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/micron-wolfspeed-announce-600-million-140500166.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T14:20:00Z",
+    "quote": "$25 billion investment in Marcy will support Micron's high-bandwidth memory (HBM) production beginning in 2031",
+    "says": "Micron's release, as a news site copied it: it will invest $25 billion in Marcy, New York, in its first U.S. advanced packaging site for high-bandwidth memory, with production from 2031; it will lease part of Wolfspeed's existing cleanroom there from 2028 as a bridge.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T11:41:00Z",
+    "quote": "Second Quarter Fiscal 2027 Outlook",
+    "says": "Accenture's results release on its 8-K, read again for its outlook table: for the second quarter it expects revenue of $17.85 billion to $18.50 billion, growth of 2% to 6% in local currency.",
+    "ticker": "ACN",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T15:45:04Z",
+    "quote": "below analysts' average estimate of $18.66 billion",
+    "says": "A news page at 15:45Z: Accenture's stock fell after its report, down nearly 4% at the time of writing; its second-quarter revenue range of $17.85 billion to $18.5 billion is below analysts' average estimate of $18.66 billion.",
+    "ticker": "ACN",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/acn-stock-slips-post-q1-earnings-ceo-julie-sweet-sees-faster-growth-for-security-focused-business-amid-rising-cyberattacks/cNdclYXRa2l"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T15:44:34Z",
+    "quote": "Management said discretionary spending pressure continues to weigh on smaller, shorter contracts",
+    "says": "A commentary on Accenture's report: consulting bookings rebounded but acquisitions muddy the picture; management said pressure on discretionary spending still weighs on smaller, shorter contracts.",
+    "ticker": "ACN",
+    "tier": "opinion",
+    "url": "https://www.fool.com/investing/2026/12/17/accenture-stays-in-the-penalty-box-here-s-why/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T14:48:00Z",
+    "quote": "Revenue rose 5.9% year over year to $643.8 million in the fiscal first quarter ended November 30",
+    "says": "A news page on FactSet's report: revenue rose 5.9% to $643.8 million, close to analysts' $641.9 million; adjusted earnings per share rose 16.4% to $5.25 against $5.00 expected; it announced a $1 billion share buyback; the stock rose 5% in early trading.",
+    "ticker": "FDS",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103768/factset-shares-rise-after-a-profit-beat-and-a-1-billion-buyback-plan-1103768.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T14:15:59Z",
+    "quote": "For the first quarter, the company expects about 16,000 new orders, 15,500 deliveries, a gross margin of about 11%",
+    "says": "A news page on Lennar's report: it fell about 7% before the open; orders down 20%, deliveries down 16%, gross margin on home sales 12.2% against 17.0%; for the first quarter it expects about 16,000 orders, 15,500 deliveries and a gross margin of about 11%; it plans about 70,000 deliveries in fiscal 2027 against 77,670 this year.",
+    "ticker": "LEN",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/real-estate/articles/lennar-misses-badly-guides-margins-141559105.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T15:37:00Z",
+    "quote": "Prospect priced an institutional offering of $25 million in aggregate principal amount of additional senior unsecured 8.95% Notes due 2031",
+    "says": "Prospect Capital's notice on file: it priced $25 million more of its 8.95% unsecured notes due 2031, added to the $300 million it issued on November 5, 2026.",
+    "ticker": "PSEC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000360/a20261217-bondaddon497ad.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The watch leaves -24.8% to the company itself after the market and the yield (x:MLKN). Its usual report move is 10.0% (e:MLKN), so this is more than two of them. My inference: a cut to the year after a quarter already under its promise, with retail weak beside the housing theme.",
+    "cause": "MillerKnoll is -23.3%, outside its 9-in-10 range, from -16.8% before the open: it fell further through its call. The cause is its report of last night (f:MLKN:1): sales of $940.1 million, down 1.6% and under the low end of its own promise; the year's sales range cut by 3.7% at the midpoint (g:MLKN) and the year's adjusted earnings range lowered to $1.65-$1.85 from $1.85-$2.15 (s1, s2). Orders rose 0.4% while sales fell: it says won projects are taking longer to turn into sales (s2).",
+    "evidence": [
+     "m:MLKN",
+     "x:MLKN",
+     "e:MLKN",
+     "g:MLKN",
+     "f:MLKN:1",
+     "s1",
+     "s2"
+    ],
+    "kind": "verified",
+    "t": "MLKN"
+   },
+   {
+    "beneath": "Against its accounts (n:MEI): the cash price is about half of its $203 million market value at Wednesday's close and about a third of its $309.5 million of long-term debt. It fell 47.3% on December 10 (h:MEI) and has been rising since. My inference: the sale answers the debt worry behind that fall; what the investor day added I have not read.",
+    "cause": "Methode is +38.4%, outside its 9-in-10 range. On file this morning (f:MEI:1): an agreement to sell its Hetronic remote-control business to Allgon AB for about $100 million in cash, closing in the spring of 2027, with the proceeds to reduce debt. It also held its first investor day today (f:MEI:2); the 8-K gives no targets and I did not hear the webcast.",
+    "evidence": [
+     "m:MEI",
+     "x:MEI",
+     "h:MEI",
+     "n:MEI",
+     "z:MEI",
+     "f:MEI:1",
+     "f:MEI:2"
+    ],
+    "kind": "verified",
+    "t": "MEI"
+   },
+   {
+    "beneath": "Its usual report move is 25.3% (e:IA), so this is one usual report move. It is outside the scan's range because the scan did not know a report was due: its report dates are a guess from last year's.",
+    "cause": "Innovative Aerosystems (filed as Innovative Solutions & Support) is +25.2%, outside its 9-in-10 range, on its results (f:IA:1): fourth-quarter sales of $34.5 million, up 55.1% (22% without acquisitions); the year's sales $105.4 million, up 25.1%; fourth-quarter net income $4.1 million.",
+    "evidence": [
+     "m:IA",
+     "x:IA",
+     "e:IA",
+     "n:IA",
+     "f:IA:1",
+     "s8"
+    ],
+    "kind": "verified",
+    "t": "IA"
+   },
+   {
+    "beneath": "Against its accounts (n:WOLF): $200 million is about a sixth of its $1.2 billion market value and it has $1.7 billion of long-term debt. My inference: a large customer buying in at a premium and paying fees in advance removes a near-term debt worry for a company the mosaic gave a raised chance of a restructuring (2.9% against 0.3% usually, z:WOLF, as printed before this move).",
+    "cause": "Wolfspeed is +35.7%, outside its 9-in-10 range. On its 8-K at 14:12Z (f:WOLF:1): Micron buys 5,721,299 shares and pre-funded warrants for 2,883,398 more at a 20% premium to the 15-day average price, about $200.0 million, and prepays $125 million of engineering fees under a five-year development agreement. A news page says it will use the proceeds to repay its remaining first-lien debt (s16).",
+    "evidence": [
+     "m:WOLF",
+     "x:WOLF",
+     "n:WOLF",
+     "z:WOLF",
+     "f:WOLF:1",
+     "s16",
+     "s17",
+     "https://finance.yahoo.com/technology/articles/micron-wolfspeed-announce-600-million-140500166.html"
+    ],
+    "kind": "verified",
+    "t": "WOLF"
+   },
+   {
+    "beneath": "My arithmetic from its market value (n:TE): the shares and pre-funded warrants add about a quarter to the share count, and the attached warrants, if all were used, about half of today's count again. Its cash covered less than one quarter of its losses (n:TE). The fall widened as the session traded the new supply.",
+    "cause": "T1 Energy is -27.8%, outside its 9-in-10 range, from -14.1% before the open, on the share sale it priced this morning (f:TE:1; s11, s12): 52,568,538 shares and 21,737,037 pre-funded warrants at about Wednesday's closing price, each with two seven-year warrants, for about $80.25 million.",
+    "evidence": [
+     "m:TE",
+     "x:TE",
+     "n:TE",
+     "z:TE",
+     "f:TE:1",
+     "s11",
+     "s12"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "My inference: the approval was expected and the stock was sold once it came. Nothing else is on file.",
+    "cause": "Gyre is -10.2% after -7.3% on Wednesday, though it filed on Wednesday evening the approval of its liver-fibrosis drug in China (f:GYRE:1). It had been +15.8% before Wednesday's open.",
+    "evidence": [
+     "m:GYRE",
+     "x:GYRE",
+     "h:GYRE",
+     "f:GYRE:1"
+    ],
+    "kind": "inferred",
+    "t": "GYRE"
+   },
+   {
+    "beneath": "Funds that follow the index must buy it by then; the watch gives +3.8% of the move to the company itself.",
+    "cause": "SS&C is +4.7%, outside its 2-in-3 range, from +7.7% before the open: it joins the S&P MidCap 400 before the open on Tuesday December 22 (s46, s47).",
+    "evidence": [
+     "m:SSNC",
+     "x:SSNC",
+     "s46",
+     "s47"
+    ],
+    "kind": "reported",
+    "t": "SSNC"
+   },
+   {
+    "beneath": "The watch gives +5.4% of it to the market and +2.0% to the company (x:ZETA): mostly the day.",
+    "cause": "Zeta Global is +7.3%, outside its 2-in-3 range, after announcing a $400 million share buyback on Wednesday evening (s35, s36).",
+    "evidence": [
+     "m:ZETA",
+     "x:ZETA",
+     "s35",
+     "s36"
+    ],
+    "kind": "reported",
+    "t": "ZETA"
+   },
+   {
+    "beneath": "My inference: an indebted company (the mosaic's chance of a restructuring notice was 3.1% against 0.3% usually, z:CE, as printed) rising more than its group on a relief day, as in theme 5.",
+    "cause": "Celanese is +8.8%, outside its 2-in-3 range. Its only story today is one bank's view that it can keep paying down debt (s30, an opinion); the chemical makers that moved with it are +1.4% to +4.4% (p:CE~LYB, p:CE~OLN, p:CE~HUN).",
+    "evidence": [
+     "m:CE",
+     "x:CE",
+     "z:CE",
+     "s30",
+     "p:CE~LYB",
+     "p:CE~OLN",
+     "p:CE~HUN"
+    ],
+    "kind": "reported",
+    "t": "CE"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference. The causes are an account of a phone call, talks about a financing, and a plan for 2028 to 2031. The one fact on file today is Micron paying out cash: $200 million for a stake at a 20% premium and $125 million of fees in advance, beside a plan to spend $25 billion. That is the AI build's bill growing, not its revenue arriving; it helps suppliers and asks more of the spenders. A gain this size on that ground reads to me as relief after a long fall (a headline says the S&P 500 had fallen nearly 12% from its record, s37) more than as news. The first hard numbers come tonight with Micron's report; its move so far today (+4.5%) is below its group's, after a reported downgrade by one bank (s14).",
+    "cause": "This morning's test was whether the gain would hold into the session. It grew: the chip makers' median is +6.1% against +3.4% before the open, the makers of test instruments +6.6%, of chip machinery +5.8%, of circuit boards +4.6%, of network equipment +4.1% (g:3674, g:3825, g:3559, g:3672, g:3576). Nvidia +9.9% (outside its 2-in-3 range; the watch gives +6.0% to its industry and +3.9% to itself, m:NVDA), AMD +8.7%, Credo +12.9%, Astera +12.7%, TTM +10.0%, Ichor +10.0%, Seagate +8.8%, Western Digital +8.1%, Dell +7.8%, Intel +7.8%, CoreWeave +8.6%, Oracle +6.1%; Micron +4.5% and Apple +0.8% lag (the watch's readings). What sources report as causes, none of it revenue: (1) China's state news agency says the U.S. president told China's president the U.S. was willing to export more chips; a U.S. official is reported to have said there is no change to export policy, and the page itself says the move rests on Beijing's account, not on a license (under read). (2) The reported talks for an AI developer to buy about $17 billion of Nvidia hardware, which one page says would be the first deal out of a $500 billion partnership between Nvidia and six asset managers (under read; still press only, case a53fc2ec). (3) Two announcements by Micron at 14:05Z and 14:20Z: a $600 million collaboration with Wolfspeed and a $25 billion packaging site in New York with production from 2031 (its releases as copied, under read). Wolfspeed's own 8-K puts part of the first on file (f:WOLF:1): Micron buys 5,721,299 shares and pre-funded warrants for 2,883,398 more at the 15-day average price to December 15 plus a 20% premium, about $200.0 million, and prepays $125 million of engineering fees over a five-year development agreement on silicon carbide for the heat problems of AI chip packaging. That is $325 million of the $600 million; I did not find the rest in what I read of the filing. The Senate hearing on export controls was set for 14:00Z and is under way by the pages' account; the witness's written testimony is a PDF the engine's reader does not open, and I record nothing from coverage of the hearing beyond the reported statement that policy is unchanged.",
+    "evidence": [
+     "g:3674",
+     "g:3825",
+     "g:3559",
+     "g:3672",
+     "g:3576",
+     "m:NVDA",
+     "x:NVDA",
+     "p:NVDA~CRWV",
+     "m:ASYS",
+     "m:PI",
+     "f:WOLF:1",
+     "s14",
+     "s16",
+     "s37",
+     "t1",
+     "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-climb-6-79-160729055.html",
+     "https://www.tikr.com/blog/credo-soars-12-as-anthropics-17-billion-nvidia-chip-hunt-extends-chip-rally",
+     "https://finance.yahoo.com/technology/articles/micron-wolfspeed-announce-600-million-140500166.html",
+     "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    ],
+    "kind": "reported",
+    "mechanism": "More chips allowed into China would mean more sales for Nvidia and AMD; a financed $17 billion purchase would mean orders for Nvidia and its suppliers; Micron's plans mean orders for packaging and equipment makers years out. Each is a hope of future orders. The stocks that had fallen most rose most.",
+    "members": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "AVGO",
+     "INTC",
+     "JBL",
+     "FLEX",
+     "SANM",
+     "TTMI",
+     "CLS",
+     "FN",
+     "CIEN",
+     "CRDO",
+     "ALAB",
+     "LITE",
+     "WDC",
+     "STX",
+     "SNDK",
+     "SMCI",
+     "CRWV",
+     "ORCL",
+     "ICHR",
+     "UCTT",
+     "AEHR",
+     "TER",
+     "ANET",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "GEV",
+     "FLNC",
+     "VRT",
+     "DELL",
+     "AAPL",
+     "COHR",
+     "MRVL",
+     "ASYS",
+     "PI",
+     "NXPI",
+     "MPWR",
+     "NTAP",
+     "AXTI"
+    ],
+    "name": "AI hardware at midday: the third day's gain has nearly doubled since the open, on an account of a leaders' call that a U.S. official is reported to say changes no policy; Micron's deal with Wolfspeed is now on file; Micron reports tonight",
+    "watch": "Confirm: the gain holds to the close and Micron's report tonight gives orders or a guide that hold its own gain; a party confirms the $17 billion financing; an export license is actually issued. Kill: the gain is given back by the close; Micron's report sends the group lower after hours; an official statement or rule keeps or tightens the limits on chips for China."
+   },
+   {
+    "beneath": "My inference. Today's mix is the wrong one for housing: a strong labour reading and higher import prices pushed yields up, and starts and permits say builders are cutting supply, as Lennar's plan for fewer deliveries does. That the builders did not fall on it suggests the bad news is in their prices for now, or that the day's relief is covering it; midday cannot tell which. By my count the day's weakest groups include the housing-linked ones: furniture, lumber and building-materials shops have medians between -0.5% and -0.2% while the usual stock is +1.4%. HNI falling with MillerKnoll is a tie of two stocks that moved together for a year, not a reported cause.",
+    "cause": "Before the open I wrote that Lennar was -7.5% and the other builders about 2% lower. By midday Lennar is -2.1% and the others are flat to slightly up: D.R. Horton +0.2%, NVR +0.2%, Pulte +0.4%, Green Brick +0.5%, Toll +1.3%, Meritage +1.3%, KB Home +1.5%, Builders FirstSource +0.1%, Dream Finders +4.0%; Rocket -1.8% (the watch's readings). So the pre-market marks overstated the fall; they were made on few trades. What the builders are doing now is close to what the market and the yield imply together: the case file's own rates say today's rise in the 10-year yield alone would take about 2% off Toll, Horton, Pulte, M/I and Meritage (r:10-year yield), and the market adds back about as much. New since this morning, from news pages (under read): November housing starts were 1.19 million at an annual rate against 1.3 million expected, down 7.1% from a year earlier, and permits were also 1.19 million. The statistics office's own page gave the engine's reader no figures, so these stand as reported. Lennar's report is unchanged from last night: a first-quarter gross margin of about 11% (first-hand, case b8bd3607) and, as a news page reports it, about 70,000 deliveries planned for the year against 77,670 (under read). The office-furniture pair fits the same ground: MillerKnoll -23.3% on its own report and HNI -4.8% with nothing on file (c2, p:HNI~MLKN).",
+    "evidence": [
+     "t2",
+     "d:10-year yield",
+     "r:10-year yield",
+     "c2",
+     "p:HNI~MLKN",
+     "m:HNI",
+     "x:HNI",
+     "m:MLKN",
+     "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html",
+     "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html",
+     "https://finance.yahoo.com/real-estate/articles/lennar-misses-badly-guides-margins-141559105.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Mortgage rates follow the 10-year yield, so a day of higher yields makes homes dearer to finance while builders are already giving up margin to sell. Fewer starts and permits mean fewer homes built next year, which reaches suppliers of materials and furnishings.",
+    "members": [
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "KBH",
+     "MTH",
+     "NVR",
+     "GRBK",
+     "BLDR",
+     "DFH",
+     "MHO",
+     "RKT",
+     "HNI"
+    ],
+    "name": "Housing at midday: starts and permits fell again and yields rose, yet the builders are flat while the market is up 2.8%; the pre-market gap of this morning has closed",
+    "read_through": [
+     {
+      "evidence": [
+       "p:HNI~MLKN",
+       "m:HNI",
+       "s2"
+      ],
+      "t": "HNI",
+      "why": "MillerKnoll's closest partner over the year (0.72) is -4.8% with no filing and no story of its own; whether MillerKnoll's weak sales say anything about HNI's is untested, and one page notes HNI's own orders grew 6% last quarter."
+     }
+    ],
+    "watch": "Confirm: the builders end the day 2 points or more behind the market with the 10-year yield still up, and mortgage-rate readings rise with it. Kill: the builders close level with the market, which would say Lennar's report was priced and the gap of this morning was only thin trading."
+   },
+   {
+    "beneath": "My inference. A pre-market reaction is made before the call and on few trades; three of this morning's four changed by midday, one of them in sign. The lesson for these notes: before calling a report good, read its outlook table against what was expected, and treat a pre-market move as provisional. At its last eight reports CarMax rose 25% of the time (e:KMX), so today is against its habit; that says the surprise was real, not that it lasts (the week after a report's reaction, X1d, FAILED its test).",
+    "cause": "Accenture was +5.2% before the open and is -2.5% now (p:SSNC~ACN). The reported cause is its range for the next quarter: revenue of $17.85 billion to $18.5 billion against analysts' average of $18.66 billion (a news page, under read). I checked that range in the release on its 8-K, which I had read this morning: its outlook table gives $17.85 billion to $18.50 billion, growth of 2% to 6% in local currency (under read). The midpoint, $18.175 billion, is 2.6% under that estimate. This morning I weighed its bookings and its unchanged year and did not set the next quarter's range against what was expected; that was the gap in my reading, and the stock turned on it. A commentary adds that pressure on smaller, shorter contracts continues (opinion, under read). FactSet rose about 5% early and is +1.1%: a news page gives revenue +5.9% to $643.8 million, in line, earnings per share above estimates and a $1 billion buyback (under read); I still have not read its release itself. CarMax went the other way, from +7.8% to +14.2%, outside its 2-in-3 range (m:KMX). Its release is as I read it this morning (f:KMX:1): comparable used-unit sales +13.5% on lower prices, gross profit per used car down $74, a first sale of loans to weaker borrowers; it also now expects its margin per car to fall less this year than it had said (f:KMX:1). A commentary notes comparisons get harder next quarter, when it laps the price cuts (s18, opinion). The other car dealers did not follow: Lithia +2.7%, Group 1 +1.5%, AutoNation +0.4% (p:KMX~LAD, p:KMX~GPI, p:KMX~AN). General Mills is 0.0% on a day the market is +2.8%.",
+    "evidence": [
+     "t3",
+     "m:KMX",
+     "x:KMX",
+     "e:KMX",
+     "f:KMX:1",
+     "s18",
+     "p:SSNC~ACN",
+     "p:KMX~LAD",
+     "p:KMX~GPI",
+     "p:KMX~AN",
+     "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+     "https://stocktwits.com/news-articles/markets/equity/acn-stock-slips-post-q1-earnings-ceo-julie-sweet-sees-faster-growth-for-security-focused-business-amid-rising-cyberattacks/cNdclYXRa2l",
+     "https://www.fool.com/investing/2026/12/17/accenture-stays-in-the-penalty-box-here-s-why/",
+     "https://www.proactiveinvestors.com/companies/news/1103768/factset-shares-rise-after-a-profit-beat-and-a-1-billion-buyback-plan-1103768.html"
+    ],
+    "kind": "verified",
+    "mechanism": "A report is judged on what it says about the next quarter more than on the one just ended. Accenture's quarter beat and its next-quarter range fell short; CarMax's quarter beat and its margin outlook improved.",
+    "members": [
+     "ACN",
+     "FDS",
+     "KMX",
+     "GIS"
+    ],
+    "name": "This morning's four reports by midday: Accenture gave back its gain and is -2.5% (the kill I wrote this morning), FactSet kept +1.1% of its +5%, CarMax doubled to +14.2%, General Mills is flat",
+    "watch": "Confirm: Accenture closes below Wednesday's close and CarMax holds a gain outside its 2-in-3 range. Kill: Accenture closes higher on the day. Tonight: Micron and Nike report after the close."
+   },
+   {
+    "beneath": "My inference. Of Moderna's +22.1% the watch gives +3.8% to the market and +18.3% to itself (x:MRNA); for its partners I cannot split the day's relief from the read-across, and a read-across from one interim look to other companies' methods is untested. The market is paying for a result whose size no one outside the companies has seen. Moderna lost $2.8 billion over four quarters (n:MRNA), so a stock up a fifth is also a chance to raise money; nothing on file says it will.",
+    "cause": "Moderna is +22.1% (m:MRNA), where it stood before the open, and Merck +2.4%. Nothing has been filed by either since the close. The pages since this morning add no number: one says the result 'helped support plans to expand clinical development' with formal statistics still to come (s22), another that the numbers are under wraps (s24). So the cause stands as this morning: an interim look at their cancer vaccine in bladder cancer that met a threshold set in advance, taken without formal statistical testing (t4). The stocks that moved most with Moderna over the year are up with it: Recursion +10.8%, Intellia +8.9%, Novavax +8.3%, CRISPR +6.5%, Beam +5.7%, Vir +4.2% (p:MRNA~RXRX, p:MRNA~NTLA, p:MRNA~NVAX, p:MRNA~CRSP, p:MRNA~BEAM, p:MRNA~VIR), and the median of 49 biological-products stocks is +4.1% (g:2836).",
+    "evidence": [
+     "t4",
+     "m:MRNA",
+     "x:MRNA",
+     "n:MRNA",
+     "s22",
+     "s24",
+     "g:2836",
+     "p:MRNA~RXRX",
+     "p:MRNA~NTLA",
+     "p:MRNA~NVAX",
+     "p:MRNA~CRSP",
+     "p:MRNA~BEAM",
+     "p:MRNA~VIR"
+    ],
+    "kind": "reported",
+    "mechanism": "A result in a second cancer raises the value put on the whole method, so stocks priced on similar methods rise with it; they are also stocks that rise more than the market on any strong day.",
+    "members": [
+     "MRNA",
+     "MRK",
+     "NVAX",
+     "RXRX",
+     "NTLA",
+     "CRSP",
+     "BEAM",
+     "VIR"
+    ],
+    "name": "Drug data: Moderna holds +22% at midday with still no figure for the size of the benefit; the stocks that moved with it over the year are up 4% to 11%",
+    "watch": "Confirm: a filing or a medical meeting gives the size of the benefit and it is large. Kill: the figure is small or the full analysis misses; Moderna sells shares into the rise."
+   },
+   {
+    "beneath": "My inference, and the main one of this note: today's rise in the weakest borrowers is relief, not repair. Nothing that sets their cost of money improved: long yields are higher, a large central bank raised rates because of energy prices, and a lender is paying 8.95% for five years. The credit funds, which hold the loans, mostly lag the market. This morning's test was whether the three groups I track would recover together with yields unchanged; they are recovering with yields higher, which is not the test I set, so I count it as neither confirmed nor killed. On Oxford Square I withdrew a line this morning because Wednesday's fall might have been only its dividend. A dividend of about 5.7% cannot explain 17% in two sessions on a day everything else rose, so it is falling for a reason I have not found. Arbor and Rackspace are listed as unexplained.",
+    "cause": "The facts. The 10-year yield is +0.08 point (d:10-year yield), reported at 4.98% with the two-year at 4.80% and the 30-year at 5.37% (under read). The euro area's central bank raised its rates a quarter point (its release, under read). Prospect priced $25 million more of its 8.95% notes due 2031, making $325 million (its notice on file, under read): that is what five-year money costs this lender today. Against that, by my count of the watch's readings the median of 57 lenders is +3.1%, the mortgage trusts are +1.3% to +3.9% (Annaly, AGNC, Rithm, Starwood, Blackstone Mortgage), the managers of private credit +2.7% to +6.4% (Apollo +6.4%, outside its 2-in-3 range, m:APO; Blue Owl +5.8%, KKR +3.4%, Ares +2.9%; p:APO~OWL, p:APO~KKR, p:APO~ARES), and the credit funds themselves mixed and mostly behind the market: Prospect +9.5%, Blue Owl Capital +2.4%, Ares Capital +0.2%, FS KKR -0.5%, PennantPark -0.8%, Goldman Sachs BDC -1.2%. The largest rises of the day with no filing and no story are in stocks that are heavily indebted and far below their highs: Arbor Realty +37.1% (92% below its 52-week high, long-term debt of $11.2 billion, m:ABR, n:ABR, z:ABR), Rackspace +22.1% (78% below, debt of $2.8 billion, m:RXT, n:RXT, z:RXT), Uniti +14.4% (72% below, m:UNIT, z:UNIT), and by the watch's readings Xerox +13.5% and NexPoint Diversified +10.1%. A second price source showed Arbor up about 31% and Rackspace about 22% a few minutes later, Arbor on three quarters of a usual day's volume by midday, so these are not stray prints. One stock goes the other way: Oxford Square -11.3% (m:OXSQ) after -6.0% on Wednesday (h:OXSQ), about 17% in two sessions, with no filing, no story and still no December dividend date in the price service's record (its last two were on the 16th, each about 5.7% of today's price).",
+    "evidence": [
+     "t5",
+     "k",
+     "d:10-year yield",
+     "m:APO",
+     "x:APO",
+     "p:APO~OWL",
+     "p:APO~KKR",
+     "p:APO~ARES",
+     "m:ABR",
+     "n:ABR",
+     "z:ABR",
+     "p:ABR~PSEC",
+     "m:RXT",
+     "n:RXT",
+     "z:RXT",
+     "m:UNIT",
+     "z:UNIT",
+     "m:OXSQ",
+     "h:OXSQ",
+     "x:OXSQ",
+     "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html",
+     "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000360/a20261217-bondaddon497ad.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "On a day when fear falls (the fear index -12.3%, k), stocks priced for trouble rise most, whether or not anything about their debts has changed. Buyers closing bets against them is the usual way that happens; I hold no figures on such bets, so that part is a guess.",
+    "members": [
+     "PSEC",
+     "OXSQ",
+     "PNNT",
+     "FSK",
+     "ARCC",
+     "OBDC",
+     "GSBD",
+     "APO",
+     "ARES",
+     "KKR",
+     "OWL",
+     "AGNC",
+     "NLY",
+     "RITM",
+     "STWD",
+     "BXMT",
+     "UNIT",
+     "XRX",
+     "NXDT"
+    ],
+    "name": "Borrowed money on a relief day: yields rose and Europe's central bank raised rates, yet lenders rose and the most indebted, most fallen stocks rose most with nothing on file; Oxford Square fell another 11%",
+    "watch": "Confirm (relief, not repair): the day's weakest-borrower gains are largely given back within days while the credit funds keep lagging and yields stay up. Kill: Arbor or Rackspace files or announces something that explains its move (a refinancing, a sale of assets); the credit funds catch up with the market; yields fall back. For Oxford Square: a dividend date, a filing or a net asset value."
+   },
+   {
+    "beneath": "My inference. The part above what bitcoin implies is the same relief as in theme 5: for BitMine the watch gives +5.6% to bitcoin, +4.5% to the market and +4.4% to itself (x:BMNR). Several of these are also in theme 1 as owners of data centres. This morning's test stands: do they fall back with bitcoin.",
+    "cause": "Bitcoin is +5.1% since the stock market's close, 1.7 times its usual day (d:bitcoin); a market page counting from a different hour shows about +8% (under read). The stocks that moved most with it over the year are up more than their own rates imply: Strategy +9.5% (its rate implies +6.4%), SharpLink +10.9% (+5.6%), Coinbase +6.8% (+5.3%), BitMine +14.4% (+5.6%), Twenty One +13.7% (+5.3%) (r:bitcoin); Galaxy +11.4%, CleanSpark +11.9%, IREN +10.1%, MARA +8.8%, Circle +9.0% (the watch's readings). The median of the 35 'Finance Services' stocks, where most of them are filed, is +5.1% (g:6199). Robinhood +9.7% (m:HOOD) has its own story as well: a page says it applied for a federal bank charter to widen its crypto custody (s42). One page gives a reason for bitcoin itself: its funds took in money after six weeks of outflows, and rule changes are proposed (s33, not read in full).",
+    "evidence": [
+     "t6",
+     "d:bitcoin",
+     "r:bitcoin",
+     "g:6199",
+     "c1",
+     "m:BMNR",
+     "x:BMNR",
+     "m:HOOD",
+     "x:HOOD",
+     "p:BMNR~HOOD",
+     "s33",
+     "s42",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "These companies hold bitcoin, mine it or earn fees on its trading, so they move with it; several also move with the market more than one for one.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "GLXY",
+     "IREN",
+     "APLD",
+     "RIOT",
+     "MARA",
+     "CLSK",
+     "BMNR",
+     "SBET",
+     "XXI",
+     "HOOD",
+     "CRCL"
+    ],
+    "name": "Bitcoin-linked stocks are +6% to +14% with bitcoin up 5.1%; they are rising more than bitcoin alone implies",
+    "watch": "Confirm: they fall back with bitcoin. Kill: they hold while bitcoin falls, which would point at theme 1."
+   }
+  ],
+  "threads": [
+   "Tonight and tomorrow: Micron and Nike report after today's close; Japan's inflation at 23:30Z and its central bank's decision on Friday; Friday December 18 is options expiry and against-analyst readout 3 (Jabil, Micron). Monday December 21: the Nasdaq-100 changes. Tuesday December 22: SS&C joins the MidCap 400. Wednesday December 23: the euro area's new rates take effect.",
+   "AI money (theme 1): Micron's report; whether Micron or Apple files their agreement (case 939191a9); a party's confirmation of the $17 billion financing (case a53fc2ec); the $275 million of the Micron-Wolfspeed $600 million that I did not find in the filing; the Senate testimony (a PDF the reader does not open: a lead, not read); Oracle's refunds against its own filing (case 7c43ea2d).",
+   "Housing (theme 2): where the builders close against the market; the statistics office's own figures for starts and permits (its page gave the reader none); mortgage rates after today's rise in yields; pending home sales, which I did not find today.",
+   "Reports (theme 3): FactSet's release itself, still not read; Accenture's and CarMax's closes. A rule for these notes from today: read a report's outlook table against expectations before calling it good.",
+   "Borrowed money (theme 5): why Oxford Square is down about 17% in two sessions (no dividend date, no filing); anything on file from Arbor or Rackspace; why Prospect rose 9.5% on a day it sold more notes; whether the weakest borrowers keep today's gains. Read dividend dates afresh at every check.",
+   "Drug data (theme 4): the size of the benefit in Merck's and Moderna's trial; GRAIL -8.4% with no story; Compass Pathways +11.0% and Red Cat +17.5% have headlines I have not read (a plan to donate a treatment to veterans; defence spending on drones).",
+   "This morning's unexplained pre-market marks faded by midday: Trupanion +10.8% to +1.1%, TKO -6.1% to -2.9%, SPX Technologies -6.0% to +2.7% (a headline says it announced an acquisition at 14:00Z; not read), Oshkosh -6.6% to +2.0%, Mechanics -5.4% to +0.6%, Ares +2.9%. They were prints on few trades. Chaince Digital is -6.2% with nothing found.",
+   "The watch's known weaknesses, to fix in code with the person's yes: its futures line counts from an older bar (+3.8% at midday against the funds' +2.8%); pre-market flags made on few trades; no allowance for dividend dates; no scan record when a close posts late. The scan also did not know Innovative Aerosystems reported today."
+  ],
+  "unexplained": [
+   {
+    "t": "ABR",
+    "tried": "+37.1%, outside its 9-in-10 range. No filing since December 15 (SEC list read), no story in its feed since Wednesday morning, no dividend date. A second price source confirms the size. It fits theme 5's pattern (indebted, 92% below its high), which is my inference and not a cause."
+   },
+   {
+    "t": "RXT",
+    "tried": "+22.1%, outside its 9-in-10 range. No filing since December 15, no story in its feed since December 14, no dividend. A second price source confirms the size. Same pattern as Arbor; no cause found."
+   },
+   {
+    "t": "UNIT",
+    "tried": "+14.4%. No filing and no story on the move; it had fallen 7.7% on Tuesday with none either."
+   },
+   {
+    "t": "GLIBA",
+    "tried": "-7.6% on a day 82% of stocks rose. No filing since December 15, no story, no dividend date this month."
+   },
+   {
+    "t": "HHH",
+    "tried": "+7.7%. No filing, no story on the move, no dividend."
+   },
+   {
+    "t": "KODK",
+    "tried": "+10.0%. No filing since the close and no story in its feed."
+   },
+   {
+    "t": "CIX",
+    "tried": "-8.5% after -13.2% on Monday. No filing, no story; its last dividend date was November 19."
+   },
+   {
+    "t": "FA",
+    "tried": "-6.0%. No filing since the close, no story, no dividend."
+   },
+   {
+    "t": "UPBD",
+    "tried": "+7.6%. No filing since the close and no story in its feed."
+   },
+   {
+    "t": "TEM",
+    "tried": "+11.1%. No filing since the close and no story in its feed; half of it is the market by the watch."
+   },
+   {
+    "t": "GENC",
+    "tried": "+7.7%, flagged for a second day. No filing since the close and no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-17T17:49:35Z",
+ "sourced": {
+  "AI hardware at midday: the third day's gain has nearly doubled since the open, on an account of a leaders' call that a U.S. official is reported to say changes no policy; Micron's deal with Wolfspeed is now on file; Micron reports tonight": "the company's own filing or release",
+  "Bitcoin-linked stocks are +6% to +14% with bitcoin up 5.1%; they are rising more than bitcoin alone implies": "press only",
+  "Borrowed money on a relief day: yields rose and Europe's central bank raised rates, yet lenders rose and the most indebted, most fallen stocks rose most with nothing on file; Oxford Square fell another 11%": "an independent record",
+  "CE": "press only",
+  "Drug data: Moderna holds +22% at midday with still no figure for the size of the benefit; the stocks that moved with it over the year are up 4% to 11%": "press only",
+  "GYRE": "the company's own filing or release",
+  "Housing at midday: starts and permits fell again and yields rose, yet the builders are flat while the market is up 2.8%; the pre-market gap of this morning has closed": "press only",
+  "IA": "the company's own filing or release",
+  "MEI": "the company's own filing or release",
+  "MLKN": "the company's own filing or release",
+  "SSNC": "press only",
+  "TE": "the company's own filing or release",
+  "This morning's four reports by midday: Accenture gave back its gain and is -2.5% (the kill I wrote this morning), FactSet kept +1.1% of its +5%, CarMax doubled to +14.2%, General Mills is flat": "the company's own filing or release",
+  "WOLF": "the company's own filing or release",
+  "ZETA": "press only"
+ }
+}
