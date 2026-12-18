@@ -826,3 +826,35 @@ calls).
   unexplained move is not a stray print; used for Arbor and Rackspace.
 - The explorer needed one headline withheld by hand (it stated a share-price target). Version 63.
 - Commit 2595e42 (watch, note, attention record).
+
+## 2026-12-18 the after-close check of Thursday Dec 17 (fired 03:23Z Friday)
+
+- The session's worker restarted at about 03:45Z in the middle of the scan: the run was lost with
+  nothing recorded; disk, scratchpad and `var/` survived. Re-ran it.
+- LATE BARS AGAIN: the scan recorded 1,579 stocks, not about 2,450 ('881 no price on the reading
+  day'). The price service had posted Thursday's daily bar with an empty close for about 870 stocks,
+  mostly newer listings (as on Nov 19 and Dec 15). The record rule lets a later run add the missing
+  stocks before the next session opens (13:30Z): poll, then delete tonight's cached daily charts in
+  `var/cache` (the `.json` beside each `.gz` holds the URL and fetch time) and run
+  `scan run --refresh --record` again. Moderna, Wolfspeed, Rackspace, Uniti, Coinbase and others were
+  not in the scan the note was held against, so they could not be members of its themes.
+- After-hours watch 04:15Z: SPY -0.4%, QQQ -0.7%; 1 outside 9-in-10 (Progress Software -17.8%). Its
+  futures line said +3.7% (older bar) and I now read its driver lines (oil, gold, bitcoin, dollar)
+  the same way: a page header showed crude -0.3% where the watch said oil +3.0%.
+- Desk note `research/desk/2026-12-17/2026-12-18T0415Z.json`: six themes, one single (Progress
+  Software, verified from its 8-K), two unexplained (Ribbon, CompX), no calls. Desk score unchanged: 7
+  judged, 5 right, Brier 0.209, says nothing under 30. Scan score: 23 judged, 2-in-3 held 62.3%,
+  9-in-10 88.5%.
+- Correction recorded in the note: Oxford Square's dividend date was Dec 17 (5.5% of price); the price
+  service posted it only after my midday check, where I had written there was none.
+- The promises card misread Progress Software's preliminary revenue ($288M for the quarter just ended)
+  as a new promise for next quarter: one more reason to check `[g:T]` lines against the release.
+- Pages read tonight again carried claims about people's private lives; nothing of that is recorded.
+  Micron's call summary page was behind a bot check: not read.
+- New helpers in the scratchpad: `daymoves2.py PREV DAY` (dividend-adjusted session moves of every
+  scanned stock from the bank's bars), `dm.py DAY T...`, `closes2.py PREV T...` (regular-session close
+  in percent for stocks whose daily bar is missing), `pollbars3.py DAY N` (polls 20 symbols for posted
+  bars).
+- Expect radar for Dec 18: Darden's card recorded; Nike's slot had passed. FDA dates: 113 events of 73
+  companies; next Mineralys Dec 22; forward score 2 decisions, says nothing. Explorer Version 64.
+- Commit 44a9a37 (scan, watch, note, attention record, earn_calls).

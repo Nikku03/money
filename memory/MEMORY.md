@@ -604,8 +604,39 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-16/2026-12-17T1734Z.json`, midday Thursday)
+## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T0415Z.json`, after Thursday's close)
 
+- Thu 2026-12-17, after the close (watch 04:15Z Fri against the Dec 17 scan, which is PARTIAL: 1,579
+  stocks, about 870 had no closing price posted when it ran; `scan run --refresh --record` again before
+  13:30Z Fri adds them). The day closed S&P 500 +3.2%, Nasdaq 100 +4.4%, Dow +2.2% (pages); bank bars SPY
+  +3.3%, QQQ +4.5%, IWM +2.5%; usual stock +1.5%, 82% up, likeliest-to-jump tenth median +5.6%. After
+  hours SPY -0.4%, QQQ -0.7%; one stock outside 9-in-10: PROGRESS SOFTWARE -17.8% on a revenue warning
+  (Q4 about $288M against its $297-305M guide; ex-Domo ARR +1%; debt $1.2bn against $1.5bn of market
+  value; full results Tue Jan 19, 2027). Note has no calls. How it settled the midday themes: (1) AI
+  hardware held to the close (NVDA +11.8%, AMD +11.6%, MU +7.2%), then MICRON'S RECORD REPORT WAS SOLD:
+  revenue $63.61bn (+17.3% q/q, 4.66x a year ago), gross margin 86.7%, guide $68.0bn +/- $1.5bn (+6.9%
+  q/q, under 1% above the $67.4bn expected, reported), $36bn more buyback; MU -6.6% after hours (about
+  level with Wednesday), chips -1% to -4%. Reported reasons: capital spending of $24bn guided for the
+  first half of fiscal 2027 against $27.37bn for all of 2026; prepared remarks said to name export
+  licensing and data-centre financing as affecting its demand outlook (not read first-hand: the call
+  page was behind a bot check). My inference: position (a 25% run in December) plus a cycle worry
+  (supply follows an 87% margin); chip-machinery makers fell too. (2) Housing: builders ended 1.1 to 3.6
+  points behind the market; LENNAR -5.5% (from -2.1%) as its call said incentives (12.8% of revenue) no
+  longer bring buyers, about 70,000 deliveries planned against 77,670, dividend and buybacks under
+  review (news pages). (3) Reports: Accenture -3.1% and CarMax +13.9% as at midday; FactSet turned to
+  -2.4% with no reason found; NIKE revenue $11.0bn -11%, EPS $0.37, year kept, about -2% after hours.
+  (4) Moderna faded from +22.1% to +9.6% (interim look of about 210 patients, no formal statistics);
+  its year-long partners kept +3% to +13%, so their rise was the day's relief, not a read-through. (5)
+  Borrowed money, still relief not repair (inferred): Xerox +30.9%, Arbor +27.4%, Rackspace +20.2%,
+  Uniti +17.8%, Prospect +14.3% with nothing on file; credit funds lagged. CORRECTION: Oxford Square
+  had a dividend date on Dec 17 (5.5% of price, posted by the price service only after midday); it
+  closed -7.3% raw, -2.3% after the dividend; my midday 'no dividend, -11.3% unexplained' was half
+  wrong; without the dividend it is down about 8% in two sessions, no filing. (6) Bitcoin stocks +5% to
+  +17%; Strategy -2.6% after hours with bitcoin steady: they traded with the relief and the chips.
+  Unexplained: Ribbon +23.4% (one customer route announced), CompX -12.1%, and outside the partial
+  scan Liberty Capital -13.9%, Chaince Digital -10.0%. Open: the Bank of Japan's decision (not found by
+  04:30Z); Darden before Friday's open (card recorded); options expiry; readout 3 (Jabil, Micron)
+  21:47Z Fri; week-end scan and moonshot score Friday night. Explorer Version 64.
 - Thu 2026-12-17, midday (watch 17:34Z against the Dec 16 scan). SPY +2.8%, QQQ +3.8%, IWM +2.1%, VIX
   -12.3%; market-wide flagged, fear not; 7 outside 9-in-10 and 46 outside 2-in-3 of 2,453. The gain came
   with HIGHER yields (10-year +0.08 pt, reported 4.98%; jobless claims 181,000; import prices +0.8%;
