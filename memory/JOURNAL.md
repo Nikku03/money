@@ -875,3 +875,20 @@ calls).
   04:15Z watch read only the first 1,579. The before-open watch will read all of them.
 - Lesson kept: on a late-bar night, run the first scan anyway (it gives the note its members), poll,
   then re-run before the open; a 06:40Z check-in is about the right time.
+
+## 2026-12-18 the before-open check of Friday (fired 13:10Z)
+
+- Watch 13:31Z on the full scan (2,452): one stock outside 9-in-10 (Progress Software), seven outside
+  2-in-3; desk note `research/desk/2026-12-17/2026-12-18T1331Z.json`, five themes, three singles, four
+  unexplained, no calls. Desk score unchanged (7 judged, 5 right, Brier 0.209; says nothing under 30).
+- Read first-hand: Micron's 10-Q (capex plan; customer deposits of $26.69bn; $172bn of committed
+  purchases) and its S-3ASR; Darden's release; T1 Energy's 424B5; a First Advantage Form 144; Sharon
+  AI's 8-K. Micron case af64cb49 now 4 of 5 parts first-hand; new case 03c0df1c (T1 Energy).
+- Corrected last night's reading of Micron: the simple memory-cycle fear is answered by the take-or-pay
+  contracts and deposits; the risk I now name is the customers' funding (my inference, no source).
+- The engine's weaknesses seen again: SPY's own dividend date (third Friday of the quarter) not allowed
+  for; Oxford Square +5.8% the day after its dividend; pre-market flags on small stocks with no news;
+  the futures line (+0.7%).
+- A page again carried claims about people's private lives and a named person facing charges: nothing
+  of that is recorded. Two market pages were marked paywalled: not read.
+- Explorer Version 66 (2,452 stocks with a move; reasons for the first 1,579 only, as the build says).

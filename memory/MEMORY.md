@@ -604,8 +604,30 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T0415Z.json`, after Thursday's close)
+## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T1331Z.json`, before Friday's open)
 
+- Fri 2026-12-18, before the open (watch 13:31Z against the full Dec 17 scan, 2,452 stocks): SPY -0.6%,
+  QQQ -0.6%, IWM -0.1%, VIX +1.7%; a page had S&P futures -0.2%, Nasdaq -0.5% (SPY's own dividend date
+  is today, my inference for the gap; the service had not posted it). 1 outside 9-in-10 (PROGRESS
+  SOFTWARE -13.4%, was -17.8% after hours), 7 outside 2-in-3. No calls. Central banks: BoJ raised to
+  1.5% (7-2, expected), BoE held at 4% Thu (surprise), ECB raised to 2.75%. Themes: (1) MICRON -6.1%,
+  about 0.7% above Wednesday's close; chips -1% to -3%. Its 10-Q (filed 00:07Z, read): capex about $24bn
+  net in the first six months of fiscal 2027 and higher in H2 (case af64cb49 now 4 of 5 first-hand);
+  CUSTOMER DEPOSITS: contract liabilities $26.69bn vs $12.91bn, $13.78bn received in the quarter,
+  due back 2028-2033; remaining performance obligations $172bn at minimum prices; letters of credit
+  $6.65bn; take-or-pay with floors and ceilings. Also an S-3ASR shelf (no sale announced). My reading:
+  the risk moves from memory prices to the customers' funding. Sharon AI: up to $400M of loans to buy
+  chips (8-K). (2) Reports: DARDEN +6.4% (sales +6.0%, year's sales about $13.75bn, EPS $11.20-11.35;
+  the low end up $0.10 per a page), Bloomin' +7.4% with no news, Nike -3.2% (China -32%), Accenture
+  +2.0% on an upgrade, BlackBerry -5.0% on its guide (headline). (3) Big purchases on credit: WINNEBAGO
+  -6.0% (revenue -9.9%, industry shipments seen 7% lower in 2027); builders flat. (4) Bitcoin names -3%
+  to -8% with bitcoin -2% to -3%. (5) Borrowed money: Thursday's risers mostly hold, nothing filed;
+  Oxford Square's +5.8% reading not trusted (the size of its dividend). Singles: T1 ENERGY's -28.0% on
+  Thursday explained by its 424B5 (74.3M shares and pre-funded warrants at $1.08, each with a warrant
+  for two more; case 03c0df1c, first-hand); FIRST ADVANTAGE's -6.2%: Form 144s show a shareholder
+  group distributed shares in kind on Dec 17 (a lead; the notice read covers 0.04% of shares).
+  Unexplained: Ceva -9.0%, Farmers National -5.0%, Postal Realty -3.3%, Fidus -2.8% (no news; likely
+  few trades).
 - Thu 2026-12-17, after the close (watch 04:15Z Fri against the Dec 17 scan as first recorded: 1,579
   stocks, because about 870 had no closing price posted when it ran. The bars came at 06:26Z Fri; the
   re-run at 06:54Z ADDED 873 stocks, so the record now holds 2,452, with the first 1,579 rows unchanged.

@@ -1,0 +1,576 @@
+{
+ "asof": "2026-12-17",
+ "at": "2026-12-18T13:31:59Z",
+ "calls": [],
+ "case_sha": "74de98041da07d1a",
+ "check": "2026-12-18T1331Z",
+ "claims_noted": 14,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: DRI, BLMN (BLMN~DRI by p:BLMN~DRI)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -1.9% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.8% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -1.4% since the close (its usual day: 3.7%)"
+  },
+  "e:DRI": {
+   "text": "DRI expected: before the report: into the report it kept close to the market: +0.2 of its usual months against the market over 21 sessions (-0.7 over 5, +1.2 over 63); 5% below its 52-week high; its usual report move 4.1%, last 6.2%; at its last eight reports it rose 62% of the time, mean +0.18 of its usual move; VIX 20.4, the market -1.8% over the last month. Of the 100 most similar past setups, 57% rose on the report session (all reports 51%), mean +0.33%; their kinds: surprise up 50, surprise"
+  },
+  "f:DRI:1": {
+   "text": "DRI results report (8-K 2.02) at 2026-12-18T12:04Z: Darden Restaurants Reports Fiscal 2027 Second Quarter Results; -- Exhibit 99.1 Darden Restaurants Reports Fiscal 2027 Second Quarter Results; Declares Quarterly Dividend; and Updates Fiscal 2027 Outlook ORLANDO, Fla., December 18, 2026 /PRNewswire/ -- Darden Restaurants, Inc. (NYSE:DRI) today reported its financial results for the second quarter ended November 29, 2026. Second Quarter 2027 Financial Highlights \u2022Total sales increased 6.0% to $3.",
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm"
+  },
+  "f:PRGS:1": {
+   "text": "PRGS results report (8-K 2.02) at 2026-12-17T21:06Z: P R E S S A N N O U N C E M E N T -- Exhibit 99.1 P R E S S A N N O U N C E M E N T Progress Software Announces Preliminary Fourth Quarter and Fiscal Year 2026 Results Full Quarterly Results to be Announced January 19, 2027 BURLINGTON, Mass., December 17, 2026 \u2014 Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced preliminary, unaudited financial results for its fourth quarter and fiscal year ended November 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm"
+  },
+  "g:PRGS": {
+   "text": "PRGS promised: its new promise for the next quarter is $288.0 million, which asks for +16% over the year-ago quarter after -2% in its last quarter on file; its promise for the year is $1.03 billion. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "h:PRGS": {
+   "text": "PRGS against the market, last sessions: 12-11 +0.7%, 12-14 +0.0%, 12-15 -2.1%, 12-16 +1.0%, 12-17 +0.8%; flagged before: 12-18 04:15Z -17.8%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -0.6%, Russell 2000 (IWM) -0.1%, S&P 500 futures +0.7%, VIX +1.7% (before the open)"
+  },
+  "m:BLMN": {
+   "text": "BLMN (Bloomin' Brands, Inc.; Retail-Eating  Places) +7.4% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:DRI": {
+   "text": "DRI (DARDEN RESTAURANTS INC; Retail-Eating  Places) +6.4% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:FDUS": {
+   "text": "FDUS (name unknown; industry unknown) -2.8% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:PRGS": {
+   "text": "PRGS (PROGRESS SOFTWARE CORP /MA; Services-Prepackaged Software) -13.4% since the close (before the open), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "n:PRGS": {
+   "text": "PRGS accounts: market value $1.5 bn; cash and equivalents $113.7 m (2026-08-31; investments not counted); long-term debt $1.2 bn (2026-08-31); revenue $999.9 m over the four quarters to 2026-08-31; net income $92.4 m over the four quarters to 2026-08-31"
+  },
+  "p:BLMN~DRI": {
+   "text": "BLMN and DRI: market-adjusted daily returns correlated 0.59 over the last 250 sessions; DRI +6.4% since the close"
+  },
+  "p:DRI~TXRH": {
+   "text": "DRI and TXRH: market-adjusted daily returns correlated 0.62 over the last 250 sessions; TXRH -0.0% since the close"
+  },
+  "p:PRGS~ADBE": {
+   "text": "PRGS and ADBE: market-adjusted daily returns correlated 0.54 over the last 250 sessions; ADBE -0.2% since the close"
+  },
+  "p:PRGS~CRM": {
+   "text": "PRGS and CRM: market-adjusted daily returns correlated 0.55 over the last 250 sessions; CRM -0.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-17T22:49Z www.tikr.com: Progress Software Sinks 17% on Revenue Warning as CEO Cites \u201cIncreased Scrutiny of Spending\u201d -- Key TakeawaysProgress Software shares fell 17% after it warned fourth-quarter revenue would come in near $288 million, below its guidance. Earnings and cash flow still beat, but the business outside Domo barely grew, which looks more like a demand problem than a timing one.",
+   "url": "https://www.tikr.com/blog/progress-software-sinks-17-on-revenue-warning-as-ceo-cites-increased-scrutiny-of-spending?ref=yahoofinance&tlnk=yf-261217-phqmcjx7&.tsrc=rss"
+  },
+  "s10": {
+   "text": "2026-12-18T09:15Z finance.yahoo.com: Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings -- Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-18T12:48Z finance.yahoo.com: Darden stock climbs as annual sales outlook tops estimates -- Investing.com -- Darden Restaurants shares rose more than 2% in premarket trading Friday after the Olive Garden owner forecast fiscal 2027 sales of about $13.75 billion, topping analysts\u2019 $13.7 billion estimate.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-stock-climbs-annual-sales-124830124.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-18T12:05Z finance.yahoo.com: Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership -- SAN FRANCISCO & ORLANDO, Fla., December 18, 2026--Uber Technologies, Inc. (NYSE: UBER) and Darden Restaurants, Inc. (NYSE: DRI) today announced an exclusive, long-term, multi-dimensional partnership in the United States that gives guests more ways to easily enjoy Darden brands \u2014 whether riding to a Darden restaurant or ordering delivery. Pairing Darden\u2019s portfolio of restaurant b",
+   "url": "https://finance.yahoo.com/media-advertising/articles/uber-darden-restaurants-announce-exclusive-120500617.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-18T12:56Z investorshub.advfn.com: Darden Restaurants Shares Rise More Than 2% as FY2027 Sales Forecast Exceeds Wall Street Estimates -- Darden Restaurants (NYSE:DRI) shares advanced more than 2% in pre-market trading on Friday after the owner of Olive Garden issued a fiscal 2027 sales forecast of approximately $13. 75 billion, exceeding the analyst consensus estimate of $13.",
+   "url": "https://investorshub.advfn.com/market-news/article/42173/darden-restaurants-shares-rise-more-than-2-as-fy2027-sales-forecast-exceeds-wall-street-estimates?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-18T12:18Z finance.yahoo.com: Micron, Nike, Sandisk and More Stocks That Explain Today\u2019s Markets -- Tech sent stocks lower after stunning two-day rally.",
+   "url": "https://finance.yahoo.com/m/b91280d7-f1ee-3c88-b0d9-853263d2e8c9/micron%2C-nike%2C-sandisk-and.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-18T0415Z), theme \"AI hardware: Thursday's gain held to the close, then Micron's record report was sold after hours and took the chip stocks down 1% to 4%\": How the day settled the midday test (t1). Confirmed: the gain held and grew to the close. By the bank's closing bars Nvidia +11.8%, AMD +11.6%, Intel +9.2%, Broadcom +7.9%, Micron +7.2%, TTM +12.0%, Monolithic Power +11.4%, Seagate +11.1%, Coherent +11.0%, Marvell +11.0%, Super Micro +10.4%, Western Digital +9.3%, Aehr "
+  },
+  "t2": {
+   "text": "the last note (2026-12-18T0415Z), theme 'Housing: the builders ended 1 to 4 points behind the market and Lennar fell back to -5.5% as its call said price cuts no longer bring buyers': How the day settled the midday test (t2): the builders closed behind the market (the S&P 500 fund +3.3%), Lennar and four others by the 2 points I set: D.R. Horton -0.3%, Green Brick +0.1%, Pulte +0.4% and KB Home +1.3% were 2.0 to 3.6 points behind; Toll +1.6%, Meritage +1.6%, M/I +1.8%, NVR +1.9% and Builders Fir"
+  },
+  "t3": {
+   "text": "the last note (2026-12-18T0415Z), theme \"Reports: Accenture and CarMax closed as they stood at midday, FactSet turned to a loss with no reason found, Nike's revenue fell 11% and the stock slipped about 2% after hours\": How the day settled the midday test (t3): both confirms happened. Accenture closed -3.1%, below Wednesday's close, on the next-quarter range I had not weighed in the morning (t3). CarMax closed +13.9%. The other car dealers still did not follow: Lithia +3.0%, Group 1 +2.4%, AutoNa"
+  },
+  "t5": {
+   "text": "the last note (2026-12-18T0415Z), theme 'Borrowed money: the most indebted, most fallen stocks ended +14% to +31% with still nothing on file, the credit funds lagged, and I correct my midday line on Oxford Square': How the day settled the midday test (t5): too early; the test is whether the gains last. What the close shows (the bank's bars, or the price service for stocks outside tonight's scan): Xerox +30.9% (+13.5% at midday), Arbor Realty +27.4% (+37.1% at midday), Rackspace +20.2%, Uniti +17"
+  },
+  "t6": {
+   "text": "the last note (2026-12-18T0415Z), theme 'Bitcoin-linked stocks closed +5% to +17%, more than bitcoin implies; after hours Strategy fell with the chip stocks while bitcoin was steady': How the day settled the midday test (t6): not settled; bitcoin did not fall. Closes (the price service; only Strategy and SharpLink are in tonight's scan): BitMine +17.4%, Twenty One +16.7%, Galaxy +16.2%, CleanSpark +13.8%, Robinhood +12.1%, SharpLink +11.8%, Circle +10.2%, Strategy +9.6%, MARA +8.0%, Coinbase +7."
+  },
+  "x:DRI": {
+   "text": "DRI: the market carried -0.2% (beta 0.32); its industry (Retail-Eating  Places, 22 stocks) moved +0.0%; left over after the market and its drivers +6.6%"
+  },
+  "x:PRGS": {
+   "text": "PRGS: the market carried -0.2% (beta 0.34); its industry (Services-Prepackaged Software, 104 stocks) moved -0.0%; left over after the market and its drivers -13.2%"
+  }
+ },
+ "note": {
+  "backdrop": "Before Friday's open (read at 13:31Z). A quiet morning by the scan's measure: of 2,452 stocks one is outside its 9-in-10 range and seven outside their 2-in-3 range, and no market-wide move is flagged (k). The funds read S&P 500 -0.6%, Nasdaq 100 -0.6%, Russell 2000 -0.1%, with the VIX +1.7% (k). I take the S&P 500 fund's figure as overstated: a news page gives S&P 500 futures -0.2% and Nasdaq 100 futures -0.5% at 11:28 GMT, with Dow futures unchanged (under read), and my inference for the gap is that the fund's quarterly dividend comes off today, the third Friday of the quarter's last month, which the price service has not posted yet (it posted Oxford Square's a day late; t5). The watch's own futures line (+0.7%) is the known older-bar line and I do not use it. The drivers' lines: oil -1.4%, gold -1.8%, bitcoin -1.9%, the dollar +0.1%, the 10-year yield unchanged (d:oil, d:gold, d:bitcoin, d:dollar, d:10-year yield); a page header had bitcoin about 3% lower on the day and below $45,000. What drives the morning, as sources report it: Micron's record report keeps being sold and takes the chip stocks down 1% to 3% after their two-day rise (under read; theme 1). The central banks are the second thing, and they changed nothing in prices that I can see: the Bank of Japan raised its rate by a quarter point to 1.5% in a 7-2 vote, as every forecaster expected; on Thursday the Bank of England surprised by holding at 4% and the European Central Bank raised to 2.75% as expected; the Federal Reserve raised last week (all under read). The 10-year yield has not moved since the close. Still to come today: the final December reading of consumer sentiment, Carnival's report (nothing on file from it at 13:33Z), the options expiry, and the index changes that take effect after the close, so today's closing prices will carry trading that has nothing to do with news.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "d:10-year yield",
+   "s9",
+   "s10",
+   "t5",
+   "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html",
+   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+   "https://finance.yahoo.com/economy/policy/articles/investors-react-bojs-decision-raise-031000888.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-18T1331Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-18T00:07:00Z",
+    "quote": "to be approximately $24 billion in the first six months of 2027 and higher in the second half of 2027",
+    "says": "Micron's quarterly report (10-Q) for the quarter to December 3, filed after its results: it estimates capital spending, net of government incentives, at about $24 billion in the first six months of fiscal 2027 and higher in the second half; contract liabilities, mostly customers' deposits under its multi-year take-or-pay agreements, were $26.69 billion against $12.91 billion three months earlier, with $13.78 billion of deposits received in the quarter and nearly all due back between 2028 and 2033; remaining performance obligations of $172 billion at minimum prices, about a quarter within twelve months; letters of credit of $6.65 billion; most agreements have price floors and ceilings, and it expects margins at the floors above its best quarter of any past cycle.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T00:20:00Z",
+    "quote": "We may offer and sell the securities identified above from time to time in one or more offerings",
+    "says": "Micron filed an automatic shelf registration: a general permission to sell common stock, debt, warrants and other securities later, in amounts a future supplement would give. No sale is announced in it.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:47:58Z",
+    "quote": "We are sold out of HBM for calendar 2027, with pricing and volumes finalized",
+    "says": "A news page quoting Micron's call of December 17: market prices have risen above the ceilings in its customer agreements; its high-bandwidth memory is sold out for calendar 2027 with prices and volumes fixed; 80% of fiscal 2027 volume and about half of fiscal 2028 volume is committed; the agreements cover a share of revenue in the high 30s of percent through 2030; revenue from China has fallen to single digits of percent; and a prepared remark that 'despite certain factors impacting our demand outlook, industry fundamentals remain strong'. The page puts the stock at about 12 times trailing and 5 times forward earnings and reads the fall mostly as profit-taking.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/18/micron-says-memory-prices-have-blown-past-the-ceilings-in-its-contracts/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:55:23Z",
+    "quote": "declined more than 5% ahead of the market opening",
+    "says": "A news page before the open: Micron, SanDisk and SK hynix's US shares down more than 5%; Intel, Marvell and AMD down 2% to 3%, as were CoreWeave, Nebius and IREN. Micron's guide of about $68 billion compares with analysts' $67.64 billion, short of some higher hopes; the stock had gained about 20% in the week and about 200% this year.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:32:04Z",
+    "quote": "the Nasdaq 100 futures contract had shed 128 points, or 0.5%, while S&P 500 futures fell by 15 points, or 0.2%",
+    "says": "A news page before the open: by 11:28 GMT Nasdaq 100 futures were down 0.5%, S&P 500 futures 0.2% and Dow futures about unchanged. Micron down more than 5% though off its lows; AMD, Broadcom and Intel lower; Nvidia down more than 1% as investors weighed the Commerce Secretary's Senate testimony that it could face steep fines if it had not vetted its customers; Nike lower on a fresh fall in sales; Progress Software lower on fourth-quarter revenue of $288 million; Coinbase and Strategy lower as bitcoin fell; Accenture higher after an analyst raised its rating.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T09:15:24Z",
+    "quote": "Surprised investors by holding rates steady at 4% on Thursday",
+    "says": "A news site's live page for Friday: futures mixed after Thursday's rally, with Micron's report given as the reason to sell technology shares; the 10-year yield at 4.97%; the week's central bank decisions (the Bank of England held at 4% on Thursday, a surprise; the European Central Bank raised by a quarter point to 2.75%, as expected; Mexico held; the Bank of Japan raised to 1.5%); a Federal Reserve bank president said demand from building AI data centres is adding to inflation; the chip index rose 6% on Wednesday and nearly 9% on Thursday; due today are the final December consumer sentiment reading and reports from Carnival, Darden and Winnebago. On Nike it gives revenue -11%, Sportswear -16%, Jordan -13%, Converse -27% and China -29%.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T03:54:25Z",
+    "quote": "the central bank raised its policy rate by 25 basis points to 1.5% in a 7-2 vote",
+    "says": "A wire report: the Bank of Japan raised its policy rate by a quarter point to 1.5%, a 31-year high, in a 7-2 vote, a move it calls widely expected; strategists quoted expect one or two more rises in 2027.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/investors-react-bojs-decision-raise-031000888.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T18:19:18Z",
+    "quote": "closed the hearing by saying that he wants to hear testimony from both Bessent and Greer",
+    "says": "A news page on Thursday's Senate Banking Committee hearing on export controls: the Commerce Secretary said repeatedly that the Treasury Secretary's trade team, not his department, decided which Chinese-linked firms went on the entity list; senators of both parties were sceptical; the committee's chair wants testimony from the Treasury Secretary and the trade representative, and the inquiry will continue next year. Nothing in it reports an export licence being issued.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/lutnick-points-finger-at-bessent-more-than-a-dozen-times-over-export-control-policy-181918537.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:00:00Z",
+    "quote": "Diluted net earnings per share from continuing operations of $11.20 to $11.35",
+    "says": "Darden's results release on its 8-K: second-quarter sales +6.0% to $3.29 billion; same-restaurant sales +3.0% on its fiscal calendar and +3.6% on a comparable calendar (Olive Garden +3.7% and +5.2%, LongHorn +1.9% and +3.0%, fine dining +2.2% and -0.6%); earnings per share $2.21, +6.3%; $168.3 million of buybacks; for the year, sales of about $13.75 billion, same-restaurant sales growth of about 3.5%, inflation of 3.0% to 3.5% and earnings per share of $11.20 to $11.35.",
+    "ticker": "DRI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-18T12:48:30Z",
+    "quote": "topping analysts' $13.7 billion estimate",
+    "says": "A news page: Darden rose more than 2% before the open; its sales outlook of about $13.75 billion topped analysts' $13.7 billion; earnings per share of $2.21 were $0.05 under the $2.26 expected while revenue beat $3.27 billion; the year's earnings range brackets the $11.28 expected.",
+    "ticker": "DRI",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/darden-stock-climbs-annual-sales-124830124.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:56:00Z",
+    "quote": "Darden reaffirmed its outlook for fiscal 2027, forecasting earnings per share of between $11.10 and $11.35",
+    "says": "A news page on Darden's morning; an earlier article shown on the same page says that in September Darden reaffirmed a fiscal 2027 earnings range of $11.10 to $11.35, which would make today's $11.20 to $11.35 a rise of $0.10 at the low end (not checked against the September release).",
+    "ticker": "DRI",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/42173/darden-restaurants-shares-rise-more-than-2-as-fy2027-sales-forecast-exceeds-wall-street-estimates"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T11:09:13Z",
+    "quote": "decreased 32% on a constant-currency basis",
+    "says": "A news page: Nike down 2.7% before the open; revenue of $11.02 billion was about $100 million under expectations and earnings per share of $0.37 a cent under; Greater China, about 9% of sales, fell 32% in constant currency, its tenth straight quarterly decline; dividends of $617 million in the quarter exceeded net income; a rating agency recently cut its debt rating; the year's guidance was kept and management does not expect revenue to grow again until fiscal 2029.",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/42158/nike-shares-fall-2-7-as-second-quarter-revenue-and-earnings-miss-wall-street-estimates"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T12:00:00Z",
+    "quote": "Net revenues of $633.1 million compared to $702.7 million in the first quarter of Fiscal 2026",
+    "says": "Winnebago's results release as carried by a news site: first-quarter revenue of $633.1 million against $702.7 million, -9.9%, on weaker retail demand for recreational vehicles and cautious dealers; towable revenue -26.3%; a net loss of $6.2 million; cash used in operations of $60.7 million; it expects North American shipments of 255,000 to 285,000 units in 2027 against 285,000 to 295,000 in 2026 and updated its year's guidance to revenue of $2.55 to $2.70 billion and adjusted earnings per share of $1.40 to $2.00.",
+    "ticker": "WGO",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/winnebago-industries-reports-first-quarter-120000327.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:32:00Z",
+    "quote": "The combined public offering price for each Share and accompanying Common Warrant to purchase two Warrant Shares is $1.08",
+    "says": "T1 Energy's prospectus supplement (424B5): it is selling 52,568,538 shares and pre-funded warrants for up to 21,737,037 more at $1.08 each, the closing price of December 16, and every share or pre-funded warrant comes with a seven-year warrant to buy two more shares at $1.08, 148,611,150 in all.",
+    "ticker": "TE",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/ea0315572-03.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T23:55:00Z",
+    "quote": "Acquired in a series of pro rata in-kind distributions from affiliates of Silver Lake Group",
+    "says": "A notice of proposed sale (Form 144) for First Advantage shares, filed for a fund of an investment group that acquired its shares in a 2020 merger: 73,800 shares, worth about $1.57 million, of 171,970,264 outstanding, which the fund received on December 17 in a series of pro rata distributions in kind from the group's affiliates. A second notice was filed three minutes later (not read).",
+    "ticker": "FA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1210677/000119312526501676/xsl144X01/primary_doc.xml"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:00:00Z",
+    "quote": "providing for senior secured amortizing term loan facilities in an aggregate amount of up to US$400,000,000",
+    "says": "Sharon AI's 8-K: on December 17 a subsidiary agreed senior secured amortizing term loans of up to $400 million ($150 million and $250 million) with funds of an infrastructure investor, guaranteed by the company, to finance graphics chips and related spending. I read the opening only.",
+    "ticker": "SHAZ",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/form8-k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T05:04:43Z",
+    "quote": "agreed to pay a total penalty and forfeiture of $964m",
+    "says": "A trade page: Block agreed a three-year deferred prosecution agreement with the Justice Department over compliance failures at its payments app between 2019 and 2023, paying $964 million in all (a $200 million fine and $764 million of forfeiture, with $200 million paid in 2025 credited).",
+    "ticker": "XYZ",
+    "tier": "reported",
+    "url": "https://www.electronicpaymentsinternational.com/news/block-agrees-to-964m-penalty-over-cash-app-compliance-failures/"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "My inference is as last night: a 4% shortfall costs 13% to 18% because the business without its September purchase grows about 1% a year and carries $1.2 billion of debt against a market value of $1.5 billion (n:PRGS), so its worth is very sensitive to whether that revenue is steady. That the fall is a quarter smaller this morning than last night says some buyers see the shortfall as timing; the full results on January 19 will show whether the slipped deals closed. The promises line again reads the $288 million as a new promise (g:PRGS); it is the quarter just ended.",
+    "cause": "Progress Software is -13.4% before the open, the one stock outside its 9-in-10 range (m:PRGS), against -17.8% after hours (h:PRGS). Nothing new is on file: the cause is still Thursday evening's preliminary result (f:PRGS:1): fourth-quarter revenue of about $288 million against its own guide of $297 to $305 million, which it put down to deals that slipped, a lower rate of closing them in the quarter and currency. A news page lists it among the morning's fallers for the same reason (under read). The market carried -0.2% of it and its industry nothing (x:PRGS); the software stocks it moves with are flat (p:PRGS~CRM, p:PRGS~ADBE).",
+    "evidence": [
+     "m:PRGS",
+     "x:PRGS",
+     "h:PRGS",
+     "f:PRGS:1",
+     "n:PRGS",
+     "s1",
+     "g:PRGS",
+     "p:PRGS~CRM",
+     "p:PRGS~ADBE",
+     "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html"
+    ],
+    "kind": "verified",
+    "t": "PRGS"
+   },
+   {
+    "beneath": "My inference on the size of the fall: the sale was priced at Wednesday's close, so the fall came after the terms were known to buyers. What it prices is the warrants: for every share sold, two more can be bought at the same price for seven years, so three shares may come for each one paid for now. The scan gave it a 26.6% chance of a 20% day at Thursday's close, the third highest of 2,452; a chance of a large move, not a direction.",
+    "cause": "T1 Energy fell 28.0% on Thursday with nothing on file when I wrote last night. Its prospectus supplement, filed at 12:32Z today, gives the cause (under read): it is selling 52.6 million shares and pre-funded warrants for 21.7 million more at $1.08, Wednesday's closing price, about $80 million before costs (my arithmetic), and each comes with a seven-year warrant to buy two more shares at $1.08, 148.6 million in all. It reads +1.5% before the open (the watch's reading).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/ea0315572-03.htm"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "My inference: the filing shows that a long-standing shareholder group handed shares out to its own funds and investors on Thursday, and investors who receive shares this way often sell them, which would press on the price that day. The notice I read is small (0.04% of the shares, my arithmetic); the size of the whole distribution is not in it, so I cannot say the selling was large enough to explain 6%. A lead with one verified piece, not a cause established.",
+    "cause": "First Advantage fell 6.2% on Thursday with no filing and no headline (last night's open list). Two notices of proposed sale were filed at 23:55Z and 23:58Z. The one I read (under read) is for a fund of an investment group that has held the shares since a merger in 2020; the fund received its shares on December 17 in a series of pro rata distributions in kind from the group's affiliates, and the notice gives December 17 as the date of sale; it covers 73,800 shares of about 172 million outstanding. The stock reads +0.5% before the open.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1210677/000119312526501676/xsl144X01/primary_doc.xml"
+    ],
+    "kind": "inferred",
+    "t": "FA"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference, and it corrects part of what I wrote last night. I gave the fear as the ordinary memory cycle: a margin of 87% invites supply, and prices then fall. The quarterly report is the company's answer to that, and it is a real one: the customers have committed for years, at floors the company says would still beat any past peak, and have put down most of $26.7 billion to hold their place. So a fall in memory prices would reach Micron later and smaller than in past cycles. But the same pages move the risk rather than remove it. The deposits that came in during the quarter ($13.8 billion) were about the size of the quarter's spending on plant ($13.2 billion before incentives): the customers are paying for the factories. Those customers are the builders of AI data centres, whose own money is the question of the past two weeks (the press-only $17 billion chip financing, Oracle's refunds, and this morning one more small firm borrowing against its chips). A take-or-pay contract is only as good as the buyer's ability to pay, which is why the report also lists $6.65 billion of letters of credit. So what the market may be pricing, at about five times next year's earnings as a page puts it, is not that Micron's quarter was weak but that its results now depend on its customers' funding, and the remark about demand named financing. That is a reading, not a fact: no source says it.",
+    "cause": "What changed since last night's note (t1): the selling of Micron did not deepen and did not reverse. The watch reads Micron -6.1% and SanDisk -6.1%; Dell -3.7%, Intel -3.1%, Super Micro -2.5%, Lam -2.4%, Marvell -2.3%, Teradyne -2.0%, Applied Materials -1.9%, KLA -1.6%, AMD -1.5%, Broadcom -1.4%, Nvidia -1.3%; Apple +0.3%, Microsoft +0.5%, Amazon +0.1% (the watch's readings before the open). News pages say the same and give the reason as a guide that topped the analysts' $67.64 billion by little after a rise of about 20% in the week and 200% in the year (under read). In proportion: Micron rose 7.2% on Thursday and is 6.1% lower now, which leaves it about 0.7% above Wednesday's close (1.072 x 0.939, my arithmetic), so about nine tenths of Thursday's gain is gone; Nvidia (+11.8%, then -1.3%) and AMD (+11.6%, then -1.5%) have given back about an eighth and a seventh. The group still holds most of the two-day rise. What is new on file is Micron's quarterly report, which I read (under read; the Micron case now has four of five parts first-hand). It confirms the spending plan the press reported: about $24 billion, net, in the first six months of fiscal 2027 and more in the second half; with $11.73 billion spent in the first quarter that implies about $12.3 billion this quarter (my arithmetic). And it shows something the release did not: customers' deposits. Contract liabilities rose from $12.91 billion to $26.69 billion in three months; $13.78 billion of deposits came in during the quarter under multi-year take-or-pay agreements with price floors and ceilings; nearly all of it is due back between 2028 and 2033 if the customers buy what they committed to; the committed purchases stand at $172 billion at minimum prices; and Micron says its margins even at the floor prices would be above the best quarter of any past cycle. A news page quotes the call: its AI memory is sold out for 2027, four fifths of this year's volume is committed, market prices are above the contracts' ceilings, and the prepared remark about 'certain factors impacting our demand outlook' (under read; I still have not read the remarks first-hand). Micron also filed a shelf registration, a general permission to sell securities later; no sale is announced (under read). Two smaller pieces: Sharon AI, one of the scan's likeliest 20% days, filed that it agreed up to $400 million of loans to buy graphics chips, the chips' buyer borrowing against them (under read; -3.1% before the open); and Thursday's Senate hearing, as a page reports it, was officials disputing who decides export controls, with more testimony wanted and no licence reported (under read).",
+    "evidence": [
+     "t1",
+     "k",
+     "s9",
+     "s10",
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+     "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm",
+     "https://247wallst.com/investing/2026/12/18/micron-says-memory-prices-have-blown-past-the-ceilings-in-its-contracts/",
+     "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat",
+     "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html",
+     "https://finance.yahoo.com/markets/article/lutnick-points-finger-at-bessent-more-than-a-dozen-times-over-export-control-policy-181918537.html",
+     "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/form8-k.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "Micron reaches the memory and storage makers directly (SanDisk fell as much as it did; Western Digital and Seagate about 2%), the chip-machinery makers through its spending, and the rest of the chip group as the first test of whether good results still lift these stocks after a two-day rise of about 15% in the chip index (6% and nearly 9%, as a page gives it). The large platform companies, which buy the memory, are flat to slightly up.",
+    "members": [
+     "MU",
+     "SNDK",
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "INTC",
+     "WDC",
+     "STX",
+     "SMCI",
+     "TER",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "MRVL",
+     "COHR",
+     "TTMI",
+     "AEHR",
+     "DELL",
+     "CRWV",
+     "IREN",
+     "CRDO",
+     "ALAB",
+     "FN",
+     "JBL",
+     "ORCL",
+     "AAPL",
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "SHAZ"
+    ],
+    "name": "AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+      ],
+      "t": "LRCX",
+      "why": "Micron's plan of more than $24 billion in each half of the year is orders for the makers of chip machinery, yet they are 2% lower with it: untested, and so far the price disagrees with the read-through."
+     },
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057289/form8-k.htm",
+       "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+      ],
+      "t": "CRWV",
+      "why": "If the worry is the AI builders' funding, the companies that rent out chips bought with debt are where it would show first: untested."
+     }
+    ],
+    "watch": "Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close, which is 0.7% away, and the chip stocks give back more than half of the two-day gain within a few sessions; another seller names its customers' financing as a limit. Kill: Micron ends above Wednesday's close and the group holds most of its gain; an export licence is actually issued; a party confirms the $17 billion financing. Today's close carries the options expiry and the index changes, so I will read Monday's close as well before calling either. Jabil and Micron are judged in the against-analyst readout tonight."
+   },
+   {
+    "beneath": "My inference on what Darden adds: with the Federal Reserve raising rates and housing and recreational vehicles weakening (theme 3), a mid-priced restaurant chain growing 3% to 5% at restaurants open a year, while its fine dining shrinks, says households are still spending on small outings and trading down at the top. That is one company's quarter, not a reading of the consumer; the sentiment figure due today is the broader one. What I cannot say from the filing is why most of the stock's rise came after 12:48Z, when the release had been out for 48 minutes.",
+    "cause": "Darden reported at 12:00Z (f:DRI:1, read in full under read): sales +6.0% to $3.29 billion; sales at restaurants open a year +3.0%, or +3.6% on matching weeks, led by Olive Garden (+5.2% on matching weeks) while fine dining fell 0.6% on that basis; earnings per share of $2.21, +6.3%. For the year it now expects sales of about $13.75 billion and earnings of $11.20 to $11.35 a share. News pages say the quarter's earnings were $0.05 under expectations and its revenue a little over, and that the year's sales outlook tops the $13.7 billion expected; an earlier article puts the September earnings range at $11.10 to $11.35, so the low end rose by $0.10 (under read; I have not checked the September release). The stock is +6.4% before the open (m:DRI), 1.5 times its usual report move of 4.1% (e:DRI); a page had it up a little over 2% at 12:48Z, so most of the rise came after that, before or as its call began at 13:30Z; I have not read the call. It also announced that Uber's delivery marketplace becomes the only outside one for its brands, starting with Olive Garden in early 2027 (s4, as the attention pass read it). Bloomin' Brands is +7.4% with no filing and no story (m:BLMN); the two moved together over the year (p:BLMN~DRI), but the other restaurant stocks that move with Darden are flat (c1), so I do not read Bloomin's move as the industry following Darden; it may rest on few trades. Nike is -3.2% (the watch's reading), a little more than after hours (-1.9%): pages add that Greater China fell 32% in constant currency, that the quarter's dividends were larger than its profit and that management does not expect growth before fiscal 2029 (under read). It is still less than half its usual report move of 7.8% (t3). Accenture is +2.0% after an analyst raised its rating (opinion, under read), which recovers about two thirds of Thursday's -3.1% and leaves it about 1% below Wednesday's close (0.969 x 1.020, my arithmetic). BlackBerry is -5.0%; a headline says its next-quarter revenue guide missed expectations though the quarter beat (not read). Carnival reports this morning and had filed nothing by 13:33Z.",
+    "evidence": [
+     "m:DRI",
+     "x:DRI",
+     "f:DRI:1",
+     "e:DRI",
+     "s3",
+     "s4",
+     "s8",
+     "c1",
+     "m:BLMN",
+     "p:BLMN~DRI",
+     "t3",
+     "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/darden-stock-climbs-annual-sales-124830124.html",
+     "https://investorshub.advfn.com/market-news/article/42173/darden-restaurants-shares-rise-more-than-2-as-fy2027-sales-forecast-exceeds-wall-street-estimates",
+     "https://investorshub.advfn.com/market-news/article/42158/nike-shares-fall-2-7-as-second-quarter-revenue-and-earnings-miss-wall-street-estimates",
+     "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    ],
+    "kind": "verified",
+    "mechanism": "Each of these is its own report read against what was expected. Darden beat on sales and nudged its year up; Nike met a low bar and pushed recovery out; BlackBerry beat and guided below. The pattern of the week holds: the outlook decides the session, not the quarter (t3).",
+    "members": [
+     "DRI",
+     "BLMN",
+     "NKE",
+     "ACN",
+     "BB",
+     "CCL"
+    ],
+    "name": "Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook",
+    "read_through": [
+     {
+      "evidence": [
+       "c1",
+       "p:DRI~TXRH"
+      ],
+      "t": "TXRH",
+      "why": "If Darden's quarter says mid-priced dining is holding, the chains that move with it would share it; before the open they are flat, so the price does not show it: untested."
+     }
+    ],
+    "watch": "Confirm (the outlook decides): Darden holds most of its rise through the session and Carnival's session follows its outlook rather than its quarter. Kill: Darden gives the rise back once the call is read, which would say the pre-market figure was thin. For Nike: whether the session stays under half its usual report move. For Accenture: whether it ends above or below Wednesday's close."
+   },
+   {
+    "beneath": "My inference: this is the same root as Lennar's call (t2), seen in a second industry. Lennar said discounts had stopped bringing buyers at mortgage rates above 7%; Winnebago says dealers will not stock up and expects the industry to ship fewer units next year. Both are large purchases that depend on borrowing, in a month when the central bank raised rates again. Set beside Darden's quarter (theme 2) the split is by the size of the purchase, not by the buyer: small spending holds, financed spending falls. Two companies do not make it a rule.",
+    "cause": "What changed since last night's note (t2): nothing among the builders, which read between -0.0% and +0.4% before the open (the watch's readings; Lennar +0.1%), with the 10-year yield unchanged (d:10-year yield). The new piece is Winnebago's report at 12:00Z (its release as a news site carries it, under read; its 8-K is on file): revenue of $633.1 million against $702.7 million, -9.9%; revenue from towable vehicles -26.3%; a net loss of $6.2 million; $60.7 million of cash used in operations; and an industry forecast of 255,000 to 285,000 vehicles shipped in North America in 2027 against 285,000 to 295,000 in 2026, which at the midpoints is 7% fewer (270,000 against 290,000, my arithmetic). Its chief executive speaks of softer retail demand and dealers ordering cautiously. The stock is -6.0% before the open (the watch's reading); Thor, the larger maker, is -0.5%.",
+    "evidence": [
+     "t2",
+     "d:10-year yield",
+     "s10",
+     "https://finance.yahoo.com/markets/stocks/articles/winnebago-industries-reports-first-quarter-120000327.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A recreational vehicle, like a house, is bought on a loan. Dealers finance their stock too, so when rates are high they order less than they sell, which is what 'cautious ordering' means for the maker.",
+    "members": [
+     "WGO",
+     "THO",
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "KBH",
+     "MTH",
+     "NVR"
+    ],
+    "name": "Big purchases on credit: Winnebago -6.0% on a 9.9% fall in revenue and a forecast of fewer vehicles shipped in 2027; the home builders are flat before the open",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/stocks/articles/winnebago-industries-reports-first-quarter-120000327.html"
+      ],
+      "t": "THO",
+      "why": "Winnebago's forecast is for the whole industry's shipments, so it applies to the larger maker as much; before the open it has barely moved: untested."
+     }
+    ],
+    "watch": "Confirm: Thor and the boat and vehicle dealers follow Winnebago lower in the session; the next builder to report cuts its delivery plan; Lennar changes its dividend. Kill: Winnebago recovers during the session and the builders outpace the market with yields unchanged."
+   },
+   {
+    "beneath": "My inference: the test I set last night (do they follow the chip stocks more than bitcoin?) cannot be read this morning, because both fell. What the sizes say is only that they fell more than either the coin or the chips, as stocks with borrowed money do on a day when risk is being cut. On Thursday they rose 5% to 17% while bitcoin did little; today they give back between a fifth and three fifths of that on a 2% to 3% fall in the coin. They behave as the most leveraged end of the same trade.",
+    "cause": "What changed since last night's note (t6): bitcoin fell. The watch reads it -1.9% since the stock market's close (d:bitcoin); a page header had it about 3% lower on the day and under $45,000 (under read). The stocks tied to it read Strive -7.7%, Strategy -6.0%, BitMine -5.3%, Circle -5.3%, MARA -4.2%, Coinbase -4.1%, SharpLink -3.8%, Robinhood -3.6%, Galaxy -3.1%, CleanSpark -3.0%, Riot -1.9% (the watch's readings before the open). A news page names Coinbase and Strategy among the morning's fallers and gives bitcoin as the reason (under read).",
+    "evidence": [
+     "t6",
+     "d:bitcoin",
+     "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "These companies hold bitcoin, lend against it or earn fees from trading it, several with borrowed money, so their shares move by a multiple of the coin: this morning between one and four times the watch's reading of it.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "HOOD",
+     "MARA",
+     "RIOT",
+     "CLSK",
+     "GLXY",
+     "SBET",
+     "BMNR",
+     "CRCL",
+     "ASST"
+    ],
+    "name": "Bitcoin-linked stocks are 3% to 8% lower before the open with bitcoin about 2% to 3% lower, a larger fall than the chip stocks'",
+    "watch": "Confirm: on a day when bitcoin and the chip stocks part ways, these follow the chip stocks. Kill: they follow bitcoin. Neither can be read from a morning when both fall."
+   },
+   {
+    "beneath": "My inference is unchanged: relief, not repair. Nothing was refinanced, sold or announced. The one fall of Thursday that I can now explain from a filing was not about debt at all: T1 Energy's (see singles).",
+    "cause": "What changed since last night's note (t5): little. Xerox is -3.9% after Thursday's +30.9%, Cogent -2.4% after +11.9%, Icahn Enterprises -1.9%, Rackspace -1.6% after +20.2%, Prospect -1.2%, Uniti -0.5%, Arbor +1.2% after +27.4% (the watch's readings before the open). None of them has filed anything since Thursday's close (EDGAR, checked at 13:33Z). The credit funds are flat (Ares Capital +0.1%, Blue Owl Capital +0.2%, FS KKR +0.1%) and the managers a little higher (Apollo +1.5%). Fidus, a small credit fund, reads -2.8% with no filing and no story while the funds it moves with are flat (m:FDUS); I list it as unexplained. Oxford Square reads +5.8%. That is almost exactly the dividend that came off on Thursday (5.5%, t5), and I take it as the same weakness in how the reading treats a dividend date, or a few trades, and not as news: there is no filing and no story.",
+    "evidence": [
+     "t5",
+     "m:FDUS",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "These rose most on Thursday because they had fallen most; the question I set was whether the rise lasts without any change in what they owe. One quiet pre-market does not answer it.",
+    "members": [
+     "XRX",
+     "ABR",
+     "RXT",
+     "UNIT",
+     "PSEC",
+     "OXSQ",
+     "CCOI",
+     "IEP",
+     "ARCC",
+     "OBDC",
+     "FSK",
+     "APO",
+     "KKR",
+     "BX"
+    ],
+    "name": "Borrowed money: Thursday's largest risers mostly hold before the open, still with nothing on file, and Oxford Square's +5.8% reading is not to be trusted",
+    "watch": "Confirm (relief, not repair): most of Thursday's gain in Xerox, Arbor, Rackspace and Uniti is gone within days while the credit funds keep lagging. Kill: one of them files or announces something that explains its move; the credit funds catch up with the market. For Oxford Square: read its close, not its pre-market, and a filing or a net asset value."
+   }
+  ],
+  "threads": [
+   "Today, Friday December 18: the final December consumer sentiment reading (15:00Z); Carnival's report (nothing on file at 13:33Z); the options expiry and the index changes at the close; the first full session after Micron's, Nike's and Progress Software's reports and Darden's and Winnebago's; the against-analyst readout (Jabil, Micron) at 21:47Z; the week-end scan and the moonshot score after the close. Monday December 21: the Nasdaq-100 changes. Tuesday December 22: SS&C joins the MidCap 400; Mineralys's FDA date. Wednesday December 23: the euro area's new rates take effect.",
+   "AI money (theme 1): Micron's prepared remarks first-hand (the one part of its case still press only); who the customers behind its $26.7 billion of deposits are, and whether Apple's agreement is one (case 939191a9); whether its shelf registration replaces an expiring one; a party's confirmation of the $17 billion financing (case a53fc2ec); Oracle's refunds (case 7c43ea2d); Sharon AI's loan terms in full; the $275 million of the Micron-Wolfspeed $600 million.",
+   "Reports (theme 2): Darden's call and its September outlook first-hand; why Bloomin' Brands reads +7.4% with nothing on file; BlackBerry's report (headline only); why FactSet turned on Thursday; Progress Software's full results on January 19.",
+   "Big purchases on credit (theme 3): Lennar's call first-hand and its dividend; the statistics office's figures for starts and permits; Winnebago's guidance against its earlier one (I read only the new range); Dream Finders +11.1% on Thursday with nothing filed.",
+   "Borrowed money (theme 5): whether Xerox, Arbor, Rackspace and Uniti keep Thursday's gains; why Prospect rose 14.3%; Oxford Square's close today against its +5.8% pre-market reading.",
+   "Still unexplained from Thursday: Ribbon +23.4% (now -1.5%), CompX -12.1%, Liberty Capital -13.9%, Chaince Digital -10.0%, FactSet's turn, GRAIL -8.5%. Moderna has filed nothing and gave no figure (t4); it reads +0.8%. Not read this morning: Gran Tierra +7.7% (a headline says it plans an $80 million tender for its own shares), NextDecade +5.8% (headlines on a framework agreement with a large energy company), Block -0.5% after its $964 million settlement (under read).",
+   "The engine's weaknesses seen again this morning, to fix in code with the person's yes: the S&P 500 fund's own dividend date is not allowed for (its -0.6% against futures at -0.2%); Oxford Square's +5.8% the day after its dividend; pre-market flags on small stocks with no news (Farmers National, Postal Realty, Fidus, Ceva); the futures line counts from an older bar (+0.7%); the promises card reads Progress Software's preliminary result as a new promise."
+  ],
+  "unexplained": [
+   {
+    "t": "CEVA",
+    "tried": "Ceva reads -9.0% before the open, outside its 2-in-3 range (m:CEVA). Its only news is a release that one of its products won an industry award (s7); no filing since the close. It moves about three times the market, which carries -1.8% of it (x:CEVA), and the chip stocks it moves with are 2% to 4% lower (MaxLinear -3.8%, Penguin -2.8%, Marvell -2.3%, Rambus -1.7%), which leaves about 7% that nothing explains. It may rest on few trades before the open."
+   },
+   {
+    "t": "FMNB",
+    "tried": "Farmers National Banc reads -5.0% (m:FMNB) with no filing and no story; the banks it moved with over the year are flat. Its last dividend date was December 11, so it is not that. A small bank's pre-market reading often rests on one or two trades."
+   },
+   {
+    "t": "PSTL",
+    "tried": "Postal Realty reads -3.3% (m:PSTL) with no filing and no story; the property trusts it moves with are flat and the 10-year yield is unchanged. The price service shows no dividend date this week. Probably few trades."
+   },
+   {
+    "t": "FDUS",
+    "tried": "Fidus reads -2.8% (m:FDUS) with no filing and no story; the credit funds it moves with are flat. The price service shows no dividend date for it, but it posted Oxford Square's a day late, so a dividend coming off today is possible and I could not check it."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-18T13:40:22Z",
+ "sourced": {
+  "AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter": "the company's own filing or release",
+  "Big purchases on credit: Winnebago -6.0% on a 9.9% fall in revenue and a forecast of fewer vehicles shipped in 2027; the home builders are flat before the open": "press only",
+  "Bitcoin-linked stocks are 3% to 8% lower before the open with bitcoin about 2% to 3% lower, a larger fall than the chip stocks'": "press only",
+  "Borrowed money: Thursday's largest risers mostly hold before the open, still with nothing on file, and Oxford Square's +5.8% reading is not to be trusted": "no source: the reasoner's own",
+  "FA": "the company's own filing or release",
+  "PRGS": "the company's own filing or release",
+  "Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook": "the company's own filing or release",
+  "TE": "the company's own filing or release"
+ }
+}
