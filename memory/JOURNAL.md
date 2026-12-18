@@ -875,4 +875,3 @@ calls).
   04:15Z watch read only the first 1,579. The before-open watch will read all of them.
 - Lesson kept: on a late-bar night, run the first scan anyway (it gives the note its members), poll,
   then re-run before the open; a 06:40Z check-in is about the right time.
-\n
