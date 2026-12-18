@@ -606,9 +606,10 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 
 ## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T0415Z.json`, after Thursday's close)
 
-- Thu 2026-12-17, after the close (watch 04:15Z Fri against the Dec 17 scan, which is PARTIAL: 1,579
-  stocks, about 870 had no closing price posted when it ran; `scan run --refresh --record` again before
-  13:30Z Fri adds them). The day closed S&P 500 +3.2%, Nasdaq 100 +4.4%, Dow +2.2% (pages); bank bars SPY
+- Thu 2026-12-17, after the close (watch 04:15Z Fri against the Dec 17 scan as first recorded: 1,579
+  stocks, because about 870 had no closing price posted when it ran. The bars came at 06:26Z Fri; the
+  re-run at 06:54Z ADDED 873 stocks, so the record now holds 2,452, with the first 1,579 rows unchanged.
+  The 04:15Z watch and desk note saw only the first 1,579). The day closed S&P 500 +3.2%, Nasdaq 100 +4.4%, Dow +2.2% (pages); bank bars SPY
   +3.3%, QQQ +4.5%, IWM +2.5%; usual stock +1.5%, 82% up, likeliest-to-jump tenth median +5.6%. After
   hours SPY -0.4%, QQQ -0.7%; one stock outside 9-in-10: PROGRESS SOFTWARE -17.8% on a revenue warning
   (Q4 about $288M against its $297-305M guide; ex-Domo ARR +1%; debt $1.2bn against $1.5bn of market

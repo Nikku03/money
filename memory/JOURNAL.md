@@ -858,3 +858,21 @@ calls).
 - Expect radar for Dec 18: Darden's card recorded; Nike's slot had passed. FDA dates: 113 events of 73
   companies; next Mineralys Dec 22; forward score 2 decisions, says nothing. Explorer Version 64.
 - Commit 44a9a37 (scan, watch, note, attention record, earn_calls).
+
+
+## 2026-12-18 Thursday's scan completed (06:26Z-07:05Z Friday)
+
+- The price service posted Thursday's missing daily closes at 06:26Z (the two polls read 1 of 20 until
+  06:21Z; Nov 19 was also about 06:30Z). Cleared the 2,639 daily-chart cache entries fetched that night
+  and ran `scan run --refresh --record` again: `research/scans/2026-12-17.json` now holds 2,452 stocks
+  (938 listed after 2010), 85 left out (5 with no price on the day). The first 1,579 rows are unchanged;
+  873 were added, stamped 06:54Z, well before the 13:30Z limit.
+- New at the top with the full list: T1 Energy (20%+ day 26.6%), Chaince Digital (27.9%), Annexon
+  (23.5%), Evolution Metals (EMAT, 23.2%), Red Cat (16.1%), Wolfspeed (14.1%), Rackspace (14.0%).
+  Their recent sessions look like real trading, not broken prices. Typical stock now 2 in 3 within 5.2%.
+- `ripple record` for Dec 17: 46 stocks moved against their waves (3 with company news), 448 controls.
+- Explorer Version 65: 2,452 stocks; the 873 added ones show ranges but no move or reasons, since the
+  04:15Z watch read only the first 1,579. The before-open watch will read all of them.
+- Lesson kept: on a late-bar night, run the first scan anyway (it gives the note its members), poll,
+  then re-run before the open; a 06:40Z check-in is about the right time.
+\n
