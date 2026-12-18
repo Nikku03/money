@@ -1,0 +1,488 @@
+{
+ "asof": "2026-12-17",
+ "at": "2026-12-18T04:15:00Z",
+ "calls": [],
+ "case_sha": "3625b62318c8eef8",
+ "check": "2026-12-18T0415Z",
+ "claims_noted": 13,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +1.7% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.6% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold +1.4% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +3.0% since the close (its usual day: 3.7%)"
+  },
+  "f:PRGS:1": {
+   "text": "PRGS results report (8-K 2.02) at 2026-12-17T21:06Z: P R E S S A N N O U N C E M E N T -- Exhibit 99.1 P R E S S A N N O U N C E M E N T Progress Software Announces Preliminary Fourth Quarter and Fiscal Year 2026 Results Full Quarterly Results to be Announced January 19, 2027 BURLINGTON, Mass., December 17, 2026 \u2014 Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced preliminary, unaudited financial results for its fourth quarter and fiscal year ended November 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm"
+  },
+  "g:PRGS": {
+   "text": "PRGS promised: its new promise for the next quarter is $288.0 million, which asks for +16% over the year-ago quarter after -2% in its last quarter on file; its promise for the year is $1.03 billion. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.4%, Nasdaq 100 (QQQ) -0.7%, Russell 2000 (IWM) -0.1%, S&P 500 futures +3.7%, VIX +0.0% (after the close)"
+  },
+  "m:PRGS": {
+   "text": "PRGS (PROGRESS SOFTWARE CORP /MA; Services-Prepackaged Software) -17.8% since the close (after the close), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "n:PRGS": {
+   "text": "PRGS accounts: market value $1.5 bn; cash and equivalents $113.7 m (2026-08-31; investments not counted); long-term debt $1.2 bn (2026-08-31); revenue $999.9 m over the four quarters to 2026-08-31; net income $92.4 m over the four quarters to 2026-08-31"
+  },
+  "p:PRGS~ADBE": {
+   "text": "PRGS and ADBE: market-adjusted daily returns correlated 0.54 over the last 250 sessions; ADBE -0.3% since the close"
+  },
+  "p:PRGS~CRM": {
+   "text": "PRGS and CRM: market-adjusted daily returns correlated 0.55 over the last 250 sessions; CRM +0.2% since the close"
+  },
+  "p:PRGS~OTEX": {
+   "text": "PRGS and OTEX: market-adjusted daily returns correlated 0.58 over the last 250 sessions; OTEX +0.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-17T22:49Z www.tikr.com: Progress Software Sinks 17% on Revenue Warning as CEO Cites \u201cIncreased Scrutiny of Spending\u201d -- Key TakeawaysProgress Software shares fell 17% after it warned fourth-quarter revenue would come in near $288 million, below its guidance. Earnings and cash flow still beat, but the business outside Domo barely grew, which looks more like a demand problem than a timing one.",
+   "url": "https://www.tikr.com/blog/progress-software-sinks-17-on-revenue-warning-as-ceo-cites-increased-scrutiny-of-spending?ref=yahoofinance&tlnk=yf-261217-phqmcjx7&.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-17T1734Z), theme \"AI hardware at midday: the third day's gain has nearly doubled since the open, on an account of a leaders' call that a U.S. official is reported to say changes no policy; Micron's deal with Wolfspeed is now on file; Micron reports tonight\": This morning's test was whether the gain would hold into the session. It grew: the chip makers' median is +6.1% against +3.4% before the open, the makers of test instruments +6.6%, of chip machinery +5.8%, of circuit b"
+  },
+  "t2": {
+   "text": "the last note (2026-12-17T1734Z), theme 'Housing at midday: starts and permits fell again and yields rose, yet the builders are flat while the market is up 2.8%; the pre-market gap of this morning has closed': Before the open I wrote that Lennar was -7.5% and the other builders about 2% lower. By midday Lennar is -2.1% and the others are flat to slightly up: D.R. Horton +0.2%, NVR +0.2%, Pulte +0.4%, Green Brick +0.5%, Toll +1.3%, Meritage +1.3%, KB Home +1.5%, Builders FirstSource +0.1%, Dream "
+  },
+  "t3": {
+   "text": "the last note (2026-12-17T1734Z), theme \"This morning's four reports by midday: Accenture gave back its gain and is -2.5% (the kill I wrote this morning), FactSet kept +1.1% of its +5%, CarMax doubled to +14.2%, General Mills is flat\": Accenture was +5.2% before the open and is -2.5% now (p:SSNC~ACN). The reported cause is its range for the next quarter: revenue of $17.85 billion to $18.5 billion against analysts' average of $18.66 billion (a news page, under read). I checked that range in the r"
+  },
+  "t4": {
+   "text": "the last note (2026-12-17T1734Z), theme 'Drug data: Moderna holds +22% at midday with still no figure for the size of the benefit; the stocks that moved with it over the year are up 4% to 11%': Moderna is +22.1% (m:MRNA), where it stood before the open, and Merck +2.4%. Nothing has been filed by either since the close. The pages since this morning add no number: one says the result 'helped support plans to expand clinical development' with formal statistics still to come (s22), another that the "
+  },
+  "t5": {
+   "text": "the last note (2026-12-17T1734Z), theme \"Borrowed money on a relief day: yields rose and Europe's central bank raised rates, yet lenders rose and the most indebted, most fallen stocks rose most with nothing on file; Oxford Square fell another 11%\": The facts. The 10-year yield is +0.08 point (d:10-year yield), reported at 4.98% with the two-year at 4.80% and the 30-year at 5.37% (under read). The euro area's central bank raised its rates a quarter point (its release, under read). Prospect priced"
+  },
+  "t6": {
+   "text": "the last note (2026-12-17T1734Z), theme 'Bitcoin-linked stocks are +6% to +14% with bitcoin up 5.1%; they are rising more than bitcoin alone implies': Bitcoin is +5.1% since the stock market's close, 1.7 times its usual day (d:bitcoin); a market page counting from a different hour shows about +8% (under read). The stocks that moved most with it over the year are up more than their own rates imply: Strategy +9.5% (its rate implies +6.4%), SharpLink +10.9% (+5.6%), Coinbase +6.8% (+5.3%), BitMine "
+  },
+  "x:PRGS": {
+   "text": "PRGS: the market carried -0.1% (beta 0.35); its industry (Services-Prepackaged Software, 23 stocks) moved +0.0%; left over after the market and its drivers -17.7%"
+  }
+ },
+ "note": {
+  "backdrop": "After Thursday's close (read at 04:15Z on Friday). The session ended as the broad relief day it was at midday, and a little larger: the S&P 500 +3.2%, the Nasdaq 100 +4.4%, the Dow +2.2% (news pages, under read); the bank's own closing bars give the S&P 500 fund +3.3%, the Nasdaq 100 fund +4.5% and the small-company fund +2.5%. By my count of those bars the usual stock rose 1.5% and 82% rose; the tenth of stocks the scan gave the highest chance of a 20% day rose a median 5.6%. So what had fallen most rose most. After the close the tone turned: Micron reported record results and fell, taking the chip stocks down 1% to 4% with it; the S&P 500 fund is -0.4% and the Nasdaq 100 fund -0.7% in late trading (k), and a news page had S&P 500 futures -0.45% and Nasdaq 100 futures -0.86% by 23:57 GMT (under read). The watch's own futures line (+3.7%) is wrong again: it counts from an older bar, and I read its driver lines the same way (oil +3.0%, gold +1.4%, bitcoin +1.7%, the dollar -0.6%; d:oil, d:gold, d:bitcoin, d:dollar): a news page's header at 01:12Z showed crude oil about -0.3% on the day. Asia was higher around 02:30 GMT (Nikkei +1.0%, Hang Seng +1.2%) ahead of the Bank of Japan's decision, which a page says is widely expected to be another rate rise (under read); I had not found the decision itself by 04:30Z. One stock is outside its 9-in-10 range after hours: Progress Software, on a revenue warning (m:PRGS). A caution on tonight's scan: it holds 1,579 stocks instead of about 2,450, because the price service had posted Thursday's bar with no closing price for about 870 stocks, mostly newer listings, when it ran. Moderna, Wolfspeed, Rackspace, Uniti, Coinbase and others named below are therefore not in the scan this note is held against; their closes here come from the same service's regular-session price, in percent only.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "m:PRGS",
+   "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
+   "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+   "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html",
+   "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-18T0415Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-17T21:02:00Z",
+    "quote": "Revenue of $63.61 billion versus $54.23 billion for the prior quarter and $13.64 billion for the same period last year",
+    "says": "Micron's results release on its 8-K: first-quarter revenue $63.61 billion against $54.23 billion the quarter before and $13.64 billion a year earlier; gross margin 86.7%; operating cash flow $48.25 billion; capital spending, net, $11.73 billion; cash and investments $119.15 billion; a $36.00 billion increase to its buyback authorization; next quarter's revenue guided to $68.0 billion plus or minus $1.5 billion at a gross margin of about 87%.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T01:12:00Z",
+    "quote": "investors were spooked by a high capital spending figure, with Micron forecasting fiscal first-half 2027 spending of $24 billion",
+    "says": "A news page: S&P 500 futures -0.45% and Nasdaq 100 futures -0.86% by 23:57 GMT; Micron fell as much as 9% after hours although results and guidance beat; it forecast capital spending of $24 billion for the first half of fiscal 2027 against $27.37 billion for all of fiscal 2026; Nvidia, AMD and Intel fell 2% to 3% after hours.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T00:29:00Z",
+    "quote": "The S&P 500 gained about 3.2%, the Nasdaq 100 added 4.4%, and the Dow Jones index rose 2.2% on Thursday.",
+    "says": "A news page on Thursday's close: the S&P 500 +3.2%, the Nasdaq 100 +4.4%, the Dow +2.2%; Nvidia and AMD up nearly 12%; the chip funds up about 9%; Micron down over 5% after hours.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T02:44:00Z",
+    "quote": "export control licensing, data center regulations and financing, and consumer market weakness, which have impacted our demand outlook",
+    "says": "A news page: Micron's guide of about $68 billion topped analysts' $67.4 billion by less than 1%; the stock had risen 25% in December before the report and fell 7% overnight; it quotes Micron's prepared remarks as saying export-control licensing, data-centre regulations and financing, and consumer weakness have affected its demand outlook.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T21:15:00Z",
+    "quote": "Second quarter revenues were $11.0 billion, down 11 percent on a reported and currency-neutral basis",
+    "says": "Nike's results release on its 8-K: second-quarter revenue $11.0 billion, down 11%; gross margin up 20 basis points to 40.8%; diluted earnings per share $0.37; Nike Brand revenue $10.8 billion, down 11%, mainly on Greater China, North America and Europe.",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T00:27:00Z",
+    "quote": "Nike reaffirmed its fiscal 2027 outlook for a high-single-digit revenue decline and adjusted diluted EPS of $1.15 to $1.35",
+    "says": "A news page: Nike closed the session 1.25% higher and slipped 2.4% after hours; it kept its year (a high-single-digit fall in revenue; adjusted earnings per share of $1.15 to $1.35 before about $0.15 of restructuring charges).",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T02:42:00Z",
+    "quote": "ahead of a Bank of Japan policy decision that is widely expected to see another interest rate hike",
+    "says": "A news page around 02:30 GMT: Nikkei +1.0%, Hang Seng +1.2%, Shanghai +0.6%, Kospi +0.2%; the yen firm ahead of a Bank of Japan decision widely expected to be another rate rise.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T21:13:00Z",
+    "quote": "the broader S&P 500 was 3.2% higher at 7,196, and the tech-heavy Nasdaq Composite had gained 4.1% to 24,420",
+    "says": "A market wrap: the Dow +2.2%, the S&P 500 +3.2% at 7,196, the Nasdaq Composite +4.1%; it calls the day bargain hunting in beaten-down technology stocks and cites a reported plan by an AI developer to raise financing for about $17 billion of Nvidia chips (still press only).",
+    "tier": "reported",
+    "url": "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T20:45:00Z",
+    "quote": "an administrative interim analysis without formal statistical testing",
+    "says": "A commentary: Moderna rose as much as 27.9% and fell back; the interim look covered roughly 210 patients and came without formal statistical testing; an analyst notes bladder cancer is a high-mutation tumour, leaving the question of other cancers open; a kidney-cancer readout is due in early 2027.",
+    "ticker": "MRNA",
+    "tier": "opinion",
+    "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T02:56:00Z",
+    "quote": "New orders came in at 15,954, short of the 19,500-20,500 range and down 20% year over year.",
+    "says": "A news page on Lennar's call: deliveries 19,448 against a guide of 22,000 to 23,000; new orders 15,954, down 20%; gross margin 12.2% after $163 million of write-downs; incentives 12.8% of revenue and no longer drawing buyers; about 70,000 deliveries planned for fiscal 2027 against 77,670; asked about the dividend, management said all such items will be considered.",
+    "ticker": "LEN",
+    "tier": "reported",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/lennar-earnings-explained-3-things-that-matter-for-len-stock/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-17T20:48:00Z",
+    "quote": "Buybacks appear to have stopped in Q4, per an analyst on the call.",
+    "says": "A news page on Lennar's call: mortgage rates peaked near 7.5% in October and ended the quarter near 7.2%; management said incentives had reached the limit of where they work; the dividend and buybacks are under review, and buybacks appear to have stopped in the quarter.",
+    "ticker": "LEN",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-earnings-analysis-questions-answered-204854383.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T02:41:00Z",
+    "quote": "as investors resorted to bargain-hunting following a three-day slide",
+    "says": "A news page calls Uniti's 17.8% rise bargain hunting after a three-day slide to near its 52-week low; it gives no event.",
+    "ticker": "UNIT",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/uniti-group-unit-rebounds-big-024131371.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T02:08:00Z",
+    "quote": "Annual subscription value grew organically by 7% to over $2.57 billion.",
+    "says": "A news page on FactSet's call: subscription value grew 7% to over $2.57 billion; headcount fell over 5%. Nothing in it explains the stock's turn from +5% early to -2.4% at the close.",
+    "ticker": "FDS",
+    "tier": "reported",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/factset-q1-earnings-3-things-every-investor-should-know/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T21:27:00Z",
+    "quote": "The Company\u2019s stockholders elected one Class I director of the Company.",
+    "says": "Prospect's 8-K after the close reports only the vote at its annual meeting (a director re-elected). Nothing in it explains the stock's 14.3% rise.",
+    "ticker": "PSEC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000366/psec-20261217.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T22:21:00Z",
+    "quote": "to form a jointly owned company to develop a planned 50 megawatt Critical I.T. data center",
+    "says": "Soluna's 8-K (its opening only was read): on December 11 it closed the agreement with affiliates of Applied Digital for a jointly owned company to build a planned 50-megawatt AI data centre in Texas, taking 49% of its common units.",
+    "ticker": "SLNH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/form8-k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T13:00:00Z",
+    "quote": "has selected Ribbon's optical solution for a new high-capacity transport route between Augusta, Georgia, and Charleston, South Carolina",
+    "says": "Ribbon's release: a regional broadband provider chose its optical system for a new route between Augusta, Georgia, and Charleston, South Carolina. No contract value in what I read.",
+    "ticker": "RBBN",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/wow-selects-ribbons-high-capacity-130000494.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "My inference on why a 4% shortfall takes 18% off the stock: the filing says recurring revenue outside Domo grew about 1% over the year with a net retention rate of 99% (f:PRGS:1), so the older business is not growing, and the company carries long-term debt of $1.2 billion against a market value of $1.5 billion before the fall (n:PRGS). When the shareholders' part is that thin, a small miss in a flat business moves it a great deal. The stocks that moved with it over the year did not react after hours (OpenText 0.0%, Salesforce +0.2%, Adobe -0.3%; p:PRGS~OTEX, p:PRGS~CRM, p:PRGS~ADBE), so the market treats it as its own problem for now. A note on the engine's own line: its promises card reads the $288 million as a new promise for next quarter (g:PRGS); it is the preliminary result for the quarter just ended.",
+    "cause": "Progress Software -17.8% after hours on a warning it filed at 21:06Z (f:PRGS:1). Its preliminary fourth-quarter revenue is about $288 million against its own guide of $297 million to $305 million: 4.3% under the midpoint and 3.0% under the low end (my arithmetic). The year is about $1,035 million against $1,044 million to $1,052 million. Its stated reasons: some deals slipping into the next year, a lower rate of closing deals within the quarter on certain products, and currency; it speaks of longer sales cycles and customers scrutinizing spending. It also says adjusted margin, earnings and cash flow will come in above its guide, and that Domo, bought in September, performed to plan. Full results are due on Tuesday, January 19, 2027. A news page adds that analysts had expected $300.4 million (s1).",
+    "evidence": [
+     "m:PRGS",
+     "x:PRGS",
+     "f:PRGS:1",
+     "n:PRGS",
+     "s1",
+     "p:PRGS~OTEX",
+     "p:PRGS~CRM",
+     "p:PRGS~ADBE",
+     "g:PRGS"
+    ],
+    "kind": "verified",
+    "t": "PRGS"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference, in three parts. First, position: a stock that rose 25% in a month needs more than a 1% beat, and Thursday's rally had no revenue behind it, so the first real numbers of the week were always going to be the test. Second, substance: an 87% gross margin on memory is far above anything normal for that business, and a maker answering it with sharply higher capital spending is how memory cycles have turned before: supply follows margin. Even the makers of chip machinery, for whom Micron's spending is revenue, fell 2% to 3% after hours, which says the market read the report as a warning about the cycle and not as a gift to suppliers. Third, the tie to borrowed money (the fifth theme): the company itself is reported to name data-centre financing and export licences as affecting its demand outlook. Those are the same two unknowns the three-day rally leans on, and neither was settled on Thursday: no licence was issued and no party confirmed the $17 billion financing. Against all this: one night's trading after a 12% day for the group is thin evidence, and Micron's numbers themselves are the strongest in the chain.",
+    "cause": "How the day settled the midday test (t1). Confirmed: the gain held and grew to the close. By the bank's closing bars Nvidia +11.8%, AMD +11.6%, Intel +9.2%, Broadcom +7.9%, Micron +7.2%, TTM +12.0%, Monolithic Power +11.4%, Seagate +11.1%, Coherent +11.0%, Marvell +11.0%, Super Micro +10.4%, Western Digital +9.3%, Aehr +13.1%, Amtech +18.0%, Oracle +6.8%, Alphabet +5.2%, Microsoft +4.0%, Amazon +3.7%, Apple +0.7%; outside tonight's scan Credo +15.7%, Astera +14.7%, Ichor +11.3%, Lumentum +10.9%, CoreWeave +9.4%, Dell +8.4%. The reported causes are unchanged from midday and still not confirmed by any party or rule: China's account of a leaders' call, and talks for an AI developer to finance about $17 billion of Nvidia chips (t1; press only). A market wrap simply calls it bargain hunting in beaten-down technology stocks (under read). Then the kill I wrote at midday partly happened: Micron reported after the close and fell. What is on file (its release, under read): revenue of $63.61 billion, +17.3% on the quarter before and 4.66 times the year-ago quarter (my arithmetic); gross margin 86.7%; operating cash flow of $48.25 billion; capital spending, net, of $11.73 billion; cash and investments of $119.15 billion; $36.00 billion added to its buyback authorization; and a guide for next quarter of $68.0 billion plus or minus $1.5 billion, whose midpoint is +6.9% on this quarter (my arithmetic), at a gross margin of about 87%. The watch's reading after hours is Micron -6.6%, which puts it about level with Wednesday's close (+7.2%, then -6.6%); news pages give 5% to 9% at different hours (under read). The other chip stocks gave back a fifth to a quarter of their day: Nvidia -2.0%, AMD -1.8%, Intel -1.9%, Broadcom -1.3%, Teradyne -2.9%, Seagate -2.7%, Super Micro -2.7%, Lam -2.6%, Applied Materials -2.6%, Coherent -2.5%, Marvell -2.4%, Western Digital -2.1%, KLA -2.0%, Jabil -2.0%, TTM -3.7%, Aehr -3.2%; Apple +0.3% and Microsoft 0.0% (the watch's readings). What sources report as the reasons: the guide topped analysts' $67.4 billion by less than 1% after the stock had risen 25% in December; Micron forecast capital spending of $24 billion for the first half of fiscal 2027 against $27.37 billion for all of fiscal 2026; and its prepared remarks, as a page quotes them, name export-control licensing, data-centre regulations and financing, and consumer weakness as things that 'have impacted our demand outlook' (all under read; I have not read the remarks first-hand).",
+    "evidence": [
+     "t1",
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+     "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
+     "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP",
+     "https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today"
+    ],
+    "kind": "reported",
+    "mechanism": "Micron is where the AI build-out arrives as revenue first: memory is bought for every server. Its release shows that money is arriving in record amounts. The after-hours fall is about what comes next: the guide implies growth slowing from 17% to about 7% a quarter, while the reported spending plan would run at about 1.75 times last year's pace if the second half matched the first (my arithmetic: $48 billion against $27.37 billion). The other chip stocks follow because they sell into the same budgets.",
+    "members": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "AVGO",
+     "INTC",
+     "JBL",
+     "FLEX",
+     "SANM",
+     "TTMI",
+     "CLS",
+     "FN",
+     "CIEN",
+     "WDC",
+     "STX",
+     "SMCI",
+     "ORCL",
+     "UCTT",
+     "AEHR",
+     "TER",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "AAPL",
+     "COHR",
+     "MRVL",
+     "ASYS",
+     "NXPI",
+     "MPWR",
+     "NTAP",
+     "AXTI",
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "name": "AI hardware: Thursday's gain held to the close, then Micron's record report was sold after hours and took the chip stocks down 1% to 4%",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+       "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+      ],
+      "t": "LRCX",
+      "why": "Untested. A higher spending plan at Micron is orders for the makers of chip machinery (Lam, Applied Materials, KLA), yet they fell after hours with the rest. If the spending plan is real and the fear is only about Micron's own margins, they should part ways with the memory makers over the next sessions."
+     },
+     {
+      "evidence": [
+       "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP"
+      ],
+      "t": "WDC",
+      "why": "Untested. Storage makers (Western Digital, Seagate) sell into the same data-centre budgets and moved with Micron over the year; they fell 2.1% and 2.7% after hours."
+     }
+    ],
+    "watch": "Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close and the chip stocks give back more than half of Thursday's gain within a few sessions; another seller names financing or licences as holding back demand. Kill: Micron ends Friday above Wednesday's close and the group holds most of its gain; an export licence is actually issued; a party confirms the $17 billion financing. Friday is options expiry, which can move these stocks for reasons of its own. Jabil and Micron are judged in the against-analyst readout on Friday."
+   },
+   {
+    "beneath": "My inference: this is the first large builder to say in public that the price lever has stopped working at today's mortgage rates, which the pages put near 7.2% to 7.5% this autumn. That turns the question from margins to volume, and volume is what reaches the suppliers of materials, the mortgage lenders and the land banks that carry builders' land. It also sits badly with Thursday's rally: yields rose again, so nothing that hurts housing got better. Dream Finders +11.1% (not in tonight's scan) went the other way with nothing filed; it is heavily indebted and far below its high, so I read it with the fifth theme, not this one.",
+    "cause": "How the day settled the midday test (t2): the builders closed behind the market (the S&P 500 fund +3.3%), Lennar and four others by the 2 points I set: D.R. Horton -0.3%, Green Brick +0.1%, Pulte +0.4% and KB Home +1.3% were 2.0 to 3.6 points behind; Toll +1.6%, Meritage +1.6%, M/I +1.8%, NVR +1.9% and Builders FirstSource +2.2% were 1.1 to 1.7 points behind (the bank's closing bars). So the direction is confirmed and the size only half. The 10-year yield ended about 0.08 point higher, near 4.97% (a news page's header, under read). Lennar is the new part: -2.1% at midday, -5.5% at the close. What news pages report from its call, held during the session (under read; I have not read the call itself): fourth-quarter deliveries of 19,448 against its own guide of 22,000 to 23,000; new orders of 15,954, down 20% from a year earlier; a gross margin of 12.2% after $163 million of write-downs on land; incentives at 12.8% of revenue, which management said had reached the limit of where they bring buyers; about 70,000 deliveries planned for fiscal 2027 against 77,670, a cut of 9.9% (my arithmetic); and, asked about the dividend, that such items are under review, with buybacks appearing to have stopped. The first-quarter margin of about 11% is first-hand from last night (case b8bd3607). The office-furniture pair of the midday note ended MillerKnoll -21.5% on its own report and HNI -1.8%.",
+    "evidence": [
+     "t2",
+     "https://www.fool.com/earnings/takeaways/2026/12/17/lennar-earnings-explained-3-things-that-matter-for-len-stock/",
+     "https://finance.yahoo.com/markets/stocks/articles/lennar-earnings-analysis-questions-answered-204854383.html",
+     "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A builder that cannot sell with larger discounts sells fewer homes instead. The land keeps costing more the longer it waits, because most of it is held under option at prices set for a faster market (the pages report Lennar owns 3% of its homesites).",
+    "members": [
+     "LEN",
+     "DHI",
+     "PHM",
+     "TOL",
+     "KBH",
+     "MTH",
+     "NVR",
+     "GRBK",
+     "BLDR",
+     "MHO",
+     "HNI",
+     "MLKN"
+    ],
+    "name": "Housing: the builders ended 1 to 4 points behind the market and Lennar fell back to -5.5% as its call said price cuts no longer bring buyers",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.fool.com/earnings/takeaways/2026/12/17/lennar-earnings-explained-3-things-that-matter-for-len-stock/"
+      ],
+      "t": "BLDR",
+      "why": "Untested. A cut of about a tenth in the largest builder's deliveries is fewer frames, trusses and windows bought from suppliers such as Builders FirstSource, which ended 1.1 points behind the market."
+     }
+    ],
+    "watch": "Confirm: the next builder to report cuts its delivery plan or says incentives have stopped working; mortgage-rate readings rise with the yield; Lennar changes its dividend. Kill: the builders outpace the market over the next sessions with yields still up, which would say Lennar's problems are its own."
+   },
+   {
+    "beneath": "My inference: on the day the market rose 3% on hopes for AI hardware, the two companies that sell ordinary technology services and software to businesses both reported slower signing. That is the other side of the same budgets: money going to AI hardware is not going to routine software and consulting, or customers are cautious about both and only the hardware orders, placed long ago, still show up. I cannot tell which from two reports.",
+    "cause": "How the day settled the midday test (t3): both confirms happened. Accenture closed -3.1%, below Wednesday's close, on the next-quarter range I had not weighed in the morning (t3). CarMax closed +13.9%. The other car dealers still did not follow: Lithia +3.0%, Group 1 +2.4%, AutoNation +0.6%, all behind the market. General Mills ended +1.7% and Cintas +3.6% (a headline says it raised its year; not read). FactSet is the one I cannot explain: about +5% early, +1.1% at midday, -2.4% at the close. A page on its call gives subscription value +7% to over $2.57 billion and headcount down over 5% (under read); nothing in it accounts for the turn, and I still have not read its release. Nike reported after the close. On file (its release, under read): revenue of $11.0 billion, down 11% on a reported and currency-neutral basis; gross margin up 20 basis points to 40.8%; earnings per share of $0.37; Nike Brand revenue of $10.8 billion, down 11%, mainly on Greater China, North America and Europe. A news page reports it kept its year (a high-single-digit fall in revenue) and slipped 2.4% after hours (under read); the watch's reading is -1.9%. That is small against its usual report move of 7.8% (the expectation card recorded before the report). Progress Software's warning, the night's one stock outside its 9-in-10 range, is given under singles. Darden reports before Friday's open; its card was recorded tonight.",
+    "evidence": [
+     "t3",
+     "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+     "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C",
+     "https://www.fool.com/earnings/takeaways/2026/12/17/factset-q1-earnings-3-things-every-investor-should-know/",
+     "f:PRGS:1"
+    ],
+    "kind": "verified",
+    "mechanism": "Each report moved its own stock. Two of them say the same thing from different seats: Accenture's next-quarter range and Progress Software's warning both describe customers taking longer to sign ordinary technology contracts.",
+    "members": [
+     "ACN",
+     "FDS",
+     "KMX",
+     "GIS",
+     "NKE",
+     "CTAS"
+    ],
+    "name": "Reports: Accenture and CarMax closed as they stood at midday, FactSet turned to a loss with no reason found, Nike's revenue fell 11% and the stock slipped about 2% after hours",
+    "watch": "Confirm (slower signing is broad): the next sellers of business software and services to report say the same; Accenture stays below Wednesday's close. Kill: they report normal signing, which would leave Accenture and Progress as their own stories. For Nike: whether Friday's session keeps the move as small as it was after hours."
+   },
+   {
+    "beneath": "My inference: that split says the partners were not rising on Moderna's result at all. They are small, loss-making drug developers, the kind of stock that rose most across the whole market on Thursday (the likeliest-to-jump tenth rose a median 5.6%). So I would count their day under the relief in the fifth theme, and treat the read-through from Moderna that I offered this morning as not supported.",
+    "cause": "How the day settled the midday test (t4): neither the confirm nor the kill happened; no figure came. Moderna stood at +22.1% at midday and closed +9.6%; a commentary says it had been up as much as 27.9% (under read). Neither Moderna nor Merck has filed anything since. The same commentary gives the caution that I take as the reported reason for the fade: the interim look covered roughly 210 patients and came without formal statistical testing, and an analyst notes that bladder cancer is a tumour with many mutations, which leaves open whether the vaccine works in cancers with few (opinion, under read). Merck closed +2.7%, behind the market. The stocks that moved most with Moderna over the year kept their gains: Recursion +12.6%, Intellia +9.2%, Novavax +8.1%, CRISPR +7.6%, Beam +6.3%, Vir +3.0% (closes from the price service; only Merck and Novavax are in tonight's scan).",
+    "evidence": [
+     "t4",
+     "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/"
+    ],
+    "kind": "reported",
+    "mechanism": "Moderna's own move followed its own news and faded as readers weighed how little was disclosed. Its partners' rise did not fade with it.",
+    "members": [
+     "MRK",
+     "NVAX"
+    ],
+    "name": "Drug data: Moderna gave back more than half of its jump and closed +9.6%, still with no figure for the benefit, while the stocks that move with it kept their gains",
+    "watch": "Confirm: a filing or a medical meeting gives the size of the benefit and it is large; the kidney-cancer readout a commentary expects in early 2027. Kill: the figure is small; Moderna sells shares."
+   },
+   {
+    "beneath": "My inference, unchanged from midday and not verifiable from public records: this is relief, not repair. The stocks that rose most are the ones that had fallen most and owe most, on no news, on a day when everything beaten down was bought; that pattern fits holders closing bets against them more than new buyers judging their debts sound. Two things point the same way: the credit funds, which hold the actual loans, lagged the market; and the scan's widest ranges tonight are these same names (Arbor, Xerox, Cogent), which says their prices are being set by trading and not by news. Micron's remarks, as reported, tie this to the first theme: financing for data centres is named as affecting demand.",
+    "cause": "How the day settled the midday test (t5): too early; the test is whether the gains last. What the close shows (the bank's bars, or the price service for stocks outside tonight's scan): Xerox +30.9% (+13.5% at midday), Arbor Realty +27.4% (+37.1% at midday), Rackspace +20.2%, Uniti +17.8%, NexPoint Diversified +14.4%, Prospect +14.3%, Cogent +11.9%, Icahn Enterprises +9.2%, Blackstone Mortgage +8.5%, Celanese +8.1%, Howard Hughes +6.5%, Chimera +6.4%, MFA +5.3%. The managers of private credit: Blue Owl +6.8%, Apollo +6.6%, Carlyle +4.6%, KKR +4.0%, Blackstone +3.0%, Ares +2.7%. The mortgage trusts: Starwood +3.4%, AGNC +2.8%, Annaly +2.4%. The credit funds, mostly behind the market's 3.3%: Blue Owl Capital +3.3% (level with it), PennantPark +1.9%, Hercules +1.8%, Goldman Sachs BDC +1.8%, Main Street +1.7%, Golub +0.4%, Ares Capital +0.2%, Oaktree +0.2%, FS KKR -0.9%. Nothing was filed by Arbor, Rackspace, Xerox or Uniti since midday (EDGAR, checked tonight); Xerox's only filings this week are three officers' ownership forms of December 15, and the one I read reports share awards vesting. A page calls Uniti's rise bargain hunting after a three-day slide, which is a label and not an event (under read). Prospect's two filings after the close are a registration amendment and the vote at its annual meeting (under read): nothing that explains +14.3% on the day it sold more 8.95% notes (t5). After hours Xerox is -2.8%, Arbor -0.8%, Prospect -0.8%. Correction on Oxford Square: at midday I wrote that it was -11.3% with no December dividend date and for no reason I could find. The price service has since posted a dividend date of December 17 worth about 5.5% of the price. It closed -7.3%, which is -2.3% after the dividend. So about half of what I called an unexplained fall was the dividend coming off, and my morning guess that Wednesday's -6.0% was the dividend had the wrong day. Without the dividend it is down about 8% in two sessions, still with no filing, on days when other lenders rose.",
+    "evidence": [
+     "t5",
+     "https://finance.yahoo.com/markets/stocks/articles/uniti-group-unit-rebounds-big-024131371.html",
+     "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000366/psec-20261217.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+     "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP"
+    ],
+    "kind": "inferred",
+    "mechanism": "The cost of money did not fall on Thursday: the 10-year yield rose about 0.08 point, the euro area's central bank raised rates, and Prospect pays 8.95% for five-year money (t5). So these gains are not the market deciding that debts became easier to carry.",
+    "members": [
+     "PSEC",
+     "OXSQ",
+     "PNNT",
+     "ARCC",
+     "APO",
+     "KKR",
+     "BX",
+     "AGNC",
+     "NLY",
+     "STWD",
+     "BXMT",
+     "XRX",
+     "NXDT",
+     "ABR",
+     "CCOI",
+     "IEP",
+     "CE",
+     "CIM",
+     "MFA",
+     "HHH",
+     "HTGC",
+     "MAIN",
+     "GBDC",
+     "OCSL"
+    ],
+    "name": "Borrowed money: the most indebted, most fallen stocks ended +14% to +31% with still nothing on file, the credit funds lagged, and I correct my midday line on Oxford Square",
+    "watch": "Confirm (relief, not repair): most of Thursday's gain in Xerox, Arbor, Rackspace and Uniti is gone within days while the credit funds keep lagging and yields stay up. Kill: one of them files or announces something that explains its move (a refinancing, a sale of assets); the credit funds catch up with the market; yields fall back. For Oxford Square: a filing or a net asset value."
+   },
+   {
+    "beneath": "My inference: on Thursday they traded as part of the relief in beaten-down, fast-moving stocks, and after hours with the chip stocks, more than as a holding of bitcoin. That is the reading I set as the kill at midday ('they hold while bitcoin falls, which would point at theme 1') arriving from the other side: they fell a little while bitcoin held.",
+    "cause": "How the day settled the midday test (t6): not settled; bitcoin did not fall. Closes (the price service; only Strategy and SharpLink are in tonight's scan): BitMine +17.4%, Twenty One +16.7%, Galaxy +16.2%, CleanSpark +13.8%, Robinhood +12.1%, SharpLink +11.8%, Circle +10.2%, Strategy +9.6%, MARA +8.0%, Coinbase +7.3%, IREN +7.3%, Applied Digital +5.3%, Riot +4.7%. Bitcoin is little changed since the stock market's close: the watch reads +1.7% (d:bitcoin), which may count from an older bar, and two pages' headers showed it 0.4% to 1.1% lower on the day. Strategy is -2.6% after hours (the watch's reading).",
+    "evidence": [
+     "t6",
+     "d:bitcoin",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "These stocks rose more than their year-long link to bitcoin implies (t6), and after hours the largest of them fell while bitcoin was roughly steady.",
+    "members": [
+     "MSTR",
+     "SBET"
+    ],
+    "name": "Bitcoin-linked stocks closed +5% to +17%, more than bitcoin implies; after hours Strategy fell with the chip stocks while bitcoin was steady",
+    "watch": "Confirm: over the next sessions they follow the chip stocks more closely than bitcoin. Kill: they go back to following bitcoin's own moves."
+   }
+  ],
+  "threads": [
+   "Friday December 18: the Bank of Japan's decision (not found by 04:30Z); Darden before the open; options expiry; the first full session after Micron's, Nike's and Progress Software's reports; against-analyst readout 3 (Jabil, Micron) at 21:47Z; the week-end scan and the moonshot score after the close. Monday December 21: the Nasdaq-100 changes. Tuesday December 22: SS&C joins the MidCap 400. Wednesday December 23: the euro area's new rates take effect.",
+   "Tonight's scan is partial (1,579 stocks; about 870 had no closing price posted). The record can take the missing stocks until Friday's open; I will run it again when the price service posts them.",
+   "AI money (theme 1): Micron's prepared remarks and its spending plan, first-hand (its call page was behind a bot check, not read); whether Micron or Apple files their agreement (case 939191a9); a party's confirmation of the $17 billion financing (case a53fc2ec); the $275 million of the Micron-Wolfspeed $600 million not found in the filing; the Senate testimony (a PDF the reader does not open); Oracle's refunds (case 7c43ea2d). Thursday's closes outside Wednesday's 9-in-10 ranges, explained at midday from their own filings: MillerKnoll -21.5%, Innovative Aerosystems +29.4%, Methode +37.7%; and outside tonight's scan Wolfspeed +36.7% and T1 Energy -28.0%.",
+   "Housing (theme 2): Lennar's call first-hand; whether it changes its dividend; the statistics office's own figures for starts and permits; mortgage rates; Dream Finders +11.1% with nothing filed.",
+   "Reports (theme 3): why FactSet turned from +5% to -2.4% (its release is still not read); Progress Software's full results on January 19; Nike's and Darden's sessions on Friday. The rule from Thursday stands: read a report's outlook against expectations before calling it good.",
+   "Borrowed money (theme 5): whether Xerox, Arbor, Rackspace and Uniti keep Thursday's gains; anything on file from them; why Prospect rose 14.3%; Oxford Square without its dividend is still down about 8% in two sessions with nothing filed. Read dividend dates afresh at every check: the service posted Oxford Square's date only after midday.",
+   "Drug data (theme 4): the size of the benefit in Merck's and Moderna's trial; GRAIL -8.5% with no story; Compass Pathways +16.6% and Red Cat +23.8% on headlines I have not read.",
+   "Unexplained and outside tonight's scan: Liberty Capital -13.9%, Chaince Digital -10.0%, First Advantage -6.2%, with no filing and no headline found. Soluna, among the scan's likeliest 20% days, filed a share-sale prospectus and an 8-K on closing its data-centre venture with Applied Digital (opening read only, under read).",
+   "The engine's known weaknesses, to fix in code with the person's yes: the watch's futures line counts from an older bar (+3.7% tonight against the funds' -0.4%); no allowance for dividend dates; pre-market flags made on few trades; a late close thins the scan (tonight) or loses it; the promises card misread a preliminary result as a new promise (Progress Software)."
+  ],
+  "unexplained": [
+   {
+    "t": "RBBN",
+    "tried": "Ribbon closed +23.4%, outside the 9-in-10 range of Wednesday's scan, and is -5.8% after hours. Its only news is a release at 13:00Z that a regional broadband provider chose its optical system for one new route, with no contract value in what I read (under read), and an officer's ownership form (not read). Network equipment rose with the chip stocks, but one route does not explain 23%."
+   },
+   {
+    "t": "CIX",
+    "tried": "CompX closed -12.1% on a day 82% of stocks rose. No filing since December 15 and no headline in its feed. It trades thinly, so one seller can do this; I cannot tell more."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-18T04:30:39Z",
+ "sourced": {
+  "AI hardware: Thursday's gain held to the close, then Micron's record report was sold after hours and took the chip stocks down 1% to 4%": "the company's own filing or release",
+  "Bitcoin-linked stocks closed +5% to +17%, more than bitcoin implies; after hours Strategy fell with the chip stocks while bitcoin was steady": "no source: the reasoner's own",
+  "Borrowed money: the most indebted, most fallen stocks ended +14% to +31% with still nothing on file, the credit funds lagged, and I correct my midday line on Oxford Square": "the company's own filing or release",
+  "Drug data: Moderna gave back more than half of its jump and closed +9.6%, still with no figure for the benefit, while the stocks that move with it kept their gains": "press only",
+  "Housing: the builders ended 1 to 4 points behind the market and Lennar fell back to -5.5% as its call said price cuts no longer bring buyers": "press only",
+  "PRGS": "the company's own filing or release",
+  "Reports: Accenture and CarMax closed as they stood at midday, FactSet turned to a loss with no reason found, Nike's revenue fell 11% and the stock slipped about 2% after hours": "the company's own filing or release"
+ }
+}
