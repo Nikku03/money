@@ -914,3 +914,19 @@ calls).
 - Explorer Version 67 (2,452 stocks with a move from the 17:34Z check; the midday note's themes).
 - Engine weaknesses seen again: the futures line (+2.6%); SPY's dividend date; pre-market stray prints;
   the promises line on Progress; ePlus's industry too broad.
+
+## 2026-12-18 against-the-analysts readout 3 of 3 (fired 21:47Z)
+
+- Accounts re-read for the 24 companies (`brain ingest T --skip filings news prices`): new quarters for
+  AVGO and PLAB; MU's 10-Q (filed Dec 18) is not in the SEC's data feed yet (fetched fresh at 21:48Z),
+  JBL's and ADBE's accounts are not filed. `promises build` with no tickers: 1,302 promises of 29
+  companies. `against score`: recorded 24, judged 19, void 2; closer in 68% against 32%; median miss
+  0.87% against 1.56%; beat the analysts in 95%; ranges held 79% and 100%; under 30 judged lines it
+  says nothing yet.
+- By hand from the releases, labelled: Jabil $12,546M (brain closer; above the brain's 9-in-10 range),
+  Micron $63,610M (analysts closer; the brain 11.2% too high, below its 9-in-10 range), Adobe $6,866M
+  (analysts closer). With them: 22 companies, 14 to 8 (64%), median miss 1.06% against 1.68%, ranges
+  held 73% and 91%.
+- No code changed; `research/against_calls.jsonl` unchanged. JBL, MU and ADBE remain to be judged
+  officially once their accounts reach the feed.
+

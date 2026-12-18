@@ -162,7 +162,27 @@ idea at a time, checked against the memory bank first.
   PLAB $220.3M the brain closer, ADBE $6,866M the analysts closer. With those: 13 to 7. **Veeva is now void by
   the engine, wrongly in my view:** it takes Veeva's investor-day 8-K of Nov 5 (item 2.02; the CFO said results
   would "meet or exceed" guidance, no revenue given) for the results report. Left as recorded; a fix to the
-  judge's rule is a code change to ask the person about. Readout 3 on Dec 18 (JBL, MU).
+  judge's rule is a code change to ask the person about.
+  Readout 3 (Dec 18, the last scheduled; JBL reported Dec 16, MU Dec 17): accounts re-read for the 24
+  (new quarters arrived for AVGO and PLAB only), `promises build` (1,302 promises of 29 companies). As
+  printed: "Recorded 24, judged 19, void 2 (the report was out) / The habit's guess was closer in 68%,
+  the analysts in 32%; median miss 0.87% against 1.56%. The revenue beat the analysts in 95%. The 2-in-3
+  range held 79%, the 9-in-10 range 100%. / The second guess (the habit pulled in), 19 lines: closer
+  than the analysts in 68%, the analysts in 32%; median miss 1.22% (the plain habit 0.87%, the analysts
+  1.56%). Its 2-in-3 range held 89%, its 9-in-10 range 95%. / Under 30 judged lines this says nothing
+  yet." Official: brain closer 13 (BOX, OKTA, NTAP, FIVE, LULU, AVGO, PLAB, RBRK, ASAN, CRM, VSXY, PATH,
+  IOT), analysts 6 (MRVL, NCNO, CRDO, CXM, SIG, PL); void ZS, VEEV. By hand from releases (quarter not in
+  the SEC's data feed on Dec 18): JABIL $12,546M: brain $11,587M (8.3% low) closer than the analysts'
+  $11,014M (13.9% low), but ABOVE the brain's 9-in-10 range; MICRON $63,610M: the analysts' $61,756M
+  (3.0% low) closer than the brain's $71,615M (11.2% HIGH, below its 9-in-10 range; habit +16.4%; the
+  second guess $67,172M missed by 5.3%); ADBE $6,866M: analysts closer. With those three: 22 companies,
+  brain closer 14 (64%), analysts 8; median miss 1.06% against 1.68%; revenue beat the analysts in 21
+  of 22; the 2-in-3 range held 16 of 22 (73%), the 9-in-10 range 20 of 22 (91%). Both misses of the
+  9-in-10 range are the two AI-hardware companies of this batch, one each way: a large habit overshoots
+  (Micron), and a company in a demand surge outruns any habit (Jabil). STILL A TRIAL: under 30 judged
+  lines. To do when their accounts reach the feed (run `brain ingest T --skip filings news prices`,
+  `promises build`, `against score`): JBL, MU, ADBE. A fair test needs more companies: a paid Alpha
+  Vantage plan, or recording each season (next: late January to March).
 - S1 calls (`research/s1_calls.jsonl`, 27), predictions (`research/predictions.jsonl`, 31), M1 calls (99).
 
 ## The neuron ladder (2026-11-20, at the person's request; `docs/NEURONS.md`)
