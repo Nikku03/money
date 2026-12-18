@@ -604,8 +604,36 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T1331Z.json`, before Friday's open)
+## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T1734Z.json`, Friday midday)
 
+- Fri 2026-12-18, midday (watch 17:34Z against the Dec 17 scan, 2,452 stocks): SPY +1.2%, QQQ +1.3%,
+  IWM +1.2%, VIX -11.4%; MARKET-WIDE MOVE flagged; 4 outside 9-in-10 (PRGS -19.0%, PWP -19.0%, DRI
+  +7.2%, PLUS +6.7%), 47 outside 2-in-3. The day turned from mixed to a third day of rally. Note
+  (no calls): (1) AI hardware (reported): the selling narrowed to MEMORY (Micron -7.9%, about 1.3%
+  below Wednesday's close; SanDisk -9.0%, WD -5.3%, Seagate -4.2%) while Nvidia, AMD, Dell, Apple,
+  Microsoft rose; reported reason: Micron's remark on near-term NAND demand and spot NAND -20% in a
+  week; my reading: a memory-price matter, not an AI-demand one (inferred); Credo and Applied Opto fell
+  too. (2) Households that still spend (verified): DARDEN +7.2% (Uber delivery deal, Olive Garden),
+  restaurants +4.2% median; CARNIVAL +6.8% with Royal Caribbean +6.4%, Norwegian +6.2% on record
+  bookings and $7.7bn of deposits though its quarter and guide were under estimates (case 5c2d8eed, 3
+  of 4 parts first-hand); consumer sentiment 56.4, a 10-month high. MY MORNING TEST ON CARNIVAL DID
+  NOT HOLD as written (it followed bookings, not the earnings outlook). Jack in the Box +14.9%, no
+  news (debt-amplified, inferred). Nike -3.9%. (3) Security software and IT services +5% to +10%
+  (inferred): analysts' 2027 outlooks, Palo Alto's purchase, Google's security model; Accenture +5.9%
+  on two upgrades; ePlus +6.7% with its group, no news; may be expiry-day positioning. (4) Big
+  purchases on credit (inferred): Winnebago recovered to -1.1%, Thor +3.2% (my read-through FAILED);
+  builders 1 to 4 points behind the market again; Dream Finders -9.6%. (5) Relief, not news
+  (inferred): Arbor +16.3% (+48% in two sessions, nothing filed), Cogent +8.2%, quantum stocks +8% to
+  +12%, credit funds catching up; my 'fades within days' guess wrong so far. (6) Bitcoin stocks split:
+  miners and brokers up with the market, Strategy -2.0% with bitcoin. Singles: PROGRESS -19.0%
+  (verified; shares now worth about its $1.2bn debt), PERELLA WEINBERG -19.0% (press only: two senior
+  healthcare bankers reported leaving; case 4928d09d; -28% in two sessions), BLACKBERRY +14.9% from
+  -5.0% pre-open (verified; record QNX, year raised), T1 ENERGY -13.6% (about 38% under its sale
+  price), Ryman -6.0% (kept its Opry business, cut that unit's outlook), Brink's +4.7%. Unexplained:
+  Oxford Square -8.3% (about 16% in three sessions, nothing filed), 8x8 -13.7%, Praxis -10.7%,
+  Chaince -14.0%, Charter +7.1%, Dana, Vita Coco, RealReal, Bristow, Grindr, Supernus, Coke
+  Consolidated. This morning's four unexplained pre-market moves all reverted (stray prints).
+  Explorer Version 67. Desk score unchanged (7 judged, 5 right, Brier 0.209; says nothing under 30).
 - Fri 2026-12-18, before the open (watch 13:31Z against the full Dec 17 scan, 2,452 stocks): SPY -0.6%,
   QQQ -0.6%, IWM -0.1%, VIX +1.7%; a page had S&P futures -0.2%, Nasdaq -0.5% (SPY's own dividend date
   is today, my inference for the gap; the service had not posted it). 1 outside 9-in-10 (PROGRESS

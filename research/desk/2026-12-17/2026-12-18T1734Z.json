@@ -1,0 +1,864 @@
+{
+ "asof": "2026-12-17",
+ "at": "2026-12-18T17:34:53Z",
+ "calls": [],
+ "case_sha": "c9f186ec52503c3d",
+ "check": "2026-12-18T1734Z",
+ "claims_noted": 17,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ATEN, TENB, CSCO, RPD, OSPN, FTNT, FFIV, QLYS (ATEN~FFIV by p:ATEN~FFIV; ATEN~FTNT by p:ATEN~FTNT; CSCO~FFIV by p:CSCO~FFIV; RPD~TENB by p:RPD~TENB; OSPN~RPD by p:OSPN~RPD; FTNT~TENB by p:FTNT~TENB; FFIV~FTNT by p:FFIV~FTNT; FFIV~TENB by p:FFIV~TENB; QLYS~TENB by p:QLYS~TENB; QLYS~RPD by p:QLYS~RPD)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.01 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +1.7% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.2% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.9% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -0.7% since the close (its usual day: 3.7%)"
+  },
+  "e:BB": {
+   "text": "BB expected: before the report: into the report it ran up: +2.5 of its usual months against the market over 21 sessions (+0.9 over 5, +1.6 over 63); 9% below its 52-week high; its usual report move 11.1%, last 4.5%; at its last eight reports it rose 62% of the time, mean +0.65 of its usual move; VIX 20.4, the market -1.8% over the last month. Of the 100 most similar past setups, 50% rose on the report session (all reports 51%), mean -1.21%; their kinds: priced in 42, confirmed 35, no reaction 23"
+  },
+  "e:DRI": {
+   "text": "DRI expected: before the report: into the report it kept close to the market: +0.2 of its usual months against the market over 21 sessions (-0.7 over 5, +1.2 over 63); 5% below its 52-week high; its usual report move 4.1%, last 6.2%; at its last eight reports it rose 62% of the time, mean +0.18 of its usual move; VIX 20.4, the market -1.8% over the last month. Of the 100 most similar past setups, 57% rose on the report session (all reports 51%), mean +0.33%; their kinds: surprise up 50, surprise"
+  },
+  "e:PRGS": {
+   "text": "PRGS expected: before the report: into the report it kept close to the market: -0.6 of its usual months against the market over 21 sessions (-0.2 over 5, -0.1 over 63); 20% below its 52-week high; its usual report move 9.9%, last 7.2%; at its last eight reports it rose 50% of the time, mean +0.01 of its usual move; VIX 20.4, the market -1.8% over the last month. Of the 100 most similar past setups, 44% rose on the report session (all reports 51%), mean -1.26%; their kinds: surprise down 40, surp"
+  },
+  "f:BB:1": {
+   "text": "BB results report (8-K 2.02) at 2026-12-17T22:13Z: December 17, 2026 -- Exhibit 99.1 December 17, 2026 BlackBerry Reports Third Quarter Fiscal Year 2027 Results \u2022Revenue increased 15% year-over-year to $164 million \u2022QNX delivered record quarterly revenue of $93 million, up 35% year-over year, and achieved greater than Rule of 401 performance \u2022Adjusted EBITDA grew 81% year-over-year, representing a 32% margin and together with revenue growth resulted in BlackBerry\u2019s third consecutive Rule of 401 ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm"
+  },
+  "f:DRI:1": {
+   "text": "DRI results report (8-K 2.02) at 2026-12-18T12:04Z: Darden Restaurants Reports Fiscal 2027 Second Quarter Results; -- Exhibit 99.1 Darden Restaurants Reports Fiscal 2027 Second Quarter Results; Declares Quarterly Dividend; and Updates Fiscal 2027 Outlook ORLANDO, Fla., December 18, 2026 /PRNewswire/ -- Darden Restaurants, Inc. (NYSE:DRI) today reported its financial results for the second quarter ended November 29, 2026. Second Quarter 2027 Financial Highlights \u2022Total sales increased 6.0% to $3.",
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm"
+  },
+  "f:PRGS:1": {
+   "text": "PRGS results report (8-K 2.02) at 2026-12-17T21:06Z: P R E S S A N N O U N C E M E N T -- Exhibit 99.1 P R E S S A N N O U N C E M E N T Progress Software Announces Preliminary Fourth Quarter and Fiscal Year 2026 Results Full Quarterly Results to be Announced January 19, 2027 BURLINGTON, Mass., December 17, 2026 \u2014 Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced preliminary, unaudited financial results for its fourth quarter and fiscal year ended November 3",
+   "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm"
+  },
+  "g:3576": {
+   "text": "Computer Communications Equipment: the median of its 8 checked stocks moved +4.7%"
+  },
+  "g:3577": {
+   "text": "Computer Peripheral Equipment, NEC: the median of its 8 checked stocks moved +4.0%"
+  },
+  "g:5812": {
+   "text": "Retail-Eating  Places: the median of its 23 checked stocks moved +4.2%"
+  },
+  "g:5961": {
+   "text": "Retail-Catalog & Mail-Order Houses: the median of its 10 checked stocks moved +3.9%"
+  },
+  "g:7373": {
+   "text": "Services-Computer Integrated Systems Design: the median of its 16 checked stocks moved +3.6%"
+  },
+  "g:8742": {
+   "text": "Services-Management Consulting Services: the median of its 10 checked stocks moved +3.6%"
+  },
+  "g:PRGS": {
+   "text": "PRGS promised: its new promise for the next quarter is $288.0 million, which asks for +16% over the year-ago quarter after -2% in its last quarter on file; its promise for the year is $1.03 billion. Read by fixed rules from its releases (docs/PROMISES.md): check the figures against the release. Tests: the habit carries to the next delivery (G1a PASS, G2a PASS); the stock's next five sessions follow the delivery (G2c FAIL) or the change in the year's promise (G2d FAIL)"
+  },
+  "h:JACK": {
+   "text": "JACK against the market, last sessions: 12-11 -1.2%, 12-14 -2.8%, 12-15 -6.7%, 12-16 -3.2%, 12-17 -1.8%"
+  },
+  "h:PWP": {
+   "text": "PWP against the market, last sessions: 12-11 -1.0%, 12-14 +3.1%, 12-15 -5.7%, 12-16 +2.9%, 12-17 -10.8%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +1.2%, Nasdaq 100 (QQQ) +1.3%, Russell 2000 (IWM) +1.2%, S&P 500 futures +2.6%, VIX -11.4% (in session)"
+  },
+  "m:ATEN": {
+   "text": "ATEN (A10 Networks, Inc.; Computer Communications Equipment) +9.5% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:BB": {
+   "text": "BB (BLACKBERRY Ltd; Services-Prepackaged Software) +14.9% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:BCO": {
+   "text": "BCO (BRINKS CO; Arrangement of  Transportation of  Freight & Cargo) +4.7% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:CDW": {
+   "text": "CDW (CDW Corp; Retail-Catalog & Mail-Order Houses) +5.4% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:CSCO": {
+   "text": "CSCO (CISCO SYSTEMS, INC.; Computer Communications Equipment) +5.5% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:DRI": {
+   "text": "DRI (DARDEN RESTAURANTS INC; Retail-Eating  Places) +7.2% since the close (in session), OUTSIDE its 9-in-10 range (-3%..+4%)"
+  },
+  "m:FFIV": {
+   "text": "FFIV (F5, INC.; Computer Communications Equipment) +6.4% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:FTNT": {
+   "text": "FTNT (Fortinet, Inc.; Computer Peripheral Equipment, NEC) +6.5% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:JACK": {
+   "text": "JACK (JACK IN THE BOX INC; Retail-Eating  Places) +14.9% since the close (in session), outside its 2-in-3 range (-9%..+10%)"
+  },
+  "m:OSPN": {
+   "text": "OSPN (OneSpan Inc.; Services-Computer Integrated Systems Design) +6.7% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:PLUS": {
+   "text": "PLUS (EPLUS INC; Wholesale-Computers & Peripheral Equipment & Software) +6.7% since the close (in session), OUTSIDE its 9-in-10 range (-3%..+4%)"
+  },
+  "m:PRGS": {
+   "text": "PRGS (PROGRESS SOFTWARE CORP /MA; Services-Prepackaged Software) -19.0% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:PWP": {
+   "text": "PWP (Perella Weinberg Partners; Finance Services) -19.0% since the close (in session), OUTSIDE its 9-in-10 range (-9%..+12%)"
+  },
+  "m:QLYS": {
+   "text": "QLYS (QUALYS, INC.; Services-Prepackaged Software) +7.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:RCL": {
+   "text": "RCL (ROYAL CARIBBEAN CRUISES LTD; Water Transportation) +6.4% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:RHP": {
+   "text": "RHP (Ryman Hospitality Properties, Inc.; Real Estate Investment Trusts) -6.0% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:RPD": {
+   "text": "RPD (Rapid7, Inc.; Services-Prepackaged Software) +10.6% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:SSNC": {
+   "text": "SSNC (SS&C Technologies Holdings Inc; Services-Prepackaged Software) +5.1% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:TENB": {
+   "text": "TENB (Tenable Holdings, Inc.; Services-Prepackaged Software) +9.1% since the close (in session), outside its 2-in-3 range (-6%..+6%)"
+  },
+  "n:JACK": {
+   "text": "JACK accounts: market value $227.6 m; long-term debt $1.5 bn (2026-07-05)"
+  },
+  "n:PRGS": {
+   "text": "PRGS accounts: market value $1.5 bn; cash and equivalents $113.7 m (2026-08-31; investments not counted); long-term debt $1.2 bn (2026-08-31); revenue $999.9 m over the four quarters to 2026-08-31; net income $92.4 m over the four quarters to 2026-08-31"
+  },
+  "n:PWP": {
+   "text": "PWP accounts: market value $981.3 m; cash and equivalents $149.9 m (2026-09-30; investments not counted); revenue $776.0 m over the four quarters to 2026-09-30; net income $33.7 m over the four quarters to 2026-09-30"
+  },
+  "p:BB~FTNT": {
+   "text": "BB and FTNT: market-adjusted daily returns correlated 0.39 over the last 250 sessions; FTNT +6.5% since the close"
+  },
+  "p:DRI~BLMN": {
+   "text": "DRI and BLMN: market-adjusted daily returns correlated 0.59 over the last 250 sessions; BLMN +5.2% since the close"
+  },
+  "p:PLUS~CDW": {
+   "text": "PLUS and CDW: market-adjusted daily returns correlated 0.39 over the last 250 sessions; CDW +5.4% since the close"
+  },
+  "p:PLUS~CNXN": {
+   "text": "PLUS and CNXN: market-adjusted daily returns correlated 0.55 over the last 250 sessions; CNXN +3.9% since the close"
+  },
+  "p:PLUS~NSIT": {
+   "text": "PLUS and NSIT: market-adjusted daily returns correlated 0.42 over the last 250 sessions; NSIT +4.7% since the close"
+  },
+  "p:PLUS~SCSC": {
+   "text": "PLUS and SCSC: market-adjusted daily returns correlated 0.52 over the last 250 sessions; SCSC +4.9% since the close"
+  },
+  "p:PRGS~CRM": {
+   "text": "PRGS and CRM: market-adjusted daily returns correlated 0.55 over the last 250 sessions; CRM -0.7% since the close"
+  },
+  "p:PWP~EVR": {
+   "text": "PWP and EVR: market-adjusted daily returns correlated 0.48 over the last 250 sessions; EVR +1.8% since the close"
+  },
+  "p:QLYS~TENB": {
+   "text": "QLYS and TENB: market-adjusted daily returns correlated 0.80 over the last 250 sessions; TENB +9.1% since the close"
+  },
+  "p:RHP~HST": {
+   "text": "RHP and HST: market-adjusted daily returns correlated 0.69 over the last 250 sessions; HST +0.4% since the close"
+  },
+  "p:RPD~TENB": {
+   "text": "RPD and TENB: market-adjusted daily returns correlated 0.69 over the last 250 sessions; TENB +9.1% since the close"
+  },
+  "p:SSNC~ACN": {
+   "text": "SSNC and ACN: market-adjusted daily returns correlated 0.65 over the last 250 sessions; ACN +5.9% since the close"
+  },
+  "s1": {
+   "text": "2026-12-18T15:35Z www.proactiveinvestors.com: Progress Software shares tumble as cautious customers delay deals -- Progress Software (NASDAQ:PRGS) shares fell 18% to $30.63 on Friday morning after the company released preliminary results showing revenue below forecasts for both the fiscal fourth quarter and fiscal 2026. The AI infrastructure software provider expects quarterly revenue of approximately $288...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-18T11:45Z finance.yahoo.com: Ryman Hospitality Properties, Inc. Provides 2026 Business Update; Concludes Strategic Evaluation For its Opry Entertainment Group Business -- NASHVILLE, Tenn., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Ryman Hospitality Properties, Inc. (NYSE: RHP), a leading lodging real estate investment trust (\u201cREIT\u201d) specializing in group-oriented, upscale convention center resorts and entertainment experiences, today provided a business update and announced that it has concluded",
+   "url": "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-18T16:27Z www.tikr.com: BlackBerry Soars 12% on Record QNX Quarter as CEO Sees \u201cCompounding Waves of Growth\u201d -- Key TakeawaysBlackBerry shares jumped 12% after fiscal third-quarter revenue rose 15% to $163. 7 million on a record QNX quarter.",
+   "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth?ref=yahoofinance&tlnk=yf-261218-88mm93jh&.tsrc=rss"
+  },
+  "s15": {
+   "text": "2026-12-18T15:33Z financialpost.com: BlackBerry shares surge after it hikes earnings outlook for third quarter in a row -- Revenue in its QNX software division climbed 35% to a record US$92.7 million",
+   "url": "https://financialpost.com/technology/blackberry-hikes-earnings-outlook/?.tsrc=rss"
+  },
+  "s23": {
+   "text": "2026-12-18T16:57Z www.tikr.com: Royal Caribbean Soars 7% as Carnival CEO Sees Bookings Stretch to \u201cUnprecedented Levels\u201d -- Key TakeawaysRoyal Caribbean shares rose 7% after Carnival reported record bookings for 2027 and 2028 at historically high prices. Carnival\u2019s earnings guidance for the first quarter and for 2027 came in below analysts\u2019 estimates, but investors bought the demand news anyway, and Norwegian Cruise Line rose too.",
+   "url": "https://www.tikr.com/blog/royal-caribbean-soars-7-as-carnival-ceo-sees-bookings-stretch-to-unprecedented-levels?ref=yahoofinance&tlnk=yf-261218-xpv848v9&.tsrc=rss"
+  },
+  "s26": {
+   "text": "2026-12-18T12:00Z finance.yahoo.com: Brink\u2019s Agrees to Sell NoteMachine/TestLink UK to Hyosung -- CMA has accepted in principle the sale as a remedy for Brink\u2019s agreement to acquire NCR Atleos European Commission granted unconditional approval for NCR Atleos transaction Acquisition of NCR Atleos remains on track to close in early January 2027, subject to remaining closing conditions RICHMOND, Va., Dec. 18, 2026 (GLOBE NEWSWIRE) -- The Brink\u2019s Company (NYSE: BCO) (\u201cBrink\u2019s\u201d or \u201cthe Company\u201d) an",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brink-agrees-sell-notemachine-testlink-120000633.html?.tsrc=rss"
+  },
+  "s28": {
+   "text": "2026-12-18T16:45Z finance.yahoo.com: Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage) -- The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open.",
+   "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-18T09:15Z finance.yahoo.com: Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings -- Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-18T16:22Z finance.yahoo.com: Perella Weinberg shares plunge 28% as top bankers reportedly head to Evercore -- Investing.com -- Perella Weinberg Partners (NASDAQ: PWP) shares plunged 28% on Friday after a Financial Times report said the investment bank could lose two senior bankers to rival Evercore, raising concerns about the future of its healthcare advisory business.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-shares-plunge-28-162225262.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-18T16:21Z finance.yahoo.com: Darden Restaurants stock soars to a record high as Olive Garden partners with Uber Eats -- Olive Garden is coming to Uber Eats.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-18T15:39Z finance.yahoo.com: Olive Garden Is Back. That\u2019s Great News for Darden Stock. -- A rebound at Olive Garden and an exclusive Uber Eats delivery deal are helping investors look past Darden\u2019s slight earnings miss.",
+   "url": "https://finance.yahoo.com/m/8fd21bff-0803-373b-97a6-ed5822c840bb/olive-garden-is-back.-that%E2%80%99s.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-18T1331Z), theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\": What changed since last night's note (t1): the selling of Micron did not deepen and did not reverse. The watch reads Micron -6.1% and SanDisk -6.1%; Dell -3.7%, Intel -3.1%, Super Micro -2.5%, Lam -2.4%, Marvell -2.3%, Teradyne -2.0%"
+  },
+  "t2": {
+   "text": "the last note (2026-12-18T1331Z), theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\": Darden reported at 12:00Z (f:DRI:1, read in full under read): sales +6.0% to $3.29 billion; sales at restaurants open a year +3.0%, or +3.6% on matching weeks, led by Olive Garden (+5.2% on matching weeks) while fine dining fell 0.6% on that basis; earnings per share of $2.21, +6.3%. "
+  },
+  "t3": {
+   "text": "the last note (2026-12-18T1331Z), theme 'Big purchases on credit: Winnebago -6.0% on a 9.9% fall in revenue and a forecast of fewer vehicles shipped in 2027; the home builders are flat before the open': What changed since last night's note (t2): nothing among the builders, which read between -0.0% and +0.4% before the open (the watch's readings; Lennar +0.1%), with the 10-year yield unchanged (d:10-year yield). The new piece is Winnebago's report at 12:00Z (its release as a news site carries it,"
+  },
+  "t4": {
+   "text": "the last note (2026-12-18T1331Z), theme \"Bitcoin-linked stocks are 3% to 8% lower before the open with bitcoin about 2% to 3% lower, a larger fall than the chip stocks'\": What changed since last night's note (t6): bitcoin fell. The watch reads it -1.9% since the stock market's close (d:bitcoin); a page header had it about 3% lower on the day and under $45,000 (under read). The stocks tied to it read Strive -7.7%, Strategy -6.0%, BitMine -5.3%, Circle -5.3%, MARA -4.2%, Coinbase -4.1%, SharpLink "
+  },
+  "t5": {
+   "text": "the last note (2026-12-18T1331Z), theme \"Borrowed money: Thursday's largest risers mostly hold before the open, still with nothing on file, and Oxford Square's +5.8% reading is not to be trusted\": What changed since last night's note (t5): little. Xerox is -3.9% after Thursday's +30.9%, Cogent -2.4% after +11.9%, Icahn Enterprises -1.9%, Rackspace -1.6% after +20.2%, Prospect -1.2%, Uniti -0.5%, Arbor +1.2% after +27.4% (the watch's readings before the open). None of them has filed anything sinc"
+  },
+  "x:BB": {
+   "text": "BB: the market carried +2.4% (beta 2.00); its industry (Services-Prepackaged Software, 104 stocks) moved +1.4%; left over after the market and its drivers +12.4%"
+  },
+  "x:BCO": {
+   "text": "BCO: the market carried +0.7% (beta 0.56); its industry (Transportation services (broad), 12 stocks) moved +0.6%; left over after the market and its drivers +4.0%"
+  },
+  "x:DRI": {
+   "text": "DRI: the market carried +0.4% (beta 0.32); its industry (Retail-Eating  Places, 22 stocks) moved +3.8%; left over after the market and its drivers +6.8%"
+  },
+  "x:JACK": {
+   "text": "JACK: the market carried +1.3% (beta 1.08); its industry (Retail-Eating  Places, 22 stocks) moved +3.8%; left over after the market and its drivers +13.6%"
+  },
+  "x:PLUS": {
+   "text": "PLUS: the market carried +1.0% (beta 0.87); its industry (Wholesale, durable goods (broad), 32 stocks) moved +1.7%; left over after the market and its drivers +5.6%"
+  },
+  "x:PRGS": {
+   "text": "PRGS: the market carried +0.4% (beta 0.34); its industry (Services-Prepackaged Software, 104 stocks) moved +1.5%; left over after the market and its drivers -19.4%"
+  },
+  "x:PWP": {
+   "text": "PWP: the market carried +1.4% (beta 1.17); its industry (Finance Services, 34 stocks) moved +1.4%; left over after the market and its drivers -20.4%"
+  },
+  "x:RCL": {
+   "text": "RCL: the market carried +1.9% (beta 1.54); 10-year yield carried -0.2% (-15.90% per point, t -4.8); its industry (Water transportation (broad), 8 stocks) moved +2.4%; left over after the market and its drivers +4.8%"
+  },
+  "x:RHP": {
+   "text": "RHP: the market carried +0.7% (beta 0.57); 10-year yield carried -0.1% (-6.28% per point, t -3.2); its industry (Real Estate Investment Trusts, 116 stocks) moved +0.6%; left over after the market and its drivers -6.6%"
+  }
+ },
+ "note": {
+  "backdrop": "Midday on Friday (read at 17:34Z). The market turned since this morning's note: it opened mixed and is now in a third day of rally. The funds read S&P 500 +1.2%, Nasdaq 100 +1.3%, Russell 2000 +1.2% and the VIX -11.4%, and the watch flags a market-wide move, which means every range in the scan is likely too narrow until the next scan (k). A news page's header had the index itself about 1.5% higher at the same time (under read); I take the S&P 500 fund's smaller figure to be its quarterly dividend date, as this morning (my inference; the engine makes no allowance for it). The watch's futures line (+2.6%) counts from an older bar and is not to be used. Three things turned the morning, in my reading. First, the selling after Micron's report stayed inside the memory makers and did not spread (theme 1). Second, the day's reports were about households that are still spending: Darden and, at 14:16Z, Carnival (theme 2). Third, at 15:00Z the final December reading of consumer sentiment came in at 56.4, a ten-month high, above the first reading of 55.7 and November's 51.5, with expected inflation a year ahead down to 3.5% from 3.7% (under read). No source I read ranks these three; the order is mine. Bond yields did not move (the 10-year +0.01 point), oil is flat, and gold is 1.9% lower, a full usual day for it, on a day when fear is leaving (the gold link is my inference). Bitcoin reads +1.7% since the stock market's close on the watch and about 1% lower on the calendar day on a page header: two different starting points. By the scan's measure the day is busy but not extreme: 4 of 2,452 stocks are outside their 9-in-10 range and 47 outside their 2-in-3 range; of the 47, the watch puts 29 down to the stock's own move with no news found, 12 to its own news and 6 to its industry. The four small stocks I listed as unexplained before the open (Ceva -9.0%, Farmers National -5.0%, Postal Realty -3.3%, Fidus -2.8%) now read +0.4%, +0.9%, +0.8% and -0.1%: those pre-market readings were a few stray trades, as I suspected, and carried no news. Still ahead today: the quarterly options expiry and the index changes at the close, so closing prices will carry trading that has nothing to do with news.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "d:10-year yield",
+   "s28",
+   "s32",
+   "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+   "https://finance.yahoo.com/economy/article/consumer-sentiment-jumps-to-10-month-high-as-americans-report-tentative-optimism-152241481.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-18T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-18T17:16:00Z",
+    "quote": "US stocks staged a third-day rally Friday after trading mixed in premarket hours",
+    "says": "A live market page at about 17:16Z: US stocks rose for a third day after a mixed pre-market; its header had the S&P 500, the Dow and the Nasdaq each about 1.4% to 1.5% higher, Micron about 7.6% lower and bitcoin about 1.2% lower on the day.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:22:00Z",
+    "quote": "Overall consumer sentiment jumped to a 10-month high of 56.4 in December, above the preliminary reading of 55.7",
+    "says": "The University of Michigan's final December consumer sentiment reading was 56.4, a ten-month high, against a first reading of 55.7 and 51.5 in November; expected inflation for the year ahead fell to 3.5% from 3.7%.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/article/consumer-sentiment-jumps-to-10-month-high-as-americans-report-tentative-optimism-152241481.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T17:02:00Z",
+    "quote": "TrendForce spot data showed 512-gigabit TLC NAND wafers down 20.46% in the week to December 7",
+    "says": "A news page on the memory makers after Micron's report: Micron's chief executive named export licensing, data-centre financing and consumer weakness as weighing more on near-term demand for NAND memory; a market researcher's spot price for a common NAND wafer fell 20.46% in the week to December 7; memory makers' shares fell in Seoul and New York.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-move-lower-micron-170212616.html"
+   },
+   {
+    "direction": "none",
+    "quote": "Applied Optoelectronics fell on the same news, while Dell and Super Micro held up.",
+    "says": "A news page: Credo fell about 5% and Applied Optoelectronics about 6% after Micron's outlook, though Credo sells no memory; the server makers Dell and Super Micro held up.",
+    "ticker": "CRDO",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T14:16:00Z",
+    "quote": "Record booked positions at historically high prices (in constant currency) for both 2027 and 2028, with nearly two-thirds of 2027 already on the books.",
+    "says": "Carnival's results release (exhibit to its 8-K): fourth-quarter adjusted earnings of $0.24 a share on record revenue of $6.46 billion; fuel expense of $668 million against $425 million a year earlier; record booked positions for 2027 and 2028 at historically high prices, with nearly two thirds of 2027 already booked; customer deposits at a fourth-quarter record of $7.7 billion; debt reduced by $3.6 billion in the year; the quarterly dividend raised from $0.15 to $0.20; for 2027, better operations worth $0.40 a share against $0.18 lost to currency and a change to its loyalty programme; first-quarter net yields seen about 0.9% lower.",
+    "ticker": "CCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T14:51:00Z",
+    "quote": "For the first quarter of 2027, Carnival guided for adjusted EPS of approximately $0.07, below the analyst consensus of $0.10.",
+    "says": "A news page: Carnival's quarter was $0.01 under the analysts' $0.25 and its revenue a little under their $6.5 billion; its guide for the first quarter (about $0.07) and for 2027 (about $2.50) were both under the analysts' figures ($0.10 and $2.57).",
+    "ticker": "CCL",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:57:00Z",
+    "quote": "but investors bought the demand news anyway, and Norwegian Cruise Line rose too",
+    "says": "A news page: Royal Caribbean and Norwegian rose about 7% with Carnival after Carnival reported record bookings; Carnival's earnings guidance was under estimates, and investors bought the demand news anyway.",
+    "ticker": "RCL",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/royal-caribbean-soars-7-as-carnival-ceo-sees-bookings-stretch-to-unprecedented-levels"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:21:00Z",
+    "quote": "For the full year ending in May, Darden now guides for earnings of $11.20 to $11.35 per share, up from its prior outlook of $11.10 to $11.35.",
+    "says": "A news page: Darden rose to a record high; revenue of $3.29 billion against $3.27 billion expected, earnings of $2.21 a share against $2.25 expected; the year's earnings range is now $11.20 to $11.35 from $11.10 to $11.35; Olive Garden will be its first brand on Uber's delivery service, from early 2027.",
+    "ticker": "DRI",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html"
+   },
+   {
+    "direction": "up",
+    "quote": "Accenture shares jumped 6% after Jefferies and William Blair upgraded the stock.",
+    "says": "A news page: Accenture rose about 6% after two brokers raised their ratings the day after its report; bookings were 1.1 times revenue.",
+    "ticker": "ACN",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/accenture-soars-6-on-twin-upgrades-as-jefferies-says-ai-is-getting-harder-for-clients-to-ignore"
+   },
+   {
+    "direction": "none",
+    "quote": "Nike stock fell 4% after its fiscal second-quarter revenue dropped 11% to $11.0 billion, and Greater China fell 29%.",
+    "says": "A news page: Nike fell about 4% after revenue fell 11% to $11.0 billion and Greater China fell 29%; its kept guidance for the year leaves at most $0.51 a share for the second half.",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:22:00Z",
+    "quote": "could lose two senior bankers to rival Evercore, raising concerns about the future of its healthcare advisory business",
+    "says": "A news page citing a newspaper's report from unnamed sources: Perella Weinberg could lose two senior bankers of its healthcare advisory practice to a rival; the shares fell as much as 28% in the session, their largest fall within a day on record. No company statement is quoted.",
+    "ticker": "PWP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-shares-plunge-28-162225262.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-18T12:17:00Z",
+    "quote": "Wells Fargo expects cybersecurity companies, frontier artificial intelligence (AI) labs and vertical software providers to be among the winners in the software sector in 2027",
+    "says": "A news page on a bank's 2027 outlook for software: it expects security companies, the AI laboratories and software for single industries to be the winners, raised its targets on CrowdStrike, Palo Alto and Zscaler, and stays selective on software because the AI laboratories are taking a growing share of companies' technology budgets.",
+    "ticker": "CRWD",
+    "tier": "opinion",
+    "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T14:07:00Z",
+    "quote": "announced a deal to acquire Clutch Security to tackle non-human identity and AI agent risks",
+    "says": "A news page: Palo Alto Networks announced a deal to buy a small company that secures the identities of machines and AI agents; no price is given.",
+    "ticker": "PANW",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T14:38:00Z",
+    "quote": "CrowdStrike (CRWD) and Zscaler (ZS) are among the partners Google says tested it",
+    "says": "A news page: Google unveiled an AI model built for security work; Palo Alto, CrowdStrike and Zscaler are among the partners it says tested it; Google also owns a security company that helped build it, so it is both their supplier and their rival.",
+    "ticker": "PANW",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/gemini-titanium-cybersecurity-model-palo-alto-rival"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:27:00Z",
+    "quote": "the fiscal 2027 adjusted EPS outlook went to $0.25-$0.26 from $0.19-$0.22",
+    "says": "A news page: BlackBerry rose about 12% after slipping after hours; revenue +15% to $163.7 million, its car-software unit +35% to a record $92.7 million; the year's adjusted earnings outlook raised to $0.25-$0.26 a share from $0.19-$0.22; its fourth-quarter revenue guide of $155 to $163 million is under the $165.0 million analysts expected; its secure-communications revenue fell 9%.",
+    "ticker": "BB",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T11:45:00Z",
+    "quote": "has decided to retain its controlling ownership interest in OEG rather than pursue a transaction at this time",
+    "says": "Ryman Hospitality's own release, as a news site carries it: it ended its search for a partner for its Opry entertainment business and keeps control of it; it lowered that business's 2026 outlook (fewer shows at its venues, a slow start in Las Vegas) while its hotels did better than expected; the midpoints of its guidance for net income and adjusted EBITDAre are unchanged and that for adjusted funds from operations is raised.",
+    "ticker": "RHP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:35:00Z",
+    "quote": "falling $9 million short of the lower end of its previous forecast of $297 million to $305 million",
+    "says": "A news page: Progress Software fell about 18% after preliminary results: quarterly revenue of about $288 million, $9 million under the low end of its own forecast; adjusted earnings of about $1.37 a share, above its forecast; customers delayed deals.",
+    "ticker": "PRGS",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T12:32:00Z",
+    "quote": "The combined public offering price for each Share and accompanying Common Warrant to purchase two Warrant Shares is $1.08",
+    "says": "T1 Energy's prospectus supplement: shares and pre-funded warrants sold at $1.08, each with a seven-year warrant for two more shares at the same price.",
+    "ticker": "TE",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/ea0315572-03.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:50:00Z",
+    "quote": "showing the rally is sector-wide rather than IonQ-specific",
+    "says": "A news page: the quantum-computing stocks rose together; Rigetti and D-Wave rose more than IonQ and remain 43% and 61% lower this year. It gives no cause for the day.",
+    "ticker": "IONQ",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/18/ionq-is-down-20-in-2026-despite-todays-8-jump-as-quantum-stocks-rally-what-will-it-take-to-get-ionq-stock-back-to-45/"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "About 1.9 times its usual report move of 9.9% (e:PRGS). The proportion that matters is its debt: $1.2 billion of long-term debt against a market value of $1.5 billion before the fall (n:PRGS), so after -19% the shares are worth about as much as the debt (1.5 x 0.81 = 1.2, my arithmetic). A company that grows by buying others with borrowed money is judged on revenue arriving on time; a 3% shortfall in revenue moved the shares 19%. Full results come on January 19. Its software partners are flat (p:PRGS~CRM), so this is its own. The engine's promises line reads the preliminary $288 million as a new promise (g:PRGS): that is a misreading, noted for a fix.",
+    "cause": "Progress Software is -19.0%, deeper than before the open (-13.4%) and than after hours (-17.8%), outside its 9-in-10 range of -5% to +6% (m:PRGS). The cause is its own preliminary results, on file since Thursday evening (f:PRGS:1): quarterly revenue of about $288 million, $9 million under the low end of its own forecast, with adjusted earnings above its forecast; a news page says customers delayed deals (under read; s1). Nothing new has been filed today.",
+    "evidence": [
+     "m:PRGS",
+     "x:PRGS",
+     "e:PRGS",
+     "n:PRGS",
+     "f:PRGS:1",
+     "s1",
+     "p:PRGS~CRM",
+     "g:PRGS",
+     "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html"
+    ],
+    "kind": "verified",
+    "t": "PRGS"
+   },
+   {
+    "beneath": "An advisory firm owns little but its people's relationships: when senior bankers leave, the fees their clients pay can leave with them, and the page reports the worry that others follow. The page gives no figure for how much of the firm's $776 million of yearly revenue (n:PWP) the healthcare practice brings, so I cannot say whether -19% is in proportion. It also fell 10.8% on Thursday (h:PWP), which makes about -28% in two sessions (0.892 x 0.81 = 0.723, my arithmetic); whether Thursday's fall was the same news reaching the price early I cannot tell, and no source says. Its partners, the other advisory firms, are +0.5% to +1.8% (p:PWP~EVR): the market reads it as one firm's loss, not the industry's.",
+    "cause": "Perella Weinberg is -19.0%, outside its 9-in-10 range of -9% to +12% (m:PWP). A news page, citing a newspaper's report from unnamed sources, says two senior bankers who built its healthcare advisory practice have told the firm they intend to leave for a rival (s5, under read). The company has filed nothing (EDGAR, checked at 17:40Z) and the page quotes no statement from it. Its standing is press only: one page repeating another's unnamed sources.",
+    "evidence": [
+     "m:PWP",
+     "x:PWP",
+     "h:PWP",
+     "n:PWP",
+     "s5",
+     "p:PWP~EVR",
+     "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-shares-plunge-28-162225262.html"
+    ],
+    "kind": "reported",
+    "t": "PWP"
+   },
+   {
+    "beneath": "The pre-market fall followed the one soft number, next quarter's revenue; the session followed the car-software business and the raised year. From -5.0% to +14.9% is a swing of about 21% (1.149 / 0.950, my arithmetic), and +14.9% is 1.3 times its usual report move of 11.1% (e:BB). The market carried about 2.4 points of it (x:BB), and the security stocks it moves with rose 6% to 7% today (p:BB~FTNT; theme 3), so part of the rise is its group's. The lesson for these notes: a pre-market reading of a report, like this morning's -5.0%, is weak evidence, and I gave it a line in this morning's note without having read the report.",
+    "cause": "BlackBerry is +14.9%, outside its 2-in-3 range (m:BB), after reading -5.0% before the open. Its results are on file (f:BB:1): revenue +15% to $164 million and a record $93 million, +35%, at QNX, its software for cars. A news page adds that the year's adjusted earnings outlook was raised to $0.25-$0.26 a share from $0.19-$0.22, and that the fourth-quarter revenue guide of $155 to $163 million is under the $165.0 million analysts expected (under read; s13).",
+    "evidence": [
+     "m:BB",
+     "x:BB",
+     "e:BB",
+     "f:BB:1",
+     "s13",
+     "s15",
+     "p:BB~FTNT",
+     "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth"
+    ],
+    "kind": "verified",
+    "t": "BB"
+   },
+   {
+    "beneath": "After the two falls the stock is about 38% below the price at which the new shares were sold two days ago (0.720 x 0.864 = 0.622, my arithmetic from the scan's and the watch's readings). A buyer in that sale received, with each share, the right to buy two more; such a buyer can sell the share and keep the rights, which is one reason a stock keeps falling after a sale of this kind (my inference; the filing does not say who bought or what they did). It was the third likeliest 20% day in Thursday's scan.",
+    "cause": "T1 Energy is -13.6% at midday after Thursday's -28.0%. The cause is its sale of new shares, on file (its prospectus supplement, under read): shares and pre-funded warrants at $1.08, each with a seven-year warrant for two more shares at the same price. Nothing new since that filing at 12:32Z.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/ea0315572-03.htm"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "The guidance as a whole was not cut, so the fall is about the other half of the release: holders who expected a partner to buy into the entertainment business at a good price lost that prospect, and the business's own numbers weakened (my inference; the release gives no valuation). The hotel owners it moves with are flat, -2.1% to +0.4% (p:RHP~HST): its own news, and its hotels' report of strong leisure demand fits theme 2.",
+    "cause": "Ryman Hospitality is -6.0%, outside its 2-in-3 range (m:RHP). Its own release this morning says it ended its search for a partner for its Opry entertainment business and keeps control of it, and lowers that business's outlook for 2026, while its hotels did better than expected and the midpoints of its main guidance are unchanged or raised (s11, under read).",
+    "evidence": [
+     "m:RHP",
+     "x:RHP",
+     "s11",
+     "p:RHP~HST",
+     "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html"
+    ],
+    "kind": "reported",
+    "t": "RHP"
+   },
+   {
+    "beneath": "A hurdle to closing a purchase it has already agreed looks cleared; the size of the business sold is not in what I read.",
+    "cause": "Brink's is +4.7%, outside its 2-in-3 range (m:BCO). A release in its feed says it agreed to sell a British cash-machine business as the remedy the British competition authority accepted in principle for its purchase of NCR Atleos, and that the European Commission cleared the purchase without conditions (s26; I read the summary in the case file, not the full release).",
+    "evidence": [
+     "m:BCO",
+     "x:BCO",
+     "s26"
+    ],
+    "kind": "reported",
+    "t": "BCO"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "In proportion: Micron rose 7.2% on Thursday and is 7.9% lower now, which puts it about 1.3% below Wednesday's close (1.072 x 0.921 = 0.987, my arithmetic): all of Thursday's gain is gone and a little more. Nvidia and AMD rose 11.8% and 11.6% on Thursday and are higher again, so they hold all of it. This morning I set two tests. 'Micron ends Friday below Wednesday's close': at midday it is, by 1.3%; the close decides. 'The chip stocks give back more than half of the two-day gain': they have given back none. So the worry I named this morning (customers' funding, read from Micron's deposits) is not what the market is trading today; it is trading the price of storage memory. Credo and Applied Optoelectronics falling tells me the smaller suppliers that had run furthest are also being sold, which is about positions, not about memory (my inference).",
+    "cause": "What changed since this morning's note (t1): the selling deepened in memory and stopped everywhere else. This morning Micron was -6.1% and the chip stocks 1% to 3% lower. At midday the watch reads Micron -7.9%, SanDisk -9.0%, Western Digital -5.3%, Seagate -4.2%; the makers of chip machinery a little lower (Teradyne -2.5%, Lam -1.9%, Applied Materials -1.2%, KLA +1.1%); and the rest higher: Nvidia +1.3%, AMD +1.2%, Broadcom +0.9%, Dell +1.1%, Super Micro +0.9%, CoreWeave +4.9%, Apple +2.8%, Amazon +2.6%, Microsoft +2.5%. A news page gives the reason for memory: on its call Micron's chief executive named export licensing, data-centre financing and consumer weakness as weighing more on near-term demand for NAND, the storage kind of memory, and a market researcher's spot price for a common NAND wafer had fallen 20.46% in a week (under read; I still have not read the prepared remarks first-hand). SanDisk, Western Digital and Seagate sell storage; that fits. Two smaller stocks do not fit a memory-only story: Credo (-4.2%) and Applied Optoelectronics (-5.7%) sell connections, not memory, and a page says they fell on the same news while Dell and Super Micro held up (under read). Nothing new is on file from Micron, Nvidia or Oracle since this morning (EDGAR, checked at about 17:15Z).",
+    "evidence": [
+     "t1",
+     "k",
+     "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-move-lower-micron-170212616.html",
+     "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A falling price for memory is bad for whoever sells memory and good for whoever buys it. The market is treating Micron's report as a statement about one product's price, not about demand for AI computing: the sellers of memory fall, and the companies that buy memory to build servers and phones rise with the market. That reading of the split is my inference; the pages report the moves and Micron's remark, not this conclusion.",
+    "members": [
+     "MU",
+     "SNDK",
+     "WDC",
+     "STX",
+     "CRDO",
+     "AAOI",
+     "LRCX",
+     "AMAT",
+     "TER",
+     "KLAC",
+     "MRVL",
+     "INTC",
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "DELL",
+     "SMCI",
+     "CRWV",
+     "IREN",
+     "AAPL",
+     "MSFT",
+     "AMZN",
+     "GOOGL",
+     "ORCL",
+     "JBL",
+     "SHAZ"
+    ],
+    "name": "AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.tikr.com/blog/credo-falls-5-applied-optoelectronics-down-6-as-microns-68-billion-outlook-cools-ai-chip-rally",
+       "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-move-lower-micron-170212616.html"
+      ],
+      "t": "DELL",
+      "why": "A maker of servers and computers buys memory; if spot prices for storage memory keep falling, its costs fall. Untested, and contract prices, which Micron says are above their ceilings, matter more to it than spot prices."
+     }
+    ],
+    "watch": "Confirm (a memory-price matter, not an AI matter): Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia and AMD hold their gains; contract prices, not only spot prices, are reported lower. Kill: Micron ends Monday above Wednesday's close; or the chip designers follow memory down, which would say the worry is about AI demand after all. Today's close carries the options expiry and the index changes, so I read Monday's close before calling either. Micron and Jabil are judged in the against-analyst readout at 21:47Z."
+   },
+   {
+    "beneath": "The numbers under it. Darden: of its +7.2%, the industry accounts for about half (its industry +3.8%, x:DRI); the rest is its own report. Carnival: its own release says better operations add $0.40 a share in 2027 and currency and a change to its loyalty programme take away $0.18; the analysts' figures were under-shot by about $0.07 for the year (pages, under read). So the market looked through a guide held down by currency, accounting and fuel to demand that is booked. I must say plainly that this morning's test did not hold as I wrote it. I wrote 'Carnival's session follows its outlook rather than its quarter'. The quarter and the earnings outlook were both under expectations and the stock rose 6.8%; it followed neither. It followed bookings, deposits and the dividend. The test was badly posed: I should have said which outlook. Jack in the Box: its shares are worth about $228 million against $1.5 billion of long-term debt (n:JACK), a thin slice on top of a large debt, so a small change in what the restaurant business is worth moves the shares many times as far; it had fallen five sessions running, about 15% in all (h:JACK, my arithmetic: 0.988 x 0.972 x 0.933 x 0.968 x 0.982 = 0.852), and today's +14.9% leaves it about 2% under where it stood six sessions ago. I read it as the industry's move amplified by debt, with no news of its own (my inference). Nike's -3.9% is exactly half its usual report move of 7.8% (t2): on the line of the test I set, not under it. The contrast inside the consumer is the point: treats and trips are being bought; goods sold in China (Nike) and things bought on credit (theme 4) are not.",
+    "cause": "What changed since this morning's note (t2). Darden's rise held and grew through its call: +7.2% at midday against +6.4% before the open, outside its 9-in-10 range of -3% to +4% (m:DRI) and about 1.8 times its usual report move of 4.1% (e:DRI). Its release is on file (f:DRI:1): sales +6.0%, sales at restaurants open a year +3.0%, Olive Garden strongest. A news page says earnings were $0.04 under expectations and revenue a little over, confirms that the low end of the year's earnings range rose by $0.10, and reports the stock at a record high on Olive Garden's recovery and a deal making Uber's service its only outside delivery marketplace from early 2027 (under read; s7, s9). The other restaurants rose with it: the industry's median stock is +4.2% (g:5812), Darden's partners +2.2% to +5.9%, Bloomin' Brands +5.2%. Carnival reported at 14:16Z (its release, under read): the quarter was $0.01 under the analysts' figure and its guide for the first quarter and for 2027 were both under theirs (news pages, under read), and fuel cost $668 million against $425 million a year earlier, 57% more (my arithmetic). But bookings for 2027 and 2028 are at records and at historically high prices, nearly two thirds of 2027 is already sold, customers' deposits are a fourth-quarter record of $7.7 billion, debt fell $3.6 billion in the year and the dividend rises by a third. Carnival is +6.8%, Royal Caribbean +6.4% (outside its 2-in-3 range, m:RCL) and Norwegian +6.2%; a page says investors bought the demand news in spite of the guide (s23, under read). Jack in the Box is +14.9% with no filing and no story (m:JACK). Nike, the other consumer report, is -3.9% (the watch's reading): a page puts Greater China at -29% and says the kept guidance leaves little for the second half (under read).",
+    "evidence": [
+     "m:DRI",
+     "x:DRI",
+     "e:DRI",
+     "f:DRI:1",
+     "s7",
+     "s9",
+     "g:5812",
+     "p:DRI~BLMN",
+     "m:JACK",
+     "x:JACK",
+     "h:JACK",
+     "n:JACK",
+     "m:RCL",
+     "x:RCL",
+     "s23",
+     "t2",
+     "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html",
+     "https://www.tikr.com/blog/royal-caribbean-soars-7-as-carnival-ceo-sees-bookings-stretch-to-unprecedented-levels",
+     "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html",
+     "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead",
+     "https://finance.yahoo.com/economy/article/consumer-sentiment-jumps-to-10-month-high-as-americans-report-tentative-optimism-152241481.html"
+    ],
+    "kind": "verified",
+    "mechanism": "A meal out and a cruise are treats paid from income, not from a loan, and a cruise is booked and partly paid a year or two ahead: record bookings and deposits are customers committing money now for 2027 and 2028. Restaurants' and cruise lines' stocks rose on evidence that this spending is intact. That these two reports and the sentiment reading are one story is my inference; each page reports its own company.",
+    "members": [
+     "DRI",
+     "BLMN",
+     "TXRH",
+     "CAKE",
+     "EAT",
+     "DIN",
+     "BJRI",
+     "JACK",
+     "CCL",
+     "RCL",
+     "NCLH",
+     "NKE"
+    ],
+    "name": "Households that still spend: Darden +7.2% and the restaurants +4%, Carnival +6.8% and the cruise lines on record bookings, on the morning consumer sentiment reached a ten-month high",
+    "watch": "Confirm: Darden ends the day outside its 9-in-10 range and the restaurants keep most of the gain on Monday; the cruise lines hold through the close; the next reports from sellers of treats and travel say the same. Kill: the restaurants give most of it back by Monday, which would say it was Friday's market and the options expiry; analysts cut Carnival's 2027 figures and the stock follows them. For Jack in the Box: a filing or a story; without one I treat it as a rebound."
+   },
+   {
+    "beneath": "What I cannot separate: this is the Friday of a quarterly options expiry on the third day of a rally, and a group moving 6% to 10% together with no company news may be positions being closed as much as views being formed. No page I read says which. In proportion: each of the eight is already beyond the range the scan gave two chances in three of holding for the whole week, after half a session, and the industries' medians are +3.6% to +4.7% (g:3576, g:3577, g:7373, g:8742, g:5961). ePlus: the watch finds no news and credits +5.6 points to the stock itself (x:PLUS), but the watch's industry for it is all durable-goods wholesalers; the companies that do what it does rose 3.9% to 5.4% (p:PLUS~CDW, p:PLUS~NSIT, p:PLUS~SCSC, p:PLUS~CNXN), so about 5 of its 6.7 points are its group's and under 2 are its own. I explain it as its group's move; why the group moved is the inference above. Google's model cuts both ways for the security companies: it names them as partners and it is built with a rival that Google owns (under read).",
+    "cause": "New since this morning. Eight security and network stocks are outside their 2-in-3 ranges together (c1): Rapid7 +10.6%, A10 +9.5%, Tenable +9.1%, Qualys +7.8%, OneSpan +6.7%, Fortinet +6.5%, F5 +6.4%, Cisco +5.5%; the larger ones that move with them are +4.2% to +7.0% (CrowdStrike +6.8%, Zscaler +6.3%, Palo Alto +5.9%, Okta +5.9%; c1). None of the eight has filed anything today or has a story naming a cause (m:ATEN, m:TENB, m:RPD, m:QLYS, m:OSPN, m:FTNT, m:FFIV, m:CSCO). What I found is four reported pieces, none of which a page gives as the reason for the group's rise: a bank's 2027 outlook for software names security among the winners and raises its targets on CrowdStrike, Palo Alto and Zscaler (an opinion); a second bank's note, by its headline, says AI spending will speed the security market's growth (the page marks itself as paywalled and I did not read behind it); Palo Alto announced it is buying a small company that secures the identities of AI agents; and Google unveiled an AI model for security work that Palo Alto, CrowdStrike and Zscaler tested (all under read). Beside them, the sellers and installers of technology rose: Accenture +5.9% after two brokers raised their ratings (an opinion, under read), Cognizant +3.6%, IBM +3.5%, EPAM +3.0%, SS&C +5.1% (m:SSNC), and the resellers of equipment, CDW +5.4% (m:CDW), ScanSource +4.9%, Insight +4.7%, Connection +3.9% and ePlus +6.7%. ePlus is outside its 9-in-10 range of -3% to +4% with no filing and no story (m:PLUS).",
+    "evidence": [
+     "c1",
+     "m:ATEN",
+     "m:TENB",
+     "m:RPD",
+     "m:QLYS",
+     "m:OSPN",
+     "m:FTNT",
+     "m:FFIV",
+     "m:CSCO",
+     "m:PLUS",
+     "x:PLUS",
+     "p:PLUS~CDW",
+     "p:PLUS~NSIT",
+     "p:PLUS~SCSC",
+     "p:PLUS~CNXN",
+     "m:CDW",
+     "m:SSNC",
+     "p:SSNC~ACN",
+     "p:RPD~TENB",
+     "p:QLYS~TENB",
+     "g:3576",
+     "g:3577",
+     "g:7373",
+     "g:8742",
+     "g:5961",
+     "m:PRGS",
+     "p:PRGS~CRM",
+     "https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R",
+     "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html",
+     "https://www.tikr.com/blog/gemini-titanium-cybersecurity-model-palo-alto-rival",
+     "https://www.tikr.com/blog/accenture-soars-6-on-twin-upgrades-as-jefferies-says-ai-is-getting-harder-for-clients-to-ignore"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference, not a source's: on the day memory is sold, money inside technology moved to the businesses that the analysts' outlooks for 2027 describe as gaining from companies' AI spending rather than losing to it. More AI agents inside a company means more to protect (security), more traffic (network equipment) and more to install (integrators and resellers). The same outlook says the AI laboratories are taking a growing share of technology budgets and stays selective on software, and the split shows today: security +6% to +10% while the sellers of everyday business software are flat (Salesforce -0.7%, Adobe +0.2%, Workday +0.7%, as Progress Software's partners read) and Progress itself is -19.0% because customers delayed deals.",
+    "members": [
+     "RPD",
+     "ATEN",
+     "TENB",
+     "QLYS",
+     "OSPN",
+     "FTNT",
+     "FFIV",
+     "CSCO",
+     "PANW",
+     "CRWD",
+     "ZS",
+     "OKTA",
+     "S",
+     "RBRK",
+     "SAIL",
+     "ACN",
+     "CTSH",
+     "EPAM",
+     "IBM",
+     "SSNC",
+     "CDW",
+     "PLUS",
+     "NSIT",
+     "SCSC",
+     "CNXN"
+    ],
+    "name": "Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group",
+    "watch": "Confirm (a view, not a Friday): the security stocks hold most of the gain on Monday while everyday business software lags again; a security company's own guide or another outlook says the same. Kill: the gain is mostly gone by Monday's close, which would point to the expiry; a security company guides lower. For ePlus: a filing or a story of its own; if its group gives back the rise and it does not, there is something I have not found."
+   },
+   {
+    "beneath": "In proportion: the builders are 1 to 4 points behind the market at midday (Lennar: -2.6% against +1.2%), after ending Thursday 1.1 to 3.6 points behind it. That is two sessions of lagging a strong market with yields unchanged, which says the weakness is the builders' own and not the bond market's. My two tests from this morning: 'Thor and the dealers follow Winnebago lower' did not happen, so the read-through failed and I record it as failed; 'Winnebago recovers and the builders outpace the market' is half met (Winnebago recovered, the builders did not). The theme now rests on housing, not on vehicles.",
+    "cause": "What changed since this morning's note (t3). Winnebago, -6.0% before the open on a 9.9% fall in revenue, reads -1.1% at midday, and Thor, the larger maker I named as a read-through, is +3.2%: it did not follow Winnebago lower. The builders did not join the rally: Lennar -2.6%, KB Home -1.6%, Meritage -1.4%, NVR -0.8%, Pulte -0.7%, Horton -0.5%, Toll +0.2%, against a market +1.2% (k) and a 10-year yield that has not moved (d:10-year yield). Dream Finders, which rose 11.1% on Thursday with nothing filed, is -9.6% with nothing filed: a round trip. CarMax, which reported on Thursday that it sold more used cars at lower prices, is +7.9% (the watch's readings). No builder has filed anything since this morning (EDGAR, checked at about 17:15Z).",
+    "evidence": [
+     "t3",
+     "k",
+     "d:10-year yield"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference from the week's reports, which no source states as one thing: where the price came down, buyers came (used cars at CarMax); where it has not, and the purchase needs a loan at today's rates, volume is falling (new homes at Lennar, where incentives stopped bringing buyers; new recreational vehicles at Winnebago). A rising market lifted the vehicle makers with everything else today; it did not lift the builders.",
+    "members": [
+     "LEN",
+     "KBH",
+     "MTH",
+     "NVR",
+     "PHM",
+     "DHI",
+     "TOL",
+     "DFH",
+     "WGO",
+     "THO",
+     "KMX"
+    ],
+    "name": "Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market",
+    "watch": "Confirm: the builders lag again on Monday; the next builder to report cuts its delivery plan; Lennar changes its dividend. Kill: the builders catch up with the market while yields stay where they are. For Dream Finders: anything on file that explains an 11% rise and a 10% fall in two sessions."
+   },
+   {
+    "beneath": "In proportion: Arbor is up about 48% in two sessions (1.274 x 1.163 = 1.482, my arithmetic) with no filing. This morning I wrote the test 'relief, not repair: most of Thursday's gain is gone within days'. One session on, it is not gone; it has grown in most of them. And half of the condition I set to kill the idea is met: the credit funds are catching up with the market. The other half, a filing that explains a move, is not. So the label 'relief' still stands on the absence of news, but my guess about how fast it would fade was wrong so far. The same pattern shows outside credit today: Jack in the Box (theme 2) and the quantum stocks.",
+    "cause": "What changed since this morning's note (t5): the relief widened instead of fading. Arbor is +16.3% after Thursday's +27.4%, Cogent +8.2% after +11.9%, Icahn Enterprises +6.8%, Uniti +3.6% after +17.8%, Rackspace +2.0% after +20.2%, Prospect +1.2% after +14.3%; Xerox is -0.7% after +30.9% (the watch's readings). None of them has filed anything since Thursday's close (EDGAR; Arbor checked again at 17:40Z). The credit funds and managers, which lagged on Thursday, rise with or ahead of the market today: FS KKR +3.9%, KKR +3.0%, Blackstone +2.9%, Ares Capital +2.1%, Apollo +1.7%, Blue Owl Capital +1.5%. The quantum-computing stocks rose together with no cause given (Rigetti +12.3%, D-Wave +8.2%, IonQ +8.1%); a page calls the rise sector-wide and notes two of them are still 43% and 61% lower this year (under read). Oxford Square is the exception, -8.3%, and I list it as unexplained.",
+    "evidence": [
+     "t5",
+     "k",
+     "https://247wallst.com/investing/2026/12/18/ionq-is-down-20-in-2026-despite-todays-8-jump-as-quantum-stocks-rally-what-will-it-take-to-get-ionq-stock-back-to-45/"
+    ],
+    "kind": "inferred",
+    "mechanism": "My inference: when fear falls fast (the VIX is 11.4% lower today, k) the stocks that had been sold hardest, or that carry the most debt, rise most, because some of the selling was protection being bought and bets against them being placed, and both are being undone. No filing explains any of these moves, which is what a relief move looks like and what a repair does not. I have no data on bets against these stocks, so I cannot show the unwinding directly.",
+    "members": [
+     "ABR",
+     "CCOI",
+     "IEP",
+     "UNIT",
+     "RXT",
+     "PSEC",
+     "XRX",
+     "FSK",
+     "KKR",
+     "BX",
+     "ARCC",
+     "APO",
+     "OBDC",
+     "RGTI",
+     "QBTS",
+     "IONQ"
+    ],
+    "name": "Relief, not news: the most indebted and most beaten-down stocks rise most, with nothing on file (Arbor +16.3%, Cogent +8.2%, the quantum stocks +8% to +12%), and the credit funds catch up",
+    "watch": "Confirm (relief): the gains in Arbor, Cogent and Uniti are mostly gone within a week and nothing is filed. Kill: one of them files or announces something that explains its move (a refinancing, a sale of assets, a buyer); or the gains hold for weeks with the credit funds, which would say the fear of the last fortnight was overdone and this is repair."
+   },
+   {
+    "beneath": "It is weak evidence: the two parted by only two or three points, and the miners also moved with CoreWeave (+4.9%) and IREN (+3.4%) in theme 1. What it adds to this morning's note is only that 'bitcoin stocks' is two groups, businesses and holdings, and they need not move together.",
+    "cause": "What changed since this morning's note (t4): before the open these stocks were 3% to 8% lower with bitcoin. At midday Galaxy is +3.7%, MARA +3.2%, CleanSpark +2.6%, Riot +2.0%, Robinhood +1.5%, Circle +1.4%, SharpLink +1.4%, Strive +0.6%, BitMine -0.2%, Coinbase -0.6% and Strategy -2.0% (the watch's readings). Bitcoin itself is about 1% lower on the calendar day on a page header and +1.7% since the stock market's close on the watch (under read; d:bitcoin).",
+    "evidence": [
+     "t4",
+     "k",
+     "d:bitcoin",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "This morning I asked which they follow on a day when bitcoin and the stock market part ways. Today they part a little: stocks +1.2%, bitcoin flat to lower. The companies that run a business (miners, which also rent out computing; brokers) rose with the market; the companies that are mostly a holding of bitcoin (Strategy, BitMine) stayed with bitcoin. That split is my inference from one half-session.",
+    "members": [
+     "MSTR",
+     "BMNR",
+     "ASST",
+     "COIN",
+     "HOOD",
+     "CRCL",
+     "MARA",
+     "RIOT",
+     "CLSK",
+     "GLXY",
+     "SBET"
+    ],
+    "name": "Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)",
+    "watch": "Confirm (two groups): on a day bitcoin falls 3% or more while stocks rise, the miners and brokers end higher and Strategy lower. Kill: they all fall with bitcoin."
+   }
+  ],
+  "threads": [
+   "Today, Friday December 18, still to come: the options expiry and the index changes at the close; the against-analyst readout (Jabil, Micron) at 21:47Z; the week-end scan and the moonshot score after the close. Monday December 21: the Nasdaq-100 changes. Tuesday December 22: SS&C joins the MidCap 400; Mineralys's FDA date. Wednesday December 23: the euro area's new rates take effect.",
+   "AI hardware (theme 1): Micron's prepared remarks first-hand (still press only); whether contract prices for storage memory fall as spot prices have; who is behind Micron's $26.7 billion of deposits (case 939191a9); a party's confirmation of the $17 billion chip financing (case a53fc2ec); Oracle's refunds (case 7c43ea2d); why Credo and Applied Optoelectronics fell with memory.",
+   "Households (theme 2): Darden's call and the terms of its delivery deal first-hand; whether analysts cut Carnival's 2027 figures; why Jack in the Box rose 14.9% beyond its industry; Nike's China.",
+   "Security and IT services (theme 3): whether the rise survives Monday; the second bank's note (paywalled, not read); the price of Palo Alto's purchase; whether ePlus has news of its own.",
+   "Big purchases on credit (theme 4): Lennar's dividend and its call first-hand; the statistics office's figures; Dream Finders' round trip with nothing filed; CarMax's report first-hand.",
+   "Relief (theme 5): any filing from Arbor, Cogent, Uniti, Rackspace, Xerox or Prospect; Oxford Square's fall of about 16% in three sessions with nothing filed; Perella Weinberg: a company statement or filing on the reported departures.",
+   "Still unexplained from Thursday: Ribbon (flat today), CompX (-0.7%), Liberty Capital, GRAIL (+0.3%), why FactSet turned (+3.3% today). Not read: Gran Tierra +3.6%, NextDecade +6.6%, Block -0.3%.",
+   "The engine's weaknesses seen again at midday, to fix in code with the person's yes: the futures line counts from an older bar (+2.6% against funds at +1.2%); no allowance for the S&P 500 fund's own dividend date; pre-market readings on a few trades (this morning's four all reverted; Oxford Square read +5.8% then -8.3%); the promises line reads Progress Software's preliminary result as a new promise; ePlus's industry is too broad to show that its true group moved."
+  ],
+  "unexplained": [
+   {
+    "t": "OXSQ",
+    "tried": "-8.3% while the other credit funds rise. No filing since Thursday's close (EDGAR, 17:40Z), no story in its feed, no dividend date today (its dividend came off on Thursday). With Wednesday's and Thursday's falls that is about 16% in three sessions beyond the dividend (0.92 x 0.917, my arithmetic from the readings). This morning's +5.8% reading was a stray print, as I suspected."
+   },
+   {
+    "t": "EGHT",
+    "tried": "-13.7% after +11.9% on Thursday and -11.4% on Wednesday (h:EGHT). The only filings since the close are four ownership forms for its officers at about 22:00Z on Thursday, which I did not read; no story in its feed; a web search found nothing dated today."
+   },
+   {
+    "t": "PRAX",
+    "tried": "-10.7% with no filing and no story (m:PRAX); a web search found only Tuesday's news of an FDA rejection letter for one of its drugs, already in the price on Wednesday (-9.9%)."
+   },
+   {
+    "t": "CD",
+    "tried": "-14.0% after -18.4% on Thursday, following four rises of 3% to 18% (h:CD). No filing, no story. It is second on the scan's list of likely 20% days; a run and its reversal in a small stock, cause unknown."
+   },
+   {
+    "t": "CHTR",
+    "tried": "+7.1% with Comcast +4.7% (p:CHTR~CMCSA). No filing; the only stories are valuation articles (s16, s17) and a round-up saying analysts favoured Comcast, which I did not read."
+   },
+   {
+    "t": "DAN",
+    "tried": "+10.2% after -7.3% on Thursday (h:DAN); no filing, no story; its partners +0.4% to +3.3%."
+   },
+   {
+    "t": "COCO",
+    "tried": "+8.5%; no filing, no story (m:COCO)."
+   },
+   {
+    "t": "REAL",
+    "tried": "+8.5% after -4.0% on Thursday; no filing, no story (m:REAL); a stock that moves 1.8 times the market."
+   },
+   {
+    "t": "VTOL",
+    "tried": "+8.0% after falling about 13% in the week (h:VTOL); no filing, no story; the oil-service stocks it moves with are +2.0% to +4.7% (g:1389), which explains under half."
+   },
+   {
+    "t": "GRND",
+    "tried": "+7.7%; no filing, no story (m:GRND)."
+   },
+   {
+    "t": "SUPN",
+    "tried": "+6.5%; no filing, no story (m:SUPN); its drug-company partners are flat."
+   },
+   {
+    "t": "COKE",
+    "tried": "+5.2%; no filing, no story (m:COKE); it does not move with the market (beta 0.01)."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-18T17:50:20Z",
+ "sourced": {
+  "AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose": "press only",
+  "BB": "the company's own filing or release",
+  "BCO": "press only",
+  "Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market": "no source: the reasoner's own",
+  "Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)": "press only",
+  "Households that still spend: Darden +7.2% and the restaurants +4%, Carnival +6.8% and the cruise lines on record bookings, on the morning consumer sentiment reached a ten-month high": "the company's own filing or release",
+  "PRGS": "the company's own filing or release",
+  "PWP": "press only",
+  "RHP": "press only",
+  "Relief, not news: the most indebted and most beaten-down stocks rise most, with nothing on file (Arbor +16.3%, Cogent +8.2%, the quantum stocks +8% to +12%), and the credit funds catch up": "press only",
+  "Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group": "press only",
+  "TE": "the company's own filing or release"
+ }
+}

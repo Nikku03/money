@@ -1,0 +1,835 @@
+{
+ "check": "2026-12-18T1734Z",
+ "asof": "2026-12-17",
+ "built_at": "2026-12-18T17:40:57Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 157,
+ "focus": [
+  {
+   "t": "PRGS",
+   "company": "PROGRESS SOFTWARE CORP /MA",
+   "move": -0.19015027222866343,
+   "z": -5.46897892062796,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6990616554894786,
+   "parts": {
+    "surprise": 0.996,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "71 stocks moved closely with it over the year"
+   ],
+   "attention": 0.1565759132590564,
+   "bars": 47,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-17T21:06:46Z",
+     "title": "P R E S S A N N O U N C E M E N T",
+     "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
+     "key": [
+      "Progress is providing these preliminary results ahead of its scheduled fourth quarter earnings release on January 19, 2027.",
+      "GAAP earnings per share for the fiscal fourth quarter and for fiscal 2026 are also expected to be below our prior guidance, primarily due to certain charges in the fourth quarter.",
+      "These include an estimated $13 million non-cash stock-based compensation charge from the modification of equity awards held by our former Chief Executive Officer in connection with his retirement, which was announced on November 30, 2026, as well as higher-than-expected restructuring and amortization of intangibles expenses related to the Domo acquisition.",
+      "Fiscal 2026 non-GAAP operating margin, non-GAAP earnings per share, cash from operations and adjusted free cash flow are each expected to exceed the high end of the guidance range the company provided on September 30, 2026.",
+      "Domo Domo, which Progress acquired in September 2026, performed in line with our expectations for revenue in the fourth quarter, and its integration is progressing ahead of plan.",
+      "Progress will release full fourth quarter and fiscal 2026 results on a conference call and webcast scheduled for Tuesday, January 19, 2027, at 5:00pm ET."
+     ],
+     "text": "EX-99.1 2 exhibit991-q42026earningsp.htm EX-99.1 Exhibit 99.1 P R E S S A N N O U N C E M E N T Progress Software Announces Preliminary Fourth Quarter and Fiscal Year 2026 Results Full Quarterly Results to be Announced January 19, 2027 BURLINGTON, Mass., December 17, 2026 \u2014 Progress Software (Nasdaq: PRGS), an AI infrastructure software leader, today announced preliminary, unaudited financial results for its fourth quarter and fiscal year ended November 30, 2026. Progress is providing these preliminary results ahead of its scheduled fourth quarter earnings release on January 19, 2027. The company is announcing preliminary financial results because fourth quarter revenue is expected to be below the guidance range provided on September 30, 2026, due to late-quarter slippage of some transactions into fiscal 2027, a lower than expected in-quarter close rate across certain products and meaningful foreign exchange rate headwinds. \"While we saw some lengthened sales cycles and increased scrutiny of spending by customers in Q4, we are well equipped to address these challenges,\" said Loren Jarrett, President and CEO, Progress Software. \"Our focus is executing on our strategy. We will continue to advance our data and AI offerings, tighten our execution, and help our customers succeed in an AI-enabled world.\" Anthony Folger, Progress CFO, said, \"Although we are disappointed that our fourth quarter revenue is estimated to fall short of expectations, we expect to deliver non-GAAP operating margin, non-GAAP earnings per share and free cash flow above our prior guidance for the fourth quarter and fiscal year. And Domo performed to plan. We are sharing these preliminary results now, so that investors have a full picture ahead of our January call, during which we will report final results and provide our fiscal 2027 outlook.\" Preliminary Fourth Quarter and Fiscal 2026 Results Fourth quarter revenue is expected to be approximately $288 million, compared with guidance of $297 million to $305 million, and fiscal 2026 revenue is expected to be approximately $1,035 million, compared with guidance of $1,044 million to $1,052 million. GAAP earnings per share for the fiscal fourth quarter and for fiscal 2026 are also expected to be below our prior guidance, primarily due to certain charges in the fourth quarter. These include an estimated $13 million non-cash stock-based compensation charge from the modification of equity awards held by our former Chief Executive Officer in connection with his retirement, which was announced on November 30, 2026, as well as higher-than-expected restructuring and amortization of intangibles expenses related to the Domo acquisition. Fiscal 2026 non-GAAP operating margin, non-GAAP earnings per share, cash from operations and adjusted free cash flow are each expected to exceed the high end of the guidance range the company provided on September 30, 2026. Domo Domo, which Progress acquired in September 2026, performed in line with our expectations for revenue in the fourth quarter, and its integration is progressing ahead of plan. Domo products are not expected to contribute to the revenue shortfall. Annualized Recurring Revenue (\"ARR\") and Net Retention Rate (\"NRR\") As of November 30, 2026, ARR was estimated to be $1,152 million including Domo. Excluding Domo, ARR grew approximately 1% year over year on a constant currency basis. NRR was estimated to be 99% excluding Domo and 98% including Domo, all of which was in line with our expectations. 1 Preliminary Results Compared with Prior Guidance (unaudited) The following tables represent Progress' current estimates of certain financial results for the full fiscal year and fourth quarter of 2026, in each instance compared to the guidance provided by the company on September 30, 2026. Preliminary FY 2026 Results Prior FY 2026 Guidance (in millions, except percentages and per share amounts) GAAP Non-GAAP GAAP Non-GAAP Revenue ~ $1,035 ~ $1,035 $1,044 - $1,052 $1,044 - $1,052 Diluted earnings per share ~ $0.85 ~ $6.28 $1.18 - $1.28 $6.15 - $6.23 Operating margin ~ 12% ~ 39% 13 % 38 % Cash from operations (GAAP) / Adjusted free cash flow (non-GAAP) / Unlevered free cash flow (non-GAAP) ~ $290 ~ $291 $274 - $282 $275 - $283 ~ $346 $330 - $338 Effective tax rate ~ 30 % ~ 20 % 25 % 20 % Preliminary Q4 2026 Results Prior Q4 2026 Guidance (in millions, except percentages and per share amounts) GAAP Non-GAAP GAAP Non-GAAP Revenue ~ $288 ~ $288 $297 - $305 $297 - $305 Diluted (loss) earnings per share ~ $(0.74) ~ $1.37 $(0.41) - $(0.32) $1.24 - $1.33 Preliminary Results Progress has not completed its financial closing procedures for the fourth quarter and fiscal year ended November 30, 2026, and the audit of its fiscal 2026 financial statements by its independent registered public accounting firm has not been completed. The unaudited preliminary results in this release are based on management's current estimates and initial analysis of operations for the periods presented, and actual results could vary. Please see the information set forth below under \"Note Regarding Forward-Looking Statements\" for additional information. Progress will release full fourth quarter and fiscal 2026 results on a conference call and webcast scheduled for Tuesday, January 19, 2027, at 5:00pm ET. About Progress Software Progress Software (Nasdaq: PRGS) provides the context and control organizations need to reliably extract value from AI\u2014context drawn from an organization's data, content and workflows and control over the security, governance and cost of their AI initiatives. Learn how hundreds of thousands of businesses, powering the work of tens of millions of professionals worldwide, realize value from trusted, enterprise-ready AI at www.progress.com. Progress is a trademark or registered trademark of Progress Software Corporation and/or its subsidiaries or affiliates in the U.S. and other countries. Any other names contained herein may be trademarks of their respectiv"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-18T15:35:00Z",
+     "key": [
+      "Progress Software ( NASDAQ:PRGS ) View Price & Profile Progress Software shares tumble as cautious customers delay deals Published: 10:35 18 Dec 2026 EST Progress Software (NASDAQ:PRGS) shares fell 18% to $30.63 on Friday morning after the company released preliminary results showing revenue below forecasts for both the fiscal fourth quarter and fiscal 2026.",
+      "The AI infrastructure software provider expects quarterly revenue of approximately $288 million, falling $9 million short of the lower end of its previous forecast of $297 million to $305 million.",
+      "For the year ended November 30, revenue is estimated at about $1.035 billion, below the projected range of $1.044 billion to $1.052 billion.",
+      "The company does not expect Domo (NASDAQ:DOMO), acquired in September, to have contributed to the shortfall, with the business meeting revenue expectations and integration progressing ahead of schedule.",
+      "Even with sales below forecasts, Progress expects adjusted quarterly earnings of approximately $1.37 per share, exceeding its earlier projection of $1.24 to $1.33.",
+      "Before adjustments, the company expects a quarterly loss of about $0.74 per share, wider than the previously projected $0.32 to $0.41."
+     ],
+     "text": "What are you searching for? TechSoftware & Services Written by: Luis Vincent Gochoco Disclaimer No investment advice About this content Editorial Standards & Policies Share article About this content About Luis Vincent Gochoco Luis Vincent Gochoco is a journalist at Proactive based in Cebu City in the Philippines. His background is in financial reporting and editing, with experience covering global markets, business and breaking news. Before joining Proactive, Luis was a supervising editor at IBTimes UK, where he led a remote team of writers and editors covering politics, crime and breaking news. He assigned stories and reviewed content for the publication. He previously spent more than seven years as... Read more About the publisher Proactive financial news and online broadcast teams provide fast, accessible, informative and actionable business and finance news content to a global investment audience. All our content is produced independently by our experienced and qualified teams of news journalists. Proactive news team spans the world\u2019s key finance and investing hubs with bureaus and studios in London, New York, Toronto, Vancouver, Sydney and Perth. We are experts in medium and small-cap markets, we also keep our community up to date with blue-chip companies, commodities and broader investment stories. This is content that excites and engages motivated private investors. The team delivers news and unique insights across the market including but not confined to: biotech and pharma, mining and natural resources, battery metals, oil and gas, crypto and emerging digital and EV technologies. Use of technology Proactive has always been a forward looking and enthusiastic technology adopter. Our human content creators are equipped with many decades of valuable expertise and experience. The team also has access to and use technologies to assist and enhance workflows. Proactive will on occasion use automation and software tools, including generative AI. Nevertheless, all content published by Proactive is edited and authored by humans, in line with best practice in regard to content production and search engine optimisation. Progress Software ( NASDAQ:PRGS ) View Price & Profile Progress Software shares tumble as cautious customers delay deals Published: 10:35 18 Dec 2026 EST Progress Software (NASDAQ:PRGS) shares fell 18% to $30.63 on Friday morning after the company released preliminary results showing revenue below forecasts for both the fiscal fourth quarter and fiscal 2026. The AI infrastructure software provider expects quarterly revenue of approximately $288 million, falling $9 million short of the lower end of its previous forecast of $297 million to $305 million. For the year ended November 30, revenue is estimated at about $1.035 billion, below the projected range of $1.044 billion to $1.052 billion. CEO Loren Jarrett said customers took longer to make purchasing decisions and examined their spending more closely during the quarter. Learn more about Progress Software Progress attributed the revenue shortfall to some deals slipping into fiscal 2027, fewer transactions closing than anticipated across certain products and a stronger US dollar. The company does not expect Domo (NASDAQ:DOMO), acquired in September, to have contributed to the shortfall, with the business meeting revenue expectations and integration progressing ahead of schedule. Even with sales below forecasts, Progress expects adjusted quarterly earnings of approximately $1.37 per share, exceeding its earlier projection of $1.24 to $1.33. Before adjustments, the company expects a quarterly loss of about $0.74 per share, wider than the previously projected $0.32 to $0.41. Read more about Progress Software The wider loss partly reflects an estimated $13 million noncash charge tied to changes in former CEO Yogesh Gupta\u2019s stock awards upon retirement. Higher-than-expected restructuring costs and amortization of intangible assets related to the Domo (NASDAQ:DOMO) acqu"
+    },
+    {
+     "url": "https://finance.yahoo.com/m/b0bbca61-4924-396c-8874-7decbe50a56f/while-progress-software%E2%80%99s.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...ck comp tied to the former CEO's retirement announced Nov 30); full results Tuesday Jan 19, 2027; analysts expected $300.4M (tikr); long-term debt $1.2bn vs market value $1.5bn (n:PRGS); partners flat after hours...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- Single: PRGS (verified, f:PRGS:1). Unexplained: RBBN (+23.4% close, \u22125.8% after hours; only news a customer-route release with no value), CIX (\u221212.1%, no filing since Dec 15, no headline)...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.46897892062796,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OTEX",
+      0.58,
+      0.00946
+     ],
+     [
+      "WK",
+      0.56,
+      -0.01642
+     ],
+     [
+      "VERX",
+      0.56,
+      0.00288
+     ],
+     [
+      "CRM",
+      0.55,
+      -0.00697
+     ],
+     [
+      "PCTY",
+      0.55,
+      0.012
+     ]
+    ]
+   }
+  },
+  {
+   "t": "DRI",
+   "company": "DARDEN RESTAURANTS INC",
+   "move": 0.0718759416693191,
+   "z": 3.951352799810151,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5938811512000086,
+   "parts": {
+    "surprise": 0.408,
+    "unexplained": 0.947,
+    "news": 1.0,
+    "reach": 0.524,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed its results",
+    "5 stories name it",
+    "in the last note's theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\""
+   ],
+   "attention": 0.06517244511763814,
+   "bars": 27,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-18T12:04:19Z",
+     "title": "Darden Restaurants Reports Fiscal 2027 Second Quarter Results;",
+     "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
+     "key": [
+      "EX-99.1 2 exhibit991-q2fy27.htm EX-99.1 Exhibit 99.1 Darden Restaurants Reports Fiscal 2027 Second Quarter Results; Declares Quarterly Dividend; and Updates Fiscal 2027 Outlook ORLANDO, Fla., December 18, 2026 /PRNewswire/ -- Darden Restaurants, Inc. (NYSE:DRI) today reported its financial results for the second quarter ended November 29, 2026.",
+      "Second Quarter 2027 Financial Highlights \u2022Total sales increased 6.0% to $3.29 billion. \u2022Blended same-restaurant sales1 for the quarter increased 3.0% on a fiscal calendar basis and increased 3.6% on a comparable calendar basis.",
+      "Fiscal Calendar Comparable Calendar Consolidated Darden1 3.0% 3.6% Olive Garden 3.7% 5.2% LongHorn Steakhouse 1.9% 3.0% Fine Dining 2.2% (0.6)% Other Business1 3.1% 2.9% Note: Due to the transition from a 53-week to a 52-week fiscal year, year-over-year fiscal period comparisons are offset by one week.",
+      "As of the end of the fiscal second quarter, the Company had $1.2 billion remaining under the current $1.5 billion repurchase authorization.",
+      "Fiscal 2027 Financial Outlook The Company updated its full year financial outlook for fiscal 2027.",
+      "Investor Conference Call The Company will host a conference call today, Friday, December 18, 2026 at 8:30 am ET to review its recent financial performance, which will be available via a live webcast through the Company\u2019s Investor Relations website at investor.darden.com."
+     ],
+     "text": "EX-99.1 2 exhibit991-q2fy27.htm EX-99.1 Exhibit 99.1 Darden Restaurants Reports Fiscal 2027 Second Quarter Results; Declares Quarterly Dividend; and Updates Fiscal 2027 Outlook ORLANDO, Fla., December 18, 2026 /PRNewswire/ -- Darden Restaurants, Inc. (NYSE:DRI) today reported its financial results for the second quarter ended November 29, 2026. Second Quarter 2027 Financial Highlights \u2022Total sales increased 6.0% to $3.29 billion. \u2022Blended same-restaurant sales1 for the quarter increased 3.0% on a fiscal calendar basis and increased 3.6% on a comparable calendar basis. Fiscal Calendar Comparable Calendar Consolidated Darden1 3.0% 3.6% Olive Garden 3.7% 5.2% LongHorn Steakhouse 1.9% 3.0% Fine Dining 2.2% (0.6)% Other Business1 3.1% 2.9% Note: Due to the transition from a 53-week to a 52-week fiscal year, year-over-year fiscal period comparisons are offset by one week. Fiscal calendar is August 31, 2026 - November 29, 2026 vs. August 25, 2025 - November 23, 2025. Using comparable calendar periods helps account for the one-week shift and is intended to provide a clearer year-over-year comparison. Comparable calendar is August 31, 2026 - November 29, 2026 vs. September 1, 2025 - November 30, 2025. \u2022Reported diluted net earnings per share from continuing operations were $2.21, an increase of 6.3% from last year's adjusted diluted net earnings per share from continuing operations.2 \u2022The Company repurchased $168.3 million3 of its outstanding common stock. \u201cWe delivered a strong sales quarter, with total sales up 6.0% to $3.3 billion and eight of our nine brands generating positive same-restaurant sales,\u201d said Darden President & CEO Rick Cardenas. \u201cAs we enter the second half of the year, we remain focused on executing our strategy. The strength of our portfolio and sales momentum gives us confidence in our ability to continue to grow earnings and deliver value to our guests and shareholders.\u201d 1 Quarter same-restaurant sales is a 13-week metric and excludes the impact of Bahama Breeze as all locations are expected to be closed or converted to other brands by Q4 fiscal 2027. 2 See the \"Non-GAAP Information\" below for more details. 3 Inclusive of 1% excise tax incurred on net repurchases, resulting from the Inflation Reduction Act of 2022. Segment Performance Segment profit represents sales, less costs for food and beverage, restaurant labor, restaurant expenses and marketing expenses. Segment profit excludes non-cash real estate related expenses. Q2 Sales Q2 Segment Profit ($ in millions) 2027 2026 2027 2026 Consolidated Darden $3,287.3 $3,102.1 Olive Garden $1,445.2 $1,362.7 $316.0 $297.3 LongHorn Steakhouse $831.1 $775.9 $136.2 $126.0 Fine Dining $336.7 $316.2 $52.5 $46.9 Other Business $674.3 $647.3 $92.0 $86.7 1 YTD Sales YTD Segment Profit ($ in millions) 2027 2026 2027 2026 Consolidated Darden $6,487.6 $6,146.8 Olive Garden $2,775.0 $2,663.8 $586.8 $564.9 LongHorn Steakhouse $1,692.0 $1,552.3 $290.8 $260.9 Fine Dining $640.9 $602.7 $92.1 $85.6 Other Business $1,379.7 $1,328.0 $203.5 $196.0 Dividend Declared Darden\u2019s Board of Directors declared a quarterly cash dividend of $1.62 per share on the Company\u2019s outstanding common stock. The dividend is payable on February 1, 2027 to shareholders of record at the close of business on January 8, 2027. Share Repurchase Program During the quarter, the Company repurchased approximately 0.8 million shares of its common stock for a total of $168.3 million3. As of the end of the fiscal second quarter, the Company had $1.2 billion remaining under the current $1.5 billion repurchase authorization. Fiscal 2027 Financial Outlook The Company updated its full year financial outlook for fiscal 2027. We will provide additional details during our investor conference call scheduled for this morning at 8:30 am ET. \u2022Total sales of approximately $13.75 billion \u2022Same-restaurant sales4 growth of approximately 3.5% \u2022New restaurant openings of 75 to 80 \u2022Total capital spending of approximately $875 million \u2022Total inflation of 3.0% to 3.5% \u2022An effective tax rate of approximately 14.0% \u2022Diluted net earnings per share from continuing operations of $11.20 to $11.35 \u2022EBITDA of $2.27 to $2.29 billion2 \u2022113.5 million to 114 million weighted average diluted shares outstanding 4 Annual same-restaurant sales is a 52-week metric and excludes the impact of Bahama Breeze as all locations are expected to be closed or converted to other brands by Q4 fiscal 2027. Investor Conference Call The Company will host a conference call today, Friday, December 18, 2026 at 8:30 am ET to review its recent financial performance, which will be available via a live webcast through the Company\u2019s Investor Relations website at investor.darden.com. Please allow extra time prior to the call to visit the site and download any software required to listen to the webcast. Supplemental materials will be available on the Investor Relations website prior to the start of the conference call. For those who are unable to listen to the live broadcast, a replay will be available shortly after the call. About Darden Darden is a full-service restaurant company featuring a portfolio of differentiated brands that include Olive Garden, LongHorn Steakhouse, Yard House, Ruth\u2019s Chris Steak House, Cheddar\u2019s Scratch Kitchen, The Capital Grille, Chuy\u2019s, Seasons 52, and Eddie V\u2019s. For more information, please visit www.darden.com. Information About Forward-Looking Statements Forward-looking statements in this communication regarding our expected earnings performance and all other statements that are not historical facts, including without limitation statements concerning our future economic performance, are made under the Safe Harbor provisions of the Private Securities Litigation Reform Act of 1995. These forward-looking statements are generally identified by the use of forward-looking terminology, including the terms \u201cmay,\u201d \u201cwill,\u201d \u201cexpect,\u201d \u201cintend,\u201d \"focus,\" \u201canticipate,\u201d \u201ccontinue,\u201d \u201ccould,\u201d \u201cestimate,\u201d \u201cproject,\u201d 2 \u201cbelieve,\u201d "
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/m/b7bbb007-c41c-3c20-a9fd-de343d99e97b/darden-extends-breakout-on-q2.html?.tsrc=rss",
+     "refused": "not read: robots.txt disallows it (respecting it)"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-18T16:21:54Z",
+     "key": [
+      "Olive Garden will be the first Darden brand on Uber Eats, with a phased rollout starting in early 2027 and expected to finish in the spring.",
+      "Darden plans to add more brands in the future. (DRI ) Go deeper with AlphaSpace 248.37 +16.86 (+7.28%) As of 12:36:31 PM EST.",
+      "Revenue of $3.29 billion, versus $3.27 billion estimated.",
+      "Earnings per share of $2.21 compared to estimates of $2.25 Olive Garden helped boost revenue, with sales rising 6.1% to $1.45 billion.",
+      "For the full year ending in May, Darden now guides for earnings of $11.20 to $11.35 per share, up from its prior outlook of $11.10 to $11.35.",
+      "It expects total sales of about $13.75 billion and same-restaurant sales growth of about 3.5%."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,306.16 +109.56 +1.52% Dow 30 49,775.49 +801.70 +1.64% Nasdaq 24,797.83 +377.65 +1.55% Russell 2000 2,698.83 +30.96 +1.16% 10-Yr Bond 4.9870 +0.0160 +0.32% VIX 17.88 -2.50 -12.26% Bitcoin USD 45,611.53 -620.55 -1.34% Gold 3,662.90 -71.70 -1.92% Crude Oil 80.98 +0.07 +0.09% US Private Equity 10,647.96 +82.94 +0.79% ADVERTISEMENT Darden Restaurants stock soars to a record high as Olive Garden partners with Uber Eats AUSTIN, TEXAS - JUNE 20: The exterior of an Olive Garden is seen on June 20, 2025 in Austin, Texas. Darden Restaurants, the parent company of Olive Garden, surpassed Wall Street's earnings and revenue after reporting a fiscal fourth-quarter net income of $303.8 million dollars. (Photo by Brandon Bell/Getty Images) \u00b7 Yahoo Finance \u00b7 Brandon Bell via Getty Images Paige Oamek Fri, December 18, 2026 at 8:21 AM PST 2 min read DRI +7.28% UBER +1.61% Darden Restaurants (DRI), home of Olive Garden and LongHorn Steakhouse, is approaching record highs, jumping 6% in morning trading on Friday. This quarter, the company saw diners continue to flock to its restaurants and announced a new partnership to bring Olive Garden to Uber Eats (UBER). The company said on Friday that it signed an exclusive, long-term deal with Uber Eats (UBER) as its third-party on-demand delivery partner. The deal expands a relationship that began in 2024 with a delivery test through Uber Direct. The Uber deal, which drove the stock higher on Friday, is a shift for a company that has held back from third-party delivery marketplaces. Uber stock was up slightly on Friday morning. Olive Garden will be the first Darden brand on Uber Eats, with a phased rollout starting in early 2027 and expected to finish in the spring. Darden plans to add more brands in the future. (DRI ) Go deeper with AlphaSpace 248.37 +16.86 (+7.28%) As of 12:36:31 PM EST. Market Open. DRI UBER \"We are first and foremost a full-service restaurant company, and we've been patient in finding a partner that shares that view,\" Darden president and CEO Rick Cardenas said. \"Uber is uniquely positioned to bring guests to our restaurants and deliver our food, on terms that work for our guests, our team members, and our business.\" They said the partnership is also meant to bring people into restaurants. Uber riders may receive unique ride offers that connect to Darden restaurants, though Uber hasn't detailed what those will look like. \"Darden has been a fantastic partner, and welcoming an iconic brand like Olive Garden, with deep roots in suburban and smaller communities nationwide, to Uber Eats is a major milestone,\" Uber CEO Dara Khosrowshahi said. \"This will be a first-of-its-kind partnership focused on making it easier to enjoy Darden brands at home, while creating even more reasons to dine-in at their restaurants.\" Darden also reported mixed second quarter earnings on Friday. Here are the numbers, compared to Wall Street analyst estimates, compiled by S&P Global Market Intelligence: Net earnings of $250.5 million, versus estimates of 256.7 million. Revenue of $3.29 billion, versus $3.27 billion estimated. Same-restaurant sales up 3.6% on a comparable calendar basis, versus 2.9% estimated. Earnings per share of $2.21 compared to estimates of $2.25 Olive Garden helped boost revenue, with sales rising 6.1% to $1.45 billion. LongHorn revenue rose 7.1% to $831 million. For the full year ending in May, Darden now guides for earnings of $11.20 to $11.35 per share, up from its prior outlook of $11.10 to $11.35. It expects total sales of about $13.75 billion and same-restaurant sales growth of about 3.5%. The restaurant group predicts it will open 75 to 80 new restaurants next year. Despite mixed earnings reports over the past year, the stock has climbed rough"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- **Expect radar for Dec 18 (recorded earlier tonight):** DRI \"usual move 4.1% run21 +0.5 rose at 62% of its last 8 score -0.39 analogs: 48% rose, mean -0.36% (before the open on 2026-12-18)\" (X1c analogs FAILED; quote with care); NKE \"not recorded: its report slot has passed\". - **`brain check` earlier tonight:** \"0..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.951352799810151,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CAKE",
+      0.62,
+      0.02751
+     ],
+     [
+      "TXRH",
+      0.62,
+      0.03284
+     ],
+     [
+      "BLMN",
+      0.59,
+      0.05233
+     ],
+     [
+      "EAT",
+      0.53,
+      0.04248
+     ],
+     [
+      "DIN",
+      0.51,
+      0.05886
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MU",
+   "company": "MICRON TECHNOLOGY INC",
+   "move": -0.07884,
+   "z": -2.6384860209078758,
+   "wave": 0.27024605870246887,
+   "mover": false,
+   "score": 0.5168315663226045,
+   "parts": {
+    "surprise": 0.879,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.97,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "46 stocks moved closely with it over the year",
+    "moved against its wave (-2.6 usual days against a wave of +0.3)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ],
+   "attention": 0.03429353610727636,
+   "bars": 51,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-17T21:02:00Z",
+     "title": "FOR IMMEDIATE RELEASE",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+     "key": [
+      "EX-99.1 2 a2027q1ex991-pressrelease.htm EX-99.1 EARNINGS RELEASE Exhibit 99.1 FOR IMMEDIATE RELEASE Contacts: Satya Kumar Mark Plungy Investor Relations Media Relations satyakumar@micron.com mplungy@micron.com (408) 450-6199 (408) 203-2910 MICRON TECHNOLOGY, INC.",
+      "REPORTS RECORD RESULTS FOR THE FIRST QUARTER OF FISCAL 2027 Micron delivers record results and outlook on AI-driven demand and strong execution BOISE, Idaho, December 17, 2026 \u2013 Micron Technology, Inc. (Nasdaq: MU) today announced results for its first quarter of fiscal 2027, which ended December 3, 2026.",
+      "Micron ended the quarter with cash, marketable investments in debt securities, and restricted cash of $119.15 billion.",
+      "On December 17, 2026, Micron\u2019s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027, to shareholders of record as of the close of business on December 28, 2026. 1 On December 17, 2026, Micron\u2019s Board of Directors authorized a $36.00 billion increase in the amount authorized under its stock repurchase program.",
+      "A live webcast of the call will be available online at investors.micron.com.",
+      "We encourage you to visit our website at micron.com throughout the quarter for the most current information on the company, including information on financial conferences that we may be attending."
+     ],
+     "text": "EX-99.1 2 a2027q1ex991-pressrelease.htm EX-99.1 EARNINGS RELEASE Exhibit 99.1 FOR IMMEDIATE RELEASE Contacts: Satya Kumar Mark Plungy Investor Relations Media Relations satyakumar@micron.com mplungy@micron.com (408) 450-6199 (408) 203-2910 MICRON TECHNOLOGY, INC. REPORTS RECORD RESULTS FOR THE FIRST QUARTER OF FISCAL 2027 Micron delivers record results and outlook on AI-driven demand and strong execution BOISE, Idaho, December 17, 2026 \u2013 Micron Technology, Inc. (Nasdaq: MU) today announced results for its first quarter of fiscal 2027, which ended December 3, 2026. Fiscal Q1 2027 Highlights \u2022Revenue of $63.61 billion versus $54.23 billion for the prior quarter and $13.64 billion for the same period last year \u2022GAAP net income of $47.21 billion, or $41.19 per diluted share \u2022Non-GAAP net income of $45.90 billion, or $39.93 per diluted share \u2022Operating cash flow of $48.25 billion versus $43.97 billion for the prior quarter and $8.41 billion for the same period last year \u201cMicron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges, and we expect another record quarter in fiscal Q2,\u201d said Sanjay Mehrotra, Chairman and CEO of Micron Technology. \u201cAcross Idaho, Virginia and New York including our new advanced packaging facility in Marcy, Micron is investing in American manufacturing expansion, which will drive economic activity and create tens of thousands of jobs. Additionally, we are investing approximately $700 million into nearby communities for workforce development, childcare, children\u2019s investment accounts, STEM education, housing and transportation.\u201d Quarterly Financial Results (in millions, except per share amounts) GAAP(1) Non-GAAP(2) FQ1-27 FQ4-26 FQ1-26 FQ1-27 FQ4-26 FQ1-26 Revenue $ 63,613 $ 54,229 $ 13,643 $ 63,613 $ 54,229 $ 13,643 Gross margin 55,165 47,047 7,646 55,332 47,204 7,753 Percent of revenue 86.7 % 86.8 % 56.0 % 87.0 % 87.0 % 56.8 % Operating expenses 2,402 3,296 1,510 2,155 2,568 1,334 Operating income 52,763 43,751 6,136 53,177 44,636 6,419 Percent of revenue 82.9 % 80.7 % 45.0 % 83.6 % 82.3 % 47.0 % Net income 47,211 37,701 5,240 45,895 38,304 5,478 Diluted earnings per share 41.19 32.87 4.60 39.93 33.34 4.77 For the first quarter of 2027, investments in capital expenditures, net(2) were $11.73 billion and adjusted free cash flow(2) was $36.52 billion. Micron ended the quarter with cash, marketable investments in debt securities, and restricted cash of $119.15 billion. On December 17, 2026, Micron\u2019s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027, to shareholders of record as of the close of business on December 28, 2026. 1 On December 17, 2026, Micron\u2019s Board of Directors authorized a $36.00 billion increase in the amount authorized under its stock repurchase program. Any repurchases under the stock repurchase program will be made in accordance with our CHIPS Act direct funding agreements. The increase was based on adjusted free cash flow for the quarter ended December 3, 2026, less CHIPS Act grant proceeds related to capital expenditures and dividends paid, as follows: (in millions) Adjusted free cash flow(2) $ 36,515 Adjustments CHIPS Act grant proceeds \u2013 capital expenditures \u2014 Dividends paid (175) Basis for increase in authorized repurchases $ 36,340 Quarterly Business Unit Financial Results FQ1-27 FQ4-26 FQ1-26 Cloud Memory Business Unit Revenue $ 20,909 $ 16,283 $ 5,284 Gross margin 83 % 83 % 66 % Operating margin 78 % 76 % 55 % Core Data Center Business Unit Revenue $ 20,892 $ 18,002 $ 2,379 Gross margin 90 % 90 % 51 % Operating margin 86 % 85 % 37 % Mobile and Client Business Unit Revenue $ 13,485 $ 13,114 $ 4,255 Gross margin 90 % 90 % 54 % Operating margin 89 % 88 % 47 % Automotive and Embedded Business Unit Revenue $ 8,323 $ 6,824 $ 1,720 Gross margin 85 % 84 % 45 % Operating margin 83 % 79 % 36 % Business Outlook The following table presents Micron\u2019s guidance for the second quarter of 2027: FQ2-27 GAAP(1) Outlook Non-GAAP(2) Outlook Revenue $68.0 billion \u00b1 $1.5 billion $68.0 billion \u00b1 $1.5 billion Gross margin Approximately 87% Approximately 87% Operating expenses Approximately $2.64 billion Approximately $2.39 billion Diluted earnings per share $43.15 \u00b1 $1.00 $43.50 \u00b1 $1.00 Further information regarding Micron\u2019s business outlook is included in the prepared remarks and slides, which have been posted at investors.micron.com. 2 Investor Webcast Micron will host a conference call on Thursday, December 17, 2026 at 2:30 p.m. Mountain Time to discuss its first quarter financial results and provide forward-looking guidance for its second quarter. A live webcast of the call will be available online at investors.micron.com. A webcast replay will be available for one year after the call. We encourage you to visit our website at micron.com throughout the quarter for the most current information on the company, including information on financial conferences that we may be attending. You can also follow us on LinkedIn, X (@MicronTech), and YouTube (@MicronTechnology). About Micron Technology, Inc. Micron Technology, Inc. is a global leader in semiconductor memory and storage, powering AI and compute-intensive applications from cloud to edge. With a relentless focus on our customers, technology and product leadership, and manufacturing and operational excellence, Micron\u2019s comprehensive portfolio of high-performance DRAM, NAND and NOR solutions deliver the speed, efficiency, and scale today\u2019s workloads demand, accelerating intelligence to enrich life for all. To learn more about Micron Technology, Inc. (Nasdaq: MU), visit micron.com. \u00a9 2026 Micron Technology, Inc. All rights reserved. Micron, the Micron logo, and all other Micron trademarks are the property of Micron Technology, Inc. All other trademarks are the property of their respective owners. Forward-Looking Statements This press release contains forward-looking statements regarding our industry, our strategic posit"
+    },
+    {
+     "what": "share-sale filing (S-3ASR)",
+     "at": "2026-12-18T00:20:50Z",
+     "title": "Table of Contents",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926138624/tm2632039-1_s3asr.htm",
+     "key": [
+      "Employer Identification Number) \u200b 8000 South Federal Way, Boise, Idaho 83716-9632 (208) 368-4000 (Address, including zip code, and telephone number, including area code, of Registrant\u2019s principal executive offices) \u200b Michael Ray, Esq.",
+      "Senior Vice President, Chief Legal Officer and Corporate Secretary Micron Technology, Inc. 8000 South Federal Way, Boise, Idaho 83716-9632 (208) 368-4000 (Name, address, including zip code, and telephone number, including area code, of agent for service) \u200b Copies to: Patrick J."
+     ],
+     "text": "S-3ASR 1 tm2632039-1_s3asr.htm S-3ASR Table of Contents As filed with the Securities and Exchange Commission on December 17, 2026 Registration No. 333- \u200b \u200b \u200b UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 \u200b FORM S-3 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 \u200b Micron Technology, Inc. (Exact name of Registrant as specified in its charter) \u200b Delaware (State or other jurisdiction of incorporation or organization) \u200b \u200b 75-1618004 (I.R.S. Employer Identification Number) \u200b 8000 South Federal Way, Boise, Idaho 83716-9632 (208) 368-4000 (Address, including zip code, and telephone number, including area code, of Registrant\u2019s principal executive offices) \u200b Michael Ray, Esq. Senior Vice President, Chief Legal Officer and Corporate Secretary Micron Technology, Inc. 8000 South Federal Way, Boise, Idaho 83716-9632 (208) 368-4000 (Name, address, including zip code, and telephone number, including area code, of agent for service) \u200b Copies to: Patrick J. Schultheis, Esq. Lisa L. Stimmell, Esq. Erik F. Franks, Esq. Michael A. Rosati, Esq. Wilson Sonsini Goodrich & Rosati, Professional Corporation 650 Page Mill Road, Palo Alto, California 94304 (650) 493-9300 APPROXIMATE DATE OF COMMENCEMENT OF PROPOSED SALE TO THE PUBLIC: From time to time after the effective date of this Registration Statement. If the only securities being registered on this Form are being offered pursuant to dividend or interest reinvestment plans, please check the following box. \u2610 If any of the securities being registered on this Form are to be offered on a delayed or continuous basis pursuant to Rule 415 under the Securities Act of 1933, other than securities offered only in connection with dividend or interest reinvestment plans, check the following box. \u2612 If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, please check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. \u2610 If this Form is a post-effective amendment filed pursuant to Rule 462(c) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. \u2610 If this Form is a registration statement pursuant to General Instruction I.D. or a post-effective amendment thereto that shall become effective on filing with the Commission pursuant to Rule 462(e) under the Securities Act, check the following box. \u2612 If this Form is a post-effective amendment to a registration statement filed pursuant to General Instruction I.D. filed to register additional securities or additional classes of securities pursuant to Rule 413(b) under the Securities Act, check the following box. \u2610 Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of \u201clarge accelerated filer,\u201d \u201caccelerated filer,\u201d \u201csmaller reporting company\u201d and \u201cemerging growth company\u201d in Rule 12b-2 of the Exchange Act. \u200b Large accelerated filer \u2612 \u200b \u200b Accelerated filer \u2610 \u200b \u200b Non-accelerated filer \u2610 \u200b \u200b Smaller reporting company \u2610 \u200b \u200b Emerging growth company \u2610 \u200b If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 7(a)(2)(B) of the Securities Act. \u2610 \u200b \u200b Table of Contents PROSPECTUS MICRON TECHNOLOGY, INC. Common Stock Debt Securities Warrants Purchase Contracts Units \u200b We may offer and sell the securities identified above from time to time in one or more offerings. This prospectus provides you with a general description of the securities. Each time we offer and sell securities, we will provide a supplement to this prospectus that contains specific information about the offering and the amounts, prices, and terms of the securities. The supplement may also add, update, or change information contained in this prospectus with respect to that offering. You should carefully read this prospectus and the applicable prospectus supplement, together with any documents we incorporated by reference, before you invest in any of our securities. We may offer and sell the securities described in this prospectus and any prospectus supplement to or through one or more underwriters, dealers, and agents, or directly to purchasers, or through a combination of these methods. If any underwriters, dealers, or agents are involved in the sale of any of the securities, their names and any applicable purchase price, fee, commission, or discount arrangement between or among them will be set forth, or will be calculable from the information set forth, in the applicable prospectus supplement. See the sections of this prospectus entitled \u201cAbout This Prospectus\u201d and \u201cPlan of Distribution\u201d for more information. No securities may be sold without delivery of this prospectus and the applicable prospectus supplement describing the method and terms of the offering of such securities. \u200b INVESTING IN OUR SECURITIES INVOLVES RISKS. SEE \u201cRISK FACTORS\u201d ON PAGE 5 AND ANY SIMILAR SECTION CONTAINED IN OR INCORPORATED BY REFERENCE IN THE APPLICABLE PROSPECTUS SUPPLEMENT CONCERNING FACTORS YOU SHOULD CONSIDER BEFORE INVESTING IN OUR SECURITIES. \u200b Our common stock is listed on The Nasdaq Global Select Market (\u201cNasdaq\u201d) under the symbol \u201cMU.\u201d On December 17, 2026, the last reported sale price of our common stock on Nasdaq was $859.81 per share. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or passed upon the adequacy or accuracy of this prospectus. Any representation to the contrary is a criminal offense. The date of this prospectus is December 17, 2026. Table of Contents\u200b TABLE OF CONT"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "2.2% on Thursday. Nvidia and AMD led gains on Thursday, both up nearly 12%.\"; chip funds \"gained about 9% each\"; MU \"dropped over 5% in post-market activity, wiping out most of its 7% jump\". Stocktwits (`https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-del..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- t1 (reported) \"AI hardware: Thursday's gain held to the close, then Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...ay before its report, AMD and network gear +5% to +7%, Nvidia +0.6%; a reported $17 billion chip purchase would be paid for through Nvidia's own financing arrangement\" (NVDA, AMD, MU, AVGO, INTC, ORCL, NET, CRWV, FSLY, WOLF, WDC, ANET, NTAP, LSCC, FFIV; read-through SNDK). Confirm: the gain holds at the close for the first time this week; Micron's report Thursday; Micron files the agreement; a party confirms the $17bn purchase and says ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.27024605870246887,
+    "own": -2.6384860209078758,
+    "how": "against its wave",
+    "from": [
+     [
+      "PRGS",
+      0.17
+     ],
+     [
+      "DRI",
+      -0.07
+     ],
+     [
+      "PWP",
+      0.07
+     ],
+     [
+      "ABR",
+      -0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "SNDK",
+      0.77,
+      -0.09006
+     ],
+     [
+      "LRCX",
+      0.69,
+      -0.01851
+     ],
+     [
+      "AMAT",
+      0.64,
+      -0.01179
+     ],
+     [
+      "WDC",
+      0.64,
+      -0.05292
+     ],
+     [
+      "STX",
+      0.61,
+      -0.04163
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BB",
+   "company": "BLACKBERRY Ltd",
+   "move": 0.14858238031271664,
+   "z": 3.2583263056236533,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4666126393914192,
+   "parts": {
+    "surprise": 0.197,
+    "unexplained": 0.837,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed its results",
+    "4 stories name it",
+    "in the last note's theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\""
+   ],
+   "attention": 0.022566484683475975,
+   "bars": 22,
+   "filings": [
+    {
+     "what": "results report (8-K 2.02)",
+     "at": "2026-12-17T22:13:48Z",
+     "title": "December 17, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
+     "key": [
+      "We exceeded our expectations for revenue, profitability and cash generation, providing further evidence that BlackBerry\u2019s profitable growth strategy is gaining momentum,\u201d said John J.",
+      "Giamatteo, CEO, BlackBerry. \u201cOur core QNX automotive business is performing exceptionally well as previously awarded programs enter production and generate high-margin royalties.",
+      "Financial Outlook BlackBerry is providing the following guidance for the fourth fiscal quarter and full fiscal year ending February 28, 2027."
+     ],
+     "text": "EX-99.1 2 q3fy27ex-991.htm EX-99.1 Exhibit 99.1 December 17, 2026 BlackBerry Reports Third Quarter Fiscal Year 2027 Results \u2022Revenue increased 15% year-over-year to $164 million \u2022QNX delivered record quarterly revenue of $93 million, up 35% year-over year, and achieved greater than Rule of 401 performance \u2022Adjusted EBITDA grew 81% year-over-year, representing a 32% margin and together with revenue growth resulted in BlackBerry\u2019s third consecutive Rule of 401 quarter; GAAP operating income increased 53% year-over-year \u2022Generated $53 million in operating cash flow, almost three times the prior-year level; delivered the seventh consecutive quarter of positive GAAP net income with adjusted EPS exceeding expectations \u2022Raised fiscal year 2027 outlook for revenue and adjusted EBITDA following strong year-to-date execution Waterloo, Ontario - BlackBerry Limited (NYSE: BB; TSX: BB) today reported financial results for the three months ended November 30, 2026 (all figures in U.S. dollars and U.S. GAAP, except where otherwise indicated). \u201cWe delivered strong third quarter results, and I\u2019m proud of what our team continues to accomplish. We exceeded our expectations for revenue, profitability and cash generation, providing further evidence that BlackBerry\u2019s profitable growth strategy is gaining momentum,\u201d said John J. Giamatteo, CEO, BlackBerry. \u201cOur core QNX automotive business is performing exceptionally well as previously awarded programs enter production and generate high-margin royalties. At the same time, we are setting the stage for successive and compounding waves of growth over multiple years, supported by record royalty backlog, increasing adoption of SDP 8.0, an expanding Alloy Kore pipeline, and continued progress in Physical AI and General Embedded Markets. Meanwhile, Secure Communications continues to deliver solid profitability and cash-generation. Our increasing earnings power and strong balance sheet give us financial flexibility to invest in the future of the business.\u201d Third Quarter Fiscal 2027 Financial Highlights \u2022Total company revenue of $163.7 million increased 15% year-over-year. \u2022Total company adjusted gross margin improved 3 percentage points year-over-year to 81.1%; GAAP gross margin improved by 3 percentage points year-over-year to 80.7%. \u2022Total company adjusted EBITDA increased by $23.5 million year-over-year to $52.6 million, representing 81% growth; GAAP operating income improved by $6.3 million year-over-year to $18.2 million, representing 53% growth. \u2022QNX revenue increased 35% year-over-year to $92.7 million; QNX segment adjusted gross margin expanded by 5 percentage points year-over-year to 89%. \u2022QNX segment adjusted EBITDA increased 146% year-over-year to $40.3 million, representing a 43% margin. \u2022Secure Communications revenue decreased by 9% year-over-year to $60.7 million; Secure Communications segment adjusted gross margin decreased by 4 percentage points year-over-year to 68%. \u2022Secure Communications segment adjusted EBITDA decreased 29% year-over-year to $12.2 million, representing a 20% margin. \u2022Secure Communications ARR was $213 million and DBNRR was 87%. \u2022Licensing revenue was $10.3 million; Licensing segment adjusted EBITDA was $9.5 million. \u2022Adjusted net income increased 100% year-over-year to $53.4 million; GAAP net income was positive for the seventh consecutive quarter at $19.0 million. \u2022Adjusted basic earnings per share was $0.09; GAAP basic earnings per share was $0.03. \u2022Operating cash flow for the third quarter was $53.1 million, an improvement of $35.2 million from the $17.9 million cash provided in the prior-year quarter. \u2022Ended the third quarter with $461.8 million in cash and investments. 1 The company defines the Rule of 40 metric as the sum of its GAAP revenue year-over-year growth percentage and its non-GAAP adjusted EBITDA margin percentage. Where the sum equals or exceeds 40, then the Rule of 40 is considered to have been achieved. Business Highlights & Strategic Announcements \u2022Announced record QNX royalty backlog of more than $1.2 billion at the end of the second quarter of fiscal 2027, an increase of more than $250 million, or approximately 26%, since the end of fiscal 2026. \u2022QNX and neueHCT announced that a major German automaker selected the QNX-powered HCT Luna High-Performance Smart Camera Solution for a global passenger-vehicle platform. \u2022QNX and Valeo announced a strategic collaboration integrating QNX\u00ae OS for Safety into Valeo\u2019s next-generation front-view smart camera platform, which has secured design wins with multiple automakers in China. \u2022Introduced QNX\u00ae Launchpad, providing qualifying startups and emerging companies with access to commercial-grade QNX software on terms designed to support early-stage development and accelerate the path to commercial deployment. \u2022Announced the renewal of the longstanding partnership with the American Red Cross to provide BlackBerry\u00ae AtHoc\u00ae to support disaster response and preparedness efforts, helping coordinate responders, share critical information and strengthen operational resilience. Financial Outlook BlackBerry is providing the following guidance for the fourth fiscal quarter and full fiscal year ending February 28, 2027. Q4 FY27 FY27 Total BlackBerry revenue: $155 \u2013 $163 million $635 \u2013 $643 million QNX revenue: $85 \u2013 $89 million $330 \u2013 $334 million Secure Communications revenue: $64 \u2013 $68 million $259 \u2013 $263 million Licensing revenue: Approximately $6 million Approximately $45 million Total Company adjusted EBITDA: $35 \u2013 $43 million $171 \u2013 $179 million QNX segment adjusted EBITDA: $24 \u2013 $28 million $113 \u2013 $117 million Secure Communications segment adjusted EBITDA: $16 \u2013 $20 million $56 \u2013 $60 million Licensing segment adjusted EBITDA: Approximately $5 million Approximately $41 million Adjusted basic EPS2: $0.05 \u2013 $0.06 $0.25 \u2013 $0.26 Operating cash flow $15 \u2013 $25 million $102 \u2013 $112 million 2 EPS guidance does not include the effect of any potential future share repurchases not yet completed"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/12/18/blackberry-bb-q3-2027-earnings-call-transcript/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-18T16:24:28Z",
+     "key": [
+      "DATE Thursday, Dec. 17, 2026 CALL PARTICIPANTS Senior Director of Investor Relations - Suzanne Spera Chief Executive Officer - John Giamatteo Chief Financial Officer - Tim Foote TAKEAWAYS Revenue -- $163.7 million, growing 15% year over year driven by strong performance in the QNX segment.",
+      "Fiscal 2027 Revenue Guidance -- $635 million to $643 million, raised for the third consecutive quarter based on strong year-to-date execution.",
+      "Fiscal 2027 Adjusted EBITDA Guidance -- $171 million to $179 million, representing 67% year-over-year growth at the midpoint.",
+      "Fiscal 2027 Adjusted Basic EPS Guidance -- $0.25 to $0.26, increased following results that exceeded expectations.",
+      "Q4 Total Revenue Guidance -- $155 million to $163 million, with adjusted EBITDA projected between $35 million and $43 million.",
+      "SUMMARY BlackBerry (BB +14.47%) management reported that the company's profitable growth strategy is bein"
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,311.30 +1.6% +114.70 DJI 49,801.54 +1.7% +827.75 NASDAQ 24,799.55 +1.6% +379.38 Bitcoin $45,268.00 -1.8% -$824.70 ANT $143.43 +4.3% +$5.93 SPCX $150.29 -1.4% -$2.12 AAPL $337.63 +2.7% +$8.90 AMZN $266.13 +2.6% +$6.70 GOOG $277.67 +0.9% +$2.38 META $714.50 +1.5% +$10.70 MSFT $449.25 +2.3% +$10.05 NVDA $139.52 +1.3% +$1.75 TSLA $392.08 +4.3% +$16.05 Free ArticleExplore Premium Services Earnings Call Transcript BlackBerry (BB) Q3 2027 Earnings Call Transcript QNX royalty backlog rose to $1.2 billion on automotive design wins. By Motley Fool Transcribing \u2013 Dec 18, 2026 at 11:24AM EST Image source: The Motley Fool. DATE Thursday, Dec. 17, 2026 CALL PARTICIPANTS Senior Director of Investor Relations - Suzanne Spera Chief Executive Officer - John Giamatteo Chief Financial Officer - Tim Foote TAKEAWAYS Revenue -- $163.7 million, growing 15% year over year driven by strong performance in the QNX segment. Adjusted EBITDA -- $52.6 million, increasing 81% year over year reflecting a high-margin revenue mix and disciplined expense management. QNX Revenue -- $92.7 million, representing 35% growth due to increased automotive royalties and development licenses. QNX Adjusted Gross Margin -- 89.1%, a record quarterly level for the business reflecting a larger contribution from production royalties. Operating Cash Flow -- $53.1 million, nearly three times the prior year level due to higher profitability conversion and a capital-light model. QNX Royalty Backlog -- $1.2 billion, increasing 26% over six months reflecting continued design win momentum in software-defined vehicle programs. Fiscal 2027 Revenue Guidance -- $635 million to $643 million, raised for the third consecutive quarter based on strong year-to-date execution. Fiscal 2027 Adjusted EBITDA Guidance -- $171 million to $179 million, representing 67% year-over-year growth at the midpoint. Fiscal 2027 Adjusted Basic EPS Guidance -- $0.25 to $0.26, increased following results that exceeded expectations. Secure Communications ARR -- $213 million, showing sequential pressure primarily within the Unified Endpoint Management product line. Secure Communications DBNRR -- 87%, declining from 92% in the prior year reflecting competitive pressure in cybersecurity. Licensing Revenue -- $10.3 million, exceeding expectations due to a new licensing arrangement and royalties from existing patents. Q4 Total Revenue Guidance -- $155 million to $163 million, with adjusted EBITDA projected between $35 million and $43 million. Alloy Kore Potential Royalties -- over $100 million, representing the estimated lifetime royalty value of the company's largest design win with Coretura. ASP Per Instance Increase -- threefold, for the Alloy Kore platform compared to traditional QNX programs due to broader software integration. Share Repurchases -- $35 million, repurchased at an average price of $8.23 during the third quarter. Cumulative Share Buybacks -- $105 million, since the initiation of the buyback program in May 2025. Cash and Investments -- $461.8 million, representing net cash of $262 million at the end of the quarter. Litigation Settlement Charge -- $20.4 million, related to a securities matter dating back more than 10 years. QNX Everywhere Downloads -- 30,000, representing non-commercial license engagement among developers and startups. Need a quote from a Motley Fool analyst? Email [email protected] RISKS Giamatteo stated, \"This quarter we took a little bit of a step back,\" regarding a sequential decline in annual recurring revenue within the Secure Communications segment. Foote noted that \"not every customer is thrilled\" with the company's transition to a new commercial model requiring minimum contractual volume commitments. SUMMARY BlackBerry (BB +14.47%) management reported that the company's profitable growth strategy is bein"
+    },
+    {
+     "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth?ref=yahoofinance&tlnk=yf-261218-88mm93jh&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-18T16:27:33Z",
+     "key": [
+      "QNX revenue grew 35% at a 43% adjusted EBITDA margin, while Secure Communications revenue fell 9%.",
+      "Total revenue rose 15% to $163.7 million, and the fiscal 2027 adjusted EPS outlook went to $0.25-$0.26 from $0.19-$0.22.",
+      "At $155 million to $163 million, below the $165.0 million analysts expected, fourth-quarter revenue would land about where it\u2019s been all year.",
+      "BlackBerry (BB): total revenues, $ millions, last 8 quarters (to November 30, 2026) (TIKR) CFO Tim Foote put that down to licensing falling back to about $6 million, and to the timing of development licenses behind QNX\u2019s slower 11% growth guide.",
+      "See BlackBerry\u2019s Analyst Ratings More content in every car Qualcomm\u2019s automotive chip revenue rose 89% to a record $1.99 billion in its September quarter, and Giamatteo named it among chipmakers that \u201cgive us a good halo effect of opportunity\u201d outside autos.",
+      "BlackBerry (BB): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2029 (years to February) (TIKR) The new fiscal 2027 guide already tops their $0.24 for fiscal 2028, so I\u2019d expect those estimates to rise."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Earnings Updates BlackBerry Soars 12% on Record QNX Quarter as CEO Sees \u201cCompounding Waves of Growth\u201d Bobby Sankhagowit \u2022 4 minute read Reviewed by: Bobby Sankhagowit Last updated Dec 18, 2026 @teteescape via Canva, @baihaki's Images via Canva Key Takeaways BlackBerry shares jumped 12% after fiscal third-quarter revenue rose 15% to $163.7 million on a record QNX quarter. Investors looked past a soft fourth-quarter guide to pay up for QNX\u2019s auto software royalties. QNX revenue grew 35% at a 43% adjusted EBITDA margin, while Secure Communications revenue fell 9%. Qualcomm and Mobileye are also selling more into each car, and BlackBerry\u2019s fiscal 2028 outlook is next to watch. BlackBerry (BB) stock is up 12% today, after slipping after hours on Thursday\u2019s fiscal third-quarter report. Investors who read past the fourth-quarter guide found a record quarter for QNX, its auto software unit, and car demand that shows up at Qualcomm (QCOM) and Mobileye Global (MBLY), too. QNX\u2019s best quarter yet QNX revenue rose 35% to $92.7 million, with a 43% adjusted EBITDA margin. CEO John Giamatteo said BlackBerry is \u201csetting the stage for successive and compounding waves of growth over multiple years,\u201d backed by a QNX royalty backlog above $1.2 billion as of August. Total revenue rose 15% to $163.7 million, and the fiscal 2027 adjusted EPS outlook went to $0.25-$0.26 from $0.19-$0.22. At $155 million to $163 million, below the $165.0 million analysts expected, fourth-quarter revenue would land about where it\u2019s been all year. BlackBerry (BB): total revenues, $ millions, last 8 quarters (to November 30, 2026) (TIKR) CFO Tim Foote put that down to licensing falling back to about $6 million, and to the timing of development licenses behind QNX\u2019s slower 11% growth guide. Secure Communications is the real weak spot: revenue fell 9%, and dollar-based net retention dropped to 87% from 92%. See analyst ratings on BlackBerry (it\u2019s free): See the full breakdown of Buy, Hold, and Sell ratings on BlackBerry, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See BlackBerry\u2019s Analyst Ratings More content in every car Qualcomm\u2019s automotive chip revenue rose 89% to a record $1.99 billion in its September quarter, and Giamatteo named it among chipmakers that \u201cgive us a good halo effect of opportunity\u201d outside autos. But its handset revenue fell 26%, the number to watch when it reports in early February. Mobileye, up 3%, grew EyeQ shipments 11% in 2026\u2019s first nine months as global auto production fell an estimated 1%. Yet its third-quarter revenue slipped 2% to $492 million on cheaper Chinese export models. Can new ADAS wins lift its price per car? A steep price for a QNX story Analysts\u2019 normalized EPS estimates climb slowly, to $0.28 by fiscal 2029. BlackBerry (BB): normalized EPS, actual and consensus estimates, $ per share, fiscal 2024-2029 (years to February) (TIKR) The new fiscal 2027 guide already tops their $0.24 for fiscal 2028, so I\u2019d expect those estimates to rise. BlackBerry traded at about 53x forward earnings at the Dec. 17 close, higher after today\u2019s jump. That\u2019s a lot, but QNX earned about two-thirds of segment adjusted EBITDA this quarter, and that backlog should keep it growing. I think the market is right to price BlackBerry as a QNX story. I\u2019d want fiscal 2028 guidance this spring to show QNX growing well above the fourth quarter\u2019s 11%. So what is BlackBerry stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what BlackBerry could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value BlackBerry for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-09-21",
+     "kind": "me",
+     "text": "...rting on a 6-K isn't a weak signal \u2014 it's a different instrument the finding says nothing about. Fixed the screen to say so. ## This week \u2014 one marginal flag Screening the rest: **BB (BlackBerry)**, Thursday pre-open, is the only name that trips all three gates. And it trips them by a hair: **P/S 8.1** against a threshold of 8.0, **run_z +0.53** against a gate of 0.50. Knife-edge on both. It's also the **short** arm \u2014 the one with +0.32..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.2583263056236533,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OKTA",
+      0.4,
+      0.05943
+     ],
+     [
+      "FTNT",
+      0.39,
+      0.06527
+     ],
+     [
+      "S",
+      0.37,
+      0.06987
+     ],
+     [
+      "FFIV",
+      0.36,
+      0.06407
+     ],
+     [
+      "PANW",
+      0.35,
+      0.05878
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SNDK",
+   "company": "Sandisk Corp",
+   "move": -0.09006,
+   "z": -2.144626982310666,
+   "wave": 0.37741485238075256,
+   "mover": false,
+   "score": 0.4585262853782586,
+   "parts": {
+    "surprise": 0.715,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.957,
+    "against": 0.841,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "34 stocks moved closely with it over the year",
+    "moved against its wave (-2.1 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ],
+   "attention": 0.021095917609223875,
+   "bars": 41,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...lion chip purchase would be paid for through Nvidia's own financing arrangement\" (NVDA, AMD, MU, AVGO, INTC, ORCL, NET, CRWV, FSLY, WOLF, WDC, ANET, NTAP, LSCC, FFIV; read-through SNDK). Confirm: the gain holds at the close for the first time this week; Micron's report Thursday; Micron files the agreement; a party confirms the $17bn purchase and says who lends. Kill: the session ends red again; a U.S. statement that nothing changed on e..."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...nt makers rose 8% to 19%; Nvidia +3.4% and still down over two sessions\" \u2014 36 members (JBL, FLEX, SANM, TTMI, CLS, FN, CIEN, CRDO, ALAB, LITE, AMD, MU, NVDA, AVGO, INTC, WDC, STX, SNDK, SMCI, CRWV, ORCL, ICHR, UCTT, ENTG, AEHR, TER, LSCC, ANET, NTAP, LRCX, AMAT, KLAC, GEV, FLNC, POWL, VRT). Reported causes: reports the U.S. is willing to export more chips to China after a meeting of the two presidents; reported ~$17bn financing for an A..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- t1 (reported) AI hardware: Micron \u22126.1% pre-open, chips \u22121% to \u22123%; Micron's 10-Q shows $13.8bn of customer deposits in the quarter. Members: MU SNDK NVDA AMD AVGO INTC WDC STX SMCI TER LRCX AMAT KLAC MRVL COHR TTMI AEHR DELL CRWV IREN CRDO ALAB FN JBL ORCL AAPL MSFT GOOGL AMZN SHAZ. Read-through LRCX, CRWV (untested). Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday'..."
+    }
+   ],
+   "pond": {
+    "wave": 0.37741485238075256,
+    "own": -2.144626982310666,
+    "how": "against its wave",
+    "from": [
+     [
+      "PRGS",
+      0.14
+     ],
+     [
+      "DAN",
+      0.09
+     ],
+     [
+      "BB",
+      0.07
+     ],
+     [
+      "PWP",
+      0.06
+     ]
+    ],
+    "reaches": [
+     [
+      "MU",
+      0.77,
+      -0.07884
+     ],
+     [
+      "LRCX",
+      0.66,
+      -0.01851
+     ],
+     [
+      "WDC",
+      0.66,
+      -0.05292
+     ],
+     [
+      "STX",
+      0.65,
+      -0.04163
+     ],
+     [
+      "MKSI",
+      0.59,
+      -0.00262
+     ]
+    ]
+   }
+  },
+  {
+   "t": "WDC",
+   "company": "WESTERN DIGITAL CORP",
+   "move": -0.05292,
+   "z": -1.9918506100197662,
+   "wave": 0.3127251863479614,
+   "mover": false,
+   "score": 0.4414600570104647,
+   "parts": {
+    "surprise": 0.664,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.987,
+    "against": 0.768,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "moved against its wave (-2.0 usual days against a wave of +0.3)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ],
+   "attention": 0.018299266439948808,
+   "bars": 31,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...y's gain held to the close, then Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.3127251863479614,
+    "own": -1.9918506100197662,
+    "how": "against its wave",
+    "from": [
+     [
+      "PRGS",
+      0.17
+     ],
+     [
+      "DAN",
+      0.08
+     ],
+     [
+      "RHP",
+      0.06
+     ],
+     [
+      "DRI",
+      -0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "STX",
+      0.88,
+      -0.04163
+     ],
+     [
+      "SNDK",
+      0.66,
+      -0.09006
+     ],
+     [
+      "MU",
+      0.64,
+      -0.07884
+     ],
+     [
+      "TER",
+      0.61,
+      -0.02459
+     ],
+     [
+      "LRCX",
+      0.59,
+      -0.01851
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "SSNC",
+   "score": 0.4308616002270915,
+   "attention": 0.016752382728475675,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "111 stocks moved closely with it over the year",
+    "moved against its wave (+2.5 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "ACN",
+   "score": 0.4257157379895973,
+   "attention": 0.016049188945170614,
+   "reasons": [
+    "154 stocks moved closely with it over the year",
+    "moved against its wave (+1.8 usual days against a wave of -0.4)",
+    "in the last note's theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\""
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.41461791060124054,
+   "attention": 0.014631495340729106,
+   "reasons": [
+    "143 stocks moved closely with it over the year",
+    "moved against its wave (-1.7 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  },
+  {
+   "t": "STX",
+   "score": 0.40941494270509377,
+   "attention": 0.014010658404701457,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "moved against its wave (-1.7 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  },
+  {
+   "t": "CSCO",
+   "score": 0.4003937539030017,
+   "attention": 0.012996002123887013,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 5.07 at 2026-12-17T21:14Z",
+    "4 stories name it",
+    "chance of a restructuring or a write-off 2.5% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.3995646774829695,
+   "attention": 0.01290652259455639,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  },
+  {
+   "t": "PWP",
+   "score": 0.39408205568826976,
+   "attention": 0.012330110710753624,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "RHP",
+   "score": 0.3881936901981295,
+   "attention": 0.01173968031584655,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "19 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "score": 0.3859821826371064,
+   "attention": 0.011525308472303741,
+   "reasons": [
+    "121 stocks moved closely with it over the year",
+    "moved against its wave (-1.5 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  },
+  {
+   "t": "OSPN",
+   "score": 0.38477921897874645,
+   "attention": 0.011410347930323689,
+   "reasons": [
+    "most of the move is its own",
+    "56 stocks moved closely with it over the year",
+    "moved against its wave (+2.1 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "CCL",
+   "score": 0.378623081439044,
+   "attention": 0.010839745422213514,
+   "reasons": [
+    "1 story names it",
+    "20 stocks moved closely with it over the year",
+    "in the last note's theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\""
+   ]
+  },
+  {
+   "t": "RPD",
+   "score": 0.36806006829966853,
+   "attention": 0.00992636552215124,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "54 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ABR",
+   "score": 0.35,
+   "attention": 0.008539426338285494,
+   "reasons": [
+    "in the last note's theme \"Borrowed money: Thursday's largest risers mostly hold before the open, still with nothing on file, and Oxford Square's +5.8% reading is not to be trusted\""
+   ]
+  },
+  {
+   "t": "TENB",
+   "score": 0.34695903629927066,
+   "attention": 0.008325744554710635,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "30 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.3453209529371142,
+   "attention": 0.008212864555819023,
+   "reasons": [
+    "59 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.4)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  },
+  {
+   "t": "GRND",
+   "score": 0.3433244397110727,
+   "attention": 0.008077352540529072,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "moved against its wave (+2.6 usual days against a wave of -0.4)"
+   ]
+  },
+  {
+   "t": "NKE",
+   "score": 0.33934280624200286,
+   "attention": 0.007813741262624114,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme \"Reports before the open: Darden +6.4% on a year's outlook a little above expectations, Nike -3.2%, Accenture +2.0% on an analyst's upgrade, BlackBerry -5.0% on its outlook\""
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.33075928418602807,
+   "attention": 0.007274350520878194,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "EGHT",
+   "score": 0.3280135092623494,
+   "attention": 0.00710979261910707,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "INTC",
+   "score": 0.32652662342344724,
+   "attention": 0.007022240738115679,
+   "reasons": [
+    "35 stocks moved closely with it over the year",
+    "moved against its wave (-1.0 usual days against a wave of +0.3)",
+    "in the last note's theme \"AI hardware: Micron's record report is still being sold before the open (-6.1%) and the chip stocks are 1% to 3% lower; its quarterly report, filed overnight, shows customers paid it $13.8 billion in deposits in the quarter\""
+   ]
+  }
+ ]
+}

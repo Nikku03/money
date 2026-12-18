@@ -892,3 +892,25 @@ calls).
 - A page again carried claims about people's private lives and a named person facing charges: nothing
   of that is recorded. Two market pages were marked paywalled: not read.
 - Explorer Version 66 (2,452 stocks with a move; reasons for the first 1,579 only, as the build says).
+
+## 2026-12-18 the midday check of Friday (fired 17:13Z)
+
+- Watch at 17:34Z against the Dec 17 scan (2,452 stocks): SPY +1.2%, QQQ +1.3%, IWM +1.2%, VIX -11.4%;
+  a market-wide move flagged; 4 outside 9-in-10, 47 outside 2-in-3. Recorded
+  `research/scans/updates/2026-12-17/2026-12-18T1734Z.json`; attention and the desk note under the same
+  stamp; no calls. Desk score unchanged.
+- Read first-hand: Carnival's release (8-K exhibit, 14:16Z). Read as pages: the live market page,
+  consumer sentiment (56.4), the memory makers after Micron, Credo, Royal Caribbean, Accenture, Nike,
+  Darden's record high, Perella Weinberg, a bank's 2027 software outlook, Palo Alto's purchase,
+  Google's security model, BlackBerry, Ryman, Progress, the quantum stocks. One page marked itself
+  paywalled and was not read; three robots-disallowed pages were not read.
+- New cases: 5c2d8eed (Carnival: 3 of 4 parts first-hand; the analysts' consensus is press only) and
+  4928d09d (Perella Weinberg's reported departures: press only, lead written). No banker is named.
+- Said plainly in the note: my morning test on Carnival was badly posed and did not hold; the
+  Winnebago-to-Thor read-through failed; the 'relief fades within days' guess is wrong so far; the
+  morning's -5.0% for BlackBerry was a pre-market reading I should not have leaned on.
+- Filings since 13:30Z for the themes' companies: Carnival's 8-K only (and an officer's ownership form
+  at Farmers National). Web searches found nothing dated today for Praxis, 8x8, Jack in the Box, Arbor.
+- Explorer Version 67 (2,452 stocks with a move from the 17:34Z check; the midday note's themes).
+- Engine weaknesses seen again: the futures line (+2.6%); SPY's dividend date; pre-market stray prints;
+  the promises line on Progress; ePlus's industry too broad.
