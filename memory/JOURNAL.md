@@ -947,4 +947,5 @@ calls).
   to automated readers), the Nike hiring-freeze page (paywalled), a Winnebago call page (bot check).
 - No code changed. Still open with the person: fixes to the watch (futures line, dividend dates, stray
   late prints), the FDA calendar's stale dates, the explorer's price phrases.
-
+- Full `memory save` (34,518 passages of talk, 411 claims); the set named `2026-12-19` (19 files) is on
+  Drive. `brain check`: 0 errors, 32 warnings (old prices on a few tickers).
