@@ -1,0 +1,471 @@
+{
+ "asof": "2026-12-18",
+ "units": [
+  "the S&P 500",
+  "oil",
+  "the 10-year yield",
+  "the dollar",
+  "gold",
+  "bitcoin",
+  "small companies against large",
+  "memory chips",
+  "chip designers",
+  "chip equipment",
+  "AI servers and data centres",
+  "big cloud platforms",
+  "security software",
+  "IT services",
+  "business software",
+  "restaurants",
+  "cruise lines and travel",
+  "airlines",
+  "homebuilders",
+  "big purchases (RVs, cars)",
+  "big retailers",
+  "clothing brands",
+  "food and soap",
+  "big banks",
+  "regional banks",
+  "card lenders",
+  "private credit",
+  "insurers",
+  "oil producers",
+  "utilities",
+  "property trusts",
+  "drug makers",
+  "large biotech",
+  "health insurers",
+  "defence",
+  "machinery",
+  "railways and parcels",
+  "bitcoin miners",
+  "bitcoin holders and brokers",
+  "quantum stocks",
+  "phone and cable"
+ ],
+ "z": [
+  1.6153783219500726,
+  0.6356596572522474,
+  0.9405243558809437,
+  1.0200534291677248,
+  -0.40876650877479637,
+  -0.37983469809963283,
+  -1.4198755016779203,
+  0.952968200365533,
+  1.8156748324315526,
+  0.5397345157413986,
+  1.9099044229246385,
+  1.4894769456455001,
+  0.9378764812369488,
+  -0.6028245969955839,
+  -0.5294040312522524,
+  -0.9078040708166163,
+  -0.69808226157683,
+  -1.5624476314397064,
+  -2.819015207814925,
+  -1.8015560494741676,
+  -1.6791702419519023,
+  -1.7705422547018552,
+  -1.16458552860897,
+  -0.24875385217731807,
+  -0.878906500962662,
+  -0.8773154659086282,
+  0.030025844089426733,
+  -0.7344362458942079,
+  -0.5022882369415561,
+  -0.715550323953273,
+  -0.33625213644941543,
+  -2.35627913935075,
+  -0.5847958314654046,
+  -0.6390296943097974,
+  -1.232239193040977,
+  -0.015176308154743296,
+  -1.1873324245493606,
+  0.8841748907520123,
+  -0.21212293589396472,
+  1.632469551654875,
+  0.08152650316332781
+ ],
+ "pairs": [
+  {
+   "a": "small companies against large",
+   "b": "quantum stocks",
+   "tie": 0.32838897865583555,
+   "za": -1.4198755016779203,
+   "zb": 1.632469551654875,
+   "strain": 0.7611739707475836
+  },
+  {
+   "a": "the S&P 500",
+   "b": "airlines",
+   "tie": 0.2748240302678922,
+   "za": 1.6153783219500726,
+   "zb": -1.5624476314397064,
+   "strain": 0.6936404713223893
+  },
+  {
+   "a": "airlines",
+   "b": "oil producers",
+   "tie": -0.5577808062266854,
+   "za": -1.5624476314397064,
+   "zb": -0.5022882369415561,
+   "strain": 0.4377458558204288
+  },
+  {
+   "a": "small companies against large",
+   "b": "bitcoin miners",
+   "tie": 0.3160110309147057,
+   "za": -1.4198755016779203,
+   "zb": 0.8841748907520123,
+   "strain": 0.3967260206503193
+  },
+  {
+   "a": "the S&P 500",
+   "b": "bitcoin",
+   "tie": 0.47676630312748375,
+   "za": 1.6153783219500726,
+   "zb": -0.37983469809963283,
+   "strain": 0.29253271269636244
+  },
+  {
+   "a": "security software",
+   "b": "business software",
+   "tie": 0.5055635251560656,
+   "za": 0.9378764812369488,
+   "zb": -0.5294040312522524,
+   "strain": 0.25102017196701115
+  },
+  {
+   "a": "bitcoin",
+   "b": "AI servers and data centres",
+   "tie": 0.34149242696668747,
+   "za": -0.37983469809963283,
+   "zb": 1.9099044229246385,
+   "strain": 0.24773498787262807
+  },
+  {
+   "a": "bitcoin",
+   "b": "drug makers",
+   "tie": -0.27087036666502784,
+   "za": -0.37983469809963283,
+   "zb": -2.35627913935075,
+   "strain": 0.24242805057877245
+  },
+  {
+   "a": "bitcoin",
+   "b": "quantum stocks",
+   "tie": 0.3421308717098771,
+   "za": -0.37983469809963283,
+   "zb": 1.632469551654875,
+   "strain": 0.2121446035591233
+  },
+  {
+   "a": "big cloud platforms",
+   "b": "business software",
+   "tie": 0.2635378864661643,
+   "za": 1.4894769456455001,
+   "zb": -0.5294040312522524,
+   "strain": 0.2078088735218781
+  },
+  {
+   "a": "bitcoin",
+   "b": "chip designers",
+   "tie": 0.28995299113903933,
+   "za": -0.37983469809963283,
+   "zb": 1.8156748324315526,
+   "strain": 0.19996790757168156
+  },
+  {
+   "a": "bitcoin",
+   "b": "big retailers",
+   "tie": -0.30604296202182735,
+   "za": -0.37983469809963283,
+   "zb": -1.6791702419519023,
+   "strain": 0.19519638078785773
+  },
+  {
+   "a": "security software",
+   "b": "IT services",
+   "tie": 0.3297476310591671,
+   "za": 0.9378764812369488,
+   "zb": -0.6028245969955839,
+   "strain": 0.18643107081207924
+  },
+  {
+   "a": "bitcoin",
+   "b": "bitcoin miners",
+   "tie": 0.5440995158796018,
+   "za": -0.37983469809963283,
+   "zb": 0.8841748907520123,
+   "strain": 0.18273054610978867
+  }
+ ],
+ "best_group": [
+  "the S&P 500",
+  "bitcoin",
+  "security software",
+  "business software",
+  "airlines"
+ ],
+ "best_strain": 1.2371933559857629,
+ "routine_group": [
+  "gold",
+  "small companies against large",
+  "defence",
+  "bitcoin holders and brokers",
+  "quantum stocks"
+ ],
+ "t_exact": 0.40960073471069336,
+ "t_routine": 0.10558342933654785,
+ "resolve_mean": 0.0858407357765975,
+ "resolve_weeks_up": 49,
+ "resolve_weeks": 104,
+ "members": {
+  "memory chips": [
+   "MU",
+   "SNDK",
+   "WDC",
+   "STX"
+  ],
+  "chip designers": [
+   "NVDA",
+   "AMD",
+   "AVGO",
+   "MRVL",
+   "QCOM"
+  ],
+  "chip equipment": [
+   "LRCX",
+   "AMAT",
+   "KLAC",
+   "TER"
+  ],
+  "AI servers and data centres": [
+   "DELL",
+   "SMCI",
+   "CRWV",
+   "IREN",
+   "ANET",
+   "VRT"
+  ],
+  "big cloud platforms": [
+   "MSFT",
+   "AMZN",
+   "GOOGL",
+   "META",
+   "ORCL"
+  ],
+  "security software": [
+   "PANW",
+   "CRWD",
+   "ZS",
+   "FTNT",
+   "OKTA",
+   "S",
+   "RPD",
+   "TENB",
+   "QLYS"
+  ],
+  "IT services": [
+   "ACN",
+   "CTSH",
+   "EPAM",
+   "IBM",
+   "CDW"
+  ],
+  "business software": [
+   "CRM",
+   "NOW",
+   "ADBE",
+   "WDAY",
+   "INTU"
+  ],
+  "restaurants": [
+   "DRI",
+   "TXRH",
+   "CAKE",
+   "EAT",
+   "BLMN",
+   "MCD",
+   "CMG"
+  ],
+  "cruise lines and travel": [
+   "CCL",
+   "RCL",
+   "NCLH",
+   "BKNG",
+   "MAR"
+  ],
+  "airlines": [
+   "DAL",
+   "UAL",
+   "AAL",
+   "LUV"
+  ],
+  "homebuilders": [
+   "LEN",
+   "KBH",
+   "PHM",
+   "DHI",
+   "TOL",
+   "NVR",
+   "MTH"
+  ],
+  "big purchases (RVs, cars)": [
+   "WGO",
+   "THO",
+   "KMX",
+   "AN",
+   "LAD"
+  ],
+  "big retailers": [
+   "WMT",
+   "TGT",
+   "COST",
+   "HD",
+   "LOW"
+  ],
+  "clothing brands": [
+   "NKE",
+   "LULU",
+   "RL",
+   "TPR"
+  ],
+  "food and soap": [
+   "PG",
+   "KO",
+   "PEP",
+   "CL",
+   "GIS",
+   "KMB"
+  ],
+  "big banks": [
+   "JPM",
+   "BAC",
+   "C",
+   "WFC",
+   "GS",
+   "MS"
+  ],
+  "regional banks": [
+   "KEY",
+   "RF",
+   "CFG",
+   "FITB",
+   "HBAN",
+   "ZION"
+  ],
+  "card lenders": [
+   "COF",
+   "SYF",
+   "AXP",
+   "ALLY"
+  ],
+  "private credit": [
+   "ARCC",
+   "OBDC",
+   "FSK",
+   "PSEC",
+   "KKR",
+   "BX",
+   "APO",
+   "ABR"
+  ],
+  "insurers": [
+   "PGR",
+   "TRV",
+   "ALL",
+   "CB",
+   "AIG"
+  ],
+  "oil producers": [
+   "CVX",
+   "COP",
+   "EOG",
+   "OXY"
+  ],
+  "utilities": [
+   "NEE",
+   "DUK",
+   "SO",
+   "AEP",
+   "D"
+  ],
+  "property trusts": [
+   "PLD",
+   "AMT",
+   "O"
+  ],
+  "drug makers": [
+   "LLY",
+   "PFE",
+   "MRK",
+   "ABBV",
+   "BMY"
+  ],
+  "large biotech": [
+   "VRTX",
+   "REGN",
+   "AMGN",
+   "GILD",
+   "MRNA"
+  ],
+  "health insurers": [
+   "UNH",
+   "ELV",
+   "CI",
+   "HUM",
+   "CVS"
+  ],
+  "defence": [
+   "LMT",
+   "NOC",
+   "GD",
+   "RTX",
+   "HII"
+  ],
+  "machinery": [
+   "CAT",
+   "DE",
+   "ETN",
+   "PH",
+   "EMR"
+  ],
+  "railways and parcels": [
+   "UNP",
+   "CSX",
+   "FDX",
+   "UPS",
+   "ODFL"
+  ],
+  "bitcoin miners": [
+   "MARA",
+   "RIOT",
+   "CLSK"
+  ],
+  "bitcoin holders and brokers": [
+   "MSTR",
+   "COIN",
+   "HOOD"
+  ],
+  "quantum stocks": [
+   "RGTI",
+   "QBTS",
+   "IONQ"
+  ],
+  "phone and cable": [
+   "T",
+   "VZ",
+   "TMUS",
+   "CMCSA",
+   "CHTR"
+  ]
+ },
+ "dropped": [
+  "AEM",
+  "EQR",
+  "KGC",
+  "SPG",
+  "XOM"
+ ]
+}

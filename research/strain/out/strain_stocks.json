@@ -1,0 +1,674 @@
+{
+ "asof": "2026-12-18",
+ "apart": [
+  {
+   "t": "ALKS",
+   "week": 0.3017773750836781,
+   "z": 4.898573240462184,
+   "partners_z": -0.6720932974145042,
+   "apart": 5.534626224153289,
+   "big_day_z": 10.714477762850494,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "IONS",
+    "NBIX",
+    "COGT",
+    "ACAD"
+   ]
+  },
+  {
+   "t": "WOR",
+   "week": 0.1941828564424044,
+   "z": 4.039882564777473,
+   "partners_z": -1.4443496191485279,
+   "apart": 5.279027413876608,
+   "big_day_z": 10.303592755893341,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "EPAC",
+    "WS",
+    "ALG",
+    "UBSI"
+   ]
+  },
+  {
+   "t": "ANNX",
+   "week": -0.49342105263157887,
+   "z": -5.27121091191491,
+   "partners_z": -0.4716252183476862,
+   "apart": -4.838845759700704,
+   "big_day_z": -9.580572222346891,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "DYN",
+    "PTCT",
+    "DNTH",
+    "TSHA"
+   ]
+  },
+  {
+   "t": "MLKN",
+   "week": -0.31276820347468903,
+   "z": -5.939707432335158,
+   "partners_z": -1.762539588465898,
+   "apart": -4.424599603591227,
+   "big_day_z": -8.711805195675845,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "HNI",
+    "MAS",
+    "TILE",
+    "BLDR"
+   ]
+  },
+  {
+   "t": "JBL",
+   "week": 0.34311831129819126,
+   "z": 4.437876591716747,
+   "partners_z": 0.47597311979219165,
+   "apart": 3.986257168351758,
+   "big_day_z": 7.5666973283140795,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "FLEX",
+    "AEIS",
+    "SANM",
+    "BHE"
+   ]
+  },
+  {
+   "t": "SHOE",
+   "week": 0.19586614173228334,
+   "z": 2.248046524996082,
+   "partners_z": -1.1859187670605584,
+   "apart": 3.4633484422030536,
+   "big_day_z": 2.8610024271661247,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "CAL",
+    "GCO",
+    "BKE",
+    "BOOT"
+   ]
+  },
+  {
+   "t": "PWP",
+   "week": -0.24184261036468313,
+   "z": -4.227202868883142,
+   "partners_z": -1.129078020798227,
+   "apart": -3.406169061635461,
+   "big_day_z": -5.872516631795412,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "MC",
+    "EVR",
+    "PJT",
+    "HLI"
+   ]
+  },
+  {
+   "t": "RLAY",
+   "week": 0.2958549894225382,
+   "z": 2.6648765455727816,
+   "partners_z": -0.4948256330928412,
+   "apart": 3.1168942219756266,
+   "big_day_z": 4.904018442813089,
+   "big_day": "2026-12-15",
+   "quiet": false,
+   "partners": [
+    "TRVI",
+    "RCUS",
+    "KURA",
+    "DFTX"
+   ]
+  },
+  {
+   "t": "WOLF",
+   "week": 0.7049915872125636,
+   "z": 3.2145132299727277,
+   "partners_z": 0.1309694627233279,
+   "apart": 3.1112531514258057,
+   "big_day_z": 3.652068988232776,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "AEHR",
+    "VSH",
+    "DIOD",
+    "ACLS"
+   ]
+  },
+  {
+   "t": "KMX",
+   "week": 0.16245413226107908,
+   "z": 2.0991600201084366,
+   "partners_z": -1.3146722102261337,
+   "apart": 3.0784738306646124,
+   "big_day_z": 3.8631103235253703,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "LAD",
+    "GPI",
+    "AN",
+    "ABG"
+   ]
+  },
+  {
+   "t": "XENE",
+   "week": 0.2618586398838336,
+   "z": 2.5101448216240914,
+   "partners_z": -0.4864575955124679,
+   "apart": 2.9698302837516333,
+   "big_day_z": 5.667775761283686,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "DYN",
+    "DNTH",
+    "IMVT",
+    "CLDX"
+   ]
+  },
+  {
+   "t": "WGO",
+   "week": -0.2246142725290895,
+   "z": -4.293442596942339,
+   "partners_z": -1.5693223692726062,
+   "apart": -2.9076527209096747,
+   "big_day_z": -2.592343191920757,
+   "big_day": "2026-12-15",
+   "quiet": false,
+   "partners": [
+    "THO",
+    "LCII",
+    "BC",
+    "PATK"
+   ]
+  },
+  {
+   "t": "HRMY",
+   "week": 0.1578029642545773,
+   "z": 2.3032803589902535,
+   "partners_z": -0.684773448768793,
+   "apart": 2.8954311158235413,
+   "big_day_z": 2.6115355339262125,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "AMLX",
+    "AXSM",
+    "COGT",
+    "EXEL"
+   ]
+  },
+  {
+   "t": "QUIK",
+   "week": 0.4305120167189129,
+   "z": 2.7748674150725776,
+   "partners_z": 0.09653367057582561,
+   "apart": 2.69659518610493,
+   "big_day_z": 3.1355748920044753,
+   "big_day": "2026-12-14",
+   "quiet": false,
+   "partners": [
+    "AIP",
+    "VSH",
+    "AOSL",
+    "MKSI"
+   ]
+  },
+  {
+   "t": "BSET",
+   "week": 0.10609364015743439,
+   "z": 1.7973022524042248,
+   "partners_z": -1.4027774304590697,
+   "apart": 2.610286549953103,
+   "big_day_z": 1.2972224210995722,
+   "big_day": "2026-12-18",
+   "quiet": true,
+   "partners": [
+    "NBTB",
+    "GPC",
+    "BFST",
+    "FDBC"
+   ]
+  },
+  {
+   "t": "PRGS",
+   "week": -0.2152852529601722,
+   "z": -2.8246195439523083,
+   "partners_z": -0.27394593091522595,
+   "apart": -2.604729599568584,
+   "big_day_z": -6.248658179545086,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "OTEX",
+    "WK",
+    "CRM",
+    "VERX"
+   ]
+  },
+  {
+   "t": "TE",
+   "week": -0.30660377358490576,
+   "z": -2.8494393518924293,
+   "partners_z": -0.3614601117798736,
+   "apart": -2.580115027078996,
+   "big_day_z": -5.7968674950618615,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "IREN",
+    "RDW",
+    "USAR",
+    "ASTS"
+   ]
+  },
+  {
+   "t": "GYRE",
+   "week": -0.23234624145785865,
+   "z": -3.260190540387829,
+   "partners_z": -0.9801194350476272,
+   "apart": -2.5583597500251183,
+   "big_day_z": -4.6166291737938066,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "SVRA",
+    "CRSP",
+    "FDMT",
+    "NTLA"
+   ]
+  },
+  {
+   "t": "ORKA",
+   "week": 0.27149995747847333,
+   "z": 2.409677948425942,
+   "partners_z": -0.1033234917532537,
+   "apart": 2.5049894615173964,
+   "big_day_z": 4.232467035597878,
+   "big_day": "2026-12-14",
+   "quiet": false,
+   "partners": [
+    "SYRE",
+    "XNCR",
+    "TRVI",
+    "IMVT"
+   ]
+  },
+  {
+   "t": "IA",
+   "week": 0.28344555902571944,
+   "z": 2.137850844115819,
+   "partners_z": -0.42350492972654763,
+   "apart": 2.482513408531209,
+   "big_day_z": 5.030592705427368,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "ATRO",
+    "DRS",
+    "PKE",
+    "RTX"
+   ]
+  },
+  {
+   "t": "MSGE",
+   "week": -0.10469476975452119,
+   "z": -3.32542528120764,
+   "partners_z": -1.1005285980545738,
+   "apart": -2.461442147988106,
+   "big_day_z": -3.787264720831848,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "SPHR",
+    "LLYVA",
+    "BATRA",
+    "LYV"
+   ]
+  },
+  {
+   "t": "USAR",
+   "week": -0.20219435736677116,
+   "z": -2.550472153127506,
+   "partners_z": -0.1061326453869472,
+   "apart": -2.4575021712344753,
+   "big_day_z": -2.0488134991230487,
+   "big_day": "2026-12-14",
+   "quiet": true,
+   "partners": [
+    "MP",
+    "UUUU",
+    "UAMY",
+    "LTBR"
+   ]
+  },
+  {
+   "t": "GL",
+   "week": -0.060739814289522465,
+   "z": -2.590333429821324,
+   "partners_z": -0.20824227818737223,
+   "apart": -2.40700147055588,
+   "big_day_z": -1.8101541031219428,
+   "big_day": "2026-12-17",
+   "quiet": true,
+   "partners": [
+    "AFL",
+    "PRI",
+    "CNO",
+    "HIG"
+   ]
+  },
+  {
+   "t": "CMPS",
+   "week": 0.32544378698224863,
+   "z": 1.8790115277392596,
+   "partners_z": -0.5657990333716526,
+   "apart": 2.384157024629926,
+   "big_day_z": 1.9261320570214733,
+   "big_day": "2026-12-17",
+   "quiet": true,
+   "partners": [
+    "DFTX",
+    "SVRA",
+    "MLYS",
+    "ABCL"
+   ]
+  },
+  {
+   "t": "CLDT",
+   "week": -0.164331210191083,
+   "z": -4.480139222450462,
+   "partners_z": -2.4480612493089913,
+   "apart": -2.3693030059984874,
+   "big_day_z": -5.995093455786975,
+   "big_day": "2026-12-16",
+   "quiet": false,
+   "partners": [
+    "RLJ",
+    "XHR",
+    "DRH",
+    "APLE"
+   ]
+  },
+  {
+   "t": "GLIBA",
+   "week": -0.13384615384615406,
+   "z": -2.136673108716324,
+   "partners_z": 0.25159386926770166,
+   "apart": -2.366058949946912,
+   "big_day_z": -4.98487316330114,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "CMCSA",
+    "ATNI",
+    "LBTYA",
+    "AGO"
+   ]
+  },
+  {
+   "t": "RICK",
+   "week": -0.1640892195725323,
+   "z": -3.707899570628799,
+   "partners_z": -1.8667591343294743,
+   "apart": -2.299504850600644,
+   "big_day_z": -4.953412028806605,
+   "big_day": "2026-12-15",
+   "quiet": false,
+   "partners": [
+    "GRBK",
+    "DFH",
+    "UPBD",
+    "MHO"
+   ]
+  },
+  {
+   "t": "KMTS",
+   "week": -0.13382359802119115,
+   "z": -2.069035554217906,
+   "partners_z": 0.20542047659042736,
+   "apart": -2.2902972143758533,
+   "big_day_z": -3.3023034490215384,
+   "big_day": "2026-12-15",
+   "quiet": false,
+   "partners": [
+    "LIVN",
+    "BBNX",
+    "CBLL",
+    "RAPP"
+   ]
+  },
+  {
+   "t": "MEI",
+   "week": 0.5036630036630041,
+   "z": 2.1739892444263624,
+   "partners_z": -0.16382476367125814,
+   "apart": 2.2902307089168112,
+   "big_day_z": 3.6865751415639787,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "MTRN",
+    "LFUS",
+    "CTS",
+    "KLIC"
+   ]
+  },
+  {
+   "t": "SSNC",
+   "week": 0.08707712737843543,
+   "z": 1.789011024197631,
+   "partners_z": -0.49221148872264947,
+   "apart": 2.2521978408061094,
+   "big_day_z": 2.828561671753047,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "G",
+    "EXLS",
+    "ADP",
+    "CTSH"
+   ]
+  },
+  {
+   "t": "PRAX",
+   "week": -0.18430342253004828,
+   "z": -2.549828909773228,
+   "partners_z": -0.3107826466283125,
+   "apart": -2.23825013483693,
+   "big_day_z": -3.7165028472299,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "IMVT",
+    "CGEM",
+    "RAPP",
+    "DFTX"
+   ]
+  },
+  {
+   "t": "AB",
+   "week": 0.052667612859097046,
+   "z": 1.3965001207656773,
+   "partners_z": -1.1121057454436047,
+   "apart": 2.199827188578306,
+   "big_day_z": 3.142500078711506,
+   "big_day": "2026-12-14",
+   "quiet": false,
+   "partners": [
+    "BX",
+    "SPGI",
+    "FHI",
+    "BAM"
+   ]
+  },
+  {
+   "t": "XXI",
+   "week": 0.24932975871313667,
+   "z": 1.8552576718420664,
+   "partners_z": -0.32222608552448023,
+   "apart": 2.1462721731984575,
+   "big_day_z": 3.7174519835205078,
+   "big_day": "2026-12-15",
+   "quiet": false,
+   "partners": [
+    "MSTR",
+    "SBET",
+    "BMNR",
+    "COIN"
+   ]
+  },
+  {
+   "t": "OPEN",
+   "week": 0.1428571428571428,
+   "z": 0.804470856267099,
+   "partners_z": -1.5255494716065692,
+   "apart": 2.124228927018139,
+   "big_day_z": 2.8203107022103997,
+   "big_day": "2026-12-18",
+   "quiet": false,
+   "partners": [
+    "ZG",
+    "LEN",
+    "LYFT",
+    "SOUN"
+   ]
+  },
+  {
+   "t": "SUPN",
+   "week": 0.12477965721608553,
+   "z": 2.0556994430302913,
+   "partners_z": -0.03855434001004785,
+   "apart": 2.094061280392206,
+   "big_day_z": 2.2762652948460955,
+   "big_day": "2026-12-18",
+   "quiet": true,
+   "partners": [
+    "ARQT",
+    "TVTX",
+    "AMRX",
+    "AXSM"
+   ]
+  },
+  {
+   "t": "BXMT",
+   "week": 0.054027504911591695,
+   "z": 1.1478708615308997,
+   "partners_z": -0.9869641964945508,
+   "apart": 2.0677895967286855,
+   "big_day_z": 4.336664325702004,
+   "big_day": "2026-12-17",
+   "quiet": false,
+   "partners": [
+    "STWD",
+    "NLY",
+    "CIM",
+    "RITM"
+   ]
+  },
+  {
+   "t": "KRMD",
+   "week": 0.14106583072100287,
+   "z": 1.5425986153261004,
+   "partners_z": -0.7352558769862909,
+   "apart": 2.0618302266898727,
+   "big_day_z": 3.3734888354987587,
+   "big_day": "2026-12-14",
+   "quiet": false,
+   "partners": [
+    "HCKT",
+    "COLL",
+    "NECB",
+    "MBWM"
+   ]
+  },
+  {
+   "t": "CECO",
+   "week": 0.29811463505693525,
+   "z": 2.0838919097990116,
+   "partners_z": 0.04439606328095884,
+   "apart": 2.049935619585681,
+   "big_day_z": 1.3729082882982075,
+   "big_day": "2026-12-16",
+   "quiet": true,
+   "partners": [
+    "NVT",
+    "ECG",
+    "STRL",
+    "LGN"
+   ]
+  },
+  {
+   "t": "WEST",
+   "week": 0.1072902338376891,
+   "z": 0.8382056057611369,
+   "partners_z": -2.1659055973540644,
+   "apart": 2.0434228919651414,
+   "big_day_z": 1.6508284971747087,
+   "big_day": "2026-12-15",
+   "quiet": true,
+   "partners": [
+    "MTH",
+    "TREX",
+    "TILE",
+    "MHO"
+   ]
+  },
+  {
+   "t": "XERS",
+   "week": 0.1318680696775787,
+   "z": 1.5612141778105832,
+   "partners_z": -0.5550304932775922,
+   "apart": 2.043343940697512,
+   "big_day_z": 1.6137986387354308,
+   "big_day": "2026-12-15",
+   "quiet": true,
+   "partners": [
+    "COLL",
+    "AMPH",
+    "AMRX",
+    "FUN"
+   ]
+  }
+ ],
+ "kinds": {
+  "the fall (Mon, Tue)": {
+   "led": "wilder than the middle stock; NOT technology; NOT finance and property; health; NOT sells to households",
+   "led_n": 249,
+   "led_mean": -0.00021359333097954484,
+   "lagged": "lower than a month ago; NOT within 5% of its high; 40% or more under its high; wilder than the middle stock; NOT technology; NOT finance and property; NOT health; sells to households",
+   "lagged_n": 41,
+   "lagged_mean": -0.08269393901283466,
+   "all": -0.024405367921669474
+  },
+  "the rebound (Wed to Fri)": {
+   "led": "NOT higher than six months ago; NOT within 5% of its high; 40% or more under its high; under its 50-day average; wilder than the middle stock; NOT health; NOT sells to households",
+   "led_n": 351,
+   "led_mean": 0.11066597022262686,
+   "lagged": "NOT 40% or more under its high; NOT wilder than the middle stock; NOT technology",
+   "lagged_n": 1143,
+   "lagged_mean": 0.01739471520951745,
+   "all": 0.041341338800451204
+  },
+  "the whole week": {
+   "led": "NOT higher than six months ago; NOT within 5% of its high; under its 50-day average; wilder than the middle stock; NOT less traded than the middle stock; NOT health; NOT sells to households",
+   "led_n": 239,
+   "led_mean": 0.09456640179944686,
+   "lagged": "NOT 40% or more under its high; NOT wilder than the middle stock; NOT technology; NOT health",
+   "lagged_n": 1059,
+   "lagged_mean": -0.010588534634349679,
+   "all": 0.01581697410291408
+  }
+ }
+}

@@ -949,3 +949,20 @@ calls).
   late prints), the FDA calendar's stale dates, the explorer's price phrases.
 - Full `memory save` (34,518 passages of talk, 411 claims); the set named `2026-12-19` (19 files) is on
   Drive. `brain check`: 0 errors, 32 warnings (old prices on a few tickers).
+
+## 2026-12-19 the strain map: the week redone with the quantum machine's way of asking (asked 19:36Z)
+
+- The person asked for the build-up to be redone with "our newly made quantum computer". Memory here held
+  none; it is the simulator of the person's other session on branch `claude/upbeat-johnson-ucoh17`
+  (`brain/qpick.py`, `research/quantum/`). Read from git, not merged.
+- Built `research/strain/strain_run.py` (41 units, ties, strain, the search over 749,398 groups of 5, the
+  routine beside the exact answer, 104 earlier weeks) and `stocks_run.py` (2,452 stocks against their
+  partners; 3^13 kinds of stock with scrambled weeks). Rules fixed in the docstrings before the first run.
+- Found: the week ran along the year's ties; homebuilders and drug makers are the two stretched against
+  them; the rally was narrow (the middle stock +0.31% against SPY +3.5%); the rebound was led by the most
+  beaten-down wild stocks; nine quiet movers the daily checks never flagged. A strained pair did not come
+  back the next week more often than not (49 of 104 weeks). The quantum routine found nothing faster than
+  scoring everything (0.4 s), and did not read the exact best.
+- First run of `stocks_run.py` used the day cache (rounded to 32 bits), which moved three counts by one to
+  four stocks; switched to the unrounded book so a re-run gives the same lines.
+- No engine code changed, nothing declared, no call made. `memory/MEMORY.md` has the section.

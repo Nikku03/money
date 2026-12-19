@@ -605,6 +605,64 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   the annual reports only. Guarded since: `sec.filings_for` keeps the latest page only for a filer with more
   than 20,000 older filings (`MAX_OLDER`), so `brain ingest JPM` is safe.
 
+## The strain map and the quantum machine (2026-12-19; `research/strain/`)
+
+- The person (2026-12-19 19:36Z, after the week's build-up answer): "use our newly made quantum computer. and
+  find things faster and more efficiently and redo the buildup part. and use it smartly, i don't know how, but
+  figure it out."
+- Where the machine is: NOT on this branch. It was built in the person's other session ("Quantum neural network
+  exploration", session_01MSaQVSs9DCUrWT57HPGkQi) on branch `claude/upbeat-johnson-ucoh17` of this repo:
+  `research/quantum/` (45 experiments), `brain/qpick.py` (a search routine written as gates: Dicke start, Grover
+  mixer; simulated exactly), `brain/tables.py` (small tables on a line), challenges 5 to 11. It is a program
+  that imitates a quantum computer on an ordinary chip; that session told the person so the same morning
+  ("clever bookkeeping"; near 30 qubits by the full list; no qubits on our processor). Its own verdicts on
+  markets: the search works and is not needed (an ordinary computer has the exact answer at once), the network
+  traded no better than an ordinary learner, and "a quantum computer speeds a search, it does not add
+  information". That branch's `memory/` differs from this one's: never merge the two; read its files with
+  `git show origin/claude/upbeat-johnson-ucoh17:PATH` (the scripts here do).
+- What was built here: `research/strain/strain_run.py` and `stocks_run.py` (outputs in `research/strain/out/`;
+  rules in each docstring, fixed before the first run; no engine code changed, nothing declared, no call made).
+  The idea taken from the machine is its way of asking, not its speed: hold the week as ONE linked state and
+  score every combination, instead of the handful a person thinks of.
+  - Units: 41 (S&P 500, 10-year yield, oil, dollar, gold, bitcoin, small against large, 34 baskets with the
+    S&P 500 taken out). Ties: daily correlation over the 250 sessions before the week. The week in each unit's
+    own usual weeks. Strain of a pair: minus the tie times the two moves; of a group of 5: the sum.
+  - The week of Dec 14-18 ran ALONG the year's ties, not against them (96 of 407 tied pairs strained, none
+    above 0.76): AI up (AI servers +15.8% against the S&P 500, chip designers +10.3%, quantum stocks +20.4%),
+    the household side and the defensives down (homebuilders -13.3%, drug makers -8.2%, airlines -7.9%, big
+    purchases -7.7%, clothing -6.4%, big retailers -5.4%). Against its ties: homebuilders (moved -2.82 usual
+    weeks where the ties say -1.36) and drug makers (-2.36 against -1.06; Pfizer's 2027 outlook and Bristol's
+    failed stroke trial, both already in the daily notes and left out of my first build-up answer).
+  - Breadth, missed by hand: SPY +3.5% with its dividend, the middle stock +0.31%; 700 of 2,452 beat SPY
+    (29%); 53% rose.
+  - What kind of stock led (13 yes/no facts at the Dec 11 close, 3^13 kinds, 120,124 with 40 stocks or more,
+    scrambled weeks beside): the rebound (Wed to Fri) was led by stocks 40% or more under their high, under
+    their 50-day average, not higher than six months ago, wild, not health, not household: 351 stocks +11.07%
+    against +4.13% for all (score +19.6; scrambled at most +5.2). Lagged: calm stocks not far under their
+    highs outside technology (1,143 stocks, +1.74%). Alone: technology +5.85% against all on the week, within
+    5% of the high -2.65%, sells to households -3.22% (behind in both legs), finance and property -1.97%.
+  - Stocks that left their partners (`strain_stocks.out`): most had a news day already in the notes (ALKS,
+    WOR, ANNX -49.3%, MLKN, JBL, PWP, KMX, WGO, PRGS, TE). Nine did it with no session of 2.5 usual days
+    (never flagged by a daily check): GL -6.1% five falls in a row (its 8-K of Dec 16: one of its two chief
+    executives retires in April 2027), USAR -20.2% (its 8-K: sold 55.35M shares at $5.42, about $300.0M),
+    CMPS +32.5% (a page: a broker's first rating and a plan to donate its not-yet-approved drug; FDA
+    application finished Nov 9, no decision date announced), SBFG +5.5% (rejoined the Russell 3000; a
+    buyback), and with no cause found: CECO +29.8% in three sessions, BSET +10.6%, SUPN +12.5%, XERS +13.2%,
+    WEST +10.7%.
+  - Does a strained pair come back the next week? Measured once on the 104 weeks before, NOT declared: the top
+    5% of pairs narrowed by a mean +0.086 usual weeks (all tied pairs +0.025), in 49 of 104 weeks (p 0.75).
+    No. The map says where the stretch is, never which way it goes next.
+  - Speed, as timed: every group of 5 of 41 (749,398) scored in 0.4 s; the routine, simulated, needs those
+    scores first and its best of 100 readings was place 185 (best 0.1% read with chance 0.65% against Grover's
+    4.82%; the exact best not read); a greedy build took under a millisecond and found the fourth best. Every
+    kind of stock: 0.06 s; the routine's best reading place 29 to 121 of 120,124. On a real machine: 41 qubits
+    and 39 spare, about 17,944 two-qubit gates (IBM states 5,000). So nothing here was found faster by the
+    quantum routine; what helped was scoring everything.
+- How to say it: a description of the week, not a forecast; the stretch has no tested direction; the baskets
+  were chosen by me on Dec 19 (hindsight in which themes exist); one week. If it is to run at every check it
+  needs its place in the engine and a declared forward test first. A fresh machine needs nothing installed
+  (numpy and pandas only; `git fetch origin claude/upbeat-johnson-ucoh17` first).
+
 ## Open questions and offers (no answer yet)
 
 - Asked 2026-11-25: (1) OK to withdraw R2a-R2c and re-declare them as new ids? Their pin on `brain/research/run.py`

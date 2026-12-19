@@ -1,0 +1,128 @@
+units 41; sessions 780 (2023-11-09 to 2026-12-18); read in 2s
+left out (no year of prices in the bank): AEM EQR KGC SPG XOM
+
+== the week, each unit in its own usual weeks ==
+  AI servers and data centres      +1.91 usual weeks  (+15.81% against the S&P 500)
+  chip designers                   +1.82 usual weeks  (+10.33% against the S&P 500)
+  quantum stocks                   +1.63 usual weeks  (+20.37% against the S&P 500)
+  the S&P 500                      +1.62 usual weeks  (+3.50%)
+  big cloud platforms              +1.49 usual weeks  (+4.28% against the S&P 500)
+  the dollar                       +1.02 usual weeks  (+0.74%)
+  memory chips                     +0.95 usual weeks  (+10.26% against the S&P 500)
+  the 10-year yield                +0.94 usual weeks  (+0.10 pt)
+  security software                +0.94 usual weeks  (+6.78% against the S&P 500)
+  bitcoin miners                   +0.88 usual weeks  (+9.86% against the S&P 500)
+  oil                              +0.64 usual weeks  (+5.25%)
+  chip equipment                   +0.54 usual weeks  (+4.47% against the S&P 500)
+  phone and cable                  +0.08 usual weeks  (+0.38% against the S&P 500)
+  private credit                   +0.03 usual weeks  (+0.09% against the S&P 500)
+  machinery                        -0.02 usual weeks  (-0.05% against the S&P 500)
+  bitcoin holders and brokers      -0.21 usual weeks  (-1.89% against the S&P 500)
+  big banks                        -0.25 usual weeks  (-0.61% against the S&P 500)
+  property trusts                  -0.34 usual weeks  (-1.05% against the S&P 500)
+  bitcoin                          -0.38 usual weeks  (-2.52%)
+  gold                             -0.41 usual weeks  (-1.67%)
+  oil producers                    -0.50 usual weeks  (-2.58% against the S&P 500)
+  business software                -0.53 usual weeks  (-3.45% against the S&P 500)
+  large biotech                    -0.58 usual weeks  (-3.89% against the S&P 500)
+  IT services                      -0.60 usual weeks  (-3.41% against the S&P 500)
+  health insurers                  -0.64 usual weeks  (-2.86% against the S&P 500)
+  cruise lines and travel          -0.70 usual weeks  (-3.00% against the S&P 500)
+  utilities                        -0.72 usual weeks  (-2.32% against the S&P 500)
+  insurers                         -0.73 usual weeks  (-2.73% against the S&P 500)
+  card lenders                     -0.88 usual weeks  (-2.77% against the S&P 500)
+  regional banks                   -0.88 usual weeks  (-2.61% against the S&P 500)
+  restaurants                      -0.91 usual weeks  (-3.82% against the S&P 500)
+  food and soap                    -1.16 usual weeks  (-4.24% against the S&P 500)
+  railways and parcels             -1.19 usual weeks  (-3.61% against the S&P 500)
+  defence                          -1.23 usual weeks  (-4.67% against the S&P 500)
+  small companies against large    -1.42 usual weeks  (-2.10%)
+  airlines                         -1.56 usual weeks  (-7.90% against the S&P 500)
+  big retailers                    -1.68 usual weeks  (-5.41% against the S&P 500)
+  clothing brands                  -1.77 usual weeks  (-6.43% against the S&P 500)
+  big purchases (RVs, cars)        -1.80 usual weeks  (-7.72% against the S&P 500)
+  drug makers                      -2.36 usual weeks  (-8.18% against the S&P 500)
+  homebuilders                     -2.82 usual weeks  (-13.25% against the S&P 500)
+
+== inside the most stretched baskets (each stock's week, plain) ==
+  homebuilders: LEN -15.7%, KBH -10.0%, PHM -7.9%, DHI -9.1%, TOL -5.7%, NVR -8.7%, MTH -9.0%
+  drug makers: LLY -4.4%, PFE -7.3%, MRK -1.6%, ABBV -1.9%, BMY -8.2%
+  big purchases (RVs, cars): WGO -22.5%, THO -6.8%, KMX +16.2%, AN -4.3%, LAD -2.2%
+  clothing brands: NKE -7.1%, LULU -5.2%, RL +0.2%, TPR +0.2%
+  big retailers: WMT -1.9%, TGT +1.5%, COST -0.7%, HD -4.0%, LOW -4.6%
+  airlines: DAL -4.6%, UAL -5.6%, AAL -4.4%, LUV -3.1%
+  defence: LMT -1.5%, NOC -1.4%, GD -1.3%, RTX -2.1%, HII -0.1%
+  AI servers and data centres: DELL +17.8%, SMCI +20.8%, CRWV +36.2%, IREN +17.6%, ANET +19.3%, VRT +11.3%
+  chip designers: NVDA +10.7%, AMD +22.0%, AVGO +11.5%, MRVL +17.7%, QCOM +8.5%
+  quantum stocks: RGTI +28.6%, QBTS +20.6%, IONQ +26.6%
+
+== the most strained pairs (tied over the year, moved against the tie this week) ==
+   0.76  small companies against large (-1.4) and quantum stocks (+1.6); tie +0.33
+   0.69  the S&P 500 (+1.6) and airlines (-1.6); tie +0.27
+   0.44  airlines (-1.6) and oil producers (-0.5); tie -0.56
+   0.40  small companies against large (-1.4) and bitcoin miners (+0.9); tie +0.32
+   0.29  the S&P 500 (+1.6) and bitcoin (-0.4); tie +0.48
+   0.25  security software (+0.9) and business software (-0.5); tie +0.51
+   0.25  bitcoin (-0.4) and AI servers and data centres (+1.9); tie +0.34
+   0.24  bitcoin (-0.4) and drug makers (-2.4); tie -0.27
+   0.21  bitcoin (-0.4) and quantum stocks (+1.6); tie +0.34
+   0.21  big cloud platforms (+1.5) and business software (-0.5); tie +0.26
+   0.20  bitcoin (-0.4) and chip designers (+1.8); tie +0.29
+   0.20  bitcoin (-0.4) and big retailers (-1.7); tie -0.31
+   0.19  security software (+0.9) and IT services (-0.6); tie +0.33
+   0.18  bitcoin (-0.4) and bitcoin miners (+0.9); tie +0.54
+  tied pairs 407 of 820; strained (above 0) 96; sum of strain -174.5
+
+== each unit against what its ties say (the joint reading) ==
+  homebuilders                     moved -2.82; its ties say -1.36; apart by -2.04
+  drug makers                      moved -2.36; its ties say -1.06; apart by -1.79
+  property trusts                  moved -0.34; its ties say -1.40; apart by +1.51
+  the S&P 500                      moved +1.62; its ties say +0.59; apart by +1.49
+  phone and cable                  moved +0.08; its ties say -1.06; apart by +1.47
+  quantum stocks                   moved +1.63; its ties say +0.61; apart by +1.27
+  airlines                         moved -1.56; its ties say -0.72; apart by -1.13
+  private credit                   moved +0.03; its ties say -0.87; apart by +1.06
+  large biotech                    moved -0.58; its ties say -1.46; apart by +1.01
+  bitcoin holders and brokers      moved -0.21; its ties say +0.52; apart by -1.00
+
+== the search: the most strained group of 5 among 41 units ==
+  every group scored: 749,398 groups in 0.41s; the most strained: the S&P 500, bitcoin, security software, business software, airlines (strain 1.24)
+  the quantum routine (simulated; needs every group's score first): +0.11s; its best of 100 readings: gold, small companies against large, defence, bitcoin holders and brokers, quantum stocks (strain 0.93); place 185 of 749,398
+  one reading lands in the best 0.1% with chance 0.65% (blind 0.10%, Grover's rate 4.82%); the exact best was read: False
+  a greedy build: 0.37 ms; bitcoin, small companies against large, defence, bitcoin holders and brokers, quantum stocks (strain 1.19)
+  100 blind draws: best place 2,004
+  on a real machine: 41 qubits and 39 spare, about 17,944 two-qubit gates
+  the ten most strained groups:
+     1.24  the S&P 500, bitcoin, security software, business software, airlines
+     1.22  bitcoin, small companies against large, security software, business software, quantum stocks
+     1.20  the S&P 500, gold, bitcoin, airlines, bitcoin holders and brokers
+     1.19  bitcoin, small companies against large, defence, bitcoin holders and brokers, quantum stocks
+     1.19  the S&P 500, gold, bitcoin, airlines, phone and cable
+     1.18  small companies against large, security software, business software, bitcoin holders and brokers, quantum stocks
+     1.16  bitcoin, small companies against large, security software, IT services, quantum stocks
+     1.15  bitcoin, small companies against large, defence, quantum stocks, phone and cable
+     1.13  the S&P 500, gold, bitcoin, airlines, private credit
+     1.13  the S&P 500, gold, bitcoin, airlines, machinery
+
+== what moved with what over the year (ties, daily; the S&P 500 taken out of the baskets) ==
+  the 10-year yield: with it oil producers +0.35, oil +0.16, the dollar +0.16, memory chips +0.13; against it homebuilders -0.56, airlines -0.39, cruise lines and travel -0.36, big purchases (RVs, cars) -0.33
+  homebuilders: with it big retailers +0.65, big purchases (RVs, cars) +0.62, clothing brands +0.52, food and soap +0.49; against it the 10-year yield -0.56, AI servers and data centres -0.34, chip designers -0.33, memory chips -0.29
+  restaurants: with it big retailers +0.52, clothing brands +0.49, big purchases (RVs, cars) +0.46, food and soap +0.44; against it chip designers -0.40, AI servers and data centres -0.30, the S&P 500 -0.26, chip equipment -0.22
+  big retailers: with it food and soap +0.78, homebuilders +0.65, utilities +0.64, property trusts +0.63; against it chip designers -0.64, AI servers and data centres -0.59, memory chips -0.51, chip equipment -0.50
+  memory chips: with it chip equipment +0.77, chip designers +0.64, AI servers and data centres +0.63, bitcoin miners +0.46; against it food and soap -0.60, insurers -0.59, property trusts -0.56, phone and cable -0.52
+  bitcoin: with it bitcoin holders and brokers +0.77, bitcoin miners +0.54, the S&P 500 +0.48, quantum stocks +0.34; against it food and soap -0.41, utilities -0.38, insurers -0.36, big retailers -0.31
+  private credit: with it card lenders +0.41, IT services +0.38, homebuilders +0.35, clothing brands +0.35; against it memory chips -0.29, chip designers -0.25, chip equipment -0.23, the 10-year yield -0.23
+  oil: with it oil producers +0.34, defence +0.17, the dollar +0.17, the 10-year yield +0.16; against it airlines -0.31, chip equipment -0.20, the S&P 500 -0.18, gold -0.18
+
+== does a strained pair come back the next week? (104 weeks before, measured once) ==
+  strained pairs: 1,809 over 104 weeks; the gap narrowed by a mean +0.086 usual weeks the week after (all tied pairs +0.025); narrowed in 49 of 104 weeks (sign test p 0.754); t over weeks +1.16
+  by halves: the later 52 weeks +0.087, the earlier 52 +0.085
+  the week before (ended 2026-12-11): its strained pairs narrowed this week in 71%:
+    the S&P 500 and utilities: strain 1.01; this week the gap moved +0.92 (above 0: narrowed)
+    regional banks and phone and cable: strain 0.76; this week the gap moved -0.96 (above 0: narrowed)
+    railways and parcels and phone and cable: strain 0.76; this week the gap moved -1.27 (above 0: narrowed)
+    utilities and phone and cable: strain 0.76; this week the gap moved -0.80 (above 0: narrowed)
+    the S&P 500 and oil producers: strain 0.71; this week the gap moved +1.14 (above 0: narrowed)
+    the S&P 500 and insurers: strain 0.69; this week the gap moved +0.91 (above 0: narrowed)
+    insurers and phone and cable: strain 0.59; this week the gap moved -0.82 (above 0: narrowed)
+    AI servers and data centres and regional banks: strain 0.59; this week the gap moved +1.04 (above 0: narrowed)
