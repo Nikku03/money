@@ -1,0 +1,649 @@
+{
+ "check": "2026-12-19T0416Z",
+ "asof": "2026-12-18",
+ "built_at": "2026-12-19T04:20:50Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 107,
+ "focus": [
+  {
+   "t": "DFH",
+   "company": "Dream Finders Homes, Inc.",
+   "move": 0.03526,
+   "z": 0.6963531416520508,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.25802942847100424,
+   "parts": {
+    "surprise": 0.232,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "75 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market'"
+   ],
+   "attention": 0.017691602763569354,
+   "bars": 7,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "... same evening. Lennar's orders fell a fifth and it guides to selling homes for about what they cost to build and sell\" \u2014 members LEN, DHI, PHM, TOL, KBH, MTH, GRBK, NVR, CCS, MHO, DFH, BLDR, UWMC, MRP, LPX, TREX; read-through (untested) DHI, MRP, BLDR, INVH. Facts (first-hand, case b8bd3607): orders -20% to 15,954; deliveries -16%; gross margin 12.2% (14.4% before $163M impairments) vs 17.0%; SG&A 10.1% vs 7.9%; Q1 guide ~15,500 deliver..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- Housing: builders vs SPY +3.3%: LEN \u22125.5 (from \u22122.1 at midday), DHI \u22120.3, GRBK +0.1, PHM +0.4, KBH +1.3, TOL +1.6, MTH +1.6, MHO +1.8, NVR +1.9, BLDR +2.2; MLKN \u221221.5, HNI \u22121.8; DFH +11.1 (outside scan, nothing filed). Lennar's call (news pages): deliveries 19,448 vs guide 22,000\u201323,000; new orders 15,954, \u221220% y/y, vs 19,500\u201320,500; gross margin 12.2% (14.4% before $163M impairments); incentives 12.8% of revenue, \"the limit of where ..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...spacing): filings since Friday 17:40Z for the themes' companies (`newfilings.py 2026-12-18T17:30:00Z ...` incl. MU, NKE, DRI, CCL, PRGS, PWP, ABR, IEP, CCOI, UNIT, XRX, RXT, OXSQ, DFH, CD, EGHT, PRAX, JACK, PLUS, LEN, WGO, BB, TE); why Icahn Enterprises +29.4%, Cogent +12.5%, Chaince Digital \u221224.6%, Dream Finders \u221213.2%, Winnebago's reversal to \u22126.0%, Nike's \u22126.6%; anything outside a 9-in-10 range after hours...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.6963531416520508,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LGIH",
+      0.73,
+      -0.0
+     ],
+     [
+      "PHM",
+      0.72,
+      0.00035
+     ],
+     [
+      "KBH",
+      0.72,
+      0.0051
+     ],
+     [
+      "MTH",
+      0.7,
+      0.0
+     ],
+     [
+      "CCS",
+      0.7,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LRCX",
+   "company": "LAM RESEARCH CORP",
+   "move": -0.00548,
+   "z": -0.29819125341848124,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2248492711182068,
+   "parts": {
+    "surprise": 0.099,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ],
+   "attention": 0.013417888717682852,
+   "bars": 13,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "... Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesd..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...ported) AI hardware: Micron \u22126.1% pre-open, chips \u22121% to \u22123%; Micron's 10-Q shows $13.8bn of customer deposits in the quarter. Members: MU SNDK NVDA AMD AVGO INTC WDC STX SMCI TER LRCX AMAT KLAC MRVL COHR TTMI AEHR DELL CRWV IREN CRDO ALAB FN JBL ORCL AAPL MSFT GOOGL AMZN SHAZ. Read-through LRCX, CRWV (untested). Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close, which is 0.7% away, and the chip..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.29819125341848124,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.88,
+      0.00262
+     ],
+     [
+      "KLAC",
+      0.83,
+      0.00292
+     ],
+     [
+      "MKSI",
+      0.79,
+      0.00234
+     ],
+     [
+      "ONTO",
+      0.77,
+      0.00388
+     ],
+     [
+      "TER",
+      0.74,
+      -0.00635
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BMNR",
+   "company": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+   "move": 0.03371,
+   "z": 0.6951827225527016,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.22484608304213807,
+   "parts": {
+    "surprise": 0.232,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.669,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)'"
+   ],
+   "attention": 0.013417532245335515,
+   "bars": 10,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-05",
+     "kind": "summary",
+     "text": "...ontrols, past conclusions withdrawn\" (verified; NVDA, CRWV, AMD, AVGO, ORCL; read-through SMCI untested), \"Bitcoin's evening fall, and the crypto stocks after it\" (reported; MSTR, BMNR, COIN, SBET); singles MOD (reported; +63.8%, $7.7bn value vs $15bn \u2248 +95%, price went ~2/3 of the way), GTX (reported; S&P SmallCap 600 addition Dec 21; WHR moved MidCap\u2192SmallCap); unexplained SAFT, JCI; no calls)...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "+0.2, OCSL +0.2, FSK -0.9, OXSQ -2.3 (raw -7.25). Bitcoin names: BMNR +17.4, XXI +16.7, GLXY +16.2, CLSK +13.8, HOOD +12.1, SBET +11.8, CRCL +10.2, MSTR +9.6, MARA +8.0, COIN +7.3, IREN +7.3, APLD +5.3, RIOT +4.7. Others: MEI +37.7, WOLF +36.7, IA +29.4, TE -28.0, RCAT +23.8, RBBN +23.4, LTBR +20.7, QMCO +17.4, DDD +17.2, E..."
+    },
+    {
+     "at": "2026-12-03",
+     "kind": "summary",
+     "text": "...uiring Harrington Process Solutions); CRM -8.2%; AEO -7.9%; JCAP -5.3% (offering priced); LSCC +9.2% (tied to the \"lattice\" story, probably a name confusion \u2014 inference); partners BMNR -9.9%, MARA -9.7%, CLSK -11.4%, HUT -4.6%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.6951827225527016,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "SBET",
+      0.88,
+      0.00452
+     ],
+     [
+      "MSTR",
+      0.76,
+      0.03124
+     ],
+     [
+      "COIN",
+      0.7,
+      0.01635
+     ],
+     [
+      "FWDI",
+      0.69,
+      0.04151
+     ],
+     [
+      "ASST",
+      0.69,
+      0.04861
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ASST",
+   "company": "Strive, Inc.",
+   "move": 0.04861,
+   "z": 0.7418228406805522,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.22382315894402427,
+   "parts": {
+    "surprise": 0.247,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.62,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "in the last note's theme 'Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)'"
+   ],
+   "attention": 0.013303642378929318,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-03",
+     "kind": "summary",
+     "text": "to fight). Others: CRCL -12.0%, GLXY -15.3%, COIN -12.3%, ASST -16.9%, SBET, FWDI, XXI -11.2%, HOOD -8.1%; security up: PANW +9.5%, NET +9.6%, NTSK +12.1%, ZS +7.6%, CRWD +8.8%, FTNT +7.0%, FFIV +7.7%, OKTA +7.4%; CNM +13.0% (8-K 1.01: acquiring Harrington Process Solutions); CRM -8.2%; AEO -7.9%; JCAP -5.3% (offerin..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "IEP +29.4, UNIT +9.4, RXT +5.6, PSEC +2.5, XRX +4.2, FSK +3.2, KKR +3.1, BX +1.8, ARCC +1.4, APO +0.7, OBDC +0.9, RGTI +17.4, QBTS +11.8, IONQ +11.1; MSTR +0.6, BMNR +1.3, ASST +2.4, COIN +0.9, HOOD +1.0, CRCL +1.6, MARA +7.2, RIOT +5.0, CLSK +8.4, GLXY +3.8, SBET +3.8; PRGS \u221221.7, PWP \u221216.8, BB +8.6 (from +14.9% midday), TE \u22125.5, RHP \u22126.2, BCO +4.1, OXSQ \u22126.6, EGHT \u221214.5, PRAX \u221213.1, CD \u221224.6, CHTR +6.2, CMCSA +4.2, DAN +11.7, ..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...e session and builders outpace the market. - t4 (inferred) Bitcoin-linked stocks 3% to 8% lower with bitcoin \u22122% to \u22123%. Members: MSTR COIN HOOD MARA RIOT CLSK GLXY SBET BMNR CRCL ASST. Watch: confirm = on a day bitcoin and chips part ways they follow chips; kill = they follow bitcoin...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.7418228406805522,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MSTR",
+      0.72,
+      0.03124
+     ],
+     [
+      "SBET",
+      0.71,
+      0.00452
+     ],
+     [
+      "BMNR",
+      0.69,
+      0.03371
+     ],
+     [
+      "COIN",
+      0.67,
+      0.01635
+     ],
+     [
+      "FWDI",
+      0.58,
+      0.04151
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RGTI",
+   "company": "Rigetti Computing, Inc.",
+   "move": 0.02271,
+   "z": 0.34168618089259134,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.22262868096949612,
+   "parts": {
+    "surprise": 0.114,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.942,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'Relief, not news: the most indebted and most beaten-down stocks rise most, with nothing on file (Arbor +16.3%, Cogent +8.2%, the quantum stocks +8% to +12%), and the credit funds catch up'"
+   ],
+   "attention": 0.01317187504015053,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "RGTI has **weeklies** \u2014 a 2026-09-11 expiry, 3 days out. Tyra has only monthlies. Shorter expiry is the main lever on percentage swing, so let me test it properly...."
+    },
+    {
+     "at": "2026-09-11",
+     "kind": "me",
+     "text": "...ith **no spread modelled**. On single\u2011name options that is routinely 2\u201310% of premium each way \u2014 the reported P&L is an upper bound. 3. **Tuesday's two picks are the same trade.** RGTI and QBTS are both quantum computing companies announcing the same CHIPS Act program on the same morning. As a diversification leg the second pick failed by construction \u2014 the rule ranked on conviction and never checked correlation. I'll report the full P&..."
+    },
+    {
+     "at": "2026-09-12",
+     "kind": "me",
+     "text": "| RGTI expiry | DTE | breakeven | realised | call | **put** | straddle | |---|---|---|---|---|---|---| | **09-11** | **3** | **9.2%** | 7.5% | \u221298% | **+160%** | **\u221213%** | | 10-16 | 38 | 20.6% | 7.5% | \u221248% | +48% | \u221212% | You got +160%. The straddle lost 13%. ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.34168618089259134,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "QBTS",
+      0.9,
+      0.00337
+     ],
+     [
+      "IONQ",
+      0.88,
+      -0.00289
+     ],
+     [
+      "QUBT",
+      0.84,
+      0.00324
+     ],
+     [
+      "INFQ",
+      0.71,
+      -0.00383
+     ],
+     [
+      "SMR",
+      0.61,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TER",
+   "company": "TERADYNE, INC",
+   "move": -0.00635,
+   "z": -0.26537801192690685,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.22211483432724224,
+   "parts": {
+    "surprise": 0.088,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ],
+   "attention": 0.013115592929692641,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\". Members: MU SNDK WDC STX CRDO AAOI LRCX AMAT TER KLAC MRVL INTC NVDA AMD AVGO DELL SMCI CRWV IREN AAPL MSFT AMZN GOOGL ORCL JBL SHAZ. Read-through DELL (untested). Watch: \"Confirm (a memory-price matter, not an AI matter): Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia an..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...then Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wed..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "... $12.5 billion against a promise of $10.6 to $11.4 billion, the year raised 13%, and the makers of electronics for others rise with it\" (members JBL, FLEX, SANM, TTMI, AEIS, KEYS, TER). Watch \u2014 Confirm: Jabil's quarterly report shows payables and inventories turning into cash; Flex and Sanmina raise their outlooks; Micron's report Thursday shows the same demand. Kill: Jabil's next quarter at or under its $12.0bn midpoint; a customer of ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.26537801192690685,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.74,
+      -0.00548
+     ],
+     [
+      "FORM",
+      0.72,
+      0.00071
+     ],
+     [
+      "KEYS",
+      0.71,
+      0.0
+     ],
+     [
+      "MKSI",
+      0.71,
+      0.00234
+     ],
+     [
+      "BHE",
+      0.71,
+      0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "IBM",
+   "score": 0.21465916724636347,
+   "attention": 0.012325512033067748,
+   "reasons": [
+    "38 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "RPD",
+   "score": 0.21441588524069993,
+   "attention": 0.012300549218397613,
+   "reasons": [
+    "54 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "TENB",
+   "score": 0.2139320887761236,
+   "attention": 0.01225105769949034,
+   "reasons": [
+    "29 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "MSTR",
+   "score": 0.2139200444063693,
+   "attention": 0.01224982812562393,
+   "reasons": [
+    "10 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)'"
+   ]
+  },
+  {
+   "t": "KBH",
+   "score": 0.2137728121687171,
+   "attention": 0.01223480759540278,
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market'"
+   ]
+  },
+  {
+   "t": "SAIL",
+   "score": 0.21375620458225947,
+   "attention": 0.01223311445735994,
+   "reasons": [
+    "34 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "CRWD",
+   "score": 0.2134422440678224,
+   "attention": 0.012201150332496254,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.21330516791683268,
+   "attention": 0.012187220900437912,
+   "reasons": [
+    "133 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market'"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.2129987326172537,
+   "attention": 0.012156138980753578,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "FTNT",
+   "score": 0.21171884620639514,
+   "attention": 0.012027173979864208,
+   "reasons": [
+    "23 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.20886196715475927,
+   "attention": 0.01174422068000035,
+   "reasons": [
+    "116 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market'"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "score": 0.20774931412035824,
+   "attention": 0.01163583027056675,
+   "reasons": [
+    "36 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "CTSH",
+   "score": 0.205940729755262,
+   "attention": 0.011461775363532028,
+   "reasons": [
+    "152 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "STX",
+   "score": 0.2058563842781413,
+   "attention": 0.011453721953219254,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "INTC",
+   "score": 0.20549077968226576,
+   "attention": 0.011418878946802031,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "MSFT",
+   "score": 0.20501621572322362,
+   "attention": 0.011373809886166587,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.20482123146559628,
+   "attention": 0.01135534394362107,
+   "reasons": [
+    "60 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "HII",
+   "score": 0.20465491229218807,
+   "attention": 0.011339616416773453,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "12 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "ACN",
+   "score": 0.20400667982584442,
+   "attention": 0.01127852567353329,
+   "reasons": [
+    "156 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\""
+   ]
+  },
+  {
+   "t": "THO",
+   "score": 0.2039940703699951,
+   "attention": 0.011277340601867952,
+   "reasons": [
+    "103 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market'"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "asof": "2026-12-18",
+ "at": "2026-12-19T04:16:08Z",
+ "calls": [],
+ "case_sha": "ca9a6c428608c4ae",
+ "check": "2026-12-19T0416Z",
+ "claims_noted": 22,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +4.9% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar +0.2% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.6% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -0.6% since the close (its usual day: 3.7%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.1%, Nasdaq 100 (QQQ) +0.2%, Russell 2000 (IWM) +0.2%, S&P 500 futures +2.5%, VIX +0.0% (after the close)"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR +3.1% (its rate implies +6.1%), SBET +0.5% (its rate implies +5.2%), COIN +1.6% (its rate implies +5.1%), BMNR +3.4% (its rate implies +5.2%), XXI +4.7% (its rate implies +5.0%), ASST +4.9% (its rate implies +7.1%)"
+  },
+  "t1": {
+   "text": "the last note (2026-12-18T1734Z), theme \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\": What changed since this morning's note (t1): the selling deepened in memory and stopped everywhere else. This morning Micron was -6.1% and the chip stocks 1% to 3% lower. At midday the watch reads Micron -7.9%, SanDisk -9.0%, Western Digital -5.3%, Seagate -4.2%; the makers of chip machinery a litt"
+  },
+  "t2": {
+   "text": "the last note (2026-12-18T1734Z), theme 'Households that still spend: Darden +7.2% and the restaurants +4%, Carnival +6.8% and the cruise lines on record bookings, on the morning consumer sentiment reached a ten-month high': What changed since this morning's note (t2). Darden's rise held and grew through its call: +7.2% at midday against +6.4% before the open, outside its 9-in-10 range of -3% to +4% (m:DRI) and about 1.8 times its usual report move of 4.1% (e:DRI). Its release is on file (f:DRI:"
+  },
+  "t3": {
+   "text": "the last note (2026-12-18T1734Z), theme \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\": New since this morning. Eight security and network stocks are outside their 2-in-3 ranges together (c1): Rapid7 +10.6%, A10 +9.5%, Tenable +9.1%, Qualys +7.8%, OneSpan +6.7%, Fortinet +6.5%, F5 +6.4%, Cisco +5.5%; the larger ones that move with them are +4.2% to +7.0% (CrowdStrike +6.8%, Zscaler +6.3%, Palo Alto "
+  },
+  "t4": {
+   "text": "the last note (2026-12-18T1734Z), theme 'Big purchases on credit: Winnebago recovered from -6.0% to -1.1% and Thor is +3.2%, but the home builders are 1 to 4 points behind a rising market': What changed since this morning's note (t3). Winnebago, -6.0% before the open on a 9.9% fall in revenue, reads -1.1% at midday, and Thor, the larger maker I named as a read-through, is +3.2%: it did not follow Winnebago lower. The builders did not join the rally: Lennar -2.6%, KB Home -1.6%, Meritage -1.4%, N"
+  },
+  "t5": {
+   "text": "the last note (2026-12-18T1734Z), theme 'Relief, not news: the most indebted and most beaten-down stocks rise most, with nothing on file (Arbor +16.3%, Cogent +8.2%, the quantum stocks +8% to +12%), and the credit funds catch up': What changed since this morning's note (t5): the relief widened instead of fading. Arbor is +16.3% after Thursday's +27.4%, Cogent +8.2% after +11.9%, Icahn Enterprises +6.8%, Uniti +3.6% after +17.8%, Rackspace +2.0% after +20.2%, Prospect +1.2% after +14.3%; Xerox is"
+  },
+  "t6": {
+   "text": "the last note (2026-12-18T1734Z), theme 'Bitcoin-linked stocks came back with the market: the miners and brokers +1% to +4%, the holders of bitcoin still lower (Strategy -2.0%)': What changed since this morning's note (t4): before the open these stocks were 3% to 8% lower with bitcoin. At midday Galaxy is +3.7%, MARA +3.2%, CleanSpark +2.6%, Riot +2.0%, Robinhood +1.5%, Circle +1.4%, SharpLink +1.4%, Strive +0.6%, BitMine -0.2%, Coinbase -0.6% and Strategy -2.0% (the watch's readings). Bitcoin i"
+  }
+ },
+ "note": {
+  "backdrop": "After the close of Friday, December 18 (read at 04:16Z on Saturday). The day: a third day of rally. News pages give the S&P 500 +1.46% to a close above 7,300, the Dow +1.23%, the Nasdaq Composite +1.92% and the small-company index +0.72%, with the VIX down 14.67% to about 17; for the week the S&P 500 +3.3%, the Nasdaq 100 +5.6% and the Dow +1.2%, the chip funds +10.2% and +11.2% and Nvidia +10.7% (under read). The S&P 500 fund itself closed about +1.1% by my reading of its prices, less than the index, because Friday was its quarterly dividend date (my inference; the engine makes no allowance for it). One page says heavy trading around the quarterly expiry of options and futures added to the session, and that consumer stocks led while chip stocks struggled to add to Thursday's gains (under read). So Friday's closing prices carry expiry and index-change trading as well as news; I treat single odd prices at and after the close with that in mind. What moved the day, in my ordering (no source ranks them): reports about households that still spend (theme 2), a third bank note in two days in favour of security software (theme 3), and fear leaving, which lifted the most indebted and most beaten-down stocks again (theme 5). Against the tide: the memory makers (theme 1), the home builders and Winnebago (theme 4), Nike, and two pieces of news of the day, a ruling against the cannabis companies (theme 7) and an FDA letter (theme 8). By the pond map 20 stocks made an own move of three or more of their usual days, and with the market's own move taken out the water was ordinary. After the close (k): the funds are flat (+0.1% to +0.2%); the 10-year yield is unchanged at about 4.98% (a page header), oil -0.6%, the dollar +0.2%, gold -1.6% and bitcoin +4.9%, about 1.6 of its usual days. The watch flags a market-wide move, but that flag comes from its futures line (+2.5%), which counts from an older bar and is not to be used: nothing market-wide happened after the close (my reading of the same lines). Of 2,452 stocks one is outside its 9-in-10 range after the close and two are outside their 2-in-3 range, both on single late readings with no news. Next week is short: Thursday, December 24 is by custom a half session and Friday, December 25 is closed, so the scan's five sessions run to Monday, December 28.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "d:10-year yield",
+   "r:bitcoin",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
+   "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+   "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-price-slides-231744937.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-19T0416Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-18T22:33:00Z",
+    "quote": "Heavy trading surrounding the quarterly expiration of stock and index derivatives added another dimension to the session",
+    "says": "A market wrap: the S&P 500 rose 1.46% to about 7,301 and the Dow 1.23%, capping a three-day recovery; consumer discretionary stocks were among the strongest while chip stocks struggled to extend Thursday's gains; heavy trading around the quarterly expiry of stock and index derivatives added to the session; Norwegian Cruise Line rose about 7%.",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-19T01:02:00Z",
+    "quote": "Cybersecurity stocks were among the top gainers after BofA highlighted a",
+    "says": "A market wrap: on Friday the S&P 500 gained about 1.5%, the Nasdaq 100 1.5% and the Dow 1.2%; for the week the S&P 500 +3.3%, the Nasdaq 100 +5.6%, the Dow +1.2%; two chip funds +10.2% and +11.2% and Nvidia +10.7% in the week; security stocks were among the top gainers after a bank wrote of a golden age for security software (CrowdStrike and Zscaler nearly +6%, Palo Alto more than +4%); a jump in oil prices helped energy stocks; Anthropic is set to join the Nasdaq 100 next week.",
+    "tier": "opinion",
+    "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v"
+   },
+   {
+    "direction": "none",
+    "quote": "Sequential growth has gone 74%, 31%, 17% and now a 7% guide",
+    "says": "A news page's reading of Micron's report: revenue of $63.6 billion and a guide of $68 billion, which is 7% growth on the quarter after 74%, 31% and 17%; the guide beat the analysts' $67.3 billion average though some forecasts were above $70 billion; it holds that the slowing, not demand, is what the stock fell on.",
+    "ticker": "MU",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/microns-sequential-growth-went-74-31-17-then-a-7-guide-the-slowdown-not-demand-sank-the-stock"
+   },
+   {
+    "direction": "none",
+    "quote": "The contracts cover about half of this fiscal year",
+    "says": "A news page: SanDisk fell about 4% after another memory maker flagged near-term weakness in storage memory and an analyst cut a price target; SanDisk's multi-year contracts with price floors cover about half of this fiscal year's volume and the rest sells at market prices; its price rises slowed to the low 20s per cent from about 30% and the mid-80s.",
+    "ticker": "SNDK",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep"
+   },
+   {
+    "direction": "down",
+    "quote": "Micron says it has no long-term agreements with China-based customers",
+    "says": "A news page relaying a technology outlet's report of December 17, which cited four people involved in the talks: three Chinese cloud companies are trying to buy less memory from two Korean makers than they agreed to under multi-year contracts, and some want lower prices; the outlet reads it as a possible first sign that contracts signed in the shortage may not hold when demand turns; Micron says it has no long-term agreements with customers based in China.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T14:16:00Z",
+    "quote": "Record booked positions at historically high prices (in constant currency) for both 2027 and 2028, with nearly two-thirds of 2027 already on the books.",
+    "says": "Carnival's results release (exhibit to its 8-K), read at midday: record booked positions for 2027 and 2028 at historically high prices, with nearly two thirds of 2027 already booked; customer deposits at a fourth-quarter record; the quarterly dividend raised.",
+    "ticker": "CCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:21:00Z",
+    "quote": "For the full year ending in May, Darden now guides for earnings of $11.20 to $11.35 per share, up from its prior outlook of $11.10 to $11.35.",
+    "says": "A news page, read at midday: Darden rose to a record high; the year's earnings range is now $11.20 to $11.35 a share from $11.10 to $11.35; Olive Garden will be its first brand on Uber's delivery service, from early 2027.",
+    "ticker": "DRI",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html"
+   },
+   {
+    "direction": "none",
+    "quote": "Nike stock fell 4% after its fiscal second-quarter revenue dropped 11% to $11.0 billion, and Greater China fell 29%.",
+    "says": "A news page, read at midday: Nike's fiscal second-quarter revenue fell 11% to $11.0 billion and Greater China fell 29%.",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T23:17:00Z",
+    "quote": "US$543 million vs. US$792 million (profit fell 31%)",
+    "says": "A news page after the close: Nike fell 6.6% on the day; quarterly revenue of $11,023 million against $12,427 million a year earlier (-11%) and net income of $543 million against $792 million (-31%). Its header carried the day's closing figures for the indexes, the VIX (-14.67%) and the 10-year yield (about 4.98%).",
+    "ticker": "NKE",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-price-slides-231744937.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:03:00Z",
+    "quote": "Management lowered the midpoint of its fiscal 2027 revenue forecast to $2.63 billion from $2.73 billion.",
+    "says": "A news page on Winnebago's first quarter: sales -9.9% to $633.1 million, 1.8% under analysts' figure; a net loss of $6.2 million against a profit a year earlier; operations used $60.7 million of cash; 27.2% fewer towable vehicles delivered as dealers ordered cautiously; the midpoint of its revenue forecast for the year lowered to $2.63 billion from $2.73 billion and that of adjusted earnings cut 12.8% to $1.70 a share.",
+    "ticker": "WGO",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103831/winnebago-swings-to-a-6-2-million-loss-as-rv-dealers-pull-back-1103831.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-18T17:44:00Z",
+    "quote": "citing stronger vehicle sales prospects and lower operating costs",
+    "says": "A news page: a bank raised its rating on CarMax to buy and its earnings forecast for fiscal 2028 by 14%, citing stronger sales of vehicles and lower costs; stock ready for sale was 30% higher than a year earlier in the latest quarter.",
+    "ticker": "KMX",
+    "tier": "opinion",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103841/carmax-earns-ubs-upgrade-on-stronger-sales-outlook-and-cost-cuts-1103841.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T21:40:00Z",
+    "quote": "Class A common stock, par value $0.01 per share",
+    "says": "A Form 4 filed after the close: an insider of Dream Finders Homes bought 1,500 shares in the open market on December 18. It is small and says nothing about why the stock fell.",
+    "ticker": "DFH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1825088/000089706926002064/xslF345X06/form4.xml"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:50:00Z",
+    "quote": "showing the rally is sector-wide rather than IonQ-specific",
+    "says": "A news page, read at midday: the quantum-computing stocks rose together; it gives no cause for the day.",
+    "ticker": "IONQ",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/18/ionq-is-down-20-in-2026-despite-todays-8-jump-as-quantum-stocks-rally-what-will-it-take-to-get-ionq-stock-back-to-45/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T22:19:00Z",
+    "quote": "election to redeem $10.0 million in aggregate principal amount of the Notes outstanding",
+    "says": "Oxford Square Capital's 8-K, filed after the close: it will redeem $10.0 million of the $65.5 million of its 5.50% notes due 2028 on January 19, 2027, at par plus accrued interest.",
+    "ticker": "OXSQ",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026130998/ea0316017-01_8k.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "Over the past five trading sessions, the price of Bitcoin declined 4% even as stocks rallied",
+    "says": "A weekly wrap on bitcoin: it fell 4% over the five sessions even as stocks rallied and was near its low for the week late on Friday afternoon; the page cites worries that AI models and quantum computers could break the encryption of digital assets, a strong dollar and money going to technology stocks; a bank's note says the selling grew in December on the quantum worry.",
+    "tier": "reported",
+    "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T22:11:00Z",
+    "quote": "recommended that non-medical marijuana remain a Schedule I controlled substance",
+    "says": "A news page: a Drug Enforcement Administration administrative law judge recommended, in a non-binding decision, that non-medical marijuana stay in Schedule I because the government did not meet its burden of proof; a fund of US cannabis stocks fell 25% and Trulieve, Curaleaf and Green Thumb each 20% or more; an April rule had already moved FDA-approved and state-licensed medical marijuana to Schedule III, which had raised hopes that the rest would follow; the parties have 20 days to file exceptions and the matter then goes on in the agency.",
+    "ticker": "GTBIF",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-cannabis-stocks-plunge-20-221117196.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T20:43:00Z",
+    "quote": "recommends that marijuana not already in Schedule III remain in Schedule I",
+    "says": "A news page quoting the recommended decision of December 18: the tribunal recommends finding that the government failed to meet its burden of proof and that marijuana not already in Schedule III remain in Schedule I; the agency's administrator makes the final decision.",
+    "ticker": "TRLV",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/msos-curlf-trlv-tlry-in-focus-cannabis-stocks-fall-after-dea-judge-recommends-keeping-recreational-marijuana-in-schedule-i/cNddzMTRa5r"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-18T19:56:00Z",
+    "quote": "Praxis shares fell 11% after the FDA published its rejection letter for the epilepsy drug relutrigine.",
+    "says": "A news page: Praxis fell about 11% after the FDA published its full rejection letter for its epilepsy drug relutrigine, which Praxis had disclosed on Tuesday evening; two brokers called the letter as expected, since it names a second study, due to read out in the first quarter of 2027, as a path to approval; Xenon, which has an epilepsy drug under FDA review, was down 7%; the page's own view is that the objections are specific to Praxis's study; the FDA's decision on another Praxis drug is due on January 29.",
+    "ticker": "PRAX",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/praxis-sinks-11-as-fda-publishes-epilepsy-drug-rejection-letter-needham-sees-a-buying-opportunity"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T21:07:00Z",
+    "quote": "The Company has reaffirmed its fiscal 2027 outlook for revenue growth of approximately 2% to 4%",
+    "says": "Scholastic's results release (exhibit to its 8-K of December 17): second-quarter revenue +4%; net income of $62.7 million against $55.9 million; adjusted operating income of $93.7 million against $95.0 million; $116 million returned to shareholders in the quarter; the year's outlook for revenue growth of about 2% to 4% and adjusted EBITDA of about $135 to $145 million reaffirmed; continued pressure on school and district spending.",
+    "ticker": "SCHL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/fy27q2pressrelease.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T19:44:00Z",
+    "quote": "will take over as chief executive officer at the end of the year",
+    "says": "A news page on Scholastic's call of December 17: the chief executive will step down at the end of the year after five years and the head of its children's book group will succeed him; the page had the stock about 9% lower.",
+    "ticker": "SCHL",
+    "tier": "reported",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/18/3-things-investors-need-to-know-about-scholastic-s-earnings/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T15:35:00Z",
+    "quote": "falling $9 million short of the lower end of its previous forecast of $297 million to $305 million",
+    "says": "A news page, read at midday: Progress Software's preliminary quarterly revenue of about $288 million was $9 million under the low end of its own forecast; customers delayed deals.",
+    "ticker": "PRGS",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:22:00Z",
+    "quote": "could lose two senior bankers to rival Evercore, raising concerns about the future of its healthcare advisory business",
+    "says": "A news page citing a newspaper's report from unnamed sources, read at midday: Perella Weinberg could lose two senior bankers of its healthcare advisory practice to a rival. No company statement is quoted.",
+    "ticker": "PWP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-shares-plunge-28-162225262.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T16:27:00Z",
+    "quote": "the fiscal 2027 adjusted EPS outlook went to $0.25-$0.26 from $0.19-$0.22",
+    "says": "A news page, read at midday: BlackBerry's revenue +15%, its car-software unit +35% to a record; the year's adjusted earnings outlook raised; its fourth-quarter revenue guide is under what analysts expected.",
+    "ticker": "BB",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T11:45:00Z",
+    "quote": "has decided to retain its controlling ownership interest in OEG rather than pursue a transaction at this time",
+    "says": "Ryman Hospitality's own release, as a news site carries it, read at midday: it ended its search for a partner for its entertainment business and lowered that business's 2026 outlook.",
+    "ticker": "RHP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T22:14:00Z",
+    "quote": "were approximately $74.0 million, after deducting placement fees and other estimated offering expenses",
+    "says": "T1 Energy's 8-K, filed after the close: the sale of 52.6 million shares and pre-funded warrants for 21.7 million more, each with warrants for two further shares (148.6 million in all), brought net proceeds of about $74.0 million, to be used for working capital and the first phase of its solar-cell plant in Texas.",
+    "ticker": "TE",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130989/ea0316012-8k_t1energy.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "A software company that sells renewals and upgrades to cautious customers missed on sales while beating on earnings: the market sold the sales. On the same day security software rose 5% to 9% (theme 3): the split between software customers must buy and software they can postpone. Its full results come on January 19, 2027.",
+    "cause": "Progress Software closed -21.7% (it was about -18% at midday): preliminary quarterly revenue $9 million under the low end of its own forecast, because customers delayed deals (a page; its release was read first-hand at midday).",
+    "evidence": [
+     "https://www.proactiveinvestors.com/companies/news/1103834/progress-software-shares-tumble-as-cautious-customers-delay-deals-1103834.html",
+     "t3"
+    ],
+    "kind": "reported",
+    "t": "PRGS"
+   },
+   {
+    "beneath": "An advisory firm's assets are its people; a fall of a fifth says the market counts that practice as a large part of its fees. I have no figure for that share first-hand.",
+    "cause": "Perella Weinberg closed -16.8%, and is -22.2% in two sessions, after a newspaper's report from unnamed sources that it could lose two senior bankers of its healthcare practice to a rival (a page). Case 4928d09d stands as press only: no company statement and nothing on file (EDGAR, checked at about 04:00Z).",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/perella-weinberg-shares-plunge-28-162225262.html"
+    ],
+    "kind": "reported",
+    "t": "PWP"
+   },
+   {
+    "beneath": "Nearly half of the day's gain went in the afternoon: the guide for the next quarter is under what analysts expected (the same page), and a stock at a five-year high invites selling into an expiry (my inference).",
+    "cause": "BlackBerry closed +8.6%, down from +14.9% at midday, on a record quarter for its car-software unit and a raised earnings outlook for the year (a page; its release was read first-hand at midday). Its quarterly report was filed after the close.",
+    "evidence": [
+     "https://www.tikr.com/blog/blackberry-soars-12-on-record-qnx-quarter-as-ceo-sees-compounding-waves-of-growth"
+    ],
+    "kind": "reported",
+    "t": "BB"
+   },
+   {
+    "beneath": "The fall is the dilution: warrants for 148.6 million further shares came with the sale, two for every share sold, so the count of shares that may exist rose far more than the cash did. The scan gives it a 15.2% chance of a 20%+ day in the next five sessions; a size, not a direction.",
+    "cause": "T1 Energy closed -5.5% and is -31.9% in two sessions. Its 8-K after the close confirms the share sale is done: 52.6 million shares and pre-funded warrants for 21.7 million more, each with warrants for two further shares, for net proceeds of about $74.0 million. It is -1.8% after the close.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130989/ea0316012-8k_t1energy.htm"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "Holders who had expected a sale of part of that business at a good price lost that hope; the hotels did better than expected, so the fall is about the deal that did not happen (my inference).",
+    "cause": "Ryman Hospitality closed -6.2%: it ended its search for a partner for its entertainment business and lowered that business's outlook for 2026 (its own release as a news site carries it, read at midday).",
+    "evidence": [
+     "https://finance.yahoo.com/real-estate/articles/ryman-hospitality-properties-inc-provides-114500582.html"
+    ],
+    "kind": "reported",
+    "t": "RHP"
+   },
+   {
+    "beneath": "Nothing in the release reads like a 9% fall: the outlook stands. What is new is the change at the top and continued pressure on school spending. That the market sold the change of chief executive is my inference; no source I read says why it fell.",
+    "cause": "Scholastic fell 9.2% on the session after its report. Its release, on file, shows revenue +4%, net income up, adjusted operating income a little lower and the year's outlook reaffirmed; on its call it said its chief executive steps down at the end of the year (a page). Its quarterly report and an 8-K on a completed purchase of a small publisher were filed after the close.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/fy27q2pressrelease.htm",
+     "https://www.fool.com/earnings/takeaways/2026/12/18/3-things-investors-need-to-know-about-scholastic-s-earnings/"
+    ],
+    "kind": "inferred",
+    "t": "SCHL"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Proportion first: this was a small dent in a very large week. The chip funds rose 10.2% and 11.2% in the week and Nvidia 10.7% (a page); by my reading of prices Micron is still +6.6% on the week and AMD +22.0%. So the market did not turn against AI hardware; it marked down the one part of it whose price is set daily. What the China report adds, if it is true, is the question I raised on Friday morning from Micron's own filing: its customers have paid it large deposits against future supply, and a contract is worth what the buyer will honour when prices fall. Micron says it has no long-term agreements with customers in China (the same page), so the report is about its Korean rivals first; whether Micron's own contracts are tested is not known. That link is my inference, not something a source states.",
+    "cause": "How the day settled the midday note's first theme (t1). The selling stayed inside memory and eased into the close. By my reading of the closing prices: Micron -6.2% (it was -7.9% at midday), SanDisk -4.4% (-9.0%), Western Digital -3.9%, Seagate -2.7%, Credo -4.4%, Applied Optoelectronics -4.9%, Teradyne -3.8%, Lam -1.2%; against them Nvidia +2.5%, AMD +1.1%, Broadcom +0.5%, Dell +1.3%, Super Micro +2.4%, CoreWeave +7.6%, IREN +7.5%, Apple +2.7%, Microsoft +2.9%, Amazon +1.9%, Alphabet +0.9%, Oracle +0.4%, Jabil +1.6%. My midday test read: confirmed if Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia and AMD hold their gains. It was half met. Nvidia and AMD held. But Micron ended about 0.6% above Wednesday's close and SanDisk about 0.3% above: Micron rose 7.2% on Thursday ahead of its report (a page, under read), so Friday's fall took back that rise and no more (1.072 x 0.938 = 1.006). The reported reasons for memory, each from a news page: Micron's guide is 7% growth on the quarter after 74%, 31% and 17%, and although it beat the analysts' average of $67.3 billion some forecasts were above $70 billion; SanDisk fell after another maker flagged weakness in storage memory and an analyst cut a target; and a technology outlet reported on December 17, citing four people, that three Chinese cloud companies are trying to buy less memory from two Korean makers than their multi-year contracts say, some asking for lower prices. That last report is press only; no party has confirmed it. Nothing is on file from Micron, Nvidia or Oracle since midday (EDGAR, checked at about 04:00Z).",
+    "evidence": [
+     "t1",
+     "https://www.tikr.com/blog/microns-sequential-growth-went-74-31-17-then-a-7-guide-the-slowdown-not-demand-sank-the-stock",
+     "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep",
+     "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test",
+     "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+    ],
+    "kind": "reported",
+    "mechanism": "Memory is sold partly at market prices and partly under multi-year contracts with price floors that were signed while it was scarce. When market prices fall, a maker's results depend on how much is under contract (SanDisk: about half of this year's volume, a page says) and on whether buyers honour the contracts. A fall in memory prices is a cost saved for those who buy memory, which fits the server makers and the large technology companies rising on the same day (my inference).",
+    "members": [
+     "MU",
+     "SNDK",
+     "WDC",
+     "STX",
+     "CRDO",
+     "AAOI",
+     "LRCX",
+     "AMAT",
+     "TER",
+     "KLAC",
+     "MRVL",
+     "INTC",
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "DELL",
+     "SMCI",
+     "CRWV",
+     "IREN",
+     "AAPL",
+     "MSFT",
+     "AMZN",
+     "GOOGL",
+     "ORCL",
+     "JBL",
+     "SHAZ"
+    ],
+    "name": "AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose",
+    "read_through": [
+     {
+      "evidence": [
+       "t1",
+       "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep"
+      ],
+      "t": "DELL",
+      "why": "cheaper storage memory lowers a server maker's costs; it rose 1.3% while memory fell. Untested: no test here shows that falling memory prices lift server makers."
+     }
+    ],
+    "watch": "Confirm (a memory-price matter, not an AI matter): on Monday the memory makers lag Nvidia and AMD again; contract prices, not only spot prices, are reported lower; a second source or a party confirms that buyers are reopening contracts. Kill: the memory makers lead the chip stocks higher on Monday, or a party denies the report; or the chip designers follow memory down, which would make it an AI matter after all."
+   },
+   {
+    "beneath": "The reports say the better-off household is still spending on eating out and travel, on the day consumer sentiment was reported at a ten-month high (t2). In proportion: Darden's move is about 1.5 times its usual report move (t2 gave 4.1%), on a quarter that missed on earnings and beat on sales, so the market paid for the outlook, not the quarter. Jack in the Box is a different thing: by my reading of prices its +15.4% leaves it only +0.8% on the week, so Friday returned what it lost from Monday to Wednesday. I read that as a rebound of a beaten-down stock on a day such stocks rose (theme 5), not as news about its restaurants; that is my inference. Nike's fall next to Darden's rise says the day rewarded companies one by one on their own reports and did not lift everything consumer.",
+    "cause": "How the day settled the midday note's second theme (t2). My test read: confirmed if Darden ends the day outside its 9-in-10 range and the cruise lines hold through the close. Both held. Darden closed +6.0% against a range of -3% to +4% in Thursday's scan (t2); Carnival +6.5%, Royal Caribbean +5.9%, Norwegian +7.0%. The other restaurants kept less: Dine Brands +5.0%, BJ's +3.6%, Brinker +2.9%, Texas Roadhouse +2.6%, Bloomin' +2.3%, Cheesecake Factory +0.5%, in a market up about 1.5%. The causes are on file and were read at midday: Carnival's release shows record booked positions for 2027 and 2028 with nearly two thirds of 2027 already booked (under read), and Darden raised the low end of its year's earnings (a page; its release was read first-hand at midday). A market wrap says consumer stocks led the session (under read). Nike went the other way and got worse through the afternoon: -6.6% at the close against -3.9% at midday, after revenue fell 11% and net income 31% (pages, under read). A headline says Nike has frozen hiring and is cutting more costs for the rest of its fiscal year; that page is behind a paywall and I have not read it, so it is a headline and no more. Jack in the Box rose 15.4% with nothing on file, no story in its feed and nothing found by a web search for the day.",
+    "evidence": [
+     "t2",
+     "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+     "https://finance.yahoo.com/markets/stocks/article/darden-restaurants-stock-soars-to-a-record-high-as-olive-garden-partners-with-uber-eats-162154971.html",
+     "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead",
+     "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-price-slides-231744937.html",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
+    ],
+    "kind": "verified",
+    "mechanism": "A restaurant chain or a cruise line that reports full tables and full ships tells the market about the customers its rivals share, so the group moves with the reporter. Nike sells a product whose problem is its own: a fall of 29% in Greater China and lost ground to rivals do not come from how households in general feel.",
+    "members": [
+     "DRI",
+     "BLMN",
+     "TXRH",
+     "CAKE",
+     "EAT",
+     "DIN",
+     "BJRI",
+     "JACK",
+     "CCL",
+     "RCL",
+     "NCLH",
+     "NKE"
+    ],
+    "name": "Households that still spend held to the close: Darden +6.0%, the cruise lines +5.9% to +7.0%, Jack in the Box +15.4%; Nike -6.6% is the other side",
+    "watch": "Confirm: the restaurants and the cruise lines keep most of the gain on Monday. Kill: they give most of it back by Monday's close, which would point to Friday's expiry; analysts cut Carnival's 2027 figures and the stock follows. For Nike: its quarterly report on file and what it says about jobs and costs. For Jack in the Box: a filing or a story; without one it stays a rebound."
+   },
+   {
+    "beneath": "This is opinion moving prices, three notes saying the same thing, with nothing filed: the weakest kind of cause a move can have. In proportion: by my reading CrowdStrike is +10.3% and Palo Alto +10.8% on the week, about twice the 4.9% either way the scan gives the typical stock for a week. The split inside software (security up 5% to 9%, everyday software flat) is the same split the notes draw, which is why I accept them as the cause the page reports. What it does not tell me is whether customers are buying more.",
+    "cause": "How the day settled the midday note's third theme (t3), which I had marked inferred because no source named a cause. One does now: a market wrap says security stocks were among the top gainers after a bank wrote of a golden age for security software (under read). That is the third such note in two days, after the outlook read at midday and a second bank's note I could not read (t3). By my reading of the closing prices: A10 +9.1%, OneSpan +8.4%, Tenable +7.8%, Rapid7 +7.4%, Qualys +6.5%, SentinelOne +6.1%, CrowdStrike +5.8%, Zscaler +5.8%, Fortinet +5.8%, Okta +5.2%, Palo Alto +4.6%, Cisco +4.6%, F5 +2.7%. The sellers of IT services and equipment faded from midday: Accenture +3.8% (it was about +6%), SS&C +5.7%, ePlus +5.7%, ScanSource +4.8%, Insight +4.6%, CDW +3.2%, EPAM +2.9%, Cognizant +2.7%, IBM +2.1%, PC Connection +2.0%. Everyday business software did not join: Salesforce -1.0%, ServiceNow +0.4%, Workday +0.9%, Adobe +1.3%. Nothing is on file from these companies about their business since midday; Palo Alto and CrowdStrike each had a routine notice of a proposed sale of shares by an insider (Form 144) after the close.",
+    "evidence": [
+     "t3",
+     "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v"
+    ],
+    "kind": "reported",
+    "mechanism": "A bank's note changes no company's orders. It moves prices when many investors hold too little of a group, and a quarterly expiry is a day when such positions are reset (my inference). The notes' argument, as reported, is that AI raises the need for security while it threatens other software.",
+    "members": [
+     "RPD",
+     "ATEN",
+     "TENB",
+     "QLYS",
+     "OSPN",
+     "FTNT",
+     "FFIV",
+     "CSCO",
+     "PANW",
+     "CRWD",
+     "ZS",
+     "OKTA",
+     "S",
+     "RBRK",
+     "SAIL",
+     "ACN",
+     "CTSH",
+     "EPAM",
+     "IBM",
+     "SSNC",
+     "CDW",
+     "PLUS",
+     "NSIT",
+     "SCSC",
+     "CNXN"
+    ],
+    "name": "Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half",
+    "watch": "Confirm (a view that lasts beyond the expiry): the security stocks hold most of the gain on Monday while everyday software lags again. Kill: most of the gain is gone by Monday's close; a security company guides lower. For ePlus: a filing or a story of its own."
+   },
+   {
+    "beneath": "Set beside theme 2 this is the split in the household: meals and cruises are paid from income, homes and vehicles from borrowing, and it is the borrowing that is weak. That reading is mine; the facts under it are Lennar's orders and margins (read first-hand on Thursday) and Winnebago's deliveries (reported). In proportion, by my reading of prices: Lennar -15.7% and Winnebago -22.5% on the week and Dream Finders -29.4%, against CarMax +16.2%. Dream Finders' fall is about twice the group's and has no cause I can find; a small builder with more debt would fall more than the group for the same news, but I have not checked its debt tonight, so I leave the size unexplained.",
+    "cause": "How the day settled the midday note's fourth theme (t4). The builders did not catch up; they ended worse than at midday: Meritage -3.4%, NVR -3.2%, Lennar -3.1%, KB Home -2.6%, D.R. Horton -1.3%, Pulte -1.0%, Toll flat, in a market up about 1.5%, with the 10-year yield unchanged at about 4.98% (a page header; d:10-year yield). That meets my confirm for the day. Winnebago, which I wrote at midday had recovered to -1.1%, closed at -6.0%, where it began: the midday recovery was not the market's verdict and I was wrong to lead with it. The reason is reported: sales -9.9%, 27.2% fewer towable vehicles delivered because dealers are ordering cautiously, a net loss, cash used by operations, and the year's revenue and earnings forecasts lowered (a page, under read; its quarterly report was filed after the close). Thor, the larger maker, still closed +2.0%: my read-through from Winnebago to Thor failed for the whole day. Dream Finders fell 13.2% with nothing on file except an insider's small open-market purchase (a Form 4, under read) and no story; it is +3.5% after the close. CarMax rose 7.0% after a bank raised its rating, citing better sales and lower costs (a page, under read).",
+    "evidence": [
+     "t4",
+     "d:10-year yield",
+     "https://www.proactiveinvestors.com/companies/news/1103831/winnebago-swings-to-a-6-2-million-loss-as-rv-dealers-pull-back-1103831.html",
+     "https://www.proactiveinvestors.com/companies/news/1103841/carmax-earns-ubs-upgrade-on-stronger-sales-outlook-and-cost-cuts-1103841.html",
+     "https://www.sec.gov/Archives/edgar/data/1825088/000089706926002064/xslF345X06/form4.xml",
+     "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-price-slides-231744937.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A home or a recreational vehicle is bought with a long loan, so its buyers feel a 10-year yield near 5% in the monthly payment, and dealers and builders respond by ordering less and discounting more. A used car is a smaller loan and often a need, not a wish (my inference for why CarMax can rise beside them).",
+    "members": [
+     "LEN",
+     "KBH",
+     "MTH",
+     "NVR",
+     "PHM",
+     "DHI",
+     "TOL",
+     "DFH",
+     "WGO",
+     "THO",
+     "KMX"
+    ],
+    "name": "Big purchases on credit: the home builders ended lower on an up day, Winnebago closed back at -6.0% after cutting its year, Dream Finders -13.2%; CarMax +7.0% is the exception",
+    "watch": "Confirm: the builders lag again on Monday; the next builder to report cuts its deliveries; Lennar changes its dividend. Kill: the builders catch up with yields unchanged. For Dream Finders: anything on file that explains a fall twice its group's. For Winnebago: its quarterly report, read first-hand."
+   },
+   {
+    "beneath": "Proportion shows what kind of move this is. By my reading of prices Icahn Enterprises fell about 39% from Monday to Wednesday, rose 9% on Thursday and 29% on Friday, and is still 14% lower on the week: Friday did not undo the week. Cogent is +48% on the week with no cause found on any day. Arbor is the first to fade: +16.3% at midday, +2.0% at the close, though still +30% in two sessions. At midday I wrote that my earlier view, that such relief fades within days, was wrong so far; tonight the evidence is mixed, one stock fading and four going further, and I do not claim either. The scan's own numbers say how unsettled these are: it gives Cogent a 14.1% chance of a 20%+ day in the next five sessions and Icahn Enterprises 10.1%, among the highest of 2,452 stocks; a chance of a large day is a size, not a direction.",
+    "cause": "How the day settled the midday note's fifth theme (t5). No filing explains any of these moves (EDGAR, checked at about 04:00Z: Arbor only an insider's ownership form, Prospect an insider's Form 4, D-Wave a notice of a proposed insider sale). By my reading of the closing prices: Icahn Enterprises +29.4%, Rigetti +17.4%, Cogent +12.5%, D-Wave +11.8%, IonQ +11.1%, Uniti +9.4%, Rackspace +5.6%, Xerox +4.2%, Prospect +2.5%, Arbor +2.0%. The credit funds and their managers rose with the market or a little more: FS KKR +3.2%, KKR +3.1%, Blackstone +1.8%, Ares Capital +1.4%, Blue Owl Capital +0.9%, Apollo +0.7%. A page says the quantum stocks rose together and gives no cause (under read). For Icahn Enterprises a headline speaks of activist action; the page is closed to automated readers and I have not read it, so I do not use it. The cause I give is the one I gave at midday and it is an inference: fear left the market for a third day (the VIX fell 14.67% to about 17, a page header) and the stocks that had fallen most on worries about debt rose most.",
+    "evidence": [
+     "t5",
+     "https://247wallst.com/investing/2026/12/18/ionq-is-down-20-in-2026-despite-todays-8-jump-as-quantum-stocks-rally-what-will-it-take-to-get-ionq-stock-back-to-45/",
+     "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-price-slides-231744937.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "When the price of protection falls and the indexes rise, those who had sold the weakest stocks short buy them back and those who had sold them from fear return; the more a stock had fallen and the more debt it carries, the larger its bounce for the same change in mood. Nothing about any of these companies needs to have changed.",
+    "members": [
+     "ABR",
+     "CCOI",
+     "IEP",
+     "UNIT",
+     "RXT",
+     "PSEC",
+     "XRX",
+     "FSK",
+     "KKR",
+     "BX",
+     "ARCC",
+     "APO",
+     "OBDC",
+     "RGTI",
+     "QBTS",
+     "IONQ"
+    ],
+    "name": "Relief split in two: Arbor gave back most of its day (+2.0% from +16.3%) while Icahn Enterprises +29.4%, Cogent +12.5%, Uniti +9.4% and the quantum stocks +11% to +17% went further, still with nothing on file",
+    "watch": "Confirm (relief, not news): the gains in Icahn Enterprises, Cogent and Uniti are mostly gone within a week and nothing is filed. Kill: a filing or a named buyer explains a move; or the gains hold for weeks while the credit funds keep rising, which would mean the worry about debt itself has eased."
+   },
+   {
+    "beneath": "The week is the telling figure: the S&P 500 rose 3.3% (a page) while bitcoin lost 4%, so for now bitcoin is not behaving as one more risky asset that rises when fear leaves. The page's reason, the quantum worry, sits oddly beside theme 5, where the quantum-computing stocks rose 11% to 17% on the same day. If investors believed quantum computers were close enough to threaten bitcoin, both moves would follow from one belief; that link is my inference, no source I read makes it, and the quantum stocks also fit plain relief. My midday test (a day when bitcoin falls 3% or more while stocks rise) was not met on Friday, so the two-groups reading is neither confirmed nor killed.",
+    "cause": "How the day settled the midday note's sixth theme (t6). By my reading of the closing prices the miners rose most: CleanSpark +8.4%, MARA +7.2%, Riot +5.0%, beside CoreWeave +7.6% and IREN +7.5% in theme 1; Galaxy and SharpLink +3.8%; the holders and brokers barely moved: Strive +2.4%, Circle +1.6%, BitMine +1.3%, Robinhood +1.0%, Coinbase +0.9%, Strategy +0.6%. After the close bitcoin rose 4.9%, about 1.6 of its usual days (d:bitcoin), and the stocks that moved most with it over the year followed about half-way: Strategy +3.1% where its usual rate implies +6.1%, BitMine +3.4% against +5.2%, Coinbase +1.6% against +5.1%, Strive +4.9% against +7.1% (r:bitcoin). A weekly wrap says bitcoin fell 4% over the five sessions even as stocks rallied, and cites worries that AI models and quantum computers could break the encryption of digital assets, a strong dollar and money going to technology stocks (under read). No filing is involved.",
+    "evidence": [
+     "t6",
+     "d:bitcoin",
+     "r:bitcoin",
+     "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458"
+    ],
+    "kind": "inferred",
+    "mechanism": "A miner with power and buildings can rent them to AI companies, so its stock now follows the AI builders as well as bitcoin; a company that only holds bitcoin follows bitcoin. After the close few shares trade, so the stocks show only part of bitcoin's move (my inference).",
+    "members": [
+     "MSTR",
+     "BMNR",
+     "ASST",
+     "COIN",
+     "HOOD",
+     "CRCL",
+     "MARA",
+     "RIOT",
+     "CLSK",
+     "GLXY",
+     "SBET"
+    ],
+    "name": "Bitcoin-linked stocks, two groups again: the miners that also host AI computers +5% to +8% with CoreWeave, the holders of bitcoin flat; then bitcoin +4.9% after the close",
+    "watch": "Confirm (two groups): on a day bitcoin falls 3% or more while stocks rise, the miners end higher and Strategy lower. Kill: they all fall with bitcoin. For the after-hours rise: whether the holders open on Monday near what bitcoin's weekend implies."
+   },
+   {
+    "beneath": "The recommendation is not the decision: the agency's administrator decides, the parties have 20 days to file exceptions, and a further waiting period follows (pages, under read). So the stocks fell a fifth to a quarter on a step in a process, which says how much of their price was the expectation of the rule and how little is the business as it stands. One oddity in my reading of prices: Trulieve is only 3.8% lower on the week, so it had risen about 19% in the four sessions before the ruling, while Green Thumb is 23.0% lower on the week and had not. I cannot explain that difference and have not checked whether one of the two price histories is at fault.",
+    "cause": "New on Friday afternoon. Two news pages report that a Drug Enforcement Administration administrative law judge issued a recommended decision on December 18: the government failed to meet its burden of proof, and marijuana not already in Schedule III should remain in Schedule I (under read; one page quotes the decision). By my reading of the closing prices Green Thumb fell 24.3% and Trulieve 19.3%; a page says a fund of US cannabis stocks fell 25%. I have not read the decision itself: the agency's page of the hearing's orders did not list it when the engine read it at 04:26Z. I opened case 1a5dbba1 on it; it stands as press only, with a lead to that page.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/u-cannabis-stocks-plunge-20-221117196.html",
+     "https://stocktwits.com/news-articles/markets/equity/msos-curlf-trlv-tlry-in-focus-cannabis-stocks-fall-after-dea-judge-recommends-keeping-recreational-marijuana-in-schedule-i/cNddzMTRa5r"
+    ],
+    "kind": "reported",
+    "mechanism": "In April a rule moved FDA-approved and state-licensed medical marijuana to Schedule III, and the stocks had priced the rest following (a page says so). A business whose product stays in Schedule I keeps the federal limits it has now, such as on moving products between states (the same page). A headline also ties the fall to fading hopes of tax relief; I have not read that page.",
+    "members": [
+     "GTBIF",
+     "TRLV"
+    ],
+    "name": "Cannabis: Green Thumb -24.3% and Trulieve -19.3% after a federal administrative law judge recommended keeping non-medical marijuana in Schedule I",
+    "watch": "Confirm: the decision appears on the agency's own page and reads as reported; the administrator adopts it. Kill: the administrator rejects the recommendation or reopens the record; the agency's page shows the decision says something else."
+   },
+   {
+    "beneath": "The page reports two brokers calling the letter as expected, since it names a second study, due in the first quarter of 2027, as a path to approval; yet the stock fell 13%. Either the market read the letter as worse than the company's summary or holders who had waited for the letter sold on it; I cannot tell which from what I read. The page's own view is that Xenon's fall is a misreading, because the objections concern Praxis's study design; that is its opinion. Praxis's value now leans on the FDA's decision on another drug, due Friday, January 29, 2027 (the page; the same date the bank's FDA calendar holds).",
+    "cause": "At midday Praxis was on my unexplained list. A page published at 19:56Z gives the cause: the FDA published its full rejection letter for Praxis's epilepsy drug relutrigine, three days after Praxis disclosed the rejection (under read). By my reading of the closing prices Praxis fell 13.1% and Xenon, which has an epilepsy drug of its own under FDA review, 7.2%. Jazz, whose epilepsy drug the delay protects according to the page, closed +0.5%. I have not read the letter first-hand.",
+    "evidence": [
+     "https://www.tikr.com/blog/praxis-sinks-11-as-fda-publishes-epilepsy-drug-rejection-letter-needham-sees-a-buying-opportunity"
+    ],
+    "kind": "reported",
+    "mechanism": "A published letter lets investors read the agency's objections in its own words where before they had the company's summary. If the objections look wider than the one study, a rival with a similar filing is marked down too.",
+    "members": [
+     "PRAX",
+     "XENE"
+    ],
+    "name": "Epilepsy drugs: Praxis -13.1% as the FDA published its rejection letter, and Xenon -7.2% with it",
+    "watch": "Confirm: the letter, read first-hand on the FDA's site, names the second study as sufficient. Kill: the letter raises objections beyond the first study (manufacturing, safety), which would reach the January 29 decision too."
+   }
+  ],
+  "threads": [
+   "The week ahead is short. Monday December 21: the Nasdaq-100 changes take effect (a page says Anthropic joins); the first regular trades in Huntington Ingalls and Plains GP. Tuesday December 22: SS&C joins the MidCap 400; Mineralys's FDA date. Wednesday December 23: the euro area's new rates take effect. Thursday December 24: by custom a half session. Friday December 25: closed.",
+   "AI hardware (theme 1): a party's confirmation or denial that buyers are reopening memory contracts (press only tonight; no case opened yet); Micron's prepared remarks first-hand; who is behind Micron's deposits (case 939191a9); the $17 billion chip financing (case a53fc2ec); Oracle's refunds (case 7c43ea2d).",
+   "Households (theme 2): whether restaurants and cruise lines hold on Monday, after the expiry; Nike's quarterly report and the hiring freeze a paywalled page reports; why Jack in the Box moved 15% on nothing.",
+   "Security (theme 3): whether the rise survives Monday; the two bank notes I could not read; whether ePlus has news of its own.",
+   "Big purchases on credit (theme 4): Winnebago's quarterly report first-hand; Lennar's dividend; Dream Finders' debt and why it fell twice its group; CarMax's report first-hand.",
+   "Relief (theme 5): any filing from Icahn Enterprises, Cogent, Uniti, Rackspace, Xerox, Arbor or Prospect; Oxford Square's fall; Perella Weinberg: a company statement on the reported departures (case 4928d09d).",
+   "Cannabis (theme 7, case 1a5dbba1): the recommended decision on the agency's own page; why Trulieve had risen about 19% before the ruling while Green Thumb had not, or whether a price history is at fault. Epilepsy (theme 8): the FDA's letter first-hand; the bank's FDA calendar still shows Praxis's spent December date.",
+   "Still unexplained from earlier in the week: Ribbon, CompX, Liberty Capital, GRAIL, FactSet's turn. Not read: Gran Tierra, NextDecade, Block, Annexon's fall of 12.0% on Friday.",
+   "The engine's weaknesses seen again tonight, to fix in code with the person's yes: the watch's futures line counts from an older bar and raised a market-wide flag on a flat evening; no allowance for the S&P 500 fund's own dividend date; single late readings after the closing auction (Huntington Ingalls, Plains GP) are flagged as moves; the FDA calendar's stale dates."
+  ],
+  "unexplained": [
+   {
+    "t": "HII",
+    "tried": "Huntington Ingalls reads -11.7% after the close, outside its 9-in-10 range of -9% to +9% (m:HII), on one reading at 22:07Z. Tried: no filing since the close; its feed has two company stories of the day (a submarine delivered, a ship's trials completed), both good news, and none after the close; a web search found nothing; its eight closest partners, all defence companies, are flat (p:HII~LMT and the rest). A second data service's last after-hours reading, at 00:47Z, was within 0.1% of the close. I take it for a stray trade after the closing auction on an expiry and index-change day, not a move; that is my inference. Monday's first regular trades will show."
+   },
+   {
+    "t": "PAGP",
+    "tried": "Plains GP reads +4.3% after the close on one reading at 21:20Z, outside its 2-in-3 range. Tried: no filing, no story; Plains All American, which moved with it 0.96 over the year, is +0.3%. Two shares in the same business do not part by four points on no news, so I take it for a stray print (my inference)."
+   },
+   {
+    "t": "CD",
+    "tried": "Chaince Digital closed -24.6% and is now the scan's likeliest 20%+ day (43.2%). Tried: no filing and no story on any of the days I have checked this week; by my reading of prices it is -8.7% on the week, so it rose about 21% and gave it back. A low-priced stock, unexplained on several checks this week."
+   },
+   {
+    "t": "OXSQ",
+    "tried": "Oxford Square closed -6.6% and is -18.1% on the week. Tried: its only filing came after the close and is not bad news (it will redeem $10.0 million of its 2028 notes early; under read); no story. A small credit fund falling a sixth in a week while larger ones rose is the opposite of theme 5 and I cannot say why."
+   },
+   {
+    "t": "EGHT",
+    "tried": "8x8 closed -14.5%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "DAN",
+    "tried": "Dana closed +11.7%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "REAL",
+    "tried": "The RealReal closed +12.8%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "CHTR",
+    "tried": "Charter closed +6.2% and Comcast +4.2%: the two cable companies rose together. Tried: no filing, no story in Charter's feed."
+   },
+   {
+    "t": "TMC",
+    "tried": "TMC closed +19.8% and has the scan's widest range. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "ODC",
+    "tried": "Oil-Dri closed -8.0%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "PNNT",
+    "tried": "PennantPark Investment closed +8.7%, a credit fund rising far more than its group. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "IMMR",
+    "tried": "Immersion closed +9.8%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "STRW",
+    "tried": "Strawberry Fields closed +7.4%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "VTOL",
+    "tried": "Bristow closed +7.8%. Tried: no filing since Friday morning, no story in its feed."
+   },
+   {
+    "t": "GRND",
+    "tried": "Grindr closed +7.2%. Tried: no story in its feed; the only filing is an insider's Form 4 after the close, which I have not read."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-19T04:34:08Z",
+ "sourced": {
+  "AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose": "press only",
+  "BB": "press only",
+  "Big purchases on credit: the home builders ended lower on an up day, Winnebago closed back at -6.0% after cutting its year, Dream Finders -13.2%; CarMax +7.0% is the exception": "the company's own filing or release",
+  "Bitcoin-linked stocks, two groups again: the miners that also host AI computers +5% to +8% with CoreWeave, the holders of bitcoin flat; then bitcoin +4.9% after the close": "press only",
+  "Cannabis: Green Thumb -24.3% and Trulieve -19.3% after a federal administrative law judge recommended keeping non-medical marijuana in Schedule I": "press only",
+  "Epilepsy drugs: Praxis -13.1% as the FDA published its rejection letter, and Xenon -7.2% with it": "press only",
+  "Households that still spend held to the close: Darden +6.0%, the cruise lines +5.9% to +7.0%, Jack in the Box +15.4%; Nike -6.6% is the other side": "the company's own filing or release",
+  "PRGS": "press only",
+  "PWP": "press only",
+  "RHP": "press only",
+  "Relief split in two: Arbor gave back most of its day (+2.0% from +16.3%) while Icahn Enterprises +29.4%, Cogent +12.5%, Uniti +9.4% and the quantum stocks +11% to +17% went further, still with nothing on file": "press only",
+  "SCHL": "the company's own filing or release",
+  "Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half": "press only",
+  "TE": "the company's own filing or release"
+ }
+}

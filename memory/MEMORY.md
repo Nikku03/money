@@ -624,8 +624,37 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-17/2026-12-18T1734Z.json`, Friday midday)
+## The market thread (last desk note: `research/desk/2026-12-18/2026-12-19T0416Z.json`, Friday's close)
 
+- Fri 2026-12-18, after the close (scan of 2,452 stocks recorded 03:55Z in one run, 85 left out; watch
+  04:16Z): S&P 500 +1.46% to above 7,300, Nasdaq Comp +1.92%, Dow +1.23%, VIX -14.67% to ~17; week
+  S&P +3.3%, Nasdaq 100 +5.6%; SPY itself +1.1% (its dividend date). After hours flat; bitcoin +4.9%;
+  the watch's market-wide flag came from its stale futures line (+2.5%). 1 outside 9-in-10 after hours
+  (HII -11.7% on one 22:07Z reading, nothing filed, a second service had it at the close by 00:47Z: a
+  stray print, inferred), PAGP +4.3% likewise. Note (no calls, 8 themes): (1) AI hardware (reported):
+  MU -6.2%, SNDK -4.4%, but MU ended 0.6% ABOVE Wednesday's close, so my midday confirm was half met;
+  press only: three Chinese cloud companies reportedly ask two Korean makers to cut contracted memory
+  (reported Dec 17, four people); Micron's growth 74/31/17 then a 7% guide. (2) Households (verified):
+  DRI +6.0% outside its range, CCL +6.5, RCL +5.9, NCLH +7.0; NKE -6.6% (hiring-freeze headline,
+  paywalled); JACK +15.4% is a round trip (+0.8% on the week). (3) Security (now reported: a third bank
+  note, 'golden age'): +4.6% to +9.1%; IT services kept half. (4) Credit purchases (reported): builders
+  -1% to -3.4%, WGO closed -6.0% again (cut its year; my midday 'recovered' was wrong), THO +2.0 (read-
+  through failed), DFH -13.2% (-29.4% week, only a small insider purchase on file), KMX +7.0 (upgrade).
+  (5) Relief (inferred): ABR faded to +2.0 from +16.3; IEP +29.4 (-39% Mon-Wed, still -14% week), CCOI
+  +12.5 (+48% week, no cause), UNIT +9.4, quantum +11 to +17. (6) Bitcoin names: miners +5 to +8.4,
+  holders flat; bitcoin -4% on the week (quantum worry, a page). (7) NEW Cannabis (reported; case
+  1a5dbba1 press only): a DEA administrative law judge recommended keeping non-medical marijuana in
+  Schedule I; GTBIF -24.3, TRLV -19.3; not final (administrator decides; 20 days for exceptions).
+  (8) NEW Epilepsy (reported): PRAX -13.1 as the FDA published its rejection letter, XENE -7.2.
+  Singles: PRGS -21.7, PWP -16.8 (-22.2 two days), BB +8.6, TE -5.5 (8-K: sale closed, ~$74.0M net,
+  warrants for 148.6M more shares; verified), RHP -6.2, SCHL -9.2 (outlook reaffirmed; chief executive
+  steps down; inferred). Unexplained: HII, PAGP, CD -24.6 (scan's likeliest 20% day, 43.2%), OXSQ -6.6
+  (-18.1 week; 8-K after close: redeems $10.0M of 2028 notes Jan 19, 2027), EGHT -14.5, DAN, REAL, CHTR
+  (+CMCSA), TMC +19.8, ODC, PNNT, IMMR, STRW, VTOL, GRND. Scan score: 24 judged, mean 62.8% / 88.7%;
+  the week of Dec 11-18 held 72.7% / 93.2%. Moonshot weekly readings: 2 (top 5%: -5.8% then +3.5%
+  against SPY). Desk 5 of 7. S1 calls all judged (2 of 23). FDA forward record: 3 closed (it counts
+  Corcept's stale Dec 17 date). Report radar for Mon Dec 21: none listed. Explorer Version 68. Next
+  week is short: Thu Dec 24 a half session, Fri Dec 25 closed; the scan's five sessions end Mon Dec 28.
 - Fri 2026-12-18, midday (watch 17:34Z against the Dec 17 scan, 2,452 stocks): SPY +1.2%, QQQ +1.3%,
   IWM +1.2%, VIX -11.4%; MARKET-WIDE MOVE flagged; 4 outside 9-in-10 (PRGS -19.0%, PWP -19.0%, DRI
   +7.2%, PLUS +6.7%), 47 outside 2-in-3. The day turned from mixed to a third day of rally. Note

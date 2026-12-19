@@ -930,3 +930,21 @@ calls).
 - No code changed; `research/against_calls.jsonl` unchanged. JBL, MU and ADBE remain to be judged
   officially once their accounts reach the feed.
 
+## 2026-12-19 the after-close check of Friday Dec 18 (fired 03:23Z)
+
+- Scan recorded at 03:55Z in one run (2,452 stocks, 85 left out; no late bars this time). Watch at 04:16Z;
+  desk note `research/desk/2026-12-18/2026-12-19T0416Z.json` (8 themes, 6 singles, 15 unexplained, no
+  calls); attention, ripple record (80 against their waves), moonshot score, report radar for Dec 21
+  (none listed), FDA dates, S1 calls (none open), explorer Version 68.
+- New case 1a5dbba1 (cannabis ruling, press only; lead: the DEA's page of the hearing's orders did not
+  list the recommended decision at 04:26Z).
+- Said plainly as wrong or unsettled: my midday 'Winnebago recovered' (it closed -6.0% again); my midday
+  confirm on Micron was half met (it ended above Wednesday's close); relief neither faded nor held as a
+  group. I considered a call that Huntington Ingalls' after-hours print would revert and did not record
+  it: a second data service already showed the price back at the close, so it would have padded the
+  record with a near-certain call.
+- Pages refused and respected: the cannabis tax-relief page and the Icahn 'activist action' page (closed
+  to automated readers), the Nike hiring-freeze page (paywalled), a Winnebago call page (bot check).
+- No code changed. Still open with the person: fixes to the watch (futures line, dividend dates, stray
+  late prints), the FDA calendar's stale dates, the explorer's price phrases.
+
