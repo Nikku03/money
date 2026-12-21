@@ -979,3 +979,16 @@ calls).
 - Unexplained: Viking -17.0% and Accel -15.3% before the open (nothing on file, no cause on any page read),
   CG Oncology, Information Services. Adamas Trust -6.2% is its $0.30 dividend (6.1% of Friday's close).
 - Still due tonight: the full `memory save` (it timed out on Dec 19) and a new Drive set.
+
+## 2026-12-21 midday (check 2026-12-21T1734Z)
+
+- Watch at 17:34Z: 3 of 2,452 outside 9-in-10 (Viking -26.0%, Vita Coco -11.2%, Sana +24.3%), 32 outside
+  2-in-3. Desk note recorded, no calls. Explorer rebuilt from the midday check.
+- The day turned on Washington and China: chip-machinery makers -5% to -6% before a House vote on the export
+  bill (case 2d7d8d07, press only); carmakers up on a bill barring Chinese cars (one page); retailers that
+  import their goods -3% to -8% with nothing on file (inferred; e.l.f.'s annual report says it sources
+  primarily from China, first-hand).
+- Viking's morning fall got its cause: AbbVie licensed a rival obesity drug from a Chinese developer for
+  $150M upfront (case 12d76717, press only: AbbVie's site refuses readers, no 8-K). Capital One is buying
+  Cars.com at $17.00 a share (case 2b3d3adb, first-hand; Cars.com is not in the scan).
+- Accel's -15.3% before the open was a stray reading (-2.3% at midday).

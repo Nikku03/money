@@ -1,0 +1,787 @@
+{
+ "check": "2026-12-21T1734Z",
+ "asof": "2026-12-18",
+ "built_at": "2026-12-21T17:40:08Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 110,
+ "focus": [
+  {
+   "t": "SANA",
+   "company": "Sana Biotechnology, Inc.",
+   "move": 0.24336280653962006,
+   "z": 5.689454105893164,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5759291629197283,
+   "parts": {
+    "surprise": 0.396,
+    "unexplained": 0.989,
+    "news": 0.8,
+    "reach": 0.592,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-21T13:00Z",
+    "3 stories name it",
+    "cash covers about 1.1 quarters of losses"
+   ],
+   "attention": 0.0994099648546405,
+   "bars": 30,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-21T13:00:26Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1770121/000119312526504334 Parent Directory Name Size Last Modified 0001193125-26-504334-index-headers.html 2026-12-21 08:00:26 0001193125-26-504334-index.html 2026-12-21 08:00:26 0001193125-26-504334.txt 2026-12-21 08:00:26 0001193125-26-504334.zip 2026-12-21 08:00:26 0001193125-26-504334-index.json 2026-12-21 08:00:26 0001193125-26-504334-xbrl.zip 8916 2026-12-21 08:00:26 FilingSummary.xml 1657 2026-12-21 08:00:26 MetaLinks.json 19965 2026-12-21 08:00:26 R1.htm 41372 2026-12-21 08:00:26 report.css 2766 2026-12-21 08:00:26 sana-20261221.htm 54150 2026-12-21 08:00:26 sana-20261221.xsd 31892 2026-12-21 08:00:26 sana-20261221_htm.xml 4890 2026-12-21 08:00:26 Show.js 1084 2026-12-21 08:00:26 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-soars-20-fda-152845944.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T15:28:45Z",
+     "key": [
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The agency cleared Sana's Investigational New Drug application for a Phase 1/2 trial.",
+      "SC451 is a stem-cell-derived pancreatic islet therapy modified with Sana's hypoimmune technology to evade detection by the immune system.",
+      "Separately, Sana priced a $100 million registered direct offering with select healthcare investors.",
+      "Sana also expects to share 2027 data from SG293, an in vivo CAR T cell therapy targeting CD19.",
+      "Original Article Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial Chip-equipment stocks slide as House readies vote on Senate's China chip bill BTIG's Krinsky warns investors against chasing stock rally."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 26m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 26m S&P 500 7,328.82 +27.49 +0.38% Dow 30 49,722.95 +148.32 +0.30% Nasdaq 24,930.42 +42.24 +0.17% Russell 2000 2,689.48 +2.32 +0.09% 10-Yr Bond 5.01 +0.03 +0.64% VIX 17.93 +0.54 +3.11% Bitcoin USD 44,937.10 -1,742.11 -3.73% Gold 3,639.60 -38.30 -1.04% Crude Oil 81.11 +0.42 +0.52% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial Vahid Karaahmetovic Mon, December 21, 2026 at 7:28 AM PST 2 min read SANA +25.44% Investing.com -- Sana Biotechnology shares soared nearly 20% in early U.S. trading Monday after the company said the U.S. Food and Drug Administration cleared it to begin human testing of SC451, an experimental cell therapy for type 1 diabetes. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The agency cleared Sana's Investigational New Drug application for a Phase 1/2 trial. The first U.S. clinical site is open, which allows enrollment to begin, and the company expects to add more sites over the next several months. SC451 is a stem-cell-derived pancreatic islet therapy modified with Sana's hypoimmune technology to evade detection by the immune system. It is being developed as a one-time treatment that could deliver normal blood glucose without insulin or immunosuppressive drugs. The study is expected to enroll about 12 patients aged 18 to 65. Its primary endpoint is the change in peak C-peptide, a marker of insulin production, between Day 90 and Day 180. Secondary endpoints include the share of patients who become insulin independent. Sana is targeting proof-of-concept data in 2027. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb \"The IND clearance is an important milestone for Sana, allowing us to begin clinical testing of SC451 with a goal of a functional cure for people living with type 1 diabetes,\" said CEO Steve Harr. Harr pointed to results from UP421, a donor-derived islet therapy using the same hypoimmune approach, which were published in The New England Journal of Medicine. The cells survived, evaded immune detection and produced insulin in a patient without immunosuppression. They continued to do so through 14 months of follow-up, according to the company. SC451 is designed to build on that result with what Sana described as a potentially more scalable manufacturing process and a therapeutic dose. Separately, Sana priced a $100 million registered direct offering with select healthcare investors. The company said the proceeds extend its expected cash runway into 2028. Sana also expects to share 2027 data from SG293, an in vivo CAR T cell therapy targeting CD19. Original Article Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial Chip-equipment stocks slide as House readies vote on Senate's China chip bill BTIG's Krinsky warns investors against chasing stock rally. Here is why. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-fda-clearance-131800278.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T13:18:00Z",
+     "key": [
+      "Food and Drug Administration (FDA) has cleared the company's Investigational New Drug (IND) application to initiate a Phase 1/2 clinical trial of SC451 in patients with type 1 diabetes (T1D).",
+      "The company expects other sites to be added over the next several months.",
+      "In addition, as separately announced, the company has priced a $100 million registered direct offering with select healthcare investors.",
+      "It is expected to enroll approximately 12 patients."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 26m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 26m S&P 500 7,328.82 +27.49 +0.38% Dow 30 49,722.95 +148.32 +0.30% Nasdaq 24,930.42 +42.24 +0.17% Russell 2000 2,689.48 +2.32 +0.09% 10-Yr Bond 5.01 +0.03 +0.64% VIX 17.93 +0.54 +3.11% Bitcoin USD 44,937.10 -1,742.11 -3.73% Gold 3,639.60 -38.30 -1.04% Crude Oil 81.11 +0.42 +0.52% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune Pancreatic Islet Cell Therapy; Activation of First Clinical Site; Initiation of Phase 1/2 Study in Type 1 Diabetes; and Pricing of $100M Registered Direct Offering Sana Biotechnology, Inc Mon, December 21, 2026 at 5:18 AM PST 8 min read SANA +25.22% Sana Biotechnology, Inc SC451 is being developed as a one-time treatment with the goal of achieving long-term normal blood glucose without insulin therapy or immunosuppression First clinical study site activated First-in-human study with the goal of establishing safety, immune evasion, cell survival, and initial efficacy Goal is to report SC451 proof of concept data in 2027 Pricing of $100 million registered direct offering; extends expected cash runway into 2028 SEATTLE, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Sana Biotechnology, Inc. (NASDAQ: SANA), a company focused on changing the possible for patients through engineered cells, today announced that the U.S. Food and Drug Administration (FDA) has cleared the company's Investigational New Drug (IND) application to initiate a Phase 1/2 clinical trial of SC451 in patients with type 1 diabetes (T1D). Additionally, the first clinical trial site has been opened in the U.S., allowing enrollment in the study to begin. The company expects other sites to be added over the next several months. In addition, as separately announced, the company has priced a $100 million registered direct offering with select healthcare investors. The company now expects its cash runway to extend into 2028. \"The IND clearance is an important milestone for Sana, allowing us to begin clinical testing of SC451 with a goal of a functional cure for people living with type 1 diabetes,\" said Steve Harr, Sana's President and Chief Executive Officer. \"Data from UP421, a primary human hypoimmune (HIP)-modified pancreatic islet cell therapy, were published in The New England Journal of Medicine and demonstrated that these islet cells transplanted without any immunosuppression can survive, evade immune detection, and produce insulin in a patient with T1D. SC451 is designed to build on this clinical proof of concept with a potentially more scalable manufacturing process and a therapeutic dose. Our goal for the SC451 trial is euglycemia with no exogenous insulin or immunosuppression, and we look forward to sharing data from this trial as well as from SG293, an in vivo CAR T cell therapy targeting CD19, in 2027.\" SC451 is an O-negative, hypoimmune (HIP)-modified, induced pluripotent stem cell (iPSC)-derived pancreatic islet cell therapy that uses gene modifications to evade immune detection, avoiding the complications associated with suppressing a patient's immune system, which is necessary with other deceased donor and stem-cell derived islet programs. SC451 is being developed as a one-time treatment for people living with T1D, with the goal of achieving long-term normal blood glucose without the need for insulin therapy or immunosuppression. The Phase 1/2 study will evaluate the safety, tolerability, and efficacy of SC451 in patients aged 18-65 years with T1D. It is expected to enroll approximately 12 patients. The safety and function of SC451 will be evaluated over time and will include assessments of C-peptide as e"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.689454105893164,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      -0.00316
+     ],
+     [
+      "BEAM",
+      0.51,
+      -0.02028
+     ],
+     [
+      "RXRX",
+      0.49,
+      -0.00308
+     ],
+     [
+      "DYN",
+      0.48,
+      -0.00372
+     ],
+     [
+      "NTLA",
+      0.47,
+      0.01082
+     ]
+    ]
+   }
+  },
+  {
+   "t": "VKTX",
+   "company": "Viking Therapeutics, Inc.",
+   "move": -0.2599277590765421,
+   "z": -5.765118069996645,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.524583707248291,
+   "parts": {
+    "surprise": 1.0,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "3 stories name it"
+   ],
+   "attention": 0.06480440383220333,
+   "bars": 47,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/viking-therapeutics-sinks-26-as-abbvies-2-2-billion-obesity-deal-dents-takeover-hopes?ref=yahoofinance&tlnk=yf-261221-pqqjfcfp&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T16:55:32Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up Stock Reviews Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 21, 2026 Key Takeaways Viking Therapeutics shares sank 26% after AbbVie licensed Raynovent\u2019s obesity drug RAY1225 for $150 million upfront and up to $2.2 billion in total.",
+      "Analysts expect Viking to lose more than $5 a share in both 2026 and 2027, against $960 million of cash and short-term investments.",
+      "Viking Therapeutics (VKTX) sank 26% this morning after AbbVie (ABBV) licensed an experimental obesity drug from China\u2019s Guangdong Raynovent Biotech in a deal worth up to $2.2 billion.",
+      "Viking had run up 28% in four sessions earlier this month on that talk, and no setback in its own drugs was reported today.",
+      "Viking was worth about $5 billion at Friday\u2019s close, more than 30x that upfront payment.",
+      "Novo won FDA approval for its new shot Glemway on Dec. 17, after 22.7% weight loss over 68 weeks in its main trial, and plans a US launch in early January."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Stock Reviews Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes Michael Douglass \u2022 4 minute read Reviewed by: Michael Douglass Last updated Dec 21, 2026 Key Takeaways Viking Therapeutics shares sank 26% after AbbVie licensed Raynovent\u2019s obesity drug RAY1225 for $150 million upfront and up to $2.2 billion in total. With the takeover hopes gone, Viking now has to win on its own data in a market led by Eli Lilly and Novo Nordisk. Analysts expect Viking to lose more than $5 a share in both 2026 and 2027, against $960 million of cash and short-term investments. The next real test for Viking is its two pivotal injectable studies, due in the second half of 2027. Viking Therapeutics (VKTX) sank 26% this morning after AbbVie (ABBV) licensed an experimental obesity drug from China\u2019s Guangdong Raynovent Biotech in a deal worth up to $2.2 billion. That puts AbbVie in an obesity race led by Eli Lilly (LLY) and Novo Nordisk (NVO). It also deflates the talk that AbbVie would buy Viking instead. Viking had run up 28% in four sessions earlier this month on that talk, and no setback in its own drugs was reported today. AbbVie found a cheaper way in AbbVie pays Raynovent $150 million upfront, up to $2.05 billion in milestones, and royalties for RAY1225\u2019s rights outside Greater China. In a late-stage Chinese trial, its top dose produced 22% average weight loss over 52 weeks, against 2% on placebo. Viking was worth about $5 billion at Friday\u2019s close, more than 30x that upfront payment. AbbVie closed its $10.9 billion Apogee Therapeutics deal in September, so licensing is a far cheaper way for it to get into obesity. RAY1225 targets the same two hormones as Lilly\u2019s Zepbound, which sold $5.4 billion in the third quarter. I doubt a drug still in Chinese trials dents Lilly\u2019s lead for years. Novo won FDA approval for its new shot Glemway on Dec. 17, after 22.7% weight loss over 68 weeks in its main trial, and plans a US launch in early January. TIKR tracks 21 analysts on Viking Therapeutics. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Viking Therapeutics, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Viking Therapeutics\u2019 Analyst Ratings Viking has to stand on its own Without a buyer, analysts expect Viking\u2019s normalized loss to top $5 a share in both 2026 and 2027: Viking Therapeutics (VKTX): normalized EPS, actual and consensus estimates, $ per share, fiscal 2023-2028 (TIKR) Its cash and short-term investments rose to $960 million after its upsized $500 million raise in September: Viking Therapeutics (VKTX): cash and short-term investments, $ millions, last 8 quarters (to September 30, 2026) (TIKR) That cash was about a fifth of Viking\u2019s market value at Friday\u2019s close, and about a quarter after today\u2019s drop. Viking\u2019s real catalyst is in 2027 The way I see it, the drop leaves Viking priced on its own data. CEO Brian Lian has said Viking is open to partnering with a big drugmaker. But a $150 million upfront check for a late-stage drug gives buyers a cheaper option than paying up. Two pivotal studies of injectable VK2735 report in the second half of 2027, and weight loss that holds up against Glemway\u2019s 22.7% would bring buyers back. So what is Viking Therapeutics stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Viking Therapeutics could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Viking Therapeutics for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Te"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-abbvie-strikes-165100449.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T16:51:00Z",
+     "key": [
+      "The selloff followed AbbVie Inc's (NYSE:ABBV) decision to license a portfolio of obesity drug candidates, led by RAY1225, from China's Guangdong Raynovent Biotech, signaling the pharmaceutical giant has found a lower-cost route into the weight-loss market than engaging in a deal with Viking.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb Under the exclusive agreement, AbbVie will pay $150 million upfront and up to $2.05 billion in development, regulatory, and commercial milestones, plus royalties of up to double-digit percentages on net sales, for worldwide rights outside Greater China.",
+      "In the Phase 3 REBUILDING-2 trial in Chinese adults with overweight or obesity, the drug's highest 9 mg dose achieved a 22.24% mean weight reduction at 52 weeks, compared with 1.79% for placebo, with no participants discontinuing due to gastrointestinal adverse events.",
+      "That strategy aligns with broader Wall Street sentiment, with Scotiabank analyst Louise Chen noting that \"winning in obesity will take a broader portfolio that addresses different patient needs.\" Prior to Monday's reversal, Viking had surged over 50% on a one-month basis.",
+      "Returning to a standalone clinical-stage valuation within its 52-week range of $23.82 to $43.10, Viking's trajectory now hinges on Phase 3 readouts from its fully enrolled VANQUISH-1 and VANQUISH-2 trials expected in the second half of 2027."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 25m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 25m S&P 500 7,329.83 +28.50 +0.39% Dow 30 49,724.50 +149.87 +0.30% Nasdaq 24,936.67 +48.49 +0.19% Russell 2000 2,689.14 +1.97 +0.07% 10-Yr Bond 5.01 +0.03 +0.68% VIX 17.91 +0.52 +2.99% Bitcoin USD 44,931.72 -1,747.49 -3.74% Gold 3,638.40 -39.50 -1.07% Crude Oil 81.16 +0.47 +0.58% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent Luke Juricic Mon, December 21, 2026 at 8:51 AM PST 3 min read VKTX -25.90% ABBV +0.14% Investing.com -- Viking Therapeutics Inc (NASDAQ:VKTX) tumbled 24% in mid-morning trading Monday, erasing the speculative premium built earlier this month on acquisition hopes. The selloff followed AbbVie Inc's (NYSE:ABBV) decision to license a portfolio of obesity drug candidates, led by RAY1225, from China's Guangdong Raynovent Biotech, signaling the pharmaceutical giant has found a lower-cost route into the weight-loss market than engaging in a deal with Viking. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Under the exclusive agreement, AbbVie will pay $150 million upfront and up to $2.05 billion in development, regulatory, and commercial milestones, plus royalties of up to double-digit percentages on net sales, for worldwide rights outside Greater China. For the roughly $505 billion drugmaker, whose shares edged up around 1%, the structure reflects disciplined capital allocation that Citi analysts described as a \"capital-efficient entry into the obesity market.\" RAY1225 is a GLP-1/GIP dual receptor agonist with an approximately 10-day half-life allowing for every-other-week dosing, putting it in direct competition with Viking's lead Phase 3 candidate, VK2735. In the Phase 3 REBUILDING-2 trial in Chinese adults with overweight or obesity, the drug's highest 9 mg dose achieved a 22.24% mean weight reduction at 52 weeks, compared with 1.79% for placebo, with no participants discontinuing due to gastrointestinal adverse events. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Puneet Arora, AbbVie's vice president of clinical development for obesity, metabolic, and specialty, highlighted that RAY1225 \"complements our investigational long-acting amylin analog, ABBV-295,\" opening avenues for potential combination therapies or co-formulation. That strategy aligns with broader Wall Street sentiment, with Scotiabank analyst Louise Chen noting that \"winning in obesity will take a broader portfolio that addresses different patient needs.\" Prior to Monday's reversal, Viking had surged over 50% on a one-month basis. The rally was largely propelled by unverified social media flight-tracking posts claiming an AbbVie corporate jet landed three times in 30 days in San Diego, alongside comments at the Piper Sandler Healthcare Conference where AbbVie Chief Scientific Officer Roopal Thakkar expressed interest in external obesity assets, including oral options, and Viking CEO Brian Lian said he was \"open to talking\" about a global partnership. Returning to a standalone clinical-stage valuation within its 52-week range of $23.82 to $43.10, Viking's trajectory now hinges on Phase 3 readouts from its fully enrolled VANQUISH-1 and VANQUISH-2 trials expected in the second half of 2027. Investors will next look to the company's Q4 2026 earnings call, estimated for February 10, 2027, for updates on VANQUISH trial timelines, enrollm"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.765118069996645,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GPCR",
+      0.52,
+      -0.0581
+     ],
+     [
+      "FDMT",
+      0.5,
+      -0.00703
+     ],
+     [
+      "VRDN",
+      0.44,
+      -0.00125
+     ],
+     [
+      "GLUE",
+      0.44,
+      -0.05149
+     ],
+     [
+      "CELC",
+      0.44,
+      0.00853
+     ]
+    ]
+   }
+  },
+  {
+   "t": "VST",
+   "company": "Vistra Corp.",
+   "move": 0.06899752207806675,
+   "z": 2.1867131752172675,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.49875764801566613,
+   "parts": {
+    "surprise": 0.168,
+    "unexplained": 0.967,
+    "news": 0.8,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-21T11:01Z",
+    "4 stories name it",
+    "in the last note's theme 'Power for AI: Vistra +5.0% on a 20-year contract to sell Amazon 1,872 MW of nuclear power, and the small reactor builders +3% to +4.5% with it'"
+   ],
+   "attention": 0.05225608801812655,
+   "bars": 29,
+   "filings": [
+    {
+     "what": "8-K 7.01",
+     "at": "2026-12-21T11:01:38Z",
+     "title": "FOR IMMEDIATE RELEASE",
+     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+     "key": [
+      "Under a Joint Development Agreement, Vistra and X-energy will pursue development of a potential 12-unit Xe-100 plant at the site.",
+      "Amazon will support the project\u2019s development through a funding agreement with Vistra.",
+      "Upon a feasibility determination, Amazon would enter into a long-term purchase agreement for power from the new facility once operational.",
+      "Along with the 140-MW uprate project at Beaver Valley that Vistra announced in January 2026, Amazon\u2019s two-decade power purchase agreement with Vistra supports the continued operation of Beaver Valley and ensures significant long-term benefits to Beaver County, western Pennsylvania, and the Commonwealth.",
+      "Vistra News Release \u201cAt Vistra, meeting our customers' needs and being a good corporate citizen in the communities where we operate go hand in hand.",
+      "Investing in New Nuclear Vistra, X-energy, and Amazon believe that nuclear power will play an ever-increasing role in powering America in the years to come, underscoring the importance of investing in new technologies \u2013 at no cost to Pennsylvania ratepayers \u2013 to ensure a steady supply of carbon-free baseload for decades to come."
+     ],
+     "text": "EX-99 5 ef20088225_ex99-1.htm EXHIBIT 99.1 NEWS RELEASE FOR IMMEDIATE RELEASE Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM Potential 12-unit Xe-100 SMR plant would add 960 megawatts of carbon-free capacity to PJM grid and Vistra\u2019s nuclear portfolio Separate long-term agreement with Amazon supports continued operation of Vistra\u2019s Beaver Valley Nuclear Power Plant in Pennsylvania IRVING, Texas \u2014 Dec. 21, 2026 \u2014 Vistra (NYSE: VST), Amazon (Nasdaq: AMZN), and X-energy (Nasdaq: XE) today announced commercial agreements to begin the feasibility determination for the development of new advanced nuclear energy at Vistra\u2019s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The companies are targeting 960 MW of new, carbon-free capacity for the PJM regional grid by advancing commercial project activities for a 12-unit Xe-100 small modular reactor facility toward a final investment decision. Under a Joint Development Agreement, Vistra and X-energy will pursue development of a potential 12-unit Xe-100 plant at the site. Amazon will support the project\u2019s development through a funding agreement with Vistra. Upon a feasibility determination, Amazon would enter into a long-term purchase agreement for power from the new facility once operational. Additionally, Amazon has signed a separate 20-year power purchase agreement for Beaver Valley\u2019s existing capacity of nearly 1,900 MW. Together, the agreements put both the existing plant and the proposed new X-energy units on a strong commercial foundation, while ensuring that the electricity generated from both facilities will flow into the PJM grid for all users. Along with the 140-MW uprate project at Beaver Valley that Vistra announced in January 2026, Amazon\u2019s two-decade power purchase agreement with Vistra supports the continued operation of Beaver Valley and ensures significant long-term benefits to Beaver County, western Pennsylvania, and the Commonwealth. This includes sustaining jobs for years to come, supporting economic growth, and reinforcing Pennsylvania\u2019s position as a national energy leader. The new SMR facility is expected to create up to 1,000 construction jobs and more than 100 permanent positions once operational. Vistra News Release \u201cAt Vistra, meeting our customers' needs and being a good corporate citizen in the communities where we operate go hand in hand. Our expanded partnership with Amazon is the latest example of that commitment,\u201d said Jim Burke, president and CEO of Vistra. \u201cWe are providing innovative solutions for our customer, while bringing about tremendous national, state, and local benefits, including enhancing grid reliability, America\u2019s economic competitiveness and national security, and advancing new nuclear, along with significant economic investment in the local communities where we're partnering.\u201d \u201cNew nuclear capacity is essential to meeting growing energy demand with carbon-free power that\u2019s available around the clock,\u201d said Kerry Person, vice president of data center planning and delivery at Amazon Web Services (AWS). \u201cBy investing in X-energy\u2019s advanced reactors with Vistra at its Beaver Valley site, we\u2019re helping bring new nuclear generation to the PJM grid faster, using an existing site with Vistra\u2019s experienced workforce and infrastructure already in place. This builds on our work with X-energy to add more than 5 gigawatts of new nuclear capacity across the U.S. by 2039, and it will support jobs and economic growth in Beaver County and across Pennsylvania for decades.\u201d \u201cCommercializing and scaling advanced nuclear technology is a fundamental building block of America\u2019s ability to compete in the 21st century, and unlocking its full potential demands a repeatable and highly deliverable deployment model,\u201d said J. Clay Sell, CEO of X-energy. \u201cBy building on Vistra\u2019s infrastructure and operational expertise at Beaver Valley and supporting the development capital that puts it to work, X-energy is bringing that model to one of the most critical regions on the U.S. grid to deliver new carbon-free capacity where it\u2019s needed most.\u201d Expanding a Powerful Partnership These two agreements are just the latest in a growing energy partnership between Vistra and Amazon, which spans nuclear, solar, and retail power across multiple states, and supports the reliability of the PJM and ERCOT grids while adding new megawatts for all customers. Investing in New Nuclear Vistra, X-energy, and Amazon believe that nuclear power will play an ever-increasing role in powering America in the years to come, underscoring the importance of investing in new technologies \u2013 at no cost to Pennsylvania ratepayers \u2013 to ensure a steady supply of carbon-free baseload for decades to come. Building new nuclear at an existing nuclear site allows a new facility to leverage shared security and emergency response infrastructure, interconnection with existing transmission assets, and decades of operational history and site-specific data, creating opportunities for increased efficiency in the licensing process. Burke continued, \u201cThis partnership shows how customer-driven interest in power generation technologies can bring about investment more quickly. It is especially exciting for nuclear, which customers value for both its reliability and sustainability attributes. Amazon's interest and willingness to invest, combined with Vistra\u2019s deep operating expertise and development capabilities, will help bring the next generation of advanced nuclear technologies like X-energy's Xe-100 to market sooner.\u201d Each partner brings unique strengths that help to ensure the project\u2019s success: Vistra brings expertise in power generation and nuclear operations as the owner and operator of the second-largest competitive nuclear fleet in the country, which includes Beaver Valley; Amazon will support the project with a capital commitment and commits to being the customer for the new capacity; and X-energy brings it"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/oklo-rises-4-nuscale-up-0-5-as-amazon-backs-12-reactor-x-energy-plant-at-vistras-beaver-valley?ref=yahoofinance&tlnk=yf-261221-8h3cf4w3&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T15:25:36Z",
+     "key": [
+      "Oklo still has no signed power purchase agreement, and analysts expect just $35 million of revenue in 2028.",
+      "Analysts\u2019 average price target has fallen to $47 from $113 a year ago, so the rally needs Oklo\u2019s own news to hold.",
+      "Before the open, Vistra (VST), Amazon (AMZN) and X-energy (XE) said Amazon will fund early development of a possible 12-reactor, 960 MW X-energy plant at Vistra\u2019s Beaver Valley nuclear site in Pennsylvania.",
+      "If the plant proves feasible, Amazon would sign a long-term deal for its power, though Vistra and Amazon still need a final investment decision.",
+      "Separately, Amazon signed a 20-year deal for nearly all of the roughly 1,900 MW that Vistra\u2019s existing Beaver Valley plant produces.",
+      "Oklo holds $3.13 billion of cash and securities, raised almost entirely by selling stock."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up Stock Reviews Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra\u2019s Beaver Valley Bobby Sankhagowit \u2022 4 minute read Reviewed by: Bobby Sankhagowit Last updated Dec 21, 2026 @MartinLisner from Getty Images via Canva; @Markus Distelrath from Pexels via Canva Key Takeaways Oklo jumped 4% after Amazon agreed to fund early work on a possible 12-reactor X-energy plant at Vistra\u2019s Beaver Valley site, and NuScale rose too. Beaver Valley is X-energy\u2019s third project with Amazon, and none of the three uses Oklo\u2019s Aurora reactor. Oklo still has no signed power purchase agreement, and analysts expect just $35 million of revenue in 2028. Analysts\u2019 average price target has fallen to $47 from $113 a year ago, so the rally needs Oklo\u2019s own news to hold. Oklo (OKLO) jumped 4% this morning on a deal it isn\u2019t part of. Before the open, Vistra (VST), Amazon (AMZN) and X-energy (XE) said Amazon will fund early development of a possible 12-reactor, 960 MW X-energy plant at Vistra\u2019s Beaver Valley nuclear site in Pennsylvania. NuScale Power (SMR) rose 0.5% alongside Oklo. Amazon keeps picking X-energy For now, Amazon\u2019s money pays for feasibility work, including what\u2019s needed to apply for an NRC construction permit. If the plant proves feasible, Amazon would sign a long-term deal for its power, though Vistra and Amazon still need a final investment decision. Separately, Amazon signed a 20-year deal for nearly all of the roughly 1,900 MW that Vistra\u2019s existing Beaver Valley plant produces. It\u2019s X-energy\u2019s third project with Amazon, after Washington and Indiana, toward their plan for more than 5 gigawatts of new US nuclear capacity by 2039. TIKR tracks 26 analysts on Oklo. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Oklo, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Oklo\u2019s Analyst Ratings Oklo still needs a contract with a price None of those three sites uses Oklo\u2019s Aurora. In January, Oklo signed a prepayment agreement with Meta for a 1.2-gigawatt campus in Ohio, but still has no power purchase agreement setting price and volume. Oklo holds $3.13 billion of cash and securities, raised almost entirely by selling stock. Analysts expect just $35 million of revenue in 2028: Oklo (OKLO): revenue, actual and consensus estimates, $ millions, fiscal 2026-2028 (TIKR) NuScale has the same problem. Earlier this month, Reuters reported that Romania\u2019s Nuclearelectrica dropped NuScale from its Doicesti project, and NuScale still has no binding order despite $1.9 billion of cash at Sept. 30. Wedbush rates it Underperform, and Amazon backing another rival design doesn\u2019t change that. Priced well ahead of a contract At the Dec. 18 close, Oklo traded at 433x the sales analysts expect over the next 12 months, and today\u2019s jump pushes that even higher. Analysts\u2019 average price target has fallen to $47 from $113 a year ago: Oklo (OKLO): analysts\u2019 consensus (mean) price target, $ per share, last year (TIKR) I wouldn\u2019t buy Oklo on another company\u2019s deal. It needs one of its own: a signed power contract with Meta, or a first cost estimate for its Aurora plant in Idaho. The NRC\u2019s Jan. 26 target for finalizing its microreactor licensing rule is another date to watch. So what is Oklo stock actually worth? TIKR lets you forecast the future price of any stock in less than a minute. Just enter a few assumptions into TIKR\u2019s valuation model and see what Oklo could be worth. Start from Wall Street consensus estimates, or adjust the inputs to reflect your own view of the business. It\u2019s free to use. Value Oklo for free Disclaimer: Please note that the articles on TIKR are not intended to serve as investment or financial advice from TIKR or our content team, nor are they recommendations to buy or sell any stocks. We create our content based on TIKR Terminal\u2019s investment data and analysts\u2019 estima"
+    },
+    {
+     "url": "https://finance.yahoo.com/energy/articles/amazon-eyes-960-mw-nuclear-143200545.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T14:32:00Z",
+     "key": [
+      "Amazon (AMZN, Financials) is teaming up with Vistra (VST, Financials) and X-energy (XE, Financials) to advance a proposed 960-megawatt nuclear power project in Pennsylvania.",
+      "The agreement covers the development of 12 Xe-100 small modular reactors at Vistra's Beaver Valley Nuclear Power Plant in Shippingport.",
+      "Vistra, meanwhile, has an opportunity to expand its nuclear generating capacity, while X-energy could gain another commercial outlet for its reactor technology."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,333.21 +31.88 +0.44% Dow 30 49,745.09 +170.46 +0.34% Nasdaq 24,949.66 +61.48 +0.25% Russell 2000 2,689.18 +2.01 +0.07% 10-Yr Bond 5.02 +0.04 +0.74% VIX 17.86 +0.47 +2.70% Bitcoin USD 45,010.07 -1,669.14 -3.58% Gold 3,638.50 -39.40 -1.07% Crude Oil 81.12 +0.43 +0.53% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT Amazon Eyes 960 MW Nuclear Power Project With Vistra Faizan Farooque Mon, December 21, 2026 at 6:32 AM PST 1 min read AMZN +1.31% VST +6.85% This article first appeared on GuruFocus. Amazon (AMZN, Financials) is teaming up with Vistra (VST, Financials) and X-energy (XE, Financials) to advance a proposed 960-megawatt nuclear power project in Pennsylvania. Warning! GuruFocus has detected 6 Warning Signs with AMZN. Is AMZN fairly valued? Test your thesis with our free DCF calculator. The agreement covers the development of 12 Xe-100 small modular reactors at Vistra's Beaver Valley Nuclear Power Plant in Shippingport. Each reactor would have a generating capacity of 80 megawatts. The deal comes as electricity is becoming an increasingly important consideration for technology companies expanding their artificial intelligence and cloud computing operations. Unlike wind and solar power, nuclear plants can generate electricity around the clock, making them particularly attractive to companies operating large data centers. For Amazon, the partnership could help address its longer-term energy needs. Vistra, meanwhile, has an opportunity to expand its nuclear generating capacity, while X-energy could gain another commercial outlet for its reactor technology. The project is still in the development stage, however, and will face regulatory, financing and construction hurdles before it can begin supplying electricity. Read next on GuruFocus Amazon Stock Climbs on Major Nuclear Energy Deal Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "....4, APLD \u22125.7, CIFR \u22123.8; IONQ +0.4, QBTS +2.2, RGTI +0.1; LLY \u22120.2, GPCR \u22125.5; AI power/electrical: GEV \u22127.7, BE \u22129.1, VRT \u22129.3, TT \u22124.0, ETN \u22123.5, PWR \u22124.6, FIX \u22124.2, CARR \u22123.4, VST \u22123.3, CEG \u22122.3, AAON +5.4; insurers LNC \u22124.4, CRBG \u22122.7, JXN \u22122.4, EQH \u22122.6, PRU \u22120.9, MET \u22120.3; retail DDS \u22129.3, KSS \u22126.1, M \u22122.8, WHR \u22127.1; SM +8.7, VZ +0.9. **This morning's unexplained prints were stray: MGY +0.6, EVLV +0.6, SAFT +0.1, RICK \u22120.1.**..."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "...rning's 8-Ks read first-hand (Vistra, Strategy, Thor's cover, Sana, and Adamas Trust's Dec 10 dividend 8-K), filings since Friday night listed for the themes' companies (only THO, VST, MSTR 8-Ks and a DELL Form 4), headlines pulled for GOOGL, META, TSLA, NVDA, VST, HII and the six movers, Stocklake pre-market changes, and two extended web searches (VKTX: a page confirms \u221215.2% premarket after +48.2% in a month, no cause; ACEL: a pre-mar..."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "...40 against about $45,000), households (a bank's card data, reported), power for AI (verified from Vistra's 8-K: 20-year 1,872 MW supply to Amazon plus the 960-MW X-energy project; VST +4.5%); singles: SANA +12.4% (verified: FDA cleared its trial application; a $100M financing by headline), ADAM \u22126.2% (verified dividend record date Dec 21; inferred that the fall is mostly the dividend, if arithmetic supports), COCO \u22125.5% (reported: after..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.1867131752172675,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "TLN",
+      0.78,
+      0.02613
+     ],
+     [
+      "CEG",
+      0.76,
+      0.02744
+     ],
+     [
+      "NRG",
+      0.75,
+      0.01549
+     ],
+     [
+      "SEI",
+      0.46,
+      0.02135
+     ],
+     [
+      "BWXT",
+      0.42,
+      0.01459
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TE",
+   "company": "T1 Energy Inc.",
+   "move": -0.17197276134880224,
+   "z": -2.4261099036958265,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4501374598844003,
+   "parts": {
+    "surprise": 0.163,
+    "unexplained": 1.0,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.595
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a material deal",
+    "chance of a restructuring or a write-off 2.0% against 0.3% usually"
+   ],
+   "attention": 0.03484773585221663,
+   "bars": 25,
+   "filings": [
+    {
+     "what": "8-K 1.01, 8.01",
+     "at": "2026-12-18T22:14:55Z",
+     "title": "Energy Announces Launch of Proposed Public Offering",
+     "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130989/ea031601201ex99-1.htm",
+     "key": [
+      "The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering.",
+      "The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2 Austin.",
+      "The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \u201cSEC\u201d) on January 21, 2026.",
+      "All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements, including, without limitation, statements with respect to the anticipated use of proceeds from the Offering and the expected timing for the closing of the Offering.",
+      "These forward-looking statements are based on management's current expectations.",
+      "These statements are neither promises nor guarantees, but involve known and unknown risks, uncertainties and other important factors that may cause actual future events, results, or achievements to be materially different from T1\u2019s expectations and projections expressed or implied by the forward-looking statements."
+     ],
+     "text": "EX-99.1 7 ea031601201ex99-1.htm PRESS RELEASE (LAUNCH), DATED DECEMBER 16, 2026 Exhibit 99.1 News Release TI Energy Announces Launch of Proposed Public Offering AUSTIN, Texas and NEW YORK, December 16, 2026 -- T1 Energy Inc. (NYSE: TE) (\u201cTl,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced that it has commenced a public offering (the \u201cOffering\u201d), subject to market and other conditions, to offer and sell shares of its common stock and (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase shares of its common stock. All of the shares of common stock (or pre-funded warrants in lieu thereof) and accompanying common warrants are being offered by the Company. The final terms of the Offering will depend on market and other conditions at the time of pricing, and there can be no assurance as to whether or when the Offering may be completed, or as to the actual size or terms of the Offering. D. Boral Capital LLC is acting as exclusive placement agent for the Offering on a reasonable best-efforts basis. The Company expects to use the net proceeds from the Offering for (i) funding of the Company's working capital, (ii) general corporate purposes and (iii) the construction and development of infrastructure and the purchase of production line equipment relating to Phase 1 of G2 Austin. The securities described above, including the shares of common stock underlying the pre-funded warrants and the warrants, are being offered pursuant to an automatic shelf registration statement on Form S-3 (File No. 333-292857), which became automatically effective upon filing with the Securities and Exchange Commission (the \u201cSEC\u201d) on January 21, 2026. The Offering is being made only by means of a prospectus which is a part of the effective registration statement. A preliminary prospectus supplement related to the Offering will be filed with the SEC on December 16, 2026. Copies of the preliminary prospectus supplement and accompanying prospectus, when available, will be filed with the SEC and may be obtained from D. Boral Capital LLC, Attention: Capital Markets, 590 Madison Avenue, 39th Floor, New York, NY 10022, by telephone at (212) 404-7002, or by email at dbccapitaImarketsAdboraIcapitaI.com. Electronic copies of the preliminary prospectus supplement and accompanying prospectus will also be available on the website of the SEC at http://www.sec.gov. T1 Energy Inc. News Release 1 Disclosures This press release shall not constitute an offer to sell or a solicitation of an offer to buy any securities, nor shall there be any sale of any securities in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such state or other jurisdiction. About Tl Energy T1 Energy Inc. (NYSE: TE) is an energy solutions provider building an integrated U.S. supply chain for solar. In December 2024, Tl completed a transformative transaction, positioning the Company as one of the leading solar manufacturing companies in the U.S., with a complementary solar and storage strategy. Based in the U.S. with plans to expand its operations in America, the Company is also exploring value optimization opportunities across its portfolio of assets in Europe. To learn more about T1, please visit www.Tl energy.com and follow on social media. Investor contact: Jeffrey Spittel EVP, Investor Relations and Corporate Development jeffrey.spittel@T1energy.com Tel: +1 409 599 5706 Media contact: Russell Gold EVP, Communications russell.gold@T1energy.com Tel: +1 214 616 9715 T1 Energy Inc. News Release 2 Cautionary Statement Concerning Forward-Looking Statements This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements, including, without limitation, statements with respect to the anticipated use of proceeds from the Offering and the expected timing for the closing of the Offering. These forward-looking statements are based on management's current expectations. These statements are neither promises nor guarantees, but involve known and unknown risks, uncertainties and other important factors that may cause actual future events, results, or achievements to be materially different from T1\u2019s expectations and projections expressed or implied by the forward-looking statements. Important factors include, but are not limited to, those discussed under the caption \u201cRisk Factors\u201d in T1\u2019s Annual Report on Form 10-K for the year ended December 31, 2025 filed with the U.S. Securities and Exchange Commission (the \u201cSEC\u201d) on March 31, 2026, as amended and supplemented by Amendment No. 1 on Form 10-K/A filed with the SEC on April 30, 2026, and in Tl \u2019s other filings with the SEC, including risks related to: (l) T1\u2019s ability to (i) construct and equip manufacturing facilities in a timely and cost-effective manner; (ii) target and retain customers and suppliers; (iii) attract and retain key employees and qualified personnel; (iv) protect its intellectual property; (v) comply with legal and environmental regulations; (vi) compete in international markets in light of export and import controls; (vii) incur substantially more debt; (viii) remediate the material weakness in Tl's internal control over financial reporting or otherwise maintain effective internal control over financial reporting, (ix) qualify for the advanced manufacturing production credit under Section 45X of the Internal Revenue Code of 1986, as amended, and (x) rely on third-party warranties; (2) Tl \u2019s ability to secure a comprehensive financing solution to fund the remaining capital expenditure for G2 Austin Phase l on favorable terms, or at all, and the timing of such financing; (3) the concentration of Tl's operations in Texas and its depe"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...es + pre-funded warrants for 21,737,037 at $1.08 (Dec 16 close), each with a seven-year warrant for two shares at $1.08 (148,611,150 in all); \u2248 $80M gross (my arithmetic). Midday: TE \u221213.6%. - First Advantage: Form 144s (23:55Z, 23:58Z Dec 17): 73,800 shares (0.04%) for a fund that received shares on Dec 17 \"in a series of pro rata in-kind distributions from affiliates of Silver Lake Group\". - Sharon AI 8-K: up to US$400M senior secured..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -2.4261099036958265,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IREN",
+      0.41,
+      -0.02891
+     ],
+     [
+      "RDW",
+      0.4,
+      0.01793
+     ],
+     [
+      "USAR",
+      0.39,
+      0.01965
+     ],
+     [
+      "FCEL",
+      0.38,
+      0.01641
+     ],
+     [
+      "SMR",
+      0.38,
+      -0.02419
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ASTS",
+   "company": "AST SpaceMobile, Inc.",
+   "move": 0.16482929954786396,
+   "z": 2.690988341561537,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4138191239390123,
+   "parts": {
+    "surprise": 0.095,
+    "unexplained": 0.97,
+    "news": 0.3,
+    "reach": 0.793,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.717
+   },
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "18 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 2.9% against 0.3% usually"
+   ],
+   "attention": 0.025747444183618823,
+   "bars": 34,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stock-climbed-171143797.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T17:11:43Z",
+     "key": [
+      "Bailey Pemberton Mon, December 21, 2026 at 9:11 AM PST 4 min read ASTS +16.54% AST SpaceMobile (ASTS) has been in focus after investors reacted to recent trading swings tied to progress on its satellite broadband project and partnerships with major U.S. carriers, putting fresh attention on the stock's risk profile.",
+      "The recent surge, including a 20.02% 7 day share price return and a 20.84% 30 day share price return, sits against a much tougher backdrop, with the share price down 55.85% over 90 days and the 1 year total shareholder return down 67.48%, although the 3 year total shareholder return remains very large, reflecting how news around carrier partnerships can quickly shift sentiment on AST SpaceMobile.",
+      "Most Popular Narrative: 33% Undervalued AST SpaceMobile's most followed valuation story puts fair value at $42 per share, compared with the last close at $28.12, which frames the recent rally as only part of a larger catch up according to jack_LTH_stocks, an investor in the Simply Wall St Community who wrote the narrative.",
+      "See why 3 investors see AST SpaceMobile as 33% undervalued.",
+      "The valuation view in that narrative uses a discount rate of 10.73% and treats AST SpaceMobile as a high growth project where revenue forecasts of around 53.8% a year and expected earnings improvements of 55.59% a year help justify a fair value meaningfully above today's price.",
+      "At the same time, the business is still loss making, reported net income of a $628.267m loss on $142.88m of revenue, and carries a higher net debt to equity ratio of 59.8%, so a lot of the $42 per share estimate rests on the belief that forecast growth and a path to profitability materialise as projected."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,339.44 +38.11 +0.52% Dow 30 49,774.78 +200.15 +0.40% Nasdaq 24,973.63 +85.45 +0.34% Russell 2000 2,689.21 +2.04 +0.08% 10-Yr Bond 5.02 +0.04 +0.74% VIX 17.80 +0.41 +2.36% Bitcoin USD 45,024.10 -1,655.11 -3.55% Gold 3,637.80 -40.10 -1.09% Crude Oil 81.16 +0.47 +0.58% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT AST SpaceMobile (ASTS) Stock Climbed, So What Is Driving Attention Now? Bailey Pemberton Mon, December 21, 2026 at 9:11 AM PST 4 min read ASTS +16.54% AST SpaceMobile (ASTS) has been in focus after investors reacted to recent trading swings tied to progress on its satellite broadband project and partnerships with major U.S. carriers, putting fresh attention on the stock's risk profile. The recent surge, including a 20.02% 7 day share price return and a 20.84% 30 day share price return, sits against a much tougher backdrop, with the share price down 55.85% over 90 days and the 1 year total shareholder return down 67.48%, although the 3 year total shareholder return remains very large, reflecting how news around carrier partnerships can quickly shift sentiment on AST SpaceMobile. Spot fresh momentum stories beyond AST SpaceMobile by scanning our hand picked 22 high quality undiscovered gems that are also trying to turn breakthrough technology into long term shareholder returns. AST SpaceMobile now has big carrier partnerships and a sharply higher share price in recent weeks. The harder question is whether that space story is already fully reflected in today's valuation. Most Popular Narrative: 33% Undervalued AST SpaceMobile's most followed valuation story puts fair value at $42 per share, compared with the last close at $28.12, which frames the recent rally as only part of a larger catch up according to jack_LTH_stocks, an investor in the Simply Wall St Community who wrote the narrative. The bull case is therefore relatively straightforward. ASTS is attempting to solve a real problem with what appears to be differentiated technology. If the company becomes a key provider of direct-to-device connectivity, the long-term revenue opportunity could be far larger than its current financials imply. It is easy to see why some investors believe the company could become a major player in global communications infrastructure. See why 3 investors see AST SpaceMobile as 33% undervalued. The valuation view in that narrative uses a discount rate of 10.73% and treats AST SpaceMobile as a high growth project where revenue forecasts of around 53.8% a year and expected earnings improvements of 55.59% a year help justify a fair value meaningfully above today's price. At the same time, the business is still loss making, reported net income of a $628.267m loss on $142.88m of revenue, and carries a higher net debt to equity ratio of 59.8%, so a lot of the $42 per share estimate rests on the belief that forecast growth and a path to profitability materialise as projected. That mix of high growth expectations, a discounted cash flow fair value that is above the market price, and balance sheet pressure explains why the story attracts both enthusiastic supporters and cautious sceptics when assessing where AST SpaceMobile should trade. Result: Fair Value of $42 (UNDERVALUED) Still, the AST SpaceMobile story could change quickly if high capital needs squeeze the balance sheet or if key telecom partners slow real revenue commitments. Find out about the key risks to this AST SpaceMobile narrative. Next Steps Mixed signals around AST SpaceMobile can feel confusing, so move quickly, review the data that backs both the upside and the caution, then weigh the 2 key rewards and 1 important warning sign. Looking for more AST SpaceMobile style opportunities? Do not stop your research with one ticker. Expa"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-on-track-to-see-best-day-in-over-2-years-after-at-and-t-t-mobile-verizon-jv-selects-ast-space-mobile-as-first-satellite-partner/cNdQgHdRaEJ?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T16:43:40Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.23% SPY0.34% QQQ0.17% Trending VKTX25.89% ASTS15.90% ANT6.98% U9.85% VST6.86% AGLT14.16% TRLV0.34% TMUS2.29% ABBV0.15% MLYS6.49% HomeNewsMarketsEquityASTS Stock On Track To See Best Day In Over 2 Years After AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile As First Satellite Partner Advertisement|Remove ads.",
+      "ASTS Stock On Track To See Best Day In Over 2 Years After AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile As First Satellite Partner AST SpaceMobile Executive Vice President and Chief Commercial Officer Wayne Thorsen said the partnership would use carriers\u2019 spectrum and the company\u2019s satellites to extend network coverage to existing smartphones beyond cell tower reach.",
+      "AST has a market value of $25 billion despite annual revenue of $71 million, with a community of investors called the SpaceMob who enthusiastically support the stock.",
+      "AST SpaceMobile expects to launch commercial service in 2027, subject to satellite launches and regulatory approvals, while the partnership remains pending definitive agreements.",
+      "At the time of writing, ASTS shares were up 18%, trading near levels last seen on November 12 and on-track to clock the biggest single-day since November 2024.",
+      "Mobile operators seeking to offer AST SpaceMobile's service in the U.S. will be able to acquire it through the JV and make it available to customers through their own networks."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.23% SPY0.34% QQQ0.17% Trending VKTX25.89% ASTS15.90% ANT6.98% U9.85% VST6.86% AGLT14.16% TRLV0.34% TMUS2.29% ABBV0.15% MLYS6.49% HomeNewsMarketsEquityASTS Stock On Track To See Best Day In Over 2 Years After AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile As First Satellite Partner Advertisement|Remove ads. ASTS Stock On Track To See Best Day In Over 2 Years After AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile As First Satellite Partner AST SpaceMobile Executive Vice President and Chief Commercial Officer Wayne Thorsen said the partnership would use carriers\u2019 spectrum and the company\u2019s satellites to extend network coverage to existing smartphones beyond cell tower reach. The AST SpaceMobile Inc. logo arranged on a smartphone in Forest Hills, New York, US, on Saturday, April 11, 2026. AST has a market value of $25 billion despite annual revenue of $71 million, with a community of investors called the SpaceMob who enthusiastically support the stock. Photographer: Gabby Jones/Bloomberg via Getty Images Heera Hari\u00b7Stocktwits Published Dec 21, 2026 | 11:43 AM EST Share \u00b7 Add us on The joint venture aims to reduce U.S. mobile dead zones by combining the three carriers\u2019 spectrum and setting common standards for satellite-to-phone connectivity. The JV\u2019s interim CEO said the partnership is an initial step toward expanding connectivity and enabling new data services and applications. AST SpaceMobile expects to launch commercial service in 2027, subject to satellite launches and regulatory approvals, while the partnership remains pending definitive agreements. Advertisement|Remove ads. AST SpaceMobile (ASTS) shares surged to their highest level in more than a month on Monday, on track to record their biggest single-day gain in over two years, after a joint venture formed by AT&T (T), T-Mobile (TMUS) and Verizon (VZ) selected the company as its first strategic direct-to-device (D2D) satellite partner. \u201cThe partnership with AST SpaceMobile will be the first step toward delivering on the JV\u2019s vision of connecting customers everywhere, and paving the way for a new era of innovative data services and applications,\u201d said Paul Roth, interim CEO of the JV. Read Next Tesla\u2019s FSD For China-Made EVs Reportedly Under Regulatory Review In South Korea Days After Crucial EU Win Arnab Paul The planned service is designed to provide connectivity in areas beyond the reach of traditional cellular networks, including locations where deploying additional infrastructure would be impractical. It is expected to work with customers' existing smartphones and use portions of the carriers' spectrum. Advertisement|Remove ads. At the time of writing, ASTS shares were up 18%, trading near levels last seen on November 12 and on-track to clock the biggest single-day since November 2024. Meanwhile, TMUS shares gained 2%, while T shares and VZ shares edged higher. ASTS stock\u2019s rolling weekly gains/losses over the last two years. | Source: Koyfin What The AT&T, T-Mobile And Verizon Joint Venture Involves The joint venture was formed by AT&T, T-Mobile and Verizon to help eliminate mobile dead zones across the U.S. by pooling their terrestrial spectrum and establishing common technical specifications for satellite operators to connect directly to mobile devices. The JV operates on a non-exclusive basis and can work with multiple satellite providers. Mobile operators seeking to offer AST SpaceMobile's service in the U.S. will be able to acquire it through the JV and make it available to customers through their own networks. The three carriers can also continue their existing satellite connectivity efforts independently. Advertisement|Remove ads. \u201cJV members are bringing their spectrum together with our satellites to extend their networks, on the phones people already own,\u201d said Wayne Thorsen, executive vice president and chief commercial officer at AST SpaceMobile. He added that the company's network was designed to connect directly"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-11-11",
+     "kind": "me",
+     "text": "- **Nov 11, 2024 (day 1):** bought ASTS, whose predicted range was \u221218% to +25%. It then bought one stock a day (PSIX, SEZL, SMMT, FCEL\u2026) until it owned 25. - **Dec 10, 2024:** CD dropped out of the 50 wildest, so it sold it, up 5.7%. - **Jan 8, 2025:** RGTI opened 23.5% below the day before, b..."
+    },
+    {
+     "at": "2026-11-11",
+     "kind": "me",
+     "text": "... a wider one for 9 times in 10. When an earnings report is due, it uses a wider spread learned from past report weeks. **A real example from Monday's close:** | | Coca-Cola (KO) | ASTS | |---|---|---| | Daily swing, past year | 1.6% | 6.6% | | Daily swing, past 5 days | 0.7% | 10.2% | | Earnings due | no | yes, that night | | 2-in-3 range, next 5 days | \u22122.8% to +3.2% | \u221215.6% to +21.4% | | 9-in-10 range | \u22125.3% to +5.4% | \u221229.3% to +42..."
+    },
+    {
+     "at": "2026-11-11",
+     "kind": "me",
+     "text": "If fear doubled (VIX from 20 to 40), the model would widen Coca-Cola's 2-in-3 range from about \u00b13% to about \u00b14%, and ASTS's only from \u221216%..+21% to \u221217%..+24%. The upside number looks bigger only because of percentage math. If a $100 stock falls 20% to $80, it needs +25% just to get back. The range isn't saying the stock will rise. **Was it right?** It was tested on 2024\u2013202..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.690988341561537,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "RDW",
+      0.68,
+      0.01793
+     ],
+     [
+      "RKLB",
+      0.68,
+      0.02159
+     ],
+     [
+      "FLY",
+      0.67,
+      0.00188
+     ],
+     [
+      "LUNR",
+      0.66,
+      0.00832
+     ],
+     [
+      "BKSY",
+      0.63,
+      0.0497
+     ]
+    ]
+   }
+  },
+  {
+   "t": "GM",
+   "company": "General Motors Co",
+   "move": 0.046004717763312275,
+   "z": 2.240057211775632,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.38447440760386126,
+   "parts": {
+    "surprise": 0.123,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.604
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 2.0% against 0.3% usually"
+   ],
+   "attention": 0.02016192781520678,
+   "bars": 15,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-19T00:19:47Z",
+     "key": [
+      "Here's how they did. 00:16 Speaker A Ford stock closed at $11.86 per share on Friday, December 18th.",
+      "That's an increase of 19 cents, or 1.63%, from the close of $11.67 per share on Friday, December 11th. 00:30 Speaker A GM stock closed at $85.10 per share on December 18th.",
+      "That's up 97 cents, or 1.15%, from the close of $84.13 per share on December 11th. 00:41 Speaker A Stellantis saw its stock closed at $2.87 per share on December 18th.",
+      "That's a drop of 47 cents, or 14.0%, from the close of $3.34 per share on December 11th. 00:53 Speaker A And that's your Detroit three stock roundup for the week ending Friday, December 18th."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 7,337.86 +36.53 +0.50% Dow 30 49,767.84 +193.21 +0.39% Nasdaq 24,966.15 +77.96 +0.31% Russell 2000 2,689.02 +1.85 +0.07% 10-Yr Bond 5.02 +0.04 +0.74% VIX 17.81 +0.42 +2.42% Bitcoin USD 45,004.68 -1,674.53 -3.59% Gold 3,637.50 -40.40 -1.10% Crude Oil 81.15 +0.46 +0.57% US Private Equity 10,688.34 +40.37 +0.38% ADVERTISEMENT Ford, General Motors stocks rise for week ending Dec. 18 USA TODAY Fri, December 18, 2026 at 4:19 PM PST STLA +6.01% F +3.25% GM +5.04% Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18. 00:00 Speaker A Ford Motor Company and General Motors saw their stock prices rise, while Jeep parent Stellantis watched its stock price slide for the week ending Friday, December 18th. 00:11 Speaker A Detroit three stock prices fluctuated during the course of the week. Here's how they did. 00:16 Speaker A Ford stock closed at $11.86 per share on Friday, December 18th. That's an increase of 19 cents, or 1.63%, from the close of $11.67 per share on Friday, December 11th. 00:30 Speaker A GM stock closed at $85.10 per share on December 18th. That's up 97 cents, or 1.15%, from the close of $84.13 per share on December 11th. 00:41 Speaker A Stellantis saw its stock closed at $2.87 per share on December 18th. That's a drop of 47 cents, or 14.0%, from the close of $3.34 per share on December 11th. 00:53 Speaker A And that's your Detroit three stock roundup for the week ending Friday, December 18th. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "... is no for now, over a contractor's factory\" (VNDA, BHC); (6, reported) \"The Nasdaq-100's yearly changes: five in, five out, on Monday, December 21\" (CRWV, MCHP, ODFL, DXCM, ALNY, GM, HLT, KMB; read-through CRWV). Singles JOUT (verified), GME (reported), CORT (reported). Unexplained SEVN, CCSI, RBCAA, VSEC. Calls: none. Threads listed (Monday Dec 14 opens, Oracle after Monday's close, PPI Tue Dec 15, retail sales Wed Dec 16, Micron Thu ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.240057211775632,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "F",
+      0.6,
+      0.03078
+     ],
+     [
+      "ALV",
+      0.47,
+      0.00754
+     ],
+     [
+      "LEA",
+      0.46,
+      0.01181
+     ],
+     [
+      "AN",
+      0.45,
+      0.00537
+     ],
+     [
+      "ADNT",
+      0.45,
+      0.03936
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "KLAC",
+   "score": 0.36052951331888383,
+   "attention": 0.01651477242213849,
+   "reasons": [
+    "95 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing\""
+   ]
+  },
+  {
+   "t": "XRX",
+   "score": 0.35459948027035754,
+   "attention": 0.015718499591404745,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 2.0% against 0.4% usually",
+    "chance of a restructuring or a write-off 1.8% against 0.3% usually",
+    "cash covers about 1.4 quarters of losses"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "score": 0.35058354236097056,
+   "attention": 0.015201166789321898,
+   "reasons": [
+    "124 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing\""
+   ]
+  },
+  {
+   "t": "PVH",
+   "score": 0.3492324900365106,
+   "attention": 0.015030980201780229,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "14 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "COCO",
+   "score": 0.3490702092850654,
+   "attention": 0.015010666950398892,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.34373626444030303,
+   "attention": 0.01435806116331997,
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing\""
+   ]
+  },
+  {
+   "t": "KBH",
+   "score": 0.33658688369612955,
+   "attention": 0.013527617887532616,
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme \"Households and big purchases: nothing moved before the open; a bank's card data says spending held up in November, led by lower-income households\""
+   ]
+  },
+  {
+   "t": "SWBI",
+   "score": 0.3267672226748614,
+   "attention": 0.012464727513945367,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (S-3ASR) at 2026-12-18T21:33Z"
+   ]
+  },
+  {
+   "t": "TTC",
+   "score": 0.32554126809089706,
+   "attention": 0.012338032543452596,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "40 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RBLX",
+   "score": 0.32279161213722235,
+   "attention": 0.012058535733926172,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.31703262085502504,
+   "attention": 0.011493494444384245,
+   "reasons": [
+    "116 stocks moved closely with it over the year",
+    "in the last note's theme \"Households and big purchases: nothing moved before the open; a bank's card data says spending held up in November, led by lower-income households\""
+   ]
+  },
+  {
+   "t": "SDGR",
+   "score": 0.3143059638427551,
+   "attention": 0.011235282309950757,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "U",
+   "score": 0.31131729108086753,
+   "attention": 0.010958916604658857,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 1.2% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "NAVI",
+   "score": 0.31124484115931195,
+   "attention": 0.010952302162856056,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "BOOT",
+   "score": 0.3088392319060722,
+   "attention": 0.01073493024677268,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "PVLA",
+   "score": 0.3054282907631349,
+   "attention": 0.01043409097909656,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "MARA",
+   "score": 0.3029028969249269,
+   "attention": 0.010216800523044866,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin and its holders: bitcoin -1.7%; Strategy sold $629.5 million of its stock in a week and put about a ninth of it into bitcoin'"
+   ]
+  },
+  {
+   "t": "FIVE",
+   "score": 0.2971875333616324,
+   "attention": 0.009741600686682684,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.28881894837128247,
+   "attention": 0.009085386444138676,
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing\""
+   ]
+  },
+  {
+   "t": "SAIL",
+   "score": 0.28631810796299995,
+   "attention": 0.008898003277382499,
+   "reasons": [
+    "34 stocks moved closely with it over the year",
+    "in the last note's theme \"Security software adds to Friday's gains before the open (+1.3% to +3.0%), with no new source\""
+   ]
+  }
+ ]
+}

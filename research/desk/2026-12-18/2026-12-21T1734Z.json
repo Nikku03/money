@@ -1,0 +1,686 @@
+{
+ "asof": "2026-12-18",
+ "at": "2026-12-21T17:34:46Z",
+ "calls": [],
+ "case_sha": "4e43284c5b2f31a6",
+ "check": "2026-12-21T1734Z",
+ "claims_noted": 5,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: ELF, CELH (CELH~ELF by p:CELH~ELF)"
+  },
+  "c2": {
+   "text": "movers tied together: FIVE, BOOT (BOOT~FIVE by p:BOOT~FIVE)"
+  },
+  "c3": {
+   "text": "movers tied together: VKTX, MBX (MBX~VKTX by p:MBX~VKTX)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.03 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -1.6% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.0% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -0.2% since the close (its usual day: 3.7%)"
+  },
+  "f:SANA:1": {
+   "text": "SANA 8-K 8.01 at 2026-12-21T13:00Z: nil000177012100017701212026-12-212026-12-21 -- Item 8.01 Other Events. On December 21, 2026, Sana Biotechnology, Inc. (the \u201cCompany\u201d) announced that the U.S. Food and Drug Administration (\u201cFDA\u201d) cleared the Company\u2019s investigational new drug application to initiate a Phase 1/2 clinical trial of SC451, a hypoimmune-modified, induced pluripotent stem cell-derived pancreatic islet cell therapy, in patients with type 1 diabetes. The first clinical trial site has b",
+   "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm"
+  },
+  "f:SWBI:1": {
+   "text": "SWBI share-sale filing (S-3ASR) at 2026-12-18T21:33Z: Table of Contents -- Table of Contents As Filed With the Securities and Exchange Commission on December 18, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-3 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 Smith & Wesson Brands, Inc. (Exact name of registrant as specified in its charter) Nevada 87-0543688 (State or other jurisdiction of incorporation or organization) (I.R.S. Em",
+   "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526503330/d150004ds3asr.htm"
+  },
+  "f:TE:1": {
+   "text": "TE 8-K 1.01, 8.01 at 2026-12-18T22:14Z: Energy Announces Launch of Proposed Public Offering -- Exhibit 99.1 News Release TI Energy Announces Launch of Proposed Public Offering AUSTIN, Texas and NEW YORK, December 16, 2026 -- T1 Energy Inc. (NYSE: TE) (\u201cTl,\u201d \u201cT1 Energy,\u201d or the \u201cCompany\u201d) today announced that it has commenced a public offering (the \u201cOffering\u201d), subject to market and other conditions, to offer and sell shares of its common stock and (or pre-funded warrants to purchase shares of it",
+   "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026130989/ea031601201ex99-1.htm"
+  },
+  "f:VST:1": {
+   "text": "VST 8-K 7.01 at 2026-12-21T11:01Z: FOR IMMEDIATE RELEASE -- NEWS RELEASE FOR IMMEDIATE RELEASE Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM Potential 12-unit Xe-100 SMR plant would add 960 megawatts of carbon-free capacity to PJM grid and Vistra\u2019s nuclear portfolio Separate long-term agreement with Amazon supports continued operation of Vistra\u2019s Beaver Valley Nuclear Power Plant in Pennsylvania IRVING, Texas \u2014 Dec. 21, 2026 \u2014 Vistra (N",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+  },
+  "g:3559": {
+   "text": "Special Industry Machinery, NEC: the median of its 8 checked stocks moved -3.3%"
+  },
+  "h:COCO": {
+   "text": "COCO against the market, last sessions: 12-14 +3.9%, 12-15 +2.8%, 12-16 -1.9%, 12-17 +0.2%, 12-18 +5.1%; flagged before: 12-18 17:34Z +8.5%; 12-21 13:32Z -5.5%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.2%, Nasdaq 100 (QQQ) -0.6%, Russell 2000 (IWM) -0.0%, S&P 500 futures +2.5%, VIX +2.1% (in session)"
+  },
+  "m:ASO": {
+   "text": "ASO (Academy Sports & Outdoors, Inc.; Retail-Miscellaneous Shopping Goods Stores) -5.8% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:ASTS": {
+   "text": "ASTS (AST SpaceMobile, Inc.; Communications Services, NEC) +16.5% since the close (in session), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "m:BOOT": {
+   "text": "BOOT (Boot Barn Holdings, Inc.; Retail-Shoe Stores) -7.6% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:CELH": {
+   "text": "CELH (Celsius Holdings, Inc.; Bottled & Canned Soft Drinks & Carbonated Waters) -6.4% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:COCO": {
+   "text": "COCO (Vita Coco Company, Inc.; Beverages) -11.2% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:ELF": {
+   "text": "ELF (e.l.f. Beauty, Inc.; Perfumes, Cosmetics & Other Toilet Preparations) -7.6% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:FIVE": {
+   "text": "FIVE (FIVE BELOW, INC; Retail-Variety Stores) -6.7% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:GM": {
+   "text": "GM (General Motors Co; Motor Vehicles & Passenger Car Bodies) +4.6% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:HAS": {
+   "text": "HAS (HASBRO, INC.; Games, Toys & Children's Vehicles (No Dolls & Bicycles)) -5.9% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:MBX": {
+   "text": "MBX (MBX Biosciences, Inc.; Pharmaceutical Preparations) -11.8% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:NAVI": {
+   "text": "NAVI (Navient Holdings, Inc.; Security Brokers, Dealers & Flotation Companies) +13.8% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:PVH": {
+   "text": "PVH (PVH CORP. /DE/; Men's & Boys' Furnishgs, Work Clothg, & Allied Garments) -5.4% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:RBLX": {
+   "text": "RBLX (Roblox Corp; Services-Prepackaged Software) +10.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:RIVN": {
+   "text": "RIVN (Rivian Automotive, Inc. / DE; Motor Vehicles & Passenger Car Bodies) +8.2% since the close (in session), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:SANA": {
+   "text": "SANA (Sana Biotechnology, Inc.; Biological Products, (No Diagnostic Substances)) +24.3% since the close (in session), OUTSIDE its 9-in-10 range (-10%..+12%)"
+  },
+  "m:SWBI": {
+   "text": "SWBI (SMITH & WESSON BRANDS, INC.; Ordnance & Accessories, (No Vehicles/Guided Missiles)) -6.0% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:TE": {
+   "text": "TE (T1 Energy Inc.; Semiconductors & Related Devices) -17.2% since the close (in session), outside its 2-in-3 range (-13%..+17%)"
+  },
+  "m:TGT": {
+   "text": "TGT (TARGET CORP; Retail-Variety Stores) -4.7% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:U": {
+   "text": "U (Unity Software Inc.; Services-Prepackaged Software) +9.8% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:VKTX": {
+   "text": "VKTX (Viking Therapeutics, Inc.; Pharmaceutical Preparations) -26.0% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:VST": {
+   "text": "VST (Vistra Corp.; Electric Services) +6.9% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "n:SANA": {
+   "text": "SANA accounts: market value $697.9 m; cash and equivalents $41.1 m (2026-09-30; investments not counted); net income $-149.3 m over the four quarters to 2026-09-30; that cash alone covers about 1.1 quarters of such losses"
+  },
+  "p:HAS~MAT": {
+   "text": "HAS and MAT: market-adjusted daily returns correlated 0.38 over the last 250 sessions; MAT -1.5% since the close"
+  },
+  "p:MBX~VKTX": {
+   "text": "MBX and VKTX: market-adjusted daily returns correlated 0.42 over the last 250 sessions; VKTX -26.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-21T16:55Z www.tikr.com: Viking Therapeutics Sinks 26% as AbbVie\u2019s $2.2 Billion Obesity Deal Dents Takeover Hopes -- Key TakeawaysViking Therapeutics shares sank 26% after AbbVie licensed Raynovent\u2019s obesity drug RAY1225 for $150 million upfront and up to $2. 2 billion in total.",
+   "url": "https://www.tikr.com/blog/viking-therapeutics-sinks-26-as-abbvies-2-2-billion-obesity-deal-dents-takeover-hopes?ref=yahoofinance&tlnk=yf-261221-pqqjfcfp&.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-18T22:00Z finance.yahoo.com: Navient announces additional $100 million share repurchase authority -- HERNDON, Va., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Navient (Nasdaq: NAVI) announced today that its Board of Directors approved the authorization of an additional $100 million for the repurchase of the company\u2019s outstanding common stock under its existing share repurchase program. \"This additional authorization reflects our confidence in Navient's ability to generate capital and preserves sha",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/navient-announces-additional-100-million-220000414.html?.tsrc=rss"
+  },
+  "s18": {
+   "text": "2026-12-21T15:25Z www.tikr.com: Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra\u2019s Beaver Valley -- Key TakeawaysOklo jumped 4% after Amazon agreed to fund early work on a possible 12-reactor X-energy plant at Vistra\u2019s Beaver Valley site, and NuScale rose too. Beaver Valley is X-energy\u2019s third project with Amazon, and none of the three uses Oklo\u2019s Aurora reactor.",
+   "url": "https://www.tikr.com/blog/oklo-rises-4-nuscale-up-0-5-as-amazon-backs-12-reactor-x-energy-plant-at-vistras-beaver-valley?ref=yahoofinance&tlnk=yf-261221-8h3cf4w3&.tsrc=rss"
+  },
+  "s19": {
+   "text": "2026-12-21T14:32Z finance.yahoo.com: Amazon Eyes 960 MW Nuclear Power Project With Vistra -- The tech giant is expanding its nuclear energy plans as AI and cloud demand strain power supplies.",
+   "url": "https://finance.yahoo.com/energy/articles/amazon-eyes-960-mw-nuclear-143200545.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-21T16:51Z finance.yahoo.com: Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent -- Investing.com -- Viking Therapeutics Inc (NASDAQ:VKTX) tumbled 24% in mid-morning trading Monday, erasing the speculative premium built earlier this month on acquisition hopes. The selloff followed AbbVie Inc\u2019s (NYSE:ABBV) decision to license a portfolio of obesity drug candidates, led by RAY1225, from China\u2019s Guangdong Raynovent Biotech, signaling the pharmaceutical giant has f",
+   "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-abbvie-strikes-165100449.html?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-21T14:31Z www.tikr.com: Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study -- Key TakeawaysVistra stock jumped 6% after Amazon signed a 20-year contract for Beaver Valley\u2019s nearly 1,900 MW of existing nuclear capacity. The near-term money is in those existing reactors.",
+   "url": "https://www.tikr.com/blog/vistra-soars-6-on-20-year-amazon-nuclear-deal-and-12-reactor-beaver-valley-study?ref=yahoofinance&tlnk=yf-261221-934gq7w8&.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-21T14:42Z www.proactiveinvestors.com: Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes -- Viking Therapeutics (NASDAQ:VKTX) shares plunged 21% to $30.63 in early trading on Monday after AbbVie struck a licensing agreement with Chinese biotechnology company Raynovent, dampening hopes of a takeover. Viking had rallied earlier in December amid speculation that AbbVie was interested...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103908/viking-therapeutics-plunges-21-as-abbvie-obesity-deal-dents-takeover-hopes-1103908.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-21T16:43Z stocktwits.com: ASTS Stock On Track To See Best Day In Over 2 Years After AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile As First Satellite Partner -- AST SpaceMobile Executive Vice President and Chief Commercial Officer Wayne Thorsen said the partnership would use carriers\u2019 spectrum and the company\u2019s satellites to extend network coverage to existing smartphones beyond cell tower reach.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/asts-stock-on-track-to-see-best-day-in-over-2-years-after-at-and-t-t-mobile-verizon-jv-selects-ast-space-mobile-as-first-satellite-partner/cNdQgHdRaEJ?.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-21T16:36Z finance.yahoo.com: AST SpaceMobile stock soars on deal with big 3 telecom giants -- AST SpaceMobile is partnering with AT&T, Verizon, and T-Mobile to bring satellite service to more rural areas.",
+   "url": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html?.tsrc=rss"
+  },
+  "s33": {
+   "text": "2026-12-21T15:58Z www.proactiveinvestors.com: AST SpaceMobile shares surge 21% after deal with three major American mobile operators -- AST SpaceMobile Inc (NASDAQ:ASTS) shares surged 21% to $33.90 on Monday after the satellite broadband company secured a preliminary partnership with a joint venture formed by AT&T, T-Mobile and Verizon. The agreement positions AST SpaceMobile to extend the three American mobile operators\u2019...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103913/ast-spacemobile-shares-surge-21-after-deal-with-three-major-american-mobile-operators-1103913.html?.tsrc=rss"
+  },
+  "s35": {
+   "text": "2026-12-21T15:05Z www.fool.com: Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why -- Both EV makers are betting on robotaxis, but only one owns the chip that makes its cars drive themselves.",
+   "url": "https://www.fool.com/investing/2026/12/21/rivian-will-outperform-lucid-in-2027-and-its-homegrown-ai-chip-is-the-big-reason-why/?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-21T14:53Z www.trefis.com: Can Rivian's R2 Savings Outrun Rising Part Costs? -- If you own Rivian Automotive, you are counting on its lower-cost R2 model to make the car business profitable, and R2 got off to a strong start as Rivian's best-selling vehicle in the quarter that ended in September. For that to last, the savings from R2 have to keep running ahead of what Rivian pays for parts. On its October 29 earnings call, management said rising part costs have already hurt pr",
+   "url": "https://www.trefis.com/stock/rivn/articles/637046/what-are-rivian-stock-bulls-missing/2026-12-21?.tsrc=rss"
+  },
+  "s38": {
+   "text": "2026-12-21T10:26Z www.fool.com: Rivian's Secret Weapon in the Self-Driving Race Just Got More Valuable -- Rivian might have more things up its sleeve that investors should pay attention to -- here's one.",
+   "url": "https://www.fool.com/investing/2026/12/21/rivian-secret-weapon-self-driving-race-just-got-more-valuable/?.tsrc=rss"
+  },
+  "s39": {
+   "text": "2026-12-21T14:31Z finance.yahoo.com: Cars.com Climbs, Alphabet Gains on New Model | Stock Movers -- Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Cars.com (CARS) shares are climbing on news Capital One Financial is looking to buy will buy Cars.com in an all-cash transaction totaling about $993 million to build on its vehicle-lending business. - Vistra (VST) and X-Energy (XE) are rally on news of a new pact with Amazon. The two companies are teaming up",
+   "url": "https://finance.yahoo.com/video/cars-com-climbs-alphabet-gains-143127960.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-21T11:45Z finance.yahoo.com: BTIG Sees 38% Upside in Vita Coco Stock Despite Slump -- A fast-growing beverage brand faces a crucial profitability test.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/btig-sees-38-upside-vita-114548726.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-20T21:06Z finance.yahoo.com: Vita Coco Stock Gets BTIG Buy Backing On Margin Relief \u0986\u09b6\u09be -- Vita Coco Company recently drew fresh attention after BTIG analyst Owen Benett initiated coverage, pointing to current margin pressure from higher shipping and packaging costs as a key issue for the beverage producer. The focus on easing cost headwinds highlights how Vita Coco Company's future earnings power may hinge more on supply chain efficiency than on category demand alone. We will look at h",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vita-coco-stock-gets-btig-210653573.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-21T15:28Z finance.yahoo.com: Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial -- Investing.com -- Sana Biotechnology shares soared nearly 20% in early U.S. trading Monday after the company said the U.S. Food and Drug Administration cleared it to begin human testing of SC451, an experimental cell therapy for type 1 diabetes.",
+   "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-soars-20-fda-152845944.html?.tsrc=rss"
+  },
+  "s7": {
+   "text": "2026-12-21T13:18Z finance.yahoo.com: Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune Pancreatic Islet Cell Therapy; Activation of First Clinical Site; Initiation of Phase 1/2 Study in Type 1 Diabetes; and Pricing of $100M Registered Direct Offering -- SC451 is being developed as a one-time treatment with the goal of achieving long-term normal blood glucose without insulin therapy or immunosuppression First clinical study site activated F",
+   "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-fda-clearance-131800278.html?.tsrc=rss"
+  },
+  "s8": {
+   "text": "2026-12-21T13:13Z finance.yahoo.com: Sana Biotechnology Announces Execution of $100 Million Equity Financing -- SEATTLE, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Sana Biotechnology, Inc. (Nasdaq: SANA) (\u201cSana\u201d or the \u201cCompany\u201d), a company focused on changing the possible for patients through engineered cells, today announced that it has entered into a securities purchase agreement for a registered direct offering, providing for the issuance and sale of 29,735,314 shares of its common stock at a price o",
+   "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-execution-100-131300429.html?.tsrc=rss"
+  },
+  "s9": {
+   "text": "2026-12-21T16:46Z finance.yahoo.com: Roblox Player Activity Surges in December, Helped by New Games, Oppenheimer Says -- Roblox's (RBLX) online gaming platform had a sharp increase in player activity through mid-December,",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-player-activity-surges-december-164634961.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-21T1332Z), theme \"AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing\": What changed since Friday night's note (t1). In prices, by the watch's readings before the open: the split of Friday continues. The companies that buy chips are higher (Alphabe"
+  },
+  "t2": {
+   "text": "the last note (2026-12-21T1332Z), theme 'Power for AI: Vistra +5.0% on a 20-year contract to sell Amazon 1,872 MW of nuclear power, and the small reactor builders +3% to +4.5% with it': New this morning. Vistra's 8-K (under read; case 4f62652c, first-hand): a 20-year agreement to supply Amazon a total of 1,872 MW from its Beaver Valley nuclear plant, beginning January 1, 2027 and ramping fully by January 1, 2029, and agreements with Amazon and X-energy on a 960-MW small modular reactor project t"
+  },
+  "t5": {
+   "text": "the last note (2026-12-21T1332Z), theme \"Households and big purchases: nothing moved before the open; a bank's card data says spending held up in November, led by lower-income households\": What changed since Friday night's notes (t2, t4): little in prices. Darden -0.4%, Carnival flat, Norwegian -0.5%, Nike -0.5%, Jack in the Box +1.4%; the builders between -0.1% and +0.4% (Lennar +0.1%, KB Home -0.1% a day before its report), Dream Finders +3.5% after Friday's -13.2%, Winnebago +1.3%, CarMax +0."
+  },
+  "x:ASTS": {
+   "text": "ASTS: the market carried +0.5% (beta 3.08); its industry (Communications (broad), 34 stocks) moved +0.5%; left over after the market and its drivers +16.0%"
+  },
+  "x:COCO": {
+   "text": "COCO: the market carried +0.1% (beta 0.52); its industry (Food products, group 208, 12 stocks) moved -1.1%; left over after the market and its drivers -11.3%"
+  },
+  "x:GM": {
+   "text": "GM: the market carried +0.1% (beta 0.92); 10-year yield carried -0.3% (-9.68% per point, t -3.6); its industry (Transportation equipment, group 371, 34 stocks) moved +0.7%; left over after the market and its drivers +4.8%"
+  },
+  "x:NAVI": {
+   "text": "NAVI: the market carried +0.1% (beta 0.42); 10-year yield carried -0.5% (-14.13% per point, t -3.6); its industry (Security Brokers, Dealers & Flotation Companies, 17 stocks) moved -0.2%; left over after the market and its drivers +14.2%"
+  },
+  "x:RBLX": {
+   "text": "RBLX: the market carried +0.2% (beta 1.30); its industry (Services-Prepackaged Software, 104 stocks) moved +0.3%; left over after the market and its drivers +9.9%"
+  },
+  "x:SANA": {
+   "text": "SANA: the market carried +0.3% (beta 1.74); its industry (Biological Products, (No Diagnostic Substances), 48 stocks) moved -0.1%; left over after the market and its drivers +24.1%"
+  },
+  "x:TE": {
+   "text": "TE: the market carried +0.4% (beta 2.66); its industry (Semiconductors & Related Devices, 58 stocks) moved -2.2%; left over after the market and its drivers -17.6%"
+  },
+  "x:VKTX": {
+   "text": "VKTX: the market carried +0.1% (beta 0.86); its industry (Pharmaceutical Preparations, 145 stocks) moved -0.0%; left over after the market and its drivers -26.1%"
+  },
+  "x:VST": {
+   "text": "VST: the market carried +0.2% (beta 1.41); its industry (Electric Services, 27 stocks) moved +0.1%; left over after the market and its drivers +6.7%"
+  }
+ },
+ "note": {
+  "backdrop": "Midday Monday (read at 17:34Z). The opening rise has mostly gone: the funds read S&P 500 +0.2%, Nasdaq 100 -0.6%, Russell 2000 unchanged, with the VIX +2.1% (k). Of 2,452 stocks three are outside their 9-in-10 range and 32 outside their 2-in-3 range, still few for a session (k). The watch again flags a market-wide move; it is again the futures line (+2.5%), the known older-bar line, and I do not take it as one. The drivers' lines: the 10-year yield +0.03 point, gold -1.0%, bitcoin -1.6%, oil -0.2%, the dollar -0.1% (d:10-year yield, d:gold, d:bitcoin, d:oil, d:dollar). A live news page says the 10-year yield rose above 5% for the first time in two weeks (under read). What drives the session, as sources report it, is Washington and China. The House is due to vote this afternoon, at about 4 p.m. New York time, on the chip export bill the Senate passed on Sunday; China's foreign ministry accused the United States of abusing export controls and promised a response; and the page notes that chip controls are a stumbling block in talks to extend a trade truce that expires on January 10 (under read). The makers of chip machinery are 5% to 6% lower on it and take the chip stocks and the Nasdaq 100 with them, while the largest software and internet companies hold their gains (theme 1). A second bill, to keep Chinese cars out of the country, lifts the carmakers (theme 2). Retailers and makers of household goods are down 3% to 8% with nothing on file (theme 3). Off the scan: Capital One agreed to buy Cars.com in a cash tender offer at $17.00 a share (its 8-K, under read; case 2b3d3adb, first-hand); a page has Cars.com up 33%.",
+  "backdrop_evidence": [
+   "k",
+   "d:10-year yield",
+   "d:gold",
+   "d:bitcoin",
+   "d:oil",
+   "d:dollar",
+   "g:3559",
+   "s39",
+   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html",
+   "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020d8k.htm"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-21T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "quote": "rising above 5% for the first time in two weeks",
+    "says": "The live market page at midday: S&P 500 +0.24%, Dow +0.20%, Nasdaq flat; the 10-year yield above 5% for the first time in two weeks; a House vote on the chip export bill later Monday afternoon; China's foreign ministry accusing the United States of abusing export controls and promising a response; chip export controls a stumbling block in talks to avert the expiry of a trade truce on January 10; Capital One agreeing to buy Cars.com for about $993 million in cash, Cars.com up 33%; Oracle higher on a report that Broadcom will backstop much of the funding for an AI lab's custom chips.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-21T15:35:54Z",
+    "quote": "KLA, Lam and Applied Materials together recorded $6.95 billion in sales to China in their most recent quarters",
+    "says": "A news page: chip-equipment makers fell as the House prepared to vote, at about 4 p.m. New York time under a fast-track procedure needing two thirds, on the Senate's Export Controls Modernization Act. The bill would curb sales of advanced machinery to China and could require a licence to service machines already installed there; officials would have 90 days to name the equipment and factories. KLA, Lam and Applied Materials together sold $6.95 billion to China in their latest quarters, up 26%; China was 35% of Lam's revenue, 34.5% of KLA's and a quarter of Applied's. At 10:04 a.m. KLA was down 5.2%, Applied and Lam 5.1% each.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-21T16:51:00Z",
+    "quote": "has found a lower-cost route into the weight-loss market",
+    "says": "A news page: Viking fell 24% by mid-morning after AbbVie licensed obesity drug candidates led by RAY1225 from Guangdong Raynovent for $150 million upfront and up to $2.05 billion in milestones plus royalties, for rights outside Greater China. RAY1225 is dosed every other week and competes directly with Viking's lead drug; in a Phase 3 trial in China its top dose gave a 22.24% mean weight loss at 52 weeks. Viking had risen over 50% in a month on hopes that AbbVie would buy or partner with it, hopes the page says rested on unverified social-media posts and conference remarks. Viking's own Phase 3 results are expected in the second half of 2027.",
+    "ticker": "VKTX",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-abbvie-strikes-165100449.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T14:27:00Z",
+    "quote": "Congress has passed legislation that could keep Chinese automakers out of the U.S. market for at least 15 years",
+    "says": "A news page: Congress has passed the Connected Vehicles Security Act of 2026, which would bar the import, sale and manufacture of vehicles linked to China and three other countries for at least 15 years; it awaits the President's signature, and his support is uncertain. The page doubts the size of the benefit to Detroit: Chinese brands have little presence in the country today, and the Detroit makers are losing share to Japanese and Korean ones.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-05-21T23:59:00Z",
+    "quote": "we primarily source our products from China",
+    "says": "e.l.f. Beauty's annual report for the year to March 31, 2026: it sources its products primarily from China; its imports from China faced tariff rates from 25% to as high as 170% during 2025.",
+    "ticker": "ELF",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T13:00:00Z",
+    "quote": "at a price of $17.00 per Share, payable to the holder in cash",
+    "says": "Cars.com's 8-K: on December 20 it agreed to be acquired by Capital One through a cash tender offer at $17.00 a share, followed by a merger needing no shareholder vote; its board unanimously recommends the offer.",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T16:01:22Z",
+    "quote": "found no company-specific trigger behind Monday's premarket gain",
+    "says": "A news page on Alphabet's rise of 3.84% at 9:50 a.m.: another site tied it to the cheaper AI model Google released on Friday, which does the same work with over 40% fewer output tokens; the page says the timing is loose, that no company-specific trigger was found for the premarket gain, and that some of it is the wider technology rebound.",
+    "ticker": "GOOGL",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T15:00:25Z",
+    "quote": "No company announcement or filing explained the drop.",
+    "says": "A news page: Vita Coco was down 10.2% at 10:00 a.m. with no company announcement or filing; consumer staples stocks fell 2.0% as a group and the large drinks makers 0.5% to 1.5%.",
+    "ticker": "COCO",
+    "tier": "reported",
+    "url": "https://www.gurufocus.com/news/9265961/vita-coco-coco-stock-drops-102-today-as-consumer-staples-slide"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T13:13:00Z",
+    "quote": "The gross proceeds from the offering are expected to be approximately $100 million",
+    "says": "Sana's release as a news site carries it: a registered direct offering of 29,735,314 shares at $2.26 and pre-funded warrants for 14,513,114 more, about $100 million before costs, expected to close about December 22, with two investment firms taking part.",
+    "ticker": "SANA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-execution-100-131300429.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "My inference: a share sale usually takes a stock down, and this one came with a rise. The price was Friday's close, with no discount (my arithmetic from the bank's price), and the case file shows cash for about one quarter of losses (n:SANA), so the sale removes the nearer worry while the clearance adds a trial. Permission to start a first trial is an early step, years from a product.",
+    "cause": "Sana is +24.3%, outside its 9-in-10 range of -18% to +22% (m:SANA), double this morning's +12.4%. Two things, both today. Its 8-K: the FDA cleared it to begin a first trial of its cell therapy for type 1 diabetes (f:SANA:1; s6, s7). Its release: it sold 29.7 million shares and pre-funded warrants for 14.5 million more at $2.26, about $100 million (s8; under read). The share sale is from the release as a news site carries it; this morning I had it by headline only.",
+    "evidence": [
+     "m:SANA",
+     "x:SANA",
+     "n:SANA",
+     "f:SANA:1",
+     "s6",
+     "s7",
+     "s8",
+     "https://finance.yahoo.com/healthcare/articles/sana-biotechnology-announces-execution-100-131300429.html"
+    ],
+    "kind": "verified",
+    "t": "SANA"
+   },
+   {
+    "beneath": "My inference: Friday's rise on an opinion is being taken back, on a day its whole group is sold. That accounts for perhaps half; the rest I cannot explain. It imports its product, mostly from Asia, which would tie it to theme 3, but I have not read that in its filings.",
+    "cause": "Vita Coco is -11.2%, outside its 9-in-10 range of -10% to +11% (m:COCO), twice this morning's -5.5%. A news page says no company announcement or filing explains it (under read); EDGAR shows none. It rose 5.1% on Friday on a broker's first rating (s4, s5; h:COCO) and falls with the rest of the consumer group today (theme 3), nearly twice as far as Celsius.",
+    "evidence": [
+     "m:COCO",
+     "x:COCO",
+     "h:COCO",
+     "s4",
+     "s5",
+     "https://www.gurufocus.com/news/9265961/vita-coco-coco-stock-drops-102-today-as-consumer-staples-slide"
+    ],
+    "kind": "inferred",
+    "t": "COCO"
+   },
+   {
+    "beneath": "My inference: its three largest possible customers acting together is the demand it has been waiting for, but the pages give no sums and no dates, and the stock is still down by more than half this year (s32).",
+    "cause": "AST SpaceMobile is +16.5%, outside its 2-in-3 range (m:ASTS). News pages report that a joint venture of the three largest American mobile carriers chose it as its first satellite partner, to cover rural areas their networks do not reach (s31, s32, s33). No filing yet.",
+    "evidence": [
+     "m:ASTS",
+     "x:ASTS",
+     "s31",
+     "s32",
+     "s33"
+    ],
+    "kind": "reported",
+    "t": "ASTS"
+   },
+   {
+    "beneath": "My inference: buyers who took shares at Wednesday's price with two warrants attached are selling the shares and keeping the warrants. The scan had it among its likeliest 20% days.",
+    "cause": "T1 Energy is -17.2% (m:TE). Its 8-K of Friday night records that its sale of 52.6 million shares, with warrants, closed on December 18 (f:TE:1). The new shares are now in holders' hands.",
+    "evidence": [
+     "m:TE",
+     "x:TE",
+     "f:TE:1"
+    ],
+    "kind": "verified",
+    "t": "TE"
+   },
+   {
+    "beneath": "My inference: the buyback is the only cause on the page, and I have not set its size against the company's market value, so I cannot say it is enough for a move this large.",
+    "cause": "Navient is +13.8%, outside its 2-in-3 range (m:NAVI). Its only news is Friday evening's release that its board approved another $100 million of share buybacks (s13). No filing since.",
+    "evidence": [
+     "m:NAVI",
+     "x:NAVI",
+     "s13"
+    ],
+    "kind": "reported",
+    "t": "NAVI"
+   },
+   {
+    "beneath": "My inference: an outside estimate of usage, ahead of a quarter the company has not reported. Unity sells tools to game makers and moved with Roblox, without a cause of its own.",
+    "cause": "Roblox is +10.1%, outside its 2-in-3 range (m:RBLX), after a broker's note that player activity rose sharply through mid-December (s9; a view from outside data, not the company's figures). Unity is +9.8% with no news that names it (m:U).",
+    "evidence": [
+     "m:RBLX",
+     "x:RBLX",
+     "s9",
+     "m:U"
+    ],
+    "kind": "reported",
+    "t": "RBLX"
+   },
+   {
+    "beneath": "My inference: holders are reading the shelf as a sign a sale may come. A shelf is often routine renewal; I have not read whether this one replaces an expiring one.",
+    "cause": "Smith & Wesson is -6.0%, outside its 2-in-3 range (m:SWBI). On Friday evening it filed a shelf registration, a general permission to sell securities later (f:SWBI:1). No sale is announced.",
+    "evidence": [
+     "m:SWBI",
+     "f:SWBI:1"
+    ],
+    "kind": "inferred",
+    "t": "SWBI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference. The size of the fall is in proportion to the exposure, not to a verdict: a bill that has passed one chamber, with the President's signature unknown, takes 5% off companies with a third of revenue at stake. That is the price of a chance, and the vote this afternoon will move it either way. It also shows which part of this morning's two stories matters to prices: the financing report moved nothing, the export bill moved the group. The Nasdaq 100 fund is lower while Alphabet, Meta and Microsoft are up because the chip stocks are a large part of it.",
+    "cause": "What changed since this morning's note (t1). Before the open the machinery makers were 1% lower and I linked that to the Senate's export bill as my own inference. A news page now reports it as the cause (under read), and the moves are five times larger: KLA -5.8%, Applied Materials -5.3%, Lam -5.2%, Ultra Clean -6.1%, Entegris -4.7%, MKS -4.6%, Onto -3.8%, Teradyne -3.1%; the median of the eight machinery stocks the scan groups together is -3.3% (g:3559). The chip makers follow at a distance: Astera -9.0%, Qualcomm -3.8%, AMD -3.4%, SanDisk -2.5%, Marvell -2.3%, Micron -1.2%, Nvidia +0.1%. The buyers of chips hold most of the morning's rise: Alphabet +2.7%, Meta +2.1%, Microsoft +2.0%, Amazon +1.3%; Oracle has faded from +3.5% to +0.7% and Broadcom is -0.1%. What the page adds: the House votes at about 4 p.m. New York time under a procedure that needs two thirds; the bill could require a licence even to service machines already in Chinese plants; and the three large American makers sold $6.95 billion to China in their latest quarters, 35% of Lam's revenue, 34.5% of KLA's and a quarter of Applied's (under read; case 2d7d8d07, press only, the bill's own text not looked up). China's foreign ministry promised a response (under read). On Alphabet, a page ties the rise to a cheaper AI model released on Friday and itself says the timing is loose and no trigger was found (a view, under read). Nothing new on the reported backstop of an AI lab's chip loans (case 6ff0286b).",
+    "evidence": [
+     "t1",
+     "k",
+     "g:3559",
+     "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A third of these companies' sales go to Chinese chip plants. A licence requirement for new machines cuts future orders; a licence requirement for servicing would reach the installed base too, which is steady, high-margin revenue. The chip makers fall less because fewer of their sales are at stake; the companies that buy chips are not touched by it at all.",
+    "members": [
+     "KLAC",
+     "AMAT",
+     "LRCX",
+     "UCTT",
+     "ENTG",
+     "MKSI",
+     "ONTO",
+     "TER",
+     "ALAB",
+     "QCOM",
+     "AMD",
+     "SNDK",
+     "MRVL",
+     "MU",
+     "NVDA",
+     "AVGO",
+     "ORCL",
+     "GOOGL",
+     "META",
+     "MSFT",
+     "AMZN"
+    ],
+    "name": "Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+      ],
+      "t": "ACMR",
+      "why": "A smaller maker of chip-cleaning machines whose business is centred on China (general knowledge, not checked today) would be reached by a licence rule more than its larger peers; it reads -6.3%: untested."
+     }
+    ],
+    "watch": "Confirm: the House passes the bill this afternoon and the machinery makers close at or below their midday levels; China names a countermeasure. Kill: the vote fails or is put off and they recover most of the fall by the close. Either way the President's signature is a separate, later question."
+   },
+   {
+    "beneath": "My inference: this is the other side of theme 1. The same turn in Washington that takes a third of the machinery makers' market away hands the carmakers protection. Both are bills not yet signed, and both prices are chances, not outcomes.",
+    "cause": "New at midday. General Motors is +4.6%, outside its 2-in-3 range (m:GM), Ford +3.1%, Rivian +8.2% (m:RIVN), Lucid +2.9%. A news page reports that Congress has passed a bill barring the import, sale and manufacture of vehicles linked to China for at least 15 years, now awaiting the President's signature, with his support uncertain (under read; one page, the bill's record not looked up). The page had GM +5.2% and Ford +3.5%. A headline also carries a bank's forecast of higher profits for carmakers in 2027 (not read). Rivian's own stories are opinion pieces (s35, s36, s38).",
+    "evidence": [
+     "m:GM",
+     "x:GM",
+     "m:RIVN",
+     "s35",
+     "s36",
+     "s38",
+     "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A ban removes a future competitor in the cheapest part of the market. The same page doubts the size of it: Chinese brands sell almost nothing in the country today, and Detroit's share is being lost to Japanese and Korean makers.",
+    "members": [
+     "GM",
+     "F",
+     "RIVN",
+     "LCID"
+    ],
+    "name": "Carmakers higher on a bill to keep Chinese cars out: GM +4.6%, Ford +3.1%, Rivian +8.2%",
+    "watch": "Confirm: the bill is signed, or the carmakers hold the gain for the week. Kill: the President says he will not sign; the gain is gone by the close."
+   },
+   {
+    "beneath": "My inference, with one piece checked. e.l.f.'s annual report says it sources its products primarily from China and faced tariffs of 25% to as high as 170% on them during 2025 (under read, first-hand). The pattern of the day fits imports better than rates alone: the hardest hit sell toys, cosmetics, boots, furniture and five-dollar goods, while the grocers and Nike, which makes little in China, are flat. The builders fit rates. So I read two things at once, and the China half is the same root as themes 1 and 2. It sits oddly beside this morning's card data showing spending held up in November (t5): the fall is about what the goods will cost to bring in, not about whether people are buying. I have read only one company's sourcing; for the rest it is general knowledge I have not checked.",
+    "cause": "What changed since this morning's note (t5), when nothing in this group had moved. By midday: Boot Barn -7.6%, e.l.f. -7.6%, RH -7.0%, Five Below -6.7%, Celsius -6.4%, Kohl's -6.2%, Hasbro -5.9%, Academy -5.8%, PVH -5.4%, Target -4.7%, Macy's -4.7%, Gap -4.6%, Best Buy -4.0%, Clorox -3.4%, Ulta -3.3%, Estee Lauder -3.3%, Constellation Brands -3.2%, Dollar Tree -3.0%, Burlington -3.0% (m:BOOT, m:ELF, m:FIVE, m:CELH, m:HAS, m:ASO, m:PVH, m:TGT; c1, c2); Walmart -0.7% and Costco -1.2% barely moved, Nike is +0.5%. The builders: KB Home -4.0%, Lennar -3.4%, Pulte -1.7%, D.R. Horton -1.4%. None of the eight flagged has a filing, and the stories in their feeds are stock lists and opinion pieces (the case file); a page on Vita Coco says the staples group is down 2.0% with no company news (under read). No page I read names a cause for the day.",
+    "evidence": [
+     "t5",
+     "c1",
+     "c2",
+     "m:FIVE",
+     "m:BOOT",
+     "m:ELF",
+     "m:HAS",
+     "m:ASO",
+     "m:PVH",
+     "m:TGT",
+     "m:CELH",
+     "d:10-year yield",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://www.gurufocus.com/news/9265961/vita-coco-coco-stock-drops-102-today-as-consumer-staples-slide",
+     "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "Two candidate causes, both mine. Rates: the 10-year yield is back above 5% (under read), which is what weighed on the builders and on household budgets last week. China: the chip bill, China's promised response and a trade truce that runs out on January 10 raise the chance that tariffs on Chinese goods return, and the largest falls are in companies that buy their goods there.",
+    "members": [
+     "FIVE",
+     "BOOT",
+     "ELF",
+     "RH",
+     "KSS",
+     "HAS",
+     "ASO",
+     "PVH",
+     "TGT",
+     "M",
+     "GAP",
+     "BBY",
+     "ULTA",
+     "EL",
+     "DLTR",
+     "BURL",
+     "CELH",
+     "STZ",
+     "CLX",
+     "WMT",
+     "COST",
+     "LEN",
+     "KBH",
+     "PHM",
+     "DHI"
+    ],
+    "name": "Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%",
+    "read_through": [
+     {
+      "evidence": [
+       "p:HAS~MAT"
+      ],
+      "t": "MAT",
+      "why": "If the fall is about goods made in China, the other large toy maker shares Hasbro's exposure; it reads -1.5% against Hasbro's -5.9%, so the price does not show it: untested."
+     }
+    ],
+    "watch": "To tell the two causes apart: if the House passes the chip bill and these stocks fall further while the yield is steady, it is China; if the yield eases and they recover while the bill advances, it was rates. Kill for both: they recover by the close on no news, which would make it one day's selling in a thin week. KB Home reports on Tuesday night."
+   },
+   {
+    "beneath": "My inference. In proportion: a rise of 48.2% in a month (this morning's page) and a fall of 26.0% leave Viking about 10% above where it was a month ago (1.482 x 0.740, my arithmetic), so most of the hope is gone and not all. The upfront payment of $150 million is about 3% of Viking's market value before today ($4.6 billion in this morning's case file): a large drug company paid a thirtieth of that price for a rival drug with a finished Phase 3 trial in China. If that is now the going route into obesity, it lowers what any buyer would pay for an American developer at the same stage. That is a reading across one deal, not a finding.",
+    "cause": "This morning Viking was my first unexplained mover, -17.0% with nothing published. The cause appeared after the open: news pages report that AbbVie licensed obesity drug candidates led by RAY1225 from a Chinese developer for $150 million upfront and up to $2.05 billion in milestones (s1, s2, s3; under read). I could not read AbbVie's own release (its site refuses automated readers) and it has filed no 8-K, so the terms are press only, on three pages that agree (case 12d76717). Viking is now -26.0%, outside its 9-in-10 range (m:VKTX); MBX Biosciences -11.8% with no news of its own (m:MBX, c3), Structure -5.8%; Lilly -0.9%, Amgen -1.0%, AbbVie +0.2%.",
+    "evidence": [
+     "m:VKTX",
+     "x:VKTX",
+     "m:MBX",
+     "c3",
+     "p:MBX~VKTX",
+     "s1",
+     "s2",
+     "s3",
+     "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-abbvie-strikes-165100449.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Nothing changed in Viking's drug or its trials. What changed is the buyer: a page says the stock had risen about 50% in a month on hopes AbbVie would buy or partner with it, and AbbVie has now taken a different drug of the same kind. The stocks that fall with it are other small developers whose price held some of the same hope.",
+    "members": [
+     "VKTX",
+     "MBX",
+     "GPCR",
+     "LLY",
+     "AMGN",
+     "ABBV"
+    ],
+    "name": "Obesity drugs: Viking -26.0% after AbbVie licensed a rival drug instead; MBX -11.8% and Structure -5.8% with it",
+    "read_through": [
+     {
+      "evidence": [
+       "c3",
+       "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-plunges-abbvie-strikes-165100449.html"
+      ],
+      "t": "GPCR",
+      "why": "Another small developer of obesity drugs without a partner; if buyers can license late-stage drugs from China cheaply, its takeover value falls too. It reads -5.8%: untested."
+     }
+    ],
+    "watch": "Confirm: AbbVie's own release or filing gives the same terms; Viking ends the day below this morning's -17.0%. Kill: Viking announces a partner of its own. Its Phase 3 results are not due until the second half of 2027, so until then the price rests on deals, not data."
+   },
+   {
+    "beneath": "My inference: the session separates what is contracted from what is hoped for, as theme 4 does for Viking. The contract's price is still not in what I have read.",
+    "cause": "What changed since this morning's note (t2): Vistra added to its rise, +6.9% and outside its 2-in-3 range (m:VST), on the 20-year contract with Amazon in its filing (f:VST:1; case 4f62652c, first-hand). Constellation Energy +2.7% and Talen +2.6% rose with it. The reactor builders did not hold: Oklo +1.3% from +4.3%, Nano Nuclear +0.1% from +4.4%, NuScale -2.4% from +4.5% (the watch's readings). So this morning's inference that they rose because of the contract was weak: the owners of working plants kept the gain, the builders of future ones did not.",
+    "evidence": [
+     "t2",
+     "m:VST",
+     "x:VST",
+     "f:VST:1",
+     "s18",
+     "s19",
+     "s20"
+    ],
+    "kind": "verified",
+    "mechanism": "The contract pays an existing plant from January 2027. A reactor design funded for early work pays its builder nothing for years.",
+    "members": [
+     "VST",
+     "CEG",
+     "TLN",
+     "OKLO",
+     "SMR",
+     "NNE"
+    ],
+    "name": "Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back",
+    "watch": "Confirm: Vistra ends the day outside its 2-in-3 range. Kill: it closes back inside it."
+   }
+  ],
+  "threads": [
+   "This afternoon: the House vote on the chip export bill at about 21:00Z, and whether the machinery makers and the import-heavy retailers move on it (themes 1 and 3; case 2d7d8d07). Tonight: the close's scan, the FDA forward record (Mineralys, approved a day early), the full memory save. Tuesday: consumer confidence, Paychex, KB Home after the close. Wednesday: growth, PCE inflation, new-home sales.",
+   "This morning's unexplained, settled: Viking has its cause (theme 4). Accel's -15.3% before the open was a stray reading; it is -2.3%. CG Oncology (+0.2%) and Information Services (+0.5%) likewise. Adamas Trust is -5.0% against a dividend worth 6.1%, so about 1% higher without it.",
+   "From this morning's themes: security software (t3) stopped moving as a group (Rubrik +4.5%, SailPoint +4.8%, Tenable -3.3%, Qualys -3.6%, the rest flat), so my test of a second day of gains is failing. Bitcoin (t4) -1.6%; the miners fell with the chip stocks (MARA -6.7%, TeraWulf -5.5%, Cipher -5.1%), Strategy -0.4%, Coinbase +4.8% on headlines about a stablecoin project in Korea (not read). Mineralys +5.7% after its approval (case fb5cfaf1).",
+   "Relief names from Friday: Icahn Enterprises -10.5% after +29.4%, still nothing filed, which leaves it about 16% above Thursday's close (1.294 x 0.895); Cogent +5.9%; Xerox above. Praxis +8.1% after Friday's -13.1%; 8x8 +7.9%: neither read.",
+   "To check first-hand: AbbVie's release (case 12d76717); the two bills on Congress's own site (case 2d7d8d07 and the car bill); the sourcing of Five Below, Hasbro, RH and Boot Barn in their annual reports, to test theme 3's China half; Navient's buyback against its size; whether Smith & Wesson's shelf replaces an old one; the terms of AST SpaceMobile's partnership.",
+   "The engine's weaknesses seen again: the futures line raised a market-wide flag (+2.5%); a pre-market print made Accel the day's second largest faller this morning; Adamas Trust's dividend shows as a fall. Cars.com, the day's takeover, is not in the scan's universe."
+  ],
+  "unexplained": [
+   {
+    "t": "XRX",
+    "tried": "Xerox is +21.4%, outside its 2-in-3 range (m:XRX), with no filing since Friday and no story in its feed (EDGAR checked at midday). It rose 23.8% on Thursday, also with nothing filed (h:XRX). Two moves of over 20% in three sessions with no news is the largest thing I cannot explain today."
+   },
+   {
+    "t": "U",
+    "tried": "Unity is +9.8% (m:U) with no filing and no story that names it; it moves with Roblox today (the single above), which is a tie, not a cause."
+   },
+   {
+    "t": "SDGR",
+    "tried": "Schrodinger is +11.4% (m:SDGR) after -8.0% on Friday (h:SDGR); no filing, and its only story is a weekend recap (s29). Two of its partners are up 7% (Tempus, Ginkgo), nothing found for them either."
+   },
+   {
+    "t": "TTC",
+    "tried": "Toro is -4.1% (m:TTC), its sixth fall in a row (h:TTC), with no filing and no story; its partners are flat."
+   },
+   {
+    "t": "NOVT",
+    "tried": "Novanta is +6.7% (m:NOVT) after -5.0% on Friday (h:NOVT); no filing, no story."
+   },
+   {
+    "t": "PAYS",
+    "tried": "Paysign is +9.5% (m:PAYS); no filing, no story; a small, thinly traded stock."
+   },
+   {
+    "t": "SUPN",
+    "tried": "Supernus is +5.5% (m:SUPN), its fifth rise in six sessions (h:SUPN), again with no filing and no story; it was on last week's list of quiet climbs."
+   },
+   {
+    "t": "FRHC",
+    "tried": "Freedom Holding is -4.8% (m:FRHC); no filing, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-21T17:47:07Z",
+ "sourced": {
+  "ASTS": "press only",
+  "COCO": "press only",
+  "Carmakers higher on a bill to keep Chinese cars out: GM +4.6%, Ford +3.1%, Rivian +8.2%": "press only",
+  "Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains": "press only",
+  "NAVI": "press only",
+  "Obesity drugs: Viking -26.0% after AbbVie licensed a rival drug instead; MBX -11.8% and Structure -5.8% with it": "press only",
+  "Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back": "the company's own filing or release",
+  "RBLX": "press only",
+  "Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%": "the company's own filing or release",
+  "SANA": "the company's own filing or release",
+  "SWBI": "the company's own filing or release",
+  "TE": "the company's own filing or release"
+ }
+}
