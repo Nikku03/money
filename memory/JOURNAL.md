@@ -966,3 +966,16 @@ calls).
 - First run of `stocks_run.py` used the day cache (rounded to 32 bits), which moved three counts by one to
   four stocks; switched to the unrounded book so a re-run gives the same lines.
 - No engine code changed, nothing declared, no call made. `memory/MEMORY.md` has the section.
+
+## 2026-12-21 before the open (check 2026-12-21T1332Z)
+
+- Watch recorded at 13:32Z: 2 of 2,452 outside 9-in-10, 6 outside 2-in-3; the market-wide flag was the
+  futures line again (+2.7% against +0.5% on a news page). Desk note recorded, no calls. Explorer Version 69.
+- Four detective cases opened: 6ff0286b (lenders' shorter chip loans and Broadcom's backstop: press only,
+  but Broadcom's annual report of Dec 16 shows guarantees capped at $43bn and $29bn, first-hand), 4f62652c
+  (Vistra's 20-year supply of 1,872 MW to Amazon, first-hand), fb5cfaf1 (FDA approved Mineralys's Lohypto on
+  Dec 21, a day before the calendar's date; the FDA's own record not looked up), 23566d50 (Strategy's week:
+  $629.5M of stock sold, $68.3M into bitcoin, $328.3M into its preferred, $232.9M to cash; first-hand).
+- Unexplained: Viking -17.0% and Accel -15.3% before the open (nothing on file, no cause on any page read),
+  CG Oncology, Information Services. Adamas Trust -6.2% is its $0.30 dividend (6.1% of Friday's close).
+- Still due tonight: the full `memory save` (it timed out on Dec 19) and a new Drive set.

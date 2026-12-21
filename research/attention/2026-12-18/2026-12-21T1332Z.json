@@ -1,0 +1,634 @@
+{
+ "check": "2026-12-21T1332Z",
+ "asof": "2026-12-18",
+ "built_at": "2026-12-21T13:38:22Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 119,
+ "focus": [
+  {
+   "t": "VKTX",
+   "company": "Viking Therapeutics, Inc.",
+   "move": -0.1696699115438346,
+   "z": -3.862825509562612,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4276675468997737,
+   "parts": {
+    "surprise": 0.792,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found"
+   ],
+   "attention": 0.05081480891704864,
+   "bars": 13,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.862825509562612,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GPCR",
+      0.52,
+      0.00378
+     ],
+     [
+      "FDMT",
+      0.5,
+      -0.00402
+     ],
+     [
+      "VRDN",
+      0.44,
+      0.00928
+     ],
+     [
+      "GLUE",
+      0.44,
+      0.0099
+     ],
+     [
+      "CELC",
+      0.44,
+      0.00368
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SANA",
+   "company": "Sana Biotechnology, Inc.",
+   "move": 0.12367,
+   "z": 2.6635639500155053,
+   "wave": -0.2526099681854248,
+   "mover": false,
+   "score": 0.37833687681591294,
+   "parts": {
+    "surprise": 0.888,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.592,
+    "against": 0.972,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "moved against its wave (+2.7 usual days against a wave of -0.3)"
+   ],
+   "attention": 0.03368655879055879,
+   "bars": 3,
+   "filings": [
+    {
+     "what": "8-K 8.01",
+     "at": "2026-12-21T13:00:26Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1770121/000119312526504334 Parent Directory Name Size Last Modified 0001193125-26-504334-index-headers.html 2026-12-21 08:00:26 0001193125-26-504334-index.html 2026-12-21 08:00:26 0001193125-26-504334.txt 2026-12-21 08:00:26 0001193125-26-504334.zip 2026-12-21 08:00:26 0001193125-26-504334-index.json 2026-12-21 08:00:26 0001193125-26-504334-xbrl.zip 8916 2026-12-21 08:00:26 FilingSummary.xml 1657 2026-12-21 08:00:26 MetaLinks.json 19965 2026-12-21 08:00:26 R1.htm 41372 2026-12-21 08:00:26 report.css 2766 2026-12-21 08:00:26 sana-20261221.htm 54150 2026-12-21 08:00:26 sana-20261221.xsd 31892 2026-12-21 08:00:26 sana-20261221_htm.xml 4890 2026-12-21 08:00:26 Show.js 1084 2026-12-21 08:00:26 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-09-29",
+     "kind": "me",
+     "text": "...ly came out | |---|---|---| | EVMN | EADV late-breaker, Oct 1 | Feb 10 | | CAPR | WMS oral, Oct 3 | late 2025 \u2014 and the FDA advisory committee voted **9\u20133 against** on July 29 | | SANA | EASD symposium | one patient, already published in NEJM |..."
+    }
+   ],
+   "pond": {
+    "wave": -0.2526099681854248,
+    "own": 2.6635639500155053,
+    "how": "against its wave",
+    "from": [
+     [
+      "VKTX",
+      -0.24
+     ],
+     [
+      "ADAM",
+      -0.02
+     ],
+     [
+      "ACEL",
+      0.01
+     ]
+    ],
+    "reaches": [
+     [
+      "CRSP",
+      0.55,
+      0.01553
+     ],
+     [
+      "BEAM",
+      0.51,
+      0.01041
+     ],
+     [
+      "RXRX",
+      0.49,
+      0.01554
+     ],
+     [
+      "DYN",
+      0.48,
+      0.00532
+     ],
+     [
+      "NTLA",
+      0.47,
+      0.01546
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LRCX",
+   "company": "LAM RESEARCH CORP",
+   "move": -0.01461,
+   "z": -0.9725220694398685,
+   "wave": 0.20309560000896454,
+   "mover": false,
+   "score": 0.2810435057866557,
+   "parts": {
+    "surprise": 0.324,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ],
+   "attention": 0.014974081655437772,
+   "bars": 11,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "... Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesd..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...ported) AI hardware: Micron \u22126.1% pre-open, chips \u22121% to \u22123%; Micron's 10-Q shows $13.8bn of customer deposits in the quarter. Members: MU SNDK NVDA AMD AVGO INTC WDC STX SMCI TER LRCX AMAT KLAC MRVL COHR TTMI AEHR DELL CRWV IREN CRDO ALAB FN JBL ORCL AAPL MSFT GOOGL AMZN SHAZ. Read-through LRCX, CRWV (untested). Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close, which is 0.7% away, and the chip..."
+    }
+   ],
+   "pond": {
+    "wave": 0.20309560000896454,
+    "own": -0.9725220694398685,
+    "how": "with the water",
+    "from": [
+     [
+      "ACEL",
+      0.12
+     ],
+     [
+      "ADAM",
+      0.07
+     ],
+     [
+      "VKTX",
+      0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "AMAT",
+      0.88,
+      -0.00993
+     ],
+     [
+      "KLAC",
+      0.83,
+      -0.00995
+     ],
+     [
+      "MKSI",
+      0.79,
+      -0.00375
+     ],
+     [
+      "ONTO",
+      0.77,
+      0.00372
+     ],
+     [
+      "TER",
+      0.74,
+      -0.00558
+     ]
+    ]
+   }
+  },
+  {
+   "t": "ADAM",
+   "company": "ADAMAS TRUST, INC.",
+   "move": -0.062195121951219574,
+   "z": -3.0155993061084336,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.27768936374769637,
+   "parts": {
+    "surprise": 0.043,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.669,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "11 stocks moved closely with it over the year"
+   ],
+   "attention": 0.014561333618971845,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.0155993061084336,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "DX",
+      0.63,
+      0.00199
+     ],
+     [
+      "MFA",
+      0.61,
+      0.00475
+     ],
+     [
+      "CIM",
+      0.6,
+      0.00305
+     ],
+     [
+      "NLY",
+      0.59,
+      0.00057
+     ],
+     [
+      "EFC",
+      0.59,
+      0.00623
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": -0.00993,
+   "z": -0.8160792916759542,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2680066076396629,
+   "parts": {
+    "surprise": 0.272,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "124 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ],
+   "attention": 0.013432538355606866,
+   "bars": 13,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.8160792916759542,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      -0.01461
+     ],
+     [
+      "KLAC",
+      0.84,
+      -0.00995
+     ],
+     [
+      "ONTO",
+      0.79,
+      0.00372
+     ],
+     [
+      "MKSI",
+      0.77,
+      -0.00375
+     ],
+     [
+      "UCTT",
+      0.72,
+      -0.00899
+     ]
+    ]
+   }
+  },
+  {
+   "t": "OSPN",
+   "company": "OneSpan Inc.",
+   "move": 0.02677,
+   "z": 0.7924050982812467,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2660337581901039,
+   "parts": {
+    "surprise": 0.264,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "50 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ],
+   "attention": 0.01321350730355949,
+   "bars": 11,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...rred) \"Security software and the sellers of IT services: +5% to +10% with nothing on file, on analysts' outlooks for 2027; ePlus +6.7% with its group\". Members: RPD ATEN TENB QLYS OSPN FTNT FFIV CSCO PANW CRWD ZS OKTA S RBRK SAIL ACN CTSH EPAM IBM SSNC CDW PLUS NSIT SCSC CNXN. Watch: \"Confirm (a view, not a Friday): the security stocks hold most of the gain on Monday while everyday business software lags again ... Kill: the gain is most..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...HAZ +0.0; DRI +6.0, BLMN +2.3, TXRH +2.6, CAKE +0.5, EAT +2.9, DIN +5.0, BJRI +3.6, JACK +15.4, CCL +6.5, RCL +5.9, NCLH +7.0, NKE \u22126.6; RPD +7.4, ATEN +9.1, TENB +7.8, QLYS +6.5, OSPN +8.4, FTNT +5.8, FFIV +2.7, CSCO +4.6, PANW +4.6, CRWD +5.8, ZS +5.8, OKTA +5.2, S +6.1, ACN +3.8, CTSH +2.7, EPAM +2.9, IBM +2.1, SSNC +5.7, CDW +3.2, PLUS +5.7, NSIT +4.6, SCSC +4.8, CNXN +2.0; LEN \u22123.1, KBH \u22122.6, MTH \u22123.4, NVR \u22123.2, PHM \u22121.0, DHI \u22121.3,..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...8-K results Dec 17 22:13Z; was \u22125.0% pre-open), COCO +8.5, JACK +14.9, TENB +9.1, VTOL +8.0, CHTR +7.1, CSCO +5.5, RPD +10.6, RCL +6.4 (Carnival's bookings), GRND +7.7, SUPN +6.5, OSPN +6.7, COKE +5.2, SSNC +5.1, FTNT +6.5, BCO +4.7, FFIV +6.4. \"Among the scan's likeliest 20%+ days, new filings: TE -13.6% (share-sale filing (424B5) at 2026-12-18T12:32Z); SHAZ +3.4% (8-K 1.01 at 2026-12-18T12:00Z); SLNH +3.0% (...)\"...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.7924050982812467,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "DOCU",
+      0.61,
+      0.00521
+     ],
+     [
+      "AVPT",
+      0.57,
+      0.00052
+     ],
+     [
+      "S",
+      0.56,
+      0.0207
+     ],
+     [
+      "FRSH",
+      0.55,
+      0.00552
+     ],
+     [
+      "OKTA",
+      0.54,
+      0.03042
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "KLAC",
+   "score": 0.2658222306189522,
+   "attention": 0.013190235977562042,
+   "reasons": [
+    "95 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "ACEL",
+   "score": 0.25683262056194717,
+   "attention": 0.012238215085091042,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MARA",
+   "score": 0.25643770185085335,
+   "attention": 0.012198005451722262,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin-linked stocks, two groups again: the miners that also host AI computers +5% to +8% with CoreWeave, the holders of bitcoin flat; then bitcoin +4.9% after the close'"
+   ]
+  },
+  {
+   "t": "COCO",
+   "score": 0.2539758546105609,
+   "attention": 0.011950308060192002,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "BRX",
+   "score": 0.2532120995508182,
+   "attention": 0.011874490356388297,
+   "reasons": [
+    "94 stocks moved closely with it over the year",
+    "moved against its wave (+1.2 usual days against a wave of -0.3)"
+   ]
+  },
+  {
+   "t": "SCSC",
+   "score": 0.2515536862554198,
+   "attention": 0.011711512364974728,
+   "reasons": [
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.2493736154908133,
+   "attention": 0.011500667354093776,
+   "reasons": [
+    "62 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.24825790133140044,
+   "attention": 0.011394234096953728,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "DFH",
+   "score": 0.24779594004183358,
+   "attention": 0.011350454294438149,
+   "reasons": [
+    "75 stocks moved closely with it over the year",
+    "in the last note's theme 'Big purchases on credit: the home builders ended lower on an up day, Winnebago closed back at -6.0% after cutting its year, Dream Finders -13.2%; CarMax +7.0% is the exception'"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.24542673848605545,
+   "attention": 0.011128556059452243,
+   "reasons": [
+    "60 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "RPD",
+   "score": 0.2408645004439562,
+   "attention": 0.010713405121240516,
+   "reasons": [
+    "54 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ]
+  },
+  {
+   "t": "INTC",
+   "score": 0.23921859636458873,
+   "attention": 0.010567464616182869,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "SNDK",
+   "score": 0.237978299912335,
+   "attention": 0.010458803890883377,
+   "reasons": [
+    "36 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "STX",
+   "score": 0.23741396822914096,
+   "attention": 0.010409734076498419,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.23554350415850228,
+   "attention": 0.010248733497258123,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "OKTA",
+   "score": 0.23466173323243422,
+   "attention": 0.010173700881226171,
+   "reasons": [
+    "31 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ]
+  },
+  {
+   "t": "ACN",
+   "score": 0.23429700144609233,
+   "attention": 0.010142825559241665,
+   "reasons": [
+    "156 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ]
+  },
+  {
+   "t": "WDC",
+   "score": 0.23366337733196615,
+   "attention": 0.010089410547179298,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\""
+   ]
+  },
+  {
+   "t": "KKR",
+   "score": 0.2332389626102579,
+   "attention": 0.010053789456711095,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme 'Relief split in two: Arbor gave back most of its day (+2.0% from +16.3%) while Icahn Enterprises +29.4%, Cogent +12.5%, Uniti +9.4% and the quantum stocks +11% to +17% went further, still with nothing on file'"
+   ]
+  },
+  {
+   "t": "S",
+   "score": 0.23275430309155826,
+   "attention": 0.01001326580619072,
+   "reasons": [
+    "39 stocks moved closely with it over the year",
+    "in the last note's theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half'"
+   ]
+  }
+ ]
+}

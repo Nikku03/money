@@ -1,0 +1,436 @@
+{
+ "asof": "2026-12-18",
+ "at": "2026-12-21T13:32:01Z",
+ "calls": [],
+ "case_sha": "40740d0cde0a87b4",
+ "check": "2026-12-21T1332Z",
+ "claims_noted": 10,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -1.7% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -0.5% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil -0.1% since the close (its usual day: 3.7%)"
+  },
+  "h:COCO": {
+   "text": "COCO against the market, last sessions: 12-14 +3.9%, 12-15 +2.8%, 12-16 -1.9%, 12-17 +0.2%, 12-18 +5.1%; flagged before: 12-18 17:34Z +8.5%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.6%, Nasdaq 100 (QQQ) +0.3%, Russell 2000 (IWM) +0.4%, S&P 500 futures +2.7%, VIX -0.1% (before the open)"
+  },
+  "m:ADAM": {
+   "text": "ADAM (ADAMAS TRUST, INC.; Real Estate Investment Trusts) -6.2% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:COCO": {
+   "text": "COCO (Vita Coco Company, Inc.; Beverages) -5.5% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "s2": {
+   "text": "2026-12-21T11:45Z finance.yahoo.com: BTIG Sees 38% Upside in Vita Coco Stock Despite Slump -- A fast-growing beverage brand faces a crucial profitability test.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/btig-sees-38-upside-vita-114548726.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-20T21:06Z finance.yahoo.com: Vita Coco Stock Gets BTIG Buy Backing On Margin Relief \u0986\u09b6\u09be -- Vita Coco Company recently drew fresh attention after BTIG analyst Owen Benett initiated coverage, pointing to current margin pressure from higher shipping and packaging costs as a key issue for the beverage producer. The focus on easing cost headwinds highlights how Vita Coco Company's future earnings power may hinge more on supply chain efficiency than on category demand alone. We will look at h",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vita-coco-stock-gets-btig-210653573.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-19T0416Z), theme \"AI hardware: memory ended lower (Micron -6.2%, SanDisk -4.4%) but above its midday lows, and Micron finished above Wednesday's close; the buyers of chips rose\": How the day settled the midday note's first theme (t1). The selling stayed inside memory and eased into the close. By my reading of the closing prices: Micron -6.2% (it was -7.9% at midday), SanDisk -4.4% (-9.0%), Western Digital -3.9%, Seagate -2.7%, Credo -4.4%, Applied Optoelectronics -4.9%, Te"
+  },
+  "t2": {
+   "text": "the last note (2026-12-19T0416Z), theme 'Households that still spend held to the close: Darden +6.0%, the cruise lines +5.9% to +7.0%, Jack in the Box +15.4%; Nike -6.6% is the other side': How the day settled the midday note's second theme (t2). My test read: confirmed if Darden ends the day outside its 9-in-10 range and the cruise lines hold through the close. Both held. Darden closed +6.0% against a range of -3% to +4% in Thursday's scan (t2); Carnival +6.5%, Royal Caribbean +5.9%, Norwegian "
+  },
+  "t3": {
+   "text": "the last note (2026-12-19T0416Z), theme 'Security software kept its gains to the close (+4.6% to +9.1%) and a page now gives a cause: a third bank note in two days; the sellers of IT services kept about half': How the day settled the midday note's third theme (t3), which I had marked inferred because no source named a cause. One does now: a market wrap says security stocks were among the top gainers after a bank wrote of a golden age for security software (under read). That is the third such not"
+  },
+  "t4": {
+   "text": "the last note (2026-12-19T0416Z), theme 'Big purchases on credit: the home builders ended lower on an up day, Winnebago closed back at -6.0% after cutting its year, Dream Finders -13.2%; CarMax +7.0% is the exception': How the day settled the midday note's fourth theme (t4). The builders did not catch up; they ended worse than at midday: Meritage -3.4%, NVR -3.2%, Lennar -3.1%, KB Home -2.6%, D.R. Horton -1.3%, Pulte -1.0%, Toll flat, in a market up about 1.5%, with the 10-year yield unchanged a"
+  },
+  "t6": {
+   "text": "the last note (2026-12-19T0416Z), theme 'Bitcoin-linked stocks, two groups again: the miners that also host AI computers +5% to +8% with CoreWeave, the holders of bitcoin flat; then bitcoin +4.9% after the close': How the day settled the midday note's sixth theme (t6). By my reading of the closing prices the miners rose most: CleanSpark +8.4%, MARA +7.2%, Riot +5.0%, beside CoreWeave +7.6% and IREN +7.5% in theme 1; Galaxy and SharpLink +3.8%; the holders and brokers barely moved: Strive +2.4%, "
+  },
+  "x:ADAM": {
+   "text": "ADAM: the market carried +0.5% (beta 0.90); 10-year yield carried -0.0% (-15.88% per point, t -5.8); its industry (Real Estate Investment Trusts, 116 stocks) moved +0.0%; left over after the market and its drivers -6.7%"
+  }
+ },
+ "note": {
+  "backdrop": "Before Monday's open (read at 13:32Z), the first session of a short week. A quiet morning by the scan's measure: of 2,452 stocks two are outside their 9-in-10 range and six outside their 2-in-3 range (k). The funds read S&P 500 +0.6%, Nasdaq 100 +0.3%, Russell 2000 +0.4%, with the VIX -0.1% (k). The watch flagged a market-wide move; I do not take it as one. It comes from the watch's own futures line (+2.7%), the known line that counts from an older bar, while a live news page gives S&P 500 futures +0.5%, Nasdaq 100 futures +0.4% and Dow futures +0.4% (under read), which agrees with the funds. The drivers' lines: oil -0.1%, gold -0.5%, bitcoin -1.7%, the dollar -0.1%, the 10-year yield unchanged (d:oil, d:gold, d:bitcoin, d:dollar, d:10-year yield); the news page's header had crude a little higher and bitcoin about 4% lower on the day, a different starting bar. What drives the morning, as sources report it: the largest technology companies lead (a wire story has Alphabet +3.8% before the open, Meta +2.8%, Tesla +1.8%, Nvidia +1.3%, with Micron and AMD little changed; under read), and Nasdaq 100 futures are at a five-week high. Three things sit behind the tape. On Sunday the Senate voted to strengthen export controls on advanced chips to China, and the package goes to the House (under read). Oil rose last week by about 6% as attacks in the Middle East stepped up (under read). And rates: traders put the chance of a rate rise in January at nearly 83%, and Wednesday's growth and inflation figures could, as the page puts it, cement expectations for at least two more rises next year (under read). The same wire story notes that the S&P 500 is still on pace for a fourth straight monthly decline despite last week's recovery. The Nasdaq-100 changes take effect today. Thursday is by custom a half session and Friday is closed, so this week's prices will rest on thinner trading than usual.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "d:10-year yield",
+   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-21T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-21T09:00:00Z",
+    "quote": "the US Senate voted to strengthen export controls on advanced semiconductors to China",
+    "says": "A live market page on Monday morning: S&P 500 futures +0.5%, Dow +0.4%, Nasdaq 100 +0.4%. On Sunday the Senate voted to strengthen export controls on advanced semiconductors to China; the package heads to the House, expected to take it up quickly. Oil extended last week's 6% gain as attacks in the Middle East stepped up. Wednesday brings third-quarter growth and November's PCE inflation, which could cement expectations for at least two more rate rises next year. A bank's internal data shows card spending per household +5.2% from a year earlier in November (+4.7% without gasoline), lower-income households +5.9%, middle +5%, higher +4.6%. A bank strategist's report warns AI infrastructure spending could be a bubble that pops in 2027 (a view).",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T12:52:00Z",
+    "quote": "Vistra rose 5% after the power producer signed a joint development agreement with",
+    "says": "A wire story before the open: Nasdaq 100 futures at a five-week high; Alphabet +3.8% in premarket trading, Meta +2.8%, Tesla +1.8%, Nvidia +1.3%, Micron and AMD muted; the S&P 500 on pace for its fourth straight monthly decline; markets price a nearly 83% chance of a quarter-point rate rise in January; Vistra rose 5% after signing a joint development agreement with X-energy, whose shares rose 11.9%. It gives no cause for Alphabet's or Meta's rise.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html"
+   },
+   {
+    "direction": "up",
+    "quote": "a total of 1,872 MW of carbon-free energy, capacity, and attributes from the Company",
+    "says": "Vistra's 8-K: a 20-year agreement to supply Amazon a total of 1,872 MW of carbon-free energy, capacity and attributes from its Beaver Valley nuclear plant, beginning January 1, 2027 and ramping fully by January 1, 2029; and agreements with Amazon and X-energy on a 960-MW small modular reactor project, which it says require minimal investment by Vistra.",
+    "ticker": "VST",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "$68.3 million in net proceeds from MSTR Stock sales were used to fund bitcoin purchases",
+    "says": "Strategy's 8-K for December 14 to 20: it sold 10,933,462 of its shares for net proceeds of $629.5 million; $328.3 million went to buying back its STRC preferred stock, $68.3 million to buying 1,500 bitcoin at an average of $45,551, and $232.9 million to cash. It holds 855,000 bitcoin bought for $64.42 billion, an average of $75,340.",
+    "ticker": "MSTR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T11:31:00Z",
+    "quote": "expected earnings improvement initiatives and the expected incremental EBITDA contributions",
+    "says": "Thor's 8-K (cover only read): it furnished a press release and slides that outline its strategic vision, its expected earnings improvement initiatives and their expected contributions over five years through fiscal 2031. The exhibits were not read.",
+    "ticker": "THO",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000044/tho-20261221.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T13:00:00Z",
+    "quote": "investigational new drug application to initiate a Phase 1/2 clinical trial of SC451",
+    "says": "Sana's 8-K: the FDA cleared its application to begin a Phase 1/2 trial of SC451, a cell therapy for type 1 diabetes; the first trial site is open. The filing does not mention a financing.",
+    "ticker": "SANA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "common stockholders of record as of the close of business on December 21, 2026",
+    "says": "Adamas Trust's 8-K of December 10: a regular quarterly cash dividend of $0.30 a share, payable January 28, 2027 to common stockholders of record at the close of business on December 21, 2026.",
+    "ticker": "ADAM",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1273685/000127368526000080/nymt-20261210.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T12:06:00Z",
+    "quote": "(lorundrostat) for the treatment of hypertension in combination with other antihypertensive medications to lower blood pressure in adults who are not adequately controlled",
+    "says": "Mineralys's 8-K: on December 21 it announced that the FDA approved Lohypto (lorundrostat) for hypertension, with other blood-pressure medicines, in adults who are not adequately controlled; the list price of a 30-tablet bottle will be $900; its board adopted a new code of conduct for its move to a commercial-stage company.",
+    "ticker": "MLYS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-18T22:19:00Z",
+    "quote": "election to redeem $10.0 million in aggregate principal amount of the Notes outstanding",
+    "says": "Oxford Square's 8-K of Friday night: it will redeem $10.0 million of its $65.5 million of 5.50% notes due 2028 on January 19, 2027, at par plus accrued interest.",
+    "ticker": "OXSQ",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026130998/ea0316017-01_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-16T21:55:00Z",
+    "quote": "The maximum potential liability under the RVGs is capped at $43 billion",
+    "says": "Broadcom's annual report for the year to November 1, 2026: it has helped customers finance AI racks built on its custom chips. Under an October 2026 arrangement it guarantees the lenders of an entity that buys the racks and leases them over five years, capped at $43 billion and expected to peak near $40 billion in its second fiscal quarter of 2028, with nothing outstanding yet; the lessee may also issue it convertible notes of up to $42 billion solely to fund its lease payments. Under a June 2026 agreement it guarantees five-year leases with another leasing entity, capped at $29 billion and expected to peak near $28 billion by its third fiscal quarter of 2027; $1.5 billion was outstanding. It also committed up to $15.7 billion of loans to a customer for rack purchases. It calls the guarantees contingent liabilities with a low probability of being triggered, and lists them among its risks, noting that AI customers with constrained capital have sought such financing. No customer is named.",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T12:18:29Z",
+    "quote": "Neither company has confirmed the report.",
+    "says": "A news page reporting what a newspaper reported today: lenders financing a large AI lab's chips want loans as short as three years, down from five, repaid by the time the equipment leases end; Broadcom agreed to backstop most of the financing for the custom chip it built with the lab; chip-backed borrowing has passed $230 billion; the lab plans to spend $600 billion through 2030, is losing about $45 billion this year and has no credit rating. Neither company has confirmed it, and no size is given for the backstop. The page has Broadcom up a fraction and Oracle +5.3% before the open and says nothing links either move to the report.",
+    "ticker": "AVGO",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T13:30:00Z",
+    "quote": "attributing the recovery to easing concerns over artificial intelligence (AI) data centre financing",
+    "says": "A news page on a broker's note: the six nuclear stocks the broker covers had a median gain of 18% last week against 3.3% for the S&P 500, which the broker puts down to easing worry about the financing of AI data centres rather than to better prospects; they are still down 67% in the year; the broker doubts how much of the projected electricity demand will appear.",
+    "tier": "opinion",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T12:44:36Z",
+    "quote": "The stock had climbed 48.2% over the past month",
+    "says": "A market-data page: Viking Therapeutics was 15.2% below Friday's close at 7:42 a.m. New York time on about 335,000 shares, after rising 48.2% over the past month. It gives no cause.",
+    "ticker": "VKTX",
+    "tier": "reported",
+    "url": "https://unusualwhales.com/news/viking-therapeutics-stock-falls-premarket-2026-12-21"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Nothing happened to the company. The watch makes no allowance for a dividend date, so a large dividend shows as a move; left over after the dividend is about -0.1%.",
+    "cause": "Adamas Trust reads -6.2% before the open, outside its 2-in-3 range, with no filing and no story (m:ADAM). The cause is its dividend. Its 8-K of December 10 (under read) set a quarterly dividend of $0.30 for holders of record at the close of December 21, so from today the shares trade without it. The dividend is 6.1% of Friday's close (my arithmetic from the bank's price), which is the fall.",
+    "evidence": [
+     "m:ADAM",
+     "x:ADAM",
+     "https://www.sec.gov/Archives/edgar/data/1273685/000127368526000080/nymt-20261210.htm"
+    ],
+    "kind": "verified",
+    "t": "ADAM"
+   },
+   {
+    "beneath": "My inference: a rise on a broker's opinion with no company news is being reversed, possibly on few trades before the open. No source says so.",
+    "cause": "Vita Coco reads -5.5% before the open, outside its 2-in-3 range (m:COCO), with no filing. It rose 5.1% on Friday after a broker began covering it with a buy rating (s2, s3; h:COCO). The morning's reading takes that back: 1.051 x 0.945 leaves it about 0.7% below Thursday's close (my arithmetic).",
+    "evidence": [
+     "m:COCO",
+     "h:COCO",
+     "s2",
+     "s3"
+    ],
+    "kind": "inferred",
+    "t": "COCO"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference. Friday's note ended on the thought that the risk in AI hardware had moved from the sellers' order books to their customers' funding. This morning's report, if true, is the next step of the same thing: the lenders will carry less of it (three years, not five), so the supplier carries more. Nothing is lost; the risk moves from the banks onto Broadcom's own balance sheet, where its annual report already shows up to $72 billion of guarantees against a customer base it does not name. That would explain why Broadcom did not move: the guarantees were disclosed five days ago. And it would explain why the buyers of computing rise: a financing that closes on harder terms still closes. A broker's note makes the same reading of last week, that the rebound was fear about AI financing easing rather than prospects improving (a view, under read). What this leaves fragile is the supplier's exposure to a single unrated customer, which is exactly what its risk section says. None of this is stated by a source as the cause of today's prices.",
+    "cause": "What changed since Friday night's note (t1). In prices, by the watch's readings before the open: the split of Friday continues. The companies that buy chips are higher (Alphabet +3.5%, Oracle +3.5%, CoreWeave +2.4%, IREN +2.1%, Meta +2.0%, Nvidia +2.0%, Microsoft +1.3%, Amazon +1.3%), memory has stopped falling (Micron -0.1%, SanDisk -1.1%, Western Digital -0.2%), and the makers of chip machinery are lower on an up morning (Lam -1.5%, Applied Materials -1.0%, KLA -1.0%, Teradyne -0.6%), with Qualcomm -1.6% and Texas Instruments -0.9%. In news, two pieces. First, on Sunday the Senate voted to strengthen export controls on advanced chips to China, and the package goes to the House (under read). No page I read ties the machinery makers' slip to it; that link is mine. Second, a news page reports that a newspaper reported today that lenders financing a large AI lab's chips want loans of three years instead of five, repaid by the end of the equipment leases, and that Broadcom agreed to backstop most of the financing for the custom chip it built with the lab; neither company has confirmed it and no size is given (under read; I could not read the newspaper, which is behind a paywall). I checked what can be checked first-hand: Broadcom's annual report, filed December 16, already discloses that it guarantees the lenders of AI racks built on its chips under two arrangements capped at $43 billion and $29 billion, $72 billion together (my sum), with $1.5 billion outstanding at November 1, and a separate commitment to lend a customer up to $15.7 billion (under read). It names no customer. So the structure is on file; the new terms and the customer's name are press only (case 6ff0286b: one of three parts first-hand). Broadcom reads -0.2%. I found no cause for Alphabet's and Meta's rise on the pages I read; a headline on Alphabet's AI assistant was not read.",
+    "evidence": [
+     "t1",
+     "k",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+     "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html"
+    ],
+    "kind": "reported",
+    "mechanism": "The chain runs from the lab that rents the computing, to the company that owns the racks, to the lenders who paid for them, to the chip maker that sold them. If the lenders shorten the loans, the rent has to repay them faster, and someone with a stronger balance sheet has to stand behind the difference. The filing shows the chip maker doing that. Export controls reach the machinery makers separately, through what they may sell to Chinese chip plants.",
+    "members": [
+     "GOOGL",
+     "META",
+     "MSFT",
+     "AMZN",
+     "ORCL",
+     "NVDA",
+     "AVGO",
+     "AMD",
+     "MU",
+     "SNDK",
+     "WDC",
+     "STX",
+     "INTC",
+     "MRVL",
+     "QCOM",
+     "TXN",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "TER",
+     "CRWV",
+     "IREN",
+     "DELL"
+    ],
+    "name": "AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+       "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/"
+      ],
+      "t": "AVGO",
+      "why": "If lenders will carry less of an AI lab's debt, the supplier that guarantees it carries the lab's credit; its annual report puts the caps at $72 billion together. Before the open the price shows no concern: untested."
+     },
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+      ],
+      "t": "LRCX",
+      "why": "Tighter export controls on advanced chips to China would reach the makers of chip machinery, which sell to Chinese plants; the bill has passed one chamber only: untested."
+     }
+    ],
+    "watch": "Confirm (the risk is moving to suppliers): Broadcom or the lab confirms the backstop; another supplier discloses guarantees or loans to its customers; the machinery makers keep lagging the chip buyers through the week as the House takes up the export bill. Kill: either company denies the report; the machinery makers recover by the close; the House sets the bill aside. I will read the close, since readings before the open in a holiday week rest on few trades."
+   },
+   {
+    "beneath": "My inference, and it connects to theme 1. On the same morning a newspaper reports lenders cutting an AI lab's chip loans from five years to three, Amazon signs for nuclear power for twenty. The difference is who is paying: a company with its own cash signs for decades, while debt that rests on an unrated lab's rent gets shorter. So the build is not slowing so much as sorting by the strength of the payer. For Vistra the filing's price terms are missing, so I cannot say what the contract is worth to it.",
+    "cause": "New this morning. Vistra's 8-K (under read; case 4f62652c, first-hand): a 20-year agreement to supply Amazon a total of 1,872 MW from its Beaver Valley nuclear plant, beginning January 1, 2027 and ramping fully by January 1, 2029, and agreements with Amazon and X-energy on a 960-MW small modular reactor project that it says need minimal investment from Vistra. A wire story has Vistra +5% and X-energy +11.9% before the open (under read); the watch reads Vistra +5.0%, and with it Oklo +4.3%, NuScale +4.5%, Nano Nuclear +4.4%, Centrus +3.1%, Constellation +1.3%, Talen +0.6%, NRG +0.9%. The contract is verified; that the reactor builders rise because of it is my inference, and a broker's note published this morning gives another reason for their week (easing worry about AI financing; a view, under read).",
+    "evidence": [
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+     "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html"
+    ],
+    "kind": "verified",
+    "mechanism": "A plant that already runs gets a buyer for two decades at terms the filing does not give; the same buyer funds a new reactor design on the site. For the builders of small reactors, none of which sells power yet, it is one more large customer putting money behind the design of one of them.",
+    "members": [
+     "VST",
+     "CEG",
+     "TLN",
+     "NRG",
+     "OKLO",
+     "SMR",
+     "NNE",
+     "LEU",
+     "AMZN"
+    ],
+    "name": "Power for AI: Vistra +5.0% on a 20-year contract to sell Amazon 1,872 MW of nuclear power, and the small reactor builders +3% to +4.5% with it",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+      ],
+      "t": "CEG",
+      "why": "The largest owner of nuclear plants would gain most if more such contracts follow; it reads +1.3%, a quarter of Vistra's move: untested."
+     }
+    ],
+    "watch": "Confirm: Vistra holds its rise through the session and the contract's price appears in an exhibit or on a call. Kill: Vistra gives it back by the close, which would say the news was expected. The reactor builders move several times the market on any day, so their rise alone confirms nothing."
+   },
+   {
+    "beneath": "My inference: nothing was added to what is known about these companies over the weekend, so the second day of gains is buying that follows price and opinion. That can run for some days and can also end without news. The readings are from before the open in a holiday week and may rest on few trades.",
+    "cause": "What changed since Friday night's note (t3): my test there was whether the security stocks would hold most of Friday's +4.6% to +9.1% on Monday. Before the open they add to it, by the watch's readings: Rapid7 +3.0%, Okta +3.0%, OneSpan +2.7%, Qualys +2.7%, Tenable +2.5%, Rubrik +2.2%, Palo Alto +2.1%, SentinelOne +2.1%, A10 +2.1%, Zscaler +2.0%, CrowdStrike +1.8%, SailPoint +1.7%, Fortinet +1.6%, F5 +1.3%; the resellers ScanSource +4.4% and Insight +3.2%; Cisco -0.2%. No filing and no page I read this morning gives a new cause; Friday's was a third bank note in two days (t3). So the cause stands as it did: analysts' notes, not company news.",
+    "evidence": [
+     "t3",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "A group bid up on brokers' outlooks for next year, with buyers still arriving on the next session. The stocks moved closely together over the year, so one being bought lifts the readings of the others.",
+    "members": [
+     "RPD",
+     "OKTA",
+     "OSPN",
+     "QLYS",
+     "TENB",
+     "RBRK",
+     "PANW",
+     "S",
+     "ATEN",
+     "ZS",
+     "CRWD",
+     "SAIL",
+     "FTNT",
+     "FFIV",
+     "SCSC",
+     "NSIT",
+     "CSCO"
+    ],
+    "name": "Security software adds to Friday's gains before the open (+1.3% to +3.0%), with no new source",
+    "watch": "Confirm: the group ends Monday higher again. Kill: it ends below Friday's close, which would say Friday's rise was a one-day reaction to the notes. A company's own news (an order, an outlook) would change the kind of this theme from inferred."
+   },
+   {
+    "beneath": "My inference: with bitcoin about 40% below what the company paid on average (45,551 against 75,340), it is using new share sales to shrink its fixed obligations and hold dollars rather than to add coins. That is what a company does when it is protecting its ability to pay, and it removes the steadiest buyer from the market for now. One week's filing is not a change of policy; the next weekly filing will say whether it is.",
+    "cause": "What changed since Friday night's note (t6), when bitcoin had risen 4.9% after the close: it is lower again, -1.7% by the watch's line (d:bitcoin) and about 4% lower on the day by a page's header. The holders and miners read Strategy -1.4%, MARA -2.8%, SharpLink -0.9%, BitMine -0.8%, Coinbase -0.5%, Riot -0.3%, and the miners that also host AI computers a little higher (CleanSpark +0.3%, Cipher +0.4%, TeraWulf +0.4%, Hut 8 +0.9%). New on file is Strategy's weekly 8-K (under read; case 23566d50, first-hand): in the week to December 20 it sold 10.9 million of its shares for $629.5 million net. Of that, $328.3 million bought back its own preferred stock, $232.9 million went to cash and $68.3 million bought 1,500 bitcoin at an average of $45,551. The three parts add to the total. It holds 855,000 bitcoin at an average cost of $75,340.",
+    "evidence": [
+     "t6",
+     "d:bitcoin",
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "The largest corporate holder of bitcoin funds itself by selling shares. Until now the proceeds bought bitcoin; this week 52% went to retiring its preferred stock, 37% to dollars and 11% to bitcoin (my arithmetic on the filing's figures).",
+    "members": [
+     "MSTR",
+     "MARA",
+     "RIOT",
+     "COIN",
+     "BMNR",
+     "SBET",
+     "CLSK",
+     "CIFR",
+     "WULF",
+     "HUT",
+     "GLXY"
+    ],
+    "name": "Bitcoin and its holders: bitcoin -1.7%; Strategy sold $629.5 million of its stock in a week and put about a ninth of it into bitcoin",
+    "watch": "Confirm: next Monday's filing again shows most proceeds going to preferred stock and cash. Kill: it returns to putting most of the proceeds into bitcoin."
+   },
+   {
+    "beneath": "My inference: card spending of +5.2% is in dollars, and prices rose over the year too, so the real gain is smaller; the page does not give it. Lower-income households leading is what one would see if wages at the bottom are keeping up, and also if more is going on cards. I cannot tell which from this page. KB Home on Tuesday night is the next first-hand reading of financed purchases.",
+    "cause": "What changed since Friday night's notes (t2, t4): little in prices. Darden -0.4%, Carnival flat, Norwegian -0.5%, Nike -0.5%, Jack in the Box +1.4%; the builders between -0.1% and +0.4% (Lennar +0.1%, KB Home -0.1% a day before its report), Dream Finders +3.5% after Friday's -13.2%, Winnebago +1.3%, CarMax +0.6%, Thor flat (the watch's readings). Two new pieces. A live page carries a bank's card data: spending per household rose 5.2% from a year earlier in November, 4.7% without gasoline, with lower-income households +5.9%, middle +5% and higher +4.6% (under read). And Thor filed an 8-K this morning with a release and slides on its strategy and expected earnings improvements through fiscal 2031; I read the cover only, and the stock has not moved (under read).",
+    "evidence": [
+     "t2",
+     "t4",
+     "k",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://www.sec.gov/Archives/edgar/data/730263/000073026326000044/tho-20261221.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "The card data is the same split Friday's notes drew from Darden against Lennar and Winnebago: everyday spending holds while purchases that need a loan wait on rates.",
+    "members": [
+     "DRI",
+     "CCL",
+     "NCLH",
+     "NKE",
+     "JACK",
+     "LEN",
+     "KBH",
+     "DHI",
+     "DFH",
+     "WGO",
+     "THO",
+     "KMX"
+    ],
+    "name": "Households and big purchases: nothing moved before the open; a bank's card data says spending held up in November, led by lower-income households",
+    "watch": "Confirm (financed purchases still weak): KB Home cuts its delivery plan or its prices on Tuesday night; new-home sales on Wednesday fall. Kill: KB Home holds its plan and the builders rise on it. Thor's slides, once read, may say what it expects of demand through 2031."
+   }
+  ],
+  "threads": [
+   "This week: today the Nasdaq-100 changes take effect (a wire story has the largest newcomer 2.7% lower before the open); Tuesday December 22: consumer confidence, Paychex before the open, KB Home after the close, SS&C joins the MidCap 400; Wednesday December 23: third-quarter growth, November's PCE inflation, durable goods, new-home sales, and the euro area's new rates take effect; Thursday December 24: by custom a half session; Friday December 25: closed. The scan's five sessions end Monday December 28.",
+   "FDA news this morning, both verified from the companies' filings and neither outside its range. Mineralys +8.8%: the FDA approved its blood-pressure drug Lohypto today, a day before the date the bank's calendar held (December 22); list price $900 for 30 tablets (case fb5cfaf1: the company's 8-K first-hand; the FDA's own record not looked up). A headline on Friday had it at a 52-week low before the decision. Sana +12.4%: the FDA cleared its application to start a trial of a cell therapy for type 1 diabetes; headlines also speak of a $100 million share sale, which is not in the 8-K I read. Both are for the FDA forward record tonight.",
+   "AI money (theme 1, case 6ff0286b): the newspaper's article or a statement from Broadcom or the lab on the reported backstop and the three-year terms; who the two guaranteed lessees in Broadcom's annual report are; why Alphabet and Meta rose (no cause found; a headline on Alphabet's AI assistant not read). Still open from last week: buyers reportedly reopening memory contracts (press only, no case); Micron's deposits (case 939191a9); the $17 billion chip financing (case a53fc2ec); Oracle's refunds (case 7c43ea2d).",
+   "Power (theme 2, case 4f62652c): the price terms of Vistra's contract; Thor's slides (theme 5). Bitcoin (theme 4, case 23566d50): next Monday's Strategy filing.",
+   "Relief names from Friday (t5): Icahn Enterprises -2.7% after +29.4%, still with nothing on file; Cogent +0.5%, Uniti +0.6%, Rackspace +2.9%; the quantum stocks +0.6% to +2.2%. Oxford Square +6.7%: its 8-K of Friday night says it will redeem $10.0 million of its $65.5 million of 5.50% notes on January 19 (read; whether that explains the rise is my guess). Cannabis (t7, case 1a5dbba1) and epilepsy (t8) are flat before the open; nothing new read.",
+   "Not read this morning, all inside their ranges: the drone makers (Red Cat +10.5%, Ondas +8.3%, Unusual Machines +5.0%; a headline carries an analyst's bullish view of Ondas); the gene-tool makers (Twist +9.2%, Ginkgo +8.8%, 10x Genomics +6.5%, Adaptive +4.6%; no headlines found); Chaince Digital +9.5%; Alphatec -6.4%; Graphic Packaging -4.7%. Huntington Ingalls -2.6% and Plains GP +1.3% are the first readings after Friday's late prints; the close will say what is real. Still unexplained from last week: Ribbon, CompX, Liberty Capital, GRAIL, and the quiet climbs of CECO, Bassett, Supernus, Xeris and Westrock Coffee.",
+   "The engine's weaknesses seen again this morning, to fix in code with the person's yes: the watch's futures line (+2.7% against +0.5% on a news page) raised a market-wide flag on a quiet morning; no allowance for dividend dates (Adamas Trust -6.2% is its dividend); pre-market readings on thinly traded stocks flagged as moves (Accel, Information Services); the FDA calendar's date for Mineralys was a day late and its stale dates remain."
+  ],
+  "unexplained": [
+   {
+    "t": "VKTX",
+    "tried": "Viking Therapeutics reads -17.0% before the open, outside its 9-in-10 range of -10% to +11% (m:VKTX), the largest fall of the 2,452. No filing since Friday (EDGAR, checked), no story in its feed, and its company news page refused to be read (not got around). A market-data page confirms the fall (15.2% below Friday's close at 7:42 a.m. New York time, on about 335,000 shares) and gives no cause; it notes the stock had risen 48.2% in a month (under read). Its obesity-drug peer Structure reads +0.4% and Lilly -0.1%, so it is not the group. It fell on each of the last three sessions (h:VKTX). A fall of this size on real volume with nothing published usually has a cause that is not yet on the pages I can read; I have none."
+   },
+   {
+    "t": "ACEL",
+    "tried": "Accel Entertainment reads -15.3% before the open, outside its 9-in-10 range of -7% to +7% (m:ACEL). No 8-K since Friday; the only filings are two insiders' ownership forms from Friday night, and the one story in its feed is a valuation piece from Saturday (s1). A pre-market movers page that lists it refused to be read (not got around). Its partners are flat (PENN -0.5%). It is a thinly traded stock before the open, so the reading may rest on one or two trades; the open will say."
+   },
+   {
+    "t": "CGON",
+    "tried": "CG Oncology reads +6.2% before the open, outside its 2-in-3 range (m:CGON), after falling 3.9% and 3.1% on Thursday and Friday (h:CGON). No 8-K and no story; one insider's ownership form on Friday evening. Its industry reads +1.0% (x:CGON)."
+   },
+   {
+    "t": "III",
+    "tried": "Information Services Group reads -4.3% before the open, just outside its 2-in-3 range (m:III), with no filing and no story; the consulting stocks it moves with are flat to higher (Accenture +1.3%). A small company's reading before the open often rests on one trade."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-21T13:50:32Z",
+ "sourced": {
+  "ADAM": "the company's own filing or release",
+  "AI hardware and who pays for it: the buyers of chips lead before the open (Alphabet +3.5%, Oracle +3.5%) while the makers of chip machinery slip 1% to 1.5%; a newspaper reports that lenders want shorter loans on an AI lab's chips and that Broadcom guarantees most of one financing": "the company's own filing or release",
+  "Bitcoin and its holders: bitcoin -1.7%; Strategy sold $629.5 million of its stock in a week and put about a ninth of it into bitcoin": "the company's own filing or release",
+  "COCO": "press only",
+  "Households and big purchases: nothing moved before the open; a bank's card data says spending held up in November, led by lower-income households": "the company's own filing or release",
+  "Power for AI: Vistra +5.0% on a 20-year contract to sell Amazon 1,872 MW of nuclear power, and the small reactor builders +3% to +4.5% with it": "the company's own filing or release",
+  "Security software adds to Friday's gains before the open (+1.3% to +3.0%), with no new source": "no source: the reasoner's own"
+ }
+}
