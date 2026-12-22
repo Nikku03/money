@@ -1041,3 +1041,14 @@ calls).
   time; do not use it to time a reaction. Read a release for safety events by reading it, not by keywords.
 - Explorer Version 73 (five headlines' dollar sums replaced, one headline about a person's wealth left
   out). The House roll call and the bill's page still not found.
+
+## 2026-12-22 afternoon (the user asked for the next big move and a trade into Friday)
+
+- Answered: no tested edge in any direction until Thursday's early close. Counts on 2011-2023 (after the
+  fact, not a test): after days the big chip stocks fell 4.5%+, the group was higher two sessions later 55%
+  of the time (44% when the S&P 500 fell under 1.5% that day). Two paper calls recorded before their
+  outcomes: KBH up by Dec 23 at 53% (2a94b510, with a paper trade), LRCX moves 4%+ either way by Dec 24 at
+  48% (1a0a8fa4).
+- Lead for cases 2d7d8d07 and 516085c4: the chip bill is S.6088, House roll call 382 (331-0, 101 not
+  voting), per a trade site; check it against the House Clerk's page. The date of presentment is still
+  unconfirmed. The House meets only pro forma on Dec 24.
