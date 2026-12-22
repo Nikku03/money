@@ -1,0 +1,33 @@
+ATTENTION AS THE MACHINE'S MEMORY (experiment 48)   [practice]
+
+TOOLS: tables with no cap give back the six lists within 6.7e-16; the magnets' state returns from its energy rule within 3.2e-13.  A1: holds
+
+SIX STATES AT 14 UNITS (the list is 16,384 numbers). Share of the true state held:
+    state                    transformer   ordinary network   tables, no more numbers       tables that hold 0.99
+    magnets' lowest state    0.9805        0.9963             1.0000 (side 128, 11,516)      side 2, 104 numbers      [53 s, 3 s]
+    line, 1 layer            0.0000        0.0025             1.0000 (side 128, 104)      side 2, 104 numbers      [51 s, 3 s]
+    line, 2 layers           0.1658        0.7273             1.0000 (side 128, 360)      side 4, 360 numbers      [53 s, 3 s]
+    line, 4 layers           0.5044        0.8084             1.0000 (side 128, 3,752)      side 6, 712 numbers      [50 s, 3 s]
+    pairs, 2 layers          0.0000        0.0332             0.9999 (side 32, 10,408)      side 12, 2,280 numbers      [49 s, 3 s]
+    pairs, 8 layers          0.0688        0.1507             0.5669 (side 32, 10,920)      side 96, 35,496 numbers      [48 s, 3 s]
+    the transformer has 11,969 weights, the ordinary network 11,919
+  A2 (the pattern: both networks 0.95 or more on the magnets): 0.9805, 0.9963  holds
+  A3 (the light circuit: tables of side 2 and 4 exact; the transformer under 0.99): tables off by 2.2e-16 (104 numbers) and 1.1e-16 (360 numbers); transformer 0.0000, 0.1658  holds
+  A4 (the heavy case: transformer and equal-size tables both under 0.5): 0.0688, 0.5669  FAILS
+  A5 (attention never ahead of none by more than 0.05): largest lead -0.0025; ahead on 0 of 6  holds
+
+SIZE: the heavy state (random pairs, 8 layers) as the units grow:
+    units   list      transformer's weights   its share
+      8      256      8,801 (34.4 lists)     1.0000   [14 s]
+     10    1,024      9,857 (9.6 lists)     0.9965   [36 s]
+     12    4,096     10,913 (2.7 lists)     0.5419   [42 s]
+     14   16,384     11,969 (0.7 lists)     0.0688
+  A6 (falls at every step up; 0.9 or more at 8 units): holds
+
+THREE TIMES THE TRAINING (4,500 steps), the transformer at 14 units:
+    line, 1 layer      0.0000 -> 0.0110   [143 s]
+    pairs, 8 layers    0.0688 -> 0.1621   [132 s]
+  A7 (gain under 0.1 on both; the 1-layer line still under 0.99): holds
+
+A1 holds  A2 holds  A3 holds  A4 FAILS  A5 holds  A6 holds  A7 holds
+689 s
