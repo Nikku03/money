@@ -1,0 +1,54 @@
+THE ONE MACHINE (experiment 47)   [practice]
+
+TOOLS against the full list (14 units): tables' share off by 1.0e-14, chances by 2.8e-10; the cone by 2.2e-16; the walk by 2.2e-16; 20,000 readings by 0.0036
+  O1: holds
+
+THE METER WITH FAR LINKS (16 units, random pairs, 6 layers, 5 machines):
+    box   share of the true answer             the meter
+      8   0.1931 0.3017 0.2392 0.2362 0.3669   0.1862 0.2785 0.2369 0.2085 0.3793
+     32   0.6080 0.7185 0.7232 0.6288 0.8406   0.5989 0.7159 0.7195 0.6189 0.8380
+  O3 (within 0.08, all 10): worst 0.0277  holds
+
+KNOWN ALGORITHMS.
+  all tied, 1,000 units: 101 readings all 0s, 99 all 1s, 0 other; meter 1.0000000000; way tables; 7,992 numbers at most; 0.3 s
+  hidden string, 100 units (48 links to one far unit): 20 of 20 readings equal to it; meter 1.0000000000; way tables; 482 numbers at most; 0.2 s
+  O4: holds
+
+100 UNITS, LINKS BETWEEN NEIGHBOURS (budget 3,276,800 numbers, box 64): the meter after each layer
+  1 x 100: 0.99 or more through 21 layers; 748,200 numbers at most; 13 s
+      1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.999 0.998 0.995 0.991 0.986 0.980 0.972 0.962 0.951 0.936 0.922 0.907 0.887
+  2 x 50 : 0.99 or more through 6 layers; 772,776 numbers at most; 15 s
+      1.000 1.000 1.000 1.000 0.999 0.991 0.957 0.850 0.654 0.467 0.275 0.126
+  4 x 25 : 0.99 or more through 2 layers; 821,928 numbers at most; 16 s
+      1.000 0.998 0.882 0.450 0.075 0.007
+  O5 (through 18, 5, 2 layers): 21, 6, 2  holds
+
+1,000 UNITS ON A LINE (budget 32,768,000 numbers, box 64): 0.99 or more through 18 layers; 8,121,000 numbers at most; 86 s
+      1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.998 0.996 0.991 0.984 0.973
+  O6 (through 12 layers): 18  holds
+
+TWO WAYS AGREE (2 x 50 after 4 layers, 6 questions): tables (meter 0.999990) against the exact cone (7 to 12 units): largest gap 5.8e-07
+  O7 (meter 0.999 or more, gap within 0.001): holds
+
+100 UNITS, RANDOM PAIRS (the heavy case). Six questions after each layer:
+  1 layers: tables' meter 0.531; answers by cone 0.9959 (trust 1.000, 1 units), cone 0.1580 (trust 1.000, 1 units), cone 0.0791 (trust 1.000, 1 units), cone 0.2370 (trust 1.000, 1 units), cone 0.0001 (trust 1.000, 1 units), cone 0.9035 (trust 1.000, 1 units)   3 s
+  2 layers: tables' meter 0.035; answers by cone 0.0001 (trust 1.000, 2 units), cone 0.4554 (trust 1.000, 2 units), cone 0.6944 (trust 1.000, 2 units), cone 0.6334 (trust 1.000, 2 units), cone 0.8556 (trust 1.000, 2 units), cone 0.7525 (trust 1.000, 2 units)   11 s
+  3 layers: tables' meter lost; answers by cone 0.4620 (trust 1.000, 4 units), cone 0.4591 (trust 1.000, 4 units), cone 0.4968 (trust 1.000, 4 units), cone 0.4727 (trust 1.000, 4 units), cone 0.6673 (trust 1.000, 4 units), cone 0.2907 (trust 1.000, 4 units)   0 s
+  4 layers: tables' meter lost; answers by cone 0.5387 (trust 1.000, 8 units), cone 0.2546 (trust 1.000, 8 units), cone 0.3236 (trust 1.000, 8 units), cone 0.5595 (trust 1.000, 8 units), cone 0.3289 (trust 1.000, 8 units), cone 0.6089 (trust 1.000, 8 units)   0 s
+  5 layers: tables' meter lost; answers by cone 0.5353 (trust 1.000, 14 units), cone 0.7223 (trust 1.000, 16 units), cone 0.3755 (trust 1.000, 16 units), cone 0.4892 (trust 1.000, 16 units), cone 0.3757 (trust 1.000, 16 units), cone 0.4308 (trust 1.000, 16 units)   0 s
+  6 layers: tables' meter lost; answers by walk 0.4612 (trust 0.996, 26 units), walk 0.4526 (trust 0.950, 26 units), walk 0.3699 (trust 0.996, 28 units), walk 0.5099 (trust 0.999, 30 units), walk 0.6208 (trust 1.000, 30 units), walk 0.4405 (trust 0.936, 30 units)   6 s
+  7 layers: tables' meter lost; answers by walk 0.4714 (trust 0.602, 50 units), walk 0.4919 (trust 0.972, 50 units), walk 0.4238 (trust 0.467, 50 units), walk 0.5032 (trust 0.413, 48 units), walk 0.3909 (trust 0.877, 48 units), walk 0.4827 (trust 0.493, 54 units)   14 s
+  8 layers: tables' meter lost; answers by walk 0.4732 (trust 0.488, 72 units), walk 0.5070 (trust 0.938, 78 units), walk 0.5758 (trust 0.424, 80 units), walk 0.4957 (trust 0.363, 74 units), walk 0.3939 (trust 0.841, 54 units), walk 0.5169 (trust 0.449, 84 units)   21 s
+  O8 (meter under 0.9, 0.2; the cone for all at 1-5 layers; none trusted at 7, 8): 0.531, 0.035; cone 30 of 30; trusted at 6 layers 4 of 6, at 7: 0, at 8: 0  holds
+
+THE WALK'S GAUGE (24 units, random pairs, budget 30,000 numbers so the cone does not fit):
+    layers  kept and the miss of each walk answer
+       5    (cone)   0.9659 0.0003   (cone)   (cone)   (cone)   (cone)
+       6    0.7327 0.0009   0.9989 0.0005   0.6555 0.0103   0.9569 0.0062   0.9064 0.0014   0.8777 0.0101
+  O9 (kept 0.99 or more: miss within 0.01, at least 3 such): 1 such, largest miss 0.0005; all 7 walk answers: largest miss 0.0103  FAILS
+
+THE DOOR: 21 units -> list (2,097,152 numbers); 22 units -> tables (48 numbers).  O10: holds
+THE BUDGET: runs over their budget: 0   O2: holds
+
+O1 holds  O2 holds  O3 holds  O4 holds  O5 holds  O6 holds  O7 holds  O8 holds  O9 FAILS  O10 holds
+237 s
