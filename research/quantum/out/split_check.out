@@ -1,0 +1,26 @@
+
+6 layers, 48 links, 16 qubits. Tangling at the middle (bits, 8 is the most; numbers for 99%):
+  the whole machine          5.90 bits, 145 of 256
+  group 1 alone (10 links)  1.22 bits,   5 of 256, share of the true answer 0.000000
+  group 2 alone (10 links)  1.10 bits,   6 of 256, share of the true answer 0.000000
+  group 3 alone (10 links)  2.38 bits,  13 of 256, share of the true answer 0.000015
+  group 4 alone ( 9 links)  0.65 bits,   2 of 256, share of the true answer 0.000002
+  group 5 alone ( 9 links)  0.37 bits,   2 of 256, share of the true answer 0.000001
+  the 5 groups one after another inside each layer: share 1.000000000000
+  the 5 results added together: share 0.000004
+  the 5 results multiplied:     share 0.000001
+  a blind guess:                share 0.000020
+
+12 layers, 96 links, 16 qubits. Tangling at the middle (bits, 8 is the most; numbers for 99%):
+  the whole machine          7.21 bits, 196 of 256
+  group 1 alone (20 links)  1.55 bits,   6 of 256, share of the true answer 0.000000
+  group 2 alone (19 links)  2.76 bits,  18 of 256, share of the true answer 0.000002
+  group 3 alone (19 links)  3.27 bits,  22 of 256, share of the true answer 0.000005
+  group 4 alone (19 links)  2.98 bits,  20 of 256, share of the true answer 0.000180
+  group 5 alone (19 links)  4.17 bits,  28 of 256, share of the true answer 0.000000
+  the 5 groups one after another inside each layer: share 1.000000000000
+  the 5 results added together: share 0.000036
+  the 5 results multiplied:     share 0.000017
+  a blind guess:                share 0.000007
+
+A link written as untangled pieces: (II + ZI + IZ - ZZ)/2 equals the link: True

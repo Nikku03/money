@@ -1924,6 +1924,25 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     (13), 3 wide 7, 4 wide 6, and the full 10 x 10 4 (5 to four digits). The question's half barely notices
     the width; the machine's half is what breaks. Do not say the grid is solved: a wide grid with many steps
     is exactly where an ordinary computer runs out, which is why the real chips are grids.
+- A quick check, not an experiment (2026-12-22; `research/quantum/split_check.py`, `out/split_check.out`;
+  nothing fixed before it ran, one machine at 6 layers and one at 12, 16 units as the full list). The person:
+  "split the connections from heavily tangled to lets say 5 lightly tangled layes, each containing all 100
+  neurons ... and we run the algorithm on all 5 in same time or a single algorithm." Every link (cz between
+  random pairs, 8 a layer, wild turns) was dealt to one of 5 groups.
+  - The whole machine: 5.90 bits at the middle cut and 145 of 256 numbers for 99% (6 layers); 7.21 bits and
+    196 of 256 (12 layers). Each group alone is light, as the person expected: 2 to 13 numbers at 6 layers, 6
+    to 28 at 12.
+  - Each group alone holds none of the true answer (share 0.000000 to 0.000180); the 5 results added 0.000004
+    and 0.000036; multiplied 0.000001 and 0.000017; a blind guess 0.000020 and 0.000007. The 5 groups applied
+    one after another inside each layer give exactly 1, but that is the heavy machine again.
+  - Why (known science, nothing new): links act one after another on the same state, so five part-machines
+    run apart are not parts of the answer. What does hold: ONE link is a sum of 4 untangled pieces
+    (cz = (II + ZI + IZ - ZZ)/2, checked), so a machine is a sum of untangled machines, 4 for every link
+    written that way: 4^48 = 7.9e28 for the 48 links of the 6-layer machine (circuit cutting; the paths of
+    experiment 20).
+  - How to say it: a quick look on 16 units, two machines, no readings fixed. Each layer does come out light;
+    the five results do not put back together. Splitting exactly is possible link by link and costs 4 runs a
+    link. Never say it was tested at 100 units, and never call it an experiment.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

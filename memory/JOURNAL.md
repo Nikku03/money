@@ -951,3 +951,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Run once: all ten hold. Exact reach: 11 steps 2 wide, 7 steps 3 wide, 6 steps 4 wide, 4 steps on the 10 x 10
   (5 to four digits); 13 steps 2 wide with two splits agreeing to 0.000009. The line had 20 and 32.
 - Memory notes: "Experiment 45" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-22 splitting the links into five light layers (quantum machine, a quick check)
+- The person, after a run of questions on cells, storing combinations, filtering early, starting from the
+  likeliest combination and a composer's layers: split a heavily tangled machine's links into 5 lightly
+  tangled layers and run all five. Answered the earlier questions from the notes (experiments 16, 20, 38, 40,
+  43-45) and two web lookups; no experiment for those.
+- `research/quantum/split_check.py` on 16 units, 6 and 12 layers, nothing declared: each group alone is light
+  (2 to 28 numbers of 256 against 145 and 196 for the whole), and holds none of the true answer; the five
+  results added or multiplied are no better than a blind guess; applied one after another they are the whole
+  machine again. One link is exactly 4 untangled pieces, so an exact split costs 4 runs a link.
+- Memory notes: "A quick check, not an experiment (2026-12-22)" under the quantum machine. No Drive upload.
