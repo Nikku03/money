@@ -1,0 +1,60 @@
+THE ASSEMBLY LINE (experiment 46)   [practice]
+
+PART A. 16 units, random pairs, 5 stations. Share of the true answer that reaches the end (mean of 5 machines).
+
+  3 layers (24 links). The whole machine needs 13 to 74 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.456362   0.446955             0.495795   0.488302
+     16               0.866488   0.864369             0.875367   0.874824
+     64               0.994240   0.994204             0.994932   0.994953
+    128               0.999803   0.999803             0.999842   0.999842
+    256               1.000000   1.000000             1.000000   1.000000
+
+  6 layers (48 links). The whole machine needs 122 to 154 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.065991   0.065777             0.068373   0.070163
+     16               0.305880   0.293390             0.336452   0.330708
+     64               0.796663   0.794449             0.835540   0.834189
+    128               0.969927   0.969985             0.980742   0.980742
+    256               1.000000   1.000000             1.000000   1.000000
+
+  12 layers (96 links). The whole machine needs 181 to 196 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.011137   0.009239             0.013342   0.010919
+     16               0.053904   0.050453             0.064588   0.058993
+     64               0.290505   0.283301             0.358225   0.349974
+    128               0.679031   0.674557             0.793270   0.791160
+    256               1.000000   1.000000             1.000000   1.000000
+
+  L1 (box 256 is the machine, within 1e-9): worst miss 4.4e-16  holds
+  L2 FIRST GUESS (box 16: share over 0.5 at 3 layers, under 0.05 at 12): 0.8665, 0.305880, 0.053904  FAILS
+  L3 FIRST GUESS (the meter within 0.05 of the truth, boxes 16 and 64): worst 0.0345; meter above the truth in 8 of 30, mean meter/share 1.0  holds
+  L4 FIRST GUESS (five stations and one within 0.05, boxes 16 and 64): largest gap 0.0677, largest gain of five -0.0007  FAILS
+  L5 FIRST GUESS (12 layers: boxes to 128 keep under 0.99, 256 keeps 0.99): 0.0111, 0.0539, 0.2905, 0.6790, 1.0000  holds
+
+PART B. The grid machine (links between neighbours), one station a layer.
+
+  16 units, the meter against the truth (3 machines each):
+    shape   layers  box   share of the truth        the meter
+    1 x 16      8     4   0.8902 0.7070 0.9198    0.8976 0.7519 0.9178
+    1 x 16      8    16   1.0000 0.9999 1.0000    1.0000 0.9999 1.0000
+    2 x 8       4     4   0.8449 0.5476 0.6633    0.8439 0.5537 0.6636
+    2 x 8       4    16   0.9998 0.9871 0.9960    0.9998 0.9871 0.9958
+    4 x 4       3     4   0.4591 0.2454 0.3490    0.4686 0.2500 0.3782
+    4 x 4       3    16   0.9302 0.8411 0.8820    0.9299 0.8381 0.8825
+  L6 FIRST GUESS (meter within 0.05 of the truth): holds
+
+  100 units, by the meter alone (one machine each):
+    1 x 100 box 16: meter after 1.. 12 layers: 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 0.9998 0.9992 0.9972 0.9911 0.9803 0.9616   (47,784 numbers, 0 s)
+    1 x 100 box 64: meter after 1.. 12 layers: 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000   (730,856 numbers, 2 s)
+    2 x 50  box 16: meter after 1.. 7 layers: 1.0000 1.0000 0.9969 0.9585 0.8216 0.5419 0.2919   (47,648 numbers, 0 s)
+    2 x 50  box 64: meter after 1.. 7 layers: 1.0000 1.0000 1.0000 1.0000 0.9998 0.9955 0.9756   (729,632 numbers, 3 s)
+    4 x 25  box 16: meter after 1.. 4 layers: 1.0000 0.8706 0.3952 0.0627   (94,720 numbers, 1 s)
+    4 x 25  box 64: meter after 1.. 4 layers: 1.0000 0.9993 0.9556 0.7017   (1,409,536 numbers, 18 s)
+  L7 FIRST GUESS (box 64 carries it whole for 6, 3, 1 layers and no more): 11, 3, 1  FAILS
+  L8 FIRST GUESS (box 64 has lost it, meter under 0.01, by 12, 6, 3 layers): None, None, None  FAILS
+
+  The list for 100 units would hold 2^100 = 1.3e+30 numbers.
+
+L1 holds  L2 FAILS  L3 holds  L4 FAILS  L5 holds  L6 holds  L7 FAILS  L8 FAILS
+134 s
