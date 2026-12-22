@@ -1,0 +1,751 @@
+{
+ "check": "2026-12-22T1332Z",
+ "asof": "2026-12-21",
+ "built_at": "2026-12-22T13:39:29Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 102,
+ "focus": [
+  {
+   "t": "CGEM",
+   "company": "Cullinan Therapeutics, Inc.",
+   "move": -0.13882618510158007,
+   "z": -3.020794142698232,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5412388747393382,
+   "parts": {
+    "surprise": 0.3,
+    "unexplained": 0.951,
+    "news": 0.8,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-22T12:03Z",
+    "2 stories name it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.11442889753584942,
+   "bars": 12,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-22T12:03:18Z",
+     "title": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm",
+     "key": [],
+     "text": "EX-99.1 2 cgem-ex99_1.htm EX-99.1 Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting planned Phase 2 expansion in 2027 The Company will host a webcast for analysts and institutional investors today at 7:30 am ET CAMBRIDGE, Mass., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced updated Phase 1 clinical data for CLN-978, an investigational CD19 T cell engager. The findings demonstrate deep and durable disease remission in heavily pretreated patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, alongside clinically meaningful improvements in systemic disease activity in patients with Sj\u00f6gren's disease (SjD). \u201cDespite advances in treatment, many patients with systemic lupus erythematosus, rheumatoid arthritis, and Sj\u00f6gren's disease continue to experience significant disease activity and require ongoing immunosuppressive therapy,\u201d said Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. \u201cThe potential of T cell engagers is to achieve lasting remission through a short course of treatment, rather than requiring patients to remain on chronic immunosuppressive therapy. The data generated for CLN-978 across these indications, including changes in B cell populations, disease-associated autoantibodies, and tissue-level immune activity, provide evidence consistent with immune reset. These findings are encouraging given the need for therapies that can achieve deeper, more durable responses in patients whose diseases remain inadequately controlled with available treatments.\u201d Updated single-dose findings demonstrate durable clinical responses, including remission beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose data build on these findings: the number and depth of remissions were greater after multiple doses than after a single target dose, with encouraging duration and immune reset observed. Together, these findings strengthen the rationale for evaluating CLN-978 as a differentiated approach to achieving durable remissions without continuous immunosuppressive therapy. \u201cOur emerging multi-dose data show that a short course of CLN-978 can deliver remission in patients who have exhausted available therapies, a level of response rarely seen in heavily-pretreated patients with autoimmune diseases,\u201d said Jeffrey Jones, MD, MBA, Chief Medical Officer of Cullinan Therapeutics. \u201cMany of the individual outcomes are striking, including complete renal responses in patients with lupus nephritis and durable remissions in patients with long-standing, EULAR-defined difficult-to-treat rheumatoid arthritis who had cycled through a median of seven prior therapies without achieving adequate disease control. These findings build on our single target dose experience, where we have seen clinical responses extend beyond 10 months in select 1 patients with lupus, and remissions lasting nearly 8 months in rheumatoid arthritis. These outcomes reinforce the potential to achieve durable remission without continuous immunosuppression. The clinically meaningful improvements in systemic disease activity we have seen in Sj\u00f6gren's disease add to the growing evidence supporting our multi-indication development strategy. These dose escalation data continue to exceed expectations, point to a new treatment goal of sustained, treatment-free remission, and position us for Phase 2 expansion across all three indications in 2027.\u201d Summary of Updated CLN-978 Phase 1 Efficacy Results Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment SLE: Single target dose (n=22) 36% (8/22) achieved DORIS remission; 73% (16/22) achieved LLDAS or better Clinical responses continued beyond 40 weeks in select patients At latest follow-up, 8/22 patients were steroid-free and 19 of 22 patients were immunosuppressant-free SLE: Multi-ascending dose (n=6; 20 \u00b5g MAD) 50% (3/6) achieved DORIS remission; 67% (4/6) achieved LLDAS or better 3/3 patients with LN had baseline UPCR > 1 mg/mg and achieved complete response (UPCR < 0.5 mg/mg) Longest DORIS remission ongoing at 28 weeks 5/6 were steroid/immunosuppressant-free during follow-up RA: Single target dose (n=10) 60% (6/10) achieved DAS28-CRP remission Longest remission reached 32 weeks and is ongoing 6/10 patients were immunosuppressant-free at latest follow up; 4/10 patients were steroid-free at latest follow-up RA: Multi-ascending dose (n=5; 20 \u00b5g MAD) 80% (4/5) achieved DAS28-CRP remission Longest remission ongoing at 36 weeks (on background therapy) 2/5 were steroid/immunosuppressant-free during follow-up. In 2 patients, responsiveness to prior RA treatments was restored (previously refractory) SjD: Single target dose (n=11 evaluable) Mean ESSDAI decreased 5.9 points; 73% (8/11) achieved clinically meaningful improvement in Responses lasted > 20 weeks and were ongoing in select patients 9/11 patients were steroid/ immunosuppressant-free during follow-up 2 Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment systemic disease activity Efficacy data are as of the December 15, 2026 data cutoff. Best observed response reflects each patient\u2019s best response at any"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-showcases-deep-durable-120000976.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T12:00:00Z",
+     "key": [
+      "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Cullinan Therapeutics, Inc.",
+      "Tue, December 22, 2026 at 4:00 AM PST 18 min read CGEM -13.77% Cullinan Therapeutics, Inc."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 55m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 55m S&P Futures 7,370.75 -44.00 -0.59% Dow Futures 50,172.00 -35.00 -0.07% Nasdaq Futures 27,741.75 -435.75 -1.55% Russell 2000 Futures 2,703.80 -13.30 -0.49% 10-Yr Bond 5.02 +0.01 +0.24% VIX 18.05 +1.05 +6.19% Bitcoin USD 45,153.89 +32.67 +0.07% Gold 3,597.90 -38.00 -1.05% Crude Oil 84.31 +2.64 +3.23% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Cullinan Therapeutics, Inc. Tue, December 22, 2026 at 4:00 AM PST 18 min read CGEM -13.77% Cullinan Therapeutics, Inc. Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting planned Phase 2 expansion in 2027 The Company will host a webcast for analysts and institutional investors today at 7:30 am ET CAMBRIDGE, Mass., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced updated Phase 1 clinical data for CLN-978, an investigational CD19 T cell engager. The findings demonstrate deep and durable disease remission in heavily pretreated patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, alongside clinically meaningful improvements in systemic disease activity in patients with Sj\u00f6gren's disease (SjD). \"Despite advances in treatment, many patients with systemic lupus erythematosus, rheumatoid arthritis, and Sj\u00f6gren's disease continue to experience significant disease activity and require ongoing immunosuppressive therapy,\" said Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. \"The potential of T cell engagers is to achieve lasting remission through a short course of treatment, rather than requiring patients to remain on chronic immunosuppressive therapy. The data generated for CLN-978 across these indications, including changes in B cell populations, disease-associated autoantibodies, and tissue-level immune activity, provide evidence consistent with immune reset. These findings are encouraging given the need for therapies that can achieve deeper, more durable responses in patients whose diseases remain inadequately controlled with available treatments.\" Updated single-dose findings demonstrate durable clinical responses, including remission beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose data build on these findings: the number and depth of remissions were greater after multiple doses than after a single target dose, with encouraging duration and immune reset observed. Together, these findings strengthen the rationale for evaluating CLN-978 as a differentiated approach to achieving durable remissions without continuous immunosuppressive therapy. \"Our emerging multi-dose data show that a short course of CLN-978 can deliver remission in patients who have exhausted available therapies, a level of response rarely seen in heavily-pretreated patients with autoimmune diseases,\" said Jeffrey Jones, MD, MBA, Chief Medical Officer of Cullinan Therapeutics. \"Many of the individual outcomes are striking, including complete renal responses in patients wi"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T21:01:00Z",
+     "key": [
+      "Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease Cullinan Therapeutics, Inc.",
+      "Mon, December 21, 2026 at 1:01 PM PST 1 min read CGEM -13.77% Cullinan Therapeutics, Inc.",
+      "CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \"Cullinan\"), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026, at 7:30 a.m.",
+      "The event will feature presentations by Nadim Ahmed, President and Chief Executive Officer; Jeffrey Jones, MD, MBA, Chief Medical Officer; and Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator.",
+      "A live webcast will be available on the Events page of the Company's investor relations website at https://investors.cullinantherapeutics.com/events.",
+      "About Cullinan Therapeutics Cullinan Therapeutics, Inc. (Nasdaq: CGEM) is a biopharmaceutical company developing potential first- or best-in-class, disease-modifying T cell engagers for autoimmune diseases and cancer."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 55m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 55m S&P Futures 7,370.75 -44.00 -0.59% Dow Futures 50,172.00 -35.00 -0.07% Nasdaq Futures 27,741.75 -435.75 -1.55% Russell 2000 Futures 2,703.80 -13.30 -0.49% 10-Yr Bond 5.02 +0.01 +0.24% VIX 18.05 +1.05 +6.19% Bitcoin USD 45,153.89 +32.67 +0.07% Gold 3,597.90 -38.00 -1.05% Crude Oil 84.31 +2.64 +3.23% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease Cullinan Therapeutics, Inc. Mon, December 21, 2026 at 1:01 PM PST 1 min read CGEM -13.77% Cullinan Therapeutics, Inc. CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \"Cullinan\"), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026, at 7:30 a.m. ET to discuss updated clinical results for CLN-978. The event will feature presentations by Nadim Ahmed, President and Chief Executive Officer; Jeffrey Jones, MD, MBA, Chief Medical Officer; and Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. The presentations will be followed by a question-and-answer session. A live webcast will be available on the Events page of the Company's investor relations website at https://investors.cullinantherapeutics.com/events. A replay will be available following the event. About Cullinan Therapeutics Cullinan Therapeutics, Inc. (Nasdaq: CGEM) is a biopharmaceutical company developing potential first- or best-in-class, disease-modifying T cell engagers for autoimmune diseases and cancer. Cullinan pursues promising therapeutic targets while leveraging core expertise in T cell engagers, which are established in oncology and are now advancing into autoimmune diseases. With a clinical-stage pipeline built on a rigorous scientific approach and purposeful innovation, Cullinan is advancing its mission to deliver new standards of care for patients. Learn more about Cullinan at https://cullinantherapeutics.com/, and follow Cullinan on LinkedIn and X. Contacts: Investors Nick Smith +1 401.241.3516 Nsmith@cullinantx.com Media Rose Weldon +1 215.801.7644 Rweldon@cullinantx.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.020794142698232,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMNM",
+      0.49,
+      0.0
+     ],
+     [
+      "MGTX",
+      0.48,
+      0.0
+     ],
+     [
+      "IMMX",
+      0.47,
+      0.0132
+     ],
+     [
+      "RCUS",
+      0.47,
+      -0.01377
+     ],
+     [
+      "PRAX",
+      0.47,
+      -0.00035
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AIOT",
+   "company": "Powerfleet, Inc.",
+   "move": -0.11764705882352944,
+   "z": -2.815643406626177,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.3859002017038766,
+   "parts": {
+    "surprise": 0.215,
+    "unexplained": 0.911,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it"
+   ],
+   "attention": 0.031357852240978104,
+   "bars": 16,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-12-21T21:13:36Z",
+     "title": "Announces Leadership Transition",
+     "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm",
+     "key": [
+      "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027.",
+      "Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees.",
+      "The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr.",
+      "About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions.",
+      "Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives.",
+      "Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+     ],
+     "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees. The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet\u2019s senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \u201cEddie\u2019s experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet\u2019s opportunity,\u201d said Andrew Martin, Chairman of Powerfleet\u2019s Board of Directors. \u201cWe have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet\u2019s global scale and capabilities.\u201d \u201cI am honored to serve as interim CEO at this important time for Powerfleet,\u201d said Capel. \u201cHaving served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\u201d \u201cAfter extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\u201d said Towe. \u201cIt has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\u201d Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America\u2019s fastest-growing technology companies. This recognition highlighted Powerfleet\u2019s AI-powered innovation, differentiated data advantage and global market momentum. It remains well positioned to capitalize on significant opportunities across the large, growing and fragmented markets it serves. About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions. Its Unity platform brings together data from vehicles, assets and business systems and applies artificial intelligence to help organizations improve safety, productivity and operational performance. Powerfleet is headquartered in New Jersey, United States, with operations around the world. The company has a primary listing on the Nasdaq Global Market and a secondary listing on the Main Board of the Johannesburg Stock Exchange. For more information, visit www.powerfleet.com. Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives. Forward-looking statements may be identified by words such as \u201cexpect,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cshould,\u201d \u201cbelieves,\u201d \u201cpotential,\u201d \u201ccontinue\u201d and similar expressions. These statements reflect Powerfleet\u2019s current expectations, estimates and assumptions and involve risks and uncertainties, many of which are beyond Powerfleet\u2019s control, that could cause actual results to differ materially. Factors that could cause actual results to differ materially include, among others, Powerfleet\u2019s ability to manage the leadership transition effectively; the timing and outcome of the Board\u2019s search for a permanent CEO; potential disruption to Powerfleet\u2019s business, operations and relationships with customers, partners and employees resulting from the leadership transition; Powerfleet\u2019s ability to retain key personnel; Powerfleet\u2019s ability to execute its business strategy; and competition, changing customer demand and economic conditions. Additional risks and uncertainties are described under \u201cRisk Factors\u201d in Powerfleet\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. Forward-looking statements are not guarantees of future performance, and readers are cautioned not to place undue reliance on them. Forward-looking statements speak only as of the date of this release. Except as required by law, Powerfleet undertakes no obligation to update or revise any forward-looking statements, whether as a result of future events, new information or otherwise. Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/powerfleet-stock-drops-ceo-steve-220754933.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T22:07:54Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "He will work with the board and executive team to support an orderly transition through the effective date.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,372.00 -42.75 -0.58% Dow Futures 50,187.00 -20.00 -0.04% Nasdaq Futures 27,747.50 -430.00 -1.53% Russell 2000 Futures 2,704.80 -12.30 -0.45% 10-Yr Bond 5.02 +0.01 +0.24% VIX 18.06 +1.06 +6.24% Bitcoin USD 45,205.34 +84.12 +0.19% Gold 3,601.10 -34.80 -0.96% Crude Oil 84.33 +2.66 +3.26% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Powerfleet stock drops after CEO Steve Towe announces departure Luke Juricic Mon, December 21, 2026 at 2:07 PM PST 1 min read AIOT -8.33% Investing.com -- PowerFleet Inc (NASDAQ:AIOT) stock fell over 13% in after-hours trading Monday after the company announced that Chief Executive Officer Steve Towe will step down from his role, effective January 31, 2027. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Towe cited a desire to better balance his professional and family commitments and to pursue a new opportunity in his home country as reasons for his departure. He will work with the board and executive team to support an orderly transition through the effective date. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The board has appointed Eddie Capel, a current board member, as interim CEO to succeed Towe. Capel will lead the company while the board conducts a search for a permanent CEO. Board Chairman Andrew Martin said Capel's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's business. Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives. Original Article Powerfleet stock drops after CEO Steve Towe announces departure Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks Anthropic launches two AI models amid safety policy backlash Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/articles/powerfleet-announces-leadership-transition-210500599.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T21:05:00Z",
+     "key": [
+      "Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees.",
+      "Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr."
+     ],
+     "text": "Skip to navigation Skip to main content Skip to right column Home News Finance Sports Mail Featured My PortfolioMarketsCalendarsResearch & ToolsPersonal FinanceThe Daily AlphaFinance PlusStock PicksAlphaSpace News LatestOriginalsStock MarketsHousingMagnificent 7Private MarketsPremium NewsNewslettersEconomy & PolicyEarningsOil & GasStrait of HormuzTariffsTechAerospace & DefenseEnterprise CloudWatch Yahoo Finance Network CryptoAIThe Daily AlphaReal Estate & HousingBuildersFood & DrinkAutos & EVsSports Business AlphaSpaceGet Finance Plus U.S. markets open in 54m S&P Futures 7,371.757,371.75 -43.00-43.00 -0.58%-0.58% Dow Futures 50,187.0050,187.00 -20.00-20.00 -0.04%-0.04% Nasdaq Futures 27,748.0027,748.00 -429.50-429.50 -1.52%-1.52% Russell 2000 Futures 2,704.802,704.80 -12.30-12.30 -0.45%-0.45% 10-Yr Bond 5.025.02 +0.01+0.01 +0.24%+0.24% VIX 18.0518.05 +1.05+1.05 +6.18%+6.18% Bitcoin USD 45,201.4645,201.46 +80.24+80.24 +0.18%+0.18% Gold 3,601.003,601.00 -34.90-34.90 -0.96%-0.96% Crude Oil 84.3384.33 +2.66+2.66 +3.26%+3.26% US Private Equity 10,706.3510,706.35 +18.02+18.02 +0.17%+0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Powerfleet Announces Leadership Transition PR NewswireMon, December 21, 2026 at 4:05 PM EST\u20224 min read AIOT PWR Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., Dec. 21, 2026 /PRNewswire/ -- Powerfleet, Inc. (\"Powerfleet\") (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees. Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet's senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \"Eddie's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's opportunity,\" said Andrew Martin, Chairman of Powerfleet's Board of Directors. \"We have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet's global scale and capabilities.\" \"I am honored to serve as interim CEO at this important time for Powerfleet,\" said Capel. \"Having served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\" \"After extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\" said Towe. \"It has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\" Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America's fastest-growing technology companies. This recognition highlighted Pow"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -2.815643406626177,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OSPN",
+      0.35,
+      0.00297
+     ],
+     [
+      "OPRX",
+      0.34,
+      0.0
+     ],
+     [
+      "SPT",
+      0.32,
+      -0.0194
+     ],
+     [
+      "SPGI",
+      0.31,
+      0.01352
+     ],
+     [
+      "III",
+      0.31,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMRZ",
+   "company": "Amrize Ltd",
+   "move": 0.053068758652514925,
+   "z": 2.740181025093912,
+   "wave": 0.21599546074867249,
+   "mover": true,
+   "score": 0.383469872998133,
+   "parts": {
+    "surprise": 0.154,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "78 stocks moved closely with it over the year"
+   ],
+   "attention": 0.030729157719643175,
+   "bars": 16,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amrize-shares-4-elliott-sees-091826554.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T09:18:26Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Join today! \u00bb Elliott said the current share price does not fully reflect the strengths of Amrize, citing the company's attractive assets and its position as North America's leading cement producer.",
+      "Elliott said it looks forward to \"engaging constructively\" with Amrize's board and management.",
+      "Original Article Amrize shares up 4% after Elliott sees room for sharper focus European chip stocks slide after U.S."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,371.00 -43.75 -0.59% Dow Futures 50,184.00 -23.00 -0.05% Nasdaq Futures 27,745.75 -431.75 -1.53% Russell 2000 Futures 2,704.50 -12.60 -0.46% 10-Yr Bond 5.02 +0.01 +0.20% VIX 18.06 +1.06 +6.24% Bitcoin USD 45,195.01 +73.79 +0.16% Gold 3,600.40 -35.50 -0.98% Crude Oil 84.36 +2.69 +3.29% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Amrize shares up 4% after Elliott sees room for sharper focus Navamya Acharya Tue, December 22, 2026 at 1:18 AM PST 1 min read AMRZ +5.35% AMRZ +5.35% Investing.com -- Amrize's shares were up 4% on Tuesday after activist investor Elliott Investment Management said it is now one of the building materials maker's largest shareholders and sees scope for it to sharpen its business focus. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb Elliott said the current share price does not fully reflect the strengths of Amrize, citing the company's attractive assets and its position as North America's leading cement producer. The firm, which manages funds that together hold a significant stake, said it sees opportunities for \"enhanced business focus and substantial value creation\". Elliott said it looks forward to \"engaging constructively\" with Amrize's board and management. Original Article Amrize shares up 4% after Elliott sees room for sharper focus European chip stocks slide after U.S. House passes sweeping export-control bill Westpay shares more than double as Shift4 launches recommended cash offer Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T06:30:00Z",
+     "key": [
+      "We look forward to engaging constructively with Amrize's Board and management team.",
+      "About Elliott Elliott Investment Management L.P. (together with its affiliates, \"Elliott\") manages approximately $80.3 billion of assets as of June 30, 2026."
+     ],
+     "text": "Skip to navigation Skip to main content Skip to right column Home News Finance Sports Mail Featured My PortfolioMarketsCalendarsResearch & ToolsPersonal FinanceThe Daily AlphaFinance PlusStock PicksAlphaSpace News LatestOriginalsStock MarketsHousingMagnificent 7Private MarketsPremium NewsNewslettersEconomy & PolicyEarningsOil & GasStrait of HormuzTariffsTechAerospace & DefenseEnterprise CloudWatch Yahoo Finance Network CryptoAIThe Daily AlphaReal Estate & HousingBuildersFood & DrinkAutos & EVsSports Business AlphaSpaceGet Finance Plus U.S. markets open in 53m S&P Futures 7,372.507,372.50 -42.25-42.25 -0.57%-0.57% Dow Futures 50,193.0050,193.00 -14.00-14.00 -0.03%-0.03% Nasdaq Futures 27,752.5027,752.50 -425.00-425.00 -1.51%-1.51% Russell 2000 Futures 2,704.902,704.90 -12.20-12.20 -0.45%-0.45% 10-Yr Bond 5.025.02 +0.01+0.01 +0.20%+0.20% VIX 18.0618.06 +1.06+1.06 +6.24%+6.24% Bitcoin USD 45,231.2545,231.25 +110.03+110.03 +0.24%+0.24% Gold 3,600.603,600.60 -35.30-35.30 -0.97%-0.97% Crude Oil 84.3784.37 +2.70+2.70 +3.31%+3.31% US Private Equity 10,706.3510,706.35 +18.02+18.02 +0.17%+0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Elliott Management Statement on Amrize Ltd CNW GroupTue, December 22, 2026 at 1:30 AM EST\u20221 min read AMRZ WEST PALM BEACH, Fla., Dec. 22, 2026 /PRNewswire/ -- Elliott Investment Management L.P. (\"Elliott\"), which manages funds that together hold a significant investment in Amrize Ltd (\"Amrize\" or the \"Company\"), making Elliott one of the Company's largest investors, today issued the following statement: Elliot logo Elliott's significant investment in Amrize reflects our belief in the attractiveness of the Company's assets and its position as the leading cement producer in North America. We believe these strengths are not fully reflected in the current share price, and we see opportunities for enhanced business focus and substantial value creation. We look forward to engaging constructively with Amrize's Board and management team. About Elliott Elliott Investment Management L.P. (together with its affiliates, \"Elliott\") manages approximately $80.3 billion of assets as of June 30, 2026. Founded in 1977, it is one of the oldest funds under continuous management. The Elliott funds' investors include pension plans, sovereign wealth funds, endowments, foundations, funds-of-funds, high net worth individuals and families, and employees of the firm. Media Contacts: New York Casey Friedman Elliott Investment Management L.P. T: (212) 478-1780 cFriedman@elliottmgmt.com London Alice Best Elliott Advisors (UK) Limited T: +44 203 009 1715 abest@elliottadvisors.co.uk Cision View original content to download multimedia:https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html Cision View original content to download multimedia: http://www.newswire.ca/en/releases/archive/December2026/22/c5722.html Terms and Privacy Policy Privacy Dashboard ADVERTISEMENT Recommended stories ADVERTISEMENT Trending tickers AMDAdvanced Micro Devices, Inc. 476.50-28.44 (-5.63%) XRXXerox Holdings Corporation 1.1795+0.1095 (+10.23%) ASTSAST SpaceMobile, Inc. 32.19-0.64 (-1.94%) AVGOBroadcom Inc. 384.46-15.33 (-3.83%) ASMLASML Holding N.V. 1,338.70-69.86 (-4.96%) More news Ad Terms\u00b7Feedback Terms and Privacy Policy Privacy Dashboard"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.21599546074867249,
+    "own": 2.740181025093912,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "APAM",
+      0.2
+     ],
+     [
+      "CGEM",
+      0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "CRH",
+      0.68,
+      0.00505
+     ],
+     [
+      "EXP",
+      0.67,
+      -0.00107
+     ],
+     [
+      "VMC",
+      0.67,
+      0.00233
+     ],
+     [
+      "MLM",
+      0.67,
+      -0.0
+     ],
+     [
+      "BLDR",
+      0.62,
+      0.007
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NVDA",
+   "company": "NVIDIA CORP",
+   "move": -0.05684390473919809,
+   "z": -1.753414539915698,
+   "wave": -0.13937290012836456,
+   "mover": true,
+   "score": 0.36656883483770714,
+   "parts": {
+    "surprise": 0.045,
+    "unexplained": 0.798,
+    "news": 0.3,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.507
+   },
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'",
+    "chance of a restructuring or a write-off 1.5% against 0.3% usually"
+   ],
+   "attention": 0.026692162474619384,
+   "bars": 19,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T13:00:00Z",
+     "key": [
+      "This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and commercial Linux long-term support (LTS).",
+      "Wind River's decades of expertise in production-grade Linux, lifecycle management, and safety-critical technologies, combined with NVIDIA's accelerated computing platforms, provide a robust foundation for physical AI applications, including agentic AI and small language models (SLMs).",
+      "Key areas of collaboration include: New board support packages for Yocto Project-based Wind River Linux LTS26 on NVIDIA Jetson Orin, Jetson Orin Nano and Jetson Thor Commercial long-term Wind River Linux support with security maintenance, CVE remediation, and sustaining engineering to help OEMs and ODMs protect their software investments, manage lifecycle risk, and sustain pr"
+     ],
+     "text": "Skip to navigation Skip to main content Skip to right column Home News Finance Sports Mail Featured My PortfolioMarketsCalendarsResearch & ToolsPersonal FinanceThe Daily AlphaFinance PlusStock PicksAlphaSpace News LatestOriginalsStock MarketsHousingMagnificent 7Private MarketsPremium NewsNewslettersEconomy & PolicyEarningsOil & GasStrait of HormuzTariffsTechAerospace & DefenseEnterprise CloudWatch Yahoo Finance Network CryptoAIThe Daily AlphaReal Estate & HousingBuildersFood & DrinkAutos & EVsSports Business AlphaSpaceGet Finance Plus U.S. markets open in 53m S&P Futures 7,372.507,372.50 -42.25-42.25 -0.57%-0.57% Dow Futures 50,198.0050,198.00 -9.00-9.00 -0.02%-0.02% Nasdaq Futures 27,755.5027,755.50 -422.00-422.00 -1.50%-1.50% Russell 2000 Futures 2,705.202,705.20 -11.90-11.90 -0.44%-0.44% 10-Yr Bond 5.025.02 +0.01+0.01 +0.24%+0.24% VIX 18.0918.09 +1.09+1.09 +6.42%+6.42% Bitcoin USD 45,166.4345,166.43 +45.21+45.21 +0.10%+0.10% Gold 3,601.403,601.40 -34.50-34.50 -0.95%-0.95% Crude Oil 84.2884.28 +2.61+2.61 +3.20%+3.20% US Private Equity 10,706.3510,706.35 +18.02+18.02 +0.17%+0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson Business WireTue, December 22, 2026 at 8:00 AM EST\u20224 min read NVDA APTV New global channel program enables NVIDIA ecosystem partners to combine commercial Wind River Linux with NVIDIA Jetson-based solutions, expanding market reach and accelerating physical AI commercialization Expanded Wind River Linux support for NVIDIA Jetson Thor, Jetson Orin, and Jetson Orin Nano delivers commercial long-term support, security maintenance, and lifecycle management for mission-critical applications SCHAFFHAUSEN, Switzerland, December 22, 2026--(BUSINESS WIRE)--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and commercial Linux long-term support (LTS). The collaboration addresses the growing demand for production-ready AI platforms across robotics, industrial automation, automotive, aerospace, medical, telecommunications, and smart infrastructure. In these industries, equipment is often deployed for decades, making long-term software support, security, reliability, and regulatory readiness fundamental requirements for successful AI adoption. \"The next frontier of AI is physical, and its success will be measured not by what happens in a laboratory, but by what can be deployed and sustained in the real world,\" said Jay Bellissimo, Senior Vice President, Intelligent Systems, Software and Services, Aptiv. \"Together with NVIDIA, we are combining industry-leading AI computing with decades of mission-critical software expertise to help manufacturers bring physical AI into production with confidence.\" Commercializing Physical AI at Scale Scaling physical AI demands more than prototype performance; it requires a software and delivery foundation built for years of secure, reliable operation. Wind River's decades of expertise in production-grade Linux, lifecycle management, and safety-critical technologies, combined with NVIDIA's accelerated computing platforms, provide a robust foundation for physical AI applications, including agentic AI and small language models (SLMs). Key areas of collaboration include: New board support packages for Yocto Project-based Wind River Linux LTS26 on NVIDIA Jetson Orin, Jetson Orin Nano and Jetson Thor Commercial long-term Wind River Linux support with security maintenance, CVE remediation, and sustaining engineering to help OEMs and ODMs protect their software investments, manage lifecycle risk, and sustain pr"
+    },
+    {
+     "url": "https://www.trefis.com/stock/nvda/articles/637441/nvidia-stock-bargain-or-governance-trap/2026-12-22?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T12:53:32Z",
+     "key": [
+      "December 22nd, 2026 \u00b7 by Trefis Team NVDAYTD-23.9%SPYYTD+8.5%QQQYTD+10.7% Analyze NVDA \u2192 Nvidia\u2019s (NVDA) revenue more than doubled, yet the stock fell 24.3% in 2026 through December 18, the weakest of the Magnificent Seven.",
+      "Third-quarter revenue rose 103% to $115.8 billion, and data center revenue rose 110% to $107.6 billion.",
+      "It also raised its fiscal 2028 (calendar 2027) growth outlook from 70% to 75%.",
+      "That outlook implies roughly $740 billion in revenue, compared to about $424 billion expected this fiscal year.",
+      "Gross margin guidance drops to 71%\u201372% (GAAP and non-GAAP) from Q3\u2019s 74.8% GAAP gross margin, with 72% to 73% expected next fiscal year.",
+      "On November 8, the board opened an investigation into CEO Jensen Huang\u2019s relationship with a former executive of Megaspeed, a Nvidia customer."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines Nvidia Stock: Bargain or Governance Trap? December 22nd, 2026 \u00b7 by Trefis Team NVDAYTD-23.9%SPYYTD+8.5%QQQYTD+10.7% Analyze NVDA \u2192 Nvidia\u2019s (NVDA) revenue more than doubled, yet the stock fell 24.3% in 2026 through December 18, the weakest of the Magnificent Seven. A $10,000 investment on January 1 was worth about $7,600. The business itself isn\u2019t slowing. Third-quarter revenue rose 103% to $115.8 billion, and data center revenue rose 110% to $107.6 billion. Management guided to $130 billion this quarter, which includes an extra week and assumes no China data center compute sales. It also raised its fiscal 2028 (calendar 2027) growth outlook from 70% to 75%. That outlook implies roughly $740 billion in revenue, compared to about $424 billion expected this fiscal year. The soft spot is profitability. Gross margin guidance drops to 71%\u201372% (GAAP and non-GAAP) from Q3\u2019s 74.8% GAAP gross margin, with 72% to 73% expected next fiscal year. That echoes the skepticism across AI hardware right now: even when suppliers beat headline estimates, you see the market punish any hint of peak margins, a dynamic we broke down in The Real Reason Micron (MU) Stock Is Falling. Photo by Mariia Berezovsky on Unsplash So what broke? Trust in leadership. On November 8, the board opened an investigation into CEO Jensen Huang\u2019s relationship with a former executive of Megaspeed, a Nvidia customer. Huang resigned on November 12, and the board reinstated him on November 23. Did his return close the matter? No. The board\u2019s inquiry continues. The SEC, Justice Department, Commerce Department, and several states are investigating related issues, including export compliance. The company has also identified material weaknesses in internal controls, including failures to escalate information to the right people. Is Nvidia funding its own demand? Partly, and the scale matters. As of October 25, Nvidia held $114 billion of equity investments, with another $20 billion committed. These span AI labs, infrastructure financiers, and other private companies. It also disclosed $118 billion of maximum guarantee exposure. Of that, up to $105 billion backs data center leases for OpenAI. Does that make the revenue fake? The evidence does not show that. The guarantee figure is a ceiling, and no payments had been made under it. The risk is that Nvidia\u2019s money and credit are supporting some of the buyers it depends on. If their funding tightens, Nvidia could lose sales and absorb losses at the same time. That single-customer dependency isn\u2019t unique to Nvidia. We examined the other side of that same OpenAI concentration risk in MSFT Stock In 2027: Is A Rebound To $625 Realistic? Do the financial statements show strain? They show something you need to watch. Receivables reached $81 billion, up from $38.5 billion in January. By our estimate, collection time, measured by Days Sales Outstanding (DSO), rose from about 51 days to 64. Cash conversion also weakened. Over nine months, operating cash flow was $122.7 billion against $183.3 billion of net income, or 67%. A year earlier it was 86%. Part of the gap comes from unrealized investment gains that lift profit without bringing in operating cash. Longer payment terms for large buyers and a heavy inventory build help explain the rest. The SEC is also e"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "...venue into fiscal 2026 (a person familiar; press only). Nvidia \u22123.6% Tuesday to its lowest in 20 months, more than 50% below its early October peak, \u22121.3% overnight (reported). No NVDA filing since midday...."
+    },
+    {
+     "at": "2026-12-15",
+     "kind": "summary",
+     "text": "...-boom-thats-not-a-good-sign-for-wall-street/?.tsrc=rss; GuruFocus via Yahoo: https://finance.yahoo.com/markets/stocks/articles/nvidia-lets-amazon-buy-now-152338285.html?.tsrc=rss; NVDA about \u22121.6% on that page). A Tikr page: Dell \u221211% in a week as Nvidia plans to \"retain ownership\" of AI systems; IREN and CoreWeave each fell 13% in the week (https://www.tikr.com/blog/dell-sinks-11-in-a-week-as-nvidia-plans-to-retain-ownership-of-ai-syst..."
+    },
+    {
+     "at": "2026-12-16",
+     "kind": "summary",
+     "text": "... +10.3%, the builders a quarter of that, Nvidia at its low for the year; and Oracle's own report says $13.3 billion of customers' prepayments will be refunded\" (members ORCL, NET, NVDA, AMZN, META, MSFT, GOOGL, CRWV, APLD, IREN, WULF, CORZ, AVGO, MU, AMD, DDOG, RBRK, FSLY). Watch \u2014 Confirm: Oracle or a customer says which rule and which contracts the $13.3bn refund concerns; Nvidia's next report shows a loan commitment of about $15.7bn,..."
+    }
+   ],
+   "pond": {
+    "wave": -0.13937290012836456,
+    "own": -1.753414539915698,
+    "how": "with the water",
+    "from": [
+     [
+      "APAM",
+      -0.12
+     ],
+     [
+      "CGEM",
+      -0.02
+     ]
+    ],
+    "reaches": [
+     [
+      "ZTS",
+      -0.38,
+      0.01004
+     ],
+     [
+      "HD",
+      -0.35,
+      0.00492
+     ],
+     [
+      "ICUI",
+      -0.34,
+      0.0
+     ],
+     [
+      "SBH",
+      -0.34,
+      0.0
+     ],
+     [
+      "STE",
+      -0.34,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LRCX",
+   "company": "LAM RESEARCH CORP",
+   "move": -0.07393,
+   "z": -1.6454728817426856,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.3371227401452238,
+   "parts": {
+    "surprise": 0.548,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "139 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ],
+   "attention": 0.02088405313006479,
+   "bars": 27,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "... Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesd..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -1.6454728817426856,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.88,
+      -0.0653
+     ],
+     [
+      "KLAC",
+      0.83,
+      -0.06828
+     ],
+     [
+      "MKSI",
+      0.79,
+      -0.05522
+     ],
+     [
+      "ONTO",
+      0.78,
+      -0.07093
+     ],
+     [
+      "FORM",
+      0.74,
+      -0.07079
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KLAC",
+   "company": "KLA CORP",
+   "move": -0.06828,
+   "z": -1.5640614338903063,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.33033845282419216,
+   "parts": {
+    "surprise": 0.521,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "92 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ],
+   "attention": 0.01973611353558843,
+   "bars": 19,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...riday close moves (closes2.py from the Dec 17 close):** SPY +1.1, QQQ +1.6, IWM +0.7; MU \u22126.2, SNDK \u22124.4, WDC \u22123.9, STX \u22122.7, CRDO \u22124.4, AAOI \u22124.9, LRCX \u22121.2, AMAT +0.5, TER \u22123.8, KLAC +1.0, MRVL \u22120.8, INTC +0.4, NVDA +2.5, AMD +1.1, AVGO +0.5, DELL +1.3, SMCI +2.4, CRWV +7.6, IREN +7.5, AAPL +2.7, MSFT +2.9, AMZN +1.9, GOOGL +0.9, ORCL +0.4, JBL +1.6, SHAZ +0.0; DRI +6.0, BLMN +2.3, TXRH +2.6, CAKE +0.5, EAT +2.9, DIN +5.0, BJRI +3.6, ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -1.5640614338903063,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.84,
+      -0.0653
+     ],
+     [
+      "LRCX",
+      0.83,
+      -0.07393
+     ],
+     [
+      "ONTO",
+      0.78,
+      -0.07093
+     ],
+     [
+      "ENTG",
+      0.74,
+      -0.0556
+     ],
+     [
+      "MKSI",
+      0.74,
+      -0.05522
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "AMAT",
+   "score": 0.3247620591742805,
+   "attention": 0.01883996073173393,
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "SMTC",
+   "score": 0.3208899030247683,
+   "attention": 0.01824173711958085,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "90 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "COHR",
+   "score": 0.3169624861744257,
+   "attention": 0.017654377033083667,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "122 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ONTO",
+   "score": 0.3091909300006294,
+   "attention": 0.01654726406828425,
+   "reasons": [
+    "142 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "TASK",
+   "score": 0.3062064488039198,
+   "attention": 0.016140797910011034,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "12 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "APAM",
+   "score": 0.3020767858366835,
+   "attention": 0.015594779960834386,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "14 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.3016300378037064,
+   "attention": 0.015536830087963445,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "MKSI",
+   "score": 0.30138728354283173,
+   "attention": 0.01550543159329491,
+   "reasons": [
+    "167 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "ICHR",
+   "score": 0.29204661112865304,
+   "attention": 0.014344282792262929,
+   "reasons": [
+    "98 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "AMD",
+   "score": 0.28907220608120543,
+   "attention": 0.013993105477215023,
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "KO",
+   "score": 0.28812156874976214,
+   "attention": 0.013882690337393656,
+   "reasons": [
+    "30 stocks moved closely with it over the year",
+    "in the last note's theme \"Retailers and household goods ended -4% to -7%, as at midday, still with nothing on file; my test did not tell rates from China, and Friday's rise explains part of it\""
+   ]
+  },
+  {
+   "t": "FORM",
+   "score": 0.28773430178742715,
+   "attention": 0.013837959992685453,
+   "reasons": [
+    "133 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.2834419167464244,
+   "attention": 0.013351725996425635,
+   "reasons": [
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "GILD",
+   "score": 0.278323410708459,
+   "attention": 0.0127941936591267,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "ACMR",
+   "score": 0.2770914123753682,
+   "attention": 0.012663512094270966,
+   "reasons": [
+    "67 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "ALAB",
+   "score": 0.27523724921973397,
+   "attention": 0.012469347530929403,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "UCTT",
+   "score": 0.27423654573066564,
+   "attention": 0.012365795571223527,
+   "reasons": [
+    "114 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  },
+  {
+   "t": "PRU",
+   "score": 0.27271993529608,
+   "attention": 0.012210494894380386,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "moved against its wave (-1.4 usual days against a wave of +0.3)"
+   ]
+  },
+  {
+   "t": "PG",
+   "score": 0.2722481655299612,
+   "attention": 0.012162584614341288,
+   "reasons": [
+    "48 stocks moved closely with it over the year",
+    "in the last note's theme \"Retailers and household goods ended -4% to -7%, as at midday, still with nothing on file; my test did not tell rates from China, and Friday's rise explains part of it\""
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.27042084008290146,
+   "attention": 0.01197877929693404,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close'"
+   ]
+  }
+ ]
+}

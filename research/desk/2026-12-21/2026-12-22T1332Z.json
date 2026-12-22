@@ -1,0 +1,582 @@
+{
+ "asof": "2026-12-21",
+ "at": "2026-12-22T13:32:01Z",
+ "calls": [],
+ "case_sha": "104760e7af2878a0",
+ "check": "2026-12-22T1332Z",
+ "claims_noted": 7,
+ "evidence": {
+  "c1": {
+   "text": "movers tied together: SMTC, COHR (COHR~SMTC by p:COHR~SMTC)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield -0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +0.4% since the close (its usual day: 3.0%)"
+  },
+  "d:dollar": {
+   "text": "dollar -0.1% since the close (its usual day: 0.3%)"
+  },
+  "d:gold": {
+   "text": "gold -1.1% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +3.0% since the close (its usual day: 3.7%)"
+  },
+  "f:AIOT:1": {
+   "text": "AIOT 8-K 5.02, 7.01 at 2026-12-21T21:13Z: Announces Leadership Transition -- Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm"
+  },
+  "f:CGEM:1": {
+   "text": "CGEM 8-K 7.01, 8.01 at 2026-12-22T12:03Z: Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 -- Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonst",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved -4.6%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved -4.5%"
+  },
+  "h:AIOT": {
+   "text": "AIOT against the market, last sessions: 12-15 -2.7%, 12-16 +1.4%, 12-17 -0.8%, 12-18 -1.5%, 12-21 -1.7%; flagged before: 12-22 04:25Z -13.2%"
+  },
+  "h:CGEM": {
+   "text": "CGEM against the market, last sessions: 12-15 -1.0%, 12-16 -4.2%, 12-17 +0.0%, 12-18 -6.9%, 12-21 -1.0%; flagged before: 12-22 04:25Z +14.1%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -1.6%, Russell 2000 (IWM) -0.5%, S&P 500 futures -0.5%, VIX +4.6% (before the open)"
+  },
+  "m:AIOT": {
+   "text": "AIOT (Powerfleet, Inc.; Communications Equipment, NEC) -11.8% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:AMRZ": {
+   "text": "AMRZ (Amrize Ltd; Cement, Hydraulic) +5.3% since the close (before the open), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:CGEM": {
+   "text": "CGEM (Cullinan Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) -13.9% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:COHR": {
+   "text": "COHR (COHERENT CORP.; Optical Instruments & Lenses) -8.5% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:GILD": {
+   "text": "GILD (GILEAD SCIENCES, INC.; Biological Products, (No Diagnostic Substances)) +4.1% since the close (before the open), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:MPWR": {
+   "text": "MPWR (MONOLITHIC POWER SYSTEMS, INC.; Semiconductors & Related Devices) -5.8% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:NVDA": {
+   "text": "NVDA (NVIDIA CORP; Semiconductors & Related Devices) -5.7% since the close (before the open), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:NXPI": {
+   "text": "NXPI (NXP Semiconductors N.V.; Semiconductors & Related Devices) -4.7% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:SMTC": {
+   "text": "SMTC (SEMTECH CORP; Semiconductors & Related Devices) -9.0% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "n:AIOT": {
+   "text": "AIOT accounts: market value $274.3 m; cash and equivalents $26.8 m (2026-09-30; investments not counted); long-term debt $234.2 m (2026-09-30); revenue $454.5 m over the four quarters to 2026-09-30; net income $-21.3 m over the four quarters to 2026-09-30; that cash alone covers about 5.0 quarters of such losses"
+  },
+  "n:AMRZ": {
+   "text": "AMRZ accounts: market value $23.6 bn; cash and equivalents $299.0 m (2026-09-30; investments not counted); long-term debt $4.2 bn (2026-09-30); revenue $12.3 bn over the four quarters to 2026-09-30; net income $1.2 bn over the four quarters to 2026-09-30"
+  },
+  "n:CGEM": {
+   "text": "CGEM accounts: cash and equivalents $88.3 m (2026-09-30; investments not counted); net income $-203.5 m over the four quarters to 2026-09-30; that cash alone covers about 1.7 quarters of such losses"
+  },
+  "n:GILD": {
+   "text": "GILD accounts: market value $194.7 bn; long-term debt $26.2 bn (2026-09-30); revenue $31.0 bn over the four quarters to 2026-09-30; net income $-3.9 bn over the four quarters to 2026-09-30"
+  },
+  "p:COHR~SMTC": {
+   "text": "COHR and SMTC: market-adjusted daily returns correlated 0.70 over the last 250 sessions; SMTC -9.0% since the close"
+  },
+  "s1": {
+   "text": "2026-12-22T12:00Z finance.yahoo.com: Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 -- Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting pla",
+   "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-showcases-deep-durable-120000976.html?.tsrc=rss"
+  },
+  "s13": {
+   "text": "2026-12-22T12:00Z finance.yahoo.com: FDA Approves ZENDDMYA\u2122 (anitocabtagene autoleucel), or anito-cel, a Single Infusion CAR T-Cell Therapy for Relapsed or Refractory Multiple Myeloma -- FOSTER CITY, Calif., December 22, 2026--Gilead Sciences, Inc. (Nasdaq: GILD) and Kite, a Gilead Company, today announced that the U.S. Food and Drug Administration (FDA) has granted accelerated approval for ZENDDMYA\u2122 (anitocabtagene autoleucel) or \"anito-cel,\" a next-generation BCMA-directed CAR T-cell therapy, ",
+   "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-zenddmya-anitocabtagene-autoleucel-120000028.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-21T21:01Z finance.yahoo.com: Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease -- CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \u201cCullinan\u201d), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today a",
+   "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-21T22:07Z finance.yahoo.com: Powerfleet stock drops after CEO Steve Towe announces departure -- Investing.com -- PowerFleet Inc (NASDAQ:AIOT) stock fell over 13% in after-hours trading Monday after the company announced that Chief Executive Officer Steve Towe will step down from his role, effective January 31, 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/powerfleet-stock-drops-ceo-steve-220754933.html?.tsrc=rss"
+  },
+  "s4": {
+   "text": "2026-12-21T21:05Z finance.yahoo.com: Powerfleet Announces Leadership Transition -- Powerfleet, Inc. (\"Powerfleet\") (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe wil",
+   "url": "https://finance.yahoo.com/technology/articles/powerfleet-announces-leadership-transition-210500599.html?.tsrc=rss"
+  },
+  "s5": {
+   "text": "2026-12-22T09:18Z finance.yahoo.com: Amrize shares up 4% after Elliott sees room for sharper focus -- Investing.com -- Amrize\u2019s shares were up 4% on Tuesday after activist investor Elliott Investment Management said it is now one of the building materials maker\u2019s largest shareholders and sees scope for it to sharpen its business focus.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amrize-shares-4-elliott-sees-091826554.html?.tsrc=rss"
+  },
+  "s6": {
+   "text": "2026-12-22T06:30Z finance.yahoo.com: Elliott Management Statement on Amrize Ltd -- Elliott Investment Management L.P. (\"Elliott\"), which manages funds that together hold a significant investment in Amrize Ltd (\"Amrize\" or the \"Company\"), making Elliott one of the Company's largest investors, today issued the following statement:",
+   "url": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-22T0425Z), theme 'Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close': How the day settled the midday note's first theme (t1). The House passed the bill 331 to 0 and it goes to the President, whose intention is not known (a news page citing a news agency, under read; case 516085c4: press only, I could not find the House's roll call or the bill's page)."
+  },
+  "t3": {
+   "text": "the last note (2026-12-22T0425Z), theme \"Retailers and household goods ended -4% to -7%, as at midday, still with nothing on file; my test did not tell rates from China, and Friday's rise explains part of it\": How the day settled the midday note's third theme (t3): it did not. The closes, from the bank: Bath & Body Works -7.3%, RH -7.2%, Hooker Furnishings -6.6%, Kohl's -6.5%, Hasbro -6.5%, JAKKS -6.3%, Five Below -6.2%, Gap -5.6%, Macy's -5.5%, PVH -5.5%, Boot Barn -5.4%, Celsius -4.9%, Academy"
+  },
+  "t5": {
+   "text": "the last note (2026-12-22T0425Z), theme 'Power for AI: Vistra held +6.5% on its Amazon contract; the owners of running plants rose, the builders of future reactors ended lower': How the day settled the midday note's fifth theme (t5). My confirming test was met: Vistra ended +6.5%, outside the Friday scan's 2-in-3 range of -5% to +5%, on the 20-year contract in its filing (under read; case 4f62652c, first-hand). With it: Talen +3.2%, Constellation Energy +2.6%, NRG +1.8%. The builders of small re"
+  },
+  "x:AMRZ": {
+   "text": "AMRZ: the market carried -0.6% (beta 1.01); 10-year yield carried +0.0% (-17.80% per point, t -6.6); left over after the market and its drivers +5.9%"
+  },
+  "x:COHR": {
+   "text": "COHR: the market carried -2.0% (beta 3.33); its industry (Instruments, medical and optical goods, watches, group 382, 37 stocks) moved -0.2%; left over after the market and its drivers -6.5%"
+  },
+  "x:GILD": {
+   "text": "GILD: the market carried -0.2% (beta 0.33); 10-year yield carried +0.0% (-8.81% per point, t -3.7); its industry (Biological Products, (No Diagnostic Substances), 48 stocks) moved +0.0%; left over after the market and its drivers +4.3%"
+  },
+  "x:MPWR": {
+   "text": "MPWR: the market carried -1.6% (beta 2.67); 10-year yield carried -0.0% (+15.65% per point, t 3.7); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.4%; left over after the market and its drivers -4.2%"
+  },
+  "x:NVDA": {
+   "text": "NVDA: the market carried -1.1% (beta 1.93); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.4%; left over after the market and its drivers -4.5%"
+  },
+  "x:NXPI": {
+   "text": "NXPI: the market carried -1.1% (beta 1.87); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.4%; left over after the market and its drivers -3.6%"
+  },
+  "x:SMTC": {
+   "text": "SMTC: the market carried -2.0% (beta 3.29); its industry (Semiconductors & Related Devices, 58 stocks) moved -4.4%; left over after the market and its drivers -7.1%"
+  },
+  "z:CGEM": {
+   "text": "CGEM mosaic: at the close of 2026-12-21, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 0.2% (the usual stock: 0.4%); a restructuring or a write-off 0.9% (the usual stock: 0.3%; raised most by 61% below its 52-week high, moves about 5.0% a day against the market); a sale of new shares 0.5% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "Before Tuesday's open (read at 13:32Z). The funds read S&P 500 -0.6%, Nasdaq 100 -1.6%, Russell 2000 -0.5%, with the VIX +4.6% (k). The watch's own futures line agrees this morning (-0.5%) and no market-wide move was flagged; a news page's header has S&P 500 futures -0.6%, Nasdaq 100 -1.6% and Dow -0.1% (under read). Of 2,449 stocks none is outside its 9-in-10 range and 12 are outside their 2-in-3 range (k). The engine flags two industries moving together: semiconductors, median -4.5% of 59 stocks, and printed circuit boards, median -4.6% of 8 (g:3674, g:3672). The drivers: oil +3.0%, gold -1.1%, bitcoin +0.4%, the dollar -0.1%, the 10-year yield unchanged (d:oil, d:gold, d:bitcoin, d:dollar, d:10-year yield). What drives the morning, as sources report it, is one thing: chips. Chip stocks fell overnight in Asia and Europe after Monday's House vote on the export bill, China's commerce ministry promised countermeasures, and the American chip stocks follow before the open (under read). Oil's rise is reported as concern over attacks on ships in the Strait of Hormuz (under read). My reading of the shape of it: this is money leaving AI hardware, not leaving stocks. Dow futures are flat, the buyers of chips are flat (Microsoft +0.1%, Meta +0.1%, Apple +0.6%), the large drugmakers read +1.0% to +1.6% and Walmart, Costco and TJX about +1.5%, by the watch's readings. Pages add the setting: Monday completed the S&P 500's biggest four-day rise since April 2025 on volume about 20% below its 30-day average, and the Nasdaq 100 is nearly 11% below its 52-week high (under read). Today: consumer confidence at 10 a.m. New York time, KB Home after the close. Wednesday December 23: growth, PCE inflation, durable goods, new-home sales. Thursday is an early close and Friday is closed.",
+  "backdrop_evidence": [
+   "k",
+   "g:3674",
+   "g:3672",
+   "d:oil",
+   "d:gold",
+   "d:bitcoin",
+   "d:dollar",
+   "d:10-year yield",
+   "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html",
+   "https://www.proactiveinvestors.com/companies/news/1103953/markets-live-wall-street-futures-slide-as-chip-curbs-revive-ai-fears-putting-santa-rally-in-doubt-1103953.html",
+   "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m",
+   "https://finance.yahoo.com/markets/stocks/articles/santa-rally-hold-u-equity-121931774.html",
+   "https://finance.yahoo.com/technology/ai/articles/intel-stock-dips-even-china-122105163.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-22T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-22T09:33:29Z",
+    "quote": "Trading volume for S&P 500 stocks was about 20% below the 30-day moving average",
+    "says": "A morning wrap: Nasdaq 100 futures -1.0% and S&P 500 futures -0.3% at 03:02 New York time, Dow +0.2%. Monday was the S&P 500's biggest four-day jump since April 2025; volume was about 20% below the 30-day average; a bank's analysts call equity positioning underweight. The chip industry was Monday's underperformer and the mood carried into Asia, South Korea falling sharply. The House approved the chip bill on Monday after the Senate at the weekend; the President will now need to sign it. The bill mandates tougher Commerce Department rules against diversion of high-end chips and presses allies to match, which could limit exports of chip-making gear. The European Union warned of worse chip shortages; China threatened to retaliate. (The page also carries claims about an executive's private life, which I do not record.)",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T11:47:00Z",
+    "quote": "Nvidia falling 5.04%, Advanced Micro Devices (AMD) dropping 5.37% and Micron Technology losing 3.97%",
+    "says": "A live market page at 8:00 a.m. New York time: Nasdaq 100 futures -1.25%, S&P 500 futures -0.35%, Dow futures +0.19%, Russell 2000 futures -0.29%. It gives the cause as renewed concerns over chip export restrictions and AI spending after the House vote. Premarket: Nvidia -5.04%, AMD -5.37%, Micron -3.97%, Sandisk -5.27%, Marvell -6.28%, Applied Optoelectronics -6.77%, CoreWeave -3.99%, IREN -4.08%, Applied Digital -3.65%, Oracle -2.38%, Alphabet -0.82%, Coherent -7.69%, Astera Labs -7.06%. Its list of the biggest gainers gives three unrelated companies the same +14.25%, which the watch does not see (it reads them 0.0%): I take those as stray premarket prints, not facts.",
+    "tier": "reported",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103953/markets-live-wall-street-futures-slide-as-chip-curbs-revive-ai-fears-putting-santa-rally-in-doubt-1103953.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T09:27:30Z",
+    "quote": "said China would take countermeasures if the U.S. does not change course",
+    "says": "Global chip stocks after the vote: in Europe Soitec -7.3%, Aixtron -4.6%, ASM International -3.2%, and ASML, STMicroelectronics, Infineon and others -2% to -4.5%. In US premarket trading Lam Research and Marvell more than -6%; Nvidia, Applied Materials, SanDisk, AMD and Arm -5% to -6%; Micron, Intel and Broadcom about -4%. The House passed the bill 331 to 0 after the Senate approved it unanimously. The bill would give Congress power over advanced chip exports, require businesses to track their chips against smuggling, and require allies including the Netherlands and Japan to adopt tougher controls on chip-making equipment or face unilateral US restrictions. China's commerce ministry said on Tuesday that China would take countermeasures if the US does not change course.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T04:42:21Z",
+    "quote": "SK Hynix falling 4.5% and Samsung Electronics losing 2.7%",
+    "says": "Asian markets on Tuesday: South Korea's KOSPI -2.21%, Taiwan's index -2.15%, the Nikkei -0.69%. SK Hynix -4.5%, Samsung Electronics -2.7%, TSMC -1.1% at the time of writing; China's SMIC -4.3%, NAURA -3.1%. An Asian semiconductor gauge -1.9%. The Philadelphia Semiconductor Index fell on Monday for the first time in four sessions.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T12:43:30Z",
+    "quote": "Reports disagree on whether he will sign, although the vote margins look large enough to override a veto.",
+    "says": "A page on the bill's text and the Asian closes: SK Hynix closed -5.21% in Seoul, Samsung -3.61%, TSMC -2.28% in Taipei, the KOSPI -2.21% after +2.72% on Monday. The House passed the Export Controls Modernization Act of 2026 by 331 to 0 on December 21, one day after the Senate passed it by unanimous consent. Reports disagree on whether the President will sign; the margins look large enough to override a veto. The most advanced chips could not be licensed to companies in China; older ones could with 15 days' notice to Congress. The tools section targets immersion lithography and advanced bonding tools and requires a licence to service those tools in China; allies get 150 days to adopt matching rules, with up to 90 more. The page reads the text as sparing existing foreign-owned plants in China (not confirmed by any government). It says Micron's chief executive said on December 17 that China revenue is in the single digits for fiscal 2027.",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T11:25:55Z",
+    "quote": "The EU will press Washington for exemptions.",
+    "says": "Europe's response: ASML said the vote brings no immediate change to its operations but that the act could weaken its ability to service machines in China; the European Commission's president said the bloc regrets the act's adoption as extraterritorial; the Dutch government said it would keep opposing its implementation; the EU will press Washington for exemptions once the final text is approved. ASML's shares fell 4.5%.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/von-der-leyen-pushes-back-112555479.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T12:21:05Z",
+    "quote": "Intel shares slid about 3% in premarket trading Tuesday.",
+    "says": "Citing a news agency's report of Tuesday: Chinese technology companies have pledged to buy more than 2 million of Intel's AI chips, a possible $16 billion to $22 billion of business; firm orders have yet to follow and mass production starts in the second quarter of 2027. Intel draws more than 20% of its revenue from China, so tighter curbs could hamper it too. Its shares slid about 3% in premarket trading. The page's header an hour before the open: S&P 500 futures -0.60%, Dow -0.07%, Nasdaq -1.56%, the 10-year yield 5.01%, crude +3.31%.",
+    "ticker": "INTC",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-dips-even-china-122105163.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T10:53:03Z",
+    "quote": "Oil prices rose on Tuesday as concerns over attacks on ships in the Strait of Hormuz supported the market",
+    "says": "Early futures (4:30 a.m. New York time): Dow +0.22%, S&P 500 -0.21%, Nasdaq 100 -0.85%. Oil rose on concern over attacks on ships in the Strait of Hormuz, while Saudi shipments reached their highest since February. Nvidia nearly -4% and Oracle over -2% in premarket trading. Viking Therapeutics about +0.5% after Monday's fall of nearly 28%; a brokerage is cited as seeing little chance of a takeover of Viking before its late-stage results, expected in the second half of 2027 (a view). Consumer confidence is due on Tuesday.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T12:19:31Z",
+    "quote": "Tech-heavy Nasdaq 100 sits nearly 11% below its 52-week high",
+    "says": "Strategists' views on the year-end: a bank's strategist says positioning stays largely bearish and that short covering lifted it off the week's lows; one firm expects a year-end rally, another doubts the rebound in technology shares will last into the new year. The Nasdaq 100 sits nearly 11% below its 52-week high. Wednesday's core PCE figure, with the growth revision and jobless claims, is called the nearest test.",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/santa-rally-hold-u-equity-121931774.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T05:43:14Z",
+    "quote": "China has answered U.S. chip limits five times since 2023, each time with curbs on minerals such as gallium, graphite and rare earths.",
+    "says": "A research page's count: China has answered US chip limits five times since 2023, each time with curbs on minerals such as gallium, graphite and rare earths. After those answers MP Materials rose a median 23% at its best within three months yet was down a median 9.0% three months on, and three of the five ended the quarter lower. It calls the sample small. On December 10 China's commerce ministry said it would take countermeasures if Washington goes ahead.",
+    "ticker": "MP",
+    "tier": "opinion",
+    "url": "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T12:00:00Z",
+    "quote": "CLN-978 was generally well tolerated across 63 patients in the preliminary safety analysis",
+    "says": "Cullinan's release of updated Phase 1 results for its drug CLN-978 in three autoimmune diseases, as of a December 15 cutoff. Lupus, single target dose: 8 of 22 patients (36%) in remission by the DORIS measure and 16 of 22 at low disease activity or better; multiple doses: 3 of 6 in remission. Rheumatoid arthritis: 6 of 10 in remission after a single dose, 4 of 5 after multiple doses. Sjogren's disease: 8 of 11 with a clinically meaningful improvement. Safety across 63 patients: 23 of 25 cytokine release events were Grade 1, with one Grade 2 and one Grade 3 previously reported. Results are preliminary; Phase 2a cohorts are expected to start in 2027.",
+    "ticker": "CGEM",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-showcases-deep-durable-120000976.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-22T06:30:00Z",
+    "quote": "We believe these strengths are not fully reflected in the current share price",
+    "says": "An investment firm's statement: its funds hold a significant investment in Amrize, making it one of the company's largest investors; it believes the company's strengths are not fully reflected in the share price, sees opportunities for enhanced business focus and substantial value creation, and looks forward to engaging with the board and management. No size of stake and no specific proposal is given.",
+    "ticker": "AMRZ",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-22T12:00:00Z",
+    "quote": "has granted accelerated approval for ZENDDMYA",
+    "says": "Gilead's release: the FDA granted accelerated approval to its cell therapy anito-cel (brand name Zenddmya) for adults with relapsed or refractory multiple myeloma after three or more prior lines of therapy, based on the pivotal Phase 2 study; the company reports low rates of severe side effects.",
+    "ticker": "GILD",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/fda-approves-zenddmya-anitocabtagene-autoleucel-120000028.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T13:35:00Z",
+    "quote": "Total revenue increased 4% to $1.6 billion.",
+    "says": "Paychex's results for the quarter ended November 30, 2026, filed at 13:35Z: total revenue $1,626.0 million, +4%; diluted earnings per share $1.13, adjusted $1.30, each +3%; operating margin 35.3% against 36.7%. Outlook for the fiscal year: total revenue growth 5% to 6%, unchanged; Management Solutions growth 4% to 4.5%, previously 5% to 6%; PEO and Insurance growth 8.5% to 9.5%, previously 7% to 8%; adjusted earnings per share growth 8% to 9%, previously 7% to 9%.",
+    "ticker": "PAYX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T11:00:00Z",
+    "quote": "As of Dec. 21, no formal order had been reported.",
+    "says": "A page on the carmakers and Canada: Canada's prime minister said on December 18 that a tariff deal with the US is almost there; a threatened 50% tariff on Canadian-made vehicles and parts is due on January 1 and no formal order had been reported as of December 21. It says Monday's rise in GM (+7.4%) and Ford (+5.4%) had other main reasons: GM joined the Nasdaq-100 and a bank forecast a 20% rise in global auto profits in 2027.",
+    "ticker": "GM",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/carney-says-a-tariff-deal-is-near-despite-trumps-90-billion-a-year-complaint-that-would-spare-gm-and-ford"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "From +14.1% to -13.9% against Monday's close is 0.861 / 1.141 = 0.755: about a quarter below last night's reading. The release reports remissions, in small groups: 8 of 22 lupus patients after a single dose and 3 of 6 after multiple doses; 6 of 10 and 4 of 5 in rheumatoid arthritis; 8 of 11 improved in Sjogren's disease; across 63 patients most side effects of the expected kind were mild, with one Grade 3 event reported earlier. It is Phase 1 and preliminary, with Phase 2a cohorts due to start in 2027. Two readings, both mine and neither sourced: last night's rise was a bet on the data, and the data fell short of that bet; or the next step needs money, since its cash of $88.3 million (investments not counted) stands against a loss of $203.5 million over four quarters (n:CGEM). No share sale was on EDGAR when I looked (13:40Z); the engine's chance of one in 20 sessions was 0.5% against 0.9% for the usual stock before this move (z:CGEM). No page I read says why it fell.",
+    "cause": "Cullinan Therapeutics reads -13.9% before the open, outside its 2-in-3 range (m:CGEM), after reading +14.1% last night on the notice of this morning's webcast (h:CGEM). The event is verified: its 8-K at 12:03Z carries the release of updated Phase 1 results for its drug in lupus, rheumatoid arthritis and Sjogren's disease (f:CGEM:1; the release also under read). Why the price fell on it is my inference, below.",
+    "evidence": [
+     "m:CGEM",
+     "h:CGEM",
+     "f:CGEM:1",
+     "n:CGEM",
+     "z:CGEM",
+     "s1",
+     "s2",
+     "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-showcases-deep-durable-120000976.html"
+    ],
+    "kind": "verified",
+    "t": "CGEM"
+   },
+   {
+    "beneath": "The release still says nothing about results or guidance. The company carries $234.2 million of long-term debt against a market value of $274.3 million before this move and lost $21.3 million over four quarters (n:AIOT), so a change at the top with no word on the numbers lands on a company with little room; that proportion is mine.",
+    "cause": "Powerfleet reads -11.8% before the open, outside its 2-in-3 range (m:AIOT), against -13.2% after hours last night. The cause is the one in last night's note: its 8-K says its chief executive steps down and a board member becomes interim chief executive (f:AIOT:1). Nothing new this morning.",
+    "evidence": [
+     "m:AIOT",
+     "h:AIOT",
+     "f:AIOT:1",
+     "n:AIOT",
+     "s3",
+     "s4"
+    ],
+    "kind": "verified",
+    "t": "AIOT"
+   },
+   {
+    "beneath": "The statement gives no size of stake and no proposal, and I found no ownership filing with it. At a market value of $23.6 billion (n:AMRZ), +5.3% is about $1.25 billion (my arithmetic) for a statement of intent. 'Enhanced business focus' usually means selling or separating a division; that reading is mine. Its partners among the materials makers did not move (CRH +0.5%, Vulcan +0.2%), so this is its own.",
+    "cause": "Amrize reads +5.3% before the open, outside its 2-in-3 range (m:AMRZ). An activist investment firm said this morning that its funds hold a significant investment, making it one of the company's largest investors, that the company's strengths are not fully reflected in the share price, and that it sees opportunities for enhanced business focus (its own statement, under read; s5, s6).",
+    "evidence": [
+     "m:AMRZ",
+     "x:AMRZ",
+     "n:AMRZ",
+     "s5",
+     "s6",
+     "https://finance.yahoo.com/news/elliott-management-statement-amrize-ltd-063000705.html"
+    ],
+    "kind": "reported",
+    "t": "AMRZ"
+   },
+   {
+    "beneath": "The other large drugmakers read +1.3% to +1.6% the same morning (Amgen, Bristol, AbbVie, Johnson & Johnson, Lilly, Merck; the partners under m:GILD), so about two and a half points are Gilead's own. At a market value of $194.7 billion (n:GILD), +4.1% is about $8 billion (my arithmetic). The watch put this down as a move with no news because the story's headline names the drug, not the company: a weakness of its rule, not a mystery.",
+    "cause": "Gilead reads +4.1% before the open, outside its 2-in-3 range (m:GILD). At 12:00Z the company announced that the FDA granted accelerated approval to its cell therapy anito-cel for multiple myeloma after three or more prior lines of therapy (the company's release, under read; s13). The FDA's own page is not read.",
+    "evidence": [
+     "m:GILD",
+     "x:GILD",
+     "n:GILD",
+     "s13",
+     "https://finance.yahoo.com/healthcare/articles/fda-approves-zenddmya-anitocabtagene-autoleucel-120000028.html"
+    ],
+    "kind": "reported",
+    "t": "GILD"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Three things, the first two my inference. One: the timing. The House vote was known at Monday's close, when the chip makers ended about flat. What is new this morning is not the bill but how it was received: Asia and Europe sold their chip stocks, China promised an answer, and a page points out that margins of 331 to 0 and unanimous consent could override a veto. So Monday priced the vote, and this morning prices that the bill becomes law whatever the President decides and that China answers. That weakens the test I set on Monday, which hung on his signature: with these margins the signature decides less than I assumed, and what stays open is the rule-writing (which machines, how servicing licences are handled, what allies do in their 150 days). I have not found on any page when the bill was presented to him, which starts the days he has to act. Two: the proportion. The three large machinery makers are about 10% below Friday's close (KLA 0.962 x 0.932 = 0.897, Applied 0.968 x 0.935 = 0.905, Lam 0.969 x 0.926 = 0.897; my arithmetic from Monday's closes and this morning's readings) against about a third of their sales in China (t1). If China earned them the same margin as the rest, a 10% fall is the price of losing about three tenths of that business: no longer a small chance, not yet a verdict. Three: the half of Monday's test that prices could meet is met (the large makers are below Monday's midday lows of -5% to -6%); the other half is not (no signature, no list of machines from the Commerce Department on any page I read). And these are premarket readings in a thin holiday week: on Monday the same stocks recovered about two points between midday and the close.",
+    "cause": "What changed since last night's note (t1). In prices, by the watch's readings before the open. The makers of chip machinery: Lam -7.4%, KLA -6.8%, Applied Materials -6.5%, Ichor -8.0%, Aehr -8.5%, Onto -7.1%, FormFactor -7.1%, Teradyne -7.0%, Ultra Clean -6.6%, Kulicke -6.6%, ACM Research -6.4%, Entegris -5.6%, MKS -5.5%, Amtech -4.8%. The chip makers, which had held on Monday (Nvidia ended +0.2%): Nvidia -5.7% and outside its 2-in-3 range (m:NVDA), AMD -5.9%, Micron -5.8%, Marvell -7.0%, Astera -7.9%, Credo -7.5%, Sandisk -7.0%, Broadcom -4.2%, Intel -4.2%, Qualcomm -3.3%. The makers of everyday chips for cars and factories: NXP -4.7% and Monolithic Power -5.8%, both outside their 2-in-3 ranges (m:NXPI, m:MPWR), ON -4.9%, Analog Devices -4.4%, Texas Instruments -3.9%, Microchip -3.6%, Allegro -5.7%, Lattice -5.8%. The buyers of chips did not move: Microsoft +0.1%, Meta +0.1%, Apple +0.6%, Amazon -0.3%, Alphabet -1.0%. In news since the close, all press (under read): chip stocks fell in Asia (SK Hynix -5.2% at its close, Samsung -3.6%, TSMC -2.3%, the KOSPI -2.2%) and in Europe (ASML about -4.5%, Soitec -7.3%, Aixtron -4.6%); China's commerce ministry said on Tuesday that it would take countermeasures if the US does not change course; the European Commission and the Dutch government objected and the EU will ask for exemptions. One page gives the text's terms: the most advanced chips could not be licensed to China, older ones could with 15 days' notice to Congress; a licence would be needed to service immersion lithography and advanced bonding tools in China; allies get 150 days, with up to 90 more, to match. The same page says reports disagree on whether the President will sign and that the margins look large enough to override a veto.",
+    "evidence": [
+     "t1",
+     "k",
+     "g:3674",
+     "m:NVDA",
+     "x:NVDA",
+     "m:NXPI",
+     "x:NXPI",
+     "m:MPWR",
+     "x:MPWR",
+     "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html",
+     "https://www.proactiveinvestors.com/companies/news/1103953/markets-live-wall-street-futures-slide-as-chip-curbs-revive-ai-fears-putting-santa-rally-in-doubt-1103953.html",
+     "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html",
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html",
+     "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/",
+     "https://finance.yahoo.com/technology/articles/von-der-leyen-pushes-back-112555479.html",
+     "https://finance.yahoo.com/technology/ai/articles/intel-stock-dips-even-china-122105163.html"
+    ],
+    "kind": "reported",
+    "mechanism": "The machinery makers are reached by the tools section: sales and the servicing of machines already in China. The makers of advanced chips are reached by the ban on licences for the most advanced chips. The makers of everyday chips are not named in the terms as the pages give them; my inference is that they fall on China's promised answer, since they sell a large part of their output there (shares not checked this morning). Intel shows the same thing from the other side: a report of Chinese pledges for more than 2 million of its AI chips, and it still fell about 3% to 4%, the page noting that more than 20% of its revenue comes from China. The buyers of chips are not reached at all, and did not move.",
+    "members": [
+     "LRCX",
+     "KLAC",
+     "AMAT",
+     "ICHR",
+     "AEHR",
+     "ONTO",
+     "FORM",
+     "TER",
+     "UCTT",
+     "KLIC",
+     "ACMR",
+     "ENTG",
+     "MKSI",
+     "ASYS",
+     "NVDA",
+     "AMD",
+     "MU",
+     "MRVL",
+     "ALAB",
+     "CRDO",
+     "SNDK",
+     "AVGO",
+     "INTC",
+     "QCOM",
+     "NXPI",
+     "MPWR",
+     "ON",
+     "ADI",
+     "TXN",
+     "MCHP",
+     "ALGM",
+     "LSCC",
+     "MSFT",
+     "META",
+     "AAPL",
+     "AMZN",
+     "GOOGL"
+    ],
+    "name": "Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%",
+    "watch": "Confirm: the readings hold through the close (the three large machinery makers end 5% or more lower, Nvidia ends outside its 2-in-3 range) and China names its countermeasures. Kill: the group recovers half or more of the morning's fall by the close on no news, which would make the morning thin holiday trading on top of Asia's fall. Also open: the President's decision and the date the bill reached him; the Commerce Department's list; the trade truce that expires on January 10."
+   },
+   {
+    "beneath": "That the fall is wider than the bill's reach is the reason I read the morning as positions being cut and not as China sales being re-priced across the chain. Three things fit that reading: the buyers of chips, whose spending all of this depends on, did not move; Dow futures are flat while the large drugmakers and the staple retailers read higher; and the gains being taken were fresh, the S&P 500's biggest four-day rise since April 2025 on volume about 20% below average (under read). One thing does not fit and I cannot rule it out: a real worry about AI spending that no page has put a fact to. For Vistra the arithmetic: +6.5% on Monday and -2.6% now is 1.065 x 0.974 = 1.037, so +3.7% from Friday's close, back inside the Friday scan's 2-in-3 range of -5% to +5%. Last night's kill test for the power theme (back inside that range by Wednesday) would be met if it closes there. Nothing about its contract has changed (t5); the group moved.",
+    "cause": "The engine's one cluster this morning (c1): Semtech -9.0% and Coherent -8.5%, each outside its 2-in-3 range, with no filing and no story that names a cause (m:SMTC, m:COHR). The stocks they moved with over the year fell with them (p:COHR~SMTC): Applied Optoelectronics -7.5%, SiTime -7.2%, Lumentum -7.0%, TTM -6.9%, Ciena -6.0%, MACOM -5.9%, Corning -5.8%, Viavi -5.7%, Fabrinet -5.1%; the printed circuit board makers' median is -4.6% (g:3672). Further along the chain: Vertiv -6.4%, Dell -5.5%, Super Micro -5.3%, CoreWeave -4.8%, Arista -3.9%, Oracle -2.9%. Power for AI, last night's fifth theme (t5): Bloom Energy -5.8%, NuScale -4.7%, Nano Nuclear -4.3%, Oklo -4.0%, Vistra -2.6%, Constellation Energy -1.7%, Talen -1.5%, NRG -1.3%. The hosts of AI machines: IREN -4.9%, Applied Digital -4.5%, Cipher -4.1%, TeraWulf -4.0%, with bitcoin +0.4% (d:bitcoin). A live page gives the same picture and names the cause as renewed concerns over chip export restrictions and AI spending (under read); it reports no new fact about anyone's spending.",
+    "evidence": [
+     "c1",
+     "p:COHR~SMTC",
+     "m:SMTC",
+     "x:SMTC",
+     "m:COHR",
+     "x:COHR",
+     "g:3672",
+     "d:bitcoin",
+     "t5",
+     "k",
+     "https://www.proactiveinvestors.com/companies/news/1103953/markets-live-wall-street-futures-slide-as-chip-curbs-revive-ai-fears-putting-santa-rally-in-doubt-1103953.html",
+     "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-dip-congress-passes-093329078.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "None of these sells to China anything the bill, as the pages give its terms, would stop. What ties them to the chips is their customers and their holders: they are bought as one trade on the building of AI data centres. The market explains little of it: it carried -2.0% of Coherent's -8.5% and -2.0% of Semtech's -9.0%, even at betas above 3 (x:COHR, x:SMTC). My inference: when the centre of the trade is sold, the things held as the same trade are sold with it, and the ones that swing most fall most.",
+    "members": [
+     "SMTC",
+     "COHR",
+     "AAOI",
+     "SITM",
+     "LITE",
+     "TTMI",
+     "CIEN",
+     "MTSI",
+     "GLW",
+     "VIAV",
+     "FN",
+     "VRT",
+     "DELL",
+     "SMCI",
+     "CRWV",
+     "ANET",
+     "ORCL",
+     "BE",
+     "SMR",
+     "NNE",
+     "OKLO",
+     "VST",
+     "CEG",
+     "TLN",
+     "NRG",
+     "IREN",
+     "APLD",
+     "CIFR",
+     "WULF"
+    ],
+    "name": "The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%",
+    "watch": "Confirm for the positions reading: by the close the optical and power names recover as much as the chips or more, and the buyers of chips stay flat. Kill: a page reports a cut to a buyer's spending plan, or these fall further while the chips recover. For Vistra: where it closes against +5% from Friday."
+   },
+   {
+    "beneath": "The same research page gives what followed those five answers: MP Materials rose a median 23% at its best within three months, was down a median 9.0% three months on, and three of the five ended the quarter lower. That is a page's count of five cases, which it calls a small sample; it is a description of the past, not a test and not a forecast.",
+    "cause": "By the watch's readings before the open: United States Antimony +11.0%, MP Materials +4.5%, USA Rare Earth +1.9%, all inside their ranges; the lithium companies did not move with them (Albemarle -2.6%, Lithium Americas -1.5%). China's commerce ministry said on Tuesday that it would take countermeasures (under read). A research page published this morning counts five earlier answers by China to US chip limits since 2023, each of them curbs on minerals such as gallium, graphite and rare earths (under read). I found no page that ties this morning's rise in these stocks to it: the link is my inference.",
+    "evidence": [
+     "k",
+     "https://finance.yahoo.com/technology/articles/european-chip-stocks-slide-u-092730837.html",
+     "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22"
+    ],
+    "kind": "inferred",
+    "mechanism": "If China answers as it has before, by limiting exports of minerals, the few producers outside China gain pricing power and the buyers of magnets and metals pay more. The ministry has not said what its countermeasures would be.",
+    "members": [
+     "UAMY",
+     "MP",
+     "USAR"
+    ],
+    "name": "Minerals China has restricted before: United States Antimony +11.0%, MP Materials +4.5%, USA Rare Earth +1.9% before the open, as China promises countermeasures",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.trefis.com/stock/mp/articles/637235/mp-materials-jumps-23-when-china-strikes-then-it-fades/2026-12-22"
+      ],
+      "t": "GM",
+      "why": "Carmakers buy the magnets; the research page counts buyers of magnets trailing the index in 17 of 20 three-month windows after China's past answers, a small sample with each company's own news mixed in. Untested here."
+     }
+    ],
+    "watch": "Confirm: China names minerals in its answer. Kill: its answer lands elsewhere, on companies or tariffs, and these give the morning's rise back."
+   },
+   {
+    "beneath": "Last night's kill test (the group regains Friday's close this week on no news) is not met: it has regained nothing. That the group did not fall further on a morning when China promised to answer is weak evidence against the China reading, no more: these are premarket readings. Walmart, Costco and TJX rising with the drugmakers fits the backdrop's picture of money moving to steadier companies, which is a different thing from the group's own fall.",
+    "cause": "What changed since last night's note (t3): nothing. By the watch's readings before the open: Bath & Body Works +0.5%, RH -1.0%, Kohl's -0.5%, Hasbro +0.1%, Five Below +0.4%, Gap +0.3%, Macy's +0.3%, Target +0.6%, Clorox +0.5%, Best Buy +0.2%, Ulta +0.7%; e.l.f. 0.0% and Vita Coco +0.5%, Monday's two unexplained falls; KB Home +0.4% ahead of its results tonight, D.R. Horton +0.8%, Home Depot +0.5%. The large staple sellers read higher: Walmart +1.6%, Costco +1.4%, TJX +1.6%. No filing and no story names a cause for Monday's fall this morning either.",
+    "evidence": [
+     "t3",
+     "k",
+     "d:10-year yield"
+    ],
+    "kind": "inferred",
+    "mechanism": "Unknown. Last night's three candidates stand: rates (the 10-year yield at 5%), China and tariffs, and AI shopping agents taking sales from stores. This morning's readings do not choose between them: the yield is unchanged (d:10-year yield) and the group did not move on China's promise of countermeasures.",
+    "members": [
+     "BBWI",
+     "RH",
+     "KSS",
+     "HAS",
+     "FIVE",
+     "GAP",
+     "M",
+     "TGT",
+     "CLX",
+     "BBY",
+     "ULTA",
+     "ELF",
+     "COCO",
+     "KBH",
+     "DHI",
+     "HD",
+     "WMT",
+     "COST",
+     "TJX"
+    ],
+    "name": "Retailers and household goods: flat before the open after Monday's -4% to -7%, nothing new filed or reported; consumer confidence at 10 a.m. is the first of this week's three tests",
+    "watch": "Today's consumer confidence figure at 10 a.m. New York time, KB Home's results after the close (its card is recorded for Wednesday's session), and Wednesday's PCE inflation and new-home sales. Weak figures with these stocks lower would support the rates reading. Kill, as before: the group regains Friday's close this week on no news."
+   }
+  ],
+  "threads": [
+   "Paychex reported at 13:35Z (its filing, under read): revenue $1,626.0 million, +4%, adjusted earnings per share $1.30, +3%; a preview page read last night had estimates of $1.62 billion and $1.28. The year's total revenue outlook is unchanged at 5% to 6% growth, but the mix moved: Management Solutions cut to 4% to 4.5% from 5% to 6%, PEO and Insurance raised to 8.5% to 9.5% from 7% to 8%. It read -0.5% at the watch's reading, about the time of the release. Its card was recorded last night (PAYX-2026-12-22); today's close judges it.",
+   "Today: consumer confidence at 10 a.m. New York time; Sana's share sale is due to close (it reads -3.4%); KB Home after the close. Wednesday December 23: growth, PCE inflation, durable goods, new-home sales. Thursday December 24 is an early close; Friday is closed. The Dec 18 scan's five sessions end on Monday December 28.",
+   "The chip bill (cases 2d7d8d07 and 516085c4) is still press only: I searched again for the House's roll call and the bill's page and found neither. Open: whether and when the President acts; the Commerce Department's list; China's countermeasures; the trade truce that ends on January 10. The bill on Chinese cars: nothing new.",
+   "Carmakers (t2): flat before the open, so Monday's gain holds so far (GM +0.1%, Ford -0.2%, Rivian -1.6%, Avis -2.1%). A page adds a fourth thing in the background: Canada's prime minister said on December 18 that a tariff deal is almost there, ahead of a threatened 50% tariff on Canadian-made vehicles due on January 1 (under read); the page itself says that was not Monday's main reason. The test from last night stands: does GM give back its extra over Ford, and is the group back at Friday's close by Wednesday.",
+   "Obesity drugs (t4): Viking reads -0.4%, MBX +2.0%, Structure +0.1%. AbbVie's own release on the licence is still unread (case 12d76717); a headline this morning has AbbVie resubmitting a different application to the FDA, not read.",
+   "Oil +3.0% (d:oil) on reported attacks on ships in the Strait of Hormuz; Chevron, Occidental and ConocoPhillips read about +2%. Not read further.",
+   "The engine's weaknesses seen again: three of the twelve flags rest on one reading each, two of them from last night (Howmet, TaskUs, Artisan); Gilead's approval was not matched to it because the headline names the drug; the FDA calendar's stale dates remain. The futures line was right this morning."
+  ],
+  "unexplained": [
+   {
+    "t": "HWM",
+    "tried": "Howmet reads -5.2%, outside its 2-in-3 range (m:HWM), with no filing and no story (EDGAR and its feed checked). The reading was taken at 09:05Z, four in the morning in New York, and there is nothing since; its partners are flat (GE -1.2%, ATI -0.3%). I take it as a single early print until the open says otherwise."
+   },
+   {
+    "t": "TASK",
+    "tried": "TaskUs still reads -6.0% (m:TASK): the same single reading as last night, taken at 23:00Z on Monday, nothing since, no filing and no story."
+   },
+   {
+    "t": "APAM",
+    "tried": "Artisan Partners still reads +5.3% (m:APAM): the same single reading as last night, taken at 22:30Z on Monday, nothing since, no filing and no story."
+   },
+   {
+    "t": "XRX",
+    "tried": "Xerox reads +13.9% before the open, inside its wide range, on top of Monday's +42.7%. Still nothing on EDGAR. One page's headline this morning ties the rise to demand for paper records after AI cyberattacks; the page refuses automated readers (HTTP 403) and I did not get around it, so I have its headline and not its evidence. A search found no other page. Unexplained until a page I can read, or the company, says something."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-22T13:45:52Z",
+ "sourced": {
+  "AIOT": "the company's own filing or release",
+  "AMRZ": "press only",
+  "CGEM": "the company's own filing or release",
+  "Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%": "press only",
+  "GILD": "press only",
+  "Minerals China has restricted before: United States Antimony +11.0%, MP Materials +4.5%, USA Rare Earth +1.9% before the open, as China promises countermeasures": "press only",
+  "Retailers and household goods: flat before the open after Monday's -4% to -7%, nothing new filed or reported; consumer confidence at 10 a.m. is the first of this week's three tests": "no source: the reasoner's own",
+  "The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%": "press only"
+ }
+}

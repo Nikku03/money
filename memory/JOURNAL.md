@@ -1011,3 +1011,17 @@ calls).
 - Full `memory save` ran in the background (1,154 new passages indexed; 35,684 passages of talk). New
   Drive set `2026-12-22`, 19 files, uploaded by file reference. `python -m brain check`: 0 errors, 53
   warnings. Explorer Version 71 (one headline about a person's wealth was left out of the published data).
+
+## 2026-12-22 before the open (check 2026-12-22T1332Z)
+
+- Watch against Monday's scan: SPY -0.6%, QQQ -1.6%; 12 of 2,449 outside 2-in-3, none outside 9-in-10;
+  semiconductors' median -4.5%. No market-wide flag; the futures line agreed with the funds this time.
+- Desk note recorded, no calls. Chips and China day two: the fall spread from machinery makers to chip
+  makers and to the whole AI build-out (optical parts, servers, power). My reading: Monday priced the
+  vote, this morning prices that the bill becomes law whatever the President does (veto-proof margins,
+  one page) and that China answers (its commerce ministry promised countermeasures). The wider fall,
+  beyond the bill's reach, I read as positions being cut (inference).
+- Cullinan -13.9% after its data (it read +14.1% last night on the webcast notice). Amrize +5.3% on an
+  activist firm's statement. Gilead +4.1% on an FDA approval. Xerox +13.9% more, still unexplained.
+- Paychex's results read from its filing (13:35Z). Explorer Version 72 (one headline about a person's
+  wealth left out again). The House roll call still not found by search.

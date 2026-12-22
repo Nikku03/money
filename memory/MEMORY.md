@@ -682,8 +682,30 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T0425Z.json`, Monday's close)
+## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T1332Z.json`, before Tuesday's open)
 
+- Tue 2026-12-22, before the open (watch 13:32Z against Monday's scan): SPY -0.6%, QQQ -1.6%, IWM -0.5%,
+  VIX +4.6%; no market-wide flag (the futures line was right, -0.5%); 0 outside 9-in-10, 12 outside
+  2-in-3; two industries flagged (semiconductors median -4.5% of 59, printed circuit boards -4.6% of 8).
+  Note (no calls), four themes: (1) chips and China, day two (reported): the selling spread from the
+  machinery makers (LRCX -7.4%, KLAC -6.8%, AMAT -6.5%, about -10% from Friday's close) to the chip
+  makers (NVDA -5.7%, AMD -5.9%, MU -5.8%) and the everyday-chip makers (NXPI, MPWR, ON, ADI, TXN);
+  buyers of chips flat. New overnight, all press: Asia and Europe sold chip stocks (SK Hynix -5.2%,
+  ASML about -4.5%), China's commerce ministry promised countermeasures, a page says the margins
+  (331-0, unanimous consent) could override a veto, so the signature decides less than Monday's test
+  assumed; the open part is the rule-writing. The price half of Monday's test is met, the signature or
+  Commerce half is not. (2) The rest of the AI build-out fell with the chips though the bill does not
+  reach it (inferred: positions cut): SMTC -9.0%, COHR -8.5%, optical parts, servers, VRT, power for AI
+  (VST -2.6%, so +3.7% from Friday, back inside the Friday scan's 2-in-3 range: t5's kill test would be
+  met at the close). (3) Minerals (inferred): UAMY +11.0%, MP +4.5% as China promises an answer; a
+  page counts five past answers, all in minerals (a count, not a test). (4) Retailers flat, cause of
+  Monday's fall still unknown. Singles: CGEM -13.9% after its Phase 1 data (verified event; +14.1% last
+  night; why it fell is inference), AIOT -11.8% (as before), AMRZ +5.3% (an activist firm's statement),
+  GILD +4.1% (FDA accelerated approval, company release). Unexplained: HWM (one 09:05Z print), TASK and
+  APAM (last night's single readings), XRX +13.9% more (the one page naming a cause refuses readers).
+  Paychex reported at 13:35Z: revenue $1,626.0M +4%, adjusted EPS $1.30; outlook mix changed (Management
+  Solutions cut, PEO raised), total unchanged; its card PAYX-2026-12-22 is judged at today's close.
+  The House roll call and the bill's page still not found. Explorer Version 72. Desk score unchanged.
 - Mon 2026-12-21, after the close (scan of 2,449 stocks recorded in one run, 88 left out; watch 04:25Z):
   S&P 500 +0.6%, Dow +0.5%, Nasdaq +0.5%, a fourth rise; 10-year yield back at 5%. After hours flat; 0
   outside 9-in-10, 7 outside 2-in-3 (four of them single late readings: NOC, ABT, APAM, TASK); the
