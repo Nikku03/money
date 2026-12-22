@@ -1,0 +1,67 @@
+THE ASSEMBLY LINE (experiment 46)
+
+PART A. 16 units, random pairs, 5 stations. Share of the true answer that reaches the end (mean of 5 machines).
+
+  3 layers (24 links). The whole machine needs 14 to 35 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.649697   0.647635             0.652346   0.646410
+     16               0.932403   0.931507             0.936759   0.936153
+     64               0.999713   0.999713             0.999744   0.999744
+    128               0.999999   0.999999             0.999999   0.999999
+    256               1.000000   1.000000             1.000000   1.000000
+
+  6 layers (48 links). The whole machine needs 105 to 145 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.127680   0.116750             0.140662   0.138406
+     16               0.424703   0.415809             0.465866   0.452373
+     64               0.853362   0.844544             0.881898   0.877232
+    128               0.979524   0.978890             0.986476   0.986207
+    256               1.000000   1.000000             1.000000   1.000000
+
+  12 layers (96 links). The whole machine needs 192 to 196 of 256 numbers at the middle for 99%.
+    box   five stations: share   meter      one station: share   meter
+      4               0.003234   0.003502             0.003650   0.004056
+     16               0.026944   0.024524             0.030315   0.028146
+     64               0.166498   0.158990             0.224233   0.212132
+    128               0.567923   0.561422             0.710970   0.705590
+    256               1.000000   1.000000             1.000000   1.000000
+
+  L1 (box 256 is the machine, within 1e-9): worst miss 4.4e-16  holds
+  L2 (box 16: share over 0.7 at 3 layers, 0.1 to 0.6 at 6, under 0.15 at 12): 0.9324, 0.4247, 0.0269  holds
+  L3 (the meter within 0.08 of the truth, boxes 16 and 64, all 30): worst 0.0217  holds
+  L4 (five stations not above one by more than 0.02, boxes 16 and 64): largest gain of five -0.0000; largest gain of one +0.0577  holds
+  L5 (12 layers: boxes to 128 keep under 0.9, 256 keeps 0.99): 0.0032, 0.0269, 0.1665, 0.5679, 1.0000  holds
+
+PART B. The grid machine (links between neighbours), one station a layer.
+
+  16 units, the meter against the truth (3 machines each):
+    shape   layers  box   share of the truth        the meter
+    1 x 16      8     4   0.8165 0.7805 0.8141    0.8256 0.8258 0.8027
+    1 x 16      8    16   1.0000 0.9999 1.0000    1.0000 0.9999 1.0000
+    2 x 8       4     4   0.5358 0.5742 0.3431    0.5352 0.5722 0.3411
+    2 x 8       4    16   0.9974 0.9999 0.9617    0.9974 0.9999 0.9613
+    4 x 4       3     4   0.2667 0.3707 0.3432    0.2540 0.3527 0.3119
+    4 x 4       3    16   0.8833 0.9086 0.8830    0.8827 0.9088 0.8825
+  L6 (meter within 0.08 of the truth, all 18): worst 0.0453  holds
+
+  100 units, by the meter alone (one machine each):
+    1 x 100 box 16:    47,784 numbers; meter under 0.99 at layer 11, under 0.5 at 21, under 0.01 at 40; after 40 layers 8.9e-03   (1 s)
+        1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.998 0.994 0.987 0.974 0.950 0.906 0.853 0.797 0.734 0.678 0.616 0.555 0.497 0.435 0.386 0.337 0.289 0.245 0.197 0.155 0.121 0.099 0.076 0.059 0.049 0.040 0.030 0.024 0.019 0.015 0.012 0.009
+    1 x 100 box 64:   731,816 numbers; meter under 0.99 at layer 24, under 0.5 at None, under 0.01 at None; after 40 layers 6.8e-01   (13 s)
+        1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000 0.999 0.999 0.998 0.997 0.995 0.994 0.991 0.988 0.983 0.977 0.970 0.956 0.939 0.922 0.899 0.875 0.857 0.835 0.810 0.785 0.760 0.738 0.711 0.681
+    2 x 50  box 16:    47,648 numbers; meter under 0.99 at layer 4, under 0.5 at 6, under 0.01 at 10; after 16 layers 7.3e-08   (1 s)
+        1.000 1.000 0.991 0.936 0.772 0.489 0.254 0.087 0.023 0.006 0.001 2e-04 3e-05 5e-06 8e-07 7e-08
+    2 x 50  box 64:   729,632 numbers; meter under 0.99 at layer 7, under 0.5 at 11, under 0.01 at 16; after 16 layers 4.4e-03   (9 s)
+        1.000 1.000 1.000 1.000 1.000 0.995 0.974 0.913 0.769 0.587 0.366 0.202 0.093 0.041 0.015 0.004
+    4 x 25  box 16:    94,720 numbers; meter under 0.99 at layer 2, under 0.5 at 3, under 0.01 at 5; after 8 layers 1.0e-07   (2 s)
+        1.000 0.796 0.262 0.022 0.002 7e-05 3e-06 1e-07
+    4 x 25  box 64: 1,409,536 numbers; meter under 0.99 at layer 3, under 0.5 at 5, under 0.01 at 7; after 8 layers 7.0e-04   (55 s)
+        1.000 0.997 0.943 0.591 0.243 0.047 0.007 7e-04
+  L7 (box 64 keeps 0.99 through 18, 5, 2 layers): through 23, 6, 2  holds
+  L8 (box 64 under 0.5 by 13 layers 2 wide, by 6 layers 4 wide; the line over 0.3 after 40): 11, 5, 0.681  holds
+  L9 (box 16 under 0.5 by 24, 9, 4 layers, each sooner than box 64): 21, 6, 3 against None, 11, 5  holds
+
+  The list for 100 units would hold 2^100 = 1.3e+30 numbers.
+
+L1 holds  L2 holds  L3 holds  L4 holds  L5 holds  L6 holds  L7 holds  L8 holds  L9 holds
+191 s

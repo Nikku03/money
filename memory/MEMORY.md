@@ -1943,6 +1943,47 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   - How to say it: a quick look on 16 units, two machines, no readings fixed. Each layer does come out light;
     the five results do not put back together. Splitting exactly is possible link by link and costs 4 runs a
     link. Never say it was tested at 100 units, and never call it an experiment.
+- Experiment 46, the assembly line (2026-12-22; `research/quantum/belt_run.py`, `out/belt_run.out`; readings
+  L1-L9 committed in f11ed97 before the run, written AFTER a practice pass on seed 900 kept as it ran with my
+  first-guess marks (`out/belt_practice.out`; four failed there) and a second look at more layers
+  (`out/belt_practice2.out`); 191 seconds). The person, after the quick check: "what if we try the factory
+  building line up anology, one part does something, passes on to other, add something more, then passes ...
+  until the final product? try this". With a belt that carries anything the line IS the machine, so the test
+  was the belt: every station fits the product into a box of fixed size (tables of side D at most, the
+  smallest weights dropped) before passing it on; a meter multiplies the shares kept. All nine hold.
+  - Part A, 16 units as the full list, random pairs, links dealt to 5 stations, 5 machines a cell. The whole
+    machine needs 14-35, 105-145 and 192-196 of 256 numbers at 3, 6 and 12 layers. Share of the true answer
+    that reaches the end (five stations): box 16: 0.932, 0.425, 0.027; box 64: 0.9997, 0.853, 0.166; box 128:
+    1.000, 0.980, 0.568; box 256: 1 (L1, within 4e-16). L4: more stations do not help: five was never ahead
+    of one station a layer, and one was ahead by up to 0.058 (box 128 at 12 layers: 0.711 against 0.568):
+    every fitting loses a little. L3: the meter was within 0.022 of the true share in all 30.
+  - Part B, the grid machine (links between neighbours). The meter against the truth at 16 units (1 x 16,
+    2 x 8, 4 x 4; boxes 4 and 16): within 0.045 in all 18 (L6). At 100 units, by the meter alone, one machine
+    each:
+      line, box 16 (47,784 numbers): under 0.99 at layer 11, under 0.5 at 21, under 0.01 at 40
+      line, box 64 (731,816 numbers): 0.99 or more through 23 layers; 0.681 after 40
+      2 x 50, box 16: under 0.99 at 4, under 0.5 at 6, under 0.01 at 10
+      2 x 50, box 64 (729,632 numbers): 0.99 through 6 layers; under 0.5 at 11; under 0.01 at 16
+      4 x 25, box 16: under 0.99 at 2, under 0.5 at 3, under 0.01 at 5
+      4 x 25, box 64 (1,409,536 numbers): 0.997, 0.943, 0.591, 0.243 at 2, 3, 4, 5 layers; under 0.01 at 7
+    The list for 100 units would hold 1.3e30 numbers.
+  - What practice corrected: I had guessed the box far too weak (first guesses: whole for only 6, 3 and 1
+    layers by the 2^layers rule, and lost by 12, 6 and 3; the pass: whole for 11 layers on the line, nowhere
+    near lost). With wild turns the weights fall off fast, so far less is lost than the rule's worst case.
+    The meter marks (0.05) held with little room and were widened to 0.08 before declaring; said in the
+    docstring.
+  - Limits: one machine a shape at 100 units; the meter cannot be checked there (no truth), only at 16; random
+    pairs were not run at 100 units (a link between far units is not built in the column tables); boxes over
+    64 were not run at 100 units; wild turns only (other steps may fill the box sooner); marks fixed after
+    practice. Nothing new to science (this is how tables are always run: Vidal 2003-2004; the meter: Zhou,
+    Stoudenmire and Waintal 2020, named from memory); nothing ran on a real quantum computer.
+  - How to say it: the assembly line is how our machine already runs, and it works exactly as far as the box
+    on the belt is big enough for the product. With a fixed box the answer fades as the work grows, sooner
+    the more links cross the middle; splitting the work over more stations does not help (a little worse);
+    and the meter says honestly how much is left where that could be checked. At 100 units a box of 64 (about
+    a million numbers) keeps 99% for 23 layers on a line, 6 layers 2 wide and 2 layers 4 wide. This is the
+    'fixed memory with an error meter' offered earlier. Never say a heavily tangled 100-unit machine was run
+    exactly, that the meter was checked at 100 units, or that stations make the box smaller.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

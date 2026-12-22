@@ -962,3 +962,15 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   results added or multiplied are no better than a blind guess; applied one after another they are the whole
   machine again. One link is exactly 4 untangled pieces, so an exact split costs 4 runs a link.
 - Memory notes: "A quick check, not an experiment (2026-12-22)" under the quantum machine. No Drive upload.
+
+## 2026-12-22 the assembly line (quantum machine, experiment 46)
+- The person: "what if we try the factory building line up anology, one part does something, passes on to
+  other ... until the final product? try this". Built `research/quantum/belt_run.py`: stations that fit the
+  product into a box of fixed size before passing it on, and a meter of the shares kept.
+- Practice on seed 900 kept as it ran: four first-guess marks failed (I had guessed the box far too weak, and
+  that five stations and one would be level); marks changed, two widened or tightened, all said in the
+  docstring; declared in f11ed97.
+- Run once (seed 46): all nine hold. 16 units, random pairs: box 16 keeps 0.93, 0.42, 0.03 of the true answer
+  at 3, 6, 12 layers; box 128 keeps 0.57 at 12; five stations never beat one; the meter within 0.022. 100
+  units by the meter: a box of 64 keeps 0.99 through 23 layers on a line, 6 layers 2 wide, 2 layers 4 wide.
+- Memory notes: "Experiment 46" under the quantum machine. No Drive upload, as before.
