@@ -1,0 +1,675 @@
+{
+ "check": "2026-12-22T0425Z",
+ "asof": "2026-12-21",
+ "built_at": "2026-12-22T04:33:44Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 71,
+ "focus": [
+  {
+   "t": "CGEM",
+   "company": "Cullinan Therapeutics, Inc.",
+   "move": 0.14108352144469527,
+   "z": 3.258538815732559,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.45119180259054975,
+   "parts": {
+    "surprise": 0.201,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.11750566842585347,
+   "bars": 24,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T21:01:00Z",
+     "key": [
+      "Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease Cullinan Therapeutics, Inc.",
+      "Mon, December 21, 2026 at 1:01 PM PST 1 min read CGEM +14.98% Cullinan Therapeutics, Inc.",
+      "CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \"Cullinan\"), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026, at 7:30 a.m.",
+      "The event will feature presentations by Nadim Ahmed, President and Chief Executive Officer; Jeffrey Jones, MD, MBA, Chief Medical Officer; and Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator.",
+      "A live webcast will be available on the Events page of the Company's investor relations website at https://investors.cullinantherapeutics.com/events.",
+      "About Cullinan Therapeutics Cullinan Therapeutics, Inc. (Nasdaq: CGEM) is a biopharmaceutical company developing potential first- or best-in-class, disease-modifying T cell engagers for autoimmune diseases and cancer."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,409.00 -5.75 -0.08% Dow Futures 50,274.00 +67.00 +0.13% Nasdaq Futures 28,041.50 -136.00 -0.48% Russell 2000 Futures 2,717.10 0.00 0.00% 10-Yr Bond 5.01 +0.03 +0.62% VIX 17.00 -0.39 -2.24% Bitcoin USD 45,760.57 +114.04 +0.25% Gold 3,619.10 -16.80 -0.46% Crude Oil 81.41 -0.26 -0.32% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease Cullinan Therapeutics, Inc. Mon, December 21, 2026 at 1:01 PM PST 1 min read CGEM +14.98% Cullinan Therapeutics, Inc. CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \"Cullinan\"), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026, at 7:30 a.m. ET to discuss updated clinical results for CLN-978. The event will feature presentations by Nadim Ahmed, President and Chief Executive Officer; Jeffrey Jones, MD, MBA, Chief Medical Officer; and Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. The presentations will be followed by a question-and-answer session. A live webcast will be available on the Events page of the Company's investor relations website at https://investors.cullinantherapeutics.com/events. A replay will be available following the event. About Cullinan Therapeutics Cullinan Therapeutics, Inc. (Nasdaq: CGEM) is a biopharmaceutical company developing potential first- or best-in-class, disease-modifying T cell engagers for autoimmune diseases and cancer. Cullinan pursues promising therapeutic targets while leveraging core expertise in T cell engagers, which are established in oncology and are now advancing into autoimmune diseases. With a clinical-stage pipeline built on a rigorous scientific approach and purposeful innovation, Cullinan is advancing its mission to deliver new standards of care for patients. Learn more about Cullinan at https://cullinantherapeutics.com/, and follow Cullinan on LinkedIn and X. Contacts: Investors Nick Smith +1 401.241.3516 Nsmith@cullinantx.com Media Rose Weldon +1 215.801.7644 Rweldon@cullinantx.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.258538815732559,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMNM",
+      0.49,
+      0.0
+     ],
+     [
+      "MGTX",
+      0.48,
+      0.0
+     ],
+     [
+      "IMMX",
+      0.47,
+      0.0
+     ],
+     [
+      "RCUS",
+      0.47,
+      0.0
+     ],
+     [
+      "PRAX",
+      0.47,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AIOT",
+   "company": "Powerfleet, Inc.",
+   "move": -0.13230392156862747,
+   "z": -3.499909680220905,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.4203355320959649,
+   "parts": {
+    "surprise": 0.283,
+    "unexplained": 0.998,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it"
+   ],
+   "attention": 0.09086282820295181,
+   "bars": 14,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-12-21T21:13:36Z",
+     "title": "Announces Leadership Transition",
+     "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm",
+     "key": [
+      "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027.",
+      "Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees.",
+      "The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr.",
+      "About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions.",
+      "Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives.",
+      "Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+     ],
+     "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees. The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet\u2019s senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \u201cEddie\u2019s experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet\u2019s opportunity,\u201d said Andrew Martin, Chairman of Powerfleet\u2019s Board of Directors. \u201cWe have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet\u2019s global scale and capabilities.\u201d \u201cI am honored to serve as interim CEO at this important time for Powerfleet,\u201d said Capel. \u201cHaving served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\u201d \u201cAfter extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\u201d said Towe. \u201cIt has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\u201d Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America\u2019s fastest-growing technology companies. This recognition highlighted Powerfleet\u2019s AI-powered innovation, differentiated data advantage and global market momentum. It remains well positioned to capitalize on significant opportunities across the large, growing and fragmented markets it serves. About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions. Its Unity platform brings together data from vehicles, assets and business systems and applies artificial intelligence to help organizations improve safety, productivity and operational performance. Powerfleet is headquartered in New Jersey, United States, with operations around the world. The company has a primary listing on the Nasdaq Global Market and a secondary listing on the Main Board of the Johannesburg Stock Exchange. For more information, visit www.powerfleet.com. Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives. Forward-looking statements may be identified by words such as \u201cexpect,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cshould,\u201d \u201cbelieves,\u201d \u201cpotential,\u201d \u201ccontinue\u201d and similar expressions. These statements reflect Powerfleet\u2019s current expectations, estimates and assumptions and involve risks and uncertainties, many of which are beyond Powerfleet\u2019s control, that could cause actual results to differ materially. Factors that could cause actual results to differ materially include, among others, Powerfleet\u2019s ability to manage the leadership transition effectively; the timing and outcome of the Board\u2019s search for a permanent CEO; potential disruption to Powerfleet\u2019s business, operations and relationships with customers, partners and employees resulting from the leadership transition; Powerfleet\u2019s ability to retain key personnel; Powerfleet\u2019s ability to execute its business strategy; and competition, changing customer demand and economic conditions. Additional risks and uncertainties are described under \u201cRisk Factors\u201d in Powerfleet\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. Forward-looking statements are not guarantees of future performance, and readers are cautioned not to place undue reliance on them. Forward-looking statements speak only as of the date of this release. Except as required by law, Powerfleet undertakes no obligation to update or revise any forward-looking statements, whether as a result of future events, new information or otherwise. Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/powerfleet-stock-drops-ceo-steve-220754933.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T22:07:54Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "He will work with the board and executive team to support an orderly transition through the effective date.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives."
+     ],
+     "text": "Skip to navigation Skip to main content Skip to right column Home News Finance Sports Mail Featured My PortfolioMarketsCalendarsResearch & ToolsPersonal FinanceThe Daily AlphaFinance PlusStock PicksAlphaSpace News LatestOriginalsStock MarketsHousingMagnificent 7Private MarketsPremium NewsNewslettersEconomy & PolicyEarningsOil & GasStrait of HormuzTariffsTechAerospace & DefenseEnterprise CloudWatch Yahoo Finance Network CryptoAIThe Daily AlphaReal Estate & HousingBuildersFood & DrinkAutos & EVsSports Business AlphaSpaceGet Finance Plus U.S. markets closed S&P Futures 7,409.757,409.75 -5.00-5.00 -0.07%-0.07% Dow Futures 50,281.0050,281.00 +74.00+74.00 +0.15%+0.15% Nasdaq Futures 28,047.0028,047.00 -130.50-130.50 -0.46%-0.46% Russell 2000 Futures 2,717.402,717.40 +0.30+0.30 +0.01%+0.01% 10-Yr Bond 5.015.01 +0.03+0.03 +0.62%+0.62% VIX 17.0017.00 -0.39-0.39 -2.24%-2.24% Bitcoin USD 45,698.8545,698.85 +52.32+52.32 +0.11%+0.11% Gold 3,618.403,618.40 -17.50-17.50 -0.48%-0.48% Crude Oil 81.4381.43 -0.24-0.24 -0.29%-0.29% US Private Equity 10,706.3510,706.35 +18.02+18.02 +0.17%+0.17% ADVERTISEMENT Powerfleet stock drops after CEO Steve Towe announces departure Luke JuricicMon, December 21, 2026 at 5:07 PM EST\u20221 min read AIOT Investing.com -- PowerFleet Inc (NASDAQ:AIOT) stock fell over 13% in after-hours trading Monday after the company announced that Chief Executive Officer Steve Towe will step down from his role, effective January 31, 2027. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Towe cited a desire to better balance his professional and family commitments and to pursue a new opportunity in his home country as reasons for his departure. He will work with the board and executive team to support an orderly transition through the effective date. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The board has appointed Eddie Capel, a current board member, as interim CEO to succeed Towe. Capel will lead the company while the board conducts a search for a permanent CEO. Board Chairman Andrew Martin said Capel's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's business. Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives. Original Article Powerfleet stock drops after CEO Steve Towe announces departure Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks Anthropic launches two AI models amid safety policy backlash Terms and Privacy Policy Privacy Dashboard ADVERTISEMENT Recommended stories ADVERTISEMENT Trending tickers ASTSAST SpaceMobile, Inc. 32.83+4.33 (+15.40%) VSTVistra Corp. 148.90+8.23 (+5.88%) VKTXViking Therapeutics, Inc. 28.03-10.93 (-28.18%) ^DJIDow Jones Industrial Average 49,799.83+225.20 (+0.45%) ^GDAXIDAX P 25,786.97+322.09 (+1.26%) More news Ad Terms\u00b7Feedback Terms and Privacy Policy Privacy Dashboard"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/articles/powerfleet-announces-leadership-transition-210500599.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T21:05:00Z",
+     "key": [
+      "Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees.",
+      "Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr.",
+      "About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,410.00 -4.75 -0.06% Dow Futures 50,281.00 +74.00 +0.15% Nasdaq Futures 28,047.50 -130.00 -0.46% Russell 2000 Futures 2,717.40 +0.30 +0.01% 10-Yr Bond 5.01 +0.03 +0.62% VIX 17.00 -0.39 -2.24% Bitcoin USD 45,705.40 +58.87 +0.13% Gold 3,618.60 -17.30 -0.48% Crude Oil 81.43 -0.24 -0.29% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Powerfleet Announces Leadership Transition PR Newswire Mon, December 21, 2026 at 1:05 PM PST 4 min read AIOT -14.07% PWR +0.30% Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., Dec. 21, 2026 /PRNewswire/ -- Powerfleet, Inc. (\"Powerfleet\") (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees. Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet's senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \"Eddie's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's opportunity,\" said Andrew Martin, Chairman of Powerfleet's Board of Directors. \"We have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet's global scale and capabilities.\" \"I am honored to serve as interim CEO at this important time for Powerfleet,\" said Capel. \"Having served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\" \"After extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\" said Towe. \"It has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\" Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America's fastest-growing technology companies. This recognition highlighted Powerfleet's AI-powered innovation, differentiated data advantage and global market momentum. It remains well positioned to capitalize on significant opportunities across the large, growing and fragmented markets it serves. About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions. Its Unity platform brings together data from vehicles, assets and business systems and applies artificial intelligence to help organizations improve sa"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.499909680220905,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OSPN",
+      0.35,
+      0.0
+     ],
+     [
+      "OPRX",
+      0.34,
+      0.0
+     ],
+     [
+      "SPT",
+      0.32,
+      -0.0194
+     ],
+     [
+      "SPGI",
+      0.31,
+      0.0
+     ],
+     [
+      "III",
+      0.31,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": -0.01212,
+   "z": -0.36179460675514497,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.23014955056292877,
+   "parts": {
+    "surprise": 0.121,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ],
+   "attention": 0.018624311691952042,
+   "bars": 8,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.36179460675514497,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      -0.00853
+     ],
+     [
+      "KLAC",
+      0.84,
+      -0.00979
+     ],
+     [
+      "ONTO",
+      0.79,
+      -0.01947
+     ],
+     [
+      "MKSI",
+      0.77,
+      5e-05
+     ],
+     [
+      "UCTT",
+      0.72,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KLAC",
+   "company": "KLA CORP",
+   "move": -0.00979,
+   "z": -0.2830425512774545,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2235868792731212,
+   "parts": {
+    "surprise": 0.094,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "92 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ],
+   "attention": 0.017633118734058054,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...riday close moves (closes2.py from the Dec 17 close):** SPY +1.1, QQQ +1.6, IWM +0.7; MU \u22126.2, SNDK \u22124.4, WDC \u22123.9, STX \u22122.7, CRDO \u22124.4, AAOI \u22124.9, LRCX \u22121.2, AMAT +0.5, TER \u22123.8, KLAC +1.0, MRVL \u22120.8, INTC +0.4, NVDA +2.5, AMD +1.1, AVGO +0.5, DELL +1.3, SMCI +2.4, CRWV +7.6, IREN +7.5, AAPL +2.7, MSFT +2.9, AMZN +1.9, GOOGL +0.9, ORCL +0.4, JBL +1.6, SHAZ +0.0; DRI +6.0, BLMN +2.3, TXRH +2.6, CAKE +0.5, EAT +2.9, DIN +5.0, BJRI +3.6, ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.2830425512774545,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.84,
+      -0.01212
+     ],
+     [
+      "LRCX",
+      0.83,
+      -0.00853
+     ],
+     [
+      "ONTO",
+      0.78,
+      -0.01947
+     ],
+     [
+      "ENTG",
+      0.74,
+      -0.00765
+     ],
+     [
+      "MKSI",
+      0.74,
+      5e-05
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMD",
+   "company": "ADVANCED MICRO DEVICES INC",
+   "move": -0.01097,
+   "z": -0.28191010743688305,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2234925089530736,
+   "parts": {
+    "surprise": 0.094,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ],
+   "attention": 0.017619257159791027,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-11-19",
+     "kind": "me",
+     "text": "| Nvidia | about 9.0% below ($148.23) | 7.5% | | AMD | about 9.9% below ($480) | 9% | | Dell | about 8.4% below | 9.5% | Nvidia and AMD are past their lines for now, but nothing is decided until Friday's close. I'll write the reasoned midday note and refresh the explorer page as soon as the check's numbers a..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "- t1 (reported) \"AI hardware: the selling after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\". Members: MU SNDK WDC STX CRDO AAOI LRCX AMAT TER KLAC MRVL INTC NVDA AMD AVGO DELL SMCI CRWV IREN AAPL MSFT AMZN GOOGL ORCL JBL SHAZ. Read-through DELL (untested). Watch: \"Confirm (a memory-price matter, not an AI matter)..."
+    },
+    {
+     "at": "2026-11-17",
+     "kind": "me",
+     "text": "...a can't rent them through data centres there ([CBS](https://www.cbsnews.com/news/nvidia-jensen-huang-commerce-department-limit-remote-access-ai-chips/)). The Motley Fool wrap ties AMD's fall to it. - **A warning about AI debt.** A Federal Reserve governor's warning from last week was back in the news: about $800 billion of AI spending this year, much of it borrowed, and a \"large correction\" if it doesn't pay off ([Motley Fool](https://w..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.28191010743688305,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "INTC",
+      0.6,
+      -0.0125
+     ],
+     [
+      "SANM",
+      0.59,
+      -0.0
+     ],
+     [
+      "FLEX",
+      0.57,
+      -0.01383
+     ],
+     [
+      "TER",
+      0.55,
+      -0.007
+     ],
+     [
+      "LRCX",
+      0.55,
+      -0.00853
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MRVL",
+   "company": "Marvell Technology, Inc.",
+   "move": -0.01277,
+   "z": -0.26831535354633457,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2223596127955279,
+   "parts": {
+    "surprise": 0.089,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ],
+   "attention": 0.017453699979543807,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- AI hardware closes: NVDA +11.8, AMD +11.6, INTC +9.2, AVGO +7.9, MU +7.2, TTMI +12.0, MPWR +11.4, STX +11.1, COHR +11.0, MRVL +11.0, SMCI +10.4, WDC +9.3, AEHR +13.1, ASYS +18.0, ORCL +6.8, GOOGL +5.2, MSFT +4.0, AMZN +3.7, AAPL +0.7; outside scan CRDO +15.7, ALAB +14.7, ICHR +11.3, LITE +10.9, CRWV +9.4, DELL +8.4, SNDK +4.9, META +3.8. After hours (watch readings): MU \u22126.6 (\u2248 ..."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "...; LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...ron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\". Members: MU SNDK WDC STX CRDO AAOI LRCX AMAT TER KLAC MRVL INTC NVDA AMD AVGO DELL SMCI CRWV IREN AAPL MSFT AMZN GOOGL ORCL JBL SHAZ. Read-through DELL (untested). Watch: \"Confirm (a memory-price matter, not an AI matter): Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia and AMD hol..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.26831535354633457,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "FORM",
+      0.6,
+      -0.0011
+     ],
+     [
+      "ALAB",
+      0.58,
+      -0.01481
+     ],
+     [
+      "ONTO",
+      0.57,
+      -0.01947
+     ],
+     [
+      "COHU",
+      0.57,
+      0.0
+     ],
+     [
+      "CEVA",
+      0.56,
+      -0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "LRCX",
+   "score": 0.21990092542268472,
+   "attention": 0.017099728700995402,
+   "reasons": [
+    "139 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.21615661635233918,
+   "attention": 0.016574411370638614,
+   "reasons": [
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "CLX",
+   "score": 0.21602940798371148,
+   "attention": 0.01655685064814982,
+   "reasons": [
+    "33 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.21304442040049648,
+   "attention": 0.01615008085394446,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "ALAB",
+   "score": 0.21087700378231178,
+   "attention": 0.01586099976239208,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "MU",
+   "score": 0.21051363105990673,
+   "attention": 0.015813043618316168,
+   "reasons": [
+    "49 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "SNDK",
+   "score": 0.20810716651816208,
+   "attention": 0.01549908939887145,
+   "reasons": [
+    "37 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "KBH",
+   "score": 0.20749547711242178,
+   "attention": 0.01542028517841851,
+   "reasons": [
+    "122 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "MSFT",
+   "score": 0.2053375776447036,
+   "attention": 0.015145468320650706,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "NNE",
+   "score": 0.2030436104651613,
+   "attention": 0.014858691396985152,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "in the last note's theme 'Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back'"
+   ]
+  },
+  {
+   "t": "MKSI",
+   "score": 0.20130026706223075,
+   "attention": 0.014644386846121122,
+   "reasons": [
+    "167 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "UCTT",
+   "score": 0.20094557704599314,
+   "attention": 0.014601165604780798,
+   "reasons": [
+    "114 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains'"
+   ]
+  },
+  {
+   "t": "PHM",
+   "score": 0.20040177949378285,
+   "attention": 0.014535147984382,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.20035182844256544,
+   "attention": 0.014529098860791187,
+   "reasons": [
+    "132 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.20021405020182315,
+   "attention": 0.014512426819636343,
+   "reasons": [
+    "112 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "OKLO",
+   "score": 0.19514091350034582,
+   "attention": 0.013911685428274954,
+   "reasons": [
+    "32 stocks moved closely with it over the year",
+    "in the last note's theme 'Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back'"
+   ]
+  },
+  {
+   "t": "SMR",
+   "score": 0.19343421083394763,
+   "attention": 0.013715226555131008,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back'"
+   ]
+  },
+  {
+   "t": "RH",
+   "score": 0.19250440344898195,
+   "attention": 0.013609366217467644,
+   "reasons": [
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  },
+  {
+   "t": "MARA",
+   "score": 0.18994915504918775,
+   "attention": 0.013322635574570248,
+   "reasons": [
+    "17 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "GAP",
+   "score": 0.18858091472686775,
+   "attention": 0.013171593574963097,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%'"
+   ]
+  }
+ ]
+}

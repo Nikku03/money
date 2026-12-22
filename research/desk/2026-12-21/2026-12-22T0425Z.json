@@ -1,0 +1,508 @@
+{
+ "asof": "2026-12-21",
+ "at": "2026-12-22T04:25:12Z",
+ "calls": [],
+ "case_sha": "4be25c152859bfac",
+ "check": "2026-12-22T0425Z",
+ "claims_noted": 11,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -1.5% since the close (its usual day: 3.0%)"
+  },
+  "d:gold": {
+   "text": "gold -1.6% since the close (its usual day: 1.8%)"
+  },
+  "f:AIOT:1": {
+   "text": "AIOT 8-K 5.02, 7.01 at 2026-12-21T21:13Z: Announces Leadership Transition -- Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) -0.1%, Russell 2000 (IWM) +0.0%, S&P 500 futures +2.8%, VIX +0.0% (after the close)"
+  },
+  "m:AIOT": {
+   "text": "AIOT (Powerfleet, Inc.; Communications Equipment, NEC) -13.2% since the close (after the close), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:ASYS": {
+   "text": "ASYS (AMTECH SYSTEMS INC; Special Industry Machinery, NEC) -11.6% since the close (after the close), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:CGEM": {
+   "text": "CGEM (Cullinan Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) +14.1% since the close (after the close), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "n:AIOT": {
+   "text": "AIOT accounts: market value $274.3 m; cash and equivalents $26.8 m (2026-09-30; investments not counted); long-term debt $234.2 m (2026-09-30); revenue $454.5 m over the four quarters to 2026-09-30; net income $-21.3 m over the four quarters to 2026-09-30; that cash alone covers about 5.0 quarters of such losses"
+  },
+  "n:CGEM": {
+   "text": "CGEM accounts: cash and equivalents $88.3 m (2026-09-30; investments not counted); net income $-203.5 m over the four quarters to 2026-09-30; that cash alone covers about 1.7 quarters of such losses"
+  },
+  "p:ASYS~AMAT": {
+   "text": "ASYS and AMAT: market-adjusted daily returns correlated 0.53 over the last 250 sessions; AMAT -1.2% since the close"
+  },
+  "p:ASYS~KLAC": {
+   "text": "ASYS and KLAC: market-adjusted daily returns correlated 0.51 over the last 250 sessions; KLAC -1.0% since the close"
+  },
+  "p:ASYS~LRCX": {
+   "text": "ASYS and LRCX: market-adjusted daily returns correlated 0.51 over the last 250 sessions; LRCX -0.9% since the close"
+  },
+  "p:ASYS~ONTO": {
+   "text": "ASYS and ONTO: market-adjusted daily returns correlated 0.53 over the last 250 sessions; ONTO -1.9% since the close"
+  },
+  "s1": {
+   "text": "2026-12-21T22:07Z finance.yahoo.com: Powerfleet stock drops after CEO Steve Towe announces departure -- Investing.com -- PowerFleet Inc (NASDAQ:AIOT) stock fell over 13% in after-hours trading Monday after the company announced that Chief Executive Officer Steve Towe will step down from his role, effective January 31, 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/powerfleet-stock-drops-ceo-steve-220754933.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-21T21:01Z finance.yahoo.com: Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sj\u00f6grens Disease -- CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; \u201cCullinan\u201d), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today a",
+   "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-21T1734Z), theme 'Chips and China: the makers of chip machinery -5% to -6% before a House vote on the export bill, the chip stocks -1% to -4% with them; the largest software and internet companies keep their gains': What changed since this morning's note (t1). Before the open the machinery makers were 1% lower and I linked that to the Senate's export bill as my own inference. A news page now reports it as the cause (under read), and the moves are five times larger: KLA -5."
+  },
+  "t2": {
+   "text": "the last note (2026-12-21T1734Z), theme 'Carmakers higher on a bill to keep Chinese cars out: GM +4.6%, Ford +3.1%, Rivian +8.2%': New at midday. General Motors is +4.6%, outside its 2-in-3 range (m:GM), Ford +3.1%, Rivian +8.2% (m:RIVN), Lucid +2.9%. A news page reports that Congress has passed a bill barring the import, sale and manufacture of vehicles linked to China for at least 15 years, now awaiting the President's signature, with his support uncertain (under read; one page, the bill's rec"
+  },
+  "t3": {
+   "text": "the last note (2026-12-21T1734Z), theme 'Retailers and household goods -3% to -8% with nothing on file: Five Below -6.7%, Boot Barn -7.6%, e.l.f. -7.6%, Hasbro -5.9%, Target -4.7%; the home builders -3% to -4%': What changed since this morning's note (t5), when nothing in this group had moved. By midday: Boot Barn -7.6%, e.l.f. -7.6%, RH -7.0%, Five Below -6.7%, Celsius -6.4%, Kohl's -6.2%, Hasbro -5.9%, Academy -5.8%, PVH -5.4%, Target -4.7%, Macy's -4.7%, Gap -4.6%, Best Buy -4.0%, Clorox -3.4"
+  },
+  "t4": {
+   "text": "the last note (2026-12-21T1734Z), theme 'Obesity drugs: Viking -26.0% after AbbVie licensed a rival drug instead; MBX -11.8% and Structure -5.8% with it': This morning Viking was my first unexplained mover, -17.0% with nothing published. The cause appeared after the open: news pages report that AbbVie licensed obesity drug candidates led by RAY1225 from a Chinese developer for $150 million upfront and up to $2.05 billion in milestones (s1, s2, s3; under read). I could not read AbbVie's own relea"
+  },
+  "t5": {
+   "text": "the last note (2026-12-21T1734Z), theme 'Power for AI: Vistra holds +6.9% on its Amazon contract; the small reactor builders gave their morning rise back': What changed since this morning's note (t2): Vistra added to its rise, +6.9% and outside its 2-in-3 range (m:VST), on the 20-year contract with Amazon in its filing (f:VST:1; case 4f62652c, first-hand). Constellation Energy +2.7% and Talen +2.6% rose with it. The reactor builders did not hold: Oklo +1.3% from +4.3%, Nano Nuclear +0.1% from +4"
+  },
+  "z:AIOT": {
+   "text": "AIOT mosaic: at the close of 2026-12-21, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 1.0% (the usual stock: 0.4%; raised most by 4 late-filing notices in three years, 64% below its 52-week high); a restructuring or a write-off 0.7% (the usual stock: 0.3%); a sale of new shares 0.3% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  }
+ },
+ "note": {
+  "backdrop": "After Monday's close (read at 04:25Z on Tuesday December 22). The session ended higher for the fourth day running: a live page has the S&P 500 +0.6%, the Dow +0.5% and the Nasdaq +0.5%, and the 10-year yield back at 5% (under read); the bank's close for the S&P 500 fund is +0.6%. Since the close nothing has moved: the funds are flat, the 10-year yield unchanged, gold -1.6% and bitcoin -1.5% (k, d:10-year yield, d:gold, d:bitcoin). The watch flags a market-wide move again; it is the futures line (+2.8%), the known older-bar line, and I do not take it as one. Against the new scan no stock is outside its 9-in-10 range after hours and seven are outside their 2-in-3 range (k). Against Friday's scan, after one of its five sessions, my count from the bank's closes is 66 of 2,449 stocks (2.7%) outside their 2-in-3 range and nine outside their 9-in-10 range: Xerox +42.7%, Sana +31.9%, Viking -27.7%, Navient +18.1%, Angel Studios +14.3%, Amerisafe +13.9%, Vita Coco -12.3%, e.l.f. -9.4% and General Motors +7.4%. What settled since midday: the House passed the chip export bill 331 to 0 and it goes to the President (a news page, under read; case 516085c4, press only); the makers of chip machinery ended 3% to 4% lower, above their midday lows (theme 1). General Motors' rise has three reported causes, not the one I gave at midday (theme 2). The retailers and household names ended about where they stood at midday, and my test did not tell the two causes apart (theme 3). Viking ended lower still (theme 4). Vistra held its gain (theme 5).",
+  "backdrop_evidence": [
+   "k",
+   "d:10-year yield",
+   "d:gold",
+   "d:bitcoin",
+   "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-22T0425Z",
+  "read": [
+   {
+    "direction": "none",
+    "quote": "The major averages gained for a fourth day in a row",
+    "says": "The live market page at the close: the Dow and S&P 500 up 0.5% and 0.6%, the Nasdaq Composite 0.5%, a fourth day of gains; the 10-year Treasury yield up to the 5% mark; investors await Wednesday's growth and PCE inflation figures, which the page says could cement expectations of at least two more interest rate rises next year; oil higher; Amazon said outside AI shopping agents can now show its product recommendations.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T02:07:42Z",
+    "quote": "voted 331-0 to pass the legislation after the Senate unanimously approved it earlier",
+    "says": "A news page, citing a news agency: the House voted 331-0 to pass the chip export legislation after the Senate approved it unanimously, sending it to the President. It combines three bills: more oversight by Congress of advanced chip exports, a duty on businesses to track chip shipments, and pressure on allies to tighten sales of chip-making machinery to China. The European Commission's president and the Dutch government objected. The White House had not said whether the President will sign. Nvidia closed 0.16% higher.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-21T20:17:39Z",
+    "quote": "to require licensing for companies that wish to perform repairs and updates on equipment that has already been sold to foreign buyers",
+    "says": "A news page: the bill requires the Commerce Department's export office to name the chip-making equipment to be controlled and to require a licence for repairs and updates on equipment already sold abroad. Applied Materials recorded just over $9.3 billion of sales to China last year, 27% of its revenue and its largest market. Applied was down 5% at 2:50 p.m. and closed 3.2% lower.",
+    "ticker": "AMAT",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T02:49:37Z",
+    "quote": "fell over 3% on Monday and declined a further 0.5%-0.8% in overnight trading",
+    "says": "A news page: Applied Materials, Lam and KLA fell over 3% on Monday and a further 0.5% to 0.8% in overnight trading after the House approved the bill; the part named the MATCH Act restricts selling and servicing chip-making equipment in China; the European Union asked the United States to reconsider, citing harm to a Dutch maker, whose shares closed 2% lower in Amsterdam.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-21T15:35:54Z",
+    "quote": "KLA, Lam and Applied Materials together recorded $6.95 billion in sales to China in their most recent quarters",
+    "says": "Read at midday: KLA, Lam and Applied Materials together sold $6.95 billion to China in their latest quarters; China was 35% of Lam's revenue, 34.5% of KLA's and a quarter of Applied's.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T22:22:42Z",
+    "quote": "GM shares closed 7% higher, clocking their best day since late January.",
+    "says": "A news page: General Motors closed 7% higher, its best day since late January, as it joined the Nasdaq-100 index; the yearly change to the index took effect before Monday's open; GM had moved its main listing to Nasdaq in November; funds that track the index must buy the new members.",
+    "ticker": "GM",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T20:07:18Z",
+    "quote": "after Goldman Sachs named GM a favored auto stock and forecast a 20% rise in industry profits in 2027",
+    "says": "A page on a bank's research note: the bank named GM among its favoured carmakers and forecast a 20% rise in the industry's operating profit in 2027, from lower costs with demand growing 0.7%; Toyota, its first choice, was up 5%, Stellantis 7% and Ford 6%. GM's finance chief had sized a raw-material cost of about $2 billion for 2027.",
+    "ticker": "GM",
+    "tier": "opinion",
+    "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027"
+   },
+   {
+    "direction": "up",
+    "quote": "Congress has passed legislation that could keep Chinese automakers out of the U.S. market for at least 15 years",
+    "says": "Read at midday: a page reports that Congress passed a bill that could keep Chinese carmakers out of the United States for at least 15 years; it awaits the President's signature.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html"
+   },
+   {
+    "direction": "none",
+    "quote": "we primarily source our products from China",
+    "says": "e.l.f. Beauty's annual report, read at midday: the company sources its products mainly from China.",
+    "ticker": "ELF",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-21T21:21:12Z",
+    "quote": "The deal was $150M upfront and up to $2.05B in milestones.",
+    "says": "A news page late in the session: Viking was down 27% after AbbVie licensed a rival obesity portfolio from a Chinese developer for $150 million upfront and up to $2.05 billion in milestones; about 19% of Viking's freely traded shares were sold short; the rival drug showed 22.24% weight loss at 52 weeks in a Chinese Phase 3 trial; Viking held about $960 million of cash at the third quarter against a market value of about $3.57 billion.",
+    "ticker": "VKTX",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-m-premium-debate-212112424.html"
+   },
+   {
+    "direction": "up",
+    "quote": "a total of 1,872 MW of carbon-free energy, capacity, and attributes from the Company",
+    "says": "Vistra's 8-K, read before the open: agreements to supply Amazon a total of 1,872 MW for 20 years.",
+    "ticker": "VST",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "The gross proceeds to the Company from the offering are expected to be approximately $100 million",
+    "says": "Sana's second 8-K of the day (filed 21:35Z): a purchase agreement for 29,735,314 shares at $2.26 each and pre-funded warrants for 14,513,114 shares at $2.2599, about $100 million before costs, closing on or about December 22, sold under its shelf registration.",
+    "ticker": "SANA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505350/sana-20261221.htm"
+   },
+   {
+    "direction": "up",
+    "quote": "investigational new drug application to initiate a Phase 1/2 clinical trial of SC451",
+    "says": "Sana's first 8-K of the day, read before the open: the FDA cleared its application to begin a Phase 1/2 trial of its cell therapy SC451.",
+    "ticker": "SANA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T16:42:00Z",
+    "quote": "approved an additional $100 million under its existing share repurchase program",
+    "says": "A research firm's page: Navient's board approved a further $100 million of share buybacks; about $64 million remained under the old authorisation at September 30; the dividend has been 16 cents a quarter since 2015; total borrowings were $43.2 billion, of which $5.3 billion unsecured with about $700 million due within twelve months, against $701 million of unrestricted cash.",
+    "ticker": "NAVI",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/navient-rewards-shareholders-additional-100m-164200083.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-21T15:30:48Z",
+    "quote": "Zero A.D. has to date racked up $22.2 million in total receipts",
+    "says": "A news page: Angel Studios rose on its film's box office: first place in its opening weekend with $14 million, fourth in its second weekend with receipts down 78%, $22.2 million in total against a reported budget of $17.5 million. The page says the studio has not made a profit since it parted with an earlier series.",
+    "ticker": "ANGX",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/21/why-angel-studios-stock-popped-today/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T21:01:00Z",
+    "quote": "today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026",
+    "says": "Cullinan's release: it will hold a webcast for investors on Tuesday December 22 at 7:30 a.m. to present updated clinical results for its drug candidate CLN-978 in three autoimmune diseases. The release gives no results.",
+    "ticker": "CGEM",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The buyers in the sale paid Friday's price on a day the shares closed 31.9% higher, so they hold that gain on paper before the sale closes, on or about December 22. The sale adds 44,248,428 shares counting the warrants (29,735,314 + 14,513,114). The news let the company raise a year's money at once; the mosaic's point that a jump is when shares get sold held here within hours.",
+    "cause": "Sana ended +31.9%, outside the Friday scan's 9-in-10 range of -20% to +20%. Two things in its filings: the FDA cleared its application to start a trial of a cell therapy in type 1 diabetes (its morning 8-K, under read), and it sold about $100 million of shares and pre-funded warrants at $2.26, Friday's close (its second 8-K, under read). The watch reads it -0.7% after hours.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+     "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505350/sana-20261221.htm"
+    ],
+    "kind": "verified",
+    "t": "SANA"
+   },
+   {
+    "beneath": "My doubt. The same page puts Navient's borrowings at $43.2 billion; a $100 million buyback is small beside that, and the shares had lost 46% this year before Monday. An 18% rise on it looks out of proportion to me, so part of the move is unexplained; a stock that has fallen this far can jump on little. I have not set the buyback against the company's market value.",
+    "cause": "Navient ended +18.1%, outside the Friday scan's 9-in-10 range of -14% to +14%. The only news is a further $100 million of share buybacks approved by its board (a research firm's page, under read; no 8-K since Friday).",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/navient-rewards-shareholders-additional-100m-164200083.html"
+    ],
+    "kind": "reported",
+    "t": "NAVI"
+   },
+   {
+    "beneath": "The page itself notes the studio has not been profitable since it parted with an earlier series. One film that covers its budget is a small fact for a 14% move in a stock that moves a lot.",
+    "cause": "Angel Studios ended +14.3%, just outside the Friday scan's 9-in-10 range of -14% to +14%. A news page ties it to its film's box office: $22.2 million in receipts against a reported budget of $17.5 million, though receipts fell 78% in the second weekend (under read). Seven insider forms were filed after the close; I did not read them.",
+    "evidence": [
+     "https://www.fool.com/investing/2026/12/21/why-angel-studios-stock-popped-today/"
+    ],
+    "kind": "reported",
+    "t": "ANGX"
+   },
+   {
+    "beneath": "The release says nothing about results or guidance. The accounts show long-term debt of $234.2 million against cash of $26.8 million and a loss of $21.3 million over four quarters (n:AIOT), so a change at the top comes with little room for error. The engine's chance of late or unreliable accounts was 1.0% against 0.4% for the usual stock, raised by four late-filing notices in three years (z:AIOT): a chance that a filing comes, not a direction.",
+    "cause": "Powerfleet is -13.2% after hours, outside its 2-in-3 range (m:AIOT). Its 8-K says its chief executive steps down on January 31, 2027 and a member of the board becomes interim chief executive while the board searches for a permanent one (f:AIOT:1).",
+    "evidence": [
+     "m:AIOT",
+     "f:AIOT:1",
+     "n:AIOT",
+     "z:AIOT",
+     "s1"
+    ],
+    "kind": "verified",
+    "t": "AIOT"
+   },
+   {
+    "beneath": "My inference: buyers read the calling of a webcast as a sign the results are good; that is a guess about a guess, and the results themselves arrive before Tuesday's open. Cash and equivalents cover about 1.7 quarters of its losses, investments not counted (n:CGEM), so a share sale after good news would be in character, as with Sana today.",
+    "cause": "Cullinan is +14.1% after hours, outside its 2-in-3 range (m:CGEM). After the close it said it will present updated clinical results for a drug candidate in three autoimmune diseases on a webcast at 7:30 a.m. on Tuesday (s3; its release under read). The release gives no results.",
+    "evidence": [
+     "m:CGEM",
+     "s3",
+     "n:CGEM",
+     "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-host-webcast-present-210100733.html"
+    ],
+    "kind": "reported",
+    "t": "CGEM"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "My inference. My midday test asked for two things together, the bill passing and the makers closing at or below their midday level. The first happened and the second did not: they closed two points higher. Read plainly, passage was already in the price by midday, after a unanimous Senate and a fast-track vote, so the vote itself was no news and some sellers bought back. What is not in the price is what is not known: whether the President signs, and which machines and plants the Commerce Department names. In proportion, a fall of 3% to 4% against a third of revenue says the market expects a small part of those sales to go, or gives a small chance to a large loss; that arithmetic is mine, no source makes it. The index rose with its largest members while its chip-machinery members fell, so the day's gain is narrow at this end.",
+    "cause": "How the day settled the midday note's first theme (t1). The House passed the bill 331 to 0 and it goes to the President, whose intention is not known (a news page citing a news agency, under read; case 516085c4: press only, I could not find the House's roll call or the bill's page). The closes, from the bank: KLA -3.8%, Applied Materials -3.2%, Lam -3.1%, Ultra Clean -4.9%, ACM Research -4.8%, Ichor -3.9%, FormFactor -3.2%, MKS -2.9%, Onto -2.4%, Entegris -2.0%, Teradyne -0.5%. At midday the three large makers were 5% to 6% lower, so they recovered about two points into the close. After the close they gave about one back: Applied -1.2%, KLA -1.0%, Lam -0.9%, Onto -1.9% (p:ASYS~AMAT, p:ASYS~KLAC, p:ASYS~LRCX, p:ASYS~ONTO; a page says 0.5% to 0.8%, under read). Amtech, the smallest of the group, fell 6.7% in the session and reads 11.6% lower after hours with no filing and no story, on a reading taken at 23:25Z and nothing since (m:ASYS); it had risen 18.0% on Thursday. The chip makers mostly recovered: Nvidia +0.2%, Intel +0.7%, Micron -0.8%, AMD -1.5%, Qualcomm -2.2%, Astera -6.7%; Broadcom ended +2.4% from -0.1% at midday. The buyers of chips kept their rise: Alphabet +2.7%, Amazon +2.0%, Microsoft +1.5%, Meta +1.4%, Apple +1.3%. What the pages add on the bill: the Commerce Department is to name the machines to be controlled and to require a licence for repairs and updates on machines already sold abroad; allies are to be pushed to match, to which the European Commission and the Dutch government objected the same evening (under read).",
+    "evidence": [
+     "t1",
+     "m:ASYS",
+     "p:ASYS~AMAT",
+     "p:ASYS~KLAC",
+     "p:ASYS~LRCX",
+     "p:ASYS~ONTO",
+     "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html",
+     "https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/",
+     "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq",
+     "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+    ],
+    "kind": "reported",
+    "mechanism": "About a third of these companies' sales go to Chinese chip plants: 35% of Lam's revenue, 34.5% of KLA's and 27% of Applied's by the two pages (under read; they differ a little on Applied, a quarter against 27%). A licence for new machines cuts future orders; a licence for repairs reaches the machines already installed, which is the steady part of the revenue. The chip makers have less at stake and the buyers of chips nothing, which is the order in which they fell.",
+    "members": [
+     "KLAC",
+     "AMAT",
+     "LRCX",
+     "UCTT",
+     "ACMR",
+     "ICHR",
+     "FORM",
+     "MKSI",
+     "ONTO",
+     "ENTG",
+     "TER",
+     "ASYS",
+     "ALAB",
+     "QCOM",
+     "AMD",
+     "MU",
+     "NVDA",
+     "INTC",
+     "AVGO",
+     "GOOGL",
+     "AMZN",
+     "MSFT",
+     "META",
+     "AAPL"
+    ],
+    "name": "Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close",
+    "watch": "Confirm: the President signs, or the Commerce Department names the machines, and the three large makers fall below Monday's midday lows. Kill: he declines to sign, or servicing is carved out, and they regain Friday's close. Also open: China's response, which its foreign ministry promised, and the trade truce that expires on January 10."
+   },
+   {
+    "beneath": "My inference on which cause carries the day. The rise was broad: Ford, the parts makers and, by the page, Toyota and Stellantis rose too. An index change touches GM alone, and funds that copy an index usually buy at the close before the change takes effect (general knowledge, not checked for these funds), which was Friday. So the index explains at most the two points by which GM beat Ford; the bank's note and the bill fit the rest, and I cannot split those two. The lesson for my own notes: one page naming one cause was not enough to call it the cause.",
+    "cause": "A correction to the midday note's second theme (t2). At midday I gave one cause, the bill to keep Chinese cars out, on one page. Two more pages give two more. A bank named General Motors among its favoured carmakers and forecast a 20% rise in the industry's operating profit in 2027; that page had Toyota +5%, Stellantis +7% and Ford +6% rising with GM (a view reported by a page, under read). And GM joined the Nasdaq-100 on Monday, the page that reports its close of +7% calling it the cause (under read; Nasdaq's own announcement not read). The closes, from the bank: GM +7.4%, outside the Friday scan's 9-in-10 range of -7% to +6%; Ford +5.4%, Rivian +10.3%; the parts makers Garrett +7.1% and Aptiv +3.7%; Avis +8.8%; the motor-home makers Winnebago +4.6% and Thor +3.7%. Not with them: Lucid 0.0%, Tesla -0.5%, CarMax -2.2%.",
+    "evidence": [
+     "t2",
+     "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk",
+     "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027",
+     "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html"
+    ],
+    "kind": "reported",
+    "mechanism": "A higher profit forecast for the whole industry lifts every maker and its suppliers; a ban on Chinese cars protects the home market of those who build here; an index change forces funds that copy the index to buy one stock.",
+    "members": [
+     "GM",
+     "F",
+     "RIVN",
+     "GTX",
+     "APTV",
+     "CAR",
+     "WGO",
+     "THO",
+     "LCID",
+     "TSLA",
+     "KMX"
+    ],
+    "name": "Carmakers: GM +7.4% and outside its 9-in-10 range, Ford +5.4%, Rivian +10.3%; three reported causes, not the one I gave at midday",
+    "watch": "Confirm for the bill: it is signed and the makers that build here hold their gain. Confirm for the index: GM gives back its extra over Ford within days. Kill for both: the group is back at Friday's close by Wednesday."
+   },
+   {
+    "beneath": "What I measured after the fact, on 58 consumer names of my own choosing (these, the staples and more retailers), from the bank's closes; a description of one day, not a test. First, part of Monday was Friday handed back: the 19 names that fell 4% or more on Monday had risen a median 1.7% on Friday, and across the 58 the stocks that rose most on Friday fell most on Monday (rank correlation -0.50; across all 2,441 scanned stocks it was +0.01, so this was particular to the group). But they fell a median 6.2%, over three times what Friday gave. Second, it was not the year's losers being sold for the year end: Monday's move was almost unrelated to the year's return (-0.14), and the year's winners fell as hard as any (Target, JAKKS, e.l.f., Hasbro, PVH and Best Buy were each up 40% or more this year before Monday). Third, the wider frame: since December 11 the S&P 500 fund is +4.1% and the median of these 58 names is -3.1%. The index's four days of gains did not reach the shops and the brands; money left them while it went back into the largest technology companies. That fits rates better than China, because it began before the Senate's vote on Sunday, but it is my reading.",
+    "cause": "How the day settled the midday note's third theme (t3): it did not. The closes, from the bank: Bath & Body Works -7.3%, RH -7.2%, Hooker Furnishings -6.6%, Kohl's -6.5%, Hasbro -6.5%, JAKKS -6.3%, Five Below -6.2%, Gap -5.6%, Macy's -5.5%, PVH -5.5%, Boot Barn -5.4%, Celsius -4.9%, Academy -4.7%, Target -4.6%, Clorox -4.3%, Best Buy -4.2%, Ulta -3.8%, Dollar Tree -3.7%, Estee Lauder -3.1%, TJX -2.6%, Constellation Brands -2.6%, Mattel -2.5%. Barely moved: Walmart -0.1%, Costco -1.0%, Coca-Cola -0.6%, Procter & Gamble -0.7%. Against the group: Nike +2.0%, Chewy +6.8%, Designer Brands +7.6%. The builders: KB Home -4.6% the day before its results, Meritage -2.1%, Lennar -1.8%, D.R. Horton -1.8%, Pulte -1.7%; Home Depot -1.4%, Lowe's -1.2%. Two of the group fell further still and ended outside their 9-in-10 ranges, e.l.f. -9.4% and Vita Coco -12.3%; I list them as unexplained below. I searched the news feeds of 25 of these companies and EDGAR again this evening: no company news, no filing, and no page that names a cause for the group. My midday test: if the House passed the bill and they fell further on a steady yield, China; if the yield eased and they recovered, rates. The House passed it, the 10-year yield stayed at 5% (under read), and the group ended about where it was at midday, some a point lower, some a point or two higher. Neither arm of the test was met.",
+    "evidence": [
+     "t3",
+     "d:10-year yield",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "Three candidates, none stated by a source for this group today. Rates: a 10-year yield at 5% and, by the live page, expectations of at least two more rate rises next year press on households and on the builders. China: these companies import much of what they sell (e.l.f.'s annual report says so of itself, under read) and the truce on tariffs ends on January 10, with Congress passing two bills aimed at China in two days. A third seen today: Amazon letting outside AI shopping agents show its products (the live page), a threat to stores rather than to brands, and the brands fell as far as the stores.",
+    "members": [
+     "BBWI",
+     "RH",
+     "HOFT",
+     "KSS",
+     "HAS",
+     "JAKK",
+     "FIVE",
+     "GAP",
+     "M",
+     "PVH",
+     "BOOT",
+     "CELH",
+     "ASO",
+     "TGT",
+     "CLX",
+     "BBY",
+     "ULTA",
+     "DLTR",
+     "EL",
+     "TJX",
+     "STZ",
+     "MAT",
+     "WMT",
+     "COST",
+     "KO",
+     "PG",
+     "NKE",
+     "CHWY",
+     "DBI",
+     "KBH",
+     "MTH",
+     "LEN",
+     "DHI",
+     "PHM",
+     "HD",
+     "LOW"
+    ],
+    "name": "Retailers and household goods ended -4% to -7%, as at midday, still with nothing on file; my test did not tell rates from China, and Friday's rise explains part of it",
+    "watch": "Tuesday's consumer confidence figure and Wednesday's PCE inflation and new-home sales speak to the rates reading: weak figures with these stocks lower would support it. KB Home reports after Tuesday's close. For the China reading: any word on tariffs or the truce before January 10. Kill for both: the group regains Friday's close this week on no news, which would make Monday one day's selling in a thin holiday week."
+   },
+   {
+    "beneath": "The numbers in proportion. Viking had risen 48.2% in the month to Friday; after Monday it stands about 7% above where it was a month before (1.482 x 0.723), so the fall took back most of the hope and no more. The page's figures put its cash at about $960 million against a market value of about $3.57 billion, roughly a quarter (press; not checked against Viking's quarterly report). Its own Phase 3 results are not due until the second half of 2027, so until then the price rests on deals. That the shares sold short were many says some holders were already positioned for this; it does not say what comes next.",
+    "cause": "How the day settled the midday note's fourth theme (t4). My confirming test was met: Viking ended the day at -27.7%, below the morning's -17.0% and outside the Friday scan's 9-in-10 range of -11% to +10%. MBX Biosciences ended -11.5% and Structure -6.3%; the large companies did not move with them: Lilly 0.0%, Amgen -1.1%, AbbVie +0.8%, Pfizer +1.2%. A page late in the session repeats the terms, $150 million upfront and up to $2.05 billion in milestones, and adds that about 19% of Viking's freely traded shares were sold short and that the rival drug showed 22.24% weight loss at 52 weeks in a Chinese Phase 3 trial (under read). I still have not read AbbVie's own release, and it has filed nothing (case 12d76717).",
+    "evidence": [
+     "t4",
+     "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-m-premium-debate-212112424.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Viking's price held a premium for being bought. The likeliest buyer, by the pages, bought a rival drug elsewhere for a small sum paid now and most of it only if the drug succeeds. The smaller developers of such drugs lost some of the same premium.",
+    "members": [
+     "VKTX",
+     "MBX",
+     "GPCR",
+     "LLY",
+     "AMGN",
+     "ABBV",
+     "PFE"
+    ],
+    "name": "Obesity drugs: Viking ended -27.7%, below the morning's -17%; MBX -11.5% and Structure -6.3% with it; the deal's terms are still press only",
+    "watch": "Confirm: AbbVie's own release or a filing gives the same terms. Kill: Viking announces a partner or a buyer of its own."
+   },
+   {
+    "beneath": "My inference. The morning's rise in the reactor builders was the weakest link in the morning note and it is gone by the close. The contract moved the companies that can sell power now and no others. The contract's price is not in the filing as I read it, so I cannot set it against Vistra's revenue.",
+    "cause": "How the day settled the midday note's fifth theme (t5). My confirming test was met: Vistra ended +6.5%, outside the Friday scan's 2-in-3 range of -5% to +5%, on the 20-year contract in its filing (under read; case 4f62652c, first-hand). With it: Talen +3.2%, Constellation Energy +2.6%, NRG +1.8%. The builders of small reactors ended flat to lower: Oklo 0.0%, NuScale -2.9%, Nano Nuclear -3.1%; Bloom Energy -1.0%.",
+    "evidence": [
+     "t5",
+     "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+    ],
+    "kind": "verified",
+    "mechanism": "A signed 20-year sale of power from plants that already run is revenue with a date; a reactor not yet built is a hope that the same buyers will sign later.",
+    "members": [
+     "VST",
+     "TLN",
+     "CEG",
+     "NRG",
+     "OKLO",
+     "SMR",
+     "NNE",
+     "BE"
+    ],
+    "name": "Power for AI: Vistra held +6.5% on its Amazon contract; the owners of running plants rose, the builders of future reactors ended lower",
+    "watch": "Confirm: Vistra ends the week outside the Friday scan's 2-in-3 range. Kill: it is back inside it by Wednesday."
+   }
+  ],
+  "threads": [
+   "Tuesday December 22: Cullinan's webcast at 7:30 a.m.; Paychex reports before the open (its card is recorded); consumer confidence at 10 a.m.; Sana's sale is due to close; KB Home reports after the close (its card is recorded for Wednesday's session; I first wrote it under Tuesday's and replaced it before committing). Wednesday: growth, PCE inflation, durable goods, new-home sales. Thursday is an early close and Friday is closed.",
+   "Two bills now wait on the President: the chip export bill (cases 2d7d8d07 and 516085c4, press only; the House's roll call and the bill's page not found) and the bill on Chinese cars (one page). The trade truce ends on January 10.",
+   "Not read today, movers of 10% or more: Gyre +18.1%, 8x8 +13.5% after -14.5% on Friday, Lithium Americas +12.3%, Emergent +12.2% (a headline on an approval abroad), E.W. Scripps +12.2%, Paysign +10.8%, Ur-Energy -16.3% (headlines on drilling results), T1 Energy -15.4% after its share sale, Chaince Digital -12.6%, Capricor -11.6%, Trump Media -9.7%. Icahn Enterprises -11.9% after Friday's +29.4%, still nothing filed: about 14% above Thursday's close (1.294 x 0.881).",
+   "Bitcoin miners and hosts of AI machines fell 5% to 9% (MARA -9.3%, TeraWulf -7.7%, Applied Digital -7.3%, CleanSpark -7.1%, Cipher -6.2%) while bitcoin was little changed on the day by the live page and reads -1.5% since the close (d:bitcoin); Strategy -2.0%, Coinbase +3.4%. More than bitcoin explains; not read. Security software ended mixed: Rubrik +6.2%, Cloudflare +6.2%, SailPoint +4.9%, Tenable -2.7%, Qualys -2.7%.",
+   "To check first-hand, carried over: AbbVie's release (case 12d76717); the sourcing of Five Below, Hasbro, RH and Boot Barn in their annual reports; Navient's buyback against its market value; Nasdaq's announcement of the index change; the price in Vistra's contract; whether Smith & Wesson's shelf replaces an old one (it ended -7.7%).",
+   "The engine's weaknesses seen again: the futures line raised a market-wide flag (+2.8%); four of the seven after-hours flags rest on one late reading each; the FDA calendar still lists Mineralys for December 22 though its drug was approved on Monday (it ended +8.2%)."
+  ],
+  "unexplained": [
+   {
+    "t": "XRX",
+    "tried": "Xerox ended +42.7%, the largest move in the scan and far outside the Friday scan's 9-in-10 range of -22% to +23%. It follows +30.9% on Thursday and +4.2% on Friday: +95% in three sessions (1.309 x 1.042 x 1.427), and still 53% lower for the year. Tried: EDGAR, nothing filed since Friday's close; its news feed, no story since December 18; a web search, nothing dated this week. No cause found. The new scan gives it a 24.0% chance of a 20%+ day, which is a size, not a direction."
+   },
+   {
+    "t": "AMSF",
+    "tried": "Amerisafe ended +13.9%, outside the Friday scan's 9-in-10 range of -12% to +11%. Tried: EDGAR, nothing since Friday; its feed, no story; a web search, nothing. It had lost 46% this year before Monday. No cause found."
+   },
+   {
+    "t": "ELF",
+    "tried": "e.l.f. ended -9.4%, just outside the Friday scan's 9-in-10 range of -9% to +9%. It fell with the retailers and household names (theme 3) but half as far again as most. Tried: EDGAR, nothing; its feed, no story today. Its annual report says it sources mainly from China (under read), which fits the China reading of theme 3 and proves nothing about Monday."
+   },
+   {
+    "t": "COCO",
+    "tried": "Vita Coco ended -12.3%, outside the Friday scan's 9-in-10 range of -11% to +10%, after +6.0% on Friday. Tried: EDGAR, one insider form after the close, not read; its feed, nothing; a page at midday said no company announcement or filing explained it. Part of it is Friday handed back (theme 3); the rest I cannot explain."
+   },
+   {
+    "t": "TASK",
+    "tried": "TaskUs reads -6.0% after hours with no filing and no story (m:TASK); one reading at 23:04Z and nothing since. Likely a single late print."
+   },
+   {
+    "t": "NOC",
+    "tried": "Northrop Grumman reads +6.1% after hours with no filing; the one story in its feed does not name it (m:NOC, s4); one reading at 22:38Z and nothing since, and its partners did not move. Likely a single late print."
+   },
+   {
+    "t": "ABT",
+    "tried": "Abbott reads +4.5% after hours with no filing; the one story in its feed is about another company (m:ABT, s5); one reading at 22:44Z and nothing since. Likely a single late print."
+   },
+   {
+    "t": "APAM",
+    "tried": "Artisan Partners reads +5.3% after hours with no filing and no story (m:APAM); one reading at 22:34Z and nothing since. Likely a single late print."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-22T04:46:13Z",
+ "sourced": {
+  "AIOT": "the company's own filing or release",
+  "ANGX": "press only",
+  "CGEM": "press only",
+  "Carmakers: GM +7.4% and outside its 9-in-10 range, Ford +5.4%, Rivian +10.3%; three reported causes, not the one I gave at midday": "press only",
+  "Chips and China: the House passed the export bill 331 to 0; the makers of chip machinery ended -3% to -4%, above their midday lows, and slipped about 1% more after the close": "press only",
+  "NAVI": "press only",
+  "Obesity drugs: Viking ended -27.7%, below the morning's -17%; MBX -11.5% and Structure -6.3% with it; the deal's terms are still press only": "press only",
+  "Power for AI: Vistra held +6.5% on its Amazon contract; the owners of running plants rose, the builders of future reactors ended lower": "the company's own filing or release",
+  "Retailers and household goods ended -4% to -7%, as at midday, still with nothing on file; my test did not tell rates from China, and Friday's rise explains part of it": "an independent record",
+  "SANA": "the company's own filing or release"
+ }
+}

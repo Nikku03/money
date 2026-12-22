@@ -992,3 +992,19 @@ calls).
   $150M upfront (case 12d76717, press only: AbbVie's site refuses readers, no 8-K). Capital One is buying
   Cars.com at $17.00 a share (case 2b3d3adb, first-hand; Cars.com is not in the scan).
 - Accel's -15.3% before the open was a stray reading (-2.3% at midday).
+
+## 2026-12-21 after the close (check 2026-12-22T0425Z)
+
+- Scan recorded at Monday's close in one run (2,449 stocks, 88 left out; commit 9b03a3d). Scan score: 25
+  judged, mean 63.2% / 88.8%. Watch at 04:25Z: 0 outside 9-in-10, 7 outside 2-in-3. Desk note recorded,
+  no calls; desk score unchanged (5 of 7; says nothing under 30).
+- The House passed the chip export bill 331-0 (new case 516085c4, press only; the roll call and the
+  bill's page not found by search). Machinery makers closed -3% to -4%, above their midday lows.
+- Correction to the midday note: GM's rise (+7.4%) has three reported causes (the car bill, a bank's
+  note, joining the Nasdaq-100), not one.
+- Retailers: cause still unknown. After the fact, on 58 consumer names: Monday handed back Friday's
+  rise three times over; not year-end loss selling; they lag the S&P 500 by 7 points since Dec 11.
+- Xerox +42.7% (+95% in three sessions) with nothing filed and no story: unexplained.
+- An earnings card for KB Home was first written under Tuesday's session (it reports after Tuesday's
+  close); the uncommitted line was removed and the card recorded for Wednesday's session instead.
+

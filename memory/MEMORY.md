@@ -682,8 +682,35 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-18/2026-12-19T0416Z.json`, Friday's close)
+## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T0425Z.json`, Monday's close)
 
+- Mon 2026-12-21, after the close (scan of 2,449 stocks recorded in one run, 88 left out; watch 04:25Z):
+  S&P 500 +0.6%, Dow +0.5%, Nasdaq +0.5%, a fourth rise; 10-year yield back at 5%. After hours flat; 0
+  outside 9-in-10, 7 outside 2-in-3 (four of them single late readings: NOC, ABT, APAM, TASK); the
+  market-wide flag was the futures line again (+2.8%). Against Friday's scan after one session (my
+  count): 66 outside 2-in-3, 9 outside 9-in-10 (XRX +42.7, SANA +31.9, VKTX -27.7, NAVI +18.1, ANGX
+  +14.3, AMSF +13.9, COCO -12.3, ELF -9.4, GM +7.4). Note (no calls, 5 themes): (1) Chips and China
+  (reported; cases 2d7d8d07 and 516085c4, press only): the House passed the export bill 331-0, to the
+  President; machinery makers closed -3% to -4% (from -5% to -6% at midday), about -1% more after
+  hours; my midday test half met (passed, but they closed higher): passage was priced. (2) Carmakers
+  (reported): GM +7.4, F +5.4, RIVN +10.3; THREE causes on three pages (the China car bill, a bank's
+  note forecasting +20% industry profit in 2027, GM joining the Nasdaq-100 that day); my midday note
+  gave one: a correction. (3) Retailers and household goods (inferred, unsettled): -4% to -7% as at
+  midday, nothing on file, no page names a cause; my rates-or-China test met neither arm. Measured
+  after the fact on 58 consumer names: Monday handed back Friday (rank correlation -0.50) but over
+  three times as much; not year-end loss selling (-0.14 against the year's return; the year's winners
+  fell as hard); since Dec 11 SPY +4.1% and the median consumer name -3.1%. (4) Obesity (reported,
+  press only; case 12d76717): VKTX -27.7, MBX -11.5, GPCR -6.3; Viking about 7% above a month before.
+  (5) Power (verified; case 4f62652c): VST +6.5, TLN +3.2, CEG +2.6; reactor builders flat to -3%.
+  Singles: SANA (FDA clearance + $100M at $2.26, Friday's close; verified), NAVI ($100M buyback against
+  $43.2bn of borrowings: out of proportion), ANGX (film box office), AIOT -13.2% after hours (chief
+  executive steps down Jan 31, 2027; verified), CGEM +14.1% after hours (webcast of results Tue 7:30
+  a.m.). Unexplained: XRX (+95% in three sessions, nothing filed, no story), AMSF, ELF, COCO, and the
+  four late readings. Scan score: 25 judged, mean 63.2% / 88.8%; Dec 14-21 held 75.0% / 92.6%. Desk 5
+  of 7. S1 calls 2 of 23, all judged. FDA forward record 3 closed. Ripple record: 27 stocks against
+  their waves. Earnings cards: PAYX-2026-12-22, KBH-2026-12-23 (a KBH card first written under Dec 22
+  was replaced before committing). Explorer Version 71. Tue: Cullinan webcast, Paychex, consumer
+  confidence, KB Home after the close. Wed: GDP, PCE, new-home sales. Thu early close, Fri closed.
 - Fri 2026-12-18, after the close (scan of 2,452 stocks recorded 03:55Z in one run, 85 left out; watch
   04:16Z): S&P 500 +1.46% to above 7,300, Nasdaq Comp +1.92%, Dow +1.23%, VIX -14.67% to ~17; week
   S&P +3.3%, Nasdaq 100 +5.6%; SPY itself +1.1% (its dividend date). After hours flat; bitcoin +4.9%;
