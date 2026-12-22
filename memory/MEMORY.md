@@ -1984,6 +1984,62 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     a million numbers) keeps 99% for 23 layers on a line, 6 layers 2 wide and 2 layers 4 wide. This is the
     'fixed memory with an error meter' offered earlier. Never say a heavily tangled 100-unit machine was run
     exactly, that the meter was checked at 100 units, or that stations make the box smaller.
+- Experiment 47, the one machine (2026-12-23; `research/quantum/one_lib.py` is the machine,
+  `research/quantum/one_run.py` its test, `out/one_run.out`; readings O1-O10 committed in d4857c5 before the
+  run, after practice on seed 900: `out/one_practice.out` is the first pass as it ran, `out/one_practice2.out`
+  the final script's; 288 seconds). After experiment 46 the person asked "what do you suggest?"; I suggested
+  one machine with a front door, a memory budget, a trust meter, a fallback and links between far units, and
+  they answered: "Build the machine". Nine of ten readings hold; O9 FAILS (below).
+  - What it is. A program of turns (ry, any angle), sign flips (Z) and links (cz) between ANY two units,
+    with the shorthands mix (H), flip (X) and cnot; a budget in numbers (default 3,276,800, 26 megabytes).
+    The machine picks the way: the full list when 2^units fits (21 units under the default budget); else
+    experiment 46's tables in the largest box the budget allows (side 64 at 100 units), a far link made
+    exactly as two pieces run down the line and fitted back into the box, with the meter. For a question
+    about one unit it gives the chance, the way and `off`, a guide to how far the chance may be off
+    (`trusted` when off is 0.1 or less): the tables if their guide allows (sqrt(1 - meter); 0.1 is a meter of
+    0.99); else the cone (only the steps that can reach that unit, run exactly on the units they touch, when
+    that list fits the budget); else the walk (experiment 43's follow-the-question with the budget; guide
+    half of sqrt(1 - share kept), a rule of thumb). Whole readings come from the list or the tables.
+  - The run (seed 47). O1: against the full list at 14 units the tables (big box) were off by 1.4e-14, the
+    cone and the walk by 3e-16, 20,000 readings by 0.009. O2: no run held more numbers than its budget. O3:
+    the meter with far links, 16 units, random pairs, boxes 8 to 128, 20 machines: within 0.017 of the true
+    share; every unit's chance inside sqrt(1 - meter); with the meter at 0.98 or more (6 machines) no chance
+    off by more than 0.0048. O4: the all-tied state on 1,000 units: 106 readings all 0s, 94 all 1s, none
+    other, 7,992 numbers, 0.4 seconds; the hidden string on 100 units (49 links to one far unit): 20 of 20
+    readings equal to it, 488 numbers. O5: 100 units, neighbours, box 64: the meter 0.99 or more through 23
+    layers on a line, 5 layers 2 wide, 2 layers 4 wide (about 0.8 million numbers each). O6: 1,000 units on a
+    line, box 64 (8,121,000 numbers held, 88 seconds): 0.99 or more through 18 layers. O7: 2 x 50 after 4
+    layers: the tables and the exact cone agreed within 3.6e-07 on six questions. O8: 100 units with random
+    pairs (the heavy case experiment 46 could not run): the tables' meter 0.824 after 1 layer and 0.052
+    after 2; the cone answered all 30 questions exactly at 1 to 5 layers (1, 2, 4, 8 and up to 16 units); at
+    6 layers the walk answered 5 of 6 inside the tolerance; at 7 layers 1 of 6; at 8 layers none: flagged.
+    O10: the door picks the list at 21 units and the tables at 22.
+  - O9 FAILS. The walk's guide on 24 units where the truth is known (3 machines, 6 layers, 32 walk answers):
+    every answer was inside its guide (none outside; the largest miss of all 32 was 0.032), and the trusted
+    ones missed by 0.0018 at most; but the reading also asked for at least 5 trusted answers and there were
+    3 (practice had 8). So the walk's guide was honest where it could be checked, on three trusted answers
+    only: too few to lean on. The reading failed on the count I set; it stays failed.
+  - What practice changed (all said in the docstring). A fault in the first cone (every link of a layer
+    passed the question on, so a line's cone was the whole line); fixed before any pass. The first form of
+    the machine had one trust mark of 0.99 for the meter and for the walk's share kept alike; practice showed
+    the walk's share is a much looser gauge (an answer that kept 0.990 missed by 0.024, while tables at a
+    meter of 0.99 missed by 0.0033 at most), so the machine was changed before declaring to give every
+    answer one guide `off`. O9's first guess had failed in that first pass too (1 answer where it asked
+    for 3). Against experiment 46's column engine this engine loses a little more on the wide grid (4 x 25
+    at 3 layers: 0.843 here; it fits the box after every single link, the column engine once a column).
+  - Limits: the guides cannot be checked at 100 or 1,000 units (no truth there); one machine a case there;
+    wild turns only; a guide is not an error bar, and the walk's rests on 35 practice and 32 run answers at
+    24 units; a question is one unit's chance (no pair questions from the cone or the walk); real numbers
+    only (no steps with complex numbers); not in the build: meeting in the middle and the ledger for easy
+    steps. Nothing new to science (matrix product states with truncation, light cones, Pauli propagation);
+    nothing ran on a real quantum computer.
+  - How to say it: there is now one machine with one door. It runs known algorithms exactly at 100 and 1,000
+    units when they tangle lightly, runs wild circuits on a line or a narrow grid for as many layers as the
+    box allows and says when the answer has faded, and on a heavily tangled 100-unit circuit it still
+    answers a question about one spot exactly for 5 layers and roughly for 6, then says it cannot. It never
+    went over its budget. It did not make the heavy case easy: past about 6 layers of random pairs at 100
+    units it has no trusted answer. Never say it simulates any 100-unit circuit, that its guides were checked
+    at 100 units, or that the walk's guide is established (O9 failed on too few trusted answers).
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

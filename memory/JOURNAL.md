@@ -974,3 +974,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   at 3, 6, 12 layers; box 128 keeps 0.57 at 12; five stations never beat one; the meter within 0.022. 100
   units by the meter: a box of 64 keeps 0.99 through 23 layers on a line, 6 layers 2 wide, 2 layers 4 wide.
 - Memory notes: "Experiment 46" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-23 the one machine (quantum machine, experiment 47)
+- The person, after "what do you suggest?": "Build the machine". Built `research/quantum/one_lib.py`: one
+  front door (turns, sign flips, links between any two units), a memory budget, the way picked by the machine
+  (the list, tables in a box with a meter, an exact cone for a question about one unit, or the question walked
+  backwards), and every answer with a guide to how far it may be off.
+- Practice on seed 900: a fault in the first cone found and fixed; the walk's share kept turned out a looser
+  gauge than the tables' meter, so the machine was changed before declaring to give one guide for all ways;
+  declared in d4857c5 with both practice passes kept.
+- Run once (seed 47): nine of ten readings hold. Exact against the list at 14 units; never over its budget;
+  the meter with far links within 0.017 at 16 units; all-tied at 1,000 units and the hidden string at 100
+  come out right; 100 units: 0.99 through 23 layers on a line, 5 layers 2 wide, 2 layers 4 wide; 1,000 units
+  on a line: 18 layers; 100 units with random pairs: tables lost after 2 layers, the cone exact through 5,
+  the walk mostly inside tolerance at 6, nothing trusted at 8. O9 FAILS: the walk's guide held for all 32
+  answers at 24 units, but only 3 were trusted where the reading asked for 5.
+- Memory notes: "Experiment 47" under the quantum machine. No Drive upload, as before.
