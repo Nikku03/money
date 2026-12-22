@@ -682,8 +682,33 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T1332Z.json`, before Tuesday's open)
+## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T1735Z.json`, midday Tuesday)
 
+- Tue 2026-12-22, midday (watch 17:35Z against Monday's scan): SPY -0.8%, QQQ -2.0%, IWM -1.0%, VIX +3.0%
+  (page headers at the same time had the VIX about +6%); no market-wide flag; 6 outside 9-in-10 (AIOT, CDNS,
+  SNPS, CGEM, COHR, FLO), 59 outside 2-in-3; five industries flagged (chip machinery median -7.9%,
+  semiconductors -6.0%). Note (no calls), five themes: (1) chips and China deepened after the open
+  (reported): LRCX -8.0%, KLAC -7.4%, AMAT -7.4%, about 10-11% below Friday's close; NVDA -5.1%, back
+  inside its 2-in-3 range. A research page gives China's share of sales (Lam 34%, KLA 30%, Applied 27%,
+  Nvidia 9%). CORRECTION to the morning note: a second page says only a signature makes the bill law for
+  sure (an unsigned bill lapses if Congress has adjourned; this Congress ends Jan 3), a third says he is
+  expected to sign, a fourth that it is uncertain; the date the bill was presented is not found. (2)
+  Chip-design software fell hardest (CDNS -12.2%, SNPS -10.2%): a page reports the chip selling spread to
+  them; their filed China shares (Cadence 13%, 16% last quarter; Synopsys 10%) are smaller than the
+  toolmakers', so the size is unexplained; other software was flat, Autodesk +1.9%. (3) The rest of the AI
+  build-out fell further than chips (COHR -14.7%, AXTI -15.2%, LITE -10.5%, hosts -6% to -11%, quantum
+  -9%, small nuclear -6% to -8%; power producers about -1%; buyers flat): now reported reasons (Chinese
+  use of AI computing hosted in the US, retaliation, supply chains) beside my inference (positions cut:
+  the falls line up with hope in the price). (4) Minerals (now reported by two pages): MP +11.2%, UAMY
+  +18.1%; Jan 1 Pentagon magnet rule, Jan 10 China's pause on rare-earth controls ends. (5) Retailers:
+  consumer confidence fell 10.2 points to 92.2 (expectations 73.8) and the stores did not move; Monday's
+  fall still has no cause; Hasbro's has its own (a broker's downgrade, per a page). Singles: CGEM -17.9%
+  (CORRECTION: its release discloses a Grade 3 neurotoxicity event and protocol changes, missed in the
+  morning), AIOT -23.5% (chief executive leaving), FLO +18.5% (the fund Hestia's letter, 7.2%), SANA
+  -13.8% (priced a $100M share sale after Monday's jump), EZPW -6.2% (convertible notes redeemed, settled
+  in shares), PESI +9.3%. Unexplained: VHI, BFLY, KOS, RXT. The morning's three single-print flags (HWM,
+  TASK, APAM) vanished. Xerox -2.3%: a TV page puts Monday's jump down to a 'paper boom' on cyber fears.
+  Explorer Version 73.
 - Tue 2026-12-22, before the open (watch 13:32Z against Monday's scan): SPY -0.6%, QQQ -1.6%, IWM -0.5%,
   VIX +4.6%; no market-wide flag (the futures line was right, -0.5%); 0 outside 9-in-10, 12 outside
   2-in-3; two industries flagged (semiconductors median -4.5% of 59, printed circuit boards -4.6% of 8).

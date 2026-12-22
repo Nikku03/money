@@ -1025,3 +1025,19 @@ calls).
   activist firm's statement. Gilead +4.1% on an FDA approval. Xerox +13.9% more, still unexplained.
 - Paychex's results read from its filing (13:35Z). Explorer Version 72 (one headline about a person's
   wealth left out again). The House roll call still not found by search.
+
+## 2026-12-22 midday (check 2026-12-22T1735Z)
+
+- Watch against Monday's scan: SPY -0.8%, QQQ -2.0%, IWM -1.0%; 59 of 2,449 outside 2-in-3, 6 outside
+  9-in-10; chip machinery's median -7.9%, semiconductors' -6.0%. No market-wide flag.
+- Desk note recorded, no calls. The chip selling deepened after the open and reached chip-design software
+  (Cadence -12.2%, Synopsys -10.2%) and optical parts (Coherent -14.7%). Minerals rose on the bet that
+  China answers through rare earths. Consumer confidence fell 10.2 points to 92.2; retailers flat.
+- Two corrections to the morning note, written into this one: Cullinan's release discloses a Grade 3
+  neurotoxicity event and protocol changes (my keyword search had missed it); and pages disagree on what
+  happens to the chip bill without a signature (this Congress ends January 3), so 'the signature decides
+  less than I assumed' is withdrawn.
+- Lesson: a Yahoo page's header shows the market at the time the page is fetched, not at its publication
+  time; do not use it to time a reaction. Read a release for safety events by reading it, not by keywords.
+- Explorer Version 73 (five headlines' dollar sums replaced, one headline about a person's wealth left
+  out). The House roll call and the bill's page still not found.

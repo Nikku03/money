@@ -1,0 +1,852 @@
+{
+ "check": "2026-12-22T1735Z",
+ "asof": "2026-12-21",
+ "built_at": "2026-12-22T17:41:40Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 115,
+ "focus": [
+  {
+   "t": "CGEM",
+   "company": "Cullinan Therapeutics, Inc.",
+   "move": -0.17889389442805503,
+   "z": -3.8749734395912965,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5862004667098946,
+   "parts": {
+    "surprise": 0.483,
+    "unexplained": 0.948,
+    "news": 0.8,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-22T12:03Z",
+    "4 stories name it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.07801941589576668,
+   "bars": 44,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-22T12:03:18Z",
+     "title": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm",
+     "key": [],
+     "text": "EX-99.1 2 cgem-ex99_1.htm EX-99.1 Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting planned Phase 2 expansion in 2027 The Company will host a webcast for analysts and institutional investors today at 7:30 am ET CAMBRIDGE, Mass., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced updated Phase 1 clinical data for CLN-978, an investigational CD19 T cell engager. The findings demonstrate deep and durable disease remission in heavily pretreated patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, alongside clinically meaningful improvements in systemic disease activity in patients with Sj\u00f6gren's disease (SjD). \u201cDespite advances in treatment, many patients with systemic lupus erythematosus, rheumatoid arthritis, and Sj\u00f6gren's disease continue to experience significant disease activity and require ongoing immunosuppressive therapy,\u201d said Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. \u201cThe potential of T cell engagers is to achieve lasting remission through a short course of treatment, rather than requiring patients to remain on chronic immunosuppressive therapy. The data generated for CLN-978 across these indications, including changes in B cell populations, disease-associated autoantibodies, and tissue-level immune activity, provide evidence consistent with immune reset. These findings are encouraging given the need for therapies that can achieve deeper, more durable responses in patients whose diseases remain inadequately controlled with available treatments.\u201d Updated single-dose findings demonstrate durable clinical responses, including remission beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose data build on these findings: the number and depth of remissions were greater after multiple doses than after a single target dose, with encouraging duration and immune reset observed. Together, these findings strengthen the rationale for evaluating CLN-978 as a differentiated approach to achieving durable remissions without continuous immunosuppressive therapy. \u201cOur emerging multi-dose data show that a short course of CLN-978 can deliver remission in patients who have exhausted available therapies, a level of response rarely seen in heavily-pretreated patients with autoimmune diseases,\u201d said Jeffrey Jones, MD, MBA, Chief Medical Officer of Cullinan Therapeutics. \u201cMany of the individual outcomes are striking, including complete renal responses in patients with lupus nephritis and durable remissions in patients with long-standing, EULAR-defined difficult-to-treat rheumatoid arthritis who had cycled through a median of seven prior therapies without achieving adequate disease control. These findings build on our single target dose experience, where we have seen clinical responses extend beyond 10 months in select 1 patients with lupus, and remissions lasting nearly 8 months in rheumatoid arthritis. These outcomes reinforce the potential to achieve durable remission without continuous immunosuppression. The clinically meaningful improvements in systemic disease activity we have seen in Sj\u00f6gren's disease add to the growing evidence supporting our multi-indication development strategy. These dose escalation data continue to exceed expectations, point to a new treatment goal of sustained, treatment-free remission, and position us for Phase 2 expansion across all three indications in 2027.\u201d Summary of Updated CLN-978 Phase 1 Efficacy Results Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment SLE: Single target dose (n=22) 36% (8/22) achieved DORIS remission; 73% (16/22) achieved LLDAS or better Clinical responses continued beyond 40 weeks in select patients At latest follow-up, 8/22 patients were steroid-free and 19 of 22 patients were immunosuppressant-free SLE: Multi-ascending dose (n=6; 20 \u00b5g MAD) 50% (3/6) achieved DORIS remission; 67% (4/6) achieved LLDAS or better 3/3 patients with LN had baseline UPCR > 1 mg/mg and achieved complete response (UPCR < 0.5 mg/mg) Longest DORIS remission ongoing at 28 weeks 5/6 were steroid/immunosuppressant-free during follow-up RA: Single target dose (n=10) 60% (6/10) achieved DAS28-CRP remission Longest remission reached 32 weeks and is ongoing 6/10 patients were immunosuppressant-free at latest follow up; 4/10 patients were steroid-free at latest follow-up RA: Multi-ascending dose (n=5; 20 \u00b5g MAD) 80% (4/5) achieved DAS28-CRP remission Longest remission ongoing at 36 weeks (on background therapy) 2/5 were steroid/immunosuppressant-free during follow-up. In 2 patients, responsiveness to prior RA treatments was restored (previously refractory) SjD: Single target dose (n=11 evaluable) Mean ESSDAI decreased 5.9 points; 73% (8/11) achieved clinically meaningful improvement in Responses lasted > 20 weeks and were ongoing in select patients 9/11 patients were steroid/ immunosuppressant-free during follow-up 2 Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment systemic disease activity Efficacy data are as of the December 15, 2026 data cutoff. Best observed response reflects each patient\u2019s best response at any"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinans-stock-drops-even-early-153015885.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:30:15Z",
+     "key": [
+      "Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses.",
+      "Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients.",
+      "Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care.",
+      "Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules.",
+      "CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday.",
+      "This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,281.63 -67.53 -0.92% Dow 30 49,605.16 -194.67 -0.39% Nasdaq 24,578.22 -439.07 -1.76% Russell 2000 2,670.35 -25.31 -0.94% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.10 +1.10 +6.47% Bitcoin USD 44,930.94 +116.51 +0.26% Gold 3,607.00 -28.90 -0.79% Crude Oil 84.36 +2.69 +3.29% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months Vandana Singh Tue, December 22, 2026 at 7:30 AM PST 2 min read CGEM -19.75% Cullinan Therapeutics, Inc. (NASDAQ:CGEM) announced updated Phase 1 results for CLN-978, its investigational CD19 T-cell engager. The data show deep, lasting disease remissions across heavily pretreated patients with rheumatoid arthritis (RA), systemic lupus erythematosus (SLE) and Sj\u00f6gren's disease (SjD). Single-dose results demonstrate durable clinical responses lasting beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose findings expand on that progress, delivering more frequent and deeper remissions than a single target dose. Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses. In the difficult-to-treat RA group, all five patients receiving 20 \u00b5g multiple ascending doses gained clinical benefit despite undergoing up to 11 previous therapies. Meanwhile, SjD responders in the single-ascending dose cohort posted a 7.4 mean reduction in disease scores. Most multi-dose patients took a 20 \u00b5g target dose, while researchers continue escalating doses to 30 \u00b5g. Biological markers supported these clinical gains across all three indications. Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients. Tissue samples showed eradicated germinal centers in RA lymph nodes and SjD salivary gland tissue. Safety Profile And Protocol Updates Preliminary safety data across 63 patients show CLN-978 remained generally well tolerated. Out of 25 cytokine release syndrome (CRS) events, 23 were Grade 1, while investigators previously reported one Grade 2 and one Grade 3 case. No cases of IEC-HS occurred. One RA patient experienced a Grade 3 ICANS event during a severe inflammatory flare with elevated CRP and ferritin. Dexamethasone treatment fully resolved the event within 48 hours, and the patient later reached clinical remission. Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care. Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules. The company expects to launch Phase 2a cohorts in 2027, including lupus nephritis patients, to assess safety, efficacy, and response durability after limited-course CLN-978 therapy. CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday. The stock is trading at a new 52-week low, according to Benzinga Pro data. Read Also:Bernie Sanders Slams Rising Home Prices, Calls for Affordable Housing Over 'Endless Wars,' Adam Schiff Urges Action from New Congress Image via Shutterstock UNLOCKED: 5 NEW TRADES EVERY WEEK. Click now to get top trade ideas daily, plus unlimited access to cutting-edge tools and strategies to gain an edge in the markets. This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com. Benzinga does not provide investment advice. All rights reserve"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-stock-falls-phase-152523457.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:25:23Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The data, presented as of a December 15, 2026 cutoff, showed durable disease remissions in patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, as well as clinically meaningful improvements in patients with Sj\u00f6gren's disease (SjD).",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Cullinan said it plans to complete ascending multi-dose cohorts and select doses for Phase 2 evaluation, with Phase 2a cohorts, including patients with lupus nephritis, expected to initiate in 2027.",
+      "Original Article Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Global chip stocks tumble after U.S."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,281.63 -67.53 -0.92% Dow 30 49,605.16 -194.67 -0.39% Nasdaq 24,578.22 -439.07 -1.76% Russell 2000 2,670.35 -25.31 -0.94% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.10 +1.10 +6.47% Bitcoin USD 44,930.94 +116.51 +0.26% Gold 3,607.00 -28.90 -0.79% Crude Oil 84.36 +2.69 +3.29% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Luke Juricic Tue, December 22, 2026 at 7:25 AM PST 2 min read CGEM -19.75% Investing.com -- Cullinan Therapeutics, Inc (NASDAQ:CGEM) stock fell 15% on Tuesday after the company released updated Phase 1 clinical data for CLN-978, its investigational CD19 T cell engager being evaluated in autoimmune diseases. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The data, presented as of a December 15, 2026 cutoff, showed durable disease remissions in patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, as well as clinically meaningful improvements in patients with Sj\u00f6gren's disease (SjD). The company said the results support a planned Phase 2 expansion across all three indications in 2027. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb In the SLE single-dose cohort (n=22), 36% of patients achieved DORIS remission, with clinical responses continuing beyond 40 weeks in select patients. In the multi-ascending dose SLE cohort (n=6), 50% achieved DORIS remission, and all three patients with lupus nephritis achieved a complete renal response. In the RA single-dose cohort (n=10), 60% achieved DAS28-CRP remission, with the longest remission reaching 32 weeks. In the multi-ascending dose RA cohort (n=5), 80% achieved DAS28-CRP remission. In the SjD cohort (n=11), 73% achieved a clinically meaningful improvement in systemic disease activity. On safety, CLN-978 was generally well tolerated across 63 patients, with 23 of 25 cytokine release syndrome events classified as Grade 1. One Grade 3 immune effector cell-associated neurotoxicity syndrome event was reported in a patient with RA, which resolved within 48 hours. The company has since implemented protocol modifications including enhanced patient screening and adjustments to premedication and supportive care. Cullinan said it plans to complete ascending multi-dose cohorts and select doses for Phase 2 evaluation, with Phase 2a cohorts, including patients with lupus nephritis, expected to initiate in 2027. Original Article Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Global chip stocks tumble after U.S. House passes sweeping export-control bill Santa Rally on hold? U.S. equity bears refuse to back down Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.8749734395912965,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMNM",
+      0.49,
+      -0.04143
+     ],
+     [
+      "MGTX",
+      0.48,
+      -0.01326
+     ],
+     [
+      "IMMX",
+      0.47,
+      -0.00825
+     ],
+     [
+      "RCUS",
+      0.47,
+      -0.02941
+     ],
+     [
+      "PRAX",
+      0.47,
+      -0.01131
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AIOT",
+   "company": "Powerfleet, Inc.",
+   "move": -0.23529414569630347,
+   "z": -5.818173443077093,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5284258125191521,
+   "parts": {
+    "surprise": 0.763,
+    "unexplained": 0.938,
+    "news": 1.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it"
+   ],
+   "attention": 0.048206904894290435,
+   "bars": 32,
+   "filings": [
+    {
+     "what": "8-K 5.02, 7.01",
+     "at": "2026-12-21T21:13:36Z",
+     "title": "Announces Leadership Transition",
+     "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm",
+     "key": [
+      "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027.",
+      "Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees.",
+      "The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr.",
+      "About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions.",
+      "Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives.",
+      "Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+     ],
+     "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet\u2019s Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet\u2019s customers and employees. The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet\u2019s senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \u201cEddie\u2019s experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet\u2019s opportunity,\u201d said Andrew Martin, Chairman of Powerfleet\u2019s Board of Directors. \u201cWe have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet\u2019s global scale and capabilities.\u201d \u201cI am honored to serve as interim CEO at this important time for Powerfleet,\u201d said Capel. \u201cHaving served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\u201d \u201cAfter extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\u201d said Towe. \u201cIt has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\u201d Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America\u2019s fastest-growing technology companies. This recognition highlighted Powerfleet\u2019s AI-powered innovation, differentiated data advantage and global market momentum. It remains well positioned to capitalize on significant opportunities across the large, growing and fragmented markets it serves. About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions. Its Unity platform brings together data from vehicles, assets and business systems and applies artificial intelligence to help organizations improve safety, productivity and operational performance. Powerfleet is headquartered in New Jersey, United States, with operations around the world. The company has a primary listing on the Nasdaq Global Market and a secondary listing on the Main Board of the Johannesburg Stock Exchange. For more information, visit www.powerfleet.com. Cautionary Note Regarding Forward-Looking Statements This press release contains forward-looking statements within the meaning of federal securities laws, including statements regarding the planned leadership transition and the Board\u2019s search for a permanent CEO; the interim CEO\u2019s expected contribution; and Powerfleet\u2019s strategic and financial objectives. Forward-looking statements may be identified by words such as \u201cexpect,\u201d \u201canticipate,\u201d \u201cintend,\u201d \u201cplan,\u201d \u201cmay,\u201d \u201cwill,\u201d \u201ccould,\u201d \u201cshould,\u201d \u201cbelieves,\u201d \u201cpotential,\u201d \u201ccontinue\u201d and similar expressions. These statements reflect Powerfleet\u2019s current expectations, estimates and assumptions and involve risks and uncertainties, many of which are beyond Powerfleet\u2019s control, that could cause actual results to differ materially. Factors that could cause actual results to differ materially include, among others, Powerfleet\u2019s ability to manage the leadership transition effectively; the timing and outcome of the Board\u2019s search for a permanent CEO; potential disruption to Powerfleet\u2019s business, operations and relationships with customers, partners and employees resulting from the leadership transition; Powerfleet\u2019s ability to retain key personnel; Powerfleet\u2019s ability to execute its business strategy; and competition, changing customer demand and economic conditions. Additional risks and uncertainties are described under \u201cRisk Factors\u201d in Powerfleet\u2019s most recent Annual Report on Form 10-K, subsequent Quarterly Reports on Form 10-Q and other filings with the Securities and Exchange Commission. Forward-looking statements are not guarantees of future performance, and readers are cautioned not to place undue reliance on them. Forward-looking statements speak only as of the date of this release. Except as required by law, Powerfleet undertakes no obligation to update or revise any forward-looking statements, whether as a result of future events, new information or otherwise. Investor Relations Carolyn Capaccio and Jody Burfening Alliance Advisors IR AIOTIRTeam@allianceadvisors.com Media Contact Jonathan Bates jonathan.bates@powerfleet.com"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/powerfleet-stock-drops-ceo-steve-220754933.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T22:07:54Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "He will work with the board and executive team to support an orderly transition through the effective date.",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,286.16 -63.00 -0.86% Dow 30 49,627.77 -172.06 -0.35% Nasdaq 24,593.42 -423.87 -1.69% Russell 2000 2,670.57 -25.09 -0.93% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.04 +1.04 +6.10% Bitcoin USD 44,938.77 +124.34 +0.28% Gold 3,604.70 -31.20 -0.86% Crude Oil 84.37 +2.70 +3.31% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Powerfleet stock drops after CEO Steve Towe announces departure Luke Juricic Mon, December 21, 2026 at 2:07 PM PST 1 min read AIOT -25.00% Investing.com -- PowerFleet Inc (NASDAQ:AIOT) stock fell over 13% in after-hours trading Monday after the company announced that Chief Executive Officer Steve Towe will step down from his role, effective January 31, 2027. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb Towe cited a desire to better balance his professional and family commitments and to pursue a new opportunity in his home country as reasons for his departure. He will work with the board and executive team to support an orderly transition through the effective date. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb The board has appointed Eddie Capel, a current board member, as interim CEO to succeed Towe. Capel will lead the company while the board conducts a search for a permanent CEO. Board Chairman Andrew Martin said Capel's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's business. Capel said his immediate priority will be to maintain momentum, support employees and customers, and ensure disciplined execution against the company's strategic and financial objectives. Original Article Powerfleet stock drops after CEO Steve Towe announces departure Trump imposes 100% tariff on U.S. anthracite coal imports citing security risks Anthropic launches two AI models amid safety policy backlash Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/articles/powerfleet-announces-leadership-transition-210500599.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-21T21:05:00Z",
+     "key": [
+      "Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees.",
+      "Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr.",
+      "About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,286.16 -63.00 -0.86% Dow 30 49,627.77 -172.06 -0.35% Nasdaq 24,593.42 -423.87 -1.69% Russell 2000 2,670.57 -25.09 -0.93% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.04 +1.04 +6.10% Bitcoin USD 44,938.77 +124.34 +0.28% Gold 3,604.70 -31.20 -0.86% Crude Oil 84.37 +2.70 +3.31% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Powerfleet Announces Leadership Transition PR Newswire Mon, December 21, 2026 at 1:05 PM PST 4 min read AIOT -24.51% PWR -1.61% Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., Dec. 21, 2026 /PRNewswire/ -- Powerfleet, Inc. (\"Powerfleet\") (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance his professional and family commitments and to take a new professional opportunity in his home country. Mr. Towe will continue to work closely with Powerfleet's Board of Directors and executive team to support an orderly transition and provide continuity for Powerfleet's customers and employees. Powerfleet The Board has appointed Eddie Capel, a member of the Board, as interim Chief Executive Officer to succeed Mr. Towe. Mr. Capel is already working closely with Mr. Towe and Powerfleet's senior management team to facilitate an orderly transition and will lead the company from January 31, 2027, while the Board conducts a comprehensive search for a permanent CEO. \"Eddie's experience leading a global enterprise software business and serving complex supply chains is directly relevant to Powerfleet's opportunity,\" said Andrew Martin, Chairman of Powerfleet's Board of Directors. \"We have confidence in his ability to lead the company through this transition, supported by a strong executive team. The Board would like to sincerely thank Steve for nearly five years of accomplished leadership and his immense contribution to building Powerfleet's global scale and capabilities.\" \"I am honored to serve as interim CEO at this important time for Powerfleet,\" said Capel. \"Having served on the Board, I have seen firsthand the strength of our technology, the caliber of the executive team, the value we deliver to customers and the significant opportunities ahead of us. We have a clear strategy, a talented team and a strong foundation from which to build. My immediate priority will be to maintain our momentum, support our employees and customers, and ensure disciplined execution against our strategic and financial objectives.\" \"After extensive consideration, I have made the very difficult personal decision to step down as CEO of Powerfleet to support a more sustainable balance between my career and family life,\" said Towe. \"It has been a privilege to lead the company, and I would like to thank my colleagues, the Board, shareholders, customers and partners for their dedication and support throughout my tenure.\" Powerfleet was recently named to the Deloitte Technology Fast 500, an annual ranking of North America's fastest-growing technology companies. This recognition highlighted Powerfleet's AI-powered innovation, differentiated data advantage and global market momentum. It remains well positioned to capitalize on significant opportunities across the large, growing and fragmented markets it serves. About Powerfleet Powerfleet (Nasdaq: AIOT; JSE: PWR) is a global provider of artificial intelligence of things (AIoT) software-as-a-service solutions. Its Unity platform brings together data from vehicles, assets and business systems and applies artificial intelligence to help organizations improve safet"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "...nge (0.0%), 12 outside their 2-in-3 range (0.5%). Over a full five sessions about 10% and 32% end outside.\"; no market-wide move, fear_up False. Flags outside 2-in-3: CGEM -13.9%, AIOT -11.8%, HWM -5.2%, TASK -6.0%, AMRZ +5.3%, APAM +5.3%, SMTC -9.0%, NXPI -4.7%, COHR -8.5%, NVDA -5.7%, MPWR -5.8%, GILD +4.1%. Desk score: \"Desk calls 7: 7 judged, 0 open, 0 withdrawn. Judged: 5 right of 7 (71%); stated chance on average 35%. Brier 0.209 ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.818173443077093,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "OSPN",
+      0.35,
+      -0.0052
+     ],
+     [
+      "OPRX",
+      0.34,
+      -0.00322
+     ],
+     [
+      "SPT",
+      0.32,
+      -0.00647
+     ],
+     [
+      "SPGI",
+      0.31,
+      0.00245
+     ],
+     [
+      "III",
+      0.31,
+      -0.00315
+     ]
+    ]
+   }
+  },
+  {
+   "t": "UAMY",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "move": 0.18119268242372266,
+   "z": 3.1740521096353342,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5095175945803601,
+   "parts": {
+    "surprise": 0.154,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.964
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China has restricted before: United States Antimony +11.0%, MP Materials +4.5%, USA Rare Earth +1.9% before the open, as China promises countermeasures'",
+    "chance of late or unreliable accounts 1.7% against 0.4% usually",
+    "chance of a restructuring or a write-off 6.0% against 0.3% usually"
+   ],
+   "attention": 0.0411792209411461,
+   "bars": 37,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:04:16Z",
+     "key": [
+      "Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths.",
+      "Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet.",
+      "MP Materials stock is trading at $38.32 in the morning session, up 7%.",
+      "USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock.",
+      "Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group.",
+      "United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% S&P 5007,290.40\u22120.90% Dow Jones49,648.00\u22120.43% Nasdaq 10027,343.60\u22122.02% Russell 20002,671.51\u22121.04% Investing MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50? By David Moadel Published December 22, 2026, 10:04am ET \u00b7 4 min read Market Movers desk. Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths. Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet. Reaching $50 requires real Chinese supply tightening plus on-time GM magnet deliveries, yet CEO James Litinsky warns of a financially challenging year ahead. Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and MP Materials made the cut. See the other nine names and why MP earned its spot. The report is free. See the full list. In Google Search Add us as a preferred source Giant excavators and dump trucks operate in an open-pit mine, representing the essential extraction of critical materials that form the bedrock of AI and advanced technologies. \u00a9 Pavliha / Getty Images Washington\u2019s newest crackdown on chip sales to China is bringing back a familiar trade in rare earth stocks, and MP Materials (NYSE:MP) is front and center as the most direct U.S. play on Chinese supply risk. MP Materials stock is trading at $38.32 in the morning session, up 7%. Owner of the Mountain Pass mine in California, the company runs the only scaled rare earth production facility in the U.S. That domestic footprint is why traders treat MP Materials as a geopolitical hedge whenever trade tensions flare. The shares closed 2025 at $50.52, and any recovery gets measured against that level. Year to date (YTD), MP stock is down 24%. Chip Export Bill Puts Rare Earth Supply Back in Play The House voted 331-0 on December 21 to send a package of chip export controls to President Trump. One of the bills, the CHIP Security Act, would set up a mechanism to verify the location of chips intended for export. For MP Materials, the bigger issue is what Beijing does next. China\u2019s Commerce Ministry pledged countermeasures on December 22, declaring, \u201cThe U.S. is ignoring market forces and hurting itself as well as others.\u201d Beijing hasn\u2019t announced any rare earth measure tied to the bill. Whether it strikes back, and how, remains uncertain. Speculation that rare earths could be part of any response is lifting MP Materials shares, since export restrictions would favor U.S. producers. What the Rare Earth Peer Group Says About MP Materials Smaller U.S. critical mineral stocks are joining MP Materials shares higher, though unevenly. Magnet developer USA Rare Earth (NASDAQ:USAR) is the closest comparison because it\u2019s also pitching a domestic alternative to Chinese magnets. USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock. Investor debate over a recent dilutive stock offering hangs over USA Rare Earth. On a YTD basis, the stock is down 55%, a far sharper slide than MP Materials shares have suffered. Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group. United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.1740521096353342,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MP",
+      0.65,
+      0.11192
+     ],
+     [
+      "UUUU",
+      0.63,
+      0.02067
+     ],
+     [
+      "USAR",
+      0.61,
+      0.04998
+     ],
+     [
+      "LTBR",
+      0.61,
+      -0.08791
+     ],
+     [
+      "LAC",
+      0.58,
+      -0.01261
+     ]
+    ]
+   }
+  },
+  {
+   "t": "COHR",
+   "company": "COHERENT CORP.",
+   "move": -0.14713222964803585,
+   "z": -2.4000845617635465,
+   "wave": 0.03707686811685562,
+   "mover": true,
+   "score": 0.4980664664644518,
+   "parts": {
+    "surprise": 0.362,
+    "unexplained": 0.813,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "122 stocks moved closely with it over the year",
+    "in the last note's theme 'The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%'"
+   ],
+   "attention": 0.0374313173156091,
+   "bars": 39,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/china-chip-crackdown-sends-coherent-163839362.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T16:38:39Z",
+     "key": [
+      "A powerful rebound in Coherent (NYSE:COHR) hit turbulence Tuesday, with shares sliding more than 12% to $248 in morning trading.",
+      "GuruFocus has detected 3 Warning Signs with COHR.",
+      "It had also recovered sharply from a Nov. 5 low of $160.23.",
+      "First-quarter fiscal 2027 revenue rose 50% to $2.37 billion, led by a 79% increase in data center and communications.",
+      "Management's earlier second-quarter outlook calls for revenue of $2.55 billion to $2.75 billion and adjusted earnings of $2.28 to $2.48 per share.",
+      "A $20 billion PhotonLink deal, expected to ramp later, also supports optimism."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 22m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 22m S&P 500 7,285.14 -64.02 -0.87% Dow 30 49,632.41 -167.42 -0.34% Nasdaq 24,589.02 -428.27 -1.71% Russell 2000 2,670.73 -24.93 -0.92% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.01 +1.01 +5.94% Bitcoin USD 44,982.15 +167.72 +0.37% Gold 3,603.90 -32.00 -0.88% Crude Oil 84.31 +2.64 +3.23% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT China Chip Crackdown Sends Coherent Stock Tumbling Nauman Khan Tue, December 22, 2026 at 8:38 AM PST 1 min read COHR -14.54% This article first appeared on GuruFocus. A powerful rebound in Coherent (NYSE:COHR) hit turbulence Tuesday, with shares sliding more than 12% to $248 in morning trading. Warning! GuruFocus has detected 3 Warning Signs with COHR. Is COHR fairly valued? Test your thesis with our free DCF calculator. The retreat came as U.S.-China trade tensions and chip curbs weighed on semiconductor, optical networking and artificial intelligence hardware names. Profit-taking may have added pressure. Even so, the stock entered the session up roughly one-third over the past month. It had also recovered sharply from a Nov. 5 low of $160.23. Business momentum remains part of the bull case. First-quarter fiscal 2027 revenue rose 50% to $2.37 billion, led by a 79% increase in data center and communications. Adjusted earnings were $2.09 per share. Management's earlier second-quarter outlook calls for revenue of $2.55 billion to $2.75 billion and adjusted earnings of $2.28 to $2.48 per share. Skeptics are watching heavy expansion spending, negative cash flow and exposure to borrowing costs. Bank of America (BAC) recently upgraded the stock to buy with a $325 target. A $20 billion PhotonLink deal, expected to ramp later, also supports optimism. Read next on GuruFocus Coherent Stocks Surge 9.56% as Optical Networking Names Lead AI Rally Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://247wallst.com/investing/2026/12/22/bofas-vivek-arya-upgraded-coherent-to-buy-with-a-325-target-last-week-today-its-tumbling-12-as-chip-stocks-sell-off-on-china-curbs/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:03:26Z",
+     "key": [
+      "Editor: David Moadel. \ud835\udd4f f Quick Read Coherent (COHR) plunged 12% in a China chip-export selloff, testing Vivek Arya's bullish upgrade built on fully booked 2027 optical capacity.",
+      "Lumentum (LITE) and Applied Optoelectronics (AAOI) each fell 8%, less than Coherent, despite selling into the same AI networking buildout.",
+      "Record revenue up 50% and guidance for 60% growth support the bull case, but negative cash flow and retaliation risk give bears ammunition.",
+      "Coherent stock is at $251.41, down 12% in morning trading.",
+      "Arya upgraded Coherent to Buy from Neutral on December 14 and raised his firm\u2019s price target to $325 from $240.",
+      "Despite the decline, Coherent shares are up 34% over the past month, a rebound from a 52-week low of $160.23."
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% S&P 5007,288.90\u22120.92% Dow Jones49,634.20\u22120.46% Nasdaq 10027,335.20\u22122.05% Russell 20002,671.41\u22121.04% Investing BofA\u2019s Vivek Arya Upgraded Coherent to Buy With a $325 Target Last Week. Today It\u2019s Tumbling 12% as Chip Stocks Sell Off on China Curbs By David Moadel Published December 22, 2026, 10:03am ET \u00b7 4 min read Market Movers desk. Editor: David Moadel. \ud835\udd4f f Quick Read Coherent (COHR) plunged 12% in a China chip-export selloff, testing Vivek Arya's bullish upgrade built on fully booked 2027 optical capacity. Lumentum (LITE) and Applied Optoelectronics (AAOI) each fell 8%, less than Coherent, despite selling into the same AI networking buildout. Record revenue up 50% and guidance for 60% growth support the bull case, but negative cash flow and retaliation risk give bears ammunition. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Read more here. In Google Search Add us as a preferred source This post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them. \u00a9 eyjafjallajokull / Getty Images Bank of America (NYSE:BAC | BAC Price Prediction) Securities senior semiconductor analyst Vivek Arya turned bullish on Coherent Corp. (NYSE:COHR) last week, and a sector-wide chip selloff is putting his call to an early test. Coherent stock is at $251.41, down 12% in morning trading. Arya upgraded Coherent to Buy from Neutral on December 14 and raised his firm\u2019s price target to $325 from $240. Despite the decline, Coherent shares are up 34% over the past month, a rebound from a 52-week low of $160.23. The stock still trades below its 52-week high of $440 and below Bank of America\u2019s (BofA\u2019s) new target. Whether the selloff undermines Arya\u2019s thesis or creates the entry point his call implies is now the central question for Coherent. Why Arya Turned Bullish on Coherent\u2019s Booked Capacity Arya pointed to accelerating demand for optical networking as artificial intelligence (AI) computing facilities grow larger, more distributed and more bandwidth-intensive. He highlighted that Coherent has indicated its calendar 2027 capacity is essentially booked, with major customers already making commitments for 2028 and supply agreements extending toward the end of the decade. BofA also sees the industry\u2019s shift from copper to optical connectivity expanding beyond scale-out networking into scale-up links that connect AI accelerators. Piper Sandler analyst David O\u2019Connor rates Coherent Overweight with a $330 target, citing the company\u2019s laser manufacturing capabilities and broad optical portfolio. J.P. Morgan analyst Joseph Cardoso keeps a Buy rating and a $385 target. The Wall Street consensus price target on Coherent stands at $368.96. China Export Curbs Drag Coherent Stock Down With the Chip Group The House gave final approval on December 21 to a package of chip export controls aimed at China and other U.S. adversaries, sending the legislation to the desk of President Trump. The Commerce Ministry in China has pledged countermeasures. The bill covers advanced chips broadly, and Coherent stock is trading lower alongside the wider chip and AI group. Technology is down 2%, the weakest of any sector. The NASDAQ 100 is down 1."
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- AI hardware closes: NVDA +11.8, AMD +11.6, INTC +9.2, AVGO +7.9, MU +7.2, TTMI +12.0, MPWR +11.4, STX +11.1, COHR +11.0, MRVL +11.0, SMCI +10.4, WDC +9.3, AEHR +13.1, ASYS +18.0, ORCL +6.8, GOOGL +5.2, MSFT +4.0, AMZN +3.7, AAPL +0.7; outside scan CRDO +15.7, ALAB +14.7, ICHR +11.3, LITE +10.9, CRWV +9.4, DELL +8.4, SNDK +4.9, META +3.8. After hours (watch readings):..."
+    },
+    {
+     "at": "2026-12-07",
+     "kind": "summary",
+     "text": "- Group moves at midday: NVDA \u22126.0, AMD \u22125.0, AVGO \u22122.1, ORCL \u22124.7, CRWV \u22123.7, SMCI \u22125.6, MU \u22127.3, SNDK \u221211.8, COHR \u22122.4, MRVL \u22124.0, LITE \u22125.5, DELL \u22125.4, WDC \u22126.3, INTC \u22126.3, TER \u22125.3, QCOM \u22124.5; MSFT +0.4, GOOGL +1.1, META +4.4, AMZN +0.6, AAPL +0.2; NET \u22124.8, PANW \u22123.3, FTNT \u22124.5, S +2.6; MSTR \u22121.9, COIN +6.7, BMNR \u22122.5, MARA \u22127.3, RIOT \u22125.2, IREN \u22127.3, WULF \u22126.4, A..."
+    }
+   ],
+   "pond": {
+    "wave": 0.03707686811685562,
+    "own": -2.4000845617635465,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "FLO",
+      -0.16
+     ],
+     [
+      "AMSF",
+      0.09
+     ],
+     [
+      "UAMY",
+      0.08
+     ],
+     [
+      "MP",
+      0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "LITE",
+      0.79,
+      -0.10529
+     ],
+     [
+      "FN",
+      0.74,
+      -0.08515
+     ],
+     [
+      "VIAV",
+      0.73,
+      -0.07846
+     ],
+     [
+      "GLW",
+      0.72,
+      -0.04926
+     ],
+     [
+      "SMTC",
+      0.7,
+      -0.06029
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MP",
+   "company": "MP Materials Corp. / DE",
+   "move": 0.11191732985635583,
+   "z": 3.4008202466305844,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.47508724790699614,
+   "parts": {
+    "surprise": 0.174,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.867,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China has restricted before: United States Antimony +11.0%, MP Materials +4.5%, USA Rare Earth +1.9% before the open, as China promises countermeasures'"
+   ],
+   "attention": 0.030907974573816957,
+   "bars": 29,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-stock-looks-170812562.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T17:08:12Z",
+     "key": [
+      "With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line.",
+      "A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base.",
+      "The analysts covering MP Materials have run their own numbers.",
+      "The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework.",
+      "Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain.",
+      "One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government backed support"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 21m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 21m S&P 500 7,285.63 -63.53 -0.86% Dow 30 49,631.71 -168.12 -0.34% Nasdaq 24,592.99 -424.29 -1.70% Russell 2000 2,670.71 -24.95 -0.93% 10-Yr Bond 5.01 -0.00 -0.02% VIX 18.01 +1.01 +5.94% Bitcoin USD 44,989.21 +174.78 +0.39% Gold 3,602.60 -33.30 -0.92% Crude Oil 84.27 +2.60 +3.18% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run Bailey Pemberton Tue, December 22, 2026 at 9:08 AM PST 4 min read MP +11.98% AAPL -0.24% MP Materials has ridden a volatile few years, with the stock up 78.3% over the past three years, and fresh government backing now sharpening the question of what investors are really paying for in terms of its sales. With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line. A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base. Government support, including contracts and funding plus a US$500 million rare earth magnet supply deal with Apple starting in 2027, can influence how quickly sales convert from resource potential into booked revenue and, in turn, how investors frame the value of each dollar of current top line. The analysts covering MP Materials have run their own numbers. See what analysts think MP Materials's shares could be worth. For investors, the debate is whether MP Materials' current share price can be squared with what its sales today reasonably support. If you are weighing whether MP Materials' current price lines up with its sales, it can help to compare that same question across 30 best rare earth metal stocks. Does MP Materials Look Pricey on Sales? P/S is a useful lens for MP Materials because the business is still working toward consistent free cash flow, so revenue gives a clearer yardstick than earnings. On this metric, the stock trades on a P/S of 12.3x, against an industry average of 2.6x and a rare earths peer group closer to 8.3x. That is a hefty premium for each dollar of MP Materials sales compared with most metals and mining businesses. The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework. Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain. How comfortable you are with that pricing gap depends on how much confidence you have in those contracts and policy support converting into durable, high quality revenue over time. Explore the numbers behind MP Materials's P/S valuation. NYSE:MP P/S Ratio as at Dec 2026 The MP Materials Narrative: What Would Justify Today's Price? Narratives for MP Materials pick up where this valuation question leaves off, by spelling out which paths for revenue growth, profitability and earnings would need to play out for the stock to be worth materially more or less than it is today on Simply Wall St's Community page. Instead of stopping at a single multiple or model output, each narrative lays out the assumptions behind its view of fair value so you can line those up against future results as they arrive. One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government backed support"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "- `https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-jumping-163842722.html` (16:38Z): MP surged more than 15% in Tuesday morning trading; two January dates: Jan 1 tighter Pentagon rules on magnets with material from China, Russia, Iran or North Korea; nine days later (Jan 10) China's pause on several rare-earth export controls expires; \"Washing..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "it also gives each toolmaker's China share (Lam 34%, KLA 30%, Applied 27%, Nvidia 9%; $21.2 billion, 30% of the three toolmakers' sales). Also read: MP Materials up more than 15% in the morning with the cause reported as retaliation risk plus two January dates; a mid-session header showing S&P 500 -0.83%, Dow -0.35%, Nasdaq -1.65%, Russell 2000 -0.79%. The consumer confidence figure has not been found. The..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "...`); \"Major US grid provider warns of power outages to come\" (`https://finance.yahoo.com/video/major-us-grid-provider-warns-of-power-outages-to-come-what-to-know-143456323.html`); \"MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths\" (`https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/`); \"Top Midday St..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.4008202466305844,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "USAR",
+      0.74,
+      0.04998
+     ],
+     [
+      "UUUU",
+      0.7,
+      0.02067
+     ],
+     [
+      "LAC",
+      0.67,
+      -0.01261
+     ],
+     [
+      "UAMY",
+      0.65,
+      0.18119
+     ],
+     [
+      "LEU",
+      0.62,
+      -0.02824
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MRVL",
+   "company": "Marvell Technology, Inc.",
+   "move": -0.09865631972256705,
+   "z": -1.5668370551329445,
+   "wave": 0.04535805061459541,
+   "mover": true,
+   "score": 0.46752812016170703,
+   "parts": {
+    "surprise": 0.15,
+    "unexplained": 0.724,
+    "news": 0.3,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.402
+   },
+   "reasons": [
+    "most of the move is its own",
+    "6 stories name it",
+    "61 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\"",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ],
+   "attention": 0.02902105195817915,
+   "bars": 37,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.tikr.com/blog/credo-is-down-29-6-in-2026-while-marvell-nearly-doubled-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261222-2m6xr5x3&.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T16:08:00Z",
+     "key": [
+      "Sign InFree Sign UpFree Sign Up General Investing Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled.",
+      "Rexielyn Diaz \u2022 5 minute read Reviewed by: David Hanson Last updated Dec 22, 2026 @anyaberkut from Getty Images via Canva, @ktsimage from Getty Images via Canva Key Takeaways Credo stock is down 29.6% in 2026, while Marvell Technology is up 96% and Coherent is up 46.4%.",
+      "Second-quarter revenue doubled to $540.2 million, and Credo guided the third quarter to $645 million to $655 million.",
+      "Marvell expects its rival cables to reach general availability in early 2027, and Credo\u2019s next report, expected in early March, is the test.",
+      "The numbers were strong: Revenue rose 101.5% to $540.2 million, above the top of its own $525 million to $535 million range.",
+      "Third-quarter revenue guidance of $645 million to $655 million implies about 20% sequential growth."
+     ],
+     "text": "Sign InFree Sign UpFree Sign Up General Investing Credo Is Down 29.6% in 2026 While Marvell Nearly Doubled. Is It Time to Sell, or Load Up? Rexielyn Diaz \u2022 5 minute read Reviewed by: David Hanson Last updated Dec 22, 2026 @anyaberkut from Getty Images via Canva, @ktsimage from Getty Images via Canva Key Takeaways Credo stock is down 29.6% in 2026, while Marvell Technology is up 96% and Coherent is up 46.4%. Second-quarter revenue doubled to $540.2 million, and Credo guided the third quarter to $645 million to $655 million. Gross margin slid to 63.9% from a 68.5% peak, and one end customer, named as xAI, made up 51% of quarterly revenue. Marvell expects its rival cables to reach general availability in early 2027, and Credo\u2019s next report, expected in early March, is the test. Credo Technology (CRDO) has had a rough 2026. The stock is down 29.6% this year and still trades about two-thirds below its 52-week high of $309. That\u2019s despite revenue that just doubled. The gap between those two facts is what investors have to sort out now. Last week brought some relief. Chip stocks rebounded, and Piper Sandler launched coverage of optical names with Coherent (COHR) as its top pick, a stock up 46.4% this year. Credo now sits about 21% above its 52-week low. The bigger threat, however, sits elsewhere. Marvell Technology (MRVL), up 96% in 2026, launched its own active electrical cables (AECs) on December 8, moving straight into the product that built Credo. A record quarter the market shrugged off Credo reported its fiscal second quarter, which ended October 31, on December 1. The numbers were strong: Revenue rose 101.5% to $540.2 million, above the top of its own $525 million to $535 million range. Non-GAAP EPS was $1.36, and GAAP net income nearly doubled to $157 million. Third-quarter revenue guidance of $645 million to $655 million implies about 20% sequential growth. Still, the stock slid after the report. Set against the two peers investors are watching most closely, the year looks like this\u2026 Credo Technology (CRDO) vs. Marvell Technology (MRVL) and Coherent (COHR): price return, year to date, %, Jan 2026\u2013Dec 2026 (TIKR) Marvell\u2019s rally came as it pushed into Credo\u2019s market, so the gap is hard to wave away. The cable engine is still running Credo\u2019s growth comes mostly from one product. Higher AEC shipments drove more than 90% of the $272.2 million jump in revenue from a year earlier. Quarterly revenue has roughly quadrupled in under two years. Credo Technology (CRDO): total revenue, quarterly, $ millions, Q3 FY2025\u2013Q2 FY2027 (TIKR) The $650 million guidance midpoint would add about $110 million in a single quarter. That\u2019s nearly double the $61 million Credo added last quarter. The catch is who is buying. One end customer made up 51% of second-quarter revenue, up from 16% a year earlier, and management named xAI as the buyer behind the surge. CFO Dan Fleming expects three to five customers above 10% of revenue in the coming quarters, so that share should ease. TIKR tracks 23 analysts on Credo Technology. How many say \u201cBuy\u201d? See the full breakdown of Buy, Hold, and Sell ratings on Credo Technology, along with Wall Street\u2019s revenue and earnings estimates, all in one place. More than 500,000 investors use TIKR to research stocks like this one. See Credo Technology\u2019s Analyst Ratings Margin pressure is the harder part Marvell\u2019s cables are sampling now, and it expects general availability in the first quarter of 2027. It builds them with cable makers Amphenol, Molex and Infraeo, so it arrives with manufacturing scale on day one. More competition usually means pressure on price. That would land just as Credo\u2019s product mix is already shifting toward lower-margin optics. So how much has that shift cost so far? Credo Technology (CRDO): gross margin (%), quarterly, Q3 FY2025\u2013Q2 FY2027 (TIKR) Gross margin peaked at 68.5% in the quarter ended January 2026 and slipped to 63.9% last quarter. Credo guided to 62% to 64% for the third quarter, which me"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/mrvls-expanding-custom-silicon-portfolio-154700083.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:47:00Z",
+     "key": [
+      "Subham Roy Tue, December 22, 2026 at 7:47 AM PST 3 min read MRVL -9.42% AMD -7.38% AVGO -3.84% Marvell Technology's MRVL custom silicon business designs chips around individual hyperscalers' needs.",
+      "This approach places Marvell Technology beyond the accelerator itself, giving it opportunities in networking, memory, security and host management as cloud operators build increasingly specialized infrastructure for artificial intelligence.",
+      "Management also argues that connectivity is becoming critical to AI performance, making Marvell Technology's networking expertise especially relevant to these custom designs.",
+      "Marvell Technology cites demand for semi-custom memory expansion, storage controllers and network interface cards, alongside newer management co-processors and inference offload products.",
+      "Management expects custom revenues to more than triple in fiscal 2029, exceeding $12 billion, and targets $30 billion in fiscal 2031.",
+      "MRVL's Price Performance, Valuation and Estimates Shares of Marvell Technology have gained 106.2% in the past year compared with the Zacks Electronics - Semiconductors industry's growth of 11.3%."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 20m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 20m S&P 500 7,285.13 -64.03 -0.87% Dow 30 49,631.83 -168.00 -0.34% Nasdaq 24,592.75 -424.53 -1.70% Russell 2000 2,670.17 -25.49 -0.95% 10-Yr Bond 5.01 -0.00 -0.06% VIX 18.08 +1.08 +6.36% Bitcoin USD 44,985.69 +171.26 +0.38% Gold 3,604.60 -31.30 -0.86% Crude Oil 84.33 +2.66 +3.26% US Private Equity 10,706.35 +18.02 +0.17% ADVERTISEMENT Will MRVL's Expanding Custom Silicon Portfolio Fuel Its AI Growth? Subham Roy Tue, December 22, 2026 at 7:47 AM PST 3 min read MRVL -9.42% AMD -7.38% AVGO -3.84% Marvell Technology's MRVL custom silicon business designs chips around individual hyperscalers' needs. It spans two categories, including custom XPUs, which serve as AI accelerators, and XPU attach devices, which support them within AI servers. This approach places Marvell Technology beyond the accelerator itself, giving it opportunities in networking, memory, security and host management as cloud operators build increasingly specialized infrastructure for artificial intelligence. The company's advantage rests on a broad library of building blocks. These include high-speed SerDes, die-to-die connections, dense SRAM, custom high-bandwidth memory, advanced packaging, power technology and photonics. Customers can combine such capabilities to pursue performance and efficiency goals. Management also argues that connectivity is becoming critical to AI performance, making Marvell Technology's networking expertise especially relevant to these custom designs. Growth is expected to accelerate sharply. Custom revenues should rise over 20% in fiscal 2027 and more than double in fiscal 2028. XPU attach broadens the opportunity. Marvell Technology cites demand for semi-custom memory expansion, storage controllers and network interface cards, alongside newer management co-processors and inference offload products. The long-term ambition is substantial. Management expects custom revenues to more than triple in fiscal 2029, exceeding $12 billion, and targets $30 billion in fiscal 2031. Achieving this depends on successful production ramps and adequate supply. Investors should also watch customer concentration, in-house chip development and slower cloud capital spending. The opportunity is very large, but consistent execution remains decisive. The expanded NVIDIA relationship ties Marvell Technology's roadmap more directly to next-generation AI system architecture. The collaboration spans custom silicon, optics, NVLink Fusion integration and AI-RAN. These factors make MRVL a leading player in this space. How Competitors Fare Against MRVL MRVL faces stiff competition from Broadcom AVGO and Advanced Micro Devices AMD. Broadcom is a leader in the domain of custom silicon solutions for data centers. Broadcom's advanced 3.5D XDSiP packaging platform is critical to ensure the performance and efficiency of custom AI XPUs. Broadcom's relationships with leading hyperscale and frontier AI customers give it direct insight into workload requirements and help shape differentiated accelerators. The company continues to work with six core XPU customers across multiyear programs. Advanced Micro Devices is another established player in the custom silicon solutions and AI accelerator market. Advanced Micro Devices offers semi-custom SoCs and Instinct Accelerators to power data centers. AMD is broadening its data center AI opportunity from Instinct accelerators to the Helios rack-scale platform. MRVL's Price Performance, Valuation and Estimates Shares of Marvell Technology have gained 106.2% in the past year compared with the Zacks Electronics - Semiconductors industry's growth of 11.3%. MRVL One Year Performance Chart Zacks Investment Research Image Source: Zacks Investment Research From a valuation standpoint, Marvell Technology trades at a "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- AI hardware closes: NVDA +11.8, AMD +11.6, INTC +9.2, AVGO +7.9, MU +7.2, TTMI +12.0, MPWR +11.4, STX +11.1, COHR +11.0, MRVL +11.0, SMCI +10.4, WDC +9.3, AEHR +13.1, ASYS +18.0, ORCL +6.8, GOOGL +5.2, MSFT +4.0, AMZN +3.7, AAPL +0.7; outside scan CRDO +15.7, ALAB +14.7, ICHR +11.3, LITE +10.9, CRWV +9.4, DELL +8.4, SNDK +4.9, META +3.8. After hours (watch readings): MU \u22126.6 (\u2248 ..."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "...; LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...ron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\". Members: MU SNDK WDC STX CRDO AAOI LRCX AMAT TER KLAC MRVL INTC NVDA AMD AVGO DELL SMCI CRWV IREN AAPL MSFT AMZN GOOGL ORCL JBL SHAZ. Read-through DELL (untested). Watch: \"Confirm (a memory-price matter, not an AI matter): Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia and AMD hol..."
+    }
+   ],
+   "pond": {
+    "wave": 0.04535805061459541,
+    "own": -1.5668370551329445,
+    "how": "with the water",
+    "from": [
+     [
+      "FLO",
+      -0.14
+     ],
+     [
+      "AMSF",
+      0.09
+     ],
+     [
+      "MP",
+      0.07
+     ],
+     [
+      "UAMY",
+      0.05
+     ]
+    ],
+    "reaches": [
+     [
+      "FORM",
+      0.6,
+      -0.08796
+     ],
+     [
+      "ALAB",
+      0.58,
+      -0.0833
+     ],
+     [
+      "ONTO",
+      0.57,
+      -0.08263
+     ],
+     [
+      "COHU",
+      0.57,
+      -0.08172
+     ],
+     [
+      "CEVA",
+      0.56,
+      -0.06529
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "SNPS",
+   "score": 0.4498556672312449,
+   "attention": 0.025046924740196437,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 2.8% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "KLIC",
+   "score": 0.43672747637227644,
+   "attention": 0.02245132123153727,
+   "reasons": [
+    "most of the move is its own",
+    "111 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\"",
+    "chance of a restructuring or a write-off 3.7% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.4294808700103221,
+   "attention": 0.021135647676622113,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.4294791688125739,
+   "attention": 0.021135348046110718,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "177 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  },
+  {
+   "t": "CDNS",
+   "score": 0.42786981880679503,
+   "attention": 0.02085378885906837,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "LITE",
+   "score": 0.4278248798285168,
+   "attention": 0.020845980754822604,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "56 stocks moved closely with it over the year",
+    "in the last note's theme 'The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%'"
+   ]
+  },
+  {
+   "t": "IONQ",
+   "score": 0.41726279495606833,
+   "attention": 0.019089601947769822,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 3.02 at 2026-12-22T11:02Z",
+    "filed share-sale filing (424B7) at 2026-12-22T11:03Z",
+    "1 story names it",
+    "25 stocks moved closely with it over the year",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "SANA",
+   "score": 0.4158391666776945,
+   "attention": 0.01886446921748265,
+   "reasons": [
+    "most of the move is its own",
+    "filed share-sale filing (424B5) at 2026-12-21T21:23Z",
+    "filed a material deal",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "VRT",
+   "score": 0.4122223199166688,
+   "attention": 0.018304369969923042,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme 'The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%'"
+   ]
+  },
+  {
+   "t": "ASYS",
+   "score": 0.4116074476468148,
+   "attention": 0.018210819435460518,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "34 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  },
+  {
+   "t": "FLO",
+   "score": 0.40035220523847387,
+   "attention": 0.01658041542515102,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "MPWR",
+   "score": 0.3975441480033287,
+   "attention": 0.016196930164010057,
+   "reasons": [
+    "most of the move is its own",
+    "90 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.38021127377943653,
+   "attention": 0.014018545193363957,
+   "reasons": [
+    "1 story names it",
+    "139 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  },
+  {
+   "t": "PESI",
+   "score": 0.360976081703949,
+   "attention": 0.011942313413304,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-22T17:30Z",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "EZPW",
+   "score": 0.35390407440667054,
+   "attention": 0.011258849574457446,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 7.01 at 2026-12-21T21:28Z",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "AOSL",
+   "score": 0.3476923877045894,
+   "attention": 0.010690873059868745,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "77 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "ACLS",
+   "score": 0.3390186210559206,
+   "attention": 0.009945388771226282,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "73 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "PDFS",
+   "score": 0.3360343953719571,
+   "attention": 0.009701111400382127,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "86 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "NNE",
+   "score": 0.3340035423015886,
+   "attention": 0.00953831343186458,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-1.1 usual days against a wave of +0.4)",
+    "in the last note's theme 'The rest of the AI build-out fell with the chips though the bill does not reach it: optical parts -5% to -9% (Semtech -9.0% and Coherent -8.5%, both outside their 2-in-3 ranges), servers and power gear -5% to -6%, power for AI -1% to -6%'"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "score": 0.3297104808928498,
+   "attention": 0.00920310722590245,
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two: the selling spread from the machinery makers to the chip makers; the three large machinery makers read -6.5% to -7.4% before the open, about 10% below Friday's close, and Nvidia -5.7%\""
+   ]
+  }
+ ]
+}
