@@ -990,3 +990,20 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   the walk mostly inside tolerance at 6, nothing trusted at 8. O9 FAILS: the walk's guide held for all 32
   answers at 24 units, but only 3 were trusted where the reading asked for 5.
 - Memory notes: "Experiment 47" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-23 attention as the machine's memory (quantum machine, experiment 48)
+- The person: "you know how neural networks became so good with transformer models, with paper named
+  attention is all you need. Can we try that here?" Built `research/quantum/att_run.py`: a small transformer
+  fitted to the true list of six states at 14 units, with an ordinary network of the same size and our tables.
+- Scratch: my first transformer started with huge numbers and learned nothing (my fault, replaced); four
+  designs tried, the best kept. Practice on seed 900 kept as it ran; one first guess failed, three marks
+  changed; declared in 5cd8b2c.
+- Run once (seed 48): all seven hold. The transformer held 0.98 of the magnets' state and 0.00, 0.61, 0.68,
+  0.01, 0.05 of the five circuit states; the ordinary network 0.997 and 0.19, 0.92, 0.87, 0.00, 0.26; the
+  tables hold the light ones exactly in 104 to 712 numbers. The transformer holds a heavy state only when it
+  is several times bigger than the list (1.00, 0.99, 0.51, 0.05 at 8 to 14 units). Three times the training
+  did not help.
+- Also this day, answered without a run: what the machine still cannot solve; interference run in parallel;
+  superimposing 3D graphs; a whole analysis (impossible, can do, needs changing); and "should we convert it
+  into rust?" (measured: 92 to 94% of the one machine's time is already inside compiled maths, so no).
+- Memory notes: "Experiment 48" under the quantum machine. No Drive upload, as before.

@@ -2040,6 +2040,57 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     went over its budget. It did not make the heavy case easy: past about 6 layers of random pairs at 100
     units it has no trusted answer. Never say it simulates any 100-unit circuit, that its guides were checked
     at 100 units, or that the walk's guide is established (O9 failed on too few trusted answers).
+- Experiment 48, attention as the machine's memory (2026-12-23; `research/quantum/att_run.py`,
+  `out/att_run.out`; readings A1-A7 committed in 5cd8b2c before the run, written AFTER a practice pass on seed
+  900 kept as it ran with first-guess marks (`out/att_practice.out`; one guess failed there, three marks were
+  changed, all said in the docstring); 699 seconds). The person: "you know how neural networks became so good
+  with transformer models, with paper named attention is all you need. Can we try that here?" Attention had
+  been used twice before, never for this: experiment 37's ready-made transformers (the lowest-energy state of
+  100 magnets, right to five digits, each for one question) and a side remark in experiment 38. Here: a small
+  transformer (two blocks of four-headed attention, 16 numbers a unit, all units read together by a hidden
+  layer; 11,969 weights at 14 units; the best of four designs tried in scratch) is shown an arrangement and
+  must return its number, fitted to the true list (the best case). Beside it an ordinary network with no
+  attention (11,919 weights) and our tables. All seven readings hold.
+  - Six states at 14 units (the list is 16,384 numbers). Share of the true state held (transformer, ordinary
+    network; then the tables):
+      the magnets' lowest-energy state (a pattern, no minus signs): 0.9815, 0.9965; tables hold 0.99 with 104
+        numbers
+      the machine after 1 layer on a line: 0.0000, 0.1886; tables exact with 104 numbers
+      after 2 layers on a line: 0.6140, 0.9227; tables exact with 360 numbers
+      after 4 layers on a line: 0.6794, 0.8659; tables hold 0.99 with 712 numbers
+      after 2 layers of random pairs: 0.0058, 0.0017; tables hold 0.99 with 2,280 numbers
+      after 8 layers of random pairs (the heavy case): 0.0520, 0.2626; tables with no more numbers than the
+        transformer's weights (10,920) hold 0.7370; to hold 0.99 tables need 35,496 numbers, more than the
+        list itself
+  - A5: the transformer was ahead of the ordinary network on 1 state of 6, by 0.004 (both near nothing there).
+    A step of the transformer costs about ten times the ordinary network's on this computer.
+  - A6, learning by heart: the heavy state at 8, 10, 12, 14 units: 1.0000, 0.9929, 0.5107, 0.0520, with 34,
+    10, 2.7 and 0.7 times as many weights as the list has numbers. It holds a heavy state only while it is
+    several times BIGGER than the list.
+  - A7: three times the training (4,500 steps): the 1-layer line 0.0000 to 0.0000; the heavy state 0.0520 to
+    0.0000 (it ended lower, not higher).
+  - What practice corrected: I had not expected the simplest circuit to be the worst. At 10 units the
+    networks held 0.95 of the 1-layer line, but there they are ten times bigger than the list and learn it
+    by heart; at 14 units they cannot, and they do not find the rule of the signs (a minus for every pair of
+    linked units that are both 1: a kind of parity, which this thread's first experiments already found no
+    network learns). My first transformer (a size and a sign angle from every unit) started with huge
+    numbers and learned nothing; that was a fault of mine, found and replaced before any pass. First guess
+    A4 failed in practice (equal-size tables held 0.57 of the heavy state, not under half).
+  - Limits: a share is 'at least' (one fit, one start, fixed steps); small networks on one processor, where
+    the published ones use many graphics cards for days; one design, the best of four on practice; fitted to
+    the list, which cannot be done at 100 units; 14 units at most; wild turns only. Not checked here: the
+    June 2026 paper noted under experiment 37 (one small transformer for each layer of a circuit, about 1%
+    lost at 34 qubits, limited by depth). Nothing new to science (neural quantum states: Carleo and Troyer
+    2017; with transformers: Viteritti, Rende and others); nothing ran on a real quantum computer.
+  - How to say it: attention is a better way to FIND a pattern, and it helps where there is one: it held
+    98% of the magnets' state, the kind of state the ready-made transformers hold at 100 magnets. A circuit's
+    state has no pattern of that kind: its signs follow a rule that looks like coin flips to a learner, so
+    the transformer held nothing of the simplest circuit, which our tables hold exactly in 104 numbers, and
+    it held a heavy state only when it was several times bigger than the list. An ordinary network of the
+    same size did as well or better, and three times the training did not help. Attention solved learning
+    from examples; our wall is not a learning problem. Never say transformers cannot hold quantum states
+    (they hold patterned ones very well), that this small test settles what a large trained one could do, or
+    that the transformer 'failed' at one layer for lack of size (it is a sign rule it did not find).
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
