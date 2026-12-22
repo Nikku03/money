@@ -1008,3 +1008,6 @@ calls).
 - An earnings card for KB Home was first written under Tuesday's session (it reports after Tuesday's
   close); the uncommitted line was removed and the card recorded for Wednesday's session instead.
 
+- Full `memory save` ran in the background (1,154 new passages indexed; 35,684 passages of talk). New
+  Drive set `2026-12-22`, 19 files, uploaded by file reference. `python -m brain check`: 0 errors, 53
+  warnings. Explorer Version 71 (one headline about a person's wealth was left out of the published data).
