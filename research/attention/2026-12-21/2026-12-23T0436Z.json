@@ -1,0 +1,788 @@
+{
+ "check": "2026-12-23T0436Z",
+ "asof": "2026-12-21",
+ "built_at": "2026-12-23T04:42:25Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 154,
+ "focus": [
+  {
+   "t": "UAMY",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "move": 0.3530733944954128,
+   "z": 5.512497997908835,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6286586206025508,
+   "parts": {
+    "surprise": 0.616,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme \"Minerals China has restricted before: MP Materials +11.2% and United States Antimony +18.1%, both outside their 2-in-3 ranges; the morning's inference is now reported by two pages\"",
+    "chance of late or unreliable accounts 2.2% against 0.4% usually",
+    "chance of a restructuring or a write-off 7.5% against 0.3% usually"
+   ],
+   "attention": 0.07442363259603742,
+   "bars": 57,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:04:16Z",
+     "key": [
+      "Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths.",
+      "Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet.",
+      "MP Materials stock is trading at $38.32 in the morning session, up 7%.",
+      "USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock.",
+      "Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group.",
+      "United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% S&P 5007,308.40\u22120.31% Dow Jones49,799.90\u22120.06% Nasdaq 10027,413.00\u22120.76% Russell 20002,675.07\u22120.24% Investing MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50? By David Moadel Published December 22, 2026, 10:04am ET \u00b7 4 min read Market Movers desk. Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths. Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet. Reaching $50 requires real Chinese supply tightening plus on-time GM magnet deliveries, yet CEO James Litinsky warns of a financially challenging year ahead. Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and MP Materials made the cut. See the other nine names and why MP earned its spot. The report is free. See the full list. In Google Search Add us as a preferred source Giant excavators and dump trucks operate in an open-pit mine, representing the essential extraction of critical materials that form the bedrock of AI and advanced technologies. \u00a9 Pavliha / Getty Images Washington\u2019s newest crackdown on chip sales to China is bringing back a familiar trade in rare earth stocks, and MP Materials (NYSE:MP) is front and center as the most direct U.S. play on Chinese supply risk. MP Materials stock is trading at $38.32 in the morning session, up 7%. Owner of the Mountain Pass mine in California, the company runs the only scaled rare earth production facility in the U.S. That domestic footprint is why traders treat MP Materials as a geopolitical hedge whenever trade tensions flare. The shares closed 2025 at $50.52, and any recovery gets measured against that level. Year to date (YTD), MP stock is down 24%. Chip Export Bill Puts Rare Earth Supply Back in Play The House voted 331-0 on December 21 to send a package of chip export controls to President Trump. One of the bills, the CHIP Security Act, would set up a mechanism to verify the location of chips intended for export. For MP Materials, the bigger issue is what Beijing does next. China\u2019s Commerce Ministry pledged countermeasures on December 22, declaring, \u201cThe U.S. is ignoring market forces and hurting itself as well as others.\u201d Beijing hasn\u2019t announced any rare earth measure tied to the bill. Whether it strikes back, and how, remains uncertain. Speculation that rare earths could be part of any response is lifting MP Materials shares, since export restrictions would favor U.S. producers. What the Rare Earth Peer Group Says About MP Materials Smaller U.S. critical mineral stocks are joining MP Materials shares higher, though unevenly. Magnet developer USA Rare Earth (NASDAQ:USAR) is the closest comparison because it\u2019s also pitching a domestic alternative to Chinese magnets. USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock. Investor debate over a recent dilutive stock offering hangs over USA Rare Earth. On a YTD basis, the stock is down 55%, a far sharper slide than MP Materials shares have suffered. Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group. United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.512497997908835,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MP",
+      0.65,
+      0.12666
+     ],
+     [
+      "UUUU",
+      0.63,
+      0.04639
+     ],
+     [
+      "USAR",
+      0.61,
+      0.07885
+     ],
+     [
+      "LTBR",
+      0.61,
+      -0.06706
+     ],
+     [
+      "LAC",
+      0.58,
+      -0.02521
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CGEM",
+   "company": "Cullinan Therapeutics, Inc.",
+   "move": -0.16946952595936782,
+   "z": -3.8073403619833193,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5814757409589807,
+   "parts": {
+    "surprise": 0.44,
+    "unexplained": 0.978,
+    "news": 0.8,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-22T12:03Z",
+    "4 stories name it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.0502285138349726,
+   "bars": 61,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-22T12:03:18Z",
+     "title": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm",
+     "key": [],
+     "text": "EX-99.1 2 cgem-ex99_1.htm EX-99.1 Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting planned Phase 2 expansion in 2027 The Company will host a webcast for analysts and institutional investors today at 7:30 am ET CAMBRIDGE, Mass., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced updated Phase 1 clinical data for CLN-978, an investigational CD19 T cell engager. The findings demonstrate deep and durable disease remission in heavily pretreated patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, alongside clinically meaningful improvements in systemic disease activity in patients with Sj\u00f6gren's disease (SjD). \u201cDespite advances in treatment, many patients with systemic lupus erythematosus, rheumatoid arthritis, and Sj\u00f6gren's disease continue to experience significant disease activity and require ongoing immunosuppressive therapy,\u201d said Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. \u201cThe potential of T cell engagers is to achieve lasting remission through a short course of treatment, rather than requiring patients to remain on chronic immunosuppressive therapy. The data generated for CLN-978 across these indications, including changes in B cell populations, disease-associated autoantibodies, and tissue-level immune activity, provide evidence consistent with immune reset. These findings are encouraging given the need for therapies that can achieve deeper, more durable responses in patients whose diseases remain inadequately controlled with available treatments.\u201d Updated single-dose findings demonstrate durable clinical responses, including remission beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose data build on these findings: the number and depth of remissions were greater after multiple doses than after a single target dose, with encouraging duration and immune reset observed. Together, these findings strengthen the rationale for evaluating CLN-978 as a differentiated approach to achieving durable remissions without continuous immunosuppressive therapy. \u201cOur emerging multi-dose data show that a short course of CLN-978 can deliver remission in patients who have exhausted available therapies, a level of response rarely seen in heavily-pretreated patients with autoimmune diseases,\u201d said Jeffrey Jones, MD, MBA, Chief Medical Officer of Cullinan Therapeutics. \u201cMany of the individual outcomes are striking, including complete renal responses in patients with lupus nephritis and durable remissions in patients with long-standing, EULAR-defined difficult-to-treat rheumatoid arthritis who had cycled through a median of seven prior therapies without achieving adequate disease control. These findings build on our single target dose experience, where we have seen clinical responses extend beyond 10 months in select 1 patients with lupus, and remissions lasting nearly 8 months in rheumatoid arthritis. These outcomes reinforce the potential to achieve durable remission without continuous immunosuppression. The clinically meaningful improvements in systemic disease activity we have seen in Sj\u00f6gren's disease add to the growing evidence supporting our multi-indication development strategy. These dose escalation data continue to exceed expectations, point to a new treatment goal of sustained, treatment-free remission, and position us for Phase 2 expansion across all three indications in 2027.\u201d Summary of Updated CLN-978 Phase 1 Efficacy Results Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment SLE: Single target dose (n=22) 36% (8/22) achieved DORIS remission; 73% (16/22) achieved LLDAS or better Clinical responses continued beyond 40 weeks in select patients At latest follow-up, 8/22 patients were steroid-free and 19 of 22 patients were immunosuppressant-free SLE: Multi-ascending dose (n=6; 20 \u00b5g MAD) 50% (3/6) achieved DORIS remission; 67% (4/6) achieved LLDAS or better 3/3 patients with LN had baseline UPCR > 1 mg/mg and achieved complete response (UPCR < 0.5 mg/mg) Longest DORIS remission ongoing at 28 weeks 5/6 were steroid/immunosuppressant-free during follow-up RA: Single target dose (n=10) 60% (6/10) achieved DAS28-CRP remission Longest remission reached 32 weeks and is ongoing 6/10 patients were immunosuppressant-free at latest follow up; 4/10 patients were steroid-free at latest follow-up RA: Multi-ascending dose (n=5; 20 \u00b5g MAD) 80% (4/5) achieved DAS28-CRP remission Longest remission ongoing at 36 weeks (on background therapy) 2/5 were steroid/immunosuppressant-free during follow-up. In 2 patients, responsiveness to prior RA treatments was restored (previously refractory) SjD: Single target dose (n=11 evaluable) Mean ESSDAI decreased 5.9 points; 73% (8/11) achieved clinically meaningful improvement in Responses lasted > 20 weeks and were ongoing in select patients 9/11 patients were steroid/ immunosuppressant-free during follow-up 2 Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment systemic disease activity Efficacy data are as of the December 15, 2026 data cutoff. Best observed response reflects each patient\u2019s best response at any"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinans-stock-drops-even-early-153015885.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:30:15Z",
+     "key": [
+      "Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses.",
+      "Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients.",
+      "Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care.",
+      "Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules.",
+      "CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday.",
+      "This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,368.00 -15.50 -0.21% Dow Futures 50,165.00 -9.00 -0.02% Nasdaq Futures 27,681.25 -133.25 -0.48% Russell 2000 Futures 2,693.60 -3.20 -0.12% 10-Yr Bond 5.01 +0.00 +0.02% VIX 17.35 +0.35 +2.06% Bitcoin USD 47,252.40 +1,683.52 +3.69% Gold 3,604.70 -2.60 -0.07% Crude Oil 83.90 -0.44 -0.52% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months Vandana Singh Tue, December 22, 2026 at 7:30 AM PST 2 min read CGEM -16.82% Cullinan Therapeutics, Inc. (NASDAQ:CGEM) announced updated Phase 1 results for CLN-978, its investigational CD19 T-cell engager. The data show deep, lasting disease remissions across heavily pretreated patients with rheumatoid arthritis (RA), systemic lupus erythematosus (SLE) and Sj\u00f6gren's disease (SjD). Single-dose results demonstrate durable clinical responses lasting beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose findings expand on that progress, delivering more frequent and deeper remissions than a single target dose. Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses. In the difficult-to-treat RA group, all five patients receiving 20 \u00b5g multiple ascending doses gained clinical benefit despite undergoing up to 11 previous therapies. Meanwhile, SjD responders in the single-ascending dose cohort posted a 7.4 mean reduction in disease scores. Most multi-dose patients took a 20 \u00b5g target dose, while researchers continue escalating doses to 30 \u00b5g. Biological markers supported these clinical gains across all three indications. Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients. Tissue samples showed eradicated germinal centers in RA lymph nodes and SjD salivary gland tissue. Safety Profile And Protocol Updates Preliminary safety data across 63 patients show CLN-978 remained generally well tolerated. Out of 25 cytokine release syndrome (CRS) events, 23 were Grade 1, while investigators previously reported one Grade 2 and one Grade 3 case. No cases of IEC-HS occurred. One RA patient experienced a Grade 3 ICANS event during a severe inflammatory flare with elevated CRP and ferritin. Dexamethasone treatment fully resolved the event within 48 hours, and the patient later reached clinical remission. Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care. Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules. The company expects to launch Phase 2a cohorts in 2027, including lupus nephritis patients, to assess safety, efficacy, and response durability after limited-course CLN-978 therapy. CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday. The stock is trading at a new 52-week low, according to Benzinga Pro data. Read Also:Bernie Sanders Slams Rising Home Prices, Calls for Affordable Housing Over 'Endless Wars,' Adam Schiff Urges Action from New Congress Image via Shutterstock UNLOCKED: 5 NEW TRADES EVERY WEEK. Click now to get top trade ideas daily, plus unlimited access to cutting-edge tools and strategies to gain an edge in the markets. This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com. Benzinga does not provide investment advice. All rights re"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinan-therapeutics-stock-falls-phase-152523457.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:25:23Z",
+     "key": [
+      "Our AI stock portfolio is beating the S&P 500 by 118%.",
+      "Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The data, presented as of a December 15, 2026 cutoff, showed durable disease remissions in patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, as well as clinically meaningful improvements in patients with Sj\u00f6gren's disease (SjD).",
+      "Finance readers get an extra 15% off on top of the 55% off Cyber Monday price.",
+      "Cullinan said it plans to complete ascending multi-dose cohorts and select doses for Phase 2 evaluation, with Phase 2a cohorts, including patients with lupus nephritis, expected to initiate in 2027.",
+      "Original Article Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Global chip stocks tumble after U.S."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,368.00 -15.50 -0.21% Dow Futures 50,165.00 -9.00 -0.02% Nasdaq Futures 27,681.25 -133.25 -0.48% Russell 2000 Futures 2,693.60 -3.20 -0.12% 10-Yr Bond 5.01 +0.00 +0.02% VIX 17.35 +0.35 +2.06% Bitcoin USD 47,252.40 +1,683.52 +3.69% Gold 3,604.70 -2.60 -0.07% Crude Oil 83.90 -0.44 -0.52% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Luke Juricic Tue, December 22, 2026 at 7:25 AM PST 2 min read CGEM -16.82% Investing.com -- Cullinan Therapeutics, Inc (NASDAQ:CGEM) stock fell 15% on Tuesday after the company released updated Phase 1 clinical data for CLN-978, its investigational CD19 T cell engager being evaluated in autoimmune diseases. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for Cyber Monday, plus an extra 15% at checkout. Subscribe today! \u00bb The data, presented as of a December 15, 2026 cutoff, showed durable disease remissions in patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, as well as clinically meaningful improvements in patients with Sj\u00f6gren's disease (SjD). The company said the results support a planned Phase 2 expansion across all three indications in 2027. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off Cyber Monday price. Join today! \u00bb In the SLE single-dose cohort (n=22), 36% of patients achieved DORIS remission, with clinical responses continuing beyond 40 weeks in select patients. In the multi-ascending dose SLE cohort (n=6), 50% achieved DORIS remission, and all three patients with lupus nephritis achieved a complete renal response. In the RA single-dose cohort (n=10), 60% achieved DAS28-CRP remission, with the longest remission reaching 32 weeks. In the multi-ascending dose RA cohort (n=5), 80% achieved DAS28-CRP remission. In the SjD cohort (n=11), 73% achieved a clinically meaningful improvement in systemic disease activity. On safety, CLN-978 was generally well tolerated across 63 patients, with 23 of 25 cytokine release syndrome events classified as Grade 1. One Grade 3 immune effector cell-associated neurotoxicity syndrome event was reported in a patient with RA, which resolved within 48 hours. The company has since implemented protocol modifications including enhanced patient screening and adjustments to premedication and supportive care. Cullinan said it plans to complete ascending multi-dose cohorts and select doses for Phase 2 evaluation, with Phase 2a cohorts, including patients with lupus nephritis, expected to initiate in 2027. Original Article Cullinan Therapeutics stock falls after Phase 1 CLN-978 data release Global chip stocks tumble after U.S. House passes sweeping export-control bill Santa Rally on hold? U.S. equity bears refuse to back down Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "Singles: CGEM (verified event f:CGEM:1; +14.1% last night \u2192 -13.9%, 0.861/1.141=0.755), AIOT (verified), AMRZ +5.3% (reported: Elliott's statement; 23.6bn \u00d7 5.3% \u2248 $1.25bn), GILD +4.1% (reported: FDA accelerated approval of anito-cel; \u2248 $8bn). Unexplained: HWM, TASK, A..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.8073403619833193,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMNM",
+      0.49,
+      -0.03286
+     ],
+     [
+      "MGTX",
+      0.48,
+      -0.01389
+     ],
+     [
+      "IMMX",
+      0.47,
+      0.0
+     ],
+     [
+      "RCUS",
+      0.47,
+      -0.04068
+     ],
+     [
+      "PRAX",
+      0.47,
+      -0.0187
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SNPS",
+   "company": "SYNOPSYS INC",
+   "move": -0.10368835574450663,
+   "z": -3.8478369456084565,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5676390849261148,
+   "parts": {
+    "surprise": 0.567,
+    "unexplained": 0.954,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.715
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "in the last note's theme \"Chip-design software fell hardest: Cadence -12.2% and Synopsys -10.2%, both outside their 9-in-10 ranges; a page reports the chip selling spread to them, but their sales in China are smaller than the toolmakers' and nothing I read explains the size\"",
+    "chance of a restructuring or a write-off 2.8% against 0.3% usually"
+   ],
+   "attention": 0.0447583224150249,
+   "bars": 33,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/synopsys-cadence-design-stocks-plunge-anthropic-s-new-claude-model-s-3-d-modeling-and-simulation-gains-add-to-pressure/cNdKJCFRaIF?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T04:07:40Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.10% SPY0.57% QQQ1.70% Trending SPCX0.16% KBH2.65% VG3.40% AUPH3.30% IBM0.24% KODK8.53% AGLT3.53% ANET2.24% QXO3.68% SLV2.30% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads.",
+      "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation.",
+      "In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday.",
+      "Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week.",
+      "Read Next Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data \u2014 SPCX, AGLT, KODK, COHR, KBH In Focus Aashika Suresh SNPS fell 1.6% on Monday and then a further 10.7% on Tuesday.",
+      "Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today,"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.10% SPY0.57% QQQ1.70% Trending SPCX0.16% KBH2.65% VG3.40% AUPH3.30% IBM0.24% KODK8.53% AGLT3.53% ANET2.24% QXO3.68% SLV2.30% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads. Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation. In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday. Anthropic\u2019s new flagship model, Claude Opus 5.6, is better than its predecessor at building simulations, producing 3D models, and interpreting technical charts, the AI lab said. Retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish. Advertisement|Remove ads. Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week. The AI lab\u2019s Monday rollout highlighted improvements in 3D modeling, spatial reasoning, simulation and software development \u2013 capabilities that overlap with parts of the electronic design automation (EDA) market dominated by the two companies. Read Next Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data \u2014 SPCX, AGLT, KODK, COHR, KBH In Focus Aashika Suresh SNPS fell 1.6% on Monday and then a further 10.7% on Tuesday. Brokerage StoneX identified the Claude releases and Congress passing new chip-export legislation as factors behind the selling, according to TheFly. CDNS fell nearly 14% on Tuesday. Advertisement|Remove ads. The research firm, however, added a caveat. An \"important thing to keep in mind\" is that Anthropic specializes in general-purpose AI models that are then used by Synopsys, Cadence and other design tools specialists to make them application-specific; it adds that AI agents set on top of traditional EDA and simulation tools often have driven higher usage, it said. Synopsys and Cadence Design Systems are leading suppliers of EDA software, which chipmakers use to design, simulate and verify complex semiconductors before manufacturing them. Anthropic Puts Chip Software Firms On Watch In its launch post, the company said Opus 5.6 was better than its predecessor at building simulations, producing 3D models and interpreting technical charts. It demonstrated the model using Blender to animate San Francisco's Golden Gate Bridge from dawn to night, operating the software through a mouse and keyboard. Advertisement|Remove ads. More directly relevant to chip designers, Anthropic asked Opus 5.6 to design a circuit board that also functioned as an electric motor. The model selected components, designed the circuit and laid out the board, adapting to changed specifications, according to Anthropic\u2019s blog post. On Tuesday, Anthropic published a guest post by UC Berkeley physicist Ben Safdi, who will join the AI lab as a contractor next month. Safdi described using the earlier Opus 5.5 to help develop an open-source simulation package for designing dark-matter detectors, replacing proprietary modeling software. Claude helped Safdi\u2019s team explore different detector shapes and layouts, a process typically handled by simulation software such as COMSOL. Advertisement|Remove ads. Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today, "
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T00:43:38Z",
+     "key": [
+      "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia's Rebound Why Synopsys made the list Bank of America and J.P.",
+      "Morgan named Synopsys as one of their best 2027 semiconductor companies with a high $14 billion order book.",
+      "Synopsys develops software and 'off-the-shelf' designs for designing, analyzing, and testing next-generation semiconductor devices.",
+      "Moreover, automated AI design tools are fuelling increased use of and re-purchases of Synopsys' software, underpinning strong gross profits of over 80%.",
+      "Since clients enter into multi-year periodical licence agreements with Synopsys, the firm achieves stable access to cash irrespective of cyclical variations in semiconductor production.",
+      "Morgan and Bank of America favor Synopsys for its strong positioning relating to AI chip design software."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,367.75 -15.75 -0.21% Dow Futures 50,165.00 -9.00 -0.02% Nasdaq Futures 27,679.50 -135.00 -0.49% Russell 2000 Futures 2,693.60 -3.20 -0.12% 10-Yr Bond 5.01 +0.00 +0.02% VIX 17.35 +0.35 +2.06% Bitcoin USD 47,230.24 +1,661.36 +3.65% Gold 3,604.70 -2.60 -0.07% Crude Oil 83.93 -0.41 -0.49% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound Sanmit Amin Tue, December 22, 2026 at 4:43 PM PST 2 min read SNPS -11.12% NVDA -5.44% We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Synopsys, Inc. (NASDAQ:SNPS) ranked 8th on this list. Investors' views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time about an 'accounting time-bomb' relating to AI hardware, 'The Big Short' investor Michael Burry has now bought long-dated call options and sold his remaining put options on Jensen Huang's chipmaker, taking a bet that AI will stage a recovery. While recognising that the recent downturn had reduced options volatility and enhanced the prospect of a good value opportunity, Burry continues to take a cautious view on AI generally. However, he points out that some of the biggest stock market upswings occur during periods of market weakness. Burry also warns that rising expenses associated with older data center equipment may pressure profits at leading 'cloud' firms in 2027. Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia's Rebound Why Synopsys made the list Bank of America and J.P. Morgan named Synopsys as one of their best 2027 semiconductor companies with a high $14 billion order book. Synopsis had 92 unique hedge fund holders at the end of Q3 2026, according to Insider Monkey's database. Synopsys develops software and 'off-the-shelf' designs for designing, analyzing, and testing next-generation semiconductor devices. Amid competition between leading tech firms and semiconductor manufacturers to develop highly integrated multi-chip AI specialised chips packed with transistors, a process which has greatly intensified the challenges of semiconductor design, Synopsys is integral to key AI chip development programmes.Synopsys achieved a record order book worth about $14 billion, bolstered by long-term licences with online services powerhouses such as Amazon, and initial integration benefits arising from its purchase of Ansys for engineering simulations. Moreover, automated AI design tools are fuelling increased use of and re-purchases of Synopsys' software, underpinning strong gross profits of over 80%. Since clients enter into multi-year periodical licence agreements with Synopsys, the firm achieves stable access to cash irrespective of cyclical variations in semiconductor production. Both J.P. Morgan and Bank of America favor Synopsys for its strong positioning relating to AI chip design software. While we acknowledge the risk and potential of SNPS as an investment, we believe certain AI stocks offer greater upside potential and carry less downside risk. If you're looking for an extremely undervalued AI stock that also stands to benefit significantly from Trump-era tariffs and the onshoring trend, see our free report on the best short-term AI stock. Insider Monkey is officially on YouTube! Catch our newest video by clicking below: READ NEXT: 10 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years and Hedge Funds' 10 Favorite Stocks Right Now Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Cho"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-09",
+     "kind": "summary",
+     "text": "...icas sales fall 19%\" (verified; WOOF, LULU; read_through CHWY) and \"The same evening, sellers to business and government budgets raised: Synopsys, Navan, AeroVironment\" (inferred; SNPS, NAVN). Singles MOD (reported), NRIX, ORA (verified), MBX (reported). Unexplained FNF, ROP, SW, MDGL, HLF. **One call: MBX `move` 15% by 2026-12-10, prob 0.55** (measured from the after-hours price, +21.2% over Tuesday's close; judged at Thursday's close)..."
+    },
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...if presented Tue Dec 22, ten days excluding Sundays end Sat Jan 2, one day before this Congress ends. 2. *Chip-design software (reported direction, unexplained size)*: CDNS -12.2, SNPS -10.2, PDFS -10.4; China share Cadence 13% (16% last quarter), Synopsys 10%; Confirm: they move with chip stocks over next sessions; Kill: a page/filing names design software in the bill or a Chinese measure...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.8478369456084565,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CDNS",
+      0.75,
+      -0.13418
+     ],
+     [
+      "PG",
+      -0.31,
+      0.00543
+     ],
+     [
+      "PTC",
+      0.3,
+      -0.00158
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CDNS",
+   "company": "CADENCE DESIGN SYSTEMS INC",
+   "move": -0.13417699036410802,
+   "z": -5.650128897597252,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5667354243251622,
+   "parts": {
+    "surprise": 0.843,
+    "unexplained": 0.962,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it",
+    "in the last note's theme \"Chip-design software fell hardest: Cadence -12.2% and Synopsys -10.2%, both outside their 9-in-10 ranges; a page reports the chip selling spread to them, but their sales in China are smaller than the toolmakers' and nothing I read explains the size\""
+   ],
+   "attention": 0.0444225355530838,
+   "bars": 40,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/synopsys-cadence-design-stocks-plunge-anthropic-s-new-claude-model-s-3-d-modeling-and-simulation-gains-add-to-pressure/cNdKJCFRaIF?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T04:07:40Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.10% SPY0.57% QQQ1.70% Trending SPCX0.16% KBH2.65% VG3.40% IBM0.24% AGLT3.53% AUPH3.30% KODK8.53% BABA1.83% DOGE3.23% NOK3.35% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads.",
+      "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation.",
+      "In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday.",
+      "Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week.",
+      "CDNS fell nearly 14% on Tuesday.",
+      "Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today,"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.10% SPY0.57% QQQ1.70% Trending SPCX0.16% KBH2.65% VG3.40% IBM0.24% AGLT3.53% AUPH3.30% KODK8.53% BABA1.83% DOGE3.23% NOK3.35% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads. Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation. In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday. Anthropic\u2019s new flagship model, Claude Opus 5.6, is better than its predecessor at building simulations, producing 3D models, and interpreting technical charts, the AI lab said. Retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish. Advertisement|Remove ads. Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week. The AI lab\u2019s Monday rollout highlighted improvements in 3D modeling, spatial reasoning, simulation and software development \u2013 capabilities that overlap with parts of the electronic design automation (EDA) market dominated by the two companies. Read Next Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data \u2014 SPCX, AGLT, KODK, COHR, KBH In Focus Aashika Suresh SNPS fell 1.6% on Monday and then a further 10.7% on Tuesday. Brokerage StoneX identified the Claude releases and Congress passing new chip-export legislation as factors behind the selling, according to TheFly. CDNS fell nearly 14% on Tuesday. Advertisement|Remove ads. The research firm, however, added a caveat. An \"important thing to keep in mind\" is that Anthropic specializes in general-purpose AI models that are then used by Synopsys, Cadence and other design tools specialists to make them application-specific; it adds that AI agents set on top of traditional EDA and simulation tools often have driven higher usage, it said. Synopsys and Cadence Design Systems are leading suppliers of EDA software, which chipmakers use to design, simulate and verify complex semiconductors before manufacturing them. Anthropic Puts Chip Software Firms On Watch In its launch post, the company said Opus 5.6 was better than its predecessor at building simulations, producing 3D models and interpreting technical charts. It demonstrated the model using Blender to animate San Francisco's Golden Gate Bridge from dawn to night, operating the software through a mouse and keyboard. Advertisement|Remove ads. More directly relevant to chip designers, Anthropic asked Opus 5.6 to design a circuit board that also functioned as an electric motor. The model selected components, designed the circuit and laid out the board, adapting to changed specifications, according to Anthropic\u2019s blog post. On Tuesday, Anthropic published a guest post by UC Berkeley physicist Ben Safdi, who will join the AI lab as a contractor next month. Safdi described using the earlier Opus 5.5 to help develop an open-source simulation package for designing dark-matter detectors, replacing proprietary modeling software. Claude helped Safdi\u2019s team explore different detector shapes and layouts, a process typically handled by simulation software such as COMSOL. Advertisement|Remove ads. Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today,"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/cadences-margin-pressure-ai-revenue-120000633.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T12:00:00Z",
+     "key": [
+      "Shivangi Deora Tue, December 22, 2026 at 4:00 AM PST 4 min read CDNS -13.96% HEXA-B.ST -0.60% SNPS -11.12% KEYS -4.27% Cadence Design Systems, Inc.",
+      "Its third-quarter 2026 revenues increased 22% year over year to $1.63 billion, while GAAP and non-GAAP operating margins came in at 26.2% and 44.1%, respectively.",
+      "Management expects revenues and non-GAAP operating profit to increase approximately $1.1 billion and $500 million, respectively, in 2026.",
+      "Excluding this business, Cadence expects incremental margins to remain within its historical range of 54-55%.",
+      "For 2026, the company expects GAAP and non-GAAP operating margins of 28.2-29.2% and 44.2-45.2%, respectively.",
+      "For the fourth quarter, Cadence projects non-GAAP operating margins of 44-45%."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,368.50 -15.00 -0.20% Dow Futures 50,168.00 -6.00 -0.01% Nasdaq Futures 27,686.50 -128.00 -0.46% Russell 2000 Futures 2,693.70 -3.10 -0.11% 10-Yr Bond 5.01 +0.00 +0.02% VIX 17.35 +0.35 +2.06% Bitcoin USD 47,230.33 +1,661.45 +3.65% Gold 3,604.50 -2.80 -0.08% Crude Oil 83.93 -0.41 -0.49% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments? Shivangi Deora Tue, December 22, 2026 at 4:00 AM PST 4 min read CDNS -13.96% HEXA-B.ST -0.60% SNPS -11.12% KEYS -4.27% Cadence Design Systems, Inc. CDNS is making targeted investments in strategic growth opportunities, particularly agentic AI, while integrating Hexagon's Design & Engineering (D&E) business. Its third-quarter 2026 revenues increased 22% year over year to $1.63 billion, while GAAP and non-GAAP operating margins came in at 26.2% and 44.1%, respectively. Management expects revenues and non-GAAP operating profit to increase approximately $1.1 billion and $500 million, respectively, in 2026. The Hexagon D&E business is weighing on incremental margins, with revenues expected to slightly exceed the initial projection of $160 million for 2026 but contribute little to operating profit. Excluding this business, Cadence expects incremental margins to remain within its historical range of 54-55%. Management is taking steps to improve Hexagon D&E's profitability in 2027. Meanwhile, Cadence is increasing investments in its agentic AI offerings to strengthen product differentiation and expand monetization opportunities. Growing adoption of agentic AI solutions bodes well for Cadence's profitability prospects. The company has more than 100 active customer engagements for its AI super agents. Agentic AI is also driving greater consumption of underlying design software, supporting recurring revenue growth, which reached 18% in the third quarter. Moreover, its newly introduced Maestro AI models have demonstrated up to 30% higher quality and five times greater token efficiency than general-purpose foundation models. Although training specialized AI models entails additional expenses, management expects cost savings from internal AI deployment to help offset these investments. Cadence's flexible deployment model also allows customers to use their own AI infrastructure and bear associated model computing costs, while the company monetizes its design agents and orchestration capabilities. Despite ongoing investments, management remains confident in Cadence's margin expansion trajectory. For 2026, the company expects GAAP and non-GAAP operating margins of 28.2-29.2% and 44.2-45.2%, respectively. The midpoint of its non-GAAP operating margin guidance represents a slight improvement over 2025. For the fourth quarter, Cadence projects non-GAAP operating margins of 44-45%. Growing AI monetization, increased software consumption and improving profitability at Hexagon D&E could support future margin expansion. Taking a Look at CDNS' Competitors Keysight Technologies KEYS is benefiting from rising AI infrastructure investments, driving demand for high-speed digital testing, optical interconnects and network validation solutions. AI-related bookings reached approximately 2.5 times the prior-year level in fiscal 2026. Fourth-quarter fiscal 2026 non-GAAP gross margin expanded 470 basis points (bps) to 69%, while operating margin increased 950 bps to 35.8%, reflecting higher revenues and operating leverage. Management anticipates relatively stable gross margins in fiscal 2027 despite the absence of tariff refund benefits. Keysight plans approximately $275 million in capital expenditures in fiscal 2027 to expand manufacturing capacity and address record backlog and robust customer demand. Synopsys Inc. SNPS is be"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...reatened, named nothing); kill not met (recovered about a quarter of the midday fall, not half). NVDA -4.6, AMD -5.8, MRVL -7.6, AVGO -2.7, INTC -3.9, MU -3.3. T2 design software: CDNS -13.9 (-14.4; a page says largest since Dec 2008), SNPS -10.7 (-12.2), PDFS -10.0; bill does not name design software; other software flat/up. T3 AI build-out: COHR -12.6, AXTI -15.0, LITE -8.1, AAOI -8.0, hosts CIFR -9.5, IREN -8.6, CLSK -6.5, APLD -6.2,..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.650128897597252,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SNPS",
+      0.75,
+      -0.10369
+     ],
+     [
+      "DT",
+      0.36,
+      -0.00155
+     ],
+     [
+      "BSY",
+      0.35,
+      0.00986
+     ],
+     [
+      "DDOG",
+      0.35,
+      -0.03012
+     ],
+     [
+      "SNOW",
+      0.35,
+      -0.00667
+     ]
+    ]
+   }
+  },
+  {
+   "t": "HUBG",
+   "company": "Hub Group, Inc.",
+   "move": -0.0837462834489594,
+   "z": -2.663480312003512,
+   "wave": 0.07335561513900757,
+   "mover": true,
+   "score": 0.5454678261023699,
+   "parts": {
+    "surprise": 0.13,
+    "unexplained": 0.959,
+    "news": 1.0,
+    "reach": 0.711,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a change of auditor",
+    "13 stocks moved closely with it over the year",
+    "chance of late or unreliable accounts 54.9% against 0.4% usually"
+   ],
+   "attention": 0.037207744049451735,
+   "bars": 5,
+   "filings": [
+    {
+     "what": "8-K 4.01, 8.01",
+     "at": "2026-12-22T21:34:02Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/940942/000119312526506924 Parent Directory Name Size Last Modified 0001193125-26-506924-index-headers.html 2026-12-22 16:34:02 0001193125-26-506924-index.html 2026-12-22 16:34:02 0001193125-26-506924.txt 2026-12-22 16:34:02 0001193125-26-506924.zip 2026-12-22 16:34:02 0001193125-26-506924-index.json 2026-12-22 16:34:02 0001193125-26-506924-xbrl.zip 12667 2026-12-22 16:34:02 d191954d8k.htm 41174 2026-12-22 16:34:02 d191954d8k_htm.xml 3476 2026-12-22 16:34:02 d191954dex161.htm 4770 2026-12-22 16:34:02 FilingSummary.xml 1722 2026-12-22 16:34:02 g191954g16r73.jpg 4179 2026-12-22 16:34:02 hubg-20261217.xsd 3205 2026-12-22 16:34:02 hubg-20261217_lab.xml 17234 2026-12-22 16:34:02 hubg-20261217_pre.xml 10829 2026-12-22 16:34:02 MetaLinks.json 18963 2026-12-22 16:34:02 R1.htm 38063 2026-12-22 16:34:02 report.css 2766 2026-12-22 16:34:02 Show.js 1085 2026-12-22 16:34:02 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "- **Singles' causes found:** SN (FDA notice, record), HUBG (8-K), FMC (8-K), GLXY (8-K), VSNT (8-K: Access Industries affiliate buys the controlling family entity's 1/3 voting stake), KMPR (Raymond James upgrade, press), FLO (activist fund's letter, press/wire), XRX (press), MSTR/ASST/crypto (bitcoin +3% on resea..."
+    }
+   ],
+   "pond": {
+    "wave": 0.07335561513900757,
+    "own": -2.663480312003512,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "TREX",
+      0.1
+     ],
+     [
+      "AIV",
+      0.1
+     ],
+     [
+      "AIOT",
+      -0.09
+     ],
+     [
+      "SPNT",
+      -0.04
+     ]
+    ],
+    "reaches": [
+     [
+      "SNDR",
+      0.61,
+      -0.00217
+     ],
+     [
+      "WERN",
+      0.59,
+      -0.01794
+     ],
+     [
+      "ODFL",
+      0.57,
+      0.00106
+     ],
+     [
+      "MRTN",
+      0.57,
+      -0.02549
+     ],
+     [
+      "LSTR",
+      0.54,
+      -0.00143
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MP",
+   "company": "MP Materials Corp. / DE",
+   "move": 0.12665637026757626,
+   "z": 3.5283484068114594,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.49177861981269744,
+   "parts": {
+    "surprise": 0.24,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.867,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme \"Minerals China has restricted before: MP Materials +11.2% and United States Antimony +18.1%, both outside their 2-in-3 ranges; the morning's inference is now reported by two pages\""
+   ],
+   "attention": 0.02378623044624466,
+   "bars": 60,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-stock-looks-170812562.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T17:08:12Z",
+     "key": [
+      "With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line.",
+      "A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base.",
+      "The analysts covering MP Materials have run their own numbers.",
+      "The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework.",
+      "Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain.",
+      "One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government backed su"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,369.00 -14.50 -0.20% Dow Futures 50,170.00 -4.00 -0.01% Nasdaq Futures 27,683.25 -131.25 -0.47% Russell 2000 Futures 2,693.70 -3.10 -0.11% 10-Yr Bond 5.01 +0.00 +0.02% VIX 17.35 +0.35 +2.06% Bitcoin USD 47,252.68 +1,683.80 +3.70% Gold 3,604.40 -2.90 -0.08% Crude Oil 83.91 -0.43 -0.51% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run Bailey Pemberton Tue, December 22, 2026 at 9:08 AM PST 4 min read MP +12.42% AAPL -0.38% MP Materials has ridden a volatile few years, with the stock up 78.3% over the past three years, and fresh government backing now sharpening the question of what investors are really paying for in terms of its sales. With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line. A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base. Government support, including contracts and funding plus a US$500 million rare earth magnet supply deal with Apple starting in 2027, can influence how quickly sales convert from resource potential into booked revenue and, in turn, how investors frame the value of each dollar of current top line. The analysts covering MP Materials have run their own numbers. See what analysts think MP Materials's shares could be worth. For investors, the debate is whether MP Materials' current share price can be squared with what its sales today reasonably support. If you are weighing whether MP Materials' current price lines up with its sales, it can help to compare that same question across 30 best rare earth metal stocks. Does MP Materials Look Pricey on Sales? P/S is a useful lens for MP Materials because the business is still working toward consistent free cash flow, so revenue gives a clearer yardstick than earnings. On this metric, the stock trades on a P/S of 12.3x, against an industry average of 2.6x and a rare earths peer group closer to 8.3x. That is a hefty premium for each dollar of MP Materials sales compared with most metals and mining businesses. The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework. Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain. How comfortable you are with that pricing gap depends on how much confidence you have in those contracts and policy support converting into durable, high quality revenue over time. Explore the numbers behind MP Materials's P/S valuation. NYSE:MP P/S Ratio as at Dec 2026 The MP Materials Narrative: What Would Justify Today's Price? Narratives for MP Materials pick up where this valuation question leaves off, by spelling out which paths for revenue growth, profitability and earnings would need to play out for the stock to be worth materially more or less than it is today on Simply Wall St's Community page. Instead of stopping at a single multiple or model output, each narrative lays out the assumptions behind its view of fair value so you can line those up against future results as they arrive. One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government backed su"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "- `https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-jumping-163842722.html` (16:38Z): MP surged more than 15% in Tuesday morning trading; two January dates: Jan 1 tighter Pentagon rules on magnets with material from China, Russia, Iran or North Korea; nine days later (Jan 10) China's pause on several rare-earth export controls expires; \"Washing..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "it also gives each toolmaker's China share (Lam 34%, KLA 30%, Applied 27%, Nvidia 9%; $21.2 billion, 30% of the three toolmakers' sales). Also read: MP Materials up more than 15% in the morning with the cause reported as retaliation risk plus two January dates; a mid-session header showing S&P 500 -0.83%, Dow -0.35%, Nasdaq -1.65%, Russell 2000 -0.79%. The consumer confidence figure has not been found. The..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "me",
+     "text": "- [The bill's calendar (Trefis)](https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22) - [Why MP Materials is jumping (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-jumping-163842722.html) - [Consumer confidence (Conference Board release)](https://www.prnewswire.com/news-releases/us-consumer-confidence-retreat..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.5283484068114594,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "USAR",
+      0.74,
+      0.07885
+     ],
+     [
+      "UUUU",
+      0.7,
+      0.04639
+     ],
+     [
+      "LAC",
+      0.67,
+      -0.02521
+     ],
+     [
+      "UAMY",
+      0.65,
+      0.35307
+     ],
+     [
+      "LEU",
+      0.62,
+      -0.02618
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "AIOT",
+   "score": 0.4901210853159875,
+   "attention": 0.023459935012946728,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "COHR",
+   "score": 0.4845206326218205,
+   "attention": 0.022390206064428243,
+   "reasons": [
+    "most of the move is its own",
+    "5 stories name it",
+    "122 stocks moved closely with it over the year",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'"
+   ]
+  },
+  {
+   "t": "AXTI",
+   "score": 0.4461857021354584,
+   "attention": 0.016267445138628607,
+   "reasons": [
+    "most of the move is its own",
+    "2 stories name it",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "XRX",
+   "score": 0.44392447570335136,
+   "attention": 0.01596377872678706,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "2 stories name it",
+    "chance of late or unreliable accounts 1.9% against 0.4% usually",
+    "chance of a restructuring or a write-off 1.4% against 0.3% usually",
+    "cash covers about 1.4 quarters of losses"
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.4285480476352799,
+   "attention": 0.014043861912409231,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, day two, at midday: the selling deepened after the open; the machinery makers read -7% to -10%, the three largest about 10% to 11% below Friday's close; Marvell, Monolithic Power, Teradyne and others are outside their 2-in-3 ranges\""
+   ]
+  },
+  {
+   "t": "RILY",
+   "score": 0.42562092287488873,
+   "attention": 0.013705438425430226,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "moved against its wave (-2.4 usual days against a wave of +0.3)",
+    "chance of late or unreliable accounts 6.9% against 0.4% usually",
+    "chance of a restructuring or a write-off 3.2% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "FORR",
+   "score": 0.4223469453875759,
+   "attention": 0.013336565835118228,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 2.7% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "SPNT",
+   "score": 0.4180718314872803,
+   "attention": 0.012869801841096597,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "31 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "RGTI",
+   "score": 0.41194708640900646,
+   "attention": 0.012229414594599551,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-1.8 usual days against a wave of +0.4)",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.4015493975741911,
+   "attention": 0.011214377666406063,
+   "reasons": [
+    "177 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.4)",
+    "in the last note's theme \"Chips and China, day two, at midday: the selling deepened after the open; the machinery makers read -7% to -10%, the three largest about 10% to 11% below Friday's close; Marvell, Monolithic Power, Teradyne and others are outside their 2-in-3 ranges\""
+   ]
+  },
+  {
+   "t": "TREX",
+   "score": 0.3966693185727213,
+   "attention": 0.010767467829914975,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "97 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "POWI",
+   "score": 0.39565692890525916,
+   "attention": 0.01067700933683738,
+   "reasons": [
+    "58 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.3)",
+    "in the last note's theme \"Chips and China, day two, at midday: the selling deepened after the open; the machinery makers read -7% to -10%, the three largest about 10% to 11% below Friday's close; Marvell, Monolithic Power, Teradyne and others are outside their 2-in-3 ranges\""
+   ]
+  },
+  {
+   "t": "BSM",
+   "score": 0.38611505443244803,
+   "attention": 0.009860897108103518,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-2.4 usual days against a wave of +0.4)"
+   ]
+  },
+  {
+   "t": "PDFS",
+   "score": 0.38291580960019955,
+   "attention": 0.0096014754125129,
+   "reasons": [
+    "86 stocks moved closely with it over the year",
+    "in the last note's theme \"Chip-design software fell hardest: Cadence -12.2% and Synopsys -10.2%, both outside their 9-in-10 ranges; a page reports the chip selling spread to them, but their sales in China are smaller than the toolmakers' and nothing I read explains the size\""
+   ]
+  },
+  {
+   "t": "FLO",
+   "score": 0.3819440616625004,
+   "attention": 0.009524037594758084,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "QBTS",
+   "score": 0.3817724292267805,
+   "attention": 0.009510425383563642,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "moved against its wave (-1.6 usual days against a wave of +0.4)",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'"
+   ]
+  },
+  {
+   "t": "IONQ",
+   "score": 0.37646383843502845,
+   "attention": 0.009098871083709194,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "moved against its wave (-1.5 usual days against a wave of +0.4)",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'"
+   ]
+  },
+  {
+   "t": "PESI",
+   "score": 0.37352107333209794,
+   "attention": 0.008878452790927638,
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 8.01 at 2026-12-22T17:30Z",
+    "1 story names it"
+   ]
+  },
+  {
+   "t": "NNE",
+   "score": 0.3690919284167571,
+   "attention": 0.008556727071738473,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-1.4 usual days against a wave of +0.6)",
+    "in the last note's theme 'The rest of the AI build-out fell further than the chips: Coherent -14.7% and outside its 9-in-10 range, AXT -15.2%, Lumentum -10.5%; AI hosts -6% to -11%; a page now reports reasons (Chinese use of AI computing hosted here, retaliation, supply chains)'"
+   ]
+  },
+  {
+   "t": "MRVL",
+   "score": 0.3674217767301423,
+   "attention": 0.008438460062278094,
+   "reasons": [
+    "61 stocks moved closely with it over the year",
+    "moved against its wave (-1.3 usual days against a wave of +0.3)",
+    "in the last note's theme \"Chips and China, day two, at midday: the selling deepened after the open; the machinery makers read -7% to -10%, the three largest about 10% to 11% below Friday's close; Marvell, Monolithic Power, Teradyne and others are outside their 2-in-3 ranges\""
+   ]
+  }
+ ]
+}

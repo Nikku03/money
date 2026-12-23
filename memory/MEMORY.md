@@ -682,8 +682,34 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-21/2026-12-22T1735Z.json`, midday Tuesday)
+## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T0436Z.json`, Tuesday's close)
 
+- Tue 2026-12-22, after the close (watch 04:36Z Dec 23, still against Monday's scan: Yahoo's daily bars for
+  Tuesday had empty closes, so the scan of Dec 22 waits for them): S&P 500 -0.4% (first loss in five),
+  Nasdaq -1.1%, Dow flat, chip fund SMH -4.7%; a chip day, not a market day (my count: median stock -0.15%,
+  45% rose). 12 outside 9-in-10, 57 outside 2-in-3, after-hours trades included. Note (no calls), seven
+  themes: (1) Chips and China (reported; the vote now ON RECORD, House Clerk roll call 382): the President
+  has the bill, says it "could drive these stocks down", has not committed; next signing session Wed Dec 23
+  4 p.m. ET. LRCX -5.8%, KLAC -5.9%, AMAT -5.6% (about -9% from Friday); China promised measures, named
+  none. I read the bill's whole text (enrolled S. 6088 on govinfo.gov): AI-chip licences first, chip-machine
+  rules 150 days after signing plus one 90-day delay, foreign-owned plants in China left out, review must
+  consider advanced optics and lasers; no design software, no rare earths. My count: ten days without
+  Sundays end Sat Jan 2; this Congress ends Jan 3; pages speak of a pocket veto. Two mergers wait on
+  China's antitrust approval (MRVL/LITE, ACLS/VECO; first-hand); deal gaps show no extra worry. (2)
+  Chip-design software (reported): CDNS -13.9%, SNPS -10.7%; a page names two causes, the bill and
+  Monday's release of AI models by Anthropic; prices favour the bill (Autodesk rose Tuesday). The falls
+  equal the whole China share of sales. The note discloses that Anthropic makes the agent writing it.
+  (3) AI build-out: COHR -12.6%, AXTI -15.0%, quantum -10%, small nuclear -7% to -9%, hosts -5% to -10%;
+  buyers rose (META, AMZN); a separate Commerce draft rule on renting AI computing to Chinese firms is due
+  in a couple of weeks. (4) Minerals: UAMY +36.2%, MP +14.0%; close to a bet that the bill is signed.
+  (5) Oil and gas up (Red Sea, Hormuz, cold). (6) KB Home missed after the close (orders -24%, $1.07 a
+  share, Q1 margin 11.2-12.8%): about -3.3% after hours, against my paper call (up, 53%), judged at
+  Wednesday's close. (7) The PJM power auction 16,313 MW short, price at its cap, producers flat.
+  Singles: FLO, AIOT, CGEM, HUBG (auditor leaves), PESI, TREX, SN (FDA notice), FMC (credit line cut,
+  dividend suspended), GLXY (court), VSNT, XRX (+18% more after hours), KMPR, MSTR. Unexplained: SPNT (one
+  stray print), FORR, BSET, BAND, MED, BALY, BFLY, RILY, BHF, AMSF, KODK, RXT, and KOS inside theme 5.
+  Test for Wednesday: signed = machinery makers give back the bounce; veto or lapse = they win back a good
+  part of the 9%; minerals should move the other way.
 - Tue 2026-12-22, midday (watch 17:35Z against Monday's scan): SPY -0.8%, QQQ -2.0%, IWM -1.0%, VIX +3.0%
   (page headers at the same time had the VIX about +6%); no market-wide flag; 6 outside 9-in-10 (AIOT, CDNS,
   SNPS, CGEM, COHR, FLO), 59 outside 2-in-3; five industries flagged (chip machinery median -7.9%,

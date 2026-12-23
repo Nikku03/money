@@ -1052,3 +1052,21 @@ calls).
 - Lead for cases 2d7d8d07 and 516085c4: the chip bill is S.6088, House roll call 382 (331-0, 101 not
   voting), per a trade site; check it against the House Clerk's page. The date of presentment is still
   unconfirmed. The House meets only pro forma on Dec 24.
+
+## 2026-12-22 after the close (fired 03:23Z Dec 23)
+
+- The scan read Monday's close and wrote nothing: Yahoo's daily bars for Dec 22 had empty closes (0 of 20
+  test stocks at 03:54Z and at 04:40Z), as on Nov 19, Dec 15 and Dec 17. Order changed as on Dec 15: watch,
+  case file, attention and desk note against Monday's scan (`research/desk/2026-12-21/2026-12-23T0436Z.json`,
+  seven themes, no calls); the scan of Dec 22 waits for the bars. No scan is written after 13:30Z.
+- Cases: the House vote is on record (516085c4, House Clerk roll call 382) and the bill's text was read in
+  full (2d7d8d07, 06e0ea9e). New: d7273adb, 8f619e04, c2fad380, c9d5a54a, 8db6f562, 49d4dd14, b9a22f38,
+  44a30d1a. c2fad380 corrects a press line: 43% of Marvell's revenue is shipped to China, but most of it to
+  customers not based there.
+- Caught before recording: 'KB Home cut prices' (its release says it is narrowing its premium to resale
+  homes), 'Vistra's Amazon deal last week' (filed Monday), 'oil explains Kosmos' (+1.0 point of +15.5%).
+  Lesson: check each sentence written from memory against its page before `desk note`; a note cannot be
+  edited.
+- The case file's story on Cadence and Synopsys names Anthropic's new models as a second cause. The agent is
+  made by Anthropic; the note and the reply say so.
+- FDA calendar rebuilt (3 decisions closed, says nothing yet). Desk calls 5 right of 7, says nothing yet.
