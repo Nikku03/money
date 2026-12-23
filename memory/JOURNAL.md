@@ -1096,3 +1096,6 @@ calls).
 - Early flags checked by the number of minutes traded: WH four minutes at one price, ROCK one trade. Yahoo still had
   no Dec 22 closes at 13:38Z. Pending: `ripple record` for Dec 22 before the close, the PAYX card, KBH's result to the
   person after the close.
+- Two attention files (04:36Z and 13:32Z) quoted a news page naming AI models; the names were replaced with "[model
+  name left out]" after the push, so the first versions stay in the git history. Before committing an attention file,
+  search it for model names and stop on a match.
