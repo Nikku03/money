@@ -663,6 +663,20 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   needs its place in the engine and a declared forward test first. A fresh machine needs nothing installed
   (numpy and pandas only; `git fetch origin claude/upbeat-johnson-ucoh17` first).
 
+## The whole market as one state (2026-12-23; `docs/WHOLEMARKET.md`, `research/wholemarket/`)
+
+- Asked: use the quantum simulator to cover the whole market at once, and backtest it with mirkovicdev/HFTENGINE.
+- Built: each day is one 12-qubit state, a place per stock. The simulator holds it exactly and agrees with plain
+  arithmetic, about a thousand times slower: a way to look at everything at once, no speed, no added information.
+- Backtest on 2011-2023, rules committed first (71524ec): look-alike weeks for SPY ($305 against $475 held) and for
+  stocks ($77), stocks left behind their patterns ($137 after costs, $1,319 before), storm warning: NONE passed, so
+  nothing was declared for 2024-2026. Stocks left behind do bounce a little (t 4.0), as plain fallers do, but costs
+  take it. Do not present any of it as an edge.
+- HFTENGINE replays one crypto coin's order book for minutes: it cannot test stocks. Kept outside this repo
+  (`/home/user/mirkovicdev/`), never to be added: its library can connect to a live exchange.
+- To draw the map on another day: `panel_build.py`, then `map_now.py` (its last two days came from scratch files of
+  4 p.m. prices; once the bank holds the closes that step is not needed).
+
 ## Open questions and offers (no answer yet)
 
 - Asked 2026-11-25: (1) OK to withdraw R2a-R2c and re-declare them as new ids? Their pin on `brain/research/run.py`

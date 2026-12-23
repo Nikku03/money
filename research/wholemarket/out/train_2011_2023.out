@@ -1,0 +1,28 @@
+read in 6s: 2449 stocks, 3522 sessions to 2023-12-29
+653 weeks, 2011 to 2023; stocks that counted: 1135 to 2047
+A look-alikes, SPY: rank correlation a year +0.027 (t +0.6), above zero in 6 of 13 years; in SPY 71% of weeks
+B look-alikes, stocks      weekly rank correlation -0.0010 (t -0.2), above zero in 6 of 13 years
+C left behind              weekly rank correlation +0.0088 (t +4.0), above zero in 12 of 13 years
+  plain: fell most         weekly rank correlation +0.0105 (t +2.2), above zero in 9 of 13 years
+  what the patterns say    weekly rank correlation -0.0018 (t -0.3), above zero in 7 of 13 years
+B, $20m a day or more      weekly rank correlation -0.0010 (t -0.2), above zero in 6 of 13 years
+C, $20m a day or more      weekly rank correlation +0.0074 (t +2.8), above zero in 11 of 13 years
+D storm warning: squared error better by +0.00021 (t +0.3), better in 6 of 11 years; themes in 20 days 6.2 to 19.1
+
+$100 over the whole stretch            after costs   before costs   worst fall   cost a week
+  the average stock, every week              577                     -39%
+  SPY, held                                  475                     -30%
+  A SPY or cash                              305              0      -25%       0.00%
+  B best 50 by look-alikes                    77            535      -64%       0.30%
+  C 50 left behind                           137           1319      -53%       0.35%
+  plain: 50 that fell most                   147           1303      -47%       0.33%
+  B, $20m a day or more                      143            331      -56%       0.13%
+  C, $20m a day or more                      245            645      -52%       0.15%
+  plain, $20m a day or more                  275            719      -46%       0.15%
+
+the delay: the 50 picks less the average stock, % a week before costs (t)
+  B look-alikes       same close: +0.029 (+0.5)   open: +0.001 (+0.0)   next close: +0.019 (+0.3)
+  C left behind       same close: +0.152 (+2.8)   open: +0.143 (+2.9)   next close: +0.082 (+1.7)
+  plain: fell most    same close: +0.162 (+2.7)   open: +0.139 (+2.4)   next close: +0.139 (+2.4)
+
+ran in 31s

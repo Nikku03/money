@@ -1145,3 +1145,15 @@ calls).
 - The recorded call of Tuesday (2a94b510, KBH up by the Dec 23 close, 53%) came in: +2.3% from where it was made.
   The gain had been made by midday; buying at midday was late. Rare earths' "kill" test of the midday note (a word that
   the pause on the 2025 rules stays past January 10) looks met: verify the extension's terms at the after-close check.
+
+## 2026-12-23, evening: the whole market as one state
+
+- Asked (about 23:16Z): cover the whole market at once with the quantum simulator, and backtest it with HFTENGINE.
+- HFTENGINE read, built and run outside this repo: one crypto coin's order book, minutes at a time, no stocks, no
+  profit figure. Not usable for the bank's stocks. Its lesson (costs, delay, fills) went into our own backtest.
+- Rules committed (71524ec), checked on random prices (finds nothing; later prices change no earlier pick), then run
+  once on 2011-2023. None of four questions passed. Checked by hand apart from the program: the plain "50 that fell
+  most" beat the average stock by 0.34% a week before costs (t 2.9), the same story.
+- Tonight's map (`research/wholemarket/out/map_2026-12-23.out`): 65% of stocks rose; over five sessions SPY +5.8%, the
+  middle stock +3.0%, 80% rose; about half of the five sessions' state is told by the past year's patterns; separate
+  themes 16.1, an ordinary number. It used the 4 p.m. prices for Dec 22 and 23, not the bank's closes.
