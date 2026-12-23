@@ -1079,3 +1079,20 @@ calls).
   (`regularMarketPrice`, stamped 21:00Z Dec 22) while the bar's close is empty. A fix would fill the empty
   close from it when the stamp is that session's close. It is a change to the price reader, so it waits for
   the user's yes. 30 such prices were saved locally to compare with the bars when they come.
+
+## 2026-12-23 before the open (fired 13:10Z)
+
+- Watch, case file, attention and desk note against Monday's scan (`research/desk/2026-12-21/2026-12-23T1332Z.json`,
+  seven themes, nine singles, ten unexplained, no calls). Explorer Version 75.
+- **Correction of Tuesday night's note:** Cadence's and Synopsys's fall was put mostly on the chip bill, with only
+  Anthropic's release as the second cause. OpenAI had launched a chip-designing model on Monday; pages and the
+  shape of Tuesday's prices (Cadence slid all day, Lam opened at its worst) fit the AI story better. Against it:
+  Cadence hardly moved on Monday afternoon when the news came out. Lesson: when a group falls more than the news
+  explains, search for its own news before settling on the shared one.
+- New cases: 7d4743f8 (China's reported rare-earth plan), 27b3f4fa (Lam and Chinese rare earths, first-hand),
+  ff9a8b78 (AI behind the design-software fall). Marvell/Lumentum vote on Feb 9, 2027 (d7273adb).
+- After the fact, one episode: on Oct 10, 2025, the session after China's wider rare-earth rules, LRCX -6.8%, KLAC
+  -6.7%, MP +8.4%; by Oct 17 LRCX was back level and USAR 10.7% below its price of Oct 9.
+- Early flags checked by the number of minutes traded: WH four minutes at one price, ROCK one trade. Yahoo still had
+  no Dec 22 closes at 13:38Z. Pending: `ripple record` for Dec 22 before the close, the PAYX card, KBH's result to the
+  person after the close.

@@ -1,0 +1,863 @@
+{
+ "asof": "2026-12-21",
+ "at": "2026-12-23T13:32:22Z",
+ "calls": [],
+ "case_sha": "86c920d5e47d039b",
+ "check": "2026-12-23T1332Z",
+ "claims_noted": 11,
+ "evidence": {
+  "c2": {
+   "text": "movers tied together: CDNS, SNPS (CDNS~SNPS by s1; CDNS~SNPS by s2; CDNS~SNPS by s3; CDNS~SNPS by p:CDNS~SNPS)"
+  },
+  "c3": {
+   "text": "movers tied together: COHR, AXTI (AXTI~COHR by s32; AXTI~COHR by s33; AXTI~COHR by p:AXTI~COHR)"
+  },
+  "c4": {
+   "text": "movers tied together: MPWR, TER (MPWR~TER by p:MPWR~TER)"
+  },
+  "c5": {
+   "text": "movers tied together: UAMY, MP (MP~UAMY by p:MP~UAMY)"
+  },
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin +4.7% since the close (its usual day: 3.0%)"
+  },
+  "d:gold": {
+   "text": "gold -0.6% since the close (its usual day: 1.8%)"
+  },
+  "d:oil": {
+   "text": "oil +0.1% since the close (its usual day: 3.7%)"
+  },
+  "f:AIOT:1": {
+   "text": "AIOT 8-K 5.02, 7.01 at 2026-12-21T21:13Z: Announces Leadership Transition -- Exhibit 99.1 Powerfleet Announces Leadership Transition Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., December 21, 2026 \u2014 Powerfleet, Inc. (\u201cPowerfleet\u201d) (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive Officer, effective January 31, 2027. This decision reflects his desire to better balance ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226057664/ex99-1.htm"
+  },
+  "f:CGEM:1": {
+   "text": "CGEM 8-K 7.01, 8.01 at 2026-12-22T12:03Z: Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 -- Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonst",
+   "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm"
+  },
+  "f:HUBG:1": {
+   "text": "HUBG 8-K 4.01, 8.01 at 2026-12-22T21:34Z: false 0000940942 0000940942 2026-12-17 2026-12-17 -- Item 4.01. Changes in Registrant\u2019s Certifying Accountant. On December 17, 2026, Ernst & Young LLP (\u201cEY\u201d), the independent registered public accounting firm of Hub Group, Inc. (the \u201cCompany\u201d), notified the Audit Committee (the \u201cAudit Committee\u201d) of the Company\u2019s Board of Directors (the \u201cBoard\u201d) that EY has decided not to stand for reappointment as the Company\u2019s independent registered public accounting f",
+   "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm"
+  },
+  "f:IONQ:1": {
+   "text": "IONQ 8-K 3.02 at 2026-12-22T11:02Z: 0001824920false00018249202026-12-222026-12-22 -- Item 3.02 Unregistered Sales of Equity Securities. On December 22, 2026, IonQ, Inc. (the \u201cCompany\u201d) filed with the Securities and Exchange Commission (the \u201cSEC\u201d) a prospectus supplement to the prospectus included in the Company\u2019s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the \u201cRegistration Statement\u201d), covering the resale by the selling stockholder of an ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm"
+  },
+  "f:IONQ:2": {
+   "text": "IONQ share-sale filing (424B7) at 2026-12-22T11:03Z: Table of Contents -- Table of Contents Filed Pursuant to Rule 424(b)(7) Registration No. 333-285279 PROSPECTUS SUPPLEMENT (To Prospectus dated February 26, 2025) Up to 3,450,179 Shares Common Stock This prospectus supplement relates to the resale from time to time by the selling stockholder referenced in this prospectus supplement (the \u201cselling stockholder\u201d) of up to 3,450,179 shares of common stock, par value $0.0001 per share (the \u201ccommon st",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506084/ionq-20261222.htm"
+  },
+  "f:PESI:1": {
+   "text": "PESI 8-K 8.01 at 2026-12-22T17:30Z: AND EXCHANGE COMMISSION -- Item 8.01 \u2013 Other Events On December 16, 2026, Perma-Fix Environmental Services, Inc. (the \u201cCompany\u201d) was issued its first task order (the \u201cTask Order\u201d) under the Master Indefinite Delivery/Indefinite Quantity Subcontract (the \u201cMaster Subcontract\u201d) awarded to the Company by Hanford Tank Waste Operations & Closure, LLC (\u201cH2C\u201d) in August 2026. The Task Order provides for the transportation, treatment and disposal of liquid mixed low-le",
+   "url": "https://www.sec.gov/Archives/edgar/data/891532/000149315226057823/form8-k.htm"
+  },
+  "g:1000": {
+   "text": "Metal Mining: the median of its 9 checked stocks moved +3.6%"
+  },
+  "g:3559": {
+   "text": "Special Industry Machinery, NEC: the median of its 8 checked stocks moved -7.5%"
+  },
+  "g:3672": {
+   "text": "Printed Circuit Boards: the median of its 8 checked stocks moved -4.1%"
+  },
+  "g:3674": {
+   "text": "Semiconductors & Related Devices: the median of its 59 checked stocks moved -5.1%"
+  },
+  "g:3825": {
+   "text": "Instruments For Meas & Testing of  Electricity & Elec Signals: the median of its 8 checked stocks moved -3.5%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.2%, Nasdaq 100 (QQQ) -1.2%, Russell 2000 (IWM) -0.5%, S&P 500 futures -0.2%, VIX +1.2% (before the open)"
+  },
+  "m:AIOT": {
+   "text": "AIOT (Powerfleet, Inc.; Communications Equipment, NEC) -21.2% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:AMRZ": {
+   "text": "AMRZ (Amrize Ltd; Cement, Hydraulic) +5.7% since the close (before the open), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:ASST": {
+   "text": "ASST (Strive, Inc.; Finance Services) +16.0% since the close (before the open), outside its 2-in-3 range (-10%..+13%)"
+  },
+  "m:AXTI": {
+   "text": "AXTI (AXT INC; Semiconductors & Related Devices) -15.7% since the close (before the open), outside its 2-in-3 range (-11%..+14%)"
+  },
+  "m:CDNS": {
+   "text": "CDNS (CADENCE DESIGN SYSTEMS INC; Services-Prepackaged Software) -13.5% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:CGEM": {
+   "text": "CGEM (Cullinan Therapeutics, Inc.; Biological Products, (No Diagnostic Substances)) -16.6% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+10%)"
+  },
+  "m:COHR": {
+   "text": "COHR (COHERENT CORP.; Optical Instruments & Lenses) -13.3% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:ENTG": {
+   "text": "ENTG (ENTEGRIS INC; Plastics Products, NEC) -7.7% since the close (overnight), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:FLO": {
+   "text": "FLO (FLOWERS FOODS INC; Food and Kindred Products) +17.8% since the close (before the open), OUTSIDE its 9-in-10 range (-8%..+9%)"
+  },
+  "m:HUBG": {
+   "text": "HUBG (Hub Group, Inc.; Arrangement of  Transportation of  Freight & Cargo) -10.1% since the close (before the open), outside its 2-in-3 range (-7%..+8%)"
+  },
+  "m:IONQ": {
+   "text": "IONQ (IonQ, Inc.; Services-Computer Integrated Systems Design) -10.0% since the close (before the open), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:MP": {
+   "text": "MP (MP Materials Corp. / DE; Metal Mining) +19.5% since the close (before the open), OUTSIDE its 9-in-10 range (-7%..+8%)"
+  },
+  "m:MPWR": {
+   "text": "MPWR (MONOLITHIC POWER SYSTEMS, INC.; Semiconductors & Related Devices) -8.6% since the close (before the open), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:PESI": {
+   "text": "PESI (PERMA FIX ENVIRONMENTAL SERVICES INC; Hazardous Waste Management) +10.3% since the close (overnight), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:SN": {
+   "text": "SN (SharkNinja, Inc.; Household Appliances) -7.2% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:SNPS": {
+   "text": "SNPS (SYNOPSYS INC; Services-Prepackaged Software) -10.1% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:TER": {
+   "text": "TER (TERADYNE, INC; Instruments For Meas & Testing of  Electricity & Elec Signals) -9.4% since the close (before the open), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:TREX": {
+   "text": "TREX (TREX CO INC; Lumber & Wood Products (No Furniture)) +8.6% since the close (overnight), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:UAMY": {
+   "text": "UAMY (UNITED STATES ANTIMONY CORP; Primary Smelting & Refining of  Nonferrous Metals) +36.2% since the close (before the open), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:XRX": {
+   "text": "XRX (Xerox Holdings Corp; Computer Peripheral Equipment, NEC) +30.8% since the close (before the open), outside its 2-in-3 range (-15%..+19%)"
+  },
+  "n:AIOT": {
+   "text": "AIOT accounts: market value $274.3 m; cash and equivalents $26.8 m (2026-09-30; investments not counted); long-term debt $234.2 m (2026-09-30); revenue $454.5 m over the four quarters to 2026-09-30; net income $-21.3 m over the four quarters to 2026-09-30; that cash alone covers about 5.0 quarters of such losses"
+  },
+  "p:CDNS~SNPS": {
+   "text": "CDNS and SNPS: market-adjusted daily returns correlated 0.75 over the last 250 sessions; SNPS -10.1% since the close"
+  },
+  "p:MP~UAMY": {
+   "text": "MP and UAMY: market-adjusted daily returns correlated 0.65 over the last 250 sessions; UAMY +36.2% since the close"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR +7.0% (its rate implies +5.9%), SBET +3.0% (its rate implies +5.0%), COIN +1.5% (its rate implies +4.8%), BMNR +0.6% (its rate implies +5.0%), XXI +5.7% (its rate implies +4.8%), ASST +16.0% (its rate implies +6.8%)"
+  },
+  "s1": {
+   "text": "2026-12-23T11:00Z www.trefis.com: How Much Further Could Cadence Stock Fall? -- Cadence Design Systems stock fell about 14% on Tuesday, December 22, while the S&P 500, measured through SPY, slipped less than half a percent. That leaves the shares about a third below their June 2 high. If the wider market turned from here, how much further could Cadence fall.",
+   "url": "https://www.trefis.com/stock/cdns/articles/637878/how-much-further-could-cadence-stock-fall/2026-12-23?.tsrc=rss"
+  },
+  "s11": {
+   "text": "2026-12-23T12:42Z www.biopharmadive.com: Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine -- The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and an Incyte reported mixed outcomes in two skin disease trials.",
+   "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/?.tsrc=rss"
+  },
+  "s12": {
+   "text": "2026-12-22T15:30Z finance.yahoo.com: Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months -- Cullinan Therapeutics, Inc. (NASDAQ:CGEM) announced updated Phase 1 results for CLN-978, its investigational CD19 T-cell engager. The data show deep, lasting disease remissions across heavily pretreated patients with rheumatoid arthritis (RA), systemic lupus erythematosus (SLE) and Sj\u00f6gren\u2019s disease (SjD). Single-dose results demonstrate durable clinical responses lasting beyon",
+   "url": "https://finance.yahoo.com/healthcare/articles/cullinans-stock-drops-even-early-153015885.html?.tsrc=rss"
+  },
+  "s16": {
+   "text": "2026-12-23T12:50Z www.just-food.com: Flowers Foods investor Hestia agitates for board change to spur turnaround -- Hestia holds an approximately 7.2% stake in the Nature\u2019s Own bread owner, making it Flowers Foods\u2019 third-largest shareholder.",
+   "url": "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/?.tsrc=rss"
+  },
+  "s17": {
+   "text": "2026-12-23T01:10Z finance.yahoo.com: Board Refresh Push Could Change The Case For Flowers Foods Stock -- On December 22, 2026, activist investor Hestia Capital Management issued an open letter urging governance, financial, and strategic changes at Flowers Foods, criticizing operational missteps, capital allocation, and board oversight while signaling readiness to nominate directors for the 2027 annual meeting. The confrontation over board refresh and accountability lands directly on Flowers Food",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/board-refresh-push-could-change-011014383.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-23T04:07Z stocktwits.com: Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure -- Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/synopsys-cadence-design-stocks-plunge-anthropic-s-new-claude-model-s-3-d-modeling-and-simulation-gains-add-to-pressure/cNdKJCFRaIF?.tsrc=rss"
+  },
+  "s20": {
+   "text": "2026-12-22T21:49Z finance.yahoo.com: FDA flags SharkNinja's CryoGlow face mask over injury reports -- Yahoo Finance Senior Reporter Brooke DiPalma and Julie Hyman discuss the FDA reportedly looking into two LED face masks sold by SharkNinja (SN), the Shark CryoGlow and the CryoGlow Plus, over reports of burns, blisters, and eye damage as the stock sinks.",
+   "url": "https://finance.yahoo.com/video/fda-flags-sharkninjas-cryoglow-face-mask-over-injury-reports-214937168.html?.tsrc=rss"
+  },
+  "s21": {
+   "text": "2026-12-22T19:51Z finance.yahoo.com: SharkNinja shares drop after FDA flags LED mask safety concerns -- Investing.com -- Shares of SharkNinja fell to session lows Tuesday, dropping roughly 5.5% after the U.S. Food and Drug Administration said it is evaluating safety concerns linked to the company\u2019s Shark CryoGlow and Shark CryoGlow Plus LED face masks.",
+   "url": "https://finance.yahoo.com/healthcare/articles/sharkninja-shares-drop-fda-flags-195119529.html?.tsrc=rss"
+  },
+  "s23": {
+   "text": "2026-12-23T02:27Z stocktwits.com: Trump Reportedly Says New Chip Export Legislation Could Harm US Industry \u2014 Photonic Stocks COHR, AAOI Worst Hit -- The President expressed concerns about the stock pressure from the new chip export curbs.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk?.tsrc=rss"
+  },
+  "s25": {
+   "text": "2026-12-22T19:11Z www.tikr.com: Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs -- Key TakeawaysCoherent fell 13% today after the House voted 331-0 to send chip-export curbs to President Trump, and Astera Labs and Applied Optoelectronics fell with it. The bill covers the most powerful AI chips and chipmaking tools.",
+   "url": "https://www.tikr.com/blog/coherent-sinks-13-astera-labs-down-7-as-house-unanimously-passes-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-chwf6vcw&.tsrc=rss"
+  },
+  "s27": {
+   "text": "2026-12-23T12:15Z finance.yahoo.com: Hub Group down 10% in after hours as Raymond James flags accounting uncertainty -- Investing.com -- Hub Group shares fell 10% in after-hours trading, compared with Tuesday\u2019s close of $20.54, after Raymond James downgraded the U.S. logistics provider, citing uncertainty surrounding an accounting review.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hub-group-down-10-hours-121514644.html?.tsrc=rss"
+  },
+  "s30": {
+   "text": "2026-12-22T18:01Z finance.yahoo.com: Xerox Stock Surges On Unexpected Twist -- An old-school technology could benefit from modern security threats.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-surges-unexpected-twist-180143300.html?.tsrc=rss"
+  },
+  "s31": {
+   "text": "2026-12-22T10:30Z beincrypto.com: Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom -- Xerox stock surged 42% as AI cyberattack fears revived paper backups, while weak fundamentals cloud its outlook.",
+   "url": "https://beincrypto.com/xerox-stock-rally-ai-cyberattack-fears/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+  },
+  "s32": {
+   "text": "2026-12-23T11:00Z www.trefis.com: Is AXTI Stock's Fall A Bargain Or A Warning? -- AXT shares fell 15% on Tuesday, December 22, giving back much of the bounce they had made since late November. After a year of big swings, a sharp down day can look like a chance to buy a fast-growing business for less. But has a fall like this usually been a bargain for AXT buyers, or a warning.",
+   "url": "https://www.trefis.com/stock/axti/articles/637892/is-axti-stock-s-fall-a-bargain-or-a-warning/2026-12-23?.tsrc=rss"
+  },
+  "s34": {
+   "text": "2026-12-22T16:30Z finance.yahoo.com: Perma-Fix Awarded First Task Order Under Hanford Liquid Mixed Low-Level Waste Master IDIQ Subcontract with Estimated Value of $5.3 Million -- Task order for the treatment and grouting of DFLAW liquid effluent at Perma-Fix Northwest begins January 1, 2027, the first day of the Master Subcontract\u2019s ordering periodATLANTA, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Perma-Fix Environmental Services, Inc. (Nasdaq: PESI) (\u201cPerma-Fix\u201d or the \u201cCompany\u201d) today announced that H",
+   "url": "https://finance.yahoo.com/healthcare/articles/perma-fix-awarded-first-task-163000303.html?.tsrc=rss"
+  },
+  "s36": {
+   "text": "2026-12-22T19:27Z finance.yahoo.com: Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business -- Shares rose 4.33% after the activist investor revealed a position and called for more business focus.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elliott-takes-amrize-stake-says-192705940.html?.tsrc=rss"
+  },
+  "s37": {
+   "text": "2026-12-22T16:08Z www.proactiveinvestors.com: Amrize shares climb as Elliott Management reveals significant stake -- Amrize (AMRZ:NYSE) shares rose 4% to $45.21 on Tuesday after activist investor Elliott Investment Management disclosed a significant stake in the building materials supplier and outlined plans to engage with its board. Elliott disclosed a 3.26% holding in Amrize, making it one of the...",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103989/amrize-shares-climb-as-elliott-management-reveals-significant-stake-1103989.html?.tsrc=rss"
+  },
+  "s44": {
+   "text": "2026-12-23T05:57Z finance.yahoo.com: Bitcoin Rallies After Anthropic Research on Quantum Threat -- Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html?.tsrc=rss"
+  },
+  "s46": {
+   "text": "2026-12-23T08:08Z finance.yahoo.com: MP Materials Stock And Other Rare Earth Shares In Focus As China Supply Risks Return -- Chip export limits, weaker U.S. consumer confidence and a sharp pullback in high profile AI stocks have pushed investors to rethink where the real bottlenecks sit in advanced technology. Supply of rare earths and critical minerals has moved back into the spotlight as manufacturers look beyond China for materials that keep data centers, electric motors and smartphones runni",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-stock-other-rare-080805745.html?.tsrc=rss"
+  },
+  "t1": {
+   "text": "the last note (2026-12-23T0436Z), theme \"Chips and China, the close: the bill is on the President's desk and he is hesitating; the three large machinery makers ended 5.6% to 5.9% lower, above their midday lows\": As the pages report it (t1; under read): chip stocks sank because Congress passed the export bill. The vote itself is now on record, not only in the press: the House Clerk's roll call 382 shows 331 to 0 with 101 not voting (case 516085c4). New this evening: the President said he has just"
+  },
+  "t2": {
+   "text": "the last note (2026-12-23T0436Z), theme 'Chip-design software fell the most and kept falling into the close: Cadence -13.9%, Synopsys -10.7%, PDF Solutions -10.0%; pages now give two causes, and the bill does not name their product': A page citing a brokerage names two causes: the chip bill, and Monday's release of AI models by Anthropic that are better at simulation, 3D models and circuit boards, near what these companies sell (s1; under read; t2). Anthropic also makes the AI agent that writes "
+  },
+  "t3": {
+   "text": "the last note (2026-12-23T0436Z), theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\": Pages tie the optical makers' fall to the bill and to China's possible answer (t3; under read), and the AI hosts' to a separate Commerce Department draft rule that would stop Chinese firms renting AI computing in the US, expected in a couple of weeks (under read)."
+  },
+  "t4": {
+   "text": "the last note (2026-12-23T0436Z), theme 'Minerals China controls: United States Antimony +36.2% and MP Materials +14.0%, both outside their 9-in-10 ranges; China has still named nothing': Pages tie the rise to the chance that China answers with minerals (t4; under read). Its commerce ministry promised measures and named none; its pause on rare-earth controls ends with the trade truce on January 10."
+  },
+  "t5": {
+   "text": "the last note (2026-12-23T0436Z), theme 'Oil and gas: crude +3.3% on the Red Sea and Hormuz, gas firmer on a colder forecast; oil producers about +2%, gas producers about +4.6%': Pages tie Tuesday's rise in crude to fighting between the Houthis and Saudi Arabia and to attacks near the Strait of Hormuz, and the rise in gas to colder weather models (under read)."
+  },
+  "t6": {
+   "text": "the last note (2026-12-23T0436Z), theme 'KB Home missed and guided low after the close; it fell about 3% to 4%, and the builders have not traded on it yet': Its own release (under read): orders down 24%, a quarter of orders cancelled, profit $1.07 a share against $1.55 a year before, and a first-quarter margin guided to 11.2% to 12.8%. A page puts the profit expected at $1.22."
+  },
+  "x:ASST": {
+   "text": "ASST: the market carried -0.3% (beta 1.44); bitcoin carried +6.8% (+1.44% per 1%, t 13.0); its industry (Finance Services, 34 stocks) moved -0.2%; left over after the market and its drivers +9.4%"
+  },
+  "z:AIOT": {
+   "text": "AIOT mosaic: at the close of 2026-12-21, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 1.0% (the usual stock: 0.4%; raised most by 4 late-filing notices in three years, 64% below its 52-week high); a restructuring or a write-off 0.7% (the usual stock: 0.3%); a sale of new shares 0.3% (the usual stock: 0.9%). A chance that a filing comes, not a direction (tests P1a-P3b, research/RESULTS.md)"
+  },
+  "z:HUBG": {
+   "text": "HUBG mosaic: at the close of 2026-12-21, before this move, the chance of the filing in the next 20 sessions: late or unreliable accounts 54.9% (the usual stock: 0.4%; raised most by 4 late-filing notices in a year, a quarterly or annual report 30 sessions overdue against its own habit); a restructuring or a write-off 0.7% (the usual stock: 0.3%; raised most by 61% below its 52-week high, 1 officer or director change in sixty sessions); a sale of new shares 0.0% (the usual stock: 0.9%). A chance "
+  }
+ },
+ "note": {
+  "backdrop": "Before Wednesday's open (read at 13:32Z, December 23). All moves here are since Monday's close, because Tuesday's closes came too late for a scan of that evening. The S&P 500 fund reads -0.2%, the Nasdaq 100 fund -1.2%, the Russell 2000 fund -0.5%, the VIX +1.2% (k). Nearly all of that is Tuesday's chip fall: against Tuesday's close the S&P 500 fund is +0.1% and the Nasdaq 100 fund -0.1% this morning (my reading at 13:36Z). Of 2,449 stocks 10 are outside their 9-in-10 range and 73 outside their 2-in-3 range (k). Oil is back at +0.1%, bitcoin +4.7%, gold -0.6%, the 10-year yield unchanged (d:oil, d:bitcoin, d:gold, d:10-year yield). Five industries are flagged as moving together: chip machinery -7.5%, chips -5.1%, circuit boards -4.1%, test instruments -3.5% and metal mining +3.6% (g:3559, g:3674, g:3672, g:3825, g:1000). The 8:30 a.m. data, read at the source: prices rose 3.8% over the year to November by the measure the Fed uses, against 3.7% expected by economists a page cites; the economy grew at a 4.3% annual rate in the third quarter, with consumer spending revised down; orders for long-lasting goods fell 1.6% in November, most of it transport equipment, and 0.2% without it (under read). My inference: inflation that is not falling keeps the January rise in rates alive (a page gives it an 85% chance), and the S&P 500 fund barely moved on it. The day's other scheduled events: new-home sales at 10 a.m., oil stocks at 10:30 a.m., and, as pages report it, a signing session at the White House at 4 p.m. New York time, which I could not confirm on an official schedule.",
+  "backdrop_evidence": [
+   "k",
+   "g:3559",
+   "g:3674",
+   "g:3672",
+   "g:3825",
+   "g:1000",
+   "d:oil",
+   "d:bitcoin",
+   "d:gold",
+   "d:10-year yield",
+   "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+   "https://www.tradingview.com/news/stocktwits:ce47659ba094b:0-dow-s-p-500-nasdaq-futures-slip-overnight-amid-chip-selloff-all-eyes-on-inflation-data-spcx-aglt-kodk-cohr-kbh-in-focus/",
+   "https://www.heygotrade.com/en/news/pce-data-tonight-after-nvidia-falls-4-6-percent-in-chip-selloff/"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-23T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-23T08:46:57Z",
+    "quote": "China is considering broad new rare earth export restrictions, including a possible outright ban",
+    "says": "Reuters exclusive: China is considering broad new limits on rare-earth exports, up to a ban, in answer to the chip bill, and one source says it also weighs extending its controls to foreign-made chipmaking equipment that contains Chinese rare earths. Reuters could not learn whether anything was decided. The wider rules of October 2025 are suspended under the trade truce and that suspension ends on January 10. China makes 91% of refined rare earths and 94% of sintered magnets.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T11:12:00Z",
+    "quote": "Trump said he is studying the bill in great detail but did not say whether he plans to veto it",
+    "says": "The President told the Wall Street Journal the chip bill could drive chip stocks down very substantially and would likely cause a trade war; only the most advanced chips should be shielded. He is studying it and did not say whether he will veto. Democrats would pass a new measure in January.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html"
+   },
+   {
+    "direction": "none",
+    "published": "2025-11-01T18:31:47Z",
+    "quote": "China will suspend the global implementation of the expansive new export controls on rare earths and related measures that it announced on October 9, 2025.",
+    "says": "The White House's own record of the 2025 truce: China suspends the controls announced on October 9, 2025.",
+    "tier": "reported",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-08-07T20:06:32Z",
+    "quote": "China is the primary source of supply of certain rare earth elements critical to the manufacture of certain of our products",
+    "says": "Lam's annual report: China is the main source of certain rare earths critical to some of its products; China's controls also cover goods made elsewhere with its rare earths.",
+    "ticker": "LRCX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11T21:26:52Z",
+    "quote": "the Chinese government has previously implemented export controls on the export of rare earth minerals that are used in certain of our products",
+    "says": "Applied Materials' annual report: China's earlier controls cover rare earths used in some of its products.",
+    "ticker": "AMAT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T11:58:24Z",
+    "quote": "Why are MP Materials, USA Rare Earth stocks rallying again on Wednesday?",
+    "says": "USA Rare Earth and MP Materials up more than 5% before the open after +7% and +14% on Tuesday; the Pentagon would go on allowing Chinese critical minerals in exceptional circumstances after January 1.",
+    "tier": "reported",
+    "url": "https://invezz.com/news/2026/12/23/why-are-mp-materials-usa-rare-earth-stocks-rallying-again-on-wednesday/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T05:30:49Z",
+    "quote": "as shares of computer chip equipment maker Tokyo Electron fell 2.5% and testing equipment maker Advantest slumped 6%",
+    "says": "Asia: the Nikkei -1.3%, Tokyo Electron -2.5%, Advantest -6%; Brent crude down about 3% later in the day.",
+    "tier": "reported",
+    "url": "https://www.ksat.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-21T20:00:00Z",
+    "quote": "OpenAI demonstrated the capabilities of GPT-Ada by having it design a RISC-V CPU core from scratch",
+    "says": "OpenAI launched a program on Monday, December 21 with a model it had design a processor core from a written specification; AMD is among the first users.",
+    "tier": "reported",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T10:35:29Z",
+    "quote": "The announcement came Monday afternoon, when Cadence fell only 0.59% and Synopsys 1.73%.",
+    "says": "Cadence fell three times as far as Nvidia and kept falling after chip stocks had stopped. OpenAI's own figures are from simulation, not finished chips. China is 16% of Cadence's quarterly revenue and about 10% of Synopsys's yearly revenue. The page adds what does not fit: the announcement came on Monday afternoon, when Cadence fell only 0.59%.",
+    "tier": "reported",
+    "url": "https://www.financialmarkets.com/article/cadence-fell-three-times-as-far-as-nvidia-and-kept-falling-after-chip-stocks-had"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T01:00:00Z",
+    "quote": "Cadence launched Maestro, its own family of chip design models",
+    "says": "Synopsys is paid a subscription by OpenAI and shares revenue with it; Cadence answered with its own family of chip-design models.",
+    "tier": "reported",
+    "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-09-30T18:29:00Z",
+    "quote": "The agreement includes a revenue sharing arrangement and go-to-market collaboration to jointly make GPT-Synopsys available to customers worldwide.",
+    "says": "The two companies' own release: a multi-year agreement with shared revenue for a chip-design model.",
+    "ticker": "SNPS",
+    "tier": "reported",
+    "url": "https://www.prnewswire.com/news-releases/openai-and-synopsys-announce-gpt-synopsys-frontier-intelligence-to-revolutionize-chip-design-302894874.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T09:21:12Z",
+    "quote": "By early Wednesday it was back near $47,300.",
+    "says": "Bitcoin jumped from about $45,500 to $49,500 in two hours on Tuesday after research notes by Anthropic (the company that makes the agent writing this) on protecting it from quantum computers, and was back near $47,300 by early Wednesday. The notes do not say bitcoin is safe.",
+    "tier": "reported",
+    "url": "https://financefeeds.com/why-is-bitcoin-up-today-anthropic-quantum-notes-btc-price/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T02:41:35Z",
+    "quote": "Oil prices fell on Wednesday after US President Donald Trump said there were no plans to attack",
+    "says": "Oil fell after the President said there was no plan to attack Iran, a day after prices rose more than 3% on attacks on Saudi facilities and tankers in the Strait of Hormuz.",
+    "tier": "reported",
+    "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-slightly-after-trump-says-no-immediate-plan-to-attack-iran-126122300083_1.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T12:38:13Z",
+    "quote": "SpaceX is set to spend about $250bn on Nvidia chips next year, a source told the paper.",
+    "says": "The New York Times, as this page reports it: SpaceX is set to spend about $250 billion on Nvidia chips next year, roughly a third of projected sales, and got larger rebates than all other customers together in some quarters. One unnamed source; not confirmed.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T04:34:31Z",
+    "quote": "headline PCE is expected to be flat month over month and up 3.7% year over year",
+    "says": "Consumer confidence fell 10.2 points to 92.2 in December. Economists expected the Fed's price measure up 3.7% over the year.",
+    "tier": "reported",
+    "url": "https://www.tradingview.com/news/stocktwits:ce47659ba094b:0-dow-s-p-500-nasdaq-futures-slip-overnight-amid-chip-selloff-all-eyes-on-inflation-data-spcx-aglt-kodk-cohr-kbh-in-focus/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T06:00:00Z",
+    "quote": "Traders see an 85% chance of a Fed rate hike in January",
+    "says": "Traders see an 85% chance of a January rise in rates, by the CME's tool as the page cites it.",
+    "tier": "reported",
+    "url": "https://www.heygotrade.com/en/news/pce-data-tonight-after-nvidia-falls-4-6-percent-in-chip-selloff/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T13:30:00Z",
+    "quote": "From the same month one year ago, the PCE price index for November increased 3.8 percent.",
+    "says": "The government's release: the PCE price index +0.1% in November and +3.8% over the year.",
+    "tier": "reported",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T13:30:00Z",
+    "quote": "Upward revisions to investment and exports were offset by a downward revision to consumer spending.",
+    "says": "The government's release: third-quarter growth 4.3% a year; consumer spending revised down.",
+    "tier": "reported",
+    "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T13:30:00Z",
+    "quote": "Excluding transportation, new orders decreased 0.2 percent.",
+    "says": "The Census Bureau's release: orders for durable goods -1.6% in November, -0.2% without transport.",
+    "tier": "reported",
+    "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T11:17:56Z",
+    "quote": "A direct connection to quantum shares has not been established.",
+    "says": "On Tuesday's fall in quantum stocks: perhaps profit-taking; no direct link to the chip bill established.",
+    "ticker": "IONQ",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T12:15:14Z",
+    "quote": "In February, Hub disclosed that purchased transportation expenses and accounts payable were understated by $77 million",
+    "says": "The brokerage Raymond James lowered its rating on Hub Group and dropped its price target over the accounting review; the company said in February that costs were understated by $77 million over three quarters of 2025.",
+    "ticker": "HUBG",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hub-group-down-10-hours-121514644.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T12:50:12Z",
+    "quote": "Last month, Flowers Foods cut its full-year 2026 sales forecast for a second time",
+    "says": "Hestia holds about 7.2% of Flowers Foods and wants new directors; it is prepared to go to shareholders in the spring. The company cut its sales forecast for a second time last month.",
+    "ticker": "FLO",
+    "tier": "reported",
+    "url": "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T21:10:00Z",
+    "quote": "Net orders totaled 1,827 for the quarter, representing a 24% decline.",
+    "says": "KB Home's release: fourth-quarter revenue $1.54 billion, down 9%; profit $1.07 a share against $1.55; net orders down 24%; cancellations 25% of orders against 18%; housing margin before charges 15.3%; first-quarter margin guided to 11.2% to 12.8%, which it expects to be the low point of the year.",
+    "ticker": "KBH",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T19:00:00Z",
+    "quote": "including eye irritation and damage, vision changes including impairment, skin burns and blisters, scarring and skin discoloration",
+    "says": "The FDA's own notice: it is evaluating reports of serious complications with SharkNinja's CryoGlow masks, among them eye damage, vision changes, burns and scarring; how often they happen is not known. The notice asks for reports; it announces no recall.",
+    "ticker": "SN",
+    "tier": "reported",
+    "url": "https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-22T20:08:07Z",
+    "quote": "Stephens upgraded Trex (TREX) to Overweight from Equal-Weight",
+    "says": "The brokerage Stephens raised its rating on Trex.",
+    "ticker": "TREX",
+    "tier": "opinion",
+    "url": "https://www.quantisnow.com/insight/trex-upgraded-by-stephens-with-a-new-price-target-6838486"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-22T18:01:43Z",
+    "quote": "Xerox has yet to disclose a material increase in customer orders directly attributable to cybersecurity concerns",
+    "says": "Xerox's rise follows a Wall Street Journal report that some businesses keep paper records in case of cyber attacks; about 47% of its tradable shares are sold short, so buying back by short sellers may be part of it; the company has disclosed no jump in orders.",
+    "ticker": "XRX",
+    "tier": "opinion",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-surges-unexpected-twist-180143300.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Little changed since Tuesday's fall. Debt close to its market value and a history of late filings make a sudden change at the top cost more. My inference.",
+    "cause": "Powerfleet -21.2%: its filing on Monday evening said the chief executive is leaving, with an interim one named (f:AIOT:1).",
+    "evidence": [
+     "m:AIOT",
+     "f:AIOT:1",
+     "n:AIOT",
+     "z:AIOT"
+    ],
+    "kind": "verified",
+    "t": "AIOT"
+   },
+   {
+    "beneath": "Autoimmune diseases are treated for years, so safety weighs more than it would for a late-stage cancer drug. My inference.",
+    "cause": "Cullinan -16.6% after early trial results on Tuesday (f:CGEM:1): lasting remissions, and a severe neurological side effect that worried investors, as a trade page puts it (s11).",
+    "evidence": [
+     "m:CGEM",
+     "f:CGEM:1",
+     "s11",
+     "s12"
+    ],
+    "kind": "verified",
+    "t": "CGEM"
+   },
+   {
+    "beneath": "The fund gains if the price rises, so its view is an interested one. It says it will go to shareholders in the spring if the board does not engage. The company cut its sales forecast twice this year.",
+    "cause": "Flowers Foods +17.8%: an activist fund, Hestia Capital, disclosed about 7.2% and asked for new directors (s16).",
+    "evidence": [
+     "m:FLO",
+     "s16",
+     "s17",
+     "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/"
+    ],
+    "kind": "reported",
+    "t": "FLO"
+   },
+   {
+    "beneath": "Without an auditor who has accepted the work, overdue accounts get later. My inference. The engine's mosaic had flagged late or unreliable accounts before this (z:HUBG).",
+    "cause": "Hub Group -10.1%, and about -11% against Tuesday's close: its auditor will not stand again (f:HUBG:1), and a brokerage lowered its rating this morning over the accounting review (s27).",
+    "evidence": [
+     "m:HUBG",
+     "f:HUBG:1",
+     "s27",
+     "z:HUBG",
+     "https://finance.yahoo.com/markets/stocks/articles/hub-group-down-10-hours-121514644.html"
+    ],
+    "kind": "verified",
+    "t": "HUBG"
+   },
+   {
+    "beneath": "The company has reported no rise in orders that I found. With nearly half its tradable shares sold short, buying back can carry it far either way.",
+    "cause": "Xerox +30.8%, and about +12% against Tuesday's close in steady trades: pages tie it to a report that some businesses keep paper records against cyber attacks, and to short sellers (s30, s31).",
+    "evidence": [
+     "m:XRX",
+     "s30",
+     "s31",
+     "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-surges-unexpected-twist-180143300.html"
+    ],
+    "kind": "reported",
+    "t": "XRX"
+   },
+   {
+    "beneath": "No recall was announced. The price fears one, and lawsuits; my inference.",
+    "cause": "SharkNinja -7.2%: the FDA is evaluating reports of injuries from its CryoGlow face masks (its own notice, under read).",
+    "evidence": [
+     "m:SN",
+     "s20",
+     "s21",
+     "https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety"
+    ],
+    "kind": "verified",
+    "t": "SN"
+   },
+   {
+    "beneath": "The same pattern as Flowers Foods: an interested holder's view, not a change in the business.",
+    "cause": "Amrize +5.7%: the activist fund Elliott disclosed a stake and asked for more focus (s36, s37).",
+    "evidence": [
+     "m:AMRZ",
+     "s36",
+     "s37"
+    ],
+    "kind": "reported",
+    "t": "AMRZ"
+   },
+   {
+    "beneath": "A small sum; the price reads it as the larger subcontract starting. My inference.",
+    "cause": "Perma-Fix +10.3%: its first task order under the Hanford waste subcontract, about $5.3 million (f:PESI:1, s34).",
+    "evidence": [
+     "m:PESI",
+     "f:PESI:1",
+     "s34"
+    ],
+    "kind": "verified",
+    "t": "PESI"
+   },
+   {
+    "beneath": "An opinion, not an event; the flag rests on thin trades overnight.",
+    "cause": "Trex +8.6%: the brokerage Stephens raised its rating on Tuesday (under read).",
+    "evidence": [
+     "m:TREX",
+     "https://www.quantisnow.com/insight/trex-upgraded-by-stephens-with-a-new-price-target-6838486"
+    ],
+    "kind": "reported",
+    "t": "TREX"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Against Tuesday's close Lam reads -2%, KLA and Applied about -1.5%, Teradyne -1.3%, Nvidia flat (my reading, 13:36Z); in Asia Tokyo Electron fell 2.5% and Advantest 6%. That is small beside Tuesday's fall. The simplest answer for China needs no new law: the wider rules it wrote in October 2025 are only suspended, and the suspension ends on January 10; letting it lapse is enough (my inference). I looked at that episode in the bank's prices: on October 10, 2025, the session after those rules came out, Lam fell 6.8%, KLA 6.7% and MP Materials rose 8.4%; a week after the rules Lam was back where it had been. One mixed episode, not a pattern.",
+    "cause": "Two reports overnight pull in opposite directions. The President said the bill could cause a trade war and is studying it, which makes a signature less sure. Reuters reported that China is considering a rare-earth ban and controls on foreign-made chip machinery that contains Chinese rare earths; nothing is decided as far as Reuters could learn.",
+    "evidence": [
+     "k",
+     "g:3559",
+     "g:3674",
+     "g:3825",
+     "c4",
+     "m:TER",
+     "m:MPWR",
+     "m:ENTG",
+     "t1",
+     "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+     "https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html",
+     "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+     "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+     "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+     "https://www.ksat.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+    ],
+    "kind": "reported",
+    "mechanism": "The bill would cost the machinery makers sales in China. China's answer would cost them parts: Lam's annual report says China is the main source of certain rare earths critical to some of its products, and Applied Materials' report says the same kind of thing. So a dead bill helps them and a Chinese answer hurts them, and this morning the second is the fresher news. That last step is my inference.",
+    "members": [
+     "LRCX",
+     "KLAC",
+     "AMAT",
+     "TER",
+     "ENTG",
+     "MPWR",
+     "ONTO"
+    ],
+    "name": "Chips and China: the President leans against the bill, China is reported to weigh a rare-earth ban and controls on chip machinery, and the machinery makers are lower again",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+      ],
+      "t": "GM",
+      "why": "Electric motors use rare-earth magnets, so a ban would reach carmakers too. Untested; GM is about flat this morning."
+     },
+     {
+      "evidence": [
+       "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+      ],
+      "t": "F",
+      "why": "The same channel. Untested; about flat this morning."
+     }
+    ],
+    "watch": "4 p.m. New York, if the signing session is held. Signed: China's answer becomes likely, so the machinery makers lose on both sides. Vetoed or left: they should win back a good part of their fall since Friday; if they do not, the fall was not about the bill. A Chinese announcement naming equipment would confirm the parts channel; an extension of the truce past January 10 would kill it."
+   },
+   {
+    "beneath": "Three things fit it. The shape: on Tuesday Cadence opened 2.3% lower and slid all day to -13.9%, while Lam opened 6.8% lower and ended -5.8% (my reading of five-minute prices). The size: China is 16% of Cadence's quarterly revenue and about 10% of Synopsys's yearly revenue, smaller than at the machinery makers, yet the fall was larger. The order: Synopsys, which shares revenue with OpenAI, fell less than Cadence, which built its own models. Against it: the news was out on Monday afternoon and Cadence hardly moved then, and OpenAI's figures come from its own simulation.",
+    "cause": "On Monday OpenAI showed a model that designed a processor core from a written specification. Last night's note named only a new model by Anthropic, the company that makes the agent writing this, and gave the bill the larger share. I now think fear of AI doing the design work is the larger part. Neither company has said so.",
+    "evidence": [
+     "c2",
+     "m:CDNS",
+     "m:SNPS",
+     "p:CDNS~SNPS",
+     "s1",
+     "s2",
+     "t2",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+     "https://www.financialmarkets.com/article/cadence-fell-three-times-as-far-as-nvidia-and-kept-falling-after-chip-stocks-had",
+     "https://www.eetimes.com/four-giants-and-a-wedding/",
+     "https://www.prnewswire.com/news-releases/openai-and-synopsys-announce-gpt-synopsys-frontier-intelligence-to-revolutionize-chip-design-302894874.html"
+    ],
+    "kind": "inferred",
+    "mechanism": "Cadence and Synopsys rent out the software engineers use to design chips. If a model does the engineers' work, there may be fewer seats to rent. That is the fear, not a fact: the models still use these companies' tools.",
+    "members": [
+     "CDNS",
+     "SNPS",
+     "PDFS"
+    ],
+    "name": "Chip-design software, a correction: last night I leaned on the bill and missed OpenAI's Monday launch; the AI story now looks like the larger part",
+    "watch": "Whether they move with the machinery makers on the White House's news. This morning they do not: Cadence and Synopsys are flat to slightly up while the machinery makers fall. If the bill dies and these two jump with the chips, the bill was the larger part after all."
+   },
+   {
+    "beneath": "China refines 91% of rare earths and makes 94% of sintered magnets, so a ban would bite. The morning's move sorts them the way the report would: the rare-earth names rose again against Tuesday's close (MP +5.8%, USA Rare Earth +7.3%, Energy Fuels +5.7%) while United States Antimony, whose metal the report is not about, added under 1% (my reading). The other side: on October 13, 2025 USA Rare Earth rose 18.6%, and four sessions later it stood 10.7% below its price of October 9.",
+    "cause": "The Reuters report that China weighs a rare-earth ban, on top of Tuesday's rise on the chance of such an answer.",
+    "evidence": [
+     "c5",
+     "g:1000",
+     "m:MP",
+     "m:UAMY",
+     "p:MP~UAMY",
+     "s46",
+     "t4",
+     "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+     "https://invezz.com/news/2026/12/23/why-are-mp-materials-usa-rare-earth-stocks-rallying-again-on-wednesday/",
+     "https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+    ],
+    "kind": "reported",
+    "mechanism": "If China stops selling, the few producers outside China can charge more and governments have more reason to back them.",
+    "members": [
+     "MP",
+     "UAMY",
+     "USAR",
+     "UUUU"
+    ],
+    "name": "Rare earths and other minerals China controls: MP Materials +19.5%, United States Antimony +36.2%, USA Rare Earth +14.6%, Energy Fuels +10.7%",
+    "watch": "Last night's test, that they move against the machinery makers, holds so far this morning. Kill: China extends the pause, or the truce talks go on as if nothing happened."
+   },
+   {
+    "beneath": "A report this morning shows how narrow the base is: SpaceX is said to plan about $250 billion of Nvidia chips next year, roughly a third of projected sales, after larger rebates than all other customers together. One unnamed source. If true, the whole chain leans on a few buyers. IonQ has a cause of its own too: a holder registered 3,450,179 shares to sell, which brings the company no money; and a page says no link between the bill and quantum stocks has been established.",
+    "cause": "They fell on Tuesday with the chip stocks and are a little lower again this morning, though the bill does not name what they sell.",
+    "evidence": [
+     "c3",
+     "m:COHR",
+     "m:AXTI",
+     "m:IONQ",
+     "f:IONQ:1",
+     "f:IONQ:2",
+     "s23",
+     "s25",
+     "s32",
+     "t3",
+     "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
+     "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Their sales hang on how much the large buyers spend. The bill touches that only at the edges, so I read this as money leaving a crowded trade rather than lost orders (my inference; no company has reported a cut).",
+    "members": [
+     "COHR",
+     "AXTI",
+     "LITE",
+     "IONQ",
+     "NVDA"
+    ],
+    "name": "The AI build-out's suppliers have not bounced: Coherent -13.3%, AXT -15.7%, Lumentum -9.3%, IonQ -10.0%",
+    "watch": "Whether the large buyers stay up while the suppliers stay down for a second day. Kill: a large buyer cuts its spending plan, which would make it lost orders after all."
+   },
+   {
+    "beneath": "Crude is +0.1% since Monday (d:oil), so the attacks' premium lasted a day. Against Tuesday's close Kosmos reads -2.9%, Occidental -1.3%, ConocoPhillips and Devon -1.1%, Chevron -0.6% (my reading). Kosmos's early trades ran from -6.4% to -0.6%, so its figure is loose.",
+    "cause": "The President said there is no plan to attack Iran, a day after attacks on Saudi facilities and on tankers had lifted prices by more than 3%.",
+    "evidence": [
+     "d:oil",
+     "t5",
+     "https://www.business-standard.com/markets/commodities/oil-prices-fall-slightly-after-trump-says-no-immediate-plan-to-attack-iran-126122300083_1.html",
+     "https://www.ksat.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/"
+    ],
+    "kind": "reported",
+    "mechanism": "A lower oil price is less revenue for producers on the same barrels.",
+    "members": [
+     "OXY",
+     "COP",
+     "DVN",
+     "KOS",
+     "CVX"
+    ],
+    "name": "Oil gave back all of Tuesday's rise and the producers slip",
+    "watch": "Last night's test was whether crude keeps the rise through Wednesday: it did not. Next: the government's oil stocks at 10:30 a.m., and any new attack."
+   },
+   {
+    "beneath": "The others are calm: Lennar +0.3%, PulteGroup -0.3%, NVR +0.5% against Tuesday's close (my reading). So the price treats this as KB Home's own trouble for now. An inflation figure that is not falling does not help mortgage rates; my inference.",
+    "cause": "KB Home's own release on Tuesday evening missed and guided low; the stock reads about -2.8% before the open.",
+    "evidence": [
+     "t6",
+     "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+     "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    ],
+    "kind": "verified",
+    "mechanism": "Its orders fell 24% in the quarter (its release), so it has fewer homes to deliver in the coming quarters and less room to hold prices. The last step is my inference.",
+    "members": [
+     "KBH",
+     "LEN",
+     "PHM",
+     "NVR"
+    ],
+    "name": "KB Home's report session: a miss and low guidance, and the builders get a second test at 10 a.m.",
+    "watch": "New-home sales at 10 a.m. New York and KB Home's close. My paper call from Tuesday, KB Home up by today's close at 53%, is judged at 4 p.m.; it starts behind."
+   },
+   {
+    "beneath": "Bitcoin is +4.7% since Monday; Strategy moved about what its past rate implies and Strive far more (r:bitcoin). A jump of this speed is partly short sellers buying back, as pages say; the notes themselves do not say bitcoin is safe.",
+    "cause": "Bitcoin jumped on Tuesday evening after research notes by Anthropic, the company that makes the agent writing this, on protecting it from quantum computers, and kept about half of the jump.",
+    "evidence": [
+     "d:bitcoin",
+     "r:bitcoin",
+     "m:ASST",
+     "x:ASST",
+     "s44",
+     "https://financefeeds.com/why-is-bitcoin-up-today-anthropic-quantum-notes-btc-price/"
+    ],
+    "kind": "reported",
+    "mechanism": "Both hold bitcoin with borrowed or preferred money, so they move more than it does.",
+    "members": [
+     "MSTR",
+     "ASST"
+    ],
+    "name": "Bitcoin's holders keep Tuesday evening's gain: Strive +16.0%, Strategy +7.0%",
+    "watch": "Whether bitcoin holds above Monday's level when American trading starts."
+   }
+  ],
+  "threads": [
+   "Last night's tests so far. Minerals against machinery makers: opposite this morning, as expected. Oil keeping its rise: failed. Design software: moved apart from the machinery makers, which fits the AI reading. KB Home, the bill and the power producers: open until today's close; the power producers still have not reacted to the auction.",
+   "Cases opened today: 7d4743f8 (China's reported plan: press only; that the October 2025 rules exist and are suspended: on record), 27b3f4fa (Lam's dependence on Chinese rare earths: first-hand), ff9a8b78 (the AI story behind Cadence's fall: the cause itself unverified).",
+   "A lead closed: Marvell's registration for the Lumentum purchase took effect on Tuesday, and both companies vote on February 9, 2027 (case d7273adb).",
+   "Tuesday's closes had still not been posted by the price service at 13:38Z, so there is no scan of Tuesday, and there will not be one: the engine's cut-off for writing it has passed.",
+   "Calendar. Today: new-home sales 10 a.m., oil stocks 10:30 a.m., the reported signing session 4 p.m. New York. Thursday December 24: a short session to 1 p.m.; my paper call on Lam's size is judged then. Friday closed. January 2: the bill's ten days run out by my count. January 3: this Congress ends. January 10: the truce and China's pause on its rare-earth rules end."
+  ],
+  "unexplained": [
+   {
+    "t": "FORR",
+    "tried": "Forrester -10.9%: no filing, no story; one overnight price."
+   },
+   {
+    "t": "BSET",
+    "tried": "Bassett Furniture -9.4%: no filing, no story; one overnight price."
+   },
+   {
+    "t": "WH",
+    "tried": "Wyndham +5.9%: no filing since Monday, no story, a web search found nothing. It traded in only four different minutes this morning, all at one price, so it may be a stray trade."
+   },
+   {
+    "t": "ROCK",
+    "tried": "Gibraltar -9.5%: no filing, no story; one single trade this morning. Probably a stray print; the open will tell."
+   },
+   {
+    "t": "MED",
+    "tried": "Medifast +6.9%: no filing, no story."
+   },
+   {
+    "t": "BAND",
+    "tried": "Bandwidth +12.3%: no filing; a page looked for company news and found none."
+   },
+   {
+    "t": "RILY",
+    "tried": "BRC Group -11.4%: an amended registration for its debt exchange was filed on Monday; I found nothing in the part I read that explains the price."
+   },
+   {
+    "t": "BFLY",
+    "tried": "Butterfly Network -9.7%: no company news found."
+   },
+   {
+    "t": "DNA",
+    "tried": "Ginkgo -12.1%: no company news found; it moves with Butterfly."
+   },
+   {
+    "t": "AGEN",
+    "tried": "Agenus -11.9%: the only headline is a new officer (s26), which does not explain a fall; its last trade was at 4:45 a.m."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-23T13:48:08Z",
+ "sourced": {
+  "AIOT": "the company's own filing or release",
+  "AMRZ": "press only",
+  "Bitcoin's holders keep Tuesday evening's gain: Strive +16.0%, Strategy +7.0%": "press only",
+  "CGEM": "the company's own filing or release",
+  "Chip-design software, a correction: last night I leaned on the bill and missed OpenAI's Monday launch; the AI story now looks like the larger part": "the company's own filing or release",
+  "Chips and China: the President leans against the bill, China is reported to weigh a rare-earth ban and controls on chip machinery, and the machinery makers are lower again": "an independent record",
+  "FLO": "press only",
+  "HUBG": "the company's own filing or release",
+  "KB Home's report session: a miss and low guidance, and the builders get a second test at 10 a.m.": "an independent record",
+  "Oil gave back all of Tuesday's rise and the producers slip": "press only",
+  "PESI": "the company's own filing or release",
+  "Rare earths and other minerals China controls: MP Materials +19.5%, United States Antimony +36.2%, USA Rare Earth +14.6%, Energy Fuels +10.7%": "an independent record",
+  "SN": "an independent record",
+  "TREX": "press only",
+  "The AI build-out's suppliers have not bounced: Coherent -13.3%, AXT -15.7%, Lumentum -9.3%, IonQ -10.0%": "the company's own filing or release",
+  "XRX": "press only"
+ }
+}

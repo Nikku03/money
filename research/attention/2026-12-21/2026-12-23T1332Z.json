@@ -1,0 +1,816 @@
+{
+ "check": "2026-12-23T1332Z",
+ "asof": "2026-12-21",
+ "built_at": "2026-12-23T13:40:31Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 120,
+ "focus": [
+  {
+   "t": "IONQ",
+   "company": "IonQ, Inc.",
+   "move": -0.10019321004692228,
+   "z": -1.8227841940861544,
+   "wave": 0.28255847096443176,
+   "mover": true,
+   "score": 0.6405951619068128,
+   "parts": {
+    "surprise": 0.132,
+    "unexplained": 0.945,
+    "news": 0.8,
+    "reach": 0.877,
+    "against": 0.702,
+    "memory": 1.0,
+    "fragile": 0.407
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed 8-K 3.02 at 2026-12-22T11:02Z",
+    "filed share-sale filing (424B7) at 2026-12-22T11:03Z",
+    "5 stories name it",
+    "25 stocks moved closely with it over the year",
+    "moved against its wave (-1.8 usual days against a wave of +0.3)",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\"",
+    "chance of a restructuring or a write-off 1.1% against 0.3% usually"
+   ],
+   "attention": 0.07340410249078179,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 3.02",
+     "at": "2026-12-22T11:02:15Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/1824920/000119312526506080 Parent Directory Name Size Last Modified 0001193125-26-506080-index-headers.html 2026-12-22 06:02:15 0001193125-26-506080-index.html 2026-12-22 06:02:15 0001193125-26-506080.txt 2026-12-22 06:02:15 0001193125-26-506080.zip 2026-12-22 06:02:15 0001193125-26-506080-index.json 2026-12-22 06:02:15 0001193125-26-506080-xbrl.zip 11315 2026-12-22 06:02:15 FilingSummary.xml 1653 2026-12-22 06:02:15 img1365411_0.jpg 15584 2026-12-22 06:02:15 ionq-20261222.htm 52329 2026-12-22 06:02:15 ionq-20261222.xsd 24993 2026-12-22 06:02:15 ionq-20261222_htm.xml 4741 2026-12-22 06:02:15 ionq-ex5_1.htm 25176 2026-12-22 06:02:15 MetaLinks.json 17872 2026-12-22 06:02:15 R1.htm 39689 2026-12-22 06:02:15 report.css 2766 2026-12-22 06:02:15 Show.js 1084 2026-12-22 06:02:15 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    },
+    {
+     "what": "share-sale filing (424B7)",
+     "at": "2026-12-22T11:03:40Z",
+     "title": "Table of Contents",
+     "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506084/ionq-20261222.htm",
+     "key": [
+      "Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) under the symbol \u201cIONQ.\u201d On December 21, 2026, the last sale price of our common stock as reported on the NYSE was $36.23 per share."
+     ],
+     "text": "424B7 1 ionq-20261222.htm 424B7 Table of Contents Filed Pursuant to Rule 424(b)(7) Registration No. 333-285279 PROSPECTUS SUPPLEMENT (To Prospectus dated February 26, 2025) Up to 3,450,179 Shares Common Stock This prospectus supplement relates to the resale from time to time by the selling stockholder referenced in this prospectus supplement (the \u201cselling stockholder\u201d) of up to 3,450,179 shares of common stock, par value $0.0001 per share (the \u201ccommon stock\u201d), of IonQ, Inc. (\u201cIonQ,\u201d \u201cwe,\u201d \u201cour\u201d and \u201cus\u201d). We will not receive any proceeds from the sale of the shares of our common stock offered by this prospectus supplement. The selling stockholder may sell the shares on any national securities exchange on which the shares may be listed at the time of sale, on the over-the-counter market, in one or more transactions otherwise than on these exchanges, such as privately negotiated transactions, or using a combination of these methods, and at fixed prices, at prevailing market prices at the time of the sale, at varying prices determined at the time of sale, or at negotiated prices. See \u201cPlan of Distribution\u201d beginning on page S-10 of this prospectus supplement for more information about how the selling stockholder may sell or otherwise dispose of its shares using this prospectus supplement. The selling stockholder may sell any, all or none of the shares offered by this prospectus supplement and we do not know if, when or in what amounts the selling stockholder may sell its shares hereunder. Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) under the symbol \u201cIONQ.\u201d On December 21, 2026, the last sale price of our common stock as reported on the NYSE was $36.23 per share. Investing in our common stock involves risks. You should read carefully this prospectus supplement, the accompanying prospectus, and the documents incorporated by reference in this prospectus supplement and the accompanying prospectus before you invest. See \u201cRisk Factors\u201d beginning on page S-4 of this prospectus supplement, page 4 of the accompanying prospectus and \u201cItem 1A\u2014Risk Factors\u201d of our most recent annual report on Form 10-K and quarterly reports on Form 10-Q that are incorporated by reference in this prospectus supplement, before making a decision to invest in our common stock. Neither the Securities and Exchange Commission nor any state securities commission has approved or disapproved of these securities or passed upon the adequacy or accuracy of this prospectus supplement. Any representation to the contrary is a criminal offense. The date of this prospectus supplement is December 22, 2026. Table of Contents TABLE OF CONTENTS Prospectus Supplement Page ABOUT THIS PROSPECTUS SUPPLEMENT S-ii PROSPECTUS SUPPLEMENT SUMMARY S-1 THE OFFERING S-3 RISK FACTORS S-4 FORWARD-LOOKING STATEMENTS S-6 USE OF PROCEEDS S-8 SELLING STOCKHOLDER S-9 PLAN OF DISTRIBUTION S-10 LEGAL MATTERS S-12 EXPERTS S-13 WHERE YOU CAN FIND MORE INFORMATION S-14 INCORPORATION BY REFERENCE S-15 Prospectus Page ABOUT THIS PROSPECTUS ii PROSPECTUS SUMMARY 1 RISK FACTORS 4 FORWARD-LOOKING STATEMENTS 5 USE OF PROCEEDS 6 SELLING STOCKHOLDERS 7 DESCRIPTION OF CAPITAL STOCK 8 DESCRIPTION OF DEBT SECURITIES 9 DESCRIPTION OF DEPOSITARY SHARES 17 DESCRIPTION OF WARRANTS 20 DESCRIPTION OF SUBSCRIPTION RIGHTS 21 DESCRIPTION OF PURCHASE CONTRACTS 22 DESCRIPTION OF UNITS 23 PLAN OF DISTRIBUTION 24 LEGAL MATTERS 26 EXPERTS 26 WHERE YOU CAN FIND MORE INFORMATION 27 INCORPORATION BY REFERENCE 28 S-i Table of Contents ABOUT THIS PROSPECTUS SUPPLEMENT This document is in two parts. The first part is this prospectus supplement, which describes the specific terms of this offering and also adds to and updates information contained in the accompanying prospectus and the documents incorporated by reference into this prospectus supplement and the accompanying prospectus. The second part is the accompanying prospectus, dated February 26, 2025, which gives more general information, some of which may not apply to this offering. Generally, when we refer to this prospectus, we are referring to both the prospectus supplement and the accompanying prospectus. In this prospectus supplement, as permitted by law, we \u201cincorporate by reference\u201d information from other documents that we file with the Securities and Exchange Commission (the \u201cSEC\u201d). This means that we can disclose important information to you from those documents which we may file with the SEC from time to time. The information incorporated by reference is considered to be a part of this prospectus supplement and the accompanying prospectus and should be read with the same care. When we update the information contained in documents that have been incorporated by reference by making future filings with the SEC, the information included or incorporated by reference in this prospectus supplement is considered to be automatically updated and superseded. In other words, in case of a conflict or inconsistency between information contained in this prospectus supplement and information in the accompanying prospectus or incorporated by reference into this prospectus supplement, you should rely on the information contained in the document that was filed later. You should not consider any information in this prospectus supplement or the accompanying prospectus to be investment, legal or tax advice. You should consult your own counsel, accountants and other advisers for legal, tax, business, financial and related advice regarding the purchase of shares of our common stock offered by this prospectus supplement. If the description of the offering varies between this prospectus supplement and the accompanying prospectus, you should rely on the information contained in this prospectus supplement. You should rely only on the information contained or incorporated by reference in this prospectus supplement and the accompanying prospectus. We have not, and the selling stockholder has not, authorized anyone to provide you with"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/technology/articles/why-ionq-rigetti-d-wave-111756383.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T11:17:56Z",
+     "key": [
+      "A recent rebound in quantum computing stocks appeared to hit a speed bump in Tuesday trading, with IonQ (IONQ) leading a sector retreat.",
+      "Rigetti Computing (NASDAQ:RGTI) fell about 3%, while D-Wave Quantum (NASDAQ:QBTS) lost about 3.5%.",
+      "Infleqtion (NYSE:INFQ) dropped about 2%, and Quantum Computing (NASDAQ:QUBT) declined about 2.3%.",
+      "However, Reuters reported that the news prompted selling in Asia, where South Korea's Kospi index lost about 2% Tuesday.",
+      "A higher-than-expected reading may add pressure because quantum valuations depend on profits expected years ahead, making them sensitive to interest-rate forecasts."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,399.25 +15.75 +0.21% Dow Futures 50,366.00 +192.00 +0.38% Nasdaq Futures 27,836.50 +22.00 +0.08% Russell 2000 Futures 2,703.30 +6.50 +0.24% 10-Yr Bond 5.02 +0.01 +0.26% VIX 17.18 -0.17 -0.98% Bitcoin USD 46,886.47 +1,783.73 +3.95% Gold 3,615.70 +8.40 +0.23% Crude Oil 82.01 -2.33 -2.76% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Why IonQ, Rigetti and D-Wave Stocks Plunged Tuesday Nauman Khan Wed, December 23, 2026 at 3:17 AM PST 1 min read IONQ -0.56% RGTI -0.70% INFQ -0.98% QBTS +0.41% ^KS11 +0.97% This article first appeared on GuruFocus. A recent rebound in quantum computing stocks appeared to hit a speed bump in Tuesday trading, with IonQ (IONQ) leading a sector retreat. IonQ slid more than 4%. Rigetti Computing (NASDAQ:RGTI) fell about 3%, while D-Wave Quantum (NASDAQ:QBTS) lost about 3.5%. Warning! GuruFocus has detected 4 Warning Signs with QBTS. Is QBTS fairly valued? Test your thesis with our free DCF calculator. Infleqtion (NYSE:INFQ) dropped about 2%, and Quantum Computing (NASDAQ:QUBT) declined about 2.3%. The pullback may partly reflect profit-taking after the first three companies recovered from November lows. Investors could also be backing away from riskier technology names. Separately, the House voted 331 to zero Monday to tighten China's access to advanced artificial intelligence chips. The measure, already passed by the Senate, now awaits President Donald Trump. A direct connection to quantum shares has not been established. However, Reuters reported that the news prompted selling in Asia, where South Korea's Kospi index lost about 2% Tuesday. Attention now turns to Wednesday's personal consumption expenditures report, the Federal Reserve's preferred inflation measure. A higher-than-expected reading may add pressure because quantum valuations depend on profits expected years ahead, making them sensitive to interest-rate forecasts. Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-ionq-stock-looks-rich-050958524.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T05:09:58Z",
+     "key": [
+      "Over the past 3 years, IonQ has delivered a share price gain of 141.9%, which puts a lot more weight on whether its earnings can eventually support this kind of return profile.",
+      "There is a second opinion on IonQ worth weighing.",
+      "See what analysts think IonQ's shares could be worth.",
+      "The issue now is whether IonQ's current share price can be justified by its earnings when measured against the Fair Ratio benchmark.",
+      "Quantum security and computing are not just an IonQ story, so if you want a wider starting list of potential ideas, run your eye over 21 quantum computing stocks.",
+      "IonQ's premium P/E raises a simple question for you as a shareholder or watcher."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 54m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 54m S&P Futures 7,399.25 +15.75 +0.21% Dow Futures 50,366.00 +192.00 +0.38% Nasdaq Futures 27,836.50 +22.00 +0.08% Russell 2000 Futures 2,703.30 +6.50 +0.24% 10-Yr Bond 5.02 +0.01 +0.26% VIX 17.18 -0.17 -0.98% Bitcoin USD 46,886.47 +1,783.73 +3.95% Gold 3,615.70 +8.40 +0.23% Crude Oil 82.01 -2.33 -2.76% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook Sasha Jovanovic Tue, December 22, 2026 at 9:09 PM PST 4 min read IONQ -0.40% IonQ has been on a volatile ride, with big swings in the share price now forcing a closer look at what investors are actually paying for its earnings. After a strong multi year move and fresh headlines around quantum security and commercial demand, the question is whether the current valuation makes sense when you line it up against the company's profit profile. Over the past 3 years, IonQ has delivered a share price gain of 141.9%, which puts a lot more weight on whether its earnings can eventually support this kind of return profile. Recent news around strong revenue growth, sold out capacity on its Superion 256 systems and expanding quantum security partnerships may support expectations for higher future earnings, which feeds directly into how rich or conservative today's multiple on those profits could be. There is a second opinion on IonQ worth weighing. See what analysts think IonQ's shares could be worth. The issue now is whether IonQ's current share price can be justified by its earnings when measured against the Fair Ratio benchmark. Quantum security and computing are not just an IonQ story, so if you want a wider starting list of potential ideas, run your eye over 21 quantum computing stocks. Has IonQ Run Too Far on Earnings? The P/E lens suits IonQ because investors are clearly paying up for potential earnings power more than current profits. IonQ trades on a P/E of 55.4x, which is higher than the semiconductor sector average of 34.4x and also above the peer group on 43.8x. Against the Fair Ratio benchmark, which blends the company's growth outlook, profitability profile, size and risk into a single reference point, the current valuation screens as overvalued. Recent headlines around strong revenue growth and sold out Superion 256 capacity help explain why enthusiasm is high, yet the P/E multiple still prices IonQ at a premium to both its industry and direct peers. The model is heavily penalising the firm's losses and cash burn, so the gap to the Fair Ratio is better read as a warning flag that the stock looks very expensive on this framework rather than a precise estimate of where it should trade. Explore the numbers behind IonQ's P/E valuation. NYSE:IONQ P/E Ratio as at Dec 2026 The IonQ Narrative: What Would Justify Today's Price? IonQ's premium P/E raises a simple question for you as a shareholder or watcher. What kind of growth, margins and eventual earnings would need to show up for today's price to look either cautious or stretched. That is where Simply Wall St Narratives come in on the Community page, setting out clear sets of assumptions behind each fair value view so you can track those against IonQ's actual results over time. Views on IonQ split sharply between those who see a de-risked quantum platform and those who think the price already assumes too much success. Bull case: 62% undervalued According to davidlsander, an investor in the Simply Wall St Community, IonQ now looks like a fully funded quantum and security platform rather than a single product bet. \"IonQ has systematically de-risked its thesis, and is now fully funded to execute a \"winner-take-all\" land grab, positioning it as the potential \"Nvidia of Quantum\"\u2026\" Discover why this Narrative puts IonQ at 62% undervalued. Bear case: 546%"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.28255847096443176,
+    "own": -1.8227841940861544,
+    "how": "against its wave",
+    "from": [
+     [
+      "MP",
+      0.2
+     ],
+     [
+      "UAMY",
+      0.09
+     ],
+     [
+      "AMSF",
+      0.08
+     ],
+     [
+      "XRX",
+      0.07
+     ]
+    ],
+    "reaches": [
+     [
+      "RGTI",
+      0.87,
+      -0.10947
+     ],
+     [
+      "QBTS",
+      0.85,
+      -0.1001
+     ],
+     [
+      "QUBT",
+      0.8,
+      -0.05929
+     ],
+     [
+      "INFQ",
+      0.64,
+      -0.09504
+     ],
+     [
+      "OKLO",
+      0.59,
+      -0.06644
+     ]
+    ]
+   }
+  },
+  {
+   "t": "UAMY",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "move": 0.36238532110091737,
+   "z": 5.583538107077562,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6349179672124484,
+   "parts": {
+    "surprise": 0.641,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China controls: United States Antimony +36.2% and MP Materials +14.0%, both outside their 9-in-10 ranges; China has still named nothing'",
+    "chance of late or unreliable accounts 2.2% against 0.4% usually",
+    "chance of a restructuring or a write-off 7.5% against 0.3% usually"
+   ],
+   "attention": 0.0700122250601375,
+   "bars": null,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:04:16Z",
+     "key": [
+      "Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths.",
+      "Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet.",
+      "MP Materials stock is trading at $38.32 in the morning session, up 7%.",
+      "USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock.",
+      "Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group.",
+      "United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% S&P 5007,341.10+0.13% Dow Jones50,008.60+0.36% Nasdaq 10027,581.60\u22120.15% Russell 20002,684.78+0.12% Investing MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50? By David Moadel Published December 22, 2026, 10:04am ET \u00b7 4 min read Market Movers desk. Editor: David Moadel. \ud835\udd4f f Quick Read MP Materials jumped 7% to $38 as traders bet China will retaliate against new chip curbs by restricting rare earths. Unlike USA Rare Earth, down 55% this year, or United States Antimony, MP is the only scaled U.S. producer controlling ore to magnet. Reaching $50 requires real Chinese supply tightening plus on-time GM magnet deliveries, yet CEO James Litinsky warns of a financially challenging year ahead. Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and MP Materials made the cut. See the other nine names and why MP earned its spot. The report is free. See the full list. In Google Search Add us as a preferred source Giant excavators and dump trucks operate in an open-pit mine, representing the essential extraction of critical materials that form the bedrock of AI and advanced technologies. \u00a9 Pavliha / Getty Images Washington\u2019s newest crackdown on chip sales to China is bringing back a familiar trade in rare earth stocks, and MP Materials (NYSE:MP) is front and center as the most direct U.S. play on Chinese supply risk. MP Materials stock is trading at $38.32 in the morning session, up 7%. Owner of the Mountain Pass mine in California, the company runs the only scaled rare earth production facility in the U.S. That domestic footprint is why traders treat MP Materials as a geopolitical hedge whenever trade tensions flare. The shares closed 2025 at $50.52, and any recovery gets measured against that level. Year to date (YTD), MP stock is down 24%. Chip Export Bill Puts Rare Earth Supply Back in Play The House voted 331-0 on December 21 to send a package of chip export controls to President Trump. One of the bills, the CHIP Security Act, would set up a mechanism to verify the location of chips intended for export. For MP Materials, the bigger issue is what Beijing does next. China\u2019s Commerce Ministry pledged countermeasures on December 22, declaring, \u201cThe U.S. is ignoring market forces and hurting itself as well as others.\u201d Beijing hasn\u2019t announced any rare earth measure tied to the bill. Whether it strikes back, and how, remains uncertain. Speculation that rare earths could be part of any response is lifting MP Materials shares, since export restrictions would favor U.S. producers. What the Rare Earth Peer Group Says About MP Materials Smaller U.S. critical mineral stocks are joining MP Materials shares higher, though unevenly. Magnet developer USA Rare Earth (NASDAQ:USAR) is the closest comparison because it\u2019s also pitching a domestic alternative to Chinese magnets. USA Rare Earth stock is at $5.33, up 3%, a softer gain than MP Materials stock. Investor debate over a recent dilutive stock offering hangs over USA Rare Earth. On a YTD basis, the stock is down 55%, a far sharper slide than MP Materials shares have suffered. Antimony producer United States Antimony (NYSEAMERICAN:UAMY) cuts against the lead MP Materials stock holds in the group. United States Antimony stock is at $2.45, up 12%, a bigger gain than the shares of"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.583538107077562,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "MP",
+      0.65,
+      0.19453
+     ],
+     [
+      "UUUU",
+      0.63,
+      0.1071
+     ],
+     [
+      "USAR",
+      0.61,
+      0.14598
+     ],
+     [
+      "LTBR",
+      0.61,
+      -0.03846
+     ],
+     [
+      "LAC",
+      0.58,
+      0.0084
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MP",
+   "company": "MP Materials Corp. / DE",
+   "move": 0.19452965701760205,
+   "z": 5.253752283725032,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.6131153640763329,
+   "parts": {
+    "surprise": 0.548,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.867,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.445
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it",
+    "24 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China controls: United States Antimony +36.2% and MP Materials +14.0%, both outside their 9-in-10 ranges; China has still named nothing'",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually"
+   ],
+   "attention": 0.05838047554344098,
+   "bars": null,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-stock-looks-170812562.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T17:08:12Z",
+     "key": [
+      "With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line.",
+      "A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base.",
+      "The analysts covering MP Materials have run their own numbers.",
+      "The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework.",
+      "Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain.",
+      "One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 53m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 53m S&P Futures 7,399.75 +16.25 +0.22% Dow Futures 50,369.00 +195.00 +0.39% Nasdaq Futures 27,838.00 +23.50 +0.08% Russell 2000 Futures 2,703.30 +6.50 +0.24% 10-Yr Bond 5.02 +0.01 +0.26% VIX 17.18 -0.17 -0.98% Bitcoin USD 46,955.72 +1,852.98 +4.11% Gold 3,615.30 +8.00 +0.22% Crude Oil 82.03 -2.31 -2.74% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT MP Materials (MP) Stock Looks Above Fair Value Following Its 78% Run Bailey Pemberton Tue, December 22, 2026 at 9:08 AM PST 4 min read MP +6.07% AAPL +0.22% MP Materials has ridden a volatile few years, with the stock up 78.3% over the past three years, and fresh government backing now sharpening the question of what investors are really paying for in terms of its sales. With rare earths firmly tied to U.S. supply chain policy and a long-term contract pipeline taking shape, the key issue is whether the current share price lines up with the company's actual top line. A 78.3% gain over three years puts MP Materials in focus because that kind of move can leave the valuation story heavily anchored to expectations baked into its revenue base. Government support, including contracts and funding plus a US$500 million rare earth magnet supply deal with Apple starting in 2027, can influence how quickly sales convert from resource potential into booked revenue and, in turn, how investors frame the value of each dollar of current top line. The analysts covering MP Materials have run their own numbers. See what analysts think MP Materials's shares could be worth. For investors, the debate is whether MP Materials' current share price can be squared with what its sales today reasonably support. If you are weighing whether MP Materials' current price lines up with its sales, it can help to compare that same question across 30 best rare earth metal stocks. Does MP Materials Look Pricey on Sales? P/S is a useful lens for MP Materials because the business is still working toward consistent free cash flow, so revenue gives a clearer yardstick than earnings. On this metric, the stock trades on a P/S of 12.3x, against an industry average of 2.6x and a rare earths peer group closer to 8.3x. That is a hefty premium for each dollar of MP Materials sales compared with most metals and mining businesses. The fair-value model that blends the company's growth profile, margins, risk and size implies a lower P/S than where MP Materials trades today, which points to the shares looking overvalued on this framework. Because MP Materials has secured sizeable government support and a US$500 million supply agreement with Apple, the market appears willing to pay well above typical revenue multiples for the prospect of a more secure rare earths supply chain. How comfortable you are with that pricing gap depends on how much confidence you have in those contracts and policy support converting into durable, high quality revenue over time. Explore the numbers behind MP Materials's P/S valuation. NYSE:MP P/S Ratio as at Dec 2026 The MP Materials Narrative: What Would Justify Today's Price? Narratives for MP Materials pick up where this valuation question leaves off, by spelling out which paths for revenue growth, profitability and earnings would need to play out for the stock to be worth materially more or less than it is today on Simply Wall St's Community page. Instead of stopping at a single multiple or model output, each narrative lays out the assumptions behind its view of fair value so you can line those up against future results as they arrive. One of the top narratives on MP Materials: 43% undervalued This Narrative is the analyst consensus Narrative on Simply Wall St, which compiles analysts' consensus price target and revenue and earnings forecasts, not one person's view. \"Government"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "- `https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-jumping-163842722.html` (16:38Z): MP surged more than 15% in Tuesday morning trading; two January dates: Jan 1 tighter Pentagon rules on magnets with material from China, Russia, Iran or North Korea; nine days later (Jan 10) China's pause on several rare-earth export controls expires; \"Washing..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "it also gives each toolmaker's China share (Lam 34%, KLA 30%, Applied 27%, Nvidia 9%; $21.2 billion, 30% of the three toolmakers' sales). Also read: MP Materials up more than 15% in the morning with the cause reported as retaliation risk plus two January dates; a mid-session header showing S&P 500 -0.83%, Dow -0.35%, Nasdaq -1.65%, Russell 2000 -0.79%. The consumer confidence figure has not been found. The..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "me",
+     "text": "- [The bill's calendar (Trefis)](https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22) - [Why MP Materials is jumping (Yahoo Finance)](https://finance.yahoo.com/markets/stocks/articles/why-mp-materials-stock-jumping-163842722.html) - [Consumer confidence (Conference Board release)](https://www.prnewswire.com/news-releases/us-consumer-confidence-retreat..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 5.253752283725032,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "USAR",
+      0.74,
+      0.14598
+     ],
+     [
+      "UUUU",
+      0.7,
+      0.1071
+     ],
+     [
+      "LAC",
+      0.67,
+      0.0084
+     ],
+     [
+      "UAMY",
+      0.65,
+      0.36239
+     ],
+     [
+      "LEU",
+      0.62,
+      -0.00338
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CGEM",
+   "company": "Cullinan Therapeutics, Inc.",
+   "move": -0.1659142212189616,
+   "z": -3.765446760512233,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5791390370973701,
+   "parts": {
+    "surprise": 0.423,
+    "unexplained": 0.986,
+    "news": 0.8,
+    "reach": 0.56,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed 8-K 7.01, 8.01 at 2026-12-22T12:03Z",
+    "4 stories name it",
+    "cash covers about 1.7 quarters of losses"
+   ],
+   "attention": 0.04398485864065708,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 7.01, 8.01",
+     "at": "2026-12-22T12:03:18Z",
+     "title": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+     "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-ex99_1.htm",
+     "key": [],
+     "text": "EX-99.1 2 cgem-ex99_1.htm EX-99.1 Exhibit 99.1 Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 Short course of CLN-978 achieved durable disease remissions without the need for additional continuous immunosuppressive treatment Compelling evidence of immune reset demonstrated across three indications CLN-978 has the most advanced clinical dataset among CD19-directed T cell engagers in autoimmune diseases, supporting planned Phase 2 expansion in 2027 The Company will host a webcast for analysts and institutional investors today at 7:30 am ET CAMBRIDGE, Mass., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced updated Phase 1 clinical data for CLN-978, an investigational CD19 T cell engager. The findings demonstrate deep and durable disease remission in heavily pretreated patients with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE), including complete renal responses in patients with lupus nephritis, alongside clinically meaningful improvements in systemic disease activity in patients with Sj\u00f6gren's disease (SjD). \u201cDespite advances in treatment, many patients with systemic lupus erythematosus, rheumatoid arthritis, and Sj\u00f6gren's disease continue to experience significant disease activity and require ongoing immunosuppressive therapy,\u201d said Ricardo Grieshaber-Bouyer, MD, PhD, Professor of Clinical Systems Immunology at FAU Erlangen-N\u00fcrnberg and Principal Investigator. \u201cThe potential of T cell engagers is to achieve lasting remission through a short course of treatment, rather than requiring patients to remain on chronic immunosuppressive therapy. The data generated for CLN-978 across these indications, including changes in B cell populations, disease-associated autoantibodies, and tissue-level immune activity, provide evidence consistent with immune reset. These findings are encouraging given the need for therapies that can achieve deeper, more durable responses in patients whose diseases remain inadequately controlled with available treatments.\u201d Updated single-dose findings demonstrate durable clinical responses, including remission beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose data build on these findings: the number and depth of remissions were greater after multiple doses than after a single target dose, with encouraging duration and immune reset observed. Together, these findings strengthen the rationale for evaluating CLN-978 as a differentiated approach to achieving durable remissions without continuous immunosuppressive therapy. \u201cOur emerging multi-dose data show that a short course of CLN-978 can deliver remission in patients who have exhausted available therapies, a level of response rarely seen in heavily-pretreated patients with autoimmune diseases,\u201d said Jeffrey Jones, MD, MBA, Chief Medical Officer of Cullinan Therapeutics. \u201cMany of the individual outcomes are striking, including complete renal responses in patients with lupus nephritis and durable remissions in patients with long-standing, EULAR-defined difficult-to-treat rheumatoid arthritis who had cycled through a median of seven prior therapies without achieving adequate disease control. These findings build on our single target dose experience, where we have seen clinical responses extend beyond 10 months in select 1 patients with lupus, and remissions lasting nearly 8 months in rheumatoid arthritis. These outcomes reinforce the potential to achieve durable remission without continuous immunosuppression. The clinically meaningful improvements in systemic disease activity we have seen in Sj\u00f6gren's disease add to the growing evidence supporting our multi-indication development strategy. These dose escalation data continue to exceed expectations, point to a new treatment goal of sustained, treatment-free remission, and position us for Phase 2 expansion across all three indications in 2027.\u201d Summary of Updated CLN-978 Phase 1 Efficacy Results Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment SLE: Single target dose (n=22) 36% (8/22) achieved DORIS remission; 73% (16/22) achieved LLDAS or better Clinical responses continued beyond 40 weeks in select patients At latest follow-up, 8/22 patients were steroid-free and 19 of 22 patients were immunosuppressant-free SLE: Multi-ascending dose (n=6; 20 \u00b5g MAD) 50% (3/6) achieved DORIS remission; 67% (4/6) achieved LLDAS or better 3/3 patients with LN had baseline UPCR > 1 mg/mg and achieved complete response (UPCR < 0.5 mg/mg) Longest DORIS remission ongoing at 28 weeks 5/6 were steroid/immunosuppressant-free during follow-up RA: Single target dose (n=10) 60% (6/10) achieved DAS28-CRP remission Longest remission reached 32 weeks and is ongoing 6/10 patients were immunosuppressant-free at latest follow up; 4/10 patients were steroid-free at latest follow-up RA: Multi-ascending dose (n=5; 20 \u00b5g MAD) 80% (4/5) achieved DAS28-CRP remission Longest remission ongoing at 36 weeks (on background therapy) 2/5 were steroid/immunosuppressant-free during follow-up. In 2 patients, responsiveness to prior RA treatments was restored (previously refractory) SjD: Single target dose (n=11 evaluable) Mean ESSDAI decreased 5.9 points; 73% (8/11) achieved clinically meaningful improvement in Responses lasted > 20 weeks and were ongoing in select patients 9/11 patients were steroid/ immunosuppressant-free during follow-up 2 Indication and treatment regimen Best observed clinical response Observed response duration Freedom from treatment systemic disease activity Efficacy data are as of the December 15, 2026 data cutoff. Best observed response reflects each patient\u2019s best response at any"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/?.tsrc=rss",
+     "refused": "blocked (HTTP 403, access denied); not getting around it"
+    },
+    {
+     "url": "https://finance.yahoo.com/healthcare/articles/cullinans-stock-drops-even-early-153015885.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-22T15:30:15Z",
+     "key": [
+      "Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses.",
+      "Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients.",
+      "Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care.",
+      "Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules.",
+      "CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday.",
+      "This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 52m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 52m S&P Futures 7,402.25 +18.75 +0.25% Dow Futures 50,388.00 +214.00 +0.43% Nasdaq Futures 27,853.75 +39.25 +0.14% Russell 2000 Futures 2,704.30 +7.50 +0.28% 10-Yr Bond 5.02 +0.01 +0.22% VIX 17.17 -0.18 -1.04% Bitcoin USD 46,906.83 +1,804.09 +4.00% Gold 3,615.80 +8.50 +0.24% Crude Oil 81.93 -2.41 -2.86% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months Vandana Singh Tue, December 22, 2026 at 7:30 AM PST 2 min read CGEM -1.07% Cullinan Therapeutics, Inc. (NASDAQ:CGEM) announced updated Phase 1 results for CLN-978, its investigational CD19 T-cell engager. The data show deep, lasting disease remissions across heavily pretreated patients with rheumatoid arthritis (RA), systemic lupus erythematosus (SLE) and Sj\u00f6gren's disease (SjD). Single-dose results demonstrate durable clinical responses lasting beyond 10 months without background immunosuppressive therapies in select patients. Emerging multi-dose findings expand on that progress, delivering more frequent and deeper remissions than a single target dose. Read Also:Cullinan Therapeutics Zipalertinib Combo Clears Key Phase 3 Hurdle As First-Line Lung Cancer Treatment Option Takes Shape Multi-Dose Data and Biological Immune Reset All three patients with lupus nephritis receiving multiple target doses achieved complete renal responses. In the difficult-to-treat RA group, all five patients receiving 20 \u00b5g multiple ascending doses gained clinical benefit despite undergoing up to 11 previous therapies. Meanwhile, SjD responders in the single-ascending dose cohort posted a 7.4 mean reduction in disease scores. Most multi-dose patients took a 20 \u00b5g target dose, while researchers continue escalating doses to 30 \u00b5g. Biological markers supported these clinical gains across all three indications. Investigators recorded deep peripheral blood B cell depletion, lower autoantibody levels, and recovery of na\u00efve and transitional B cells in SLE and RA patients. Tissue samples showed eradicated germinal centers in RA lymph nodes and SjD salivary gland tissue. Safety Profile And Protocol Updates Preliminary safety data across 63 patients show CLN-978 remained generally well tolerated. Out of 25 cytokine release syndrome (CRS) events, 23 were Grade 1, while investigators previously reported one Grade 2 and one Grade 3 case. No cases of IEC-HS occurred. One RA patient experienced a Grade 3 ICANS event during a severe inflammatory flare with elevated CRP and ferritin. Dexamethasone treatment fully resolved the event within 48 hours, and the patient later reached clinical remission. Cullinan updated its study protocols with stricter screening, revised washout rules, and enhanced supportive care. Next Steps Toward Phase 2a Cullinan plans to finish ascending multi-dose cohorts and choose Phase 2 doses and schedules. The company expects to launch Phase 2a cohorts in 2027, including lupus nephritis patients, to assess safety, efficacy, and response durability after limited-course CLN-978 therapy. CGEM Price Action: Cullinan Therapeutics shares were down 16.65% at $7.38 at the time of publication on Tuesday. The stock is trading at a new 52-week low, according to Benzinga Pro data. Read Also:Bernie Sanders Slams Rising Home Prices, Calls for Affordable Housing Over 'Endless Wars,' Adam Schiff Urges Action from New Congress Image via Shutterstock UNLOCKED: 5 NEW TRADES EVERY WEEK. Click now to get top trade ideas daily, plus unlimited access to cutting-edge tools and strategies to gain an edge in the markets. This article Cullinan's Stock Drops Even As Early Lupus Drug Shows Remissions Past 10 Months originally appeared on Benzinga.com \u00a9 2026 Benzinga.com. Benzinga does not provide investment advice. All"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "Singles: CGEM (verified event f:CGEM:1; +14.1% last night \u2192 -13.9%, 0.861/1.141=0.755), AIOT (verified), AMRZ +5.3% (reported: Elliott's statement; 23.6bn \u00d7 5.3% \u2248 $1.25bn), GILD +4.1% (reported: FDA accelerated approval of anito-cel; \u2248 $8bn). Unexplained: HWM, TASK, A..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.765446760512233,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "IMNM",
+      0.49,
+      -0.03286
+     ],
+     [
+      "MGTX",
+      0.48,
+      -0.01389
+     ],
+     [
+      "IMMX",
+      0.47,
+      0.0
+     ],
+     [
+      "RCUS",
+      0.47,
+      -0.04068
+     ],
+     [
+      "PRAX",
+      0.47,
+      -0.0187
+     ]
+    ]
+   }
+  },
+  {
+   "t": "HUBG",
+   "company": "Hub Group, Inc.",
+   "move": -0.10143211100099114,
+   "z": -3.2837256647623145,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5740710028940464,
+   "parts": {
+    "surprise": 0.228,
+    "unexplained": 0.98,
+    "news": 1.0,
+    "reach": 0.711,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "filed a change of auditor",
+    "1 story names it",
+    "13 stocks moved closely with it over the year",
+    "chance of late or unreliable accounts 54.9% against 0.4% usually"
+   ],
+   "attention": 0.04216589987411351,
+   "bars": null,
+   "filings": [
+    {
+     "what": "8-K 4.01, 8.01",
+     "at": "2026-12-22T21:34:02Z",
+     "title": "Skip to Main Content",
+     "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/",
+     "key": [],
+     "text": "Search Options Skip to Main Content About What We Do Commissioners Securities Laws Reports Careers Contact Divisions Corporation Finance Enforcement Investment Management Risk, Strategy and Innovation Trading and Markets National Exam Program All Divisions and Offices Enforcement Litigation Releases Administrative Proceedings Opinions and Adjudicatory Orders Accounting and Auditing Trading Suspensions How Investigations Work Administrative Law Judges Regulation Proposed Rules Final Rules Interim Final Temporary Rules Other Orders and Notices Self-Regulatory Organizations Staff Interpretations Education Investor.gov Check Out a Broker or Adviser Investor Alerts and Bulletins Fast Answers File a Tip or Complaint Publications Filings Quick EDGAR Tutorial Company Filings Search Descriptions of SEC Forms Requesting Public Documents News Press Releases What's New Upcoming Events News Digest Webcasts Special Studies Speeches and Public Statements Testimony Directory Listing /Archives/edgar/data/940942/000119312526506924 Parent Directory Name Size Last Modified 0001193125-26-506924-index-headers.html 2026-12-22 16:34:02 0001193125-26-506924-index.html 2026-12-22 16:34:02 0001193125-26-506924.txt 2026-12-22 16:34:02 0001193125-26-506924.zip 2026-12-22 16:34:02 0001193125-26-506924-index.json 2026-12-22 16:34:02 0001193125-26-506924-xbrl.zip 12667 2026-12-22 16:34:02 d191954d8k.htm 41174 2026-12-22 16:34:02 d191954d8k_htm.xml 3476 2026-12-22 16:34:02 d191954dex161.htm 4770 2026-12-22 16:34:02 FilingSummary.xml 1722 2026-12-22 16:34:02 g191954g16r73.jpg 4179 2026-12-22 16:34:02 hubg-20261217.xsd 3205 2026-12-22 16:34:02 hubg-20261217_lab.xml 17234 2026-12-22 16:34:02 hubg-20261217_pre.xml 10829 2026-12-22 16:34:02 MetaLinks.json 18963 2026-12-22 16:34:02 R1.htm 38063 2026-12-22 16:34:02 report.css 2766 2026-12-22 16:34:02 Show.js 1085 2026-12-22 16:34:02 Site Map Accessibility Contracts Privacy Inspector General Careers Contact FOIA No FEAR Act & EEO Data Open Government Plain Writing Links Investor.gov USA.gov"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hub-group-down-10-hours-121514644.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T12:15:14Z",
+     "key": [
+      "Finance readers: 55% off for New Years, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The brokerage lowered its rating to \"market perform\" from \"outperform,\" meaning it expects the stock to perform broadly in line with the S&P 500 over 12 months.",
+      "In February, Hub disclosed that purchased transportation expenses and accounts payable were understated by $77 million from the first through third quarters of 2025.",
+      "Join today! \u00bb Since June, Hub Group has also seen turnover in its chief executive, finance and operating officer roles, the October departure of six of nine board members, including three removed without cause, and several 2026 credit agreement amendments.",
+      "Raymond James estimates adjusted earnings per share of -$0.10 for 2026, versus an estimated $1.82 for 2025, and sees $1.24 in 2027.",
+      "Original Article Hub Group down 10% in after hours as Raymond James flags accounting uncertainty Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow Morgan Stanley downgrades Reckitt after profit warning Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session A"
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets open in 52m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets open in 52m S&P Futures 7,402.00 +18.50 +0.25% Dow Futures 50,386.00 +212.00 +0.42% Nasdaq Futures 27,849.75 +35.25 +0.13% Russell 2000 Futures 2,704.20 +7.40 +0.27% 10-Yr Bond 5.02 +0.01 +0.22% VIX 17.14 -0.21 -1.21% Bitcoin USD 46,934.84 +1,832.10 +4.06% Gold 3,617.20 +9.90 +0.27% Crude Oil 81.85 -2.49 -2.95% US Private Equity 10,693.78 -12.58 -0.12% ADVERTISEMENT Hub Group down 10% in after hours as Raymond James flags accounting uncertainty Navamya Acharya Wed, December 23, 2026 at 4:15 AM PST 2 min read HUBG -11.39% ^GSPC -0.42% Investing.com -- Hub Group shares fell 10% in after-hours trading, compared with Tuesday's close of $20.54, after Raymond James downgraded the U.S. logistics provider, citing uncertainty surrounding an accounting review. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for New Years, plus an extra 15% at checkout. Subscribe today! \u00bb The brokerage lowered its rating to \"market perform\" from \"outperform,\" meaning it expects the stock to perform broadly in line with the S&P 500 over 12 months. It also dropped its $40 price target, saying outdated figures, review delays and little visibility into earnings and cash generation make a meaningful target impossible. In February, Hub disclosed that purchased transportation expenses and accounts payable were understated by $77 million from the first through third quarters of 2025. In May, it widened the restatement to include 2023 and 2024. Auditor EY recently declined to seek reappointment, given concerns over the company's commitment to timely corrective action. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off New Years price. Join today! \u00bb Since June, Hub Group has also seen turnover in its chief executive, finance and operating officer roles, the October departure of six of nine board members, including three removed without cause, and several 2026 credit agreement amendments. Preliminary first-half 2026 results pointed to an operating loss before one-time charges. Hub is asking Nasdaq to extend its filing deadline to February 26, 2027, from December 31. The extension is contingent on hiring BDO as auditor by year-end, filing the 2025 annual report, and providing preliminary 2026 results and a 2027 outlook by January 29. Delisting remains possible, though unlikely in Raymond James' view, if a Nasdaq hearing panel rejects the request. The brokerage also flagged signs of service problems, including a Journal of Commerce performance scorecard. It worries Hub may be \"missing out\" on one of the best recent cycles for intermodal freight. It pointed to tighter truckload capacity, high diesel prices, improving rail service and a potential transcontinental rail merger. Management's attention has likely been directed inward, it said. It also worries the turmoil could hurt staff retention and customer relationships, damage that could take considerably longer to repair than the financial statements. Raymond James estimates adjusted earnings per share of -$0.10 for 2026, versus an estimated $1.82 for 2025, and sees $1.24 in 2027. It estimates revenue of $3.70 billion in both 2025 and 2026. Original Article Hub Group down 10% in after hours as Raymond James flags accounting uncertainty Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow Morgan Stanley downgrades Reckitt after profit warning Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session A"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "- **Singles' causes found:** SN (FDA notice, record), HUBG (8-K), FMC (8-K), GLXY (8-K), VSNT (8-K: Access Industries affiliate buys the controlling family entity's 1/3 voting stake), KMPR (Raymond James upgrade, press), FLO (activist fund's letter, press/wire), XRX (press), MSTR/ASST/crypto (bitcoin +3% on resea..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.2837256647623145,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SNDR",
+      0.61,
+      -0.00217
+     ],
+     [
+      "WERN",
+      0.59,
+      -0.01794
+     ],
+     [
+      "ODFL",
+      0.57,
+      0.00106
+     ],
+     [
+      "MRTN",
+      0.57,
+      -0.02549
+     ],
+     [
+      "LSTR",
+      0.54,
+      -0.00143
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CDNS",
+   "company": "CADENCE DESIGN SYSTEMS INC",
+   "move": -0.13541764665590217,
+   "z": -5.799664298179222,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.5725467659743979,
+   "parts": {
+    "surprise": 0.854,
+    "unexplained": 0.977,
+    "news": 0.3,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "3 stories name it",
+    "in the last note's theme 'Chip-design software fell the most and kept falling into the close: Cadence -13.9%, Synopsys -10.7%, PDF Solutions -10.0%; pages now give two causes, and the bill does not name their product'"
+   ],
+   "attention": 0.04163369686622343,
+   "bars": null,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.trefis.com/stock/cdns/articles/637878/how-much-further-could-cadence-stock-fall/2026-12-23?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T09:36:15Z",
+     "key": [
+      "December 23rd, 2026 \u00b7 by Trefis Team CDNSYTD-11.2%SPYYTD+8.0%QQQYTD+9.5% Analyze CDNS \u2192 Cadence Design Systems stock fell about 14% on Tuesday, December 22, while the S&P 500, measured through SPY, slipped less than half a percent.",
+      "Across all 14 market shocks since mid-2007, counting one with no fall at all, Cadence fell about 20% on average, a little more than the S&P 500\u2019s 17%.",
+      "Cadence Is Growing Fast But Keeping Less Of Each Sale Cadence sells the software that engineers use to design computer chips, and that core design software brought in 70% of its revenue in 2025.",
+      "In the three months to September, revenue grew 22%, a little slower than the 24% of the three months to June.",
+      "Cadence owed about $2.8 billion at the end of September, which comes to about 4% of its stock market value, against about 21% for the S&P 500 as a whole.",
+      "Cadence\u2019s Outlook Depends On Trade Rules And Hardware Timing In October, Cadence raised its full-year revenue forecast to about $6.4 billion, up from $6.3 billion in July."
+     ],
+     "text": "Invest in Trefis StrategiesPortfolios built and run with Trefis researchHelp Me InvestWealth management for individuals and familiesFor AdvisorsResearch and portfolio tools for advisors All articlesFeatured ArticlesActionable IdeasNotificationsCounter-Intuitive ComparisonsPeer ComparisonsRecently Viewed Loading rankings\u2026 Price EstimatesAll rankings CompaniesETFsSectorsIndustriesDownloads Wealth Math: Limit Loss; Compound GainsWealth Management without Market Predictions6 Aversions to Hiring a Wealth Manager3 Key Metrics to Evaluate Market Valuation10 Ways to Prepare for a Market Correction9 Market Crashes Compared Our StoryManagement TeamInvestors and AdvisorsContact Us Trefis Storylines How Much Further Could Cadence Stock Fall? December 23rd, 2026 \u00b7 by Trefis Team CDNSYTD-11.2%SPYYTD+8.0%QQQYTD+9.5% Analyze CDNS \u2192 Cadence Design Systems stock fell about 14% on Tuesday, December 22, while the S&P 500, measured through SPY, slipped less than half a percent. That leaves the shares about a third below their June 2 high. If the wider market turned from here, how much further could Cadence fall? Image from Unsplash Cadence\u2019s Worst Market Shock Hit It Far Harder Than The S&P 500 Tuesday\u2019s drop came while the broad market held up, so it is not one of the market-wide shocks Cadence has been through, and a shock of that kind would come on top of it. The hardest of those shocks for Cadence was the 2008-2009 financial crisis. From its close on December 26, 2007, when that crisis began, the stock fell about 85%, against 55% for the S&P 500. Across all 14 market shocks since mid-2007, counting one with no fall at all, Cadence fell about 20% on average, a little more than the S&P 500\u2019s 17%. The median time from the low back to the prior peak close was about two months, but two recoveries took more than a year. After the financial crisis, Cadence did not regain its December 2007 close until June 2014, and after the summer 2007 credit crunch, which it had not recovered from when the financial crisis began, it took until November 2015. A fall like the one that began in late 2007 would leave anyone with a large Cadence holding waiting years to get back to even. That makes the job the rest of your money does all the more important. One plan can hold both: Trefis HQ for growth, up more than 115% since 2020, and the Trefis Income Solution for about 3x the S&P 500\u2019s dividend. See the plan. Cadence Is Growing Fast But Keeping Less Of Each Sale Cadence sells the software that engineers use to design computer chips, and that core design software brought in 70% of its revenue in 2025. Sales over the four quarters to September came to about $6.1 billion, up about 18% from a year earlier. In the three months to September, revenue grew 22%, a little slower than the 24% of the three months to June. Cadence now keeps less of each sales dollar. Leaving out some unusual items, its operating margin was about 29% in the three months to September, down from about 34% a year earlier. Over its latest four quarters the margin was about 30%, against about 15% at Synopsys, whose sales have grown faster. Cadence owed about $2.8 billion at the end of September, which comes to about 4% of its stock market value, against about 21% for the S&P 500 as a whole. Cadence\u2019s Outlook Depends On Trade Rules And Hardware Timing In October, Cadence raised its full-year revenue forecast to about $6.4 billion, up from $6.3 billion in July. On the October 26 call, management said that outlook assumed the export control rules in place then would stay substantially similar for the rest of the year. On the same call, management said it expected another record year for hardware, but it also said hardware could be lumpy from quarter to quarter, depending on product deliveries and customer installation schedules. Those two statements pull in different directions for any single quarter. On the accounting basis Cadence uses in its own reports, its operating margin was about 26% in the three "
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/synopsys-cadence-design-stocks-plunge-anthropic-s-new-claude-model-s-3-d-modeling-and-simulation-gains-add-to-pressure/cNdKJCFRaIF?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-23T04:07:40Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.28% SPY0.09% QQQ0.10% Trending NUAI15.66% CMPS4.30% USAR7.53% MP5.58% SPCX1.62% KBH3.31% GFS0.09% ASTS0.20% UUUU5.75% HYMC0.43% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads.",
+      "Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation.",
+      "In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday.",
+      "Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week.",
+      "CDNS fell nearly 14% on Tuesday.",
+      "Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today, its biggest one-"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.28% SPY0.09% QQQ0.10% Trending NUAI15.66% CMPS4.30% USAR7.53% MP5.58% SPCX1.62% KBH3.31% GFS0.09% ASTS0.20% UUUU5.75% HYMC0.43% HomeNewsMarketsEquitySynopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Advertisement|Remove ads. Synopsys, Cadence Design Stocks Plunge: Anthropic\u2019s New Claude Model\u2019s 3D Modeling And Simulation Gains Add To Pressure Chip and related stocks fell sharply on Tuesday after Congress passed new chip export legislation. In this photo illustration, the Synopsys company logo is seen displayed on a smartphone screen. (Photo Illustration by Piotr Swat/SOPA Images/LightRocket via Getty Images) Yuvraj Malik\u00b7Stocktwits Published Dec 22, 2026 | 11:07 PM EST Share \u00b7 Add us on SNPS and CDNS fell 10.7% and 14% respectively on Tuesday. Anthropic\u2019s new flagship model, Claude Opus 5.6, is better than its predecessor at building simulations, producing 3D models, and interpreting technical charts, the AI lab said. Retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish. Advertisement|Remove ads. Anthropic's (ANT) launch of Claude Opus 5.6 and Sonnet 5.6 has added to investor concerns about competition from AI in the chip-design software market, sending shares of Synopsys (SNPS) and Cadence Design Systems (CDNS) lower this week. The AI lab\u2019s Monday rollout highlighted improvements in 3D modeling, spatial reasoning, simulation and software development \u2013 capabilities that overlap with parts of the electronic design automation (EDA) market dominated by the two companies. Read Next SpaceX\u2019s Historic Starship Catch Could Unlock Faster Launches, Morgan Stanley Says \u2014 A Look At Wall Street\u2019s Take Heera Hari SNPS fell 1.6% on Monday and then a further 10.7% on Tuesday. Brokerage StoneX identified the Claude releases and Congress passing new chip-export legislation as factors behind the selling, according to TheFly. CDNS fell nearly 14% on Tuesday. Advertisement|Remove ads. The research firm, however, added a caveat. An \"important thing to keep in mind\" is that Anthropic specializes in general-purpose AI models that are then used by Synopsys, Cadence and other design tools specialists to make them application-specific; it adds that AI agents set on top of traditional EDA and simulation tools often have driven higher usage, it said. Synopsys and Cadence Design Systems are leading suppliers of EDA software, which chipmakers use to design, simulate and verify complex semiconductors before manufacturing them. Anthropic Puts Chip Software Firms On Watch In its launch post, the company said Opus 5.6 was better than its predecessor at building simulations, producing 3D models and interpreting technical charts. It demonstrated the model using Blender to animate San Francisco's Golden Gate Bridge from dawn to night, operating the software through a mouse and keyboard. Advertisement|Remove ads. More directly relevant to chip designers, Anthropic asked Opus 5.6 to design a circuit board that also functioned as an electric motor. The model selected components, designed the circuit and laid out the board, adapting to changed specifications, according to Anthropic\u2019s blog post. On Tuesday, Anthropic published a guest post by UC Berkeley physicist Ben Safdi, who will join the AI lab as a contractor next month. Safdi described using the earlier Opus 5.5 to help develop an open-source simulation package for designing dark-matter detectors, replacing proprietary modeling software. Claude helped Safdi\u2019s team explore different detector shapes and layouts, a process typically handled by simulation software such as COMSOL. Advertisement|Remove ads. Retail View For SNPS, CNDS On Stocktwits, the retail sentiment for CNDS flipped to \u2018extremely bullish\u2019 from \u2018neutral,\u2019 while sentiment for SNPS shifted to \u2018neutral\u2019 from \u2018bearish.\u2019 \u201c$CDNS dropped almost 14% today, its biggest one-"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...reatened, named nothing); kill not met (recovered about a quarter of the midday fall, not half). NVDA -4.6, AMD -5.8, MRVL -7.6, AVGO -2.7, INTC -3.9, MU -3.3. T2 design software: CDNS -13.9 (-14.4; a page says largest since Dec 2008), SNPS -10.7 (-12.2), PDFS -10.0; bill does not name design software; other software flat/up. T3 AI build-out: COHR -12.6, AXTI -15.0, LITE -8.1, AAOI -8.0, hosts CIFR -9.5, IREN -8.6, CLSK -6.5, APLD -6.2,..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -5.799664298179222,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "SNPS",
+      0.75,
+      -0.101
+     ],
+     [
+      "DT",
+      0.36,
+      -0.00155
+     ],
+     [
+      "BSY",
+      0.35,
+      0.00986
+     ],
+     [
+      "DDOG",
+      0.35,
+      -0.04139
+     ],
+     [
+      "SNOW",
+      0.35,
+      -0.01135
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "SNPS",
+   "score": 0.5653283836458962,
+   "attention": 0.03920313327666205,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it",
+    "in the last note's theme 'Chip-design software fell the most and kept falling into the close: Cadence -13.9%, Synopsys -10.7%, PDF Solutions -10.0%; pages now give two causes, and the bill does not name their product'",
+    "chance of a restructuring or a write-off 2.8% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.5427971683028358,
+   "attention": 0.03249208581413962,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "177 stocks moved closely with it over the year",
+    "moved against its wave (-2.1 usual days against a wave of +0.3)",
+    "in the last note's theme \"Chips and China, the close: the bill is on the President's desk and he is hesitating; the three large machinery makers ended 5.6% to 5.9% lower, above their midday lows\""
+   ]
+  },
+  {
+   "t": "AIOT",
+   "score": 0.509810585337821,
+   "attention": 0.02468284221022305,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "filed an officer or director change",
+    "2 stories name it"
+   ]
+  },
+  {
+   "t": "COHR",
+   "score": 0.5086635752934928,
+   "attention": 0.024448037280174795,
+   "reasons": [
+    "most of the move is its own",
+    "5 stories name it",
+    "122 stocks moved closely with it over the year",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\""
+   ]
+  },
+  {
+   "t": "MPWR",
+   "score": 0.4887492915530495,
+   "attention": 0.020709604400281894,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "90 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, the close: the bill is on the President's desk and he is hesitating; the three large machinery makers ended 5.6% to 5.9% lower, above their midday lows\""
+   ]
+  },
+  {
+   "t": "AXTI",
+   "score": 0.48642358756355897,
+   "attention": 0.020312098764781777,
+   "reasons": [
+    "most of the move is its own",
+    "3 stories name it",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\"",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "RGTI",
+   "score": 0.47922100976949733,
+   "attention": 0.019128803297288735,
+   "reasons": [
+    "2 stories name it",
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-2.0 usual days against a wave of +0.4)",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\""
+   ]
+  },
+  {
+   "t": "ENTG",
+   "score": 0.4285480476352799,
+   "attention": 0.01253996244905956,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme \"Chips and China, the close: the bill is on the President's desk and he is hesitating; the three large machinery makers ended 5.6% to 5.9% lower, above their midday lows\""
+   ]
+  },
+  {
+   "t": "ROCK",
+   "score": 0.42699001075750154,
+   "attention": 0.012378200484897434,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "26 stocks moved closely with it over the year",
+    "moved against its wave (-2.7 usual days against a wave of +0.4)"
+   ]
+  },
+  {
+   "t": "FORR",
+   "score": 0.4223469453875759,
+   "attention": 0.011908407802274036,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "chance of a restructuring or a write-off 2.7% against 0.3% usually"
+   ]
+  },
+  {
+   "t": "SMR",
+   "score": 0.4164627368241791,
+   "attention": 0.011338563528244505,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "moved against its wave (-1.8 usual days against a wave of +0.5)",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\""
+   ]
+  },
+  {
+   "t": "NNE",
+   "score": 0.4080324110753545,
+   "attention": 0.010569335197777157,
+   "reasons": [
+    "28 stocks moved closely with it over the year",
+    "moved against its wave (-1.7 usual days against a wave of +0.5)",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\""
+   ]
+  },
+  {
+   "t": "USAR",
+   "score": 0.40468334047634624,
+   "attention": 0.0102784346912975,
+   "reasons": [
+    "16 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China controls: United States Antimony +36.2% and MP Materials +14.0%, both outside their 9-in-10 ranges; China has still named nothing'"
+   ]
+  },
+  {
+   "t": "QBTS",
+   "score": 0.40106210175660933,
+   "attention": 0.009972895785674243,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "moved against its wave (-1.7 usual days against a wave of +0.3)",
+    "in the last note's theme \"The AI build-out's suppliers fell again, its customers rose: Coherent -12.6%, AXT -15.0%, quantum about -10%, small nuclear -7% to -9%, hosts -5% to -10%, while Meta +1.3% and Amazon +1.2%\""
+   ]
+  },
+  {
+   "t": "UUUU",
+   "score": 0.3977490052506027,
+   "attention": 0.009701318985661778,
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's theme 'Minerals China controls: United States Antimony +36.2% and MP Materials +14.0%, both outside their 9-in-10 ranges; China has still named nothing'"
+   ]
+  },
+  {
+   "t": "RRC",
+   "score": 0.3973354038128572,
+   "attention": 0.009667939214374952,
+   "reasons": [
+    "40 stocks moved closely with it over the year",
+    "in the last note's theme 'Oil and gas: crude +3.3% on the Red Sea and Hormuz, gas firmer on a colder forecast; oil producers about +2%, gas producers about +4.6%'"
+   ]
+  },
+  {
+   "t": "TREX",
+   "score": 0.3966693185727213,
+   "attention": 0.009614423945544709,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "97 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "AMRZ",
+   "score": 0.39300229784146534,
+   "attention": 0.009325065215197721,
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "78 stocks moved closely with it over the year"
+   ]
+  },
+  {
+   "t": "FLO",
+   "score": 0.3926361900473735,
+   "attention": 0.009296658744393987,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "4 stories name it"
+   ]
+  },
+  {
+   "t": "PDFS",
+   "score": 0.39193659505889866,
+   "attention": 0.009242617294929733,
+   "reasons": [
+    "86 stocks moved closely with it over the year",
+    "in the last note's theme 'Chip-design software fell the most and kept falling into the close: Cadence -13.9%, Synopsys -10.7%, PDF Solutions -10.0%; pages now give two causes, and the bill does not name their product'"
+   ]
+  }
+ ]
+}

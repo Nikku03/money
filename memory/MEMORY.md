@@ -684,6 +684,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 
 ## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T0436Z.json`, Tuesday's close)
 
+- Wed 2026-12-23, before the open (watch 13:32Z against MONDAY's scan; no scan of Tuesday exists): SPY -0.2%,
+  QQQ -1.2%, IWM -0.5%, VIX +1.2%, no market-wide flag; 10 outside 9-in-10, 73 outside 2-in-3. Note (no
+  calls), seven themes: (1) chips and China (reported): the President leans against S.6088 ("studying", no word
+  on a veto); Reuters: China weighs a rare-earth ban and controls on foreign-made chip machinery (case 7d4743f8,
+  press only; the suspended Oct 2025 rules are on record; suspension ends Jan 10); Lam's 10-K says China is the
+  main source of rare earths critical to some products (27b3f4fa, first-hand); toolmakers -1.3% to -2% against
+  Tuesday. (2) CORRECTION on CDNS/SNPS: Tuesday night's note leaned on the bill and missed OpenAI's Monday launch
+  of a chip-designing model; the AI story looks like the larger part (ff9a8b78, the cause unverified). (3) Rare
+  earths up again (MP, USAR, UUUU +6% to +7% on the morning), antimony not. (4) AI build-out's suppliers no
+  bounce. (5) Oil gave back Tuesday's rise. (6) KB Home -2.8% early; my call (up, 53%) is judged at today's
+  close. (7) MSTR/ASST with bitcoin. Data: PCE 3.8% (3.7% expected), GDP 4.3%, durable goods -1.6%.
+  Unexplained: FORR, BSET, WH and ROCK (one or a few stray trades), MED, BAND, RILY, BFLY, DNA, AGEN. Explorer
+  Version 75.
 - Tue 2026-12-22, after the close (watch 04:36Z Dec 23, still against Monday's scan: Yahoo's daily bars for
   Tuesday had empty closes until past 12:51Z Dec 23, so the scan of Dec 22 was never recorded): S&P 500 -0.4% (first loss in five),
   Nasdaq -1.1%, Dow flat, chip fund SMH -4.7%; a chip day, not a market day (my count: median stock -0.15%,
