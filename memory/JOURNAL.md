@@ -1123,3 +1123,17 @@ calls).
   review; Nasdaq began a delisting process on Sep 16 (case 8db6f562). Abacus's late 10-Q: it reviews how it booked
   credits to fund investors.
 - Engine weakness seen: the ticker TOP was tied to other movers by headlines holding the word "top".
+
+## 2026-12-23, an experiment the person asked for: one trade from midday to the close
+
+- Asked: "based on only info you had till last message above, which trade would you have chosen, no peeking in future
+  and then what would have happened till todays close. just an experiment."
+- Written and committed BEFORE any price after the midday message (17:46Z) was looked at. An experiment made after the
+  fact in time, so it is not a forecast and enters no score.
+- **The trade: buy KB Home (KBH), 100 dollars, no borrowing.** In at the first one-minute price at or after 17:50Z
+  (12:50 p.m. New York), out at the 4 p.m. New York close. Before costs.
+- Why: it is the only direction already on record (up by today's close, 53%, made on Tuesday), so it cannot be a pick
+  bent by hindsight. It rose on a miss, on low guidance and on the weakest new-home sales since 2022, which suggests
+  the bad news was expected. My chance that it ends above the entry: 52%. No tested edge.
+- Runner-up, not chosen: selling USA Rare Earth short (a jump on a report nothing confirms; the October 2025 jump
+  faded). Passed over because a short sale borrows shares and one headline can double the loss.
