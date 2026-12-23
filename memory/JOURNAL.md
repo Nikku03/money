@@ -1137,3 +1137,11 @@ calls).
   the bad news was expected. My chance that it ends above the entry: 52%. No tested edge.
 - Runner-up, not chosen: selling USA Rare Earth short (a jump on a report nothing confirms; the October 2025 jump
   faded). Passed over because a short sale borrows shares and one headline can double the loss.
+- **Result (looked up at 23:06Z, after the choice was committed as b0eb811):** KB Home from 12:50 p.m. to the 4 p.m.
+  close: -0.45%, so 100 dollars became 99.55 (low -1.9% on the way). SPY over the same time +0.37%. The runner-up,
+  USA Rare Earth sold short, would have made +15.4%: it lost about 15% between 3:40 and 3:50 p.m., when the
+  administration's six-month extension of the trade truce with China was reported. That timing match is mine; do not
+  present the short as a call that was made.
+- The recorded call of Tuesday (2a94b510, KBH up by the Dec 23 close, 53%) came in: +2.3% from where it was made.
+  The gain had been made by midday; buying at midday was late. Rare earths' "kill" test of the midday note (a word that
+  the pause on the 2025 rules stays past January 10) looks met: verify the extension's terms at the after-close check.
