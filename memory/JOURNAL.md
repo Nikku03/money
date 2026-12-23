@@ -1099,3 +1099,27 @@ calls).
 - Two attention files (04:36Z and 13:32Z) quoted a news page naming AI models; the names were replaced with "[model
   name left out]" after the push, so the first versions stay in the git history. Before committing an attention file,
   search it for model names and stop on a match.
+
+## 2026-12-23 midday (fired 17:13Z)
+
+- Watch, case file, attention and desk note against Monday's scan (`research/desk/2026-12-21/2026-12-23T1735Z.json`,
+  six themes, three singles, thirteen unexplained, no calls). Explorer Version 76.
+- **Errors in the recorded note, which is never edited** (a script holding the fixes stopped halfway and the next
+  command recorded the old draft): (1) it says Coherent makes indium phosphide wafers itself, which softens the blow:
+  wrong. Its reports list those wafers among the parts it buys and say it is adding capacity that runs on the
+  material amid an industry-wide shortage, so its need is rising. (2) Powerfleet was in its second session down, not
+  its third. (3) TOP Financial was in its seventh session down in a row, not its sixth. (4) "near its low" for Anavex
+  has no source in the case file, which says 89% below its yearly high. (5) Abacus: nearly all of the fall was today's,
+  not all. Tonight's note opens with (1). Lesson: join the steps with `&&` or `set -e`, and record only after the
+  corrected draft has been checked and searched for the old sentence.
+- **Correction of this morning's note:** the optical-parts makers have a real Chinese channel. AXT's 10-Q: all three
+  wafer lines need export permits from China's commerce ministry, indium phosphide permits are its largest challenge.
+  Coherent's 10-K lists the wafers first among bought parts. That China slows permits now is one brokerage's
+  expectation (case c9d1c523, a lead).
+- After the fact: by usual size of move, since Monday the calmest fifth of 2,449 stocks had a median of +0.5% (66%
+  rose), the jumpiest -2.7% (26% rose), and -2.0% without chip, electronics and computer makers. The selling is wider
+  than chips.
+- Hub Group's own 8-K: the auditor objects to the removal of the independent directors overseeing the accounting
+  review; Nasdaq began a delisting process on Sep 16 (case 8db6f562). Abacus's late 10-Q: it reviews how it booked
+  credits to fund investors.
+- Engine weakness seen: the ticker TOP was tied to other movers by headlines holding the word "top".

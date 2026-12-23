@@ -682,8 +682,15 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T0436Z.json`, Tuesday's close)
+## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T1735Z.json`, Wednesday midday)
 
+- Wed 2026-12-23, midday (watch 17:35Z against MONDAY's scan): SPY -0.2%, QQQ -0.8%, IWM -0.9%, VIX -3.4%, no
+  market-wide flag; 15 outside 9-in-10, 119 outside 2-in-3. On the day calm: SPY +0.3%, NVDA +1.6%, toolmakers -0.5%
+  to -1.6%; USAR +22%, MP +10% (Reuters report only, nothing announced); CDNS and SNPS did not rebound; KBH +2.5%
+  against Tuesday although November's new-home sales (562,000) were the weakest since Sep 2022; quantum down a second
+  day; HUBG -17% (auditor doubts the board's independence, its own 8-K). No decision on the bill by 17:30Z.
+  The note holds a wrong sentence on Coherent (it buys these wafers in; see JOURNAL). No calls. KBH's paper call
+  (53% up) is judged at 21:00Z: tell the person.
 - Wed 2026-12-23, before the open (watch 13:32Z against MONDAY's scan; no scan of Tuesday exists): SPY -0.2%,
   QQQ -1.2%, IWM -0.5%, VIX +1.2%, no market-wide flag; 10 outside 9-in-10, 73 outside 2-in-3. Note (no
   calls), seven themes: (1) chips and China (reported): the President leans against S.6088 ("studying", no word
