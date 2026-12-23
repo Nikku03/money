@@ -685,7 +685,7 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 ## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T0436Z.json`, Tuesday's close)
 
 - Tue 2026-12-22, after the close (watch 04:36Z Dec 23, still against Monday's scan: Yahoo's daily bars for
-  Tuesday had empty closes, so the scan of Dec 22 waits for them): S&P 500 -0.4% (first loss in five),
+  Tuesday had empty closes until past 12:51Z Dec 23, so the scan of Dec 22 was never recorded): S&P 500 -0.4% (first loss in five),
   Nasdaq -1.1%, Dow flat, chip fund SMH -4.7%; a chip day, not a market day (my count: median stock -0.15%,
   45% rose). 12 outside 9-in-10, 57 outside 2-in-3, after-hours trades included. Note (no calls), seven
   themes: (1) Chips and China (reported; the vote now ON RECORD, House Clerk roll call 382): the President

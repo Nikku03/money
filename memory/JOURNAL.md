@@ -1070,3 +1070,12 @@ calls).
 - The case file's story on Cadence and Synopsys names Anthropic's new models as a second cause. The agent is
   made by Anthropic; the note and the reply say so.
 - FDA calendar rebuilt (3 decisions closed, says nothing yet). Desk calls 5 right of 7, says nothing yet.
+- **The scan of Dec 22 was missed, the second this month after Dec 15.** Yahoo's daily bars for Tuesday still
+  had empty closes at 12:51Z on Dec 23 (polled from 03:54Z), and a scan (about 33 minutes) could no longer end
+  before 13:30Z, the engine's last moment to record one. There is no `research/scans/2026-12-22.json` and none
+  is to be written afterwards. Wednesday's checks run against Monday's scan. Once the bars are posted: `ripple
+  record` for Dec 22 (before Wednesday's close), judge the PAYX card.
+- Found while waiting: the same Yahoo response holds Tuesday's 4 p.m. price in its `meta` block
+  (`regularMarketPrice`, stamped 21:00Z Dec 22) while the bar's close is empty. A fix would fill the empty
+  close from it when the stamp is that session's close. It is a change to the price reader, so it waits for
+  the user's yes. 30 such prices were saved locally to compare with the bars when they come.
