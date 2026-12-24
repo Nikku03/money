@@ -1,0 +1,429 @@
+{
+ "asof": "2026-12-23",
+ "at": "2026-12-24T04:23:29Z",
+ "calls": [],
+ "case_sha": "0ee18290f0849dec",
+ "check": "2026-12-24T0423Z",
+ "claims_noted": 11,
+ "evidence": {
+  "d:oil": {
+   "text": "oil -4.0% since the close (its usual day: 3.7%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.0%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.1%, S&P 500 futures +0.9%, VIX +0.0% (after the close)"
+  },
+  "t1": {
+   "text": "the last note (2026-12-23T1735Z), theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again': The President has not said whether he will sign the bill; reports suggest a veto is possible. China's ministry promises an answer and has named none."
+  },
+  "t2": {
+   "text": "the last note (2026-12-23T1735Z), theme 'Rare earths: USA Rare Earth +30.6%, MP Materials +24.8%, Energy Fuels +15.2% on a Chinese plan nobody has announced': Reuters reported this morning that China weighs wider limits on rare earths, a ban included, in answer to the chip bill."
+  },
+  "t3": {
+   "text": "the last note (2026-12-23T1735Z), theme 'Optical parts, a correction: this morning I called their fall money leaving a crowded trade. There is a real Chinese channel I had missed': Their lasers are cut from wafers of indium phosphide, and AXT's wafers leave China only with a permit from the commerce ministry. If China answers the bill, slower permits are a ready tool."
+  },
+  "t4": {
+   "text": "the last note (2026-12-23T1735Z), theme 'Chip-design software did not take part in the rebound: Cadence -14.8%, Synopsys -11.7%': Fear that AI models will do part of the work these programs are sold for, on top of the bill. A broker names both and calls the fall a possible overreaction."
+  },
+  "t5": {
+   "text": "the last note (2026-12-23T1735Z), theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance': KB Home's bad news was probably expected. It told analysts this morning that its first quarter should be the low point of the year."
+  }
+ },
+ "note": {
+  "backdrop": "CORRECTION first. Wednesday's midday note says Coherent makes its indium phosphide wafers itself. That is wrong: its annual report lists them first among the parts it buys in, and it is adding capacity that runs on them (under read). Smaller slips in the same note: past days' moves taken from the case file are measured against the market, and I gave them as plain moves. By price, Rigetti rose 17.4% on December 18, not 12.5% (IonQ 11.1%, D-Wave 11.8%); Innovative Aerosystems 29.4% on December 17, not 21.9%; and TOP Financial was down for a fourth session, not a sixth. Anavex being near its low had no source (it is 89% under its yearly high). Now Wednesday's close, December 23 (read at 04:23Z, December 24). The S&P 500 rose 0.82%, the Nasdaq 1.14% and the Dow 0.65% to its first close above 50,000 since December 9; the VIX fell 9.6% to 15.68. Tuesday's loss in the S&P 500 is won back; a chip fund won back about a third of its own (under read). By my count of 4 p.m. prices the middle stock rose 0.4% and 64% rose. Two things moved the day: the President's words against the chip bill, and, ten minutes before the close, a trade truce with China extended to July 10, 2027. Core prices rose 3.4% in a year, the most in three years, but part of that is arithmetic: the month alone (+0.2%) was smaller than October's, and a still smaller month a year ago dropped out (under read). The 10-year yield ended at 5.03% on the Treasury's own table (+0.01). THIS SCAN HOLDS 1,572 STOCKS, not about 2,450: the price service had no closing price for 887 of them, among them MP Materials, USA Rare Earth, Lumentum, the quantum makers and Anavex. For those I use 4 p.m. prices and say so.",
+  "backdrop_evidence": [
+   "k",
+   "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-24T0423Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-23T11:53:49Z",
+    "says": "Minute by minute: the truce was posted at 3:50 p.m. New York; rare-earth shares fell within a minute; China's own notice suspending its rare-earth controls still ends January 10.",
+    "tier": "reported",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:18:50Z",
+    "quote": "avoids unnecessary disruption",
+    "says": "Reuters: Washington says the Busan truce is extended six months to July 10, 2027.",
+    "tier": "reported",
+    "url": "https://kfgo.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T01:50:10Z",
+    "quote": "Beijing has not yet confirmed the extension.",
+    "says": "China has not confirmed the new date; last week its ministry said both sides would work on an extension.",
+    "tier": "reported",
+    "url": "https://abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"
+   },
+   {
+    "direction": "none",
+    "quote": "gave no detail on rare earths or chips",
+    "says": "The joint statement names neither rare earths nor chips; the President has until January 1 on the bill.",
+    "tier": "reported",
+    "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+   },
+   {
+    "direction": "none",
+    "quote": "Not later than 150 days after the date of the enactment of this Act, and annually thereafter for five years",
+    "says": "The chip bill's text: rules on chip machinery are due within 150 days of becoming law.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T23:10:32Z",
+    "quote": "reduces the scarcity premium",
+    "says": "The Dow closed above 50,000; Nvidia recovered most of Tuesday's fall; the truce cut the scarcity premium in rare-earth shares.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-23T22:50:10Z",
+    "quote": "Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+    "says": "Nvidia rose on a report, confirmed by neither company, of a $250 billion chip order from SpaceX, and on less worry about the export bill.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:42:11Z",
+    "quote": "he had no near-term plan to resume strikes on Iran",
+    "says": "Oil fell more than 3% after the President said there was no immediate plan to strike Iran; US stocks of crude rose.",
+    "tier": "reported",
+    "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T20:09:31Z",
+    "quote": "buying CoreWeave and Nvidia (NVDA) again because the selloff made both",
+    "says": "A well-known fund told CNBC it is buying CoreWeave and Nvidia again; CoreWeave's interest bill is twice its profit.",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22T21:00:00Z",
+    "quote": "satisfies the last remaining regulatory condition",
+    "says": "The companies' own release: the US antitrust wait on MiMedx's purchase of Sanara is over.",
+    "ticker": "MDXG",
+    "tier": "reported",
+    "url": "https://investingnews.com/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T17:47:53Z",
+    "quote": "directly to shareholders this spring",
+    "says": "The fund Hestia, with 7.2% of Flowers Foods, wants new directors and may go to shareholders in the spring; the company says it will keep talking.",
+    "ticker": "FLO",
+    "tier": "reported",
+    "url": "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-23T23:40:45Z",
+    "quote": "cut its rating to market perform from outperform, citing accounting uncertainty",
+    "says": "A broker cut Hub Group over doubts about its accounts; consumer spending rose 0.4% in November.",
+    "ticker": "HUBG",
+    "tier": "reported",
+    "url": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:05:00Z",
+    "quote": "is continued as a senior secured revolving credit facility",
+    "says": "Flowers Foods' own filing: its $500 million credit line and $390 million of loans continue as secured debt.",
+    "ticker": "FLO",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526508543/d179234d8k.htm"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-23T12:30:00Z",
+    "quote": "Prescription Drug User Fee Act (PDUFA) target action date of May 3, 2027",
+    "says": "Vera's own release: the FDA gave its kidney drug a priority review; decision date May 3, 2027.",
+    "ticker": "VERA",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/vera-therapeutics-announces-u-fda-123000519.html"
+   },
+   {
+    "direction": "up",
+    "published": "2026-12-23T22:15:00Z",
+    "quote": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+    "says": "Commerce.com's own release: it agreed to be bought for $4.15 a share in cash.",
+    "ticker": "CMRC",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/commerce-acquired-haveli-investments-4-221500808.html"
+   },
+   {
+    "direction": "none",
+    "quote": "These include InP substrates, ICs, DSPs, mechanical housings, and optical components",
+    "says": "Coherent's annual report lists indium phosphide wafers first among the parts it buys in.",
+    "ticker": "COHR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "InP export permits represent the most significant challenge we currently face.",
+    "says": "AXT's quarterly report: its wafers are made in China and each export needs a permit from the commerce ministry.",
+    "ticker": "AXTI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-22T21:34:02Z",
+    "quote": "raise concerns regarding the governance of the Company",
+    "says": "Hub Group's own filing: its auditor will not stand again and doubts that the new board members can show independence from management. Nasdaq began a delisting process in September over late reports.",
+    "ticker": "HUBG",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T15:23:53Z",
+    "quote": "It was the stock\u2019s largest one-day percentage drop since December 11, 2008",
+    "says": "Cadence's largest one-day fall since December 2008. A broker offers two causes, the export controls and Anthropic's newest AI models (Anthropic makes the agent writing this), and calls the fall a possible overreaction.",
+    "ticker": "CDNS",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "It won back about two fifths of the fall by the close with nothing new that I found. The auditor still expects to finish the corrected 2023 to 2025 accounts, which may be what buyers held on to. My inference. The next auditor is chosen, not signed.",
+    "cause": "Hub Group -11.6%, after -19% earlier in the day: its own filing says the auditor will not stand again and why, and a broker cut its rating over the accounts (under read).",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm",
+     "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group"
+    ],
+    "kind": "verified",
+    "t": "HUBG"
+   },
+   {
+    "beneath": "The release came out as Tuesday's session closed, so Wednesday was its first day. A buyer rising a fifth because its purchase is allowed is unusual: Sanara itself rose only 3.8%. Either holders like the deal more than the price had said, or something else helped that I did not find.",
+    "cause": "MiMedx +19.9%: the US antitrust wait on its purchase of Sanara MedTech ended, the last approval it needed; the companies expect to close within days (their release, under read).",
+    "evidence": [
+     "https://investingnews.com/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech/"
+    ],
+    "kind": "reported",
+    "t": "MDXG"
+   },
+   {
+    "beneath": "After the close its own filing said its credit line and loans, $890 million together, continue as secured debt. That buys the company room, and puts the lenders ahead of everyone else.",
+    "cause": "Flowers Foods -6.4% after +16.9% on Tuesday, when a fund with 7.2% asked for new directors (under read). No new news during the session that I found.",
+    "evidence": [
+     "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/",
+     "https://www.sec.gov/Archives/edgar/data/1128928/000119312526508543/d179234d8k.htm"
+    ],
+    "kind": "reported",
+    "t": "FLO"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The minutes tell the causes apart (my reading of 4 p.m. and minute prices). At 3:49, before the truce, Nvidia was already +3.5% and Broadcom +2.6%, while Lam and Applied Materials were level and Teradyne +0.2%. They closed at Nvidia +4.4%, Lam +0.7%, Applied +0.7%, Teradyne +1.1%, KLA +1.6%. So Nvidia had its own story, and Lam's and Applied's whole gain came with the truce. Since Monday Nvidia is -0.4%, Lam -5.2%, Applied -4.9%, Teradyne -7.3%. The clash: the bill reached the President on December 21, so by my count he must act by Friday, January 1. If it becomes law that day, rules on chip machinery are due by May 31, inside the truce, and one waiver could move them to August 29, just after it. No page I read says how Washington would keep both. That makes a veto, or a waiver, more likely than it looked on Tuesday; a guess, not a call.",
+    "cause": "The President says the bill could hurt chip stocks and start a trade war, and has not said he will veto it. A report, confirmed by neither company, speaks of a $250 billion order of Nvidia chips by SpaceX. At 3:50 p.m. Washington said the truce with China runs to July 10, 2027 (under read).",
+    "evidence": [
+     "k",
+     "t1",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+     "https://kfgo.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+     "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+    ],
+    "kind": "reported",
+    "mechanism": "The order would help Nvidia alone. The truce and the doubt about the bill help whoever still sells machines to China, which is the machinery makers. That split is my inference.",
+    "members": [
+     "NVDA",
+     "AVGO",
+     "AMD",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "TER"
+    ],
+    "name": "Chips and China: Nvidia is nearly back to Monday's price, the machinery makers are not, and the clock now has two dates that clash",
+    "watch": "I wrote at midday that if both groups moved alike the split was wrong. In the last ten minutes they did rise together, on China news; over the day they did not. Next: the President's decision by January 1. A veto should lift Lam and Applied more than Nvidia. If it does not, I have the reason wrong."
+   },
+   {
+    "beneath": "This is as clean a test of a cause as a market gives (my reading): USA Rare Earth +19.1% at 3:49, +8.5% at 3:52, +4.3% at the close; MP Materials +7.4%, -2.0%, -1.8%; Energy Fuels +14.2%, +10.6%, +7.6%; US Antimony -5.9%, -9.6%, -9.1% (it was already handing back part of Tuesday's 36%). After hours the first two fell again (under read). Midday's note named what would end the rise: a statement that China's pause outlasts January 10. Washington now says the truce does, without a word on rare earths. Beijing has said nothing: its own notice still ends on January 10, and nothing had replaced it by the evening.",
+    "cause": "The shares had risen because Reuters said Beijing was weighing a ban on rare-earth exports. At 3:50 p.m. the truce extension made that less likely, and they fell in the next minute (under read).",
+    "evidence": [
+     "t2",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+     "https://kfgo.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/",
+     "https://abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346",
+     "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+     "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+    ],
+    "kind": "reported",
+    "mechanism": "These companies would sell for more if China stopped selling. The price was a bet on that, not on their present sales.",
+    "members": [
+     "UUUU",
+     "UAMY"
+    ],
+    "name": "Rare earths and antimony: the truce took the gains back within a minute",
+    "watch": "A new notice from China's commerce ministry before January 10. If none comes, or if the chip bill is signed, the bet comes back."
+   },
+   {
+    "beneath": "Most of the rise came before the truce (Coherent +4.3%, AXT +3.6% at 3:49), so the chip mood did most of the work. AXT then jumped 1.5 points in three minutes, more than any other chip name I read, which fits the permits. But the permits were already AXT's biggest problem while the truce was in force, so a longer truce does not solve it.",
+    "cause": "Two things, in my reading: the rebound in what is built around Nvidia's chips, and a smaller fear that China will hold back permits for the wafers their lasers are cut from.",
+    "evidence": [
+     "t3",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+     "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+     "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "AXT's wafers leave China only with a permit; Coherent buys such wafers in (both from their own reports, under read).",
+    "members": [
+     "COHR",
+     "AXTI"
+    ],
+    "name": "Optical parts: Coherent +5.3% and AXT +5.8%, a bounce that leaves both 8% to 10% under Monday",
+    "watch": "AXT's next word on permits. The truce says nothing about them."
+   },
+   {
+    "beneath": "The truce was a test: if China were the main worry, they should have jumped at 3:50 p.m. Cadence went from -0.1% to +0.3%, Synopsys from -0.7% to +0.1% (my reading), less than Lam's 0.7 points in Cadence's case and about the same in Synopsys's. They stay 13.6% and 10.6% under Monday. So China looks like the smaller part. One day of evidence, no more.",
+    "cause": "The fear named by a broker on Tuesday: AI models doing part of the work these programs are sold for, on top of the chip bill (under read). Anthropic, whose models the page names, makes the agent writing this.",
+    "evidence": [
+     "t4",
+     "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    ],
+    "kind": "inferred",
+    "mechanism": "A worry about what customers will need is not cured by a truce with China.",
+    "members": [
+     "CDNS",
+     "SNPS"
+    ],
+    "name": "Chip-design software: Cadence +0.3% and Synopsys +0.1% on a day that suited most of the chip trade",
+    "watch": "A veto that lifts nothing here would say the same again. A company saying customers changed contracts would prove it."
+   },
+   {
+    "beneath": "Southwest +3.8%, JetBlue +3.5%, Alaska +2.8%, United +2.2%, American +2.1%, Delta +1.6%. Chevron and ConocoPhillips +0.1%, Occidental -0.8%, Kosmos -1.8% (my reading). Chevron had risen about 9% over the same five sessions as crude's 13%, and on Wednesday it gave back nothing. One reading: holders of oil shares look at next year's price, not the day's. Untested. Tankers are still being hit near Hormuz, so this can turn on one headline.",
+    "cause": "The President said there was no immediate plan to strike Iran, and US stocks of crude rose. That ended a five-day rise of about 13% in Brent (under read).",
+    "evidence": [
+     "d:oil",
+     "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/"
+    ],
+    "kind": "reported",
+    "mechanism": "Fuel is one of an airline's largest costs; a cheaper barrel helps them at once.",
+    "members": [
+     "LUV",
+     "JBLU",
+     "ALK",
+     "UAL",
+     "AAL",
+     "DAL",
+     "CVX",
+     "COP",
+     "OXY",
+     "KOS"
+    ],
+    "name": "Oil fell 3.6% and airlines rose, while the oil companies hardly moved",
+    "watch": "Any strike, or any talk of one, before Monday: the market is shut from Thursday 1 p.m. to Monday."
+   },
+   {
+    "beneath": "My paper call from Tuesday (up by Wednesday's close, 53%) was right. One call proves little: 53% is close to a coin. The rest of the group barely moved: D.R. Horton +1.0%, Lennar +0.9%, PulteGroup +0.3%. The weakest new-home sales since 2022 did not matter to any of them.",
+    "cause": "The bad news was expected, and the company had named the first quarter as its low point (t5).",
+    "evidence": [
+     "t5",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    ],
+    "kind": "inferred",
+    "mechanism": "When a poor report is already in the price, naming a low point gives buyers a date.",
+    "members": [
+     "KBH",
+     "DHI",
+     "LEN",
+     "PHM"
+    ],
+    "name": "Builders, settled: KB Home +2.3% on the day and +5.0% since Monday, after a poor quarter",
+    "watch": "Closed, unless a second builder says the same about its first quarter."
+   }
+  ],
+  "threads": [
+   "Quantum computing, not in tonight's scan for lack of closing prices: IonQ -4.6%, Rigetti -6.4%, D-Wave -4.4% (4 p.m. prices), a third day down for the first two and a second for D-Wave. Midday's note said to look for a cause of their own if they fell while other jumpy stocks did not. That happened: the jumpiest fifth of the market had a median of +0.75%. I looked and found no new cause.",
+   "Large moves in stocks tonight's scan leaves out: Anavex +29.1% (no company news; results December 29); Fermi +19.8% (no news; it needs a signed tenant by December 31 or its land lease may end); TOP Financial -19.9%, a fourth day down; Trump Media -12.4% to a record low, its board to study a sale of Truth Social; Brighthouse +8.3% and Americold +6.1%, both without news; Vera +7.6% on a priority review by the FDA, with a decision due May 3, 2027 (under read).",
+   "After the close Commerce.com agreed to be bought for $4.15 a share in cash (under read).",
+   "Thursday: does China's commerce ministry confirm July 10 and renew its rare-earth notice? The session ends at 1 p.m. New York; my paper call on Lam (4% or more either way since Tuesday, 48%) is judged then. Friday is closed.",
+   "Dates that matter: January 1, the President's last day on the chip bill; January 10, the end of China's own notice; July 10, 2027, the new end of the truce.",
+   "Closing prices were blank at the price service for a second night: about a third of the stocks. They read as 'no price', so they are left out rather than given yesterday's range."
+  ],
+  "unexplained": [
+   {
+    "t": "RHI",
+    "tried": "Robert Half -4.2%, and the whole trade with it: 11 of 11 staffing firms I follow fell. They slid all day, not on one minute. Two web searches, headlines and filings: no cause. Weekly jobless claims were low (181,000), which should not hurt them."
+   },
+   {
+    "t": "TBI",
+    "tried": "TrueBlue -6.7%, the most of the staffing firms: no filing, no story."
+   },
+   {
+    "t": "KFRC",
+    "tried": "Kforce -4.6%, with the staffing firms: no filing, no story."
+   },
+   {
+    "t": "BBSI",
+    "tried": "Barrett -4.5%, with the staffing firms: no filing, no story."
+   },
+   {
+    "t": "NSP",
+    "tried": "Insperity -3.9%, with the staffing firms. Paychex's report on Tuesday is the nearest news; it does not name it."
+   },
+   {
+    "t": "DXC",
+    "tried": "DXC -5.2%: no filing, no story; other IT-services firms were about level."
+   },
+   {
+    "t": "AGEN",
+    "tried": "Agenus -10.9%, a second day down: no filing, no story for the day."
+   },
+   {
+    "t": "FOSL",
+    "tried": "Fossil -10.0% on a day when clothing and shoe sellers rose: no filing, no story."
+   },
+   {
+    "t": "QNBC",
+    "tried": "QNB -8.3%, most of it in the last minutes on few shares: looks like one seller, not news."
+   },
+   {
+    "t": "IA",
+    "tried": "Innovative Aerosystems -8.6%: no news; it had jumped 29.4% on December 17, so part of that may be going back."
+   },
+   {
+    "t": "DBI",
+    "tried": "Designer Brands +11.9%: no filing, no story; Under Armour, Oxford and Lululemon also rose 4% to 6%."
+   },
+   {
+    "t": "RAIL",
+    "tried": "FreightCar America +11.8%: no filing, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-24T04:29:42Z",
+ "sourced": {
+  "Builders, settled: KB Home +2.3% on the day and +5.0% since Monday, after a poor quarter": "press only",
+  "Chip-design software: Cadence +0.3% and Synopsys +0.1% on a day that suited most of the chip trade": "press only",
+  "Chips and China: Nvidia is nearly back to Monday's price, the machinery makers are not, and the clock now has two dates that clash": "an independent record",
+  "FLO": "the company's own filing or release",
+  "HUBG": "the company's own filing or release",
+  "MDXG": "press only",
+  "Oil fell 3.6% and airlines rose, while the oil companies hardly moved": "press only",
+  "Optical parts: Coherent +5.3% and AXT +5.8%, a bounce that leaves both 8% to 10% under Monday": "the company's own filing or release",
+  "Rare earths and antimony: the truce took the gains back within a minute": "press only"
+ }
+}
