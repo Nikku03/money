@@ -1,0 +1,51 @@
+Experiment 51: folding a chain of beads with the machine. Mode: practice. The 20-bead chain: HHPHPHPHHHHHHPHHHPHP.
+
+P1. The model.
+  the nine 12-bead windows: best strings [40, 20, 46, 4, 30, 10, 220, 202, 170]; chosen: beads 4 to 15, HPHPHHHHHHPH
+  (a) HPHPHHHHHHPH: valid strings 30,073 of 1,048,576; best valid fold -6, best over all strings -6; by walking every fold: 30,073 folds, best -6, best folds 4 (by scoring every string: 4); a blind try reaches a best fold with chance 0.000004, so 20,000 tries do with chance 0.07
+  (b) HHPHPHPHHHHHHPHHHPHP: 83,779,155 folds, best -10, best folds 136; 140 s. One of the best folds:
+        P
+        |
+        H-P
+          |
+        H-H
+        |
+      P-H H-P
+      |   | |
+      H H-H H
+      | |   |
+      H-H H-P
+          |
+      H-H-P
+  P1: HOLD. 12 beads 30,073 strings, best -6 both ways; 20 beads 83,779,155 folds, best -10.
+
+12 beads, 20 qubits (HPHPHHHHHHPH; best -6); 20,000 folds scored in every run.
+  the routine, no links              : reached the best fold in 2 of 30; best found from -6 to -4; valid among the last readings 0.36; the best fifth went from +0.65 to -3.39; by tables; 0 s a run
+  the routine, links along the line  : reached the best fold in 5 of 30; best found from -6 to -4; valid among the last readings 0.17; the best fifth went from +0.64 to -1.93; by tables; 1 s a run
+  the routine, random pairs (heavy)  : reached the best fold in 0 of 5; best found from -5 to -4; valid among the last readings 0.20; the best fifth went from +0.50 to -2.18; by list; 56 s a run
+  blind tries                       : reached the best fold in 2 of 30
+  an ordinary search                : reached the best fold in 25 of 30
+  P3: HOLD. no links 2, links along the line 5, blind tries 2, of 30.
+  P4: HOLD. with links 5, without 2, of 30; heavy tangling 0 of 5.
+
+20 beads, 36 qubits (HHPHPHPHHHHHHPHHHPHP; best -10); 120,000 folds scored in every run.
+  the routine, no links              : best found [-8, -8, -7, -6, -9, -6, -7, -8, -8, -8]; reached the best fold in 0 of 10; valid among the last readings 0.16; the best fifth went from +4.84 to -3.06; by tables; 1 s a run
+  the routine, links along the line  : best found [-6, -7, -7, -7, -7, -8, -7, -6, -5, -5]; reached the best fold in 0 of 10; valid among the last readings 0.02; the best fifth went from +5.27 to +0.41; by tables; 7 s a run
+  blind tries                       : best found [-7, -7, -5, -6, -5, -5, -6, -5, -9, -6]
+  an ordinary search                : best found [-9, -10, -10, -9, -10, -9, -9, -9, -10, -10]; reached the best fold in 5 of 10; 2 s a run
+  the routine's best fold (-9):
+            P-H
+            | |
+      P-H H-H H-H
+        | |     |
+        P-H H-H-H
+            |
+            P-H H-H
+              |   |
+              P-H-P
+  P5: HOLD. 12 beads: search 25, routine 2 and 5 of 30 (heavy 0 of 5); 20 beads, mean best energy: search -9.50, routine -7.50 and -6.50.
+  P6: HOLD. the routine reached the best fold in 0 of 20 runs; the ordinary search in 5 of 10.
+  P2: HOLD. 80 runs in tables, the lowest meter 1.000000000000; 85 runs, over budget 0.
+
+For a real machine the 20-bead routine is small: 36 qubits, 108 turns and 70 two-qubit links in a circuit.
+Summary: 6 of 6 readings hold: P1 HOLD, P2 HOLD, P3 HOLD, P4 HOLD, P5 HOLD, P6 HOLD. 569 s. Nothing ran on a real quantum computer.
