@@ -2209,6 +2209,40 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     that middle on ordinary computers with heavier versions of the same ideas. Never say our machine beat or
     matched IBM's quantum computer, that it 'solved' the 20-kick question (only its easy ends), or that the
     5-kick part was beyond ordinary computers (IBM checked it exactly itself).
+- Experiment 51, a protein-folding problem: a chain of beads on a grid (2026-12-24; `research/quantum/fold_run.py`,
+  output `out/fold_run.out`, practice `out/fold_practice.out`; declared in 959ba97). Asked for as "Give it a
+  protein folding or ppi". Folding was chosen: it is the one real quantum computers have been given, as a toy.
+  The toy (Lau and Dill 1989): a chain of oily (H) and water-loving (P) beads on a square grid; a fold scores
+  -1 for every two oily beads that touch without being neighbours on the chain; no two beads on one square.
+  Written as on the real machines, two qubits a bond: 12 beads on 20 qubits, 20 beads on 36. IBM folded 10
+  amino acids on 22 simulated qubits and 7 on 9 real ones (Robert et al., npj Quantum Information 7, 38,
+  2021); IonQ and Kipu 12 amino acids on 33 real qubits (arXiv 2506.07866; "largest" is the companies' own
+  word). The routine is IBM's kind: a circuit of turns and links gives whole readings, each a fold, an
+  ordinary computer scores them, the angles are turned so that the best fifth improves. The chain of the
+  run is the standard 20-bead benchmark HPHPPHHPHPPHPHHPPHPH and its 12-bead window PHPPHHPHPPHP.
+  Run once, 570 s: **5 of 6 readings hold; P6 FAILED.**
+  - P1 HOLD, the model: 30,073 valid strings at 12 beads and 83,779,155 folds at 20, both the known counts;
+    the benchmark chain's best fold is -9, the published best (4 folds of 84 million reach it), found by
+    checking every fold in 144 s.
+  - P2 HOLD: the machine ran every circuit exactly (80 runs in tables, meter 1; none over budget).
+  - P3 HOLD, 12 beads, 20,000 folds scored a run, 30 seeds: the routine reached the best fold (-4) in 4 runs
+    without links and 2 with links along the line; blind tries in 2. No better than guessing.
+  - P4 HOLD: tangling did not help (2 with links, 4 without; heavy tangling 1 of 5).
+  - P5 HOLD: an ordinary search (simulated annealing, the same number of folds scored) did better: 19 of 30
+    at 12 beads; at 20 beads its mean best was -7.40 against -4.60 and -4.50 for the routine (blind tries
+    about -3.9).
+  - P6 FAIL: at 20 beads the routine never reached -9 (0 of 20 runs; its best was -6), as expected, but the
+    ordinary search reached it in 1 of 10 where the reading asked 3 (practice, on a chain with 136 best
+    folds, had 5 of 10; the benchmark has 4). Left as a fail.
+  - Limits: a bead chain on a grid is a cartoon, not a protein (no atoms, no water, no real energies);
+    checking every fold solved it exactly in minutes and stops near 25 beads on this machine; the routine
+    was one plain recipe (2 layers, one step size), not the tuned ones of the papers; nothing ran on a real
+    quantum computer (the 20-bead circuit would be small there: 36 qubits, 70 two-qubit links); a
+    protein-protein interaction problem was not tried.
+  - How to say it: the machine was given the same toy folding puzzle real quantum computers get; it ran the
+    quantum routine faithfully, and the routine found good folds no more often than guessing, with or
+    without tangling, while a plain search did far better and checking every fold gave the true answer. Never
+    say the machine folded a protein, or that tangling or a quantum computer helps folding here.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

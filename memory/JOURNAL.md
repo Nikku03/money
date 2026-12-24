@@ -1048,3 +1048,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   3pi/16 to 7pi/16 (the two ways 0.07 to 0.08 apart at 3pi/16 and 4pi/16), exact at the ends. Wide products:
   of 10 trusted at 8 of 9 angles, of 17 at 5 of 9. Guides held on 210 of 210 edge checks at 6 to 8 steps.
 - Memory notes: "Experiment 50" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-24 a protein-folding problem: a chain of beads on a grid (quantum machine, experiment 51)
+
+- The person: "Give it a protein folding or ppi". Folding chosen (the toy real quantum computers were given:
+  IBM 2021, IonQ and Kipu 2025, both checked by web search); a protein-protein interaction problem not tried.
+- Scratch: the bead-chain model (oily and water-loving beads on a square grid, two qubits a bond) checked two
+  ways (scoring every string, walking every fold); an early trial that looked like tangling helping (10 of 10
+  against 3 of 10 on one chain) turned out to be noise on a grid of step sizes; the first check of all 20-bead
+  folds ran out of memory and now works in batches.
+- `research/quantum/fold_run.py`: readings P1-P6; practice on a random chain kept in `out/fold_practice.out`
+  (6 of 6); declared in 959ba97; run once on the benchmark chain HPHPPHHPHPPHPHHPPHPH (`out/fold_run.out`,
+  570 s): 5 of 6 hold, P6 FAIL (the ordinary search reached the best 20-bead fold in 1 of 10, not 3).
+- Result: best fold -9 confirmed by checking all 83,779,155 folds; the quantum routine reached the best
+  12-bead fold in 4 and 2 of 30 runs (blind tries 2, an ordinary search 19) and never the best 20-bead fold
+  (best -6; the search's mean -7.40); tangling did not help.
+- Memory notes: "Experiment 51" under the quantum machine. No Drive upload, as before.
