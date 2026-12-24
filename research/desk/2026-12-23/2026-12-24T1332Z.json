@@ -1,0 +1,249 @@
+{
+ "asof": "2026-12-23",
+ "at": "2026-12-24T13:32:17Z",
+ "calls": [],
+ "case_sha": "0f104f95c62a36a1",
+ "check": "2026-12-24T1332Z",
+ "claims_noted": 1,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +3.3% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.0%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.1%, S&P 500 futures +0.2%, VIX -0.4% (overnight)"
+  }
+ },
+ "note": {
+  "backdrop": "Before a half day (the session ends at 1 p.m. New York; Friday is closed). READ THE CHECK'S OWN NUMBERS WITH CARE: the price service it uses stopped at 7:59 p.m. New York last night, so its 'S&P 500 +0.0%' and its three flagged stocks are last evening's prices, not this morning's. A second price service, read at about 8:28 a.m. New York, has the S&P 500 fund +0.3%, and a morning wrap has S&P futures +0.3% and Nasdaq futures +0.2% (under read). It is a calm, slightly higher morning with one real event, a buyout, and one group falling hard, rare earths. China confirmed the truce to July 10, 2027. No US data and no Fed speakers are due. Under the calm: the 10-year yield is about 5.03% and the market was priced for an 85% chance that the Fed raises rates in January (under read).",
+  "backdrop_evidence": [
+   "k",
+   "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+   "https://en.oninvest.com/article/morning-in-new-york-the-stock-market-awaits-new-signals"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-24T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-24T12:30:00Z",
+    "quote": "will acquire all of the outstanding publicly traded XPLR Infrastructure common units",
+    "says": "XPLR and Ares: an Ares fund buys all public units of XPLR for $11.00 each in cash, about 100% above Wednesday's close; $3.3 billion of convertible financings are paid off; XPLR may seek a better offer for 45 days; close expected in the second quarter of 2027.",
+    "ticker": "XIFR",
+    "tier": "reported",
+    "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+   },
+   {
+    "direction": "none",
+    "says": "XPLR's own quarterly report counts 94,272,795 common units.",
+    "tier": "reported",
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001603145/dei/EntityCommonStockSharesOutstanding.json"
+   },
+   {
+    "direction": "none",
+    "quote": "will issue relevant announcements on the implementation of the extension in due course",
+    "says": "China's commerce ministry confirms the extension from January 10 to July 10, 2027; its formal notices are still to come.",
+    "tier": "reported",
+    "url": "https://english.news.cn/20261224/2bfc4af2c3564c6cb5f1cbb944d523d0/c.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:23:44Z",
+    "quote": "seriously undermines bilateral relations",
+    "says": "AP: China's foreign ministry says the chip bill hurts relations and, if enacted, will disrupt trade and supply chains.",
+    "tier": "reported",
+    "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T07:18:36Z",
+    "quote": "\u300a\u91dc\u5c71\u534f\u8bae\u300b\u7684\u9002\u7528\u8303\u56f4\u6709\u9650\uff0c\u5e76\u4e0d\u6db5\u76d6\u51fa\u53e3\u7ba1\u5236",
+    "says": "Radio Free Asia: a senior US official says the chip bill was no factor in the extension, and that the Busan deal does not cover export controls.",
+    "tier": "reported",
+    "url": "https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T07:56:54Z",
+    "quote": "reversing gains recorded earlier in the week",
+    "says": "USA Rare Earth nearly -9% and MP Materials about -5% before the open; Chinese shipments to the US in November were the highest in almost two years.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-fall-075654870.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T02:20:54Z",
+    "quote": "All four rare earth element stocks tumbled between 3% and 10%",
+    "says": "MP Materials, USA Rare Earth, Critical Metals and US Antimony fell 3% to 10% overnight after the truce was extended.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mp-usar-crml-uamy-stocks-tumble-overnight-critical-metals-ceo-china-truce-supply-chains/cNdkgBaRa7e"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T20:34:52Z",
+    "quote": "customers there accounted for 35% of its September-quarter revenue",
+    "says": "Lam: China was 35% of September-quarter revenue; it guided the December quarter to $8.6 billion, give or take $400 million, already expecting less from China; servicing is the open question.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T13:24:49Z",
+    "quote": "There is no US economic data and no Fed speakers on the slate",
+    "says": "Morning wrap: futures +0.3%, rare earths and Nvidia lower, crypto shares higher; Singapore is to charge Megaspeed, a buyer of Nvidia chips, on December 28.",
+    "tier": "reported",
+    "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:42:00Z",
+    "quote": "it does not single out China",
+    "says": "Reuters: the Energy Department proposes a review of foreign-made grid equipment (transformers, inverters, batteries); in the Federal Register on December 29, then 60 days of comment.",
+    "tier": "reported",
+    "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T09:52:41Z",
+    "quote": "85% probability of a 25-basis-point Fed rate hike in January",
+    "says": "Futures markets price an 85% chance of a quarter-point Fed rate rise in January.",
+    "tier": "reported",
+    "url": "https://en.oninvest.com/article/morning-in-new-york-the-stock-market-awaits-new-signals"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T11:46:39Z",
+    "quote": "accounting for roughly 41% of the total open interest",
+    "says": "About $9 billion of bitcoin options, some 41% of those open on the largest exchange, expire on December 25.",
+    "tier": "reported",
+    "url": "https://www.lookonchain.com/feeds/87517"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T09:16:20Z",
+    "quote": "reported inflows for the first time since December 18",
+    "says": "US bitcoin funds took in $19.8 million on December 23, the first inflow since December 18.",
+    "tier": "reported",
+    "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T05:57:49Z",
+    "quote": "Two tankers were attacked off Oman",
+    "says": "Reuters: oil steady after falling more than 3% on Wednesday; two tankers attacked off Oman; oil does not trade on Friday.",
+    "tier": "reported",
+    "url": "https://www.brecorder.com/news/40455143/oil-steadies-as-trump-eases-iran-fears-amid-tanker-attacks"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "My reading: XPLR was a thin slice of ownership under a heavy claim. About 94 million units at Wednesday's close were worth about $0.52 billion, while $3.3 billion was outstanding in convertible financings, over six times as much. With a slice that thin, a modestly higher value for the plants doubles the units. At $11 the units cost at most about $1.0 billion; the fund puts in $1.5 billion more, beside $1.9 billion of new debt and $0.4 billion from selling grid connections to NextEra, to clear those financings.",
+    "cause": "An Ares fund agreed to pay $11.00 in cash for every public unit of XPLR Infrastructure (wind, solar and battery plants run by NextEra), about 100% above Wednesday's close (the companies' own release, under read). The check does not show the move, because its price service stopped last night; the scan's 9-in-10 range for the week was about -9% to +10%, so this ends far outside it.",
+    "evidence": [
+     "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "https://data.sec.gov/api/xbrl/companyconcept/CIK0001603145/dei/EntityCommonStockSharesOutstanding.json"
+    ],
+    "kind": "verified",
+    "t": "XIFR"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The fall has not undone the week: from Monday's close MP is still up about 6%, Energy Fuels 5% and USA Rare Earth 2% (my arithmetic on daily moves). That fits a fear made smaller, not removed. China's formal notices are still to come 'in due course', and Beijing is reported to be weighing a ban if the chip bill is signed. Supply itself is not short: Chinese shipments to the US in November were the highest in almost two years.",
+    "cause": "China's commerce ministry confirmed the truce to July 10, 2027, which eases the fear of a cut in rare-earth supply that had lifted these shares (under read).",
+    "evidence": [
+     "https://english.news.cn/20261224/2bfc4af2c3564c6cb5f1cbb944d523d0/c.html",
+     "https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-fall-075654870.html",
+     "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+    ],
+    "kind": "reported",
+    "mechanism": "These companies are priced as the way around China. Less fear of a Chinese ban means less extra paid for them. At about 8:28 a.m. New York: USA Rare Earth -8.6%, Energy Fuels -6.7%, MP Materials -5.3%, all inside their 2-in-3 ranges for the week.",
+    "members": [
+     "MP",
+     "USAR",
+     "UUUU"
+    ],
+    "name": "Rare earths fall as China confirms the truce",
+    "read_through": [
+     {
+      "evidence": [
+       "https://stocktwits.com/news-articles/markets/equity/mp-usar-crml-uamy-stocks-tumble-overnight-critical-metals-ceo-china-truce-supply-chains/cNdkgBaRa7e"
+      ],
+      "t": "UAMY",
+      "why": "Untested. The same fear drives US Antimony, but China's pause on antimony has its own end date, January 27, 2027. Reported lower overnight."
+     }
+    ],
+    "watch": "The President's decision on the chip bill, due by January 1. Signed: the fear should return and these should rise. Vetoed: the rest of the week's gain should go."
+   },
+   {
+    "beneath": "This answers the question I left open last night, whether the two dates clash. A US official says the truce does not cover export controls, so signing the bill would not break it on Washington's terms; it would on Beijing's. For Lam, the loss of China is partly planned for: China was 35% of $8.22 billion in the September quarter, about $2.9 billion, and it guided to $8.6 billion for December while expecting less from China. What is not planned for is a ban on servicing machines already there.",
+    "cause": "Nothing new was decided. Washington says the bill and the truce are separate; Beijing says the bill would harm relations (both under read).",
+    "evidence": [
+     "https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
+     "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+     "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html",
+     "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides"
+    ],
+    "kind": "reported",
+    "mechanism": "At about 8:28 a.m. New York Nvidia was -0.4%, Lam -0.2%, Applied Materials -0.3% and KLA +0.1%. Nvidia has its own small weight: Singapore is reported to charge Megaspeed, a buyer of its chips, on December 28.",
+    "members": [
+     "NVDA",
+     "LRCX",
+     "AMAT",
+     "KLAC"
+    ],
+    "name": "Chips are quiet: the truce did not settle the chip bill",
+    "watch": "The bill, by January 1. My paper call on Lam (4% or more either way from Tuesday's close, given 48%) is judged at today's 1 p.m. close; it stands only about 0.5% above."
+   },
+   {
+    "beneath": "The move is an ordinary one for bitcoin (its usual day is 3.0%), and the money behind it is small: US funds took in $19.8 million on Wednesday. Some pages also credit a research paper by Anthropic, which makes the agent writing this; I did not check that. About $9 billion of bitcoin options expire on Friday while the stock market is shut, so these shares can only answer on Monday.",
+    "cause": "Bitcoin is up about 3% since the 4 p.m. close; the morning wrap puts it down to cheaper oil and the rebound in technology (under read).",
+    "evidence": [
+     "d:bitcoin",
+     "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+     "https://www.lookonchain.com/feeds/87517",
+     "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+    ],
+    "kind": "reported",
+    "mechanism": "Strategy holds bitcoin and Coinbase earns from its trading: +4.2% and +3.0% at about 8:28 a.m. New York; the miner MARA +1.1%.",
+    "members": [
+     "COIN",
+     "MSTR",
+     "MARA"
+    ],
+    "name": "Crypto shares follow bitcoin up",
+    "watch": "Bitcoin's price on Monday morning against today's 1 p.m. level: that gap is what these shares will open with."
+   }
+  ],
+  "threads": [
+   "XPLR, what to watch: a higher bid in the 45 days would show in units trading above $11; units well below $11 would say the market doubts the approvals. Who else, untested: Clearway, which also owns contracted wind and solar plants (not traded this morning when I looked), and NextEra, which keeps about 30% and the running of the plants (+0.1%).",
+   "Oil: Brent about level near $90.6 after Wednesday's fall of more than 3%. Two tankers were attacked off Oman, so the calm rests on the President's word that no strike is planned. Oil and shares are both shut on Friday: news has until Monday to build up.",
+   "New rule on the power grid: the Energy Department proposes to review, and be able to block, foreign-made transformers, inverters and batteries; December 29 in the Federal Register, then 60 days of comment. No sign of it in early prices (Enphase +1.2%, Sunrun +0.6%, Fluence +0.2%). Untested who gains.",
+   "Wednesday's moves that last night's note could not range now have ranges, and most still have no cause: Anavex +29.2% (results December 29), Fermi +19.8% (tenant deadline December 31), Power Solutions +13.3%, Evolution Metals +13.1%, TOP Financial -19.9%, Trump Media -12.4%. Nano Nuclear +8.7% had news: its regulator is speeding its review.",
+   "Staffing firms (Robert Half, TrueBlue, Kforce) fell on Wednesday and I still have no cause.",
+   "The check's price service had no morning prices at 8:35 a.m. New York. If it is still stuck at midday, read the second service first.",
+   "Dates: December 28, XPLR's merger agreement and the Singapore case; December 29, the grid rule and Anavex; January 1, the chip bill; January 10, the end of China's old notice; January 27, the Fed."
+  ],
+  "unexplained": [
+   {
+    "t": "NXRT",
+    "tried": "Flagged +8.7%, but that is a single price at 7:44 p.m. New York with no volume. The only filing is an insider form about a transfer inside the group on December 17. I treat it as a stray price, not a move."
+   },
+   {
+    "t": "AMTM",
+    "tried": "Flagged +7.2%, but that is a single price at 4:59 p.m. New York with no volume; the second price service shows none of it. No filing, no story. A stray price."
+   },
+   {
+    "t": "SKYH",
+    "tried": "Flagged -4.0%, on a handful of evening prices with no volume shown. No filing, no story. Probably a stray price."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-24T13:39:04Z",
+ "sourced": {
+  "Chips are quiet: the truce did not settle the chip bill": "press only",
+  "Crypto shares follow bitcoin up": "press only",
+  "Rare earths fall as China confirms the truce": "press only",
+  "XIFR": "an independent record"
+ }
+}
