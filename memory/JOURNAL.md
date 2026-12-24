@@ -1173,3 +1173,14 @@ calls).
   -10.3%, and was taken out. Check a correction as hard as a claim.
 - One market page (stocktitan.net) answered at 03:43Z and refused at 04:28Z: not retried, cited without a quote.
 - Note recorded, no calls. KBH paper call right (+2.3%). Explorer Version 77.
+
+## 2026-12-24, 06:20Z: the price reader
+
+- The person said yes ("Fix price reader"). A blank latest close is now filled from the chart's regular-session price under
+  strict conditions; new tests cover the cases (open session, delayed quote, earlier day, outside high and low, no
+  trades). Full suite in three parallel parts: 1,288 tests, all pass, about 70 seconds.
+- Dec 23's scan completed (878 added, 2,450 stocks). Yahoo began posting the real closes during the re-read, which gave a
+  direct check: 406 of 406 filled prices equal the real close.
+- Two of my own guesses were wrong and were caught by checking: that Yahoo leaves out dividends while the close is blank
+  (written in docs/SCAN.md for a few minutes, removed), and that a stale saved table caused the low count in the ripple
+  reading (it was simply a calm day; no code changed).

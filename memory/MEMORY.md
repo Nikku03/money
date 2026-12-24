@@ -713,9 +713,16 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   TBI, KFRC, BBSI, NSP), DXC, AGEN, FOSL, QNBC, IA, DBI, RAIL; outside the scan: IONQ, RGTI, QBTS down again while other
   jumpy stocks rose, AVXL +29.1%, FRMI +19.8%, TOP, BHF, COLD. Explorer Version 77 (1,572 stocks). WATCH: China's
   ministry on Thursday; LRCX size call judged at Thursday's 1 p.m. close; the bill by Jan 1.
+- PRICE READER FIXED (2026-12-24, the person said "Fix price reader"; commit 9cd0e36, `brain/sources/prices.py`): a blank
+  latest close is filled from Yahoo's regular-session price when it is of the same date, the session is over and it lies
+  within the day's high and low; the fact says so (`last_close_from`). 411 filled that night, 406 of 406 later equal to the
+  real close. The Dec 23 scan was completed before Thursday's open: 878 stocks added at 06:39Z, 2,450 in all, 87 left out
+  (the watch, the desk note and explorer Version 77 of that night still cover 1,572). Widest is now AVXL, likeliest 20%+
+  day CD 30.4%, EMAT 30.0%, AVXL 23.7%. Dec 23's ripple reading is recorded: 1 stock against its waves (BCO), real, not
+  an error: a calm day (storm 0.68, 180 waves felt against 430-634 on the two days before). Dec 22 has neither.
 - LESSONS of that night: the case file's `h:` lines are moves AGAINST THE MARKET, not plain moves (midday's note quoted
   them wrongly); 4 p.m. quotes of over-the-counter stocks (GTBIF, FMCC, FNMA) are not closes, use the bank's; blank
-  closes make `ripple record` read missing stocks as unmoved, so its Dec 23 reading was dropped before commit.
+  closes make `ripple record` read missing stocks as unmoved, so its first Dec 23 reading was dropped before commit.
 - Wed 2026-12-23, midday (watch 17:35Z against MONDAY's scan): SPY -0.2%, QQQ -0.8%, IWM -0.9%, VIX -3.4%, no
   market-wide flag; 15 outside 9-in-10, 119 outside 2-in-3. On the day calm: SPY +0.3%, NVDA +1.6%, toolmakers -0.5%
   to -1.6%; USAR +22%, MP +10% (Reuters report only, nothing announced); CDNS and SNPS did not rebound; KBH +2.5%

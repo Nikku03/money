@@ -279,10 +279,10 @@ stocks, for hours, and the scan left those stocks out. The close was in the same
 regular-session price. Since 2026-12-24 (asked for by the person) the price reader puts it in the blank
 (`brain/sources/prices.py`), only when it is of the same date, that session is over, and it lies within the day's
 high and low; otherwise the day stays missing. Checked that night on a sixth of the stocks: where Yahoo gave both,
-260 of 265 agreed to 0.005% and the largest gap was 1.4% (a very low-priced stock). The snapshot's fact says when its last close was filled
-(`last_close_from`), and the next reading takes the real close once Yahoo has it. One limit: while the close is blank
-Yahoo also seems to leave out a dividend that went ex that day (none seen among 931 such stocks, 9 among 1,572 others),
-so such a stock reads lower by its dividend, usually under 1%, until then.
+260 of 265 agreed to 0.005% and the largest gap was 1.4% (a very low-priced stock). Then the real test: 411 stocks
+were filled this way, and once Yahoo had posted their real closes minutes later, all 406 that could be compared were
+equal (five were still blank). The snapshot's fact says when its last close was filled (`last_close_from`), and the
+next reading takes the real close once Yahoo has it.
 
 Since 2026-11-13 each of the three ends with the desk (`docs/DESK.md`): the case file for the check is built, and a
 note is written from it and recorded, with any calls it makes.
