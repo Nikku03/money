@@ -1,0 +1,539 @@
+{
+ "check": "2026-12-24T0423Z",
+ "asof": "2026-12-23",
+ "built_at": "2026-12-24T04:35:48Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 18,
+ "focus": [
+  {
+   "t": "UAMY",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "move": -0.1037,
+   "z": -1.4722107510957274,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.27093317763016256,
+   "parts": {
+    "surprise": 0.491,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "in the last note's theme 'Rare earths: USA Rare Earth +30.6%, MP Materials +24.8%, Energy Fuels +15.2% on a Chinese plan nobody has announced'"
+   ],
+   "attention": 0.12411104206327266,
+   "bars": 15,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -1.4722107510957274,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "UUUU",
+      0.62,
+      -0.0229
+     ],
+     [
+      "LTBR",
+      0.57,
+      0.02326
+     ],
+     [
+      "UEC",
+      0.53,
+      -0.00346
+     ],
+     [
+      "LEU",
+      0.5,
+      0.00013
+     ],
+     [
+      "URG",
+      0.47,
+      0.01256
+     ]
+    ]
+   }
+  },
+  {
+   "t": "COHR",
+   "company": "COHERENT CORP.",
+   "move": -0.01616,
+   "z": -0.3242328954346162,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2270194079528847,
+   "parts": {
+    "surprise": 0.108,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "94 stocks moved closely with it over the year",
+    "in the last note's theme 'Optical parts, a correction: this morning I called their fall money leaving a crowded trade. There is a real Chinese channel I had missed'"
+   ],
+   "attention": 0.08607582421729165,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "3. *Rest of the AI build-out (reported)*: COHR -14.7, AXTI -15.2, LITE -10.5, hosts -6 to -11, quantum -9, small nuclear -6 to -8, power producers about -1; VST about +5.1% above Friday's close. Confirm (real channels): Chinese customers at a host sized, or China names materials optical makers use; Co..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.3242328954346162,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "FN",
+      0.74,
+      0.00093
+     ],
+     [
+      "VIAV",
+      0.73,
+      0.00644
+     ],
+     [
+      "GLW",
+      0.72,
+      -0.00825
+     ],
+     [
+      "SMTC",
+      0.69,
+      -0.0028
+     ],
+     [
+      "CIEN",
+      0.68,
+      -0.00503
+     ]
+    ]
+   }
+  },
+  {
+   "t": "TER",
+   "company": "TERADYNE, INC",
+   "move": -0.00824,
+   "z": -0.20218912733450195,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.21684909394454183,
+   "parts": {
+    "surprise": 0.067,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "129 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'"
+   ],
+   "attention": 0.07908126289485695,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...after Micron's report narrowed to the memory makers (Micron -7.9%, SanDisk -9.0%) while Nvidia, AMD and the big buyers of chips rose\". Members: MU SNDK WDC STX CRDO AAOI LRCX AMAT TER KLAC MRVL INTC NVDA AMD AVGO DELL SMCI CRWV IREN AAPL MSFT AMZN GOOGL ORCL JBL SHAZ. Read-through DELL (untested). Watch: \"Confirm (a memory-price matter, not an AI matter): Micron and SanDisk end below Wednesday's close today and on Monday while Nvidia an..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...then Micron's record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wed..."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "...ntion (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.20218912733450195,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.74,
+      -0.00364
+     ],
+     [
+      "FORM",
+      0.73,
+      0.0
+     ],
+     [
+      "MKSI",
+      0.72,
+      -0.0001
+     ],
+     [
+      "BHE",
+      0.72,
+      0.0
+     ],
+     [
+      "AEIS",
+      0.71,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KBH",
+   "company": "KB HOME",
+   "move": 0.00278,
+   "z": 0.10957664639083634,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20913138719923638,
+   "parts": {
+    "surprise": 0.037,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "92 stocks moved closely with it over the year",
+    "in the last note's theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance'"
+   ],
+   "attention": 0.07415531500682936,
+   "bars": 7,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...ll be the next big move and which company will loss or profit. I need a trade by tomorrow short like till friday.\" Answered: no trade with a tested edge; two paper calls recorded (KBH up by Dec 23 at 53%; LRCX moves 4%+ either way by Dec 24 at 48%); **I promised: \"I'll tell you how KB Home turned out after Wednesday's close.\"** No genuine user message since. - **Scheduled tasks fire into this session (NY time, weekdays)** as stored prom..."
+    },
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "- Paths: KBH went from about -3% premarket to +0.8% at the open (before the 10:00 home-sales figure), dipped to -0.2 at 10:05, then +2.8 at 10:30; Coherent -2.2 at open \u2192 +1.9 by 9:45; IonQ slid from 10:00; Agenus slid from 10:00 to -12. - **Pages read for the midday n..."
+    },
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "... be the next big move and which company will loss or profit. I need a trade by tomorrow short like till friday.\" \u2014 answered: no trade with a tested edge; two paper calls recorded (KBH up by Dec 23 at 53%; LRCX moves 4%+ either way by Dec 24 at 48%); **I promised: \"I'll tell you how KB Home turned out after Wednesday's close.\"** - **Scheduled tasks fire into this session (NY time, weekdays)** as stored prompts delivered through ReadNotif..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.10957664639083634,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MTH",
+      0.91,
+      0.0
+     ],
+     [
+      "PHM",
+      0.89,
+      -0.00072
+     ],
+     [
+      "DHI",
+      0.88,
+      0.00046
+     ],
+     [
+      "TOL",
+      0.84,
+      0.00138
+     ],
+     [
+      "MHO",
+      0.84,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KLAC",
+   "company": "KLA CORP",
+   "move": 0.00128,
+   "z": 0.0352579296592793,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20293816080493995,
+   "parts": {
+    "surprise": 0.012,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "74 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'"
+   ],
+   "attention": 0.07042522616470866,
+   "bars": 9,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "1. *Chips and China, day two (reported)*: selling spread from machinery makers (LRCX -7.4%, KLAC -6.8%, AMAT -6.5%; about -10% from Friday's close: KLA 0.962\u00d70.932=0.897, Applied 0.968\u00d70.935=0.905, Lam 0.969\u00d70.926=0.897) to chip makers (NVDA -5.7%, AMD -5.9%, MU -5.8%, MRVL -7.0%, ALAB -7.9%, AVGO -4.2%, INTC -4.2%) and everyday-chip makers (NXPI -4...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.0352579296592793,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.84,
+      -0.00328
+     ],
+     [
+      "LRCX",
+      0.83,
+      -0.00364
+     ],
+     [
+      "ENTG",
+      0.74,
+      -0.0
+     ],
+     [
+      "MKSI",
+      0.74,
+      -0.0001
+     ],
+     [
+      "AEIS",
+      0.7,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "PDFS",
+   "company": "PDF SOLUTIONS INC",
+   "move": -0.0,
+   "z": -0.0033223559055132338,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2002768629921261,
+   "parts": {
+    "surprise": 0.001,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "63 stocks moved closely with it over the year",
+    "in the last note's theme 'Chip-design software did not take part in the rebound: Cadence -14.8%, Synopsys -11.7%'"
+   ],
+   "attention": 0.06888056366737791,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.0033223559055132338,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MKSI",
+      0.71,
+      -0.0001
+     ],
+     [
+      "AMAT",
+      0.7,
+      -0.00328
+     ],
+     [
+      "FORM",
+      0.7,
+      0.0
+     ],
+     [
+      "COHU",
+      0.68,
+      -0.00075
+     ],
+     [
+      "LRCX",
+      0.67,
+      -0.00364
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "NVR",
+   "score": 0.200078012937377,
+   "attention": 0.06876651732018137,
+   "reasons": [
+    "98 stocks moved closely with it over the year",
+    "in the last note's theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance'"
+   ]
+  },
+  {
+   "t": "UUUU",
+   "score": 0.19502823116031456,
+   "attention": 0.06593276065809754,
+   "reasons": [
+    "in the last note's theme 'Rare earths: USA Rare Earth +30.6%, MP Materials +24.8%, Energy Fuels +15.2% on a Chinese plan nobody has announced'"
+   ]
+  },
+  {
+   "t": "AXTI",
+   "score": 0.1692161530267175,
+   "attention": 0.05317215163044719,
+   "reasons": [
+    "in the last note's theme 'Optical parts, a correction: this morning I called their fall money leaving a crowded trade. There is a real Chinese channel I had missed'"
+   ]
+  },
+  {
+   "t": "CDNS",
+   "score": 0.13946674921322436,
+   "attention": 0.04149708132530856,
+   "reasons": [
+    "in the last note's theme 'Chip-design software did not take part in the rebound: Cadence -14.8%, Synopsys -11.7%'"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.13144414088156223,
+   "attention": 0.038813496179398874,
+   "reasons": [
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'"
+   ]
+  },
+  {
+   "t": "AVGO",
+   "score": 0.12874985575778627,
+   "attention": 0.037951751279177395,
+   "reasons": [
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'"
+   ]
+  },
+  {
+   "t": "SNPS",
+   "score": 0.12781972974186517,
+   "attention": 0.037658722459989885,
+   "reasons": [
+    "in the last note's theme 'Chip-design software did not take part in the rebound: Cadence -14.8%, Synopsys -11.7%'"
+   ]
+  },
+  {
+   "t": "LEN",
+   "score": 0.105030815230309,
+   "attention": 0.0311451015335624,
+   "reasons": [
+    "90 stocks moved closely with it over the year",
+    "in the last note's theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance'",
+    "but only 2 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.10467682234374924,
+   "attention": 0.03105336071180004,
+   "reasons": [
+    "101 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "AMAT",
+   "score": 0.10438687080082229,
+   "attention": 0.03097841820656208,
+   "reasons": [
+    "89 stocks moved closely with it over the year",
+    "in the last note's theme 'Chips and China: the fall stopped, but the two halves have parted. The chip sellers rise and the machinery makers slip again'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "PHM",
+   "score": 0.10145752616354903,
+   "attention": 0.030231353156748596,
+   "reasons": [
+    "132 stocks moved closely with it over the year",
+    "in the last note's theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "DHI",
+   "score": 0.10081554304054734,
+   "attention": 0.030070051524388748,
+   "reasons": [
+    "101 stocks moved closely with it over the year",
+    "in the last note's theme 'Builders: the weakest new-home sales since 2022, and KB Home is up 2.5% on the day after a miss and low guidance'",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  }
+ ]
+}
