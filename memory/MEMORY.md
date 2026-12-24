@@ -23,8 +23,8 @@ Updated 2026-11-16 (three sessions in the memory bank; the diagnosis; step 2 tes
   a Markov chain as a mass-emotion detector; trial results calendars). `memory recall` searches all three.
 - Copies live in the Google Drive folder `money-brain memory`, one file per save, named with the date; the newest
   is current. One upload from here carries about 3 MB, so `save` writes larger files in parts. Newest full set
-  (named `2026-12-22`, 19 files): `MEMORY`, `JOURNAL`, `claims`, `notes`, `talk 2026-12-22
-  1of3..3of3.jsonl.gz` and `vectors 2026-12-22 1of12..12of12.npz`, all uploaded by file reference. After a reset, download the newest `talk` and every `vectors`
+  (named `2026-12-23`, 21 files): `MEMORY`, `JOURNAL`, `claims`, `notes`, `talk 2026-12-23
+  1of4..4of4.jsonl.gz` and `vectors 2026-12-23 1of13..13of13.npz`, all uploaded by file reference. After a reset, download the newest `talk` and every `vectors`
   part of the same date and run `memory load --talk FILE ... --vectors FILE ...`; whatever has no vector is
   embedded again by `memory index` (about two hours for everything), and recall
   by words works meanwhile.
@@ -696,8 +696,26 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-21/2026-12-23T1735Z.json`, Wednesday midday)
+## The market thread (last desk note: `research/desk/2026-12-23/2026-12-24T0423Z.json`, Wednesday after the close)
 
+- Wed 2026-12-23, after the close (scan of Dec 23 recorded for 1,572 stocks; 887 left out because Yahoo's daily bars had
+  blank closes for about a third of all stocks, the second night running; no scan of Dec 22 exists): S&P 500 +0.82%, Nasdaq
+  +1.14%, Dow +0.65% (first close above 50,000 since Dec 9), VIX 15.68; middle stock +0.4%, 64% rose (4 p.m. prices).
+  After hours nothing moved: 0 of 1,572 outside any range. Note (no calls), opens with the Coherent correction, six
+  themes: (1) Chips and China: the US says the Busan truce runs to JULY 10, 2027 (posted 3:50 p.m. New York; China has not
+  confirmed; its own rare-earth notice still ends Jan 10; case 7e9116fb). Minute prices split the causes: Nvidia (+4.4%)
+  had risen before it (an unconfirmed report of a $250B SpaceX order), Lam's and Applied's whole gain (+0.7%) came after
+  it. The chip bill reached the President DEC 21, so his last day is FRI JAN 1 (not Jan 2 as written before); machinery
+  rules would be due May 31, with one waiver Aug 29. (2) Rare earths gave the gains back within a minute (USAR +19.1% to
+  +8.5%, MP +7.4% to -2.0%). (3) Optical bounce; AXT's permits are not in the truce. (4) CDNS, SNPS did not rebound, not
+  even on the truce: China looks the smaller part. (5) Oil -3.6% (no immediate plan to strike Iran), airlines up, oil
+  companies level. (6) KBH +2.3%: my paper call (up, 53%) was RIGHT. Unexplained: the staffing firms (11 of 11 down: RHI,
+  TBI, KFRC, BBSI, NSP), DXC, AGEN, FOSL, QNBC, IA, DBI, RAIL; outside the scan: IONQ, RGTI, QBTS down again while other
+  jumpy stocks rose, AVXL +29.1%, FRMI +19.8%, TOP, BHF, COLD. Explorer Version 77 (1,572 stocks). WATCH: China's
+  ministry on Thursday; LRCX size call judged at Thursday's 1 p.m. close; the bill by Jan 1.
+- LESSONS of that night: the case file's `h:` lines are moves AGAINST THE MARKET, not plain moves (midday's note quoted
+  them wrongly); 4 p.m. quotes of over-the-counter stocks (GTBIF, FMCC, FNMA) are not closes, use the bank's; blank
+  closes make `ripple record` read missing stocks as unmoved, so its Dec 23 reading was dropped before commit.
 - Wed 2026-12-23, midday (watch 17:35Z against MONDAY's scan): SPY -0.2%, QQQ -0.8%, IWM -0.9%, VIX -3.4%, no
   market-wide flag; 15 outside 9-in-10, 119 outside 2-in-3. On the day calm: SPY +0.3%, NVDA +1.6%, toolmakers -0.5%
   to -1.6%; USAR +22%, MP +10% (Reuters report only, nothing announced); CDNS and SNPS did not rebound; KBH +2.5%

@@ -1157,3 +1157,19 @@ calls).
 - Tonight's map (`research/wholemarket/out/map_2026-12-23.out`): 65% of stocks rose; over five sessions SPY +5.8%, the
   middle stock +3.0%, 80% rose; about half of the five sessions' state is told by the past year's patterns; separate
   themes 16.1, an ordinary number. It used the 4 p.m. prices for Dec 22 and 23, not the bank's closes.
+
+## 2026-12-24, early (Wednesday's after-close check)
+
+- Yahoo's daily bars had no closing price for about a third of all stocks (checked every 8 minutes from 03:26Z to 04:25Z:
+  the same third each time). The scan was run anyway: 1,572 stocks recorded, 887 left out as "no price on the reading
+  day". Second night running (Dec 22's scan was never made). The price itself is in the same answer from Yahoo, in
+  another field; the offer to change the reader is still open with the person.
+- Case 7e9116fb opened (the truce to July 10, 2027): part 4 on record (the bill's 150 days), part 1 press only, part 2
+  contradicted by the press (China had not confirmed), part 3 unverified.
+- `ripple record` wrote a reading with 0 stocks; checked, and the missing stocks had been read as unmoved (Anavex -1.6%
+  against a real +29%). Dropped before commit. Dec 23 has no reading unless the closes come before Thursday's close.
+- Planned corrections to the midday note were checked against the bank's closes before recording: two of five were
+  themselves wrong (Powerfleet's third day down was right; TOP was a fourth, not a seventh). Green Thumb was -2.5%, not
+  -10.3%, and was taken out. Check a correction as hard as a claim.
+- One market page (stocktitan.net) answered at 03:43Z and refused at 04:28Z: not retried, cited without a quote.
+- Note recorded, no calls. KBH paper call right (+2.3%). Explorer Version 77.
