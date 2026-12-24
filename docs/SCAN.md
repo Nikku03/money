@@ -274,6 +274,16 @@ sits under `/cgi-bin`, which SEC's robots.txt disallows, so the checks read each
 | 12:13 | a check: the session so far |
 | 22:23 | a scan: prices and filings re-read, the day's scan recorded, scans whose five sessions closed judged; then a check of trading and filings after the close. (At 20:31 on Nov 10 Yahoo had not yet posted the day's stock bars, only the VIX's, so the scan read the day before; by 21:25 they were there.) |
 
+**Blank closes.** On Dec 22 and 23, 2026 Yahoo served the day's bar without its close for about a third of all
+stocks, for hours, and the scan left those stocks out. The close was in the same answer all along, as the chart's
+regular-session price. Since 2026-12-24 (asked for by the person) the price reader puts it in the blank
+(`brain/sources/prices.py`), only when it is of the same date, that session is over, and it lies within the day's
+high and low; otherwise the day stays missing. Checked that night on a sixth of the stocks: where Yahoo gave both,
+260 of 265 agreed to 0.005% and the largest gap was 1.4% (a very low-priced stock). The snapshot's fact says when its last close was filled
+(`last_close_from`), and the next reading takes the real close once Yahoo has it. One limit: while the close is blank
+Yahoo also seems to leave out a dividend that went ex that day (none seen among 931 such stocks, 9 among 1,572 others),
+so such a stock reads lower by its dividend, usually under 1%, until then.
+
 Since 2026-11-13 each of the three ends with the desk (`docs/DESK.md`): the case file for the check is built, and a
 note is written from it and recorded, with any calls it makes.
 

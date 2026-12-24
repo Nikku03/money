@@ -64,6 +64,47 @@ class YahooParseTest(unittest.TestCase):
         df, _, _ = prices.parse_chart(data, now=ts[2] + 7 * 3600)  # after the close
         self.assertEqual(len(df), 2)
 
+    def blank(self, **meta):
+        """The last bar as Yahoo serves it on a bad night: traded, its close blank, the close in the chart's meta."""
+        data, ts = self.chart(0)
+        res = data["chart"]["result"][0]
+        res["indicators"]["quote"][0].update(high=[1, None, 3.2], low=[1, None, 2.8], close=[1, None, None])
+        res["indicators"]["adjclose"][0]["adjclose"] = [0.9, None, None]
+        end = ts[2] + 6 * 3600
+        res["meta"].update({"regularMarketPrice": 3.1, "regularMarketTime": end + 1, **meta})
+        return data, ts, end
+
+    def test_a_blank_last_close_is_filled_from_the_regular_session_price(self):
+        data, ts, end = self.blank()
+        df, _, meta = prices.parse_chart(data, now=end + 3600)
+        self.assertEqual((len(df), df["close"].iloc[-1], df["adjclose"].iloc[-1], df["volume"].iloc[-1]), (2, 3.1, 3.1, 7))
+        self.assertEqual(meta["last_close_from"], prices.FILLED)
+        nxt = {"regular": {"start": ts[2] + 86400, "end": end + 86400}}       # Yahoo already names the next session
+        for at in (end + 1, end - 900):                                       # a thin stock's last trade can be earlier
+            data, _, _ = self.blank(currentTradingPeriod=nxt, regularMarketTime=at)
+            self.assertEqual(prices.parse_chart(data, now=end + 9 * 3600)[0]["close"].iloc[-1], 3.1)
+        good, _ = self.chart(0)                                               # a bar with its close is left alone
+        good["chart"]["result"][0]["meta"].update(regularMarketPrice=3.1, regularMarketTime=end + 1)
+        df, _, meta = prices.parse_chart(good, now=end + 3600)
+        self.assertEqual((df["close"].iloc[-1], "last_close_from" in meta), (3, False))
+
+    def test_a_blank_close_stays_blank_when_the_price_may_not_be_that_close(self):
+        _, ts, end = self.blank()
+        for why, now, meta in [
+                ("the session is still open", end - 3600, {"regularMarketTime": end - 3700}),
+                ("a delayed quote from before the end", end + 60, {"regularMarketTime": end - 900}),
+                ("a price of an earlier day", end + 3600, {"regularMarketTime": end - 86400}),
+                ("outside the day's high and low", end + 3600, {"regularMarketPrice": 3.5}),
+                ("no price", end + 3600, {"regularMarketPrice": None}),
+                ("no trading period", end + 3600, {"currentTradingPeriod": None})]:
+            with self.subTest(why):
+                data, _, _ = self.blank(**meta)
+                df, _, kept = prices.parse_chart(data, now=now)
+                self.assertEqual((len(df), "last_close_from" in kept), (1, False))
+        data, _, _ = self.blank()                                             # a bar that never traded
+        data["chart"]["result"][0]["indicators"]["quote"][0].update(high=[1, None, None], low=[1, None, None])
+        self.assertEqual(len(prices.parse_chart(data, now=end + 3600)[0]), 1)
+
     def test_a_symbol_with_no_bars_parses_to_an_empty_frame(self):
         data = {"chart": {"result": [{"meta": {"currency": "USD"}, "indicators": {"quote": [{}]}}]}}
         df, splits, meta = prices.parse_chart(data)

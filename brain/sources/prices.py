@@ -22,6 +22,36 @@ CHART = ("https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
          "?period1={p1}&period2={p2}&interval=1d&events=div%2Csplit&includeAdjustedClose=true")
 
 
+FILLED = "Yahoo's regular-session price: its daily bar came with a blank close"
+
+
+def _fill_blank_close(df: pd.DataFrame, meta: dict, off: int, now: float) -> bool:
+    """On some nights Yahoo serves the latest daily bar with its open, high, low and volume but a blank close, and
+    the close itself only as the chart's ``regularMarketPrice`` (2026-12-22 and 12-23: a third of all stocks; where
+    both were there, 260 of 265 agreed to 0.005%). Put that price in the blank, in ``df`` itself, only when it is
+    that bar's close: the bar is the latest one and traded, no other row gives the day a close, the price is of the
+    same date, that session is over, and the price lies within the day's high and low. True when it was put there."""
+    px, at = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+    if not len(df) or not px or not at or px <= 0:
+        return False
+    local = lambda t: datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d")  # noqa: E731
+    k, day = df.index[-1], df["date"].iloc[-1]
+    hi, lo = df.at[k, "high"], df.at[k, "low"]
+    if pd.notna(df.at[k, "close"]) or df.loc[df["date"] == day, "close"].notna().any() or local(at) != day:
+        return False
+    if pd.isna(hi) or pd.isna(lo) or not lo * 0.999 <= px <= hi * 1.001:
+        return False
+    # The chart names the current session, or the next one once Yahoo has moved on. In the first case the price must
+    # be from the end of that session or later: an earlier one can be a delayed quote, not the close.
+    reg = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+    if not reg.get("start") or not reg.get("end") or local(reg["start"]) < day:
+        return False
+    if local(reg["start"]) == day and (now < reg["end"] or at < reg["end"]):
+        return False
+    df.loc[k, ["close", "adjclose"]] = float(px)       # the latest bar's adjusted close is its close
+    return True
+
+
 def parse_chart(data: dict, now: float | None = None) -> tuple[pd.DataFrame, list[tuple[str, float]], dict]:
     res = data["chart"]["result"][0]
     meta = res["meta"]
@@ -38,10 +68,11 @@ def parse_chart(data: dict, now: float | None = None) -> tuple[pd.DataFrame, lis
         "open": q["open"], "high": q["high"], "low": q["low"], "close": q["close"],
         "adjclose": adj, "volume": q["volume"],
     })
+    now = time.time() if now is None else now
+    filled = _fill_blank_close(df, meta, off, now)
     df = df.dropna(subset=["close", "adjclose"]).drop_duplicates("date", keep="last").reset_index(drop=True)
     # Drop today's bar while the session is still open: it is not a close yet.
     reg = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
-    now = time.time() if now is None else now
     if len(df) and reg and reg.get("start", 0) <= now < reg.get("end", 0):
         today = datetime.fromtimestamp(reg["start"] + off, timezone.utc).strftime("%Y-%m-%d")
         if df["date"].iloc[-1] == today:
@@ -52,6 +83,8 @@ def parse_chart(data: dict, now: float | None = None) -> tuple[pd.DataFrame, lis
         splits.append((d, float(s["numerator"]) / float(s["denominator"])))
     splits.sort()
     keep = {k: meta.get(k) for k in ("currency", "exchangeName", "instrumentType", "longName", "exchangeTimezoneName")}
+    if filled:
+        keep["last_close_from"] = FILLED         # kept with the snapshot, so a filled close can be told from a real one
     return df, splits, keep
 
 
