@@ -1,0 +1,53 @@
+Experiment 49: the second build of the one machine. Seed 900.
+
+B1. Exact tools at 12 units.
+  program 1: 107 steps, complex True
+  program 2: 151 steps, complex True
+  program 3: 99 steps, complex True
+  program 4: 156 steps, complex True
+  largest miss against the list: tables 4.2e-15, cone 2.2e-16, meet 1.7e-15, walk 2.2e-16, ptables 2.1e-15, pcone 3.9e-16, pmeet 2.0e-15, pwalk 4.4e-16; Toffoli wrong on 0 of 8; Fourier there and back at 10 units: 20 of 20 readings equal x
+  B1: HOLD. largest miss 4.2e-15; Toffoli 8 of 8; Fourier 20 of 20.
+
+B3. The Fourier transform there and back at 100 units.
+  tables, side 2, 130,698 steps, meter 1.000000000000, 20 of 20 readings equal x, peak 3,152 of budget 3,276,800, 64 s
+  B3: HOLD. meter 1.000000000, 20 of 20, peak 3,152.
+
+B4. The meet's guide at 22 units (box 16).
+  line, 14 layers: tables' meters 0.884 0.980 0.988; forced meet: inside its guide 24 of 24, trusted 24 (largest miss 0.0014), largest miss of all 0.0014, question's kept 0.998 to 1.000; the door chose {'tables': 0, 'cone': 6, 'meet': 18, 'walk': 0}, its answers outside their guide 0; 39 s
+  line, 16 layers: tables' meters 0.868 0.889 0.984; forced meet: inside its guide 24 of 24, trusted 12 (largest miss 0.0016), largest miss of all 0.0128, question's kept 0.793 to 1.000; the door chose {'tables': 0, 'cone': 0, 'meet': 23, 'walk': 1}, its answers outside their guide 0; 49 s
+  2 x 11, 7 layers: tables' meters 0.607 0.754 0.785; forced meet: inside its guide 24 of 24, trusted 17 (largest miss 0.0261), largest miss of all 0.0261, question's kept 0.679 to 1.000; the door chose {'tables': 0, 'cone': 9, 'meet': 14, 'walk': 1}, its answers outside their guide 0; 25 s
+  B4: HOLD. inside the guide 72 of 72; trusted 53; largest trusted miss 0.0261.
+
+B5. The meet's reach at 100 units.
+  line, 28 layers: tables' meter 0.9566; answers by meet; trusted 6 of 6; off 0.051 0.051 0.051 0.050 0.050 0.064; split 19 + 9 layers; question's kept 0.9992 at least, its box 46; the split at 16 layers agrees within 0.0003; peak 2,330,228; 60 s
+     chances      0.5225 0.4372 0.4876 0.5174 0.4761 0.4970
+     other split  0.5228 0.4375 0.4878 0.5174 0.4760 0.4967
+  2 x 50, 8 layers: tables' meter 0.8258; answers by cone, meet; trusted 6 of 6; off 0.000 0.047 0.047 0.047 0.047 0.000; split 5 + 3 layers; question's kept 1.0000 at least, its box 46; the split at 2 layers agrees within 0.0026; peak 2,097,152; 21 s
+     chances      0.4679 0.4599 0.4985 0.3968 0.4961 0.4370
+     other split  0.4705 0.4604 0.4976 0.3961 0.4965 0.4383
+  line with phases, 20 layers: tables' meter 0.8928; answers by meet; trusted 6 of 6; off 0.050 0.050 0.050 0.050 0.050 0.050; split 14 + 6 layers; question's kept 1.0000 at least, its box 46; the split at 11 layers agrees within 0.0011; peak 2,299,028; 53 s
+     chances      0.5037 0.5215 0.4973 0.4897 0.5055 0.4981
+     other split  0.5038 0.5216 0.4976 0.4898 0.5058 0.4970
+  B5: HOLD. tables' meters 0.957 0.826 0.893; see the lines above.
+
+B6. Pair questions at 100 units.
+  (a) line, 4 layers: meter 1.000000; tables' joints against the cone's exact ones: largest gap 2.12e-14; ties by the cone +0.0324 +0.0000 -0.0009 -0.0000 +0.0262 -0.0000
+  random pairs, 3 layers: trusted 6 of 6 (cone, cone, cone, cone, cone, cone); off 0.000 0.000 0.000 0.000 0.000 0.000; ties -0.0000 -0.0000 +0.0000 -0.0000 +0.0060 -0.0000; units in the cones 8 8 8 8 4 8; 21 s
+  random pairs, 5 layers: trusted 4 of 6 (walk, walk, walk, walk, walk, walk); off 0.052 0.133 0.165 0.031 0.027 0.073; ties -0.0007 +0.0021 +0.0015 +0.0014 +0.0003 -0.0009; units in the cones 28 32 30 30 30 30; 83 s
+  B6: HOLD. (a) gap 2.1e-14; (b) cone exact on 6 of 6; (c) trusted 4 of 6 at 5 layers.
+
+B7. The heavy case against the first build.
+  6 layers: first build trusted 2 of 6 (walk, walk, walk, walk, walk, walk; off 0.050 0.141 0.130 0.152 0.118 0.002; 79 s); second build trusted 4 of 6 (walk, walk, meet, walk, walk, meet; off 0.041 0.118 0.079 0.132 0.096 0.073; 112 s)
+     chances first  0.7040 0.6617 0.5400 0.4682 0.5268 0.2865
+     chances second 0.7037 0.6615 0.5461 0.4667 0.5233 0.2865
+  7 layers: first build trusted 2 of 6 (walk, walk, walk, walk, walk, walk; off 0.293 0.409 0.167 0.405 0.032 0.081; 99 s); second build trusted 2 of 6 (walk, walk, walk, walk, meet, walk; off 0.279 0.391 0.143 0.382 0.096 0.065; 136 s)
+     chances first  0.5723 0.4981 0.4710 0.4973 0.4937 0.5303
+     chances second 0.5712 0.4994 0.4731 0.4984 0.4847 0.5313
+  B7: HOLD. trusted in total: second build 6, first build 4.
+
+B8. The walk's guides at 22 units, random pairs, 6 layers.
+  inside the guide 24 of 24; largest miss 0.0034; trusted 19 (largest miss 0.0034); kept 0.7871 to 1.0000; the second gauge (change with a quarter of the strings) up to 0.0104; strings up to 273,066; the door chose {'tables': 0, 'cone': 19, 'meet': 5, 'walk': 0}, trusted 24; 99 s
+  B8: HOLD. inside 24 of 24; trusted 19; largest trusted miss 0.0034.
+  B2: HOLD. 34 runs; over budget 0; the largest share of a budget used 0.648.
+
+Summary: 8 of 8 readings hold: B1 HOLD, B2 HOLD, B3 HOLD, B4 HOLD, B5 HOLD, B6 HOLD, B7 HOLD, B8 HOLD. 1041 s. Nothing ran on a real quantum computer.
