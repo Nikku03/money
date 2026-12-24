@@ -2091,6 +2091,68 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     from examples; our wall is not a learning problem. Never say transformers cannot hold quantum states
     (they hold patterned ones very well), that this small test settles what a large trained one could do, or
     that the transformer 'failed' at one layer for lack of size (it is a sign rule it did not find).
+- Experiment 49, the second build of the one machine (2026-12-24; `research/quantum/two_lib.py`,
+  `two_run.py`, `out/two_run.out`; readings B1-B8 committed in 55f42ee before the run, written AFTER a practice
+  pass on seed 900 kept as it ran (`out/two_practice.out`, all eight held there; one first guess, B6(c), was
+  loosened from 6 pairs to 4, said in the docstring); 1,035 seconds). The person: "ok, build what is not yet
+  built." The four pieces I had listed as not built went into a second build, so experiment 47's code stays as
+  it ran: (1) steps with complex numbers (a phase step; S, T, x-turns, controlled phases, swap, a Toffoli from
+  H, T and cnots, the Fourier transform and its inverse as shorthands; the walk and the cone carry the phase
+  rule); (2) pair questions in every way (the joint chances of two units: from the tables, the cone's list, or
+  three expectations by meet or walk); (3) meeting in the middle: the state goes forward in tables while the
+  meter allows half the tolerance, the question walks back from the end held in tables of its own (a line of
+  4-letter tables, I X Z Y; a link is a sum of four pieces), restricted to the question's cone, and the two meet;
+  (4) a walk with twice the strings for the same budget, a faster squeeze (one mixed key instead of a sort on
+  two words) and a second gauge (the change of its answer with a quarter of the strings); every answer still
+  carries one `off` and `trusted` (off <= 0.1). Run once, seed 49: 7 of 8 hold.
+  - B1 FAILED: on one of four random 12-unit programs with complex steps (148 steps, 92 turns and phases) the
+    walk missed the list by 0.0001 where the reading asked for 1e-9; tables, cone and meet were exact to 1e-14
+    on all four (pairs too, to 8e-15), the Toffoli right on all 8 inputs, the Fourier transform there and back
+    at 10 units 20 of 20. After the fact (labelled so): a work cap I added to the second build (strings x turns
+    under 50 million, to keep a deep walk from taking minutes) allowed 543,478 strings where that program's
+    exact expansion needed more (862,068 seen), so the walk dropped some; its own guide knew (kept 0.99992,
+    off 0.0044, the miss inside it). The reading asked for exactness and did not get it; the cause is a choice
+    of the build, and it stays recorded as a fail.
+  - B2: 34 runs, none over its budget (the largest used 69%).
+  - B3: the Fourier transform there and back at 100 units, 130,694 steps: tables, meter 1.000000000, 20 of 20
+    readings returned x, 3,152 numbers held of 3,276,800, 60 s. (The transform of a plain string is a product
+    state, side 2: easy for tables. Period finding on a superposition was not run.)
+  - B4, the meet's guide where the list can check it (22 units, box 16; the line at 14 and 16 layers, a 2 x 11
+    grid at 7; 72 forced answers): inside the guide 72 of 72; trusted 49 (20, 15, 14 of 24); largest trusted
+    miss 0.0068; largest miss of all 0.0216; tables' meters there 0.64 to 0.998.
+  - B5, the reach at 100 units: the line at 28 layers (tables' meter 0.952) all 6 trusted by the meet (off
+    0.050; split 20 + 8 layers; a split 3 layers earlier agreed within 0.0007); the 2 x 50 grid at 8 layers
+    (meter 0.827) 6 of 6 (2 by the cone, 4 by the meet; within 0.0061); the line with phases at 20 layers
+    (meter 0.884) 6 of 6 (within 0.0008). Experiment 47's tables alone were trusted to 23 layers on the line and
+    5 on the grid; practice here put the meet at 28 to 36 on the line (2 of 6 at 36) and 8 to 10 on the grid.
+  - B6, pairs at 100 units: on the line after 4 layers the tables' joints matched the cone's exact ones to
+    1e-14 (ties of neighbours -0.043, -0.038, +0.126; far pairs 0); on random pairs after 3 layers the cone
+    answered all 6 exactly (cones of 6 to 8 units); after 5 layers 6 of 6 trusted (1 meet, 5 walk; off 0.048 to
+    0.084; cones of 26 to 30 units; ties +0.0001 to +0.0024). A scratch trial at 6 layers: 1 of 6, 150 s.
+  - B7, the heavy case against the first build on the same programs (100 units, random pairs): at 6 layers 5
+    of 6 against 4 of 6; at 7 layers 0 against 0; 5 against 4 in total. Chances agreed within 0.011. The
+    second build took 1.5 times as long (it tries the meet first and runs the walk twice).
+  - B8, the walk's guides where the list can check them (22 units, random pairs, 6 layers, 24 forced answers):
+    inside the guide 24 of 24; trusted 18; largest trusted miss 0.0012; largest miss 0.0049; the second gauge
+    up to 0.0071. (Experiment 47's O9 had 3 trusted of 32 at 24 units.) The door chose the cone on 20 and the
+    meet on 4; all 24 trusted.
+  - Limits: the meet's and the walk's guides are rules of thumb checked on 96 answers at 22 units, not proofs
+    (the operator norm of what the question's tables drop can exceed the share dropped); the walk is not
+    exact under its work cap (B1); a chance near 0.5 at deep layers is weak evidence that two ways agree (deep
+    wild states give about 0.5 to everything); the heavy case moved by one trusted answer of 12 and none at 7
+    or 8 layers; pairs in the heavy case cost three walks each and are trusted only to 5 layers; wild turns
+    only; one seed; a noiseless simulation. Nothing new to science (matrix product operators, the mixed
+    Schrodinger-Heisenberg picture, Pauli expansions, the textbook QFT); nothing ran on a real quantum
+    computer.
+  - How to say it: the four missing pieces are built and checked. Complex steps are exact (a Toffoli and a
+    Fourier transform there and back at 100 qubits run right); pairs work in every way; meeting in the middle
+    adds about 8 layers on the 100-qubit line (20 to 28) and 2 to 4 on the grid (6 to 8-10), and its trust
+    guide held on 72 of 72 exact checks; the walk's guide held on 24 of 24 with 18 trusted where the first
+    build had 3 of 32, so the rough method now has a tested trust figure, a rule of thumb and not a proof. The
+    heavy case barely moved (one more trusted answer): the wall stands. One reading failed: the walk was not
+    exact on one program because of a work cap. Never say the machine now handles heavy tangling, that the
+    Fourier transform at 100 qubits shows a quantum speed-up (its input was a plain string, which makes it
+    easy), or that the guides are proven.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

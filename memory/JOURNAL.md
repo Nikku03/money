@@ -1007,3 +1007,24 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   superimposing 3D graphs; a whole analysis (impossible, can do, needs changing); and "should we convert it
   into rust?" (measured: 92 to 94% of the one machine's time is already inside compiled maths, so no).
 - Memory notes: "Experiment 48" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-24 the second build of the one machine (quantum machine, experiment 49)
+
+- The person: "ok, build what is not yet built." The four pieces listed as not built on 12-23 (steps with
+  complex numbers; pair questions in the heavy case; meeting in the middle; a tested trust figure for the
+  rough method) went into `research/quantum/two_lib.py`, a second build beside experiment 47's `one_lib.py`,
+  which stays as it ran. `two_run.py` fixes readings B1-B8; practice on seed 900 kept as it ran
+  (`out/two_practice.out`, all eight held; B6(c) loosened from 6 pairs to 4 before declaring); declared in
+  55f42ee; run once on seed 49 (`out/two_run.out`, 1,035 s).
+- Scratch first: every way matched the full list to 1e-14 at 12 units; the Fourier transform there and back
+  ran at 100 units (49 s); the meet at 100 units reached 28 layers on the line and 8 to 10 on the grid; the
+  walk's squeeze was slow (a two-word sort) and was changed to one mixed key, with a work cap of 50 million
+  string-turns so a deep walk stays under minutes.
+- Run: 7 of 8 hold. B1 FAILED: the walk missed the list by 0.0001 on one program (the reading asked for
+  1e-9); after the fact, the work cap allowed 543,478 strings where that program's expansion needed more, and
+  the walk's own guide (0.0044) covered the miss. The rest: the meet's guide held on 72 of 72 exact checks (49
+  trusted), the walk's on 24 of 24 (18 trusted, against 3 of 32 in experiment 47); meeting in the middle
+  trusted at 28 layers on the 100-unit line (tables alone 0.952), 8 on the 2 x 50 grid, 20 with phases; pairs
+  exact by cone at 3 layers of random pairs and trusted 6 of 6 at 5; the heavy case 5 of 6 against the first
+  build's 4 at 6 layers, 0 against 0 at 7.
+- Memory notes: "Experiment 49" under the quantum machine. No Drive upload, as before.
