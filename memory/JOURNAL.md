@@ -1028,3 +1028,23 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   exact by cone at 3 layers of random pairs and trusted 6 of 6 at 5; the heavy case 5 of 6 against the first
   build's 4 at 6 layers, 0 against 0 at 7.
 - Memory notes: "Experiment 49" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-24 a real problem: IBM's kicked magnet of 127 qubits (quantum machine, experiment 50)
+
+- The person: "give it a real problem to solve". Chosen: the circuit IBM ran on its real 127-qubit processor in
+  2023 (Kim and others, Nature 618, 500), because the second build's tools fit it (cones, the question walked
+  back, the walk) and because it is a problem a real quantum computer was used for. Facts checked by web search
+  (the Nature paper; arXiv 2306.14887 and 2306.16372 for the classical follow-ups; IBM's course page for unit
+  62 at 20 steps).
+- Scratch: the layout (127 units, 144 links) and IBM's step in our steps matched plain matrices; a first look
+  showed every 5-step question's cone has only 19 units, so that part is exact (I had planned the walk for
+  it); the forward tables are useless on this two-dimensional layout at middling kicks, so the question is
+  walked all the way back instead; IBM's two wide products, written from memory, gave +1 and -1 at pi/2.
+- `research/quantum/kick_run.py`: readings K1-K7; practice (other angles, unit 66) kept in
+  `out/kick_practice.out` (6 of 7; K1(c)'s first mark of 1e-9 for the question in tables failed at 6e-9 and
+  became 1e-6); declared in c33c746; run once (`out/kick_run.out`, 1,535 s): 7 of 7 hold.
+- Result: 5 steps, all 127 units, exact at nine angles (+1.0000, +0.9798, +0.9048, +0.7315, +0.4528, +0.1803,
+  +0.0373, +0.0029, +0.0000). 20 steps, unit 62: trusted at pi/16 (+0.980) and 2pi/16 (+0.86 / +0.84), not from
+  3pi/16 to 7pi/16 (the two ways 0.07 to 0.08 apart at 3pi/16 and 4pi/16), exact at the ends. Wide products:
+  of 10 trusted at 8 of 9 angles, of 17 at 5 of 9. Guides held on 210 of 210 edge checks at 6 to 8 steps.
+- Memory notes: "Experiment 50" under the quantum machine. No Drive upload, as before.

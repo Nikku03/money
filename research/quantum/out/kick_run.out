@@ -1,0 +1,70 @@
+Experiment 50: IBM's kicked magnet of 127 qubits on our machine. Mode: run. Angles: 0, 1pi/16, 2pi/16, 3pi/16, 4pi/16, 5pi/16, 6pi/16, 7pi/16, pi/2. The deep question is on unit 62.
+
+K1. The setup.
+  (a) 127 units, 144 links, units with 1, 2, 3 links: [2, 89, 36]
+  (b) our step against the plain matrices (a path of 3, a star of 4; 3 steps; 3 angles): 1 - overlap at most 2.2e-16
+  (c) the 21-unit piece (22 links), 5 steps, theta 1pi/16: done
+  (c) the 21-unit piece (22 links), 5 steps, theta 4pi/16: done
+  (c) the 21-unit piece (22 links), 5 steps, theta 7pi/16: done
+      largest miss against the list: cone 2.3e-12, question in tables 5.9e-09, walk 2.3e-12; the least kept 1.000000000000
+  K1: HOLD. layout 127/144/[2, 89, 36]; step 2.2e-16; piece 5.9e-09.
+
+K2. The known points at 127 units.
+  theta 0, 5 steps: every unit's Z by the walk: largest distance from 1 is 0.0e+00; strings held at most 1
+  theta pi/2, 5 steps: every unit's Z by the walk: largest distance from 0 is 0.0e+00; strings held at most 1
+  theta 0, 20 steps: every unit's Z by the walk: largest distance from 1 is 0.0e+00; strings held at most 1
+  theta pi/2, 20 steps: every unit's Z by the walk: largest distance from 0 is 0.0e+00; strings held at most 1
+  theta pi/2, 5 steps, the product of 10: +1.000000 (strings 1; its cone has 30 units)
+  theta pi/2, 5 steps, the product of 17: -1.000000 (strings 1; its cone has 59 units)
+  K2: HOLD. no kick 1, quarter kick 0, the wide products +1 and -1.
+
+K3. Part 1: the average magnetisation after 5 steps, all 127 units.
+  theta       average Z    lowest    highest   unit 62    by cones  largest cone  question in tables (kept, gap)   seconds
+  0           +1.000000  +1.00000  +1.00000  +1.000000  127/127    19           1.0000000000, 0.0e+00            13
+  1pi/16      +0.979836  +0.97785  +0.98190  +0.981742  127/127    19           1.0000000000, 1.0e-10            13
+  2pi/16      +0.904843  +0.88219  +0.92874  +0.922334  127/127    19           1.0000000000, 3.3e-16            12
+  3pi/16      +0.731464  +0.67286  +0.81905  +0.772682  127/127    19           1.0000000000, 7.7e-15            12
+  4pi/16      +0.452804  +0.37238  +0.64634  +0.519411  127/127    19           1.0000000000, 1.4e-15            12
+  5pi/16      +0.180317  +0.11257  +0.39211  +0.238477  127/127    19           1.0000000000, 4.4e-16            13
+  6pi/16      +0.037263  +0.00926  +0.13866  +0.059299  127/127    19           1.0000000000, 1.0e-15            12
+  7pi/16      +0.002936  -0.00025  +0.01650  +0.006919  127/127    19           1.0000000000, 2.8e-17            11
+  pi/2        +0.000000  -0.00000  +0.00000  -0.000000  127/127    19           1.0000000000, 1.3e-18            13
+  K3: HOLD. the curve: +1.0000 +0.9798 +0.9048 +0.7315 +0.4528 +0.1803 +0.0373 +0.0029 +0.0000.
+
+K4. The guides beyond 5 steps, on units near the edge whose cones fit the list (small budget 45,056).
+  6 steps, units [13, 0, 1, 14, 2, 36] (cones of 12, 13, 13, 13, 15, 15), question in tables: inside its guide 42 of 42; trusted 10 (largest miss 0.0383); largest miss of all 0.2397; guides from 0.0046 to 0.9273
+  6 steps, units [13, 0, 1, 14, 2, 36] (cones of 12, 13, 13, 13, 15, 15), walk: inside its guide 42 of 42; trusted 26 (largest miss 0.0238); largest miss of all 0.0564; guides from 0.0000 to 0.5379; 3 s
+  7 steps, units [0, 1, 13, 2, 14, 18] (cones of 16, 17, 17, 18, 18, 20), question in tables: inside its guide 42 of 42; trusted 8 (largest miss 0.0290); largest miss of all 0.2496; guides from 0.0057 to 0.9691
+  7 steps, units [0, 1, 13, 2, 14, 18] (cones of 16, 17, 17, 18, 18, 20), walk: inside its guide 42 of 42; trusted 19 (largest miss 0.0092); largest miss of all 0.0547; guides from 0.0000 to 0.8349; 11 s
+  8 steps, units [0, 1, 13] (cones of 20, 20, 21), question in tables: inside its guide 21 of 21; trusted 4 (largest miss 0.0422); largest miss of all 0.2709; guides from 0.0087 to 0.9898
+  8 steps, units [0, 1, 13] (cones of 20, 20, 21), walk: inside its guide 21 of 21; trusted 7 (largest miss 0.0021); largest miss of all 0.0823; guides from 0.0000 to 0.8806; 27 s
+  K4: HOLD. question in tables inside its guide 105 of 105; walk 105 of 105; the largest miss of a trusted answer 0.0422.
+
+K5. Part 2: IBM's deep question, unit 62 after 20 steps.
+  theta       question in tables: Z, may be off, kept, trusted     walk: Z, may be off, kept, trusted        apart     seconds
+  0           +1.00000  0.0000  1.00000  yes                     +1.00000  0.0000  1.00000  yes             0.00000   1
+  1pi/16      +0.97963  0.0068  0.99995  yes                     +0.97952  0.0008  1.00000  yes             0.00011   105
+  2pi/16      +0.85781  0.1331  0.98229  yes                     +0.83787  0.0649  0.99578  yes             0.01994   139
+  3pi/16      +0.57492  0.5057  0.74432  no                      +0.50141  0.4539  0.79397  no              0.07352   121
+  4pi/16      +0.26352  0.9106  0.17089  no                      +0.18117  0.9195  0.15448  no              0.08235   138
+  5pi/16      +0.01712  0.9988  0.00246  no                      +0.01707  0.9988  0.00243  no              0.00005   127
+  6pi/16      -0.00000  1.0000  0.00000  no                      +0.00006  1.0000  0.00000  no              0.00006   132
+  7pi/16      -0.00000  1.0000  0.00000  no                      +0.00000  1.0000  0.00000  no              0.00000   249
+  pi/2        +0.00000  0.0000  1.00000  yes                     +0.00000  0.0000  1.00000  yes             0.00000   1
+  K5: HOLD. (a) the ends exact: True; (b) trusted and agreeing at 1pi/16: True; (c) not trusted at 3pi/16, 4pi/16, 5pi/16, 6pi/16, 7pi/16: True.
+
+K6. Part 3: IBM's two wide products after 5 steps (the tightest of the meet, the question in tables and the walk).
+  theta       product of 10: Z, may be off, by, trusted      product of 17: Z, may be off, by, trusted      tables' meter   seconds
+  0           +0.00000  0.0000  meet  yes                 +0.00000  0.0000  meet  yes           1.0000          1
+  1pi/16      -0.00060  0.0003  walk  yes                 +0.00000  0.0013  meet  yes           1.0000          54
+  2pi/16      -0.00780  0.0290  back  yes                 +0.00000  0.0968  meet  yes           0.9977          59
+  3pi/16      -0.02329  0.0993  meet  yes                 +0.00002  0.2974  meet  no            0.8184          43
+  4pi/16      -0.01273  0.1841  meet  yes                 +0.00020  0.7978  meet  no            0.1085          42
+  5pi/16      +0.09499  0.2216  meet  no                  -0.00783  0.8407  meet  no            0.0002          39
+  6pi/16      +0.31761  0.1188  meet  yes                 -0.13462  0.6025  meet  no            0.0000          40
+  7pi/16      +0.74903  0.0216  meet  yes                 -0.61532  0.1648  walk  yes           0.0000          39
+  pi/2        +1.00000  0.0000  meet  yes                 -1.00000  0.0000  meet  yes           0.0000          19
+  K6: HOLD. the product of 10 trusted at 8 of 9 angles; the product of 17 at 5; the product of 17 not trusted at 4pi/16, 5pi/16, 6pi/16: True.
+  K7: HOLD. 78 machines; over budget 0; the largest share of a budget used 1.000.
+
+Summary: 7 of 7 readings hold: K1 HOLD, K2 HOLD, K3 HOLD, K4 HOLD, K5 HOLD, K6 HOLD, K7 HOLD. 1535 s. Nothing ran on a real quantum computer.
