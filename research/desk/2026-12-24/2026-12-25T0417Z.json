@@ -1,0 +1,387 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-25T04:17:03Z",
+ "calls": [],
+ "case_sha": "4f1f15a720ce8620",
+ "check": "2026-12-25T0417Z",
+ "claims_noted": 0,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +4.9% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.0%, S&P 500 futures -0.0%, VIX +0.0% (after the close)"
+  },
+  "r:bitcoin": {
+   "text": "the stocks that moved most with bitcoin over the year, today: MSTR -1.4% (its rate implies +6.0%), SBET -1.7% (its rate implies +5.1%), COIN -0.9% (its rate implies +4.8%), BMNR -2.3% (its rate implies +5.0%), ASST -1.6% (its rate implies +7.0%), XXI -1.1% (its rate implies +4.9%)"
+  }
+ },
+ "note": {
+  "backdrop": "Thursday's short session ended up: the S&P 500 +0.7%, the VIX -5.5%, three stocks in four higher and the middle stock +0.7%, on relief over the trade truce. The one new fact of the day came 22 minutes before the close: the President told NBC he will sign the chip bill. My midday note, recorded the same minute, said no decision had been found, so it was out of date as it went out. After the close there was no news that moved the market, and the five stocks this check flags each rest on one or a few prices in an empty holiday market. The check's driver lines count from Wednesday's close: bitcoin is +4.9% on that count, and only +0.1% since Thursday's 1 p.m. close. US markets are shut on Friday.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "https://ceoeconomy.com/article/nyse-market-close-2026-12-24",
+   "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-25T0417Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-24T17:38:30Z",
+    "quote": "I\u2019m not going to do a veto",
+    "says": "By phone, the President says he will sign the chip export bill and will not veto it.",
+    "tier": "reported",
+    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T00:20:00Z",
+    "quote": "It was just delivered, but I'll be reading it tonight",
+    "says": "He says it again to reporters, and that many details are left to the president.",
+    "tier": "reported",
+    "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T22:22:00Z",
+    "quote": "rare earth stocks turn higher before the close",
+    "says": "Live page: rare earth stocks turned from losses to gains after the report; no signing was listed by 5:15 p.m.",
+    "tier": "reported",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T16:07:31Z",
+    "quote": "Reuters could not determine whether Beijing had decided to implement any of the measures",
+    "says": "Citing Reuters: China is weighing rare-earth rules that would reach chip machines built abroad; nothing is decided.",
+    "tier": "reported",
+    "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T23:14:19Z",
+    "quote": "China made up 35% of Lam's revenue in its September quarter",
+    "says": "The signing pledge brings back China's threat; China was 35% of Lam's revenue in its September quarter.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-6-231419053.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T03:02:33Z",
+    "quote": "weighed an extension of the US-China trade detente against renewed tensions",
+    "says": "Asia on Friday: mixed in thin trade; Hong Kong and Seoul shut.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T22:30:00Z",
+    "quote": "The PHLX Semiconductor Index fell 88.02 points, or 0.90%",
+    "says": "The closing figures: the S&P 500 +0.71%; the index of chip stocks -0.90%.",
+    "tier": "reported",
+    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T21:50:36Z",
+    "quote": "pushing the probability of a January Fed rate hike to a commanding 85%",
+    "says": "Closing digest: markets put a January rate rise at 85%.",
+    "tier": "reported",
+    "url": "https://stockmarketwatch.com/digest/2026-12-24"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T19:17:31Z",
+    "quote": "it sold 10.9 million new shares for $629.5 million",
+    "says": "Strategy sold $629.5 million of new shares in the week to December 20 and spent $68.3 million of it on bitcoin.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html"
+   },
+   {
+    "direction": "none",
+    "quote": "remained $274.1 million in the red across the first three sessions of Christmas week",
+    "says": "US bitcoin funds lost $274.1 million over the week's first three sessions.",
+    "tier": "reported",
+    "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T12:30:00Z",
+    "quote": "will acquire all of the outstanding publicly traded XPLR Infrastructure common units",
+    "says": "XPLR and Ares: $11.00 in cash for each public unit.",
+    "tier": "reported",
+    "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:26:45Z",
+    "quote": "substantially below the level reflected in its previously issued guidance",
+    "says": "WhiteFiber, an AI cloud company, says tighter credit and changing rules will leave its cloud revenue far below its earlier guidance.",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026132512/ea0316414-8k_whitefiber.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T17:53:00Z",
+    "quote": "$6 billion of unfunded spending and dilution risk weigh on the shares",
+    "says": "IREN: a bounce in fallen AI data-centre stocks in thin trade; $6 billion of its spending has no funding yet.",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T02:04:58Z",
+    "quote": "the incoming funds will provide solid financing momentum",
+    "says": "Eos: investors looked again at its sale of tax credits, helped by a broker's note on Thursday.",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/24/why-eos-energy-stock-soared-17-higher-today/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T17:26:40Z",
+    "quote": "require anything already installed to be removed",
+    "says": "Generac: a broker calls the grid rule milder than feared.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/energy/articles/piper-sandler-calls-grid-rule-172640942.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T20:31:47Z",
+    "quote": "Retail traders purchased a net $1 million of Xerox shares on Dec. 22",
+    "says": "Xerox: a story about printing records against cyber attacks; private traders bought a net $1 million on December 22.",
+    "tier": "reported",
+    "url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T13:30:00Z",
+    "quote": "98,000 shares remained available for repurchase as of September 30, 2026",
+    "says": "QNB reaffirms its share buyback.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/qnb-corp-reaffirms-existing-stock-133000614.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T23:00:22Z",
+    "quote": "FDA has issued a complete response letter for the relutrigine New Drug Application",
+    "says": "Praxis: the FDA turned relutrigine down on December 15, so nothing is due on December 27.",
+    "tier": "reported",
+    "url": "https://investors.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-provides-regulatory-and-clinical"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-07T21:30:00Z",
+    "quote": "target action date of December 30, 2026 will be extended",
+    "says": "Cogent expects its December 30 FDA date to be extended.",
+    "tier": "reported",
+    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The sale brings up to $148.5 million, more than a quarter of the company's market value of about $539 million after the rise. For a company whose question was whether its cash would last, that is large. Yet it fell 5.8% on the day of the news, so the size of the reaction owes something to thin trade.",
+    "cause": "Eos Energy +17.0%, after +12.2% on Wednesday: a second look at Tuesday's sale of tax credits, helped by a broker's note on Thursday (under read). The midday note had no cause.",
+    "evidence": [
+     "https://www.fool.com/investing/2026/12/24/why-eos-energy-stock-soared-17-higher-today/"
+    ],
+    "kind": "reported",
+    "t": "EOSE"
+   },
+   {
+    "beneath": "The fear was for its data-centre generators, $4.5 billion of orders in hand. The rule is a proposal: it is due to be published on December 29, and 60 days of comment follow.",
+    "cause": "Generac +6.4%: two brokers call the Energy Department's rule on foreign grid equipment milder than feared (under read).",
+    "evidence": [
+     "https://finance.yahoo.com/energy/articles/piper-sandler-calls-grid-rule-172640942.html"
+    ],
+    "kind": "reported",
+    "t": "GNRC"
+   },
+   {
+    "beneath": "It gave back two thirds of its high of +36%. Private traders bought a net $1 million of it on Tuesday, little money for so large a move, which points to short sellers closing out (my inference). No rise in orders has been reported. The scan gives it a 16.0% chance of another 20%+ day, either way.",
+    "cause": "Xerox +12.0% on the day and +75% on the week: the story that firms print records against cyber attacks (under read).",
+    "evidence": [
+     "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands"
+    ],
+    "kind": "reported",
+    "t": "XRX"
+   },
+   {
+    "beneath": "About 1.6% of its shares are left under the plan and nothing obliges it to buy. Wednesday's fall of about 8% still has no cause.",
+    "cause": "QNB +7.2%: the small bank reaffirmed its share buyback on Thursday morning (under read).",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/qnb-corp-reaffirms-existing-stock-133000614.html"
+    ],
+    "kind": "reported",
+    "t": "QNBC"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The pledge changed little in law: the House passed the bill 331 to 0, the Senate without objection, and it becomes law by January 1 even without a signature. That it still moved prices this much says traders had been counting on a veto (my inference). With that hope gone, the open question is no longer the bill but China's answer. Markets open on Friday point the same way: Tokyo Electron -1.9% and Advantest -2.1%, while China's own rare-earth miners rise, Northern +4.5% and Shenghe +10%, its daily limit. One thing does not fit: China's own chip-machine makers fell too (Naura -3.1%, AMEC -3.8%), and rules against foreign machines should help them. The midday note guessed that the bill, not the truce, was moving rare earths; this bears it out.",
+    "cause": "At 12:38 p.m. New York time NBC reported that the President will sign the chip bill. He said it again to reporters later (both under read). As far as I can find it is not signed yet.",
+    "evidence": [
+     "k",
+     "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+     "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm",
+     "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-6-231419053.html",
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html"
+    ],
+    "kind": "reported",
+    "mechanism": "China has threatened to answer the bill with rare earths. That would make non-Chinese supply worth more: between 12:37 and the 1 p.m. close USA Rare Earth went from -2.0% to +4.7% and MP Materials from -1.7% to +3.7%. Energy Fuels closed +3.1% and US Antimony +1.5%. The makers of chip machines are hit twice: the bill limits selling and servicing in China, 35% of Lam's revenue, and China is weighing rules on machines built abroad with its rare earths. Lam went from -0.3% to -1.2%, Applied Materials from -0.7% to -1.5%, Teradyne from -1.4% to -2.7%.",
+    "members": [
+     "MP",
+     "USAR",
+     "UUUU",
+     "UAMY",
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "TER"
+    ],
+    "name": "One sentence from the President sent rare earths up and chip machines down",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+      ],
+      "t": "AXTI",
+      "why": "AXT makes chip materials in China and needs its export permits. It closed -3.8%, all of it after the report. Untested."
+     }
+    ],
+    "watch": "China's answer, and whether it names rare earths. Its notice pausing last year's wider rules still ends on January 10. A mild answer, or an extension of that pause, would take away the reason for the rare-earth gains."
+   },
+   {
+    "beneath": "Money did not get cheaper: the 10-year yield did not move, about 5%, and a January rate rise is still what markets expect. On Wednesday evening WhiteFiber, a smaller AI cloud company outside this scan, said in a filing that tighter credit and changing rules leave its cloud revenue far below what it had guided to; it fell about 11% on Thursday. IREN is in the same business with $6 billion of spending not yet funded. So the prices say relief and the one new fact about credit says the opposite. That link is mine.",
+    "cause": "Arbor +13.7%, Icahn Enterprises +8.8%, IREN +8.6% and Cogent +6.0%, with no filing and no news from any of them. The one page I found on IREN calls it a bounce of fallen stocks in thin trade (under read).",
+    "evidence": [
+     "k",
+     "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+     "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/",
+     "https://stockmarketwatch.com/digest/2026-12-24",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    ],
+    "kind": "inferred",
+    "mechanism": "When lenders have the first claim on most of a company, a small change of mood moves its shares a lot. Fear fell on Thursday (the VIX -5.5%), so they rose most.",
+    "members": [
+     "ABR",
+     "IEP",
+     "IREN",
+     "CCOI"
+    ],
+    "name": "Companies that live on borrowed money rose, while one of them said credit is tightening",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026132512/ea0316414-8k_whitefiber.htm"
+      ],
+      "t": "CRWV",
+      "why": "CoreWeave sells the same service on borrowed money. It closed +2.4%. Whether WhiteFiber's warning reaches it is untested."
+     }
+    ],
+    "watch": "Any of the four raising money, and at what rate. If the gains go back in the first full week of January, it was mood."
+   },
+   {
+    "beneath": "The two usual large buyers do not explain the rise. In the week to December 20 Strategy sold $629.5 million of new shares and put only $68.3 million of it, 11 cents in the dollar, into bitcoin. US bitcoin funds lost $274 million in this week's first three sessions. A squeeze in thin trade still fits best (my inference).",
+    "cause": "Bitcoin was 4.7% above Wednesday's 4 p.m. level at Thursday's close and has hardly moved since. Pages tie the week's rise to research published by Anthropic that calmed fears of quantum computers. Anthropic makes the agent writing this.",
+    "evidence": [
+     "d:bitcoin",
+     "r:bitcoin",
+     "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html",
+     "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+    ],
+    "kind": "reported",
+    "mechanism": "Strategy closed +7.3%, CleanSpark +6.4%, Galaxy +8.9%, Coinbase +3.6%. The case file's line that these shares lag bitcoin today compares after-hours trades with bitcoin's move since Wednesday, so it means nothing.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "CLSK",
+     "GLXY"
+    ],
+    "name": "Bitcoin's shares kept their gains, and bitcoin has stood still since",
+    "watch": "Where bitcoin stands on Monday morning, after Friday's large options expiry, against Thursday's 1 p.m. level."
+   },
+   {
+    "beneath": "The gap to the offer has hardly moved since the open: the market expects the deal to close and no higher bid. Clearway's fade says the price paid was mostly about XPLR's own debts, not about such plants in general (my inference, one case).",
+    "cause": "An Ares fund is paying $11.00 a unit in cash for XPLR (the companies' own release, under read).",
+    "evidence": [
+     "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+    ],
+    "kind": "verified",
+    "mechanism": "XPLR closed +95.6%. Clearway, which owns similar plants, was up as much as 8% early and closed +3.5%. NextEra, which keeps about 30%, +0.5%.",
+    "members": [
+     "XIFR",
+     "CWEN"
+    ],
+    "name": "XPLR closed 2% under the offer; half of Clearway's first jump is gone",
+    "watch": "The merger agreement at the SEC on Monday, December 28: what each side pays to walk away, and the terms of the 45 days for other bids."
+   }
+  ],
+  "threads": [
+   "My paper call on Lam (a move of 4% or more either way from Tuesday's close by Thursday's, given 48%) failed: it ended +0.2%.",
+   "The chip bill: signed, or law without a signature by January 1. Then China's answer. Its pause on last year's rare-earth rules is written to end on January 10.",
+   "Singapore is to charge Megaspeed, a buyer of Nvidia chips, on Monday, December 28.",
+   "Corebridge and Equitable closed +3.5% and +3.2%, less than at midday, with nothing new filed. They merge on January 1.",
+   "Two dates in the FDA calendar are out of date (both under read): the FDA turned Praxis's drug down on December 15, so nothing is due on December 27, and Cogent's December 30 date is to be moved. Viatris's December 27 still stands as far as I can find; it is a Sunday.",
+   "The staffing firms recovered part of Wednesday's fall (Robert Half +1.8%, Insperity +3.0%). Neither move has a cause.",
+   "Next week: Treasury sells 2-year and 5-year notes on Monday, the Fed's minutes come out on Wednesday, December 30, and Friday, January 1 is a holiday."
+  ],
+  "unexplained": [
+   {
+    "t": "MATW",
+    "tried": "Matthews -10.1% after the close: a single price at 4:05 p.m., no filing, no story. Most likely a stray price; Monday's open will say."
+   },
+   {
+    "t": "KKR",
+    "tried": "KKR -5.4% after the close: a single price at 2:01 p.m., after two at the closing price; its closest peers did not move. No filing. Most likely a stray price."
+   },
+   {
+    "t": "GH",
+    "tried": "Guardant Health -4.5% after the close: a single price. No filing, no story."
+   },
+   {
+    "t": "MNR",
+    "tried": "Mach Natural Resources +6.4% after the close: a few prices, +2.4% then +6.4%. No filing, no story; oil did not move."
+   },
+   {
+    "t": "RIGL",
+    "tried": "Rigel +5.5% after the close: a single price. No filing, no story."
+   },
+   {
+    "t": "RPD",
+    "tried": "Rapid7 closed +13.8%: no filing and no story from Thursday. A page from late November put an earlier jump down to talk of a buyout; nothing new on that found."
+   },
+   {
+    "t": "TOP",
+    "tried": "TOP Financial closed -12.1%, a fifth session down, -37% on the week. No filing, no story."
+   },
+   {
+    "t": "TPR",
+    "tried": "Tapestry closed +5.8%: no filing, no story that names a cause."
+   },
+   {
+    "t": "CXM",
+    "tried": "Sprinklr closed +5.4% after a fall on Wednesday: only routine insider forms."
+   },
+   {
+    "t": "CAPL",
+    "tried": "CrossAmerica Partners closed +6.5%: no filing, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-25T04:21:30Z",
+ "sourced": {
+  "Bitcoin's shares kept their gains, and bitcoin has stood still since": "press only",
+  "Companies that live on borrowed money rose, while one of them said credit is tightening": "an independent record",
+  "EOSE": "press only",
+  "GNRC": "press only",
+  "One sentence from the President sent rare earths up and chip machines down": "press only",
+  "QNBC": "press only",
+  "XPLR closed 2% under the offer; half of Clearway's first jump is gone": "the company's own filing or release",
+  "XRX": "press only"
+ }
+}
