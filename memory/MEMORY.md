@@ -139,8 +139,11 @@ idea at a time, checked against the memory bank first.
 
 - Desk calls (`research/desk_calls.jsonl`), due 2026-11-20: NVDA moves 7.5%+ (chance 0.50), AMD 9%+ (0.42),
   DELL 9.5%+ (0.40). `desk score`.
-- Mosaic calls (`research/mosaic_calls.jsonl`): 75, the top 25 of each picture at the close of 2026-11-13, judged
-  after 20 sessions (mid-December). `mosaic score`.
+- Mosaic calls (`research/mosaic_calls.jsonl`): 75, the top 25 of each picture at the close of 2026-11-13. JUDGED
+  (2026-12-25): 1 filing came of 75, where the stated chances add up to about 8 (share sales 1 of 25 at 16.2% on average,
+  late accounts 0 of 25 at 7.3%, cuts 0 of 25 at 9.5%). Checked against the SEC's own lists: the late-accounts and cuts
+  zeros are real; the share-sale count was 0 until `mosaic read ORKA WELL ACHR LCTX` read papers lost in the reset, so run
+  `mosaic read` on the calls' tickers before `mosaic score`. One date, one window; under 30 a kind says nothing yet.
 - Against the analysts (`research/against_calls.jsonl`): the person asked 2026-11-27 "ok, track it and tell me
   after the reports". 9 lines recorded 2026-11-27 morning (BOX, OKTA, NTAP, ZS, FIVE, VEEV, LULU, AVGO, PLAB), more
   that evening and on Nov 28 (reporters Nov 30-Dec 17 with an open promise and a habit). Scheduled tasks fire into
@@ -436,6 +439,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   20%+; middling 77 median +0.20%, 51% rose; deep 92 median -0.08%, 48% rose. **U2a FAIL**: the decision range beat
   the plain usual range (p 0.006) but held 65.2% / 84.8% (90% band needed 86-94%). 76 verdicts, 14 PASS. The
   calendar now prints each stock's dollar volume, group and the group's record; no range is quoted.
+- **Two more stale dates (found 2026-12-25):** Praxis's Dec 27, 2026 (the FDA turned relutrigine down on Dec 15) and
+  Cogent's Dec 30 (its Dec 7 release expects it to be extended). The calendar still lists both. Viatris's Dec 27 (a Sunday)
+  stands. Praxis's other drug: January 29, 2027.
 - Forward record: `fdadates score` from 2026-12-01 (by group too). Keep the library fresh: `fdadates read --from 2026` then `build`
   (add to the after-close checks; not yet in the stored prompts).
 
@@ -696,8 +702,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-23/2026-12-24T0423Z.json`, Wednesday after the close)
+## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T0417Z.json`, Thursday after the close)
 
+- Thu 2026-12-24, after the close (half day, 1 p.m.; scan of Dec 24: 2,449 stocks, 88 left out): S&P 500 +0.71%, VIX
+  -5.5%, 75% rose, middle stock +0.7%; the week +1.8%. THE NEW FACT: at 12:38 p.m. New York time NBC published the
+  President's words that he WILL SIGN the chip bill ("I'm not going to do a veto"; again to reporters that evening; case
+  8837cfa9, not signed as far as found). My midday note, recorded the same minute, said nothing new was found. Minute
+  prices: USAR -2.0% to +4.7%, MP -1.7% to +3.7%, LRCX -0.3% to -1.2%, TER -1.4% to -2.7%; AXTI -3.8%. Friday in Asia:
+  Tokyo Electron -1.9%, Advantest -2.1%, Northern Rare Earth +4.5%, Shenghe +10%; China's own tool makers fell too
+  (unexplained). My inference: traders had counted on a veto; the question is now China's answer (its pause ends Jan 10).
+  Other themes: borrowed-money companies up without news (ABR +13.7%, IEP, IREN, CCOI) while WhiteFiber filed that credit
+  is tightening; bitcoin's shares; XPLR 2.0% under the offer, CWEN +3.5% after +8%. Singles EOSE +17.0%, GNRC, XRX (+75%
+  on the week), QNBC. Unexplained: RPD, TPR, CXM, CAPL, TOP; after hours MATW, KKR, GH, MNR, RIGL (one stray price each).
+  No calls. MY LAM SIZE CALL (48%) MISSED: +0.2%. Explorer Version 79 (id `1798172688-6728`), scrubbed.
+  WATCH Mon Dec 28: signing and China's answer, XPLR's merger agreement (case 2837a2ae), Singapore's charges, MATW and KKR.
+- Thu 2026-12-24, midday (watch 17:34Z): SPY +0.7%, VIX -4.9%, 80% up; XIFR the only one outside 9-in-10. Rare earths had
+  won back the morning's fall before the pledge; GNRC on the milder grid rule. Out of date on the bill as it was recorded.
+- Thu 2026-12-24, before the open: China confirmed the truce to July 10, 2027; Ares buys XPLR at $11.00 a unit (XIFR +96%).
+  Yahoo's feed was stuck on Wednesday evening's prices until after 13:42Z; Stocklake was the second source.
 - Wed 2026-12-23, after the close (scan of Dec 23 recorded for 1,572 stocks; 887 left out because Yahoo's daily bars had
   blank closes for about a third of all stocks, the second night running; no scan of Dec 22 exists): S&P 500 +0.82%, Nasdaq
   +1.14%, Dow +0.65% (first close above 50,000 since Dec 9), VIX 15.68; middle stock +0.4%, 64% rose (4 p.m. prices).

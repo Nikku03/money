@@ -1,0 +1,619 @@
+{
+ "check": "2026-12-25T0417Z",
+ "asof": "2026-12-24",
+ "built_at": "2026-12-25T04:23:13Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 27,
+ "focus": [
+  {
+   "t": "KLAC",
+   "company": "KLA CORP",
+   "move": 0.00043,
+   "z": 0.057829068044375875,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.204819089003698,
+   "parts": {
+    "surprise": 0.019,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "96 stocks moved closely with it over the year",
+    "in the last note's theme 'The makers of chip machines are left out of a day when 80% rise'"
+   ],
+   "attention": 0.053831735505579945,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "1. *Chips and China, day two (reported)*: selling spread from machinery makers (LRCX -7.4%, KLAC -6.8%, AMAT -6.5%; about -10% from Friday's close: KLA 0.962\u00d70.932=0.897, Applied 0.968\u00d70.935=0.905, Lam 0.969\u00d70.926=0.897) to chip makers (NVDA -5.7%, AMD -5.9%, MU -5.8%, MRVL -7.0%, ALAB -7.9%, AVGO -4.2%, INTC -4.2%) and everyday-chip makers (NXPI -4...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.057829068044375875,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.84,
+      -0.00264
+     ],
+     [
+      "LRCX",
+      0.83,
+      -0.00542
+     ],
+     [
+      "ONTO",
+      0.78,
+      -0.00723
+     ],
+     [
+      "ENTG",
+      0.74,
+      -0.005
+     ],
+     [
+      "MKSI",
+      0.74,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": -0.00264,
+   "z": -0.03485942705895197,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20290495225491267,
+   "parts": {
+    "surprise": 0.012,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme 'The makers of chip machines are left out of a day when 80% rise'"
+   ],
+   "attention": 0.05297987015285873,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.03485942705895197,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      -0.00542
+     ],
+     [
+      "KLAC",
+      0.84,
+      0.00043
+     ],
+     [
+      "ONTO",
+      0.79,
+      -0.00723
+     ],
+     [
+      "MKSI",
+      0.78,
+      0.0
+     ],
+     [
+      "UCTT",
+      0.72,
+      0.01944
+     ]
+    ]
+   }
+  },
+  {
+   "t": "UAMY",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "move": 0.0219,
+   "z": 0.33559593824450357,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2026272926826193,
+   "parts": {
+    "surprise": 0.112,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme \"Rare earths won back nearly all of the morning's fall\""
+   ],
+   "attention": 0.05285742546484627,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.33559593824450357,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MP",
+      0.67,
+      0.03441
+     ],
+     [
+      "UUUU",
+      0.62,
+      0.03704
+     ],
+     [
+      "USAR",
+      0.61,
+      0.0566
+     ],
+     [
+      "LTBR",
+      0.57,
+      0.03508
+     ],
+     [
+      "LAC",
+      0.57,
+      -0.00813
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CLSK",
+   "company": "CLEANSPARK, INC.",
+   "move": -0.01769,
+   "z": -0.31852642205167503,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2012048329998836,
+   "parts": {
+    "surprise": 0.106,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin +5.5% pulls its shares up'"
+   ],
+   "attention": 0.0522345614483748,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "... GPCR -6.3, LLY 0.0, AMGN -1.1, ABBV +0.8, PFE +1.2. Power: VST +6.5, TLN +3.2, CEG +2.6, NRG +1.8, OKLO 0.0, SMR -2.9, NNE -3.1, BE -1.0. Miners: MARA -9.3, WULF -7.7, APLD -7.3, CLSK -7.1, CIFR -6.2; MSTR -2.0, COIN +3.4. Security: RBRK +6.2, NET +6.2, SAIL +4.9, TENB -2.7, QLYS -2.7. Others: GYRE +18.1, ASTS +16.7, EGHT +13.5, LAC +12.3, EBS +12.2, SSP +12.2, PAYS +10.8, MLYS +8.2, URG -16.3, TE -15.4, CD -12.6, IEP -11.9, CAPR -11.6..."
+    },
+    {
+     "at": "2026-11-21",
+     "kind": "me",
+     "text": "...2% 20%+ day 30.2% why: moved about 9.8% a day over its last five sessions, with 9 days of 10%+ in a year; down 50% against the market in a month; results due within eight days\" - \"CLSK 2 in 3: -17.9%.. +25.3% 9 in 10: -33.2%.. +50.5% 20%+ day 20.9%\" - Likeliest 20%+ days among the top: EMAT 36.3%, AVXL 30.2%, SLS 22.3%, FLNC 22.0%, CLSK 20.9%. - Scan score:..."
+    },
+    {
+     "at": "2026-12-03",
+     "kind": "summary",
+     "text": "...s Solutions); CRM -8.2%; AEO -7.9%; JCAP -5.3% (offering priced); LSCC +9.2% (tied to the \"lattice\" story, probably a name confusion \u2014 inference); partners BMNR -9.9%, MARA -9.7%, CLSK -11.4%, HUT -4.6%...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.31852642205167503,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MARA",
+      0.8,
+      -0.01257
+     ],
+     [
+      "KEEL",
+      0.77,
+      -0.02667
+     ],
+     [
+      "CIFR",
+      0.74,
+      -0.01451
+     ],
+     [
+      "HUT",
+      0.74,
+      -0.00984
+     ],
+     [
+      "RIOT",
+      0.74,
+      -0.00567
+     ]
+    ]
+   }
+  },
+  {
+   "t": "CRBG",
+   "company": "Corebridge Financial, Inc.",
+   "move": 0.00303,
+   "z": 0.1963031272268777,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.19101955843115048,
+   "parts": {
+    "surprise": 0.065,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.747,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "15 stocks moved closely with it over the year",
+    "in the last note's theme 'Corebridge and Equitable rise together a week before they merge'"
+   ],
+   "attention": 0.04798397420534387,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "...ket Wednesday. **Tapestry +6.3%:** no cause found. **Sprinklr +7.8%** after -6.6% vs market Wednesday, no news. **QNBC +7.9%** after -8.4%: reaffirmed its existing buyback (s5). **CRBG/EQH +4%** no news (they moved together all year; check whether a merger between them exists before saying why). **CAPL, CRI, SBFG:** no news. **TOP Financial -13.8%**, a fifth day down, no news (2 late-filing notices; late accounts chance 3.7% vs 0.4%). H..."
+    },
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "...ound 9, its own news 3\". No market-wide move, no rising fear flagged. Movers: XIFR +96.1% (OUTSIDE 9-in-10), QNBC +7.9%, TPR +6.3%, RPD +13.4%, CAPL +6.6%, GNRC +7.1%, SBFG +4.7%, CRBG +4.1%, CRI +5.4%, CXM +7.8%, EQH +3.9%, TOP -13.8%. Clusters: c1 CRBG~EQH (partners, correlation 0.93; p:CRBG~EQH); c2 TOP~XIFR by a midday-stories page only (s8, not a real tie). Case ids: k, d:oil, d:bitcoin, r:bitcoin, m:/x:/h:/n: per ticker, s1\u2013s4 (XI..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.1963031272268777,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "EQH",
+      0.93,
+      -0.0
+     ],
+     [
+      "MET",
+      0.63,
+      0.0
+     ],
+     [
+      "LNC",
+      0.62,
+      0.0
+     ],
+     [
+      "VOYA",
+      0.6,
+      -0.0
+     ],
+     [
+      "CNO",
+      0.55,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NXRT",
+   "company": "NexPoint Residential Trust, Inc.",
+   "move": -0.0,
+   "z": 0.010220562509477577,
+   "wave": -0.12156882137060165,
+   "mover": false,
+   "score": 0.1885865542698899,
+   "parts": {
+    "surprise": 0.003,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.877,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "25 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.04702089370115519,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": -0.12156882137060165,
+    "own": 0.010220562509477577,
+    "how": "with the water",
+    "from": [
+     [
+      "MATW",
+      -0.12
+     ],
+     [
+      "MNR",
+      -0.0
+     ]
+    ],
+    "reaches": [
+     [
+      "IRT",
+      0.61,
+      -0.0
+     ],
+     [
+      "CPT",
+      0.6,
+      -0.0
+     ],
+     [
+      "MAA",
+      0.6,
+      -0.0
+     ],
+     [
+      "UDR",
+      0.57,
+      -0.00362
+     ],
+     [
+      "UMH",
+      0.55,
+      0.0
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "MATW",
+   "score": 0.18705550255852063,
+   "attention": 0.04642477615132046,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MSTR",
+   "score": 0.18699220992899224,
+   "attention": 0.04640029638969095,
+   "reasons": [
+    "10 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin +5.5% pulls its shares up'"
+   ]
+  },
+  {
+   "t": "COIN",
+   "score": 0.18231767973128307,
+   "attention": 0.04462755211008284,
+   "reasons": [
+    "11 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin +5.5% pulls its shares up'"
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.17632563753794336,
+   "attention": 0.04245385594701583,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme 'Bitcoin +5.5% pulls its shares up'"
+   ]
+  },
+  {
+   "t": "EQH",
+   "score": 0.17591197936414762,
+   "attention": 0.04230776302288645,
+   "reasons": [
+    "14 stocks moved closely with it over the year",
+    "in the last note's theme 'Corebridge and Equitable rise together a week before they merge'"
+   ]
+  },
+  {
+   "t": "AMTM",
+   "score": 0.1733704826784839,
+   "attention": 0.04142114309175518,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "KKR",
+   "score": 0.17037297673857696,
+   "attention": 0.04039929106837086,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "26 stocks moved closely with it over the year",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "IEP",
+   "score": 0.16155140541044083,
+   "attention": 0.03753595008197049,
+   "reasons": [
+    "in the last note's theme 'Heavily indebted companies jump together again without news'"
+   ]
+  },
+  {
+   "t": "MNR",
+   "score": 0.15023748949665203,
+   "attention": 0.03415867260454134,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "ABR",
+   "score": 0.14691223296535302,
+   "attention": 0.03322511410451537,
+   "reasons": [
+    "in the last note's theme 'Heavily indebted companies jump together again without news'"
+   ]
+  },
+  {
+   "t": "GH",
+   "score": 0.1419664878122083,
+   "attention": 0.0318835912300293,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MP",
+   "score": 0.12950342638837936,
+   "attention": 0.028738355259681474,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme \"Rare earths won back nearly all of the morning's fall\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "USAR",
+   "score": 0.12905740916160224,
+   "attention": 0.028631738506913956,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"Rare earths won back nearly all of the morning's fall\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "UUUU",
+   "score": 0.12789710801084275,
+   "attention": 0.02835622731045172,
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme \"Rare earths won back nearly all of the morning's fall\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CWEN",
+   "score": 0.12176682064809594,
+   "attention": 0.02694400803434129,
+   "reasons": [
+    "in the last note's theme 'XPLR sits just under the offer, and Clearway rose with it'"
+   ]
+  },
+  {
+   "t": "RIGL",
+   "score": 0.1077806561431386,
+   "attention": 0.023979746191568126,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.10465170788863498,
+   "attention": 0.023362565971183094,
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme 'The makers of chip machines are left out of a day when 80% rise'",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CCOI",
+   "score": 0.10448668902941154,
+   "attention": 0.023330460851159508,
+   "reasons": [
+    "in the last note's theme 'Heavily indebted companies jump together again without news'"
+   ]
+  },
+  {
+   "t": "TER",
+   "score": 0.10443328198340641,
+   "attention": 0.023320079736467,
+   "reasons": [
+    "174 stocks moved closely with it over the year",
+    "in the last note's theme 'The makers of chip machines are left out of a day when 80% rise'",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "SKYH",
+   "score": 0.10184149027371836,
+   "attention": 0.02282180677715821,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  }
+ ]
+}

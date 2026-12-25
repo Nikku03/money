@@ -1184,3 +1184,15 @@ calls).
 - Two of my own guesses were wrong and were caught by checking: that Yahoo leaves out dividends while the close is blank
   (written in docs/SCAN.md for a few minutes, removed), and that a stale saved table caused the low count in the ripple
   reading (it was simply a calm day; no code changed).
+
+## 2026-12-24, the half day (three checks), and the evening of 2026-12-25 UTC
+
+- Before the open: Yahoo's feed still gave Wednesday evening's prices; said so, used Stocklake. Midday: the feed worked.
+- Midday's note was recorded at 17:38Z, the minute NBC published that the President will sign the chip bill. It said no
+  decision was found. True when read, out of date when sent. Lesson: search the one open question again right before
+  recording a note, not only at the start.
+- After the close: scan of Dec 24 recorded (2,449), 27 scans judged (64.3% / 89.4%), Lam call missed (+0.2%), note with 19
+  checked quotes, no calls, ripple reading 0 stocks (checked: a calm day, storm 0.63, four stones, prices complete).
+- Three things that looked like results and were not: "bitcoin +4.9% since the close" (from Wednesday's close; +0.1% since
+  Thursday's), five after-hours movers (one stray price each), and the mosaic's 0 of 25 share sales (papers not read).
+- Two FDA dates in our calendar were out of date (Praxis, Cogent); found by reading the companies' own pages.
