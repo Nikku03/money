@@ -1,0 +1,167 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-25T17:34:55Z",
+ "calls": [],
+ "case_sha": "4cc5f3798701627e",
+ "check": "2026-12-25T1734Z",
+ "claims_noted": 2,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +0.3% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.0%, S&P 500 futures -0.0%, VIX +0.0% (after the close)"
+  },
+  "t2": {
+   "text": "the last note (2026-12-25T1332Z), theme \"Why China's own chip-machine makers fall too: the bill takes away their parts\": Last night's note could not explain why Naura (-3.9% on Friday) and AMEC (-3.5%) fall when rules against foreign machines should help them. The bill's text gives a reason: Chinese makers of chip machines that are already under US restrictions count as covered facilities (under read)."
+  }
+ },
+ "note": {
+  "backdrop": "US markets are shut for Christmas until Monday, so no stock has moved since Thursday's late session. Since this morning nothing has been signed or announced that I can find: the White House's list shows no chip bill, and the Federal Register no new notice on the January 10 pause. Bitcoin is 0.3% above Thursday's close. What this check adds is a correction to my own notes on bitcoin, and one stock in New York that the chip bill reaches directly.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "https://casrai.org/news/us-china-truce-july-2027-bis-affiliates-rule"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-25T1734Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-25T13:12:00Z",
+    "quote": "spot bitcoin ETFs took in $281.7 million on Christmas Eve",
+    "says": "US bitcoin funds took in $281.7 million on Thursday; they do not trade again until Monday.",
+    "tier": "reported",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-25-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T11:05:47Z",
+    "quote": "the four-session holiday week ended barely positive, at about $7.6 million net",
+    "says": "The week's fund flows end barely positive; daily totals cannot show who bought.",
+    "tier": "reported",
+    "url": "https://vufine.com/bitcoin-price-today-december-25-2026/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-06",
+    "quote": "substantially all revenue was derived from customers in mainland China",
+    "says": "ACM Research: its Shanghai unit is on the US blacklist; substantially all revenue comes from mainland China.",
+    "ticker": "ACMR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-03-02",
+    "quote": "We believe that we can obtain and qualify alternative sources to supply these components",
+    "says": "ACM Research: some US suppliers can no longer supply its main unit; it believes it can find other sources.",
+    "ticker": "ACMR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2024-12-05",
+    "quote": "The ERC determined to add the following 106 entities to the Entity List: ACM Research (Shanghai)",
+    "says": "The rule of December 2024 blacklists ACM's Shanghai unit and Naura; it only ends AMEC's trusted-buyer status.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm"
+   },
+   {
+    "direction": "none",
+    "quote": "comprehensive end-user or end-use controls prohibiting the export, reexport, or in-country transfer of an applicable item to any covered facility located in a country of concern",
+    "says": "The chip bill: controls for allied countries that do not act themselves, covering Chinese makers of chip machines.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T22:40:35Z",
+    "quote": "BIS pause on the Affiliates Rule ends under the current notice",
+    "says": "Both pauses, the US one and China's, still end on January 10; each needs its own notice.",
+    "tier": "reported",
+    "url": "https://casrai.org/news/us-china-truce-july-2027-bis-affiliates-rule"
+   }
+  ],
+  "singles": [],
+  "themes": [
+   {
+    "beneath": "So two things pushed at once: short sellers closing out and fund money coming in. How much each did I cannot say; a page warns that daily fund totals do not show who bought. December as a whole is still an outflow of about $1.7 billion, so one good day does not make a return of buyers (my inference). Bitcoin has kept most of its rise through the options expiry, which speaks against a squeeze alone.",
+    "cause": "Thursday night's note said the usual large buyers did not explain bitcoin's rise. For the day itself that was wrong. Figures out since show US bitcoin funds took in $281.7 million on Thursday, their largest day since December 8 (under read).",
+    "evidence": [
+     "d:bitcoin",
+     "https://thecompanychronicle.com/story/crypto-prices-today-december-25-2026",
+     "https://vufine.com/bitcoin-price-today-december-25-2026/"
+    ],
+    "kind": "reported",
+    "mechanism": "The note counted Monday to Wednesday, when the funds lost $274.1 million. Thursday's inflow turned the week to plus $7.6 million (-293.9 + 19.8 + 281.7). Trackers differ on the day: at least one had a lower first count. Strategy, Coinbase, Galaxy and CleanSpark rose with bitcoin on Thursday.",
+    "members": [
+     "MSTR",
+     "COIN",
+     "GLXY",
+     "CLSK"
+    ],
+    "name": "Correction: US funds did buy bitcoin on Thursday",
+    "watch": "Monday's fund figures, out late on Monday: a second day of inflows would back the rise; an outflow would say Thursday was a holiday exception."
+   },
+   {
+    "beneath": "Two things weaken the idea. The company says it can find other sources for these parts, and Chinese buyers cut off from foreign machines may turn to it. And AMEC, which I do not find on the blacklist, fell on Friday nearly as much as Naura, which is on it (-3.5% against -3.9%). So the parts rule cannot be the whole reason China's machine makers fell; plain fear of the bill explains both. The morning's note leaned too hard on it.",
+    "cause": "This morning's note showed that the bill bars parts to Chinese makers of chip machines already under US restrictions. ACM Research is listed in New York, but its main unit in Shanghai is one of them, and substantially all its revenue comes from mainland China (its own report, under read).",
+    "evidence": [
+     "t2",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+     "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm",
+     "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm",
+     "https://www.govinfo.gov/content/pkg/FR-2024-12-05/html/2024-28267.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "Some of its US suppliers have been cut off since that listing in December 2024. The bill would add those in allied countries, such as Japan or South Korea, if their governments do not act themselves. It is the opposite of Lam or Applied: they lose customers in China, ACM loses suppliers. It fell 7.1% on Tuesday, the day after the House passed the bill, and 1.6% on Thursday.",
+    "members": [
+     "ACMR",
+     "MKSI",
+     "AEIS",
+     "UCTT",
+     "ICHR"
+    ],
+    "name": "The chip bill's parts rule reaches a stock in New York: ACM Research",
+    "watch": "What ACM says about suppliers outside the US if the bill becomes law, and whether Japan and South Korea write rules of their own."
+   }
+  ],
+  "threads": [
+   "The chip bill: signed, or law without a signature by January 1; then China's answer.",
+   "January 10: the US pause on its 50% rule and China's pause on its wider rare-earth rules both end unless each side publishes a notice.",
+   "Oil reopens on Sunday evening; Viatris's FDA date is Sunday, December 27.",
+   "Monday, December 28: XPLR's merger agreement, Singapore's charges against Megaspeed, and whether the stray prices in Matthews and KKR vanish.",
+   "The borrowed-money companies (Arbor, Icahn Enterprises, IREN, Cogent): do Thursday's gains last into January?"
+  ],
+  "unexplained": [
+   {
+    "t": "MATW",
+    "tried": "Matthews -10.1%: still one price from Thursday 4:05 p.m.; no filing, no story."
+   },
+   {
+    "t": "KKR",
+    "tried": "KKR -5.4%: still one price from Thursday 2:01 p.m.; no filing, no story."
+   },
+   {
+    "t": "GH",
+    "tried": "Guardant Health -4.5%: a single after-hours price; no filing, no story."
+   },
+   {
+    "t": "MNR",
+    "tried": "Mach Natural Resources +6.4%: a few after-hours prices; no filing, no story."
+   },
+   {
+    "t": "RIGL",
+    "tried": "Rigel +5.5%: a single after-hours price; no filing, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-25T17:39:31Z",
+ "sourced": {
+  "Correction: US funds did buy bitcoin on Thursday": "press only",
+  "The chip bill's parts rule reaches a stock in New York: ACM Research": "an independent record"
+ }
+}

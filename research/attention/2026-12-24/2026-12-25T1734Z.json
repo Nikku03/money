@@ -1,0 +1,535 @@
+{
+ "check": "2026-12-25T1734Z",
+ "asof": "2026-12-24",
+ "built_at": "2026-12-25T17:38:19Z",
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 15,
+ "focus": [
+  {
+   "t": "KKR",
+   "company": "KKR & Co. Inc.",
+   "move": -0.0543639838606923,
+   "z": -2.5969011581820207,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.22037297673857698,
+   "parts": {
+    "surprise": 0.208,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.888,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "26 stocks moved closely with it over the year",
+    "in the last note's open questions",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ],
+   "attention": 0.11013323666781018,
+   "bars": 0,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "me",
+     "text": "...ursday evening is the test. - \"Borrowed money\": I tested the two explanations from midday (rising rates, a credit scare) and neither holds. - **A correction:** at midday I said FS KKR had no dividend date this week. That was wrong: its dividend date was Wednesday (about 4.3%), so most of its fall was the dividend. - The note recorded **no calls**. Nothing below is a direction...."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "..., OCSL, TSLX, OBDC, ARCC, GBDC, CSWC, BXSL, MAIN, AGNC, NLY, RITM, MFA, ARR, CIM, ORC, DX, IVR, STWD, CLDT, RLJ, INN, PEB, DRH, XHR, APLE, PK, BHF, EGHT. **Correction stated:** FS KKR went ex-dividend Wed Dec 16 (~4.3%); ARMOUR ex-dividend Tue (~2.1%). Tests: Treasury curve two-year 4.72 \u2192 4.67 \u2192 4.71 (fell Tuesday), 10-year 4.86 \u2192 4.84 \u2192 4.90, 30-year 5.24 \u2192 5.24 \u2192 5.30; junk-bond funds flat both days (HYG -0.04%/+0.01%, JNK -0.02%/-0...."
+    },
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "- **A mistake caught before recording the midday note:** the draft said Prospect, PennantPark and FS KKR had no dividend date this week. The chart's dividend events showed PNNT ex-dividend Dec 15 (~3.1%) and CSWC Dec 15 (1.1%); PSEC's last was Nov 25, FSK's Dec 1, GBDC's Dec 14 (already in Monday's close), OBDC Nov 30. The note's theme 4 was corrected (net of..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -2.5969011581820207,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "BX",
+      0.8,
+      -0.00248
+     ],
+     [
+      "ARES",
+      0.8,
+      0.0
+     ],
+     [
+      "APO",
+      0.76,
+      0.00437
+     ],
+     [
+      "BAM",
+      0.69,
+      0.0
+     ],
+     [
+      "TPG",
+      0.69,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AEIS",
+   "company": "ADVANCED ENERGY INDUSTRIES INC",
+   "move": -0.00347,
+   "z": -0.058110232993224716,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20484251941610207,
+   "parts": {
+    "surprise": 0.019,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "164 stocks moved closely with it over the year",
+    "in the last note's theme \"Why China's own chip-machine makers fall too: the bill takes away their parts\""
+   ],
+   "attention": 0.09676355230242023,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.058110232993224716,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "MKSI",
+      0.77,
+      0.0
+     ],
+     [
+      "KEYS",
+      0.75,
+      -0.0014
+     ],
+     [
+      "BHE",
+      0.74,
+      -0.0
+     ],
+     [
+      "ONTO",
+      0.73,
+      -0.00723
+     ],
+     [
+      "TER",
+      0.72,
+      -0.00613
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MKSI",
+   "company": "MKS INC",
+   "move": 0.0,
+   "z": 0.042655458580032043,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.203554621548336,
+   "parts": {
+    "surprise": 0.014,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "165 stocks moved closely with it over the year",
+    "in the last note's theme \"Why China's own chip-machine makers fall too: the bill takes away their parts\""
+   ],
+   "attention": 0.0957305922247363,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-25",
+     "kind": "summary",
+     "text": "...2\u2192+1.5; LRCX -0.3\u2192-1.0\u2192-1.2; AMAT -0.7\u2192-1.4\u2192-1.5; KLAC -0.2\u2192-0.8\u2192-1.4; TER -1.4\u2192-2.2\u2192-2.7; NVDA +1.1\u2192+0.5\u2192+0.7; AMD -0.6\u2192-1.0\u2192-1.3; AXTI -0.1\u2192-1.5\u2192-3.8/-4.0; FORM -3.1, ACLS -2.6, MKSI -2.4, MRVL -2.4, INTC -1.6, MU -1.4. After hours: USAR +5.7%, MP +3.4%, UUUU +3.7%, UAMY +2.2%, NVDA -0.7%, LRCX -0.5%, MSTR -1.4%, XRX +3.8% (many trades). **Friday in Asia (\u224804:02Z, still trading):** Tokyo Electron -1.9%, Advantest -2.1%, Screen -1.5%, ..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "...11), GM +7.4% (-7..+6), ELF -9.4% (-9..+9), COCO -12.3% (-11..+10), VKTX -27.7% (-11..+10). Machinery: KLAC -3.8, AMAT -3.2, LRCX -3.1, UCTT -4.9, ACMR -4.8, ICHR -3.9, FORM -3.2, MKSI -2.9, ONTO -2.4, ENTG -2.0, TER -0.5, ASYS -6.7. Chips: NVDA +0.2, INTC +0.7, MU -0.8, AMD -1.5, QCOM -2.2, ALAB -6.7, AVGO +2.4. Buyers: GOOGL +2.7, AMZN +2.0, MSFT +1.5, META +1.4, AAPL +1.3. Cars: GM +7.4, F +5.4, RIVN +10.3, GTX +7.1, APTV +3.7, CAR +..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.042655458580032043,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "ONTO",
+      0.81,
+      -0.00723
+     ],
+     [
+      "LRCX",
+      0.79,
+      -0.00542
+     ],
+     [
+      "AMAT",
+      0.78,
+      -0.00264
+     ],
+     [
+      "ICHR",
+      0.77,
+      0.00247
+     ],
+     [
+      "AEIS",
+      0.77,
+      -0.00347
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": -0.00264,
+   "z": -0.03485942705895197,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20290495225491267,
+   "parts": {
+    "surprise": 0.012,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme \"The truce leaves technology out, and both sides' pauses on it end on the same day, January 10\""
+   ],
+   "attention": 0.0952137157636665,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.03485942705895197,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      -0.00542
+     ],
+     [
+      "KLAC",
+      0.84,
+      0.00043
+     ],
+     [
+      "ONTO",
+      0.79,
+      -0.00723
+     ],
+     [
+      "MKSI",
+      0.78,
+      0.0
+     ],
+     [
+      "UCTT",
+      0.72,
+      0.01944
+     ]
+    ]
+   }
+  },
+  {
+   "t": "MATW",
+   "company": "MATTHEWS INTERNATIONAL CORP",
+   "move": -0.10068524516000255,
+   "z": -3.9322125957215106,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.18705550255852063,
+   "parts": {
+    "surprise": 0.547,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.373,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ],
+   "attention": 0.08343311201235844,
+   "bars": 1,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "- *Others:* Matthews 8-K (settlement with Tesla over dry battery electrode litigation: paid in full for delivered equipment, keeps its rights, grants Tesla a licence; no sum; n:MATW market value $529.3m, LT debt $588.4m); Forward Industries 8-K (borrowed $10.0m + $99.8m from Galaxy against 2.25m SOL, no interest, matures Nov 26, 2027, price floor/ceiling); H&P 8-K is only its regular $0.25 dividend; Microsoft's 8-K of Dec 9 is only a..."
+    },
+    {
+     "at": "",
+     "kind": "note",
+     "text": "...thread (last desk note: `research/desk/2026-12-24/2026-12-25T1332Z.json`, Friday morning, US markets closed) on the week), QNBC. Unexplained: RPD, TPR, CXM, CAPL, TOP; after hours MATW, KKR, GH, MNR, RIGL (one stray price each). No calls. MY LAM SIZE CALL (48%) MISSED: +0.2%. Explorer Version 79 (id `1798172688-6728`), scrubbed. WATCH Mon Dec 28: signing and China's answer, XPLR's merger agreement (case 2837a2ae), Singapore's charges, M..."
+    },
+    {
+     "at": "2026-12-10",
+     "kind": "summary",
+     "text": "shares registered for resale\" (UROY, CHRN). Singles MEI, DAKT, FEIM, CIEN, ADBE, MATW, COTY, FWDI. Unexplained CERS, NSC, HP, MSCI, VIR, ABUS, CRSR. **No calls** (a Vanda call was weighed, about 4 in 10 vs the scan's 1 in 3, and not made). Its threads (the MEMORY for the midday case file): the inflation report as expected (3.7%; core 2.9% ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.9322125957215106,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "EQBK",
+      0.48,
+      -0.0
+     ],
+     [
+      "PRSU",
+      0.46,
+      0.0
+     ],
+     [
+      "HFWA",
+      0.46,
+      -0.0
+     ],
+     [
+      "FMNB",
+      0.45,
+      -0.0
+     ],
+     [
+      "FRME",
+      0.44,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "IREN",
+   "company": "IREN Ltd",
+   "move": -0.00582,
+   "z": -0.06312527848190697,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.17632563753794336,
+   "parts": {
+    "surprise": 0.021,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.711,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.07629670215401038,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-11",
+     "kind": "summary",
+     "text": "... five customers make up about 80% of the demand it serves\"; neoclouds' share \"starting to shrink\"; \"If it's not 1 of the 5, we are not interested\" (curly apostrophes on the page); IREN \u22128%, needs about $6bn more this fiscal year...."
+    },
+    {
+     "at": "2026-09-13",
+     "kind": "me",
+     "text": "Promising start \u2014 IREN gapped **+12.3%** and the position still made **+72% on margin**, because the credit absorbed it. Let me let it price out...."
+    },
+    {
+     "at": "2026-12-12",
+     "kind": "summary",
+     "text": "(-14.2%..+18.7%; 9 in 10 -24.8%..+33.9%; 20%+ day 36.2%; \"moved about 39.6% a day over its last five sessions ... its trading volume has jumped this week\"); IREN (-14.1%..+18.6%, 8.0%); EOSE; UAMY; KEEL; SLNH (-13.6%..+17.7%, 14.5%); FCEL (20%+ day 28.0%, \"results due within eight days (by last year's date)\"); ANNX; \u2026 APLD (-13.1%..+17.0%). \"Left out: 39 too little price history in the bank; 29 under $500,000 trad..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.06312527848190697,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "CIFR",
+      0.74,
+      -0.01451
+     ],
+     [
+      "APLD",
+      0.71,
+      -0.00756
+     ],
+     [
+      "KEEL",
+      0.7,
+      -0.02667
+     ],
+     [
+      "HUT",
+      0.69,
+      -0.00984
+     ],
+     [
+      "CORZ",
+      0.69,
+      -0.00348
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "MNR",
+   "score": 0.15023748949665203,
+   "attention": 0.061388865900371514,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "GH",
+   "score": 0.1419664878122083,
+   "attention": 0.05730016295136452,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "MP",
+   "score": 0.12950342638837936,
+   "attention": 0.051647646196862844,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme \"The truce leaves technology out, and both sides' pauses on it end on the same day, January 10\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "USAR",
+   "score": 0.12905740916160224,
+   "attention": 0.05145603800370641,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"The truce leaves technology out, and both sides' pauses on it end on the same day, January 10\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.11913936836971602,
+   "attention": 0.04737418557334662,
+   "reasons": [
+    "in the last note's theme \"The truce leaves technology out, and both sides' pauses on it end on the same day, January 10\""
+   ]
+  },
+  {
+   "t": "UCTT",
+   "score": 0.11725694738481213,
+   "attention": 0.04663683272021602,
+   "reasons": [
+    "114 stocks moved closely with it over the year",
+    "in the last note's theme \"Why China's own chip-machine makers fall too: the bill takes away their parts\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "RIGL",
+   "score": 0.1077806561431386,
+   "attention": 0.043095627289785506,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.10465170788863498,
+   "attention": 0.041986450881667664,
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme \"The truce leaves technology out, and both sides' pauses on it end on the same day, January 10\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "ICHR",
+   "score": 0.10337836289573928,
+   "attention": 0.041543279357676745,
+   "reasons": [
+    "100 stocks moved closely with it over the year",
+    "in the last note's theme \"Why China's own chip-machine makers fall too: the bill takes away their parts\"",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  }
+ ]
+}

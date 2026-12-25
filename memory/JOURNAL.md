@@ -1196,3 +1196,13 @@ calls).
 - Three things that looked like results and were not: "bitcoin +4.9% since the close" (from Wednesday's close; +0.1% since
   Thursday's), five after-hours movers (one stray price each), and the mosaic's 0 of 25 share sales (papers not read).
 - Two FDA dates in our calendar were out of date (Praxis, Cogent); found by reading the companies' own pages.
+
+## 2026-12-25, Christmas (two checks, US markets closed)
+
+- Before the open: no trading. Read the Federal Register: the US pause on its 50% rule and China's rare-earth pause both end
+  on January 10 (case be6540be); the chip bill's text also bars parts to China's own machine makers (case 8156da45).
+- Midday: corrected two of my own claims (fund money did come into bitcoin on Thursday; the parts rule does not explain AMEC,
+  which was not found on the blacklist). Found ACM Research, the New York stock the parts rule reaches (case 70e65837).
+- Lesson: an explanation that fits one case should be checked against the nearest case it should NOT fit (Naura against AMEC)
+  before it goes into a note.
+- One page read in the morning later answered with a bot check; not worked around, another page gave the same figures.

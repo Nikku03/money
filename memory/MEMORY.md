@@ -702,8 +702,16 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T1332Z.json`, Friday morning, US markets closed)
+## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T1734Z.json`, Friday midday, US markets closed)
 
+- Fri 2026-12-25, midday (US CLOSED): the same five stray prices, nothing traded. No signing found (White House list, two
+  searches), no Federal Register notice on January 10. Bitcoin +0.3% since Thursday's close. TWO CORRECTIONS of my notes: (1)
+  US bitcoin funds took in $281.7M on Thursday, the largest day since Dec 8, so Thursday night's "large buyers do not explain
+  it" was wrong for that day (week +$7.6M, December about -$1.7B); (2) the parts rule cannot be the whole reason China's
+  machine makers fall: Naura is on the blacklist (rule of Dec 5, 2024), AMEC was not found on it, and both fell alike. NEW case
+  70e65837: ACM Research (ACMR), listed in New York, is reached directly: its Shanghai unit is blacklisted, substantially all
+  revenue is from mainland China, some US suppliers are already cut off (it believes it can find others); the bill would add
+  allied countries' suppliers. ACMR -7.1% Tue, -1.6% Thu. Untested. Explorer Version 81 (id `1798220383-65cb`). No calls.
 - Fri 2026-12-25, before the open (US CLOSED for Christmas; reopens Mon Dec 28): the watch shows the same five stray prices as
   Thursday night. Bill not signed as far as found (White House list read). Asia closed: Tokyo Electron -1.8%, Advantest -2.2%,
   Naura -3.9%, AMEC -3.5%, Northern Rare Earth +3.7%, Shenghe +10%. Bitcoin about +1% since Thursday's close, the 08:00Z options
