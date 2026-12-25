@@ -702,8 +702,19 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T0417Z.json`, Thursday after the close)
+## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T1332Z.json`, Friday morning, US markets closed)
 
+- Fri 2026-12-25, before the open (US CLOSED for Christmas; reopens Mon Dec 28): the watch shows the same five stray prices as
+  Thursday night. Bill not signed as far as found (White House list read). Asia closed: Tokyo Electron -1.8%, Advantest -2.2%,
+  Naura -3.9%, AMEC -3.5%, Northern Rare Earth +3.7%, Shenghe +10%. Bitcoin about +1% since Thursday's close, the 08:00Z options
+  expiry quiet. NEW: (1) case be6540be: the truce extension leaves export controls out (a US official; NBC says otherwise), and
+  the US pause on its own 50% rule (Affiliates Rule) ends JANUARY 10 like China's rare-earth pause (Federal Register, on record);
+  in November the US renewed it only in the final days. Watch the Federal Register (its API lists the bureau's documents) and
+  China's ministry. (2) case 8156da45: the bill's text counts Chinese chip-machine makers under US restrictions as covered
+  facilities, so it bars parts to them too: a reason they fall (my inference), and it reaches parts makers MKSI, AEIS, UCTT,
+  ICHR. Rules we had missed: Dec 15 worldwide licences for quantum cooling, cryo and backside-power chip software (no visible
+  price reaction that day); 47 firms blacklisted from Dec 18. LESSON: read the Federal Register list of the Bureau of Industry
+  and Security at each check while this theme is open. Explorer Version 80. No calls.
 - Thu 2026-12-24, after the close (half day, 1 p.m.; scan of Dec 24: 2,449 stocks, 88 left out): S&P 500 +0.71%, VIX
   -5.5%, 75% rose, middle stock +0.7%; the week +1.8%. THE NEW FACT: at 12:38 p.m. New York time NBC published the
   President's words that he WILL SIGN the chip bill ("I'm not going to do a veto"; again to reporters that evening; case
