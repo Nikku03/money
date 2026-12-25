@@ -1,0 +1,213 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-25T13:32:48Z",
+ "calls": [],
+ "case_sha": "4d7e52ab8f9b3792",
+ "check": "2026-12-25T1332Z",
+ "claims_noted": 0,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +0.8% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.0%, S&P 500 futures -0.0%, VIX +0.0% (after the close)"
+  },
+  "t1": {
+   "text": "the last note (2026-12-25T0417Z), theme 'One sentence from the President sent rare earths up and chip machines down': At 12:38 p.m. New York time NBC reported that the President will sign the chip bill. He said it again to reporters later (both under read). As far as I can find it is not signed yet."
+  }
+ },
+ "note": {
+  "backdrop": "US markets are shut for Christmas and open again on Monday. No stock has traded since Thursday's late session, and the five stocks outside a range are the same five stray prices as last night. Two things moved. Bitcoin is about 1% above Thursday's close: the large options expiry at 3 a.m. New York time passed quietly. And Asia traded the chip bill the way New York did: Tokyo Electron closed -1.8%, Advantest -2.2%, China Northern Rare Earth +3.7%, Shenghe +10%, its daily limit. As far as I can find the bill is not signed: the White House's list of statements does not show it.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "https://web.matrixnews.in/news/ptyqwpzyemnog/japan-and-china-stocks-fall-as-technology-shares-weaken",
+   "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/",
+   "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-25T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "quote": "any producer, manufacturer, or developer of semiconductor manufacturing equipment that is restricted by United States end-user or end-use controls",
+    "says": "The chip bill as sent to the President: Chinese makers of chip machines under US restrictions count as covered facilities.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-09",
+    "quote": "This final rule extends the suspension through January 10, 2027",
+    "says": "The US pause on its own rule about firms half-owned by blacklisted ones runs to January 10, 2027.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-22",
+    "quote": "adding 47 entities to the Entity List",
+    "says": "The US added 47 companies to its export blacklist, in force from December 18, several for passing on advanced chips.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15",
+    "quote": "implementing a worldwide licensing requirement on certain critical quantum and semiconductor",
+    "says": "A worldwide licence rule for some quantum and chip-design technology, in force from December 15.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2025-11-01T18:31:47Z",
+    "quote": "the implementation of the interim final rule titled Expansion of End-User Controls to Cover Affiliates of Certain Listed Entities",
+    "says": "The first truce: the only US promise on technology is to pause that same rule for a year.",
+    "tier": "reported",
+    "url": "https://www.whitehouse.gov/briefings-statements/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T05:29:17Z",
+    "quote": "the truce does not cover export controls",
+    "says": "A US official told Reuters the truce does not cover export controls; allies get 150 days to match the limits on chip machines.",
+    "tier": "reported",
+    "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T17:38:30Z",
+    "quote": "will not impose new tech restrictions on Beijing",
+    "says": "NBC says the opposite: that the truce deal rules out new US tech restrictions.",
+    "tier": "reported",
+    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T04:52:42Z",
+    "quote": "China will respond with resolute countermeasures",
+    "says": "China again asks the US to halt the bill and promises countermeasures; it names none.",
+    "tier": "reported",
+    "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T09:56:05Z",
+    "quote": "shares in that sector rose while a Chinese chip-equipment index fell 5%",
+    "says": "Friday in Asia: China's index of chip-equipment makers fell 5%, its rare-earth shares rose.",
+    "tier": "reported",
+    "url": "https://web.matrixnews.in/news/ptyqwpzyemnog/japan-and-china-stocks-fall-as-technology-shares-weaken"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T09:43:30Z",
+    "quote": "Bitcoin accounted for $9.49 billion of the contracts due to expire at 08:00 UTC on December 25",
+    "says": "Bitcoin rose a little in the hours after $9.49 billion of its options expired.",
+    "tier": "reported",
+    "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T23:12:08Z",
+    "quote": "An AFP investigation found no evidence of naval mines",
+    "says": "Iran's claims that tankers hit mines are disputed; a news agency's count of about 200 attacks found no sign of mines.",
+    "tier": "reported",
+    "url": "https://gulfnews.com/world/mena/irgc-navy-claims-3-oil-tankers-suffered-after-striking-naval-mines-in-hormuz-1.500795626"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The open question was whether the week's rise was only a squeeze ahead of that expiry. It has held for five hours after it, in thin trade. That counts a little against the squeeze; Monday, when US funds can buy or sell again, is the real test.",
+    "cause": "Bitcoin is about 1% above Thursday's close, after options on $9.49 billion of it expired without a jolt (under read).",
+    "evidence": [
+     "d:bitcoin",
+     "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+    ],
+    "kind": "reported",
+    "t": "MSTR"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Washington kept tightening while it extended the truce: licences for some quantum and chip-design technology (December 15), 47 companies blacklisted, some of them Chinese (in force December 18), and now the pledge to sign. So Wednesday's relief was about tariffs, and the risk to these stocks sits in the part the truce leaves out (my inference). Against it: the last time its own pause ran out, in November, the US renewed it only in the final days (the rule was published on November 9, the day the pause ended), so silence until then proves nothing. NBC says the truce does bar new US tech limits; the White House's own sheet from 2025 names only this one pause.",
+    "cause": "Wednesday's truce extension runs to July 10, 2027, but a US official says it does not cover export controls (under read). China's pause on its wider rare-earth rules ends on January 10. So does a US pause I had not looked at before: the rule that would reach every firm at least half-owned by a blacklisted one (the Federal Register, under read).",
+    "evidence": [
+     "t1",
+     "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm",
+     "https://www.whitehouse.gov/briefings-statements/2025/11/fact-sheet-president-donald-j-trump-strikes-deal-on-economic-and-trade-relations-with-china/",
+     "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/",
+     "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25447.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "This is the same bargain that ended the clash of 2025. That US rule was published on September 30, 2025; China announced its rare-earth rules nine days later, on October 9; each side then paused its own. If either lets its pause lapse, the other has its reason. Rare-earth miners gain from a lapse and firms that sell to China lose, which is how both groups moved on Thursday.",
+    "members": [
+     "MP",
+     "USAR",
+     "LRCX",
+     "AMAT",
+     "NVDA"
+    ],
+    "name": "The truce leaves technology out, and both sides' pauses on it end on the same day, January 10",
+    "watch": "A new rule in the Federal Register or a notice from China's commerce ministry before January 10. Renewal by both takes away most of the rare-earth gains; a lapse by either one brings back October 2025."
+   },
+   {
+    "beneath": "So the bill has sellers on this side as well: the makers of parts for chip machines, from power supplies to vacuum gear. The text even names some for review: radio-frequency power generators, matching networks, electrostatic chucks. On Thursday MKS fell 2.4%, Ultra Clean 2.2%, Ichor 1.6% and Advanced Energy 1.5%, about as much as the machine makers. How much of their sales goes to Chinese machine makers I have not found. That the parts rule is what moved the Chinese shares is my inference; the page I read names only fear of tighter US rules.",
+    "cause": "Last night's note could not explain why Naura (-3.9% on Friday) and AMEC (-3.5%) fall when rules against foreign machines should help them. The bill's text gives a reason: Chinese makers of chip machines that are already under US restrictions count as covered facilities (under read).",
+    "evidence": [
+     "t1",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+     "https://web.matrixnews.in/news/ptyqwpzyemnog/japan-and-china-stocks-fall-as-technology-shares-weaken"
+    ],
+    "kind": "inferred",
+    "mechanism": "Within 150 days of the bill becoming law the rules must bar the sale to them of any item US export law can reach, parts included, and extend the same to allied countries that do not act themselves. A machine maker without foreign parts cannot fill the gap that foreign machines leave. Whether both Naura and AMEC are under such restrictions I have not checked.",
+    "members": [
+     "MKSI",
+     "AEIS",
+     "UCTT",
+     "ICHR"
+    ],
+    "name": "Why China's own chip-machine makers fall too: the bill takes away their parts",
+    "watch": "What these four say about China in their next reports, and whether Japan and the Netherlands bring in rules of their own within the 150 days."
+   }
+  ],
+  "threads": [
+   "The chip bill: signed, or law without a signature by January 1; then China's answer.",
+   "Oil has not traded since Thursday afternoon and opens again on Sunday evening. Iran and the US still dispute who is hitting tankers near Hormuz (under read).",
+   "Monday, December 28: XPLR's merger agreement, Singapore's charges against Megaspeed (an Indonesian company of that name is on the new US blacklist), and whether the stray prices in Matthews and KKR vanish.",
+   "Viatris: an FDA date on Sunday, December 27; no answer found yet. Praxis's and Cogent's dates in our calendar are out of date.",
+   "The borrowed-money companies (Arbor, Icahn Enterprises, IREN, Cogent): do Thursday's gains last into January?"
+  ],
+  "unexplained": [
+   {
+    "t": "MATW",
+    "tried": "Matthews -10.1%: still the one price from Thursday 4:05 p.m.; no filing, no story."
+   },
+   {
+    "t": "KKR",
+    "tried": "KKR -5.4%: still the one price from Thursday 2:01 p.m.; no filing, no story."
+   },
+   {
+    "t": "GH",
+    "tried": "Guardant Health -4.5%: the same single price as last night; no filing, no story."
+   },
+   {
+    "t": "MNR",
+    "tried": "Mach Natural Resources +6.4%: the same few prices as last night; no filing, no story."
+   },
+   {
+    "t": "RIGL",
+    "tried": "Rigel +5.5%: the same single price as last night; no filing, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-25T13:34:49Z",
+ "sourced": {
+  "MSTR": "press only",
+  "The truce leaves technology out, and both sides' pauses on it end on the same day, January 10": "an independent record",
+  "Why China's own chip-machine makers fall too: the bill takes away their parts": "an independent record"
+ }
+}
