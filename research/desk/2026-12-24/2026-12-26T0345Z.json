@@ -1,0 +1,178 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-26T03:45:10Z",
+ "calls": [],
+ "case_sha": "4dea780dad80c73a",
+ "check": "2026-12-26T0345Z",
+ "claims_noted": 3,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin +0.5% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) +0.0%, S&P 500 futures -0.0%, VIX +0.0% (after the close)"
+  },
+  "t2": {
+   "text": "the last note (2026-12-25T1734Z), theme \"The chip bill's parts rule reaches a stock in New York: ACM Research\": This morning's note showed that the bill bars parts to Chinese makers of chip machines already under US restrictions. ACM Research is listed in New York, but its main unit in Shanghai is one of them, and substantially all its revenue comes from mainland China (its own report, under read)."
+  }
+ },
+ "note": {
+  "backdrop": "US markets were shut on Friday for Christmas, so there was no close to read and no new scan; the ranges are Thursday's. The chip bill is still unsigned as far as I can find. Bitcoin is +0.5% from Thursday's close. This check corrects a mistake in my last three notes and settles one question about the chip bill: how much of it the President can soften.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin",
+   "https://world.storm.mg/articles/1194597"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-26T0345Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-15",
+    "quote": "Filings will not be accepted in EDGAR",
+    "says": "The SEC's filing system was closed on December 24 and 25; it reopens on Monday, December 28.",
+    "tier": "reported",
+    "url": "https://www.sec.gov/submit-filings/edgar-news-announcements/edgar-will-be-closed-dec-24-2026-dec-25-2026"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-26",
+    "quote": "But a lot of the details are up to the president.",
+    "says": "The President said on December 24 that many of the bill's details are up to him; not signed as of December 25.",
+    "tier": "reported",
+    "url": "https://world.storm.mg/articles/1194597"
+   },
+   {
+    "direction": "none",
+    "quote": "may jointly grant a one-time waiver to extend the 150-day deadline for the issuing of controls pursuant to paragraph (1) or paragraph (2) by not more than 90 days",
+    "says": "The chip bill: the machine rules can be put off once, by at most 90 days.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-01-15",
+    "quote": "The semiconductors covered by this rule are the Nvidia H200 and its equivalents, as well as less advanced chips",
+    "says": "A rule of January 2026 already lets chips at the H200's level or below be licensed for China one by one.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-09",
+    "quote": "In November 2026, we announced that we are no longer shipping H200 into the China market.",
+    "says": "Nvidia stopped shipping the H200 to China in November and is not seeking licences for a successor.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-10-22",
+    "quote": "Revenue in China, which includes global customers and domestic Chinese customers with manufacturing facilities in China, represented approximately 35%",
+    "says": "Lam: China was 35% of revenue in the quarter to September 27, 2026.",
+    "ticker": "LRCX",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-11",
+    "quote": "China $ 9,330 27% $ 8,529 30%",
+    "says": "Applied Materials: China was 27% of revenue in the year to October 25, 2026.",
+    "ticker": "AMAT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T08:54:51Z",
+    "quote": "Trump also received it on Monday with a deadline to approve or veto it by January 1.",
+    "says": "The President has until January 1; Japan and the Netherlands object to the bill.",
+    "tier": "reported",
+    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+   }
+  ],
+  "singles": [],
+  "themes": [
+   {
+    "beneath": "A company could still put out a news release, and I found none from these, so the moves are still unexplained. But a deal, a large holder's stake or an insider's trade is first seen in filings, and those could not appear. The first chance to see them is Monday from 6 a.m. in New York, with everything held back since Wednesday night arriving together.",
+    "cause": "The stock market traded for half a day on Thursday, December 24, but the SEC's filing system was closed that day and on Friday (its own notice, under read). No company could file anything.",
+    "evidence": [
+     "https://www.sec.gov/submit-filings/edgar-news-announcements/edgar-will-be-closed-dec-24-2026-dec-25-2026"
+    ],
+    "kind": "reported",
+    "mechanism": "My last three notes said of several movers that they had no filing. That was true and worth nothing. It touches Rapid7 (+13.8%), Arbor (+13.7%), Icahn Enterprises (+8.8%), IREN (+8.6%), CrossAmerica (+6.5%), Cogent (+6.0%), Tapestry (+5.8%) and TOP Financial (-12.1%) on Thursday, and the five stray prices since.",
+    "members": [
+     "RPD",
+     "ABR",
+     "IEP",
+     "IREN",
+     "CAPL",
+     "CCOI",
+     "TPR",
+     "TOP"
+    ],
+    "name": "Correction: the SEC was shut on Thursday, so 'no filing' meant nothing",
+    "watch": "Monday morning's filings from these companies and from their large holders, before the market opens."
+   },
+   {
+    "beneath": "My inference: hopes that the signing comes with a soft reading help the machine makers least, though they have the most to lose. Those shares of revenue are a ceiling, not the loss: the bill names certain machines and certain factories, Lam's figure includes foreign companies' factories in China, and in the reports I read neither splits it that way. Thursday's prices fit only partly: Nvidia +0.7%, Lam -1.2%, Applied -1.5%, but AMD fell 1.3% too.",
+    "cause": "The President said many of the bill's details are up to him (reported). The bill's text shows where that is so. The most advanced data-centre chips must be refused to China. Chips below a set limit, which is the H200's level in a rule of January 2026, can still be licensed one by one after 15 days' notice to Congress. The machine rules can be put off once, by at most 90 days.",
+    "evidence": [
+     "t2",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+     "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+     "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+     "https://world.storm.mg/articles/1194597"
+    ],
+    "kind": "inferred",
+    "mechanism": "So his room is mostly over chips. But Nvidia stopped shipping the H200 to China in November and is not asking for a successor, so that room is worth little to it today. The money is on the other side: China was 35% of Lam's revenue last quarter and 27% of Applied's last year (their own reports).",
+    "members": [
+     "NVDA",
+     "LRCX",
+     "AMAT"
+    ],
+    "name": "The President can soften the chip half of the bill, hardly the machine half",
+    "watch": "Any statement that comes with the signature, and whether the 90-day delay is used. By law in force on January 1 the machine rules are due May 31, or August 29 with the delay."
+   }
+  ],
+  "threads": [
+   "Monday from 6 a.m. New York: everything held back since Wednesday night at once. Read them for Rapid7, Arbor, Icahn Enterprises, IREN, Cogent, Tapestry, Matthews and KKR first.",
+   "The chip bill: signed, or law without a signature by January 1; any statement with it; then China's answer.",
+   "January 10: the US pause on its 50% rule and China's pause on its wider rare-earth rules both end unless each side publishes a notice.",
+   "Sunday, December 27: Viatris's FDA date; oil reopens in the evening.",
+   "Monday, December 28: XPLR's merger agreement, and Singapore's charges against Megaspeed."
+  ],
+  "unexplained": [
+   {
+    "t": "MATW",
+    "tried": "Matthews -10.1%: still one price from Thursday 4:05 p.m.; no story, and no filing was possible."
+   },
+   {
+    "t": "KKR",
+    "tried": "KKR -5.4%: still one price from Thursday 2:01 p.m.; no story, and no filing was possible."
+   },
+   {
+    "t": "GH",
+    "tried": "Guardant Health -4.5%: a single after-hours price; no story, and no filing was possible."
+   },
+   {
+    "t": "MNR",
+    "tried": "Mach Natural Resources +6.4%: a few after-hours prices; no story, and no filing was possible."
+   },
+   {
+    "t": "RIGL",
+    "tried": "Rigel +5.5%: a single after-hours price; no story, and no filing was possible."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-26T03:46:02Z",
+ "sourced": {
+  "Correction: the SEC was shut on Thursday, so 'no filing' meant nothing": "an independent record",
+  "The President can soften the chip half of the bill, hardly the machine half": "an independent record"
+ }
+}

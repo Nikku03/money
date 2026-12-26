@@ -1206,3 +1206,6 @@ calls).
 - Lesson: an explanation that fits one case should be checked against the nearest case it should NOT fit (Naura against AMEC)
   before it goes into a note.
 - One page read in the morning later answered with a bot check; not worked around, another page gave the same figures.
+- After the close: no session, so no scan. Found that the SEC had been closed on Thursday too, though stocks traded: "no filing" in
+  three notes was empty; said so. Read the bill's own words on what the President can soften (chips yes, machines hardly).
+- Lesson: before reading "no filing" as evidence, check that the SEC was open (its EDGAR announcements page lists closures).

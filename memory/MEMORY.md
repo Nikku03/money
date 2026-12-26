@@ -702,8 +702,18 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
-## The market thread (last desk note: `research/desk/2026-12-24/2026-12-25T1734Z.json`, Friday midday, US markets closed)
+## The market thread (last desk note: `research/desk/2026-12-24/2026-12-26T0345Z.json`, Friday night, US markets closed)
 
+- Fri 2026-12-25, evening (US CLOSED; no scan recorded, as on Thanksgiving; watch 03:45Z against Thursday's ranges, same five stray
+  prices, bitcoin +0.5%). CORRECTION: the SEC's EDGAR was CLOSED Dec 24 and 25 (its notice of Dec 15; Dec 24 counts as a federal
+  holiday for filings), so every "no filing" in the last three notes about Thursday's movers meant nothing (RPD, ABR, IEP, IREN,
+  CCOI, TPR, CAPL, TOP and the five stray prices). EDGAR reopens MONDAY DEC 28, 6 a.m. New York, with everything held back since
+  Wednesday night: read those names first at the 8:07 check. NEW case 851eaf63 (bill text on record): the most advanced data-centre
+  chips must be refused to China; chips at the H200's level or below can still be licensed one by one (15 days' notice to Congress,
+  at most half of US shipments; same line as the January 15 rule); the machine rules can be delayed once, by at most 90 days (May 31,
+  or August 29). Nvidia stopped shipping H200 to China in November, so the room is worth little to it; China was 35% of Lam's last
+  quarter and 27% of Applied's year (a ceiling, not the loss). Bill unsigned as far as found. No calls.
+  TO OFFER: the watch and desk should say when the SEC is closed (engine code, not changed in a scheduled check).
 - Fri 2026-12-25, midday (US CLOSED): the same five stray prices, nothing traded. No signing found (White House list, two
   searches), no Federal Register notice on January 10. Bitcoin +0.3% since Thursday's close. TWO CORRECTIONS of my notes: (1)
   US bitcoin funds took in $281.7M on Thursday, the largest day since Dec 8, so Thursday night's "large buyers do not explain
