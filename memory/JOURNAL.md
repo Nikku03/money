@@ -1234,7 +1234,7 @@ calls).
   nothing extra. Every skill has to be held against the price, not only against a simpler model.
 
 - Night: "so, do we have all the data we needed and also the live news". Counted rather than guessed: prices for every stock sampled (to
-  Dec 24), filing lists for 2,512 of 2,537 companies, but accounts for 0 and earnings releases for 2 of 150 sampled companies: the Dec 11
+  Dec 24), filing lists for 2,512 of 2,537 companies, but accounts for 9 and earnings releases for 2 of 150 sampled companies (I told the person 0: my count looked under the wrong name; corrected the same night): the Dec 11
   reset's loss is still open. News: read at three checks a weekday and on request, never a constant feed; none runs at weekends.
 - The look itself found news minutes old: the President said on Sunday Dec 27 that he will NOT sign the chip bill after all, and will not
   veto it; AP says it becomes law on Jan 1 without him (case c9f34862, press only; the White House pages listed nothing at 22:25Z).

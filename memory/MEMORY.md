@@ -1598,5 +1598,12 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   will let it move forward; no veto; AP: law on Jan 1 without his signature (case c9f34862, press only; look for the President's own
   statement, then the public law number). China had promised countermeasures. Read it first at Monday's check before the open.
 - **What the bank holds, counted 2026-12-27:** prices for all of 150 sampled stocks (to Dec 24), filing lists for 2,512 of 2,537
-  companies, accounts for 0 and earnings releases for 2 of the 150. The company accounts and releases lost on Dec 11 are still missing;
+  companies, accounts for 9 (192 of all 2,537) and earnings releases for 2 of the 150 (first written as 0 accounts: the count had looked
+  under the wrong name). The company accounts and releases lost on Dec 11 were missing until the rebuild that began that night;
   rebuilding is free (SEC) and takes hours. News comes from the weekday checks (three a day) and from asking; no weekend check.
+- **The rebuild (asked for 2026-12-27, "Rebuild company data"):** accounts loaded that night for 2,536 of 2,537 companies (missing: FOTB).
+  How: `sec.facts_for(T)` for each ticker; the 34 that had left the SEC's ticker list or changed company number (WBD, KVUE, ROKU, AES, SYY
+  under 96021 ...) by number, found by name in the SEC's `frames` data. Releases: `releases.collect` newest first (2024 on, then 2010 on),
+  about 102,000 at the SEC's speed limit, about 10 hours; it resumes (`brain releases --broad`, `--band small`, `--band micro`, then the
+  us_watch tickers do the same). Then `promises build` and `expect build`. Full means about 19,547 promises of 1,016 companies and 107,583
+  episodes, the sizes before the reset.
