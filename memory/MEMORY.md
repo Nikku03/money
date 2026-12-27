@@ -97,7 +97,8 @@ Updated 2026-11-16 (three sessions in the memory bank; the diagnosis; step 2 tes
   (`research/MOSAIC-2026-11.md`); smart-money footprints (politicians, 13D copying, volume) did not pay
   (`research/HISTORY-SMART-MONEY-2026-11.md`, `research/PRECURSORS-2026-11.md`); dynamic trading and trading less
   did not beat a fixed weekly reading (`research/SCAN-TRADER-2026-11.md`).
-- **Options:** my size calls on NVDA, AMD, DELL matched what options already priced: no edge.
+- **Options:** my size calls on NVDA, AMD, DELL matched what options already priced: no edge. Tested on real past quotes on
+  2026-12-27 (O2a-O2d, `docs/OPTIONS.md`): all four FAIL. The options are the better forecast of size.
 
 ## The diagnosis (2026-11-16, `research/POSTMORTEM-2026-11.md`)
 
@@ -731,7 +732,24 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   $29.99 (from late 2023 only); Massive, once Polygon, $29 (2 years, no bid and ask); HistoricalOptionData $615 once for 5 years; ORATS $599
   once plus $99 a month; Norgate $630 a year (failed companies' prices).
 - Advice given: pay nothing yet; test our size forecasts against option prices on the free set; buy one month of Alpha Vantage only if the
-  test needs weekly options or the small stocks the free set lacks. Nothing has been loaded into the bank or tested.
+  test needs weekly options or the small stocks the free set lacks.
+
+## Our sizes against option prices: tested, FAILED (2026-12-27; `docs/OPTIONS.md`, `docs/FREEDATA.md`)
+
+- The person: "yes, load the free data and run the test". Loaded under `var/free/` (outside git; a reset loses it: `freedata pull`,
+  `freedata build`, `optsize build`, about 25 minutes). 95 months of option quotes, 30 million daily closes, 7.3 million rows each of
+  sales and earnings estimates.
+- Method: the call and the put at the stock's price, bought at the asks or sold at the bids, held to expiry, settled on the real close.
+  Rules chosen on 2019-2023, declared and committed (f84c201, d38273d), run once on 2024-01..2026-09 (7229ac9).
+- O2a any week, does W1 know more than the price: -0.002 (p 0.60). O2b following it after costs: -5.9% a pair, 8 of 33 months up.
+  O2c across a report, M1: +0.005 (p 0.40). O2d after costs: -0.3%. All FAIL. On 2019-2023 W1 had known a little more (+0.027); it did
+  not last.
+- The options charged 5.9%, stocks moved 5.7%, we said 5.3% (any week); 8.9%, 8.8%, 8.1% across a report. The options also ranked
+  the moves better, in each year. So the option price is the better size forecast where a stock has options.
+- Ledger now: 61 finished tests, 14 PASS, 47 FAIL.
+- Next ideas, not started: (1) put the option price inside the scan's ranges (a new model, W2, with its own test); (2) the analysts'
+  estimates, loaded but unused: a longer test of our promise habit against analysts (2017-2026 instead of 19 lines).
+- The earnings radar now says M1's "dear" and "cheap" failed. V1 and O1 on the other branch ask the same question forward.
 
 ## The market thread (last desk note: `research/desk/2026-12-24/2026-12-26T0345Z.json`, Friday night, US markets closed)
 

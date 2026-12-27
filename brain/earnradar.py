@@ -477,8 +477,8 @@ def _cmd_radar(a):
         if names:
             print(f"{words}: " + ", ".join(names))
     if any(r.get("m1") for r in rows):
-        print("M1's range passed its declared test (M1a, RESULTS.md); its read of the options is unproven until thirty "
-              "of its calls (research/m1_calls.jsonl) are judged.")
+        print("M1's range passed its declared test (M1a, RESULTS.md). Its read of the options FAILED on real quotes of "
+              "2024-2026 (O2c, O2d; docs/OPTIONS.md): a name listed as dear or cheap to M1 is not an edge.")
     return 0
 
 

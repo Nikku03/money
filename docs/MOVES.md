@@ -76,6 +76,11 @@ M1a's PASS (`research/RESULTS.md`, Move sizes) is about the range against the st
 the options' price better than the options do is unproven until thirty of these calls are judged. A size is not a
 direction, and nothing here trades.
 
+**Tested on past quotes (2026-12-27, `docs/OPTIONS.md`): FAIL.** On 6,811 reports of 2024-2026, M1's size against the
+options' price said nothing about which options paid (O2c, +0.005), and buying the cheapest fifth and selling the dearest
+returned -0.3% after costs (O2d). The options ranked the moves better than M1 did (+0.317 against +0.255). M1's "dear" and
+"cheap" are not an edge.
+
 **The live record so far (scored 2026-11-08): no skill against the options' price.**
 
 All 99 calls are judged. They are the reports of one week, Nov 4-6, 2026, so they are not 99 independent tests.

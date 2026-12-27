@@ -1223,3 +1223,12 @@ calls).
   companies that are gone. Downloaded and checked, not taken on trust. Earlier notes said these needed a paid plan: wrong for most of it.
 - Lesson: look for a free public copy, and measure it, before telling the person that something must be bought. And one lookup at a time on a
   free server: my five at once brought its web interface to a stop, and the download was the right way in.
+
+- Evening: "yes, load the free data and run the test". Loaded the free set and ran O2a-O2d: our sizes against real option quotes. All four
+  FAIL. The options knew what we knew and ranked the moves better.
+- Two traps met on the way: a contract's later quotes are missing about half the time (so pairs are held to expiry and settled on the
+  stock's close), and a quote that is off by chance looks like skill, because the same error sits in the ranking and in the return (so
+  the knowledge tests read the ratio off the next expiry). On 2019-2023 that error was about half of the apparent skill.
+- Exporting 30 million prices in one query ran out of memory; a year at a time works.
+- Lesson: "size is what we forecast well" was measured against each stock's own history. Against the market's price for size it is
+  nothing extra. Every skill has to be held against the price, not only against a simpler model.

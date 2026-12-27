@@ -70,6 +70,33 @@ test years are snapshots of 2024-01-01 to 2026-09-30, which no choice here has s
 **Expected, stated before running:** O2a may pass, since the extra knowledge was small but steady. O2b should fail: the
 rule made nothing on the years it was chosen on. O2c could go either way. O2d should fail.
 
+## The result: all four FAIL (run once on 2026-12-27; `research/RESULTS.md`)
+
+| | Options charged | We said | It paid | Forecast's extra knowledge | After costs, our picks | Verdict |
+|---|---|---|---|---|---|---|
+| Any week | 5.9% | 5.3% | 5.7% | -0.002, p 0.60 (O2a) | -5.9% a pair, up in 8 of 33 months (O2b) | FAIL, FAIL |
+| Across a report | 8.9% | 8.1% | 8.8% | +0.005, p 0.40 (O2c) | -0.3% a pair, up in 13 of 33 months (O2d) | FAIL, FAIL |
+
+- **The options already know what we know.** The little our forecast added on 2019-2023 was gone on 2024-2026.
+- **The options are the better forecast of size.** They were closer to what the stocks then did (we ran about 8%
+  low), and they ranked the stocks better: +0.37 against +0.33 any week, +0.32 against +0.26 across a report.
+- **Even free trading would not have saved the weekly rule:** at the middle of the quotes, with no fee, the cheap side
+  returned -4.0% and the dear side -0.6%.
+- **Always buying or always selling lost too:** -4.0% and -3.2% a pair any week, -7.7% and -4.3% across a report. The gap
+  is the house's share, and it takes it from both sides.
+- **The data was as clean as before:** the call, the put and the stock's close agreed within 0.4% on the middle pair of
+  each year, and 98% of the moves to expiry agreed with the bank's prices.
+
+**After the fact, not declared** (`research/options/after_test.py`): in each of the three years the options ranked the
+moves better than our forecasts. With every gap let in, the weekly forecast showed some knowledge (+0.026, 25 of 33
+months), as on 2019-2023, but only in pairs too dear to trade: following it there lost 18% a pair in every one of 33
+months. Across reports the cheap side looked good at the middle of the quotes (+8.6%), but read off another expiry's
+quote the knowledge was not there (O2c): that gain is mostly the quotes' own errors.
+
+**What it changes.** A size from W1 or M1 is still an honest size (W1a, M1a), and it is not a reason to buy or sell an
+option. Where a stock has options, their price is the better guess of how far it will move. Using that price inside the
+scan's ranges is the open idea; it would be a new model with its own test.
+
 ## What it leaves out
 
 - **Companies bought or failed since.** The quotes include them (22% of pairs are of stocks not in the bank), but the
