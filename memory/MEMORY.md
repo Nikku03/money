@@ -1594,3 +1594,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - The before-the-open task's prompt now includes the refresh (step 6). Updating the midday and after-close tasks'
   prompts was refused by the permission check (2026-11-18); until the person allows it, refresh the page by hand
   at the end of those checks.
+- **Chip bill S. 6088, the latest (Sun 2026-12-27, 22:25Z; replaces "he will sign"):** the President posted that he will not sign it and
+  will let it move forward; no veto; AP: law on Jan 1 without his signature (case c9f34862, press only; look for the President's own
+  statement, then the public law number). China had promised countermeasures. Read it first at Monday's check before the open.
+- **What the bank holds, counted 2026-12-27:** prices for all of 150 sampled stocks (to Dec 24), filing lists for 2,512 of 2,537
+  companies, accounts for 0 and earnings releases for 2 of the 150. The company accounts and releases lost on Dec 11 are still missing;
+  rebuilding is free (SEC) and takes hours. News comes from the weekday checks (three a day) and from asking; no weekend check.
