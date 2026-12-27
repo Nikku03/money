@@ -284,6 +284,15 @@ def is_gated_fda(r: dict) -> bool:
     return is_fda(r) and r.get("gate_type") in ("decision", "after", "range", "lean")
 
 
+def is_options(r: dict) -> bool:
+    """A size forecast against what the options charged (brain/research/optiontest.py, docs/OPTIONS.md)."""
+    return r.get("kind") == "options"
+
+
+def is_gated_options(r: dict) -> bool:
+    return is_options(r) and r.get("gate_type") in ("info", "money")
+
+
 def is_gated_forecast(r: dict) -> bool:
     """A forecast result with a declared gate (F1b, F1c); descriptive ones (F1a, F1d) are not."""
     return is_forecast(r) and (r.get("gate_type") == "ic" or (r.get("gate_type") is None and "p" in r))
@@ -291,7 +300,8 @@ def is_gated_forecast(r: dict) -> bool:
 
 def _bh_p(r: dict) -> float:
     if (is_forecast(r) or is_link(r) or is_event(r) or is_move(r) or is_shock(r) or is_range(r) or is_mosaic(r)
-            or is_tilt(r) or is_ripple(r) or is_earn(r) or is_promise(r) or is_customer(r) or is_fda(r)):
+            or is_tilt(r) or is_ripple(r) or is_earn(r) or is_promise(r) or is_customer(r) or is_fda(r)
+            or is_options(r)):
         p = r.get("p")
         return float(p) if isinstance(p, (int, float)) and math.isfinite(p) else 1.0  # no p counts as 1
     return r["test"]["perm_p"]
@@ -320,7 +330,7 @@ def _link_verdict(r: dict, q: float) -> str:
 def _move_verdict(r: dict, q: float) -> str:
     if not (is_gated_move(r) or is_gated_shock(r) or is_gated_range(r) or is_gated_mosaic(r) or is_gated_tilt(r)
             or is_gated_ripple(r) or is_gated_earn(r) or is_gated_promise(r) or is_gated_customer(r)
-            or is_gated_fda(r)):
+            or is_gated_fda(r) or is_gated_options(r)):
         return "REPORT"
     if not (r.get("controls") or {}).get("pass"):
         return "FAIL (controls)"
@@ -340,7 +350,7 @@ def verdicts(path=None) -> list[dict]:
               if is_hypothesis(r) or is_gated_forecast(r) or is_gated_link(r) or is_gated_event(r)
               or is_gated_move(r) or is_gated_shock(r) or is_gated_range(r) or is_gated_mosaic(r)
               or is_gated_tilt(r) or is_gated_ripple(r) or is_gated_earn(r) or is_gated_promise(r)
-              or is_gated_customer(r) or is_gated_fda(r)}
+              or is_gated_customer(r) or is_gated_fda(r) or is_gated_options(r)}
     q_of = dict(zip(tested, bh_adjust([_bh_p(r) for r in tested.values()])))
     rows = []
     for k, r in res.items():
@@ -354,7 +364,7 @@ def verdicts(path=None) -> list[dict]:
             rows.append({**r, "bh_q": q, "verdict": _link_verdict(r, q)})
             continue
         if (is_move(r) or is_shock(r) or is_range(r) or is_mosaic(r) or is_tilt(r) or is_ripple(r) or is_earn(r)
-                or is_promise(r) or is_customer(r) or is_fda(r)):
+                or is_promise(r) or is_customer(r) or is_fda(r) or is_options(r)):
             rows.append({**r, "bh_q": q, "verdict": _move_verdict(r, q)})
             continue
         te = r["test"]
@@ -425,6 +435,7 @@ def report(ledger_path=None, results_path=None) -> str:
     prm = [r for r in every if is_promise(r)]
     cst = [r for r in every if is_customer(r)]
     fda = [r for r in every if is_fda(r)]
+    opt = [r for r in every if is_options(r)]
     led = Path(ledger_path or config.LEDGER)
     try:
         led_name = led.resolve().relative_to(config.ROOT.resolve()).as_posix()
@@ -437,7 +448,7 @@ def report(ledger_path=None, results_path=None) -> str:
                           *_event_section(evts, ledger_path), *_move_section(mvs), *_shock_section(shk),
                           *_range_section(rng), *_mosaic_section(msc), *_tilt_section(tlt),
                           *_ripple_section(rip), *_earn_section(ern), *_promise_section(prm),
-                          *_customer_section(cst), *_fda_section(fda)]) + "\n"
+                          *_customer_section(cst), *_fda_section(fda), *_options_section(opt)]) + "\n"
         Path(results_path or config.RESULTS).write_text(text)
         return text
     by_uni: dict[str, list[dict]] = {}
@@ -477,6 +488,8 @@ def report(ledger_path=None, results_path=None) -> str:
            if any(is_gated_customer(r) for r in cst) else "")
         + (" and every gated FDA decision-date test (see FDA decision dates)"
            if any(is_gated_fda(r) for r in fda) else "")
+        + (" and every gated option-price test (see Options: our sizes against their price)"
+           if any(is_gated_options(r) for r in opt) else "")
         + ".",
         "",
         "| Hypothesis | Universe | Select | TEST net excess / mo | Annualised | Info ratio | Months won | Perm p | BH q | TRAIN net excess / mo | TRAIN p | TEST coverage | Verdict |",
@@ -569,6 +582,8 @@ def report(ledger_path=None, results_path=None) -> str:
         lines += ["", *_customer_section(cst)]
     if fda:
         lines += ["", *_fda_section(fda)]
+    if opt:
+        lines += ["", *_options_section(opt)]
     text = "\n".join(lines) + "\n"
     Path(results_path or config.RESULTS).write_text(text)
     return text
@@ -1282,6 +1297,39 @@ def _promise_section(rows: list[dict]) -> list[str]:
               "over the seasons. Gated tests pass on a positive statistic with p < 0.05, their controls, and "
               "Benjamini–Hochberg q < 0.10 across every gated test in the ledger. G1a is about what a company "
               "delivers, not about its stock."),
+             "", "| Test | Question | Statistic | 90% interval | p | BH q | Controls | Verdict |",
+             "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for r in sorted(rows, key=lambda x: x["id"]):
+        m, c = r.get("metrics") or {}, r.get("controls") or {}
+        q = f"{r['bh_q']:.3f}" if isinstance(r.get("bh_q"), float) and math.isfinite(r["bh_q"]) else "–"
+        iv = m.get("interval90") or [float("nan"), float("nan")]
+        p = r.get("p")
+        ps = f"{p:.4f}" if isinstance(p, (int, float)) and math.isfinite(p) else "–"
+        lines.append(f"| {r['id']} | {m.get('question', '')} | {m.get('stat', float('nan')):+.4f} | "
+                     f"{iv[0]:+.4f}..{iv[1]:+.4f} | {ps} | {q} | "
+                     f"{'passed' if c.get('pass') else 'FAILED' if c else '–'} | **{r['verdict'].split(':')[0]}** |")
+    lines.append("")
+    for r in sorted(rows, key=lambda x: x["id"]):
+        if (w := (r.get("metrics") or {}).get("words")):
+            lines.append(f"- **{r['id']}**: {w} {r['verdict'].split(':')[0]}.")
+    return lines
+
+
+def _options_section(rows: list[dict]) -> list[str]:
+    """The size forecasts against past option quotes (brain/research/optiontest.py, docs/OPTIONS.md)."""
+    if not rows:
+        return []
+    lines = ["## Options: our sizes against their price", "",
+             ("Declared before running (`brain/research/optiontest.py`, `docs/OPTIONS.md`). A pair is the call and the "
+              "put at the strike nearest a stock's price, held to expiry and settled on the stock's close; a buyer pays "
+              "both asks, a seller takes both bids, each pays a fee. The quotes are a free public set (DoltHub, "
+              "post-no-preference). The rules were chosen on quotes of 2019-2023; TEST is snapshots of "
+              "2024-01..2026-09. O2a and O2c: each week's rank correlation of forecast / price with payoff / price, the "
+              "ratio read off the stock's next expiry. O2b and O2d: each week, the mean return of buying the cheapest "
+              "fifth of pairs and selling the dearest, after costs. Each is averaged over calendar months, with a "
+              "one-sided sign-flip p. A test passes on a positive mean with p < 0.05, its controls, and "
+              "Benjamini–Hochberg q < 0.10 across every gated test in the ledger. Companies bought or failed since are "
+              "missing. A size is not a direction, and the seller's side can lose many times what it takes in."),
              "", "| Test | Question | Statistic | 90% interval | p | BH q | Controls | Verdict |",
              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for r in sorted(rows, key=lambda x: x["id"]):
