@@ -714,6 +714,25 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - Attention's weights and the reasons' labels ("no news found") did not change; R2a-R2c's code was not touched.
 - Seen on the way, not fixed: `earnradar.timing` counts a filing at 1-4 p.m. on a half day as during the session.
 
+## Data plans compared (2026-12-27, at the person's request: "best buck for money")
+
+- FREE and checked here: DoltHub `post-no-preference/{options,earnings,stocks}` (`dolt clone --depth 1`; 5 GB, about 10 minutes; CC BY-SA
+  4.0, facts stated as public domain). Do not query its web API in parallel: it times out.
+  - `options.option_chain`: bid, ask, volatility, greeks. Feb 2019 to now (weekly in 2019, then Mon/Wed/Fri, now each weekday); about 1,520
+    stocks a day (S&P 500, 400 and 600), 1428 of our scan's 2,449; only four expiries, the nearest about two weeks out; failed
+    companies in it (SIVB on 2023-03-08). Checked: call minus put plus strike gives the stock's real close within a median 0.07-0.23% on
+    five dates of 2019-2026. The buy-sell gap on a call-put pair was a median 6-18% of its price.
+  - `earnings.sales_estimate`, `eps_estimate`: weekly snapshots since September 2017, about 4,200 stocks a year. 24 of 24 forecasts recorded
+    in `against_calls.jsonl` agree within 1% (median gap 0.13%); 2,135 of our 2,449 stocks had one in December.
+  - `stocks.ohlcv`: daily prices since 2011 with symbols that are gone (SIVB, TWTR, FRC; 5,866 with a year or more, funds included).
+- Paid, prices read on the makers' own pages: Alpha Vantage $49.99 a month (full chains since 2008, no daily limit, 75 a minute, our connector
+  already speaks to it; its free key served Twitter's prices to its last day; no refunds; its option quotes not checked, the free key
+  refuses them); ThetaData $40 (from 2020; needs its own program running); MarketData.app $30 (5 years; 30-day trial, no card); EODHD options
+  $29.99 (from late 2023 only); Massive, once Polygon, $29 (2 years, no bid and ask); HistoricalOptionData $615 once for 5 years; ORATS $599
+  once plus $99 a month; Norgate $630 a year (failed companies' prices).
+- Advice given: pay nothing yet; test our size forecasts against option prices on the free set; buy one month of Alpha Vantage only if the
+  test needs weekly options or the small stocks the free set lacks. Nothing has been loaded into the bank or tested.
+
 ## The market thread (last desk note: `research/desk/2026-12-24/2026-12-26T0345Z.json`, Friday night, US markets closed)
 
 - Fri 2026-12-25, evening (US CLOSED; no scan recorded, as on Thanksgiving; watch 03:45Z against Thursday's ranges, same five stray

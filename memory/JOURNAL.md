@@ -1217,3 +1217,9 @@ calls).
 - Built from the SEC's own list of 200 notices and its daily index, so the rule was checked on eight years, not on one week.
 - Found while reading the code: when the SEC could not be reached, the check printed "no filing". It now says the list could
   not be read. Lesson: a failed look must never read like an empty one.
+
+- Later the same day: went over what the engine does and lacks (57 finished tests: 14 pass, 43 fail), then compared data plans. A free
+  database (DoltHub, post-no-preference) closes most of three gaps at once: past option quotes, analysts' forecasts since 2017 and prices of
+  companies that are gone. Downloaded and checked, not taken on trust. Earlier notes said these needed a paid plan: wrong for most of it.
+- Lesson: look for a free public copy, and measure it, before telling the person that something must be bought. And one lookup at a time on a
+  free server: my five at once brought its web interface to a stop, and the download was the right way in.
