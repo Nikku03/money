@@ -149,6 +149,7 @@ function vitals() {
     const flags = (c.market_wide ? '<span class="flag alert">market-wide move</span>' : "") + (c.fear_up ? '<span class="flag warn">fear rising</span>' : "");
     v.push(["Latest check", `${esc(c.session || "")}, ${when}${flags}`]);
     v.push(["Market since the close", esc(c.line)]);
+    if (c.sec) v.push(["SEC filings", esc(c.sec)]);
     v.push(["Outside their ranges now", `${c.outside90} outside 9-in-10 · ${c.outside68} outside 2-in-3 <span style="color:var(--muted)">(over five sessions about 10% and 32% end outside)</span>`]);
   }
   $("vitals").innerHTML = v.map(([k, val]) => `<div class="vital"><span class="k">${k}</span><span class="v">${val}</span></div>`).join("");

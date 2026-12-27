@@ -153,6 +153,13 @@ class CaseFileTest(DeskCase):
         for i in ("[k]", "[m:DDD]", "[c1]", "[s1]", "[r:bitcoin]"):
             self.assertIn(i, text)
         self.assertIn("no filing since the close and no story in its feed", text)       # DDD
+        self.assertNotIn("sec", ev)
+        shut = {"closed": [{"date": "2026-11-10", "why": "SEC notice", "url": "u"}], "possible": False,
+                "reopens": "2026-11-12", "notices_read": True, "unread": [], "at": "2026-11-10T15:00Z"}
+        closed = {**case, "sec": shut}
+        self.assertIn("The SEC was closed on Tuesday, November 10", desk.evidence(closed)["sec"]["text"])
+        self.assertIn("  [sec] The SEC was closed on", desk.render(closed))
+        self.assertIn("no filing was possible since the close (SEC closed) and no story in its feed", desk.render(closed))
         self.assertIn("Orders fell 30%.", desk.render(case, detail=["AAA"]))
         p = desk.save_case(case)
         self.assertTrue(str(p).startswith(self._tmp.name))                # a working file, outside the repo

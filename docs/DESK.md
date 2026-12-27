@@ -48,7 +48,9 @@ writes it.
   the bitcoin miners that host AI servers.
 - **Its stories.** The items in its news feed since the close, with their summaries; which other stocks each one
   names; and stories in its feed that name another company, marked as such.
-- **Its filings.** The opening text of each 8-K's press release and of each share-sale filing since the close.
+- **Its filings.** The opening text of each 8-K's press release and of each share-sale filing since the close. When the
+  SEC was closed on a weekday since then, the case file says so in its backdrop (`[sec]`, a citable line) and beside each
+  mover without a filing: on such a day a missing filing is not a sign that nothing happened.
 - **Its accounts.** Market value, cash, long-term debt, the last four quarters' revenue and net income, and for a
   company losing money how many quarters its cash covers (SEC XBRL).
 - **Its mosaic** (`docs/MOSAIC.md`): what its public pieces pointed to at the scan's close, before the move. For

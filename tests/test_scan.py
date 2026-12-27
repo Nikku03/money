@@ -1,5 +1,7 @@
 """The market scan (brain/scan.py) and its declared test (brain/research/rangetest.py) on made-up prices whose
 sizes are known. Nothing touches the network."""
+import contextlib
+import io
 import json
 import os
 
@@ -501,6 +503,7 @@ class BetweenScansTest(TempHome):
                 mock.patch.object(scanwatch, "market_close_on", lambda s, day: 20.0 if s == "^VIX" else 100.0), \
                 mock.patch.object(scanwatch, "filings_since", lambda t, asof: ["results report (8-K 2.02) at x"] if t == "AAA" else []), \
                 mock.patch.object(scanwatch, "TOP_SHOCKS", 1), \
+                mock.patch("brain.edgarhours.notices", lambda: ({}, [])), \
                 mock.patch("brain.why.headlines_since", lambda t, since, **k: []), \
                 mock.patch("brain.why.link_records", dict):            # the scan's single likeliest 20%+ day
             res = scanwatch.watch(self.bank)
@@ -514,6 +517,13 @@ class BetweenScansTest(TempHome):
         self.assertEqual(top["why"], "its own news")                        # +20% on a filing, the market -2%
         self.assertEqual(res["why_counts"], {"its own news": 1})
         self.assertEqual(res["drivers"], [])                                 # no quotes for oil, rates, ... here
+        self.assertIn("2026-11-11", [c["date"] for c in res["sec"]["closed"]])    # Veterans Day, since that close
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            scanwatch.show({**res, "flags": [{**top, "filings": []}, {**top, "t": "ZZZ", "filings": None}]})
+        self.assertIn("The SEC was closed on", buf.getvalue())
+        self.assertIn("news: no filing since the close, but the SEC was closed on", buf.getvalue())
+        self.assertIn("news: its SEC filings could not be read", buf.getvalue())
         out = scanwatch.record(res)
         self.assertEqual(out.parent.name, "2026-11-09")
         self.assertEqual(json.loads(out.read_text())["outside90"], 1)

@@ -58,6 +58,8 @@ class BuildTest(TempHome):
                 up.mkdir(parents=True)
                 (up / "2026-11-18T0432Z.json").write_text(json.dumps({
                     "at": "2026-11-18T04:32:06Z", "checked": 1, "outside68": 1, "outside90": 0, "fear_up": False,
+                    "sec": {"closed": [{"date": "2026-11-18", "why": "SEC notice", "url": "u"}], "possible": True, "reopens":
+                            "2026-11-19", "notices_read": True, "unread": [], "at": "2026-11-18T04:32Z"},
                     "market_wide": False, "flags": [{"t": "AAA", "why": "its own news", "headlines": []}],
                     "market": [{"name": "S&P 500 (SPY)", "move": 0.007, "session": "after the close"}]}))
                 case = Path(os.environ["MONEY_HOME"], "desk", "2026-11-17")
@@ -77,6 +79,7 @@ class BuildTest(TempHome):
         self.assertEqual(d["scan"]["asof"], "2026-11-17")
         self.assertEqual(d["check"]["line"], "S&P 500 (SPY) +0.7%")
         self.assertEqual(d["check"]["session"], "after the close")
+        self.assertIn("The SEC was closed on Wednesday, November 18", d["check"]["sec"])
         self.assertEqual(d["note"]["themes"][0]["members"], ["AAA"])
         self.assertEqual(d["rows"]["Move now %"], [7.0])
         self.assertEqual(d["rows"]["Where now"], [explorer.OUT68])

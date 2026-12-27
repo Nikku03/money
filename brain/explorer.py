@@ -22,7 +22,7 @@ import tarfile
 import tempfile
 from pathlib import Path
 
-from brain import config
+from brain import config, edgarhours
 from brain.bank import Bank, canon
 from brain.timeutil import now_iso
 
@@ -188,7 +188,7 @@ def build(bank: Bank | None = None, out: Path | None = None, log=print) -> Path:
         "check": None if upd is None else {
             "at": upd["at"], "session": (upd.get("market") or [{}])[0].get("session"),
             "line": market_line(upd.get("market") or []), "fear_up": bool(upd.get("fear_up")),
-            "market_wide": bool(upd.get("market_wide")), "checked": upd.get("checked"),
+            "market_wide": bool(upd.get("market_wide")), "sec": edgarhours.sentence(upd.get("sec")), "checked": upd.get("checked"),
             "outside68": upd.get("outside68"), "outside90": upd.get("outside90")},
         "note": None if note is None else {
             "file": _rel(note[0]), "check": note[1].get("check"),

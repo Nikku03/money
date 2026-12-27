@@ -702,6 +702,18 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   an industry lead-lag test; the earnings radar in the 8:07 check; S3 recalibrated going forward; the trader
   replayed on 2022; a better headline picker.
 
+## The SEC-closed warning (2026-12-27, at the person's request; `brain/edgarhours.py`)
+
+- `scan watch`, the desk's case file (`[sec]`, citable), `attention` and the explorer now say when the SEC was closed on a
+  weekday since the close, and when filings resume. A flagged stock then reads "no filing was possible since the close (SEC
+  closed)" or names the closed days; a filing list that could not be read says so (it used to print "no filing").
+- Closed days = federal holidays by rule + the SEC's closure notices, read live at each check. Checked against the SEC's
+  daily index: all 92 empty weekdays of 2019 to 2026-12-25 named (85 by the holiday rule, 7 only by a notice); one day more,
+  2021-06-18, was announced closed but has a small index. If the notices cannot be read the check says so. An unannounced
+  outage is not detected. Checks recorded before 2026-12-27 carry no warning and are not edited.
+- Attention's weights and the reasons' labels ("no news found") did not change; R2a-R2c's code was not touched.
+- Seen on the way, not fixed: `earnradar.timing` counts a filing at 1-4 p.m. on a half day as during the session.
+
 ## The market thread (last desk note: `research/desk/2026-12-24/2026-12-26T0345Z.json`, Friday night, US markets closed)
 
 - Fri 2026-12-25, evening (US CLOSED; no scan recorded, as on Thanksgiving; watch 03:45Z against Thursday's ranges, same five stray

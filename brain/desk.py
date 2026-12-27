@@ -33,7 +33,7 @@ from pathlib import Path
 
 import numpy as np
 
-from brain import config, connect, predict, scan, scanwatch, why
+from brain import config, connect, edgarhours, predict, scan, scanwatch, why
 from brain.bank import Bank, canon
 from brain.timeutil import days_between, now_iso
 
@@ -286,7 +286,8 @@ def build(bank: Bank, rec: dict | None = None, moves: dict | None = None, stamp:
             "left": float(f["move"] - parts),
             "partners": [{"t": p, "corr": round(r, 2), "move": move_of(p)} for p, r in connect.partners(C, tickers, t)],
             "last": [[str(d), round(float(e), 4)] for d, e in zip(b["cal"][1:][-LAST:], E[-LAST:, j]) if np.isfinite(e)],
-            "seen": seen.get(t, [])[-6:], "filed": f.get("filings") or [], "filings": [], "stories": [], "numbers": None})
+            "seen": seen.get(t, [])[-6:], "filed": f.get("filings") or [],
+            "filings_read": f.get("filings", []) is not None, "filings": [], "stories": [], "numbers": None})
     mset = {m["t"] for m in movers}
     for m in movers:
         for p in m["partners"]:
@@ -403,7 +404,7 @@ def build(bank: Bank, rec: dict | None = None, moves: dict | None = None, stamp:
 
     case = {"check": stamp, "asof": asof, "at": rec["at"], "built_at": now_iso(), "scan": rec["scan"],
             "market": rec["market"], "market_wide": rec["market_wide"], "fear_up": rec["fear_up"], "drivers": drivers,
-            "macro_today": rec.get("macro_today") or [], "sectors": rec.get("sectors") or [],
+            "sec": rec.get("sec"), "macro_today": rec.get("macro_today") or [], "sectors": rec.get("sectors") or [],
             "counts": {"checked": rec["checked"], "outside68": rec["outside68"], "outside90": rec["outside90"],
                        "why": rec.get("why_counts") or {}, "beyond": max(0, len(flags) - len(movers))},
             "movers": movers, "stories": stories, "wraps": wraps, "clusters": clusters, "reach": reach,
@@ -493,6 +494,8 @@ def evidence(case: dict) -> dict[str, dict]:
     if case["market"]:
         ev["k"] = {"text": "Market: " + ", ".join(f"{m['name']} {_pct(m['move'])}" for m in case["market"])
                    + f" ({case['market'][0]['session']})"}
+    if closed := edgarhours.sentence(case.get("sec")):
+        ev["sec"] = {"text": closed, "url": edgarhours.NOTICES}
     for d in case["drivers"]:
         pts = d["unit"] == "points"
         move = f"{d['move']:+.2f} pt" if pts else _pct(d["move"])
@@ -553,6 +556,8 @@ def render(case: dict, detail: list[str] | None = None) -> str:
     if case["fear_up"]:
         L.append("  Rising fear was flagged (the VIX up 15% or more).")
     L += [f"  [d:{d['name']}] {ev['d:' + d['name']]['text']}" for d in case["drivers"]]
+    if "sec" in ev:
+        L.append(f"  [sec] {ev['sec']['text']}")
     if case["macro_today"]:
         L.append("  Scheduled today: " + ", ".join(case["macro_today"]))
     L += [f"  [g:{s['code']}] {ev['g:' + s['code']]['text']}" for s in case["sectors"]]
@@ -609,7 +614,8 @@ def render(case: dict, detail: list[str] | None = None) -> str:
             mark = "" if t in s["names"] else " (in its feed; does not name it)"
             L.append(f"     [{i}] {ev[i]['text'] if full else ev[i]['text'][:230]}{mark}" + (f"  <{s['url']}>" if full else ""))
         if not m["stories"] and not m["filed"]:
-            L.append("     no filing since the close and no story in its feed")
+            L.append(f"     {scanwatch.filing_note([] if m.get('filings_read', True) else None, case.get('sec'))} "
+                     "and no story in its feed")
     mem = case.get("memory")
     if mem:
         L += ["", f"MEMORY (the last note, on the check {mem['check']})"]

@@ -9,7 +9,8 @@ recorded scan against what has happened since:
 - **the market:** SPY, QQQ and IWM, S&P 500 futures (``ES=F``, which trade through the night) and the VIX. A
   market-wide move is flagged: the replay's worst weeks were market-wide, when every range broke at once;
 - **filings since that close** (SEC's per-company list), for each stock outside its range and each of the scan's 25
-  likeliest 20%+ days: a results report, a share sale, other 8-Ks.
+  likeliest 20%+ days: a results report, a share sale, other 8-Ks. When the SEC was closed on a weekday since then, or
+  a list could not be read, the check says so instead of "no filing" (``brain/edgarhours.py``).
 
 It forecasts nothing new. A flag says where a range is already used up or where news has arrived; the next close's
 scan re-reads every range from the new facts. Paper only: nothing here trades.
@@ -22,7 +23,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote as urlquote
 
-from brain import config, scan, shocks
+from brain import config, edgarhours, scan, shocks
 from brain.bank import Bank, canon
 from brain.net import fetch
 from brain.timeutil import now_iso
@@ -118,12 +119,13 @@ def describe(f) -> str:
     return f"share-sale filing ({form})"
 
 
-def filings_since(t: str, asof: str) -> list[str]:
+def filings_since(t: str, asof: str) -> list[str] | None:
+    """What the stock has filed since the close of ``asof``; None when the SEC's list could not be read."""
     from brain.sources import sec
     try:
         facts, _ = sec.filings_for(t, all_pages=False, ttl=600)
-    except Exception:  # noqa: BLE001
-        return []
+    except Exception:  # noqa: BLE001 - one company's outage must not stop the check
+        return None
     new = [f for f in facts if f.attr == "filing" and str(f.value).upper().startswith(FILING_FORMS)]
     seen, out = set(), []
     for f in sorted(since_close(new, asof), key=lambda f: f.known_at):
@@ -206,7 +208,8 @@ def watch(bank: Bank, tickers: list[str] | None = None, top: int | None = None, 
     spy = next((m for m in market if m["symbol"] in ("ES=F", "SPY") and abs(m["move"]) >= MARKET_MOVE), None)
     vix = next((m for m in market if m["symbol"] == "^VIX"), None)
     today = datetime.now(UTC).astimezone(why.NY).date().isoformat()
-    return {"asof": asof, "scan": path.name, "at": now_iso(), "market": market, "checked": checked,
+    at = now_iso()
+    return {"asof": asof, "scan": path.name, "at": at, "sec": edgarhours.status(asof, at), "market": market, "checked": checked,
             "listed": len(rows), "outside68": sum(f["outside68"] for f in flags),
             "outside90": sum(f["outside90"] for f in flags),
             "market_wide": bool(spy), "fear_up": bool(vix and vix["move"] >= VIX_JUMP), "flags": flags,
@@ -245,6 +248,14 @@ def _pct(x: float, d: int = 1) -> str:
     return f"{x * 100:+.{d}f}%"
 
 
+def filing_note(filings: list[str] | None, sec: dict | None) -> str:
+    """What a check says of a flagged stock's filings: what it filed, that its list could not be read, or that there is
+    none, with the days the SEC was closed (``filings`` is None when the list was not read)."""
+    if filings is None:
+        return "its SEC filings could not be read"
+    return "; ".join(filings) or edgarhours.nothing(sec)
+
+
 def show(res: dict, top: int = 25) -> None:
     print(f"Between scans: what has changed since the close of {res['asof']} (the recorded scan of {res['listed']} "
           f"stocks), read at {res['at'][:16]}Z.")
@@ -265,6 +276,8 @@ def show(res: dict, top: int = 25) -> None:
         print("  Industries moving together (median of their checked stocks): " + "; ".join(
             f"{x['name']} {_pct(x['median'])} ({x['n']})" for x in res["sectors"][:8])
             + ". Their ranges are likely too narrow until the next scan.")
+    if closed := edgarhours.sentence(res.get("sec")):
+        print("  " + closed)
     n = max(res["checked"], 1)
     print(f"  {res['checked']} stocks checked: {res['outside90']} already outside their 9-in-10 range "
           f"({res['outside90'] / n * 100:.1f}%), {res['outside68']} outside their 2-in-3 range "
@@ -275,7 +288,7 @@ def show(res: dict, top: int = 25) -> None:
     shown = [f for f in res["flags"] if f["outside68"]][:top]
     for f in shown:
         tag = "OUTSIDE 9-in-10" if f["outside90"] else "outside 2-in-3"
-        news = "; ".join(f.get("filings") or []) or "no filing since the close"
+        news = filing_note(f.get("filings", []), res.get("sec"))
         print(f"  {f['t']:6} {_pct(f['move']):>8} since the close ({f['session']})  2 in 3: {_pct(f['range68'][0], 0)}.."
               f"{_pct(f['range68'][1], 0)}  9 in 10: {_pct(f['range90'][0], 0)}..{_pct(f['range90'][1], 0)}  {tag}  "
               f"news: {news}")

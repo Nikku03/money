@@ -221,7 +221,16 @@ happened since its close:
     narrow until the next scan. The replay's worst weeks were market-wide.
   - A VIX up 15% or more is flagged as fear rising;
 - **filings since the close** (SEC's per-company filing lists), for every stock outside its range and for each of
-  the scan's 25 likeliest 20%+ days: a results report, a share sale, other 8-Ks.
+  the scan's 25 likeliest 20%+ days: a results report, a share sale, other 8-Ks;
+- **whether the SEC was open** (`brain/edgarhours.py`, since 2026-12-27). Stocks can trade while the SEC's filing system
+  is closed: every Columbus Day and Veterans Day, and on days the SEC announces (Dec 24, 2026: three checks said "no
+  filing" of stocks that could not have filed).
+  - When a weekday since the close was closed, the check opens with a warning that names the day and when filings resume,
+    and each flagged stock says "no filing was possible" or names the closed days instead of a bare "no filing".
+  - The closed days are the federal holidays, by rule, plus the SEC's own closure notices, read at each check. Together
+    they name every one of the 92 weekdays from 2019 to Dec 25, 2026 with nothing in the SEC's daily index.
+  - A stock whose filing list could not be read says so. If the notices cannot be read, the check says that only
+    holidays are known. An unannounced outage at the SEC is not detected.
 
 A check forecasts nothing. A flag says where a range is already used up, or where news came in; the next close's
 scan re-reads every range from the new facts.

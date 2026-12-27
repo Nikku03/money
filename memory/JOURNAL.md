@@ -1209,3 +1209,11 @@ calls).
 - After the close: no session, so no scan. Found that the SEC had been closed on Thursday too, though stocks traded: "no filing" in
   three notes was empty; said so. Read the bill's own words on what the President can soften (chips yes, machines hardly).
 - Lesson: before reading "no filing" as evidence, check that the SEC was open (its EDGAR announcements page lists closures).
+
+## 2026-12-27, the SEC-closed warning
+
+- The person said "Add SEC closed warning". New `brain/edgarhours.py`, wired into the watch, the desk's case file, attention and
+  the explorer; 11 new tests, the whole suite (1,299) passes; a live check on three stocks printed the warning.
+- Built from the SEC's own list of 200 notices and its daily index, so the rule was checked on eight years, not on one week.
+- Found while reading the code: when the SEC could not be reached, the check printed "no filing". It now says the list could
+  not be read. Lesson: a failed look must never read like an empty one.

@@ -24,7 +24,7 @@ from pathlib import Path
 
 import numpy as np
 
-from brain import config, connect, ripple
+from brain import config, connect, edgarhours, ripple
 from brain.timeutil import now_iso
 
 TOP = 6
@@ -370,7 +370,7 @@ def focus(bank, case: dict, *, top: int = TOP, read: bool = True, recall: bool =
             item["memory"] = remembered(t, c.get("company"))
         item["pond"] = pond_view(pond, t, moves)
         dug.append(item)
-    return {"check": case["check"], "asof": case["asof"], "built_at": now_iso(), "weights": WEIGHTS, "temp": TEMP,
+    return {"check": case["check"], "asof": case["asof"], "built_at": now_iso(), "sec": case.get("sec"), "weights": WEIGHTS, "temp": TEMP,
             "candidates": len(cands), "focus": dug,
             "rest": [{k: c[k] for k in ("t", "score", "attention", "reasons")} for c in cands[top:top + 20]]}
 
@@ -386,6 +386,8 @@ def render(f: dict, full: bool = False) -> list[str]:
     L = [f"ATTENTION for the check {f['check']} (against the close of {f['asof']}): {f['candidates']} stocks scored on "
          "surprise, what nothing explains, news, reach, moving against the wave, what was already watched and "
          "fragility; the weights sum to 100%."]
+    if closed := edgarhours.sentence(f.get("sec")):
+        L.append(closed)
     for k, c in enumerate(f["focus"], 1):
         mv = f"{c['move'] * 100:+.1f}%" if c.get("move") is not None else "-"
         L.append(f"{k}. {c['t']} ({c.get('company') or ''}) {mv}: attention {c['attention'] * 100:.0f}% "

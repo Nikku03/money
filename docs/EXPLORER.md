@@ -24,6 +24,9 @@ Views: moving now, outside its range, widest ranges, likeliest 20% days, by indu
 plugin loads), all columns. The desk's latest note gives one filter per theme. Tapping a row draws that stock's
 ranges to scale with its move since the close.
 
+The strip above the grid shows the scan, the latest check, the market since the close and, when the SEC was closed since
+then, the check's warning that a missing filing says nothing about those days.
+
 Only numbers the repository already records go into the page's data (ranges, chances and moves in percent). No
 price, volume or other Yahoo data is published.
 
