@@ -1079,3 +1079,14 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   small network 98.2%); a search among 1,048,576 channels in 804 passes; the twin 47,444 times slower than
   plain multiplication; 100 tangled units would need 2^100 channels.
 - Memory notes: "Experiment 52" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 the model as the simulator (quantum machine thread, experiment 53)
+
+- The person: "so we use ai like you to simulate it, not a computer ... give it a shot at physics problems".
+- `research/quantum/guess_pred.py`: 33 answers by the model's reasoning alone, committed (ae15352) before
+  any program ran on those problems; `guess_run.py` (e866ca4) works out the truth with experiment 52's
+  parts. Practice on other numbers showed the program drew a slit half a step narrow; corrected, answers
+  untouched.
+- Run once: 23 of 33. A rule exists 8 of 8; a pattern or trend 13 of 13; small sums by hand 2 of 2; only
+  the sums give it 0 of 10 (blind guessing expects 0.94). All four expectations held.
+- Memory notes: "Experiment 53" under the quantum machine. No Drive upload, as before.

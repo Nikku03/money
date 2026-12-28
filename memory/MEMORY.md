@@ -2280,6 +2280,34 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     way; its use is to design a real one, which would do its matrix job at the speed of light. It does not
     get round the quantum wall: it needs a channel for every number. Never say it is a quantum computer, or
     that anything ran on light.
+- Experiment 53, the model as the simulator (2026-12-28; `research/quantum/guess_pred.py` (the answers,
+  committed in ae15352 before any program ran on them), `guess_run.py` (the scoring, e866ca4), output
+  `out/guess_run.out`, practice on other numbers `out/guess_practice.out` and `out/guess_practice2.out`). The
+  person: "so we use ai like you to simulate it, not a computer. as you are aware of your capabilities in
+  pattern and simualtion. give it a shot at physics problems". The test: the language model answered 33
+  questions about the virtual wave computer by reasoning alone, with the range inside which each answer
+  counts, and what it expected of itself in each kind; then the wave computer worked out the truth (51 s).
+  Run once: **23 of 33 right; 4 of 4 readings hold.**
+  - A, a rule exists (slits, a lens's focus, a two-path cell, the search's formula): 8 of 8 (expected 7+).
+  - B, a pattern or trend exists (speckle statistics, a grating's picture returning (Talbot), a staircase
+    of delays trapping the light (Bloch oscillation: said channel 32, and it held 100% of the light), meshes
+    of 128 channels 0.903 said and 0.9037 found, the loop's trips 7,200 and 7,261, the stack with 2 and 5
+    masks 92.5 and 96.5 said, 95.1 and 96.9 found): 13 of 13 (expected 8+).
+  - C, small sums by hand (a chain of three couplers to four digits; six layers): 2 of 2.
+  - D, only the sums give it (the brightest output of devices drawn by dice, or 30 layers deep): 0 of 10,
+    where blind guessing expects 0.94 (expected: at chance).
+  - Limits: the model chose the questions and the accepted ranges itself (some wide: the brightest speckle
+    6.3 to 11.5, the 2-mask stack 89 to 96); three B answers leaned on figures seen in experiment 52; the
+    hand sums took a page each where the computer takes a millionth of a second; the first practice pass
+    showed the scoring program drew a slit half a step narrow (corrected before the run, the answers
+    untouched). One draw of 33 questions on one small subject.
+  - How to say it: the model can stand in for the simulator where the physics has a rule or a pattern (it
+    knows which formula applies and can work it), and cannot where the answer hangs on the particular
+    numbers of a particular device: there only the sums give it, and doing sums is what a computer is for.
+    An AI model is itself a program on a computer, so it does not replace the computer; it replaces
+    choosing the formula. The 23 of 33 as a whole means little; the split by kind is the result. A trained
+    stand-in network (as in weather models or protein structure) is the real-world form of this idea and
+    was not built.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

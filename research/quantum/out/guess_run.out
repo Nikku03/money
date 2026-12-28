@@ -1,0 +1,49 @@
+Experiment 53: the model as the simulator. Mode: run.
+
+  A1: dark lines at -900.2, -300.2, +300.2, +900.2
+  A2: dark lines at -1501.8, +1501.8
+  A6: dark lines at -10.2, +10.2
+  B9: with the staircase the brightest channel holds 100.0% of the light
+
+  id    the model said    the wave computer    verdict   the question
+  A1                      600.0000                    600.1667   right   two slits 50 apart, each 10 wide, a screen 30,000 away: how far apart are the dark lines nearest the middle
+  A2                    1,502.0000                  1,501.7500   right   one slit 20 wide, a screen 30,000 away: how far from the middle is the first dark line
+  A3                        0.2298                      0.2298   right   a cell of two perfect 50/50 couplers with a delay of 1.0 radian between them on the top arm, light into the top: share of the light leaving at the top
+  A4                        0.2602                      0.2602   right   the same cell with both couplers off by 0.1 radian: share of the light leaving at the top
+  A5a                       1.0000                      0.9999   right   the search among 4,096 channels: share of the light on the marked channel after 50 passes
+  A5b                       0.5115                      0.5115   right   the same search after 25 passes
+  A5c                    0.0000007                   0.0000007   right   the same search after 100 passes (twice too many)
+  A6                       10.0000                     10.2500   right   a lens of focal length 2,000 behind an opening 200 wide, a screen at the focus: how far from the middle is the first dark line
+  B1                       13.5000                     13.8428   right   a random delay on each of 4,096 equally lit channels, then a lens: share of the channels brighter than twice the average (percent)
+  B2                       39.3000                     39.5752   right   the same: share of the channels dimmer than half the average (percent)
+  B3                        8.9000                      7.5360   right   the same: the brightest channel, in times the average
+  B4                        0.9000                      0.9124   right   a grating of period 40, open half of each period, lit evenly: likeness (correlation of the light pattern) between the light 3,200 further on and the light at the grating
+  B5                        0.9200                      0.9349   right   the same grating: likeness between the light 1,600 further on and the grating moved sideways by half a period
+  B6                       -0.9200                     -0.9257   right   the same grating: likeness between the light 1,600 further on and the grating unmoved
+  B7                        0.2500                      0.2767   right   64 channels, light into channel 32, 40 brick layers, every coupler at angle 0.6, no delays: share of the light within 10 channels of channel 32
+  B8                        0.9990                      1.0000   right   the same with a staircase of delays (pi/10 times the channel number, at every layer): share of the light within 10 channels of channel 32
+  B9                            32                          32   right   the same staircase: which channel is the brightest after the 40 layers
+  B10                       0.9030                      0.9037   right   meshes of 128 channels with every coupler off by 0.02 radians (drawn): likeness to the design, the mean of 5
+  B11                        7,200                       7,261   right   the loop on a system of 16 unknowns of difficulty 300: round trips until it settles
+  B12                      92.5000                     95.1111   right   the stack of patterned layers with 2 masks, 30 rounds of training: unseen digits named right (percent)
+  B13                      96.5000                     96.8889   right   the stack with 5 masks: unseen digits named right (percent)
+  C1      (0.3019, 0.6352, 0.0629)    (0.3018, 0.6352, 0.0629)   right   3 channels, light into channel 0: a coupler of angle 0.7 on (0,1), a delay of 1.3 on channel 1, a coupler of 0.4 on (1,2), a coupler of 1.1 on (0,1): the three shares of the light
+  C2                   (2, 0.6300)                 (2, 0.6354)   right   8 channels, light into channel 0, 6 brick layers, every coupler at 0.6, no delays: the brightest channel and its share
+  D1                             3                           8   WRONG   a lossless device of 16 channels drawn by dice (seed 53001), light into channel 0: the brightest output
+  D2                            11                           6   WRONG   the same, seed 53002
+  D3                             6                          11   WRONG   the same, seed 53003
+  D4                            14                          15   WRONG   the same, seed 53004
+  D5                             9                           0   WRONG   the same, seed 53005
+  D6                             4                           5   WRONG   8 channels, 30 brick layers with every coupler angle and delay drawn by dice (seed 53006), light into channel 0: the brightest output
+  D7                             1                           2   WRONG   the same, seed 53007
+  D8                             6                           1   WRONG   the same, seed 53008
+  D9                             2                           0   WRONG   the same, seed 53009
+  D10                            5                           2   WRONG   the same, seed 53010
+
+  M1: HOLD. a rule exists: the model was right in 8 of 8.
+  M2: HOLD. a pattern or trend exists: the model was right in 13 of 13.
+  M3: HOLD. small sums by hand: the model was right in 2 of 2.
+  M4: HOLD. only the sums give it (expected at chance): the model was right in 0 of 10.
+
+The wave computer worked out all 33 answers in 51 s. Blind guessing in D expects 0.94 right of 10.
+Summary: 4 of 4 readings hold: M1 HOLD, M2 HOLD, M3 HOLD, M4 HOLD. The model was right in 23 of 33. A simulation: nothing ran on light.
