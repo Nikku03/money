@@ -1064,3 +1064,18 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   12-bead fold in 4 and 2 of 30 runs (blind tries 2, an ordinary search 19) and never the best 20-bead fold
   (best -6; the search's mean -7.40); tangling did not help.
 - Memory notes: "Experiment 51" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 a virtual wave computer (quantum machine thread, experiment 52)
+
+- The person asked what the machine could earn if it worked at any size (answered as a hypothetical, at their
+  word not kept in the notes), then for ways to avoid the enormous space, then about LEDs and wires,
+  metamaterials, and "can we make a virtual wave computer?".
+- Built `research/quantum/wave_run.py`: free space, programmable couplers and meshes, a loop that solves
+  equations, a stack of patterned layers trained on handwritten digits, Grover's search with waves, the
+  thread's circuit on 2^k channels, the twin's cost, imperfect couplers. Readings V1-V7.
+- Practice (seed 900) 6 of 7: the slit check measured bright lines (pulled inward 1.2% by each slit's own
+  spread); changed to dark lines before declaring (861cdab). Run once (seed 52, 92 s): 7 of 7 hold.
+- Result: any matrix in one pass; equations by a loop; 96.7% of unseen digits with 3 layers (an ordinary
+  small network 98.2%); a search among 1,048,576 channels in 804 passes; the twin 47,444 times slower than
+  plain multiplication; 100 tangled units would need 2^100 channels.
+- Memory notes: "Experiment 52" under the quantum machine. No Drive upload, as before.

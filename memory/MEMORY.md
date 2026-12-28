@@ -2243,6 +2243,43 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     quantum routine faithfully, and the routine found good folds no more often than guessing, with or
     without tangling, while a plain search did far better and checking every fold gave the true answer. Never
     say the machine folded a protein, or that tangling or a quantum computer helps folding here.
+- Experiment 52, a virtual wave computer (2026-12-28; `research/quantum/wave_run.py`, output
+  `out/wave_run.out`, practice `out/wave_practice.out`; declared in 861cdab). The person, after asking about
+  LEDs and wires and then metamaterials: "we can work with wave computer ... we know how light moves, we know
+  physics, we can design metamaterial, and predict unlike quantum computer. can we make a virtual wave
+  computer?" Built: channels that carry an ordinary wave, programmable couplers, masks, lenses and free
+  space, by the textbook rules of scalar waves; n channels are n numbers, not 2^n. Known science throughout
+  (Reck 1994 and Clements 2016 meshes; Engheta's equation-solving metamaterial, Science 2019; Lin and
+  Ozcan's diffractive networks, Science 2018; Grover's search with classical waves, 2002). Run once, 92 s:
+  **7 of 7 readings hold.**
+  - V1 the waves are right: energy kept to 1e-15; two slits give dark lines 500.0 to 500.5 apart where the
+    textbook says 500; sent back, the wave returns to its start.
+  - V2 any matrix job in one pass: meshes of 8 to 64 channels (2,016 couplers at 64) equal a drawn matrix
+    to 1e-15.
+  - V3 a loop solves equations of 16 unknowns to 1e-10, in 250, 2,508 and 21,884 round trips as the
+    difficulty goes 10, 100, 1,000.
+  - V4 a stack of 3 patterned layers (3,072 phases) names 96.7% of unseen handwritten digits (1 layer 81.8%,
+    none 10.7%); a straight line 97.1%, an ordinary small network 98.2%; under 1% of the light reaches the
+    detectors; masks wrong by 0.5 radians: 89.8%; the picture moved by 2 wavelengths: 75.8%.
+  - V5 it runs quantum routines at a price in channels: Grover's search finds one channel in 1,048,576 in
+    804 passes with all the light on it, but needs all 1,048,576 channels; the thread's 10-unit circuit on
+    1,024 channels equals the machine's list.
+  - V6 the twin adds no speed: its time grows with the channels (about 60 to 76 billionths of a second a
+    channel a layer), and it multiplies by a 64 x 64 matrix 47,444 times more slowly than plain
+    multiplication on the same computer. To hold k tangled units a wave computer needs 2^k channels: 50
+    units is 1,100 square metres of chip at one channel a square micrometre, 100 units 2,486 Earths.
+  - V7 imperfect parts: couplers off by 0.02 radians give a likeness to the design of 0.9939, 0.9873,
+    0.9743, 0.9506 at 8, 16, 32, 64 channels.
+  - Practice (seed 900) was 6 of 7: the slit check first measured bright lines, which each slit's own spread
+    pulls inward by 1.2%; it now measures dark lines. Said in the file.
+  - Limits: scalar waves only (no polarisation, no material losses, no reflections, perfect detectors);
+    nothing was fabricated; the digit set is the small 8 x 8 one; the twin is a blueprint, not a faster
+    computer.
+  - How to say it: yes, a wave computer can be made in software and it is cheap, because ordinary waves are
+    predictable. The same predictability means the virtual one is only the laptop doing the sums the slow
+    way; its use is to design a real one, which would do its matrix job at the speed of light. It does not
+    get round the quantum wall: it needs a channel for every number. Never say it is a quantum computer, or
+    that anything ran on light.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
