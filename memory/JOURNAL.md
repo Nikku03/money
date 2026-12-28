@@ -1120,3 +1120,16 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   the filter needs 12 bits and the lens half the frequencies. E10 FAILED: on 2PTC poor hardware gave the
   same answer as good hardware, where in practice on 1TGS it had not.
 - Memory notes: "Experiment 55" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 the three machines on one job (quantum machine thread, experiment 56)
+
+- The person: "Hece we combine our cpu/quantum computer with wave computer".
+- `research/quantum/three_run.py` (declared 17a5d18): experiment 55's docking split three ways, the CPU
+  preparing and rounding, the wave computer scoring every shift at once, the quantum machine picking the
+  best turn by Durr-Hoyer maximum finding on 12 units. Two practice passes kept; the first marked T4 on
+  wall-clock, which said nothing, so it was changed to elementary steps before the run.
+- Run once, 6 of 6: the chain gives exactly the plain scan's pose; the quantum pick needs 132 and 129 looks
+  against 2,628 but costs 91 times more elementary steps and saves no wave passes; with a rule-based oracle
+  (nothing to load) the machine wins 20 to 1 on its own gates; for a search of 4,096, light needs 4,096
+  channels where the quantum machine needs 12 units.
+- Memory notes: "Experiment 56" under the quantum machine. No Drive upload, as before.

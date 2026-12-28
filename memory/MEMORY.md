@@ -2393,6 +2393,50 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     fit about half the time, and with the shapes as they are actually measured apart, never. What docking
     needs is better scoring (charge, water, give in the structures), which is arithmetic a lens does not
     do. Never present this as a docking method or as a wave computer doing biology.
+- Experiment 56, the three machines on one job (2026-12-28; `research/quantum/three_run.py`, declared in
+  17a5d18, output `out/three_run.out`, practice `out/three_practice.out` and `out/three_practice1.out`).
+  The person: "Hece we combine our cpu/quantum computer with wave computer". The job is experiment 55's
+  docking, which splits three ways by kind of work: the CPU pours the two molecules into a cube of cells,
+  lists the turns and rounds the answer; the wave computer scores every relative position at once for one
+  turn (a Fourier correlation, which a lens does in one pass); the quantum machine (`two_lib.One`) searches
+  the 2,628 turns for the best-scoring one by amplitude amplification (Durr and Hoyer maximum finding on 12
+  units, 4,096 rows). Run once (4.2 minutes): **6 of 6 readings hold.**
+  - Each part is what it claims: the wave pass matches the shift-by-shift sum to 5.1e-16 of the largest;
+    Grover built from the machine's OWN gates (10 units, 8 helpers, 25 rounds, 35,370 gates) leaves 99.95%
+    of the chance on the marked row with every helper back at 0.
+  - The chain is correct: on both complexes it lands on exactly the same pose as the plain scan, 0.000 A
+    apart.
+  - The quantum search really is cheaper in LOOKS: it picked the same turn as the CPU in 20 of 20 tries on
+    both complexes, using a mean of **132 and 129 looks against the CPU's 2,628** (about 20 times fewer).
+  - And it is dearer in WORK, which is the point: the oracle can only mark a turn whose score is already
+    known, so the chain spends **the same 5,256 wave passes** as the plain scan; and a look is a Grover
+    round of about 1,786 gates where the CPU's look is one comparison, so counted in elementary steps the
+    quantum pick costs **91 times** the CPU's scan of the same numbers. Loading measured data into a
+    quantum machine costs what the quantum search saves.
+  - Where the quantum part does win: with an oracle it works out from the row's number alone (a rule, no
+    data to load), it finds the marked row of 1,024 in 25 looks against 512 for an average scan, 20 times
+    fewer, with 99.95% of the chance on it. Both reflections are the machine's own gates there.
+  - The three bills for the same search of 4,096 things: the CPU 4,096 looks and 4,096 numbers; the wave
+    computer 50 passes but **4,096 channels** of hardware (99.99% of the light on the marked channel); the
+    quantum machine about 50 looks on **12 units**. For searching, light buys the passes but pays in
+    hardware that grows as the number itself, while the quantum machine's grows as its logarithm. That
+    difference, not speed alone, is what a quantum machine is for.
+  - Honesty, as recorded in the file: the docking oracle is applied straight to the machine's list of
+    numbers, because no short circuit knows 2,628 measured scores; only the rule-based search of T5 runs
+    entirely on the machine's gates. The first version marked T4 on wall-clock, which held by a tenth of a
+    second and said nothing; it was changed to a count of elementary steps before the run and practice run
+    again.
+  - A looser wording than the code: T2 says "the same final pose as the plain scan of experiment 55", and
+    what the code compares is the plain scan done here, which rounds only the single best turn. They
+    matched exactly. Experiment 55's own answer for 2PTC (2.09 A from the crystal pose) differs from this
+    chain's 38.22 A because experiment 55 kept a hundred places and rounded the ten best, and rounding
+    reordered them; 1PPE came to 2.47 A here against 2.25 A there, for the same reason.
+  - How to say it: the three machines chain together and the chain gives the right answer, but each
+    junction costs what the next machine saves. The division of labour that pays is the one experiment 55
+    already used: the CPU prepares, the wave computer does the one big linear step, the CPU picks. A
+    quantum machine pays only when it can work out what it is looking for by itself; the moment it has to
+    be told measured numbers, the telling costs more than the looking saves. Never present this as a
+    quantum speed-up for docking.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
