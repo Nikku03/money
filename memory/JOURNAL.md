@@ -1090,3 +1090,17 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Run once: 23 of 33. A rule exists 8 of 8; a pattern or trend 13 of 13; small sums by hand 2 of 2; only
   the sums give it 0 of 10 (blind guessing expects 0.94). All four expectations held.
 - Memory notes: "Experiment 53" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 reading handwritten digits with light (quantum machine thread, experiment 54)
+
+- The person: "give the wave computer a real problem to solve". Before it: a question on what the wave
+  model can simulate (answered), and whether it meets the quantum model's wall of memory (answered: no, a
+  channel adds one number, a qubit doubles them).
+- `research/quantum/light_run.py` (declared 9d0246a): the printed digit reader of Lin and others (Science
+  2018) at half width in experiment 52's wave model, on the standard digits (MNIST, downloaded to the
+  scratchpad, not in git). Two practice passes kept; the first failed its misalignment mark, so the run has
+  a plain and a sturdy design (trained while shaken). No practice used the test digits.
+- Run once, 6 of 6: plain 92.82% of the 10,000 test digits (the paper's design 91.75%), 39.9% of the light
+  on the right detector; a neuron out of line 40.64%; sturdy 88.54% in place and 82.72% as printed; a
+  straight line 92.49%, an ordinary small network 97.15%.
+- Memory notes: "Experiment 54" under the quantum machine. No Drive upload, as before.

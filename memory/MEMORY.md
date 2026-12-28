@@ -2308,6 +2308,48 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     choosing the formula. The 23 of 33 as a whole means little; the split by kind is the result. A trained
     stand-in network (as in weather models or protein structure) is the real-world form of this idea and
     was not built.
+- Experiment 54, a real problem for the wave computer: reading handwritten digits with light (2026-12-28;
+  `research/quantum/light_run.py`, declared in 9d0246a, output `out/light_run.out`, practice passes
+  `out/light_practice.out` and `out/light_practice2.out`, picture `out/light_reads_digit.png`). The person:
+  "give the wave computer a real problem to solve". The problem is the one a real wave computer was built
+  for: Lin and others, Science 361, 1004 (2018; arXiv 1804.08711, read): five patterned plates, 3D-printed,
+  lit at 0.4 THz; a handwritten digit is the lit object and the brightest of ten detectors names it (their
+  design named 91.75% of the 10,000 standard test digits (MNIST) in their computer, with 38 to 53% of the
+  light on the right detector; printed, it agreed with the computer on 88% of 50 printed digits). Built
+  here in experiment 52's wave model at half the paper's width (five plates of 100 x 100 neurons, 50,000 in
+  all, a quarter of theirs; the full width takes hours a round on this computer), trained on the first
+  55,000 training digits for 6 rounds, the 10,000 test digits read once. Run once (31 minutes): **6 of 6
+  readings hold.**
+  - The plain design named **92.82% of the 10,000 test digits** (9,282), with 39.9% of the output light on
+    the right detector and 81.1% on the ten together.
+  - Beside it on the same digits: a straight line 92.49%, an ordinary small network 97.15% (3 seconds to
+    train against the plates' 11 minutes). The plates are barely above a straight line: light through
+    plates adds up like one, and only the detector's reading of brightness is not.
+  - Imperfect hardware (4 draws a case): delays printed wrongly by 0.2 radian 92.83%, by 0.5 radian 91.60%,
+    by 1.0 radian 29.79%; absorption (a flat plate passing 49% of the power) 92.82%; but **each plate a
+    neuron out of line (0.4 mm in the printed device) 40.64%** (worst draw 19.26%), three neurons 12.42%.
+  - The sturdy design (the same plates trained while shaken by up to a neuron): 88.54% in place, 84.36% a
+    neuron out of line, **82.72% "as printed"** (0.2 radian, a neuron out of line and absorption together;
+    the plain design 36.63%), agreeing with its own perfect reading on 91.38%; three neurons out 42.07%.
+  - Cost: the twin reads a digit in 1.2 thousandths of a second; in a printed copy the light would cross
+    the 90 mm of plates in 0.30 billionths of a second with no power but the lamp.
+  - First guesses practice showed wrong (all on practice digits, before declaring): plates started from
+    random delays read as well (92.98%) but fell to blind guessing with a neuron out of line, and could
+    not learn at all while shaken (9.6%), so plates start flat; my first absorption rule put each plate's
+    thickness step through its most used delays; and the first practice pass failed the mark I had set for
+    "as printed" (6% where 88% agreement was the mark), which is why the run has two designs.
+  - Limits: half the paper's width; scalar waves through thin plates, no reflections; a plate can be out of
+    line only by whole neurons here (a careful print is probably closer, which this grid cannot show); the
+    absorption rule is mine, not the paper's measurement; one seed; the marks were set after practice (the
+    sturdy design's cost of a neuron out of line was 4.17 points against a mark of 5); the picture's
+    caption line was re-set after the run (the image only). Reading these digits is an easy, solved problem.
+  - How to say it: the virtual wave computer designed a device of the kind a real laboratory printed, and
+    it reads handwritten digits about as well as that laboratory's own design did in its computer (92.8%
+    against 91.75%, at half the size). It also showed what a builder must know: a plate one neuron out of
+    line ruins the plain design, and training while shaken fixes most of that at a price of four points.
+    An ordinary small network reads the same digits better (97%) and is trained in seconds; what light
+    would add is speed and no power, and that needs a printed device, which was not made. Nothing was
+    printed and nothing ran on light; nothing here is new to science.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
