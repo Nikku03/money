@@ -1,0 +1,341 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-28T17:35:09Z",
+ "calls": [],
+ "case_sha": "3cb73967f9a2ac3e",
+ "check": "2026-12-28T1735Z",
+ "claims_noted": 5,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.01 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:oil": {
+   "text": "oil -1.7% since the close (its usual day: 3.7%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.4%, Nasdaq 100 (QQQ) -0.7%, Russell 2000 (IWM) -0.3%, S&P 500 futures -0.4%, VIX +8.1% (in session)"
+  },
+  "m:XRX": {
+   "text": "XRX (Xerox Holdings Corp; Computer Peripheral Equipment, NEC) +27.5% since the close (in session), outside its 2-in-3 range (-13%..+16%)"
+  },
+  "n:XRX": {
+   "text": "XRX accounts: market value $166.3 m; cash and equivalents $412.0 m (2026-09-30; investments not counted); long-term debt $4.1 bn (2026-09-30); revenue $7.7 bn over the four quarters to 2026-09-30; net income $-1.2 bn over the four quarters to 2026-09-30; that cash alone covers about 1.4 quarters of such losses"
+  },
+  "p:IVR~CIM": {
+   "text": "IVR and CIM: market-adjusted daily returns correlated 0.57 over the last 250 sessions; CIM -2.7% since the close"
+  },
+  "p:IVR~MFA": {
+   "text": "IVR and MFA: market-adjusted daily returns correlated 0.58 over the last 250 sessions; MFA -2.2% since the close"
+  },
+  "p:IVR~ORC": {
+   "text": "IVR and ORC: market-adjusted daily returns correlated 0.74 over the last 250 sessions; ORC -2.4% since the close"
+  }
+ },
+ "note": {
+  "backdrop": "The morning's fall has shrunk. The S&P 500 is -0.4% (it was -0.6% before the open), the Nasdaq 100 -0.7% (-1.0%) and the VIX +8.1% (+15.4%). The two big stories, the chip law and the strike on Cuba, got no better during the morning: Cuba cut diplomatic ties and the airspace ban was extended. So, my inference, buyers judged both to be small for company profits. Oil is -1.7%: Reuters had it flat at 9:15 a.m. New York time, with traders weighing the chance of a US deal with Iran; the drop came later and I found no report of why. The 10-year yield has not moved.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "https://kelo.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/",
+   "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-28T1735Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-28T14:15:00Z",
+    "quote": "as investors mulled the chances for a US-Iran diplomatic breakthrough",
+    "says": "Oil was flat at 9:15 a.m. New York time after a brief jump on the strike on Cuba; traders weighed the chance of a US deal with Iran.",
+    "tier": "reported",
+    "url": "https://kelo.com/2026/12/27/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T17:08:11Z",
+    "quote": "is giving back most of an early pop",
+    "says": "Small rare-earth names lead the bounce while MP Materials, the largest US producer, gives back most of an early rise.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-24T11:49:00Z",
+    "quote": "\u81ea\u516c\u5e03\u4e4b\u65e5\u8d77\u65bd\u884c\u3002 \u5de5\u4e1a\u548c\u4fe1\u606f\u5316\u90e8 2026\u5e7411\u67086\u65e5",
+    "says": "China's industry ministry issued one national table of penalties for breaking rare-earth quota and tracing rules; the notice is signed November 6, 2026.",
+    "tier": "reported",
+    "url": "https://jxw.yantai.gov.cn/col/col2292/art/2026/art_e3a437dcae3f40608e5b054189bfb34e.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23",
+    "quote": "\u7a00\u571f\u4ea7\u54c1\u51fa\u53e3\u7684\u4f01\u4e1a \u4e0d\u5982\u5b9e\u8bb0\u5f55\u7a00\u571f\u4ea7\u54c1 \u6d41\u5411\u4fe1\u606f\u5e76\u5f55\u5165\u7a00\u571f \u4ea7\u54c1\u8ffd\u6eaf\u4fe1\u606f\u7cfb\u7edf\u7684",
+    "says": "The table itself: exports come up only where an exporter fails to record truthfully where its rare earths go.",
+    "tier": "reported",
+    "url": "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/26cb00b64ed340818b06baac84d2eef0.pdf"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T16:05:09Z",
+    "quote": "it is removing ChangXin Memory Technologies (CXMT) from the 1260H list",
+    "says": "The Defense Department is taking the Chinese memory maker CXMT off its list of Chinese military companies; memory stocks fell.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T14:19:55Z",
+    "quote": "The determination was made in compliance with an August 18 decision issued by the US Court of Appeals for the District of Columbia Circuit",
+    "says": "The removal follows an appeals court decision of August 18.",
+    "tier": "reported",
+    "url": "https://www.thestandard.com.hk/innovation/article/352521/US-removes-ChangXin-Memory-from-Pentagons-list-of-Chinese-military-companies-notice-shows"
+   },
+   {
+    "direction": "none",
+    "quote": "that is restricted by United States end-user or end-use controls",
+    "says": "The chip bill bars machines by what a plant makes and by export controls in force on October 1, 2026.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T07:47:21Z",
+    "quote": "The FAA has extended its restriction on flying into Cuban airspace until tomorrow at 9 a.m., the agency said.",
+    "says": "Cuba cut diplomatic ties; the ban on US airlines in its airspace runs to 9 a.m. on December 29; a US official said no further strikes are planned.",
+    "tier": "reported",
+    "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T16:56:13Z",
+    "quote": "the immediate financial impact was slight because of the relatively small size of Cuba's economy",
+    "says": "The direct financial effect of the strike was slight because Cuba's economy is small.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T09:04:57Z",
+    "quote": "The Financial Times reported that the AI lab\u2019s fourth-quarter results fell short of internal targets",
+    "says": "A second newspaper reported that OpenAI's fourth quarter is short of its own targets; its suppliers' stocks fell before the open.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T18:32:49Z",
+    "quote": "the company has disclosed no rise in cybersecurity-related orders",
+    "says": "Xerox has disclosed no rise in orders tied to cyber worries; about 48% of its tradable shares were sold short.",
+    "ticker": "XRX",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-127-4-days-183249289.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-14T21:18:00Z",
+    "quote": "with an ex-dividend date of December 28, 2026",
+    "says": "Invesco Mortgage's monthly dividend went ex on December 28, 2026.",
+    "ticker": "IVR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437071/000143707126000096/ivr12142026-8kxex991.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T16:57:08Z",
+    "quote": "about half of JetBlue\u2019s daily flights start or end at New York-area airports",
+    "says": "A storm is over JetBlue's home airports today.",
+    "ticker": "JBLU",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T21:10:00Z",
+    "quote": "we have less than five percent of our total authorized shares of Common Stock available for future issuance",
+    "says": "Super Micro asks its holders to allow 750 million more shares.",
+    "ticker": "SMCI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/smci-20261223.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T04:50:45Z",
+    "quote": "Megaspeed has denied any wrongdoing",
+    "says": "Singapore charged Megaspeed with conspiring to transfer servers with Nvidia chips illegally; it denies wrongdoing.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.nbcnewyork.com/news/national-international/singapore-megaspeed-nvidia-chip-transfer-charges/6589013/"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The company has disclosed no rise in orders. About half of today's rise came between 12:15 and 12:35 p.m. New York time, with no filing or story that I found. Its debt was about 25 times its market value at Thursday's close and nearly half its tradable shares are sold short, so small amounts of buying move it a lot.",
+    "cause": "Xerox +27.5%, after +75% last week: the story that firms print records to protect them from cyber attacks, and short sellers buying back (under read).",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-127-4-days-183249289.html",
+     "m:XRX",
+     "n:XRX"
+    ],
+    "kind": "reported",
+    "t": "XRX"
+   },
+   {
+    "beneath": "The other 3% is close to its peers: Orchid -2.4%, Chimera -2.7%, MFA -2.2%. Nothing of its own is left to explain.",
+    "cause": "Invesco Mortgage -5.1%: its dividend went ex today, by its own notice; about 2 points of the fall are that payment.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1437071/000143707126000096/ivr12142026-8kxex991.htm",
+     "p:IVR~ORC",
+     "p:IVR~CIM",
+     "p:IVR~MFA"
+    ],
+    "kind": "verified",
+    "t": "IVR"
+   },
+   {
+    "beneath": "About half of its daily flights start or end around New York, so the storm costs it more than its rivals. It kept falling while the others recovered from the Cuba news, so I read this as weather, not Cuba.",
+    "cause": "JetBlue -5.0% while United and Delta have mostly recovered: a storm is over New York and Boston today.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/28/30-8-of-jetblues-float-is-sold-short-and-a-noreaster-is-bearing-down-on-its-home-turf/"
+    ],
+    "kind": "reported",
+    "t": "JBLU"
+   },
+   {
+    "beneath": "It says less than 5% of its allowed shares are still free, partly because it must hold shares back for its convertible bonds. The request allows more shares; it does not sell them. After the market's part the fall is under half a usual day.",
+    "cause": "Super Micro -3.9%: it asks its holders to raise the number of shares it may issue from 1.0 to 1.75 billion.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/smci-20261223.htm"
+    ],
+    "kind": "verified",
+    "t": "SMCI"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "I read the ministry's table. It is not an export limit: exports come up only where a firm fails to record truthfully where its rare earths go. And the notice is signed November 6, six weeks before Congress passed the chip bill, so it was not written as the answer to it. After the market's part, MP keeps +3.4%, about one usual day, and USA Rare Earth +15.7%, about three. My inference: traders are buying the headline in the names furthest from selling much, not pricing tonnes of supply. One past case, not a test: on October 13, 2025, USA Rare Earth rose 18.6% on the same worry and stood 10.7% below its earlier price four days later.",
+    "cause": "China still has not named its answer to the chip law. What is new to this record: on December 23 its industry ministry published one national table of fines and shutdowns for breaking rare-earth quotas.",
+    "evidence": [
+     "k",
+     "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
+     "https://jxw.yantai.gov.cn/col/col2292/art/2026/art_e3a437dcae3f40608e5b054189bfb34e.html",
+     "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/202612/26cb00b64ed340818b06baac84d2eef0.pdf"
+    ],
+    "kind": "inferred",
+    "mechanism": "USA Rare Earth rose further, to +13.6% (+10.2% before the open). Energy Fuels, mostly a uranium miner, is +6.7% (+8.0%), and MP, the largest US producer, +2.9% (+5.6%) after touching -2.3%. Critical Metals, which the scan does not cover, is up more than 25%.",
+    "members": [
+     "USAR",
+     "UUUU",
+     "MP"
+    ],
+    "name": "Rare earths: the smallest names run on, the big producer does not",
+    "watch": "Confirms: China names an export step before its pause ends on January 10. Kills: it extends the pause, or the small names give the day's rise back while MP stays flat."
+   },
+   {
+    "beneath": "After the market's part, Lam keeps +2.9% and Applied +2.2%, about one usual day each. My inference: with the President's word on Sunday the law is certain, and those who wanted to sell had sold. I checked the tempting link: the Pentagon is taking the Chinese memory maker CXMT off its military list. That does not by itself open machine sales to it. The law goes by what a plant makes and by export controls in force on October 1, not by that list. The headlines blame the same news for Micron's -2.6%, but after the market's part Micron keeps only -0.6%, a fifth of its usual day.",
+    "cause": "No new event explains it. Lam is +1.1%, Applied +0.6% and ASML, outside the scan, +2.7% while the Nasdaq 100 is -0.7%; before the open Lam and Applied were about -2%.",
+    "evidence": [
+     "k",
+     "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+     "https://www.thestandard.com.hk/innovation/article/352521/US-removes-ChangXin-Memory-from-Pentagons-list-of-Chinese-military-companies-notice-shows",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    ],
+    "kind": "inferred",
+    "mechanism": "They sell the machines the chip law bars from China, so they fell hardest while it passed: Lam -9.2%, Applied -9.4%, KLA -9.3% from December 18 to December 24, with the Nasdaq 100 +0.4%.",
+    "members": [
+     "LRCX",
+     "AMAT",
+     "KLAC"
+    ],
+    "name": "Chip-machine makers rise against a falling market",
+    "watch": "Confirms: they hold the gain into the law's start on January 1. Kills: a named Chinese step against US machine makers, or the gain is gone by the close."
+   },
+   {
+    "beneath": "This morning I wrote that a longer airspace ban would confirm the worry. It came, and the stocks recovered anyway, so that test was a poor one. After the market's part the cruise lines keep half a usual day. Reports say the direct effect is slight because Cuba's economy is small. My inference: the market is watching for a second strike or a Cuban answer, not for diplomacy.",
+    "cause": "Cuba cut diplomatic ties with the US this morning. The President said this phase is not the end; a US official said no further strikes are planned. The ban on US airlines in Cuba's airspace now runs to 9 a.m. on Tuesday (NBC).",
+    "evidence": [
+     "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+     "k"
+    ],
+    "kind": "reported",
+    "mechanism": "Royal Caribbean is -2.0% (-4.3% before the open), Carnival -2.0% (-4.1%) and United -0.3% (-2.2%). Norwegian is -2.9%.",
+    "members": [
+     "RCL",
+     "CCL"
+    ],
+    "name": "Cuba got worse, the falls got smaller",
+    "watch": "Confirms: a second strike, or an attack by Cuba. Kills: the airspace reopens at 9 a.m. on Tuesday."
+   },
+   {
+    "beneath": "If OpenAI's bills were the worry, CoreWeave should be hit at least as hard as Oracle, and it is not. So, my inference, that report no longer drives the group. Dell's extra fall, about 0.7 of its usual day after the market's part, has no filing behind it; server makers also face the chip law's tracking rules.",
+    "cause": "The report that OpenAI's sales are short of its own target hit its suppliers before the open. (I am made by Anthropic, OpenAI's rival.)",
+    "evidence": [
+     "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
+     "k"
+    ],
+    "kind": "inferred",
+    "mechanism": "CoreWeave is back to -0.9% from -4.1%. Oracle is still -2.9%, and Dell is lower at -4.7% (-3.5% before the open).",
+    "members": [
+     "ORCL",
+     "CRWV",
+     "DELL"
+    ],
+    "name": "OpenAI's suppliers: this morning's shared fall has split",
+    "watch": "Confirms: a supplier or a lender cuts its plans. Kills: Oracle and Dell follow CoreWeave back."
+   }
+  ],
+  "threads": [
+   "China's answer: a named export step, or its pause extended past January 10; and the findings of its two trade investigations.",
+   "Cuba: a second strike or a Cuban answer; whether the airspace reopens at 9 a.m. New York time on Tuesday; I still find no US statement on the Defense Department's or the White House's pages that I can read.",
+   "The Pentagon's notice on CXMT is to be published on Tuesday, December 29: read its own words then.",
+   "This morning's odd prices were stray: Matthews is +1.4% (it showed -10.1%), NOV +0.2% (-5.3%), VeriSign +0.1% (+3.6%).",
+   "Thursday's movers: Rapid7, Arbor, Icahn Enterprises, IREN, Cogent, Tapestry, CrossAmerica and TOP Financial had filed nothing by 12:16 p.m. New York time. Coinbase has not filed on the theft either. Look again after the close.",
+   "Today's two-year Treasury sale: 4.864% against 4.700% in November, with bids of 2.47 times the amount against 2.65 (the Treasury's own data). The five-year result comes after 1 p.m. New York time; the seven-year sale is on Tuesday.",
+   "Singapore charged Megaspeed today over 576 servers with Nvidia chips; the company denies wrongdoing (reported). The case is back in court on February 22.",
+   "Cogent's FDA date is Wednesday, December 30; no decision found."
+  ],
+  "unexplained": [
+   {
+    "t": "GCO",
+    "tried": "Genesco +8.8%, the only stock outside its 9-in-10 range: a steady climb since the open. Its only news today is a slot at an investor conference on January 11. Its last filing (December 22) adds a director. Other shoe sellers are about +1%. An investor group with about 9% lost a board fight there this summer; nothing new from it found."
+   },
+   {
+    "t": "BALY",
+    "tried": "Bally's +16.5%: no filing and no company news; MGM and Caesars are flat. It also rose 11.6% on December 18 with no reason found and lost 11.9% on December 22. It has filed late four times in a year."
+   },
+   {
+    "t": "WRBY",
+    "tried": "Warby Parker -8.0%: a steady fall since the open, 1.7 of its usual days after the market's part. No filing, no story; National Vision, another glasses seller, is -1.4%."
+   },
+   {
+    "t": "SNAP",
+    "tried": "Snap -6.0%: Reddit -3.3% and Pinterest -1.9% fell too. No filing since the close and no story that says why."
+   },
+   {
+    "t": "NLST",
+    "tried": "Netlist +12.8%: a steady climb since about 10 a.m. New York time. No filing and no story found; it owns memory patents, and I found no new ruling."
+   },
+   {
+    "t": "EVI",
+    "tried": "EVI Industries -5.9%: a few trades all day. No filing since the close, no story."
+   },
+   {
+    "t": "CMTV",
+    "tried": "Community Bancorp of Vermont +4.9%: a few trades all day. No filing, no story. Likely a thin price."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-28T17:45:23Z",
+ "sourced": {
+  "Chip-machine makers rise against a falling market": "an independent record",
+  "Cuba got worse, the falls got smaller": "press only",
+  "IVR": "the company's own filing or release",
+  "JBLU": "press only",
+  "OpenAI's suppliers: this morning's shared fall has split": "press only",
+  "Rare earths: the smallest names run on, the big producer does not": "an independent record",
+  "SMCI": "the company's own filing or release",
+  "XRX": "press only"
+ }
+}

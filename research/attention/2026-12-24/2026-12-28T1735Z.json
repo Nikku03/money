@@ -1,0 +1,598 @@
+{
+ "check": "2026-12-28T1735Z",
+ "asof": "2026-12-24",
+ "built_at": "2026-12-28T17:40:07Z",
+ "sec": {
+  "at": "2026-12-28T17:35Z",
+  "closed": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.sec.gov/submit-filings/edgar-news-announcements/edgar-will-be-closed-dec-24-2026-dec-25-2026",
+    "why": "SEC notice"
+   },
+   {
+    "date": "2026-12-25",
+    "why": "Christmas Day"
+   }
+  ],
+  "notices_read": true,
+  "possible": true,
+  "reopens": "2026-12-28",
+  "unread": []
+ },
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 23,
+ "focus": [
+  {
+   "t": "USAR",
+   "company": "USA Rare Earth, Inc.",
+   "move": 0.13618,
+   "z": 2.6693660086694684,
+   "wave": 0.06355861574411392,
+   "mover": false,
+   "score": 0.3935123650535735,
+   "parts": {
+    "surprise": 0.89,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.711,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ],
+   "attention": 0.11860830499085113,
+   "bars": 7,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...uels (15:11Z) https://www.fool.com/investing/2026/12/23/why-energy-fuels-stock-popped-on-wednesday/ \u2014 mostly uranium, small rare-earth business. (October 2025 precedent, my check: USAR +18.6% on Oct 13, 2025, 10.7% below its Oct 9 price by Oct 17; MP +21.3% that day, +11.8% by Oct 17.)..."
+    },
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "- **Rare earths premarket (reported):** USAR about -9%, MP about -5% (Yahoo/Investing.com https://finance.yahoo.com/markets/stocks/articles/asia-rare-earth-stocks-fall-075654870.html; also says Beijing holds off further rare-earth controls and Chinese magnet exports to the US in November were highes..."
+    },
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "- **Rare earths reversed:** at the open MP -6.1%, USAR -8.5%, UUUU -5.3%, UAMY -7.4%; by 17:13Z MP -1.3% (touched +0.8), USAR -1.5% (touched +1.0), UUUU +2.1% (high +4.6), UAMY -0.4%, CRML -7.8%, EMAT -6.7%. Most recovered between 14:40Z and 16:00Z; no news found for the rebound (no signing or veto of the chi..."
+    }
+   ],
+   "pond": {
+    "wave": 0.06355861574411392,
+    "own": 2.6693660086694684,
+    "how": "more than its wave: its own news",
+    "from": [
+     [
+      "XRX",
+      0.11
+     ],
+     [
+      "IVR",
+      -0.05
+     ],
+     [
+      "BALY",
+      0.03
+     ],
+     [
+      "GCO",
+      -0.03
+     ]
+    ],
+    "reaches": [
+     [
+      "MP",
+      0.74,
+      0.02887
+     ],
+     [
+      "UAMY",
+      0.61,
+      0.10193
+     ],
+     [
+      "UUUU",
+      0.61,
+      0.06665
+     ],
+     [
+      "LAC",
+      0.58,
+      -0.02846
+     ],
+     [
+      "LTBR",
+      0.56,
+      0.03492
+     ]
+    ]
+   }
+  },
+  {
+   "t": "GCO",
+   "company": "GENESCO INC",
+   "move": 0.08821404126788601,
+   "z": 3.078574726752815,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.37727971069003574,
+   "parts": {
+    "surprise": 0.336,
+    "unexplained": 1.0,
+    "news": 0.3,
+    "reach": 0.482,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own",
+    "1 story names it"
+   ],
+   "attention": 0.10360176741122731,
+   "bars": 19,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/genesco-inc-present-2027-icr-115000667.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T11:50:00Z",
+     "key": [
+      "Genesco Inc. to Present at 2027 ICR Conference on January 11, 2027 Business Wire Mon, December 28, 2026 at 3:50 AM PST 1 min read GCO +1.13% NASHVILLE, Tenn., December 28, 2026--(BUSINESS WIRE)--Genesco Inc. (NYSE: GCO) today announced that its management team will present at the 2027 ICR Conference on Monday, January 11, 2027.",
+      "A webcast of the presentation is scheduled to begin at 10:30 a.m. (Eastern time) and may be accessed through Genesco's investor relations page at www.genesco.com.",
+      "Genesco Inc. (NYSE: GCO) is a Footwear First company with distinctively positioned retail and lifestyle brands and proven omnichannel capabilities offering customers the footwear they desire in engaging shopping environments, including more than 1,180 retail stores and branded e-commerce websites.",
+      "Johnston & Murphy serves successful, affluent men and women with premium footwear, apparel and accessories in the U.S. and Canada, and Genesco Brands Group sells branded lifestyle footwear to leading retailers under licensed brands including Wrangler and Dockers.",
+      "Founded in 1924, Genesco is based in Nashville, Tennessee.",
+      "For more information on Genesco and its operating divisions, please visit www.genesco.com."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 24m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 24m S&P 500 7,405.05 -25.88 -0.35% Dow 30 50,496.13 -43.02 -0.09% Nasdaq 25,011.04 -176.11 -0.70% Russell 2000 2,693.11 -8.29 -0.31% 10-Yr Bond 5.03 +0.01 +0.12% VIX 15.94 +1.12 +7.56% Bitcoin USD 48,556.19 -1,582.42 -3.16% Gold 3,602.80 -43.90 -1.20% Crude Oil 79.58 -1.35 -1.67% US Private Equity 10,728.40 +20.50 +0.19% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Genesco Inc. to Present at 2027 ICR Conference on January 11, 2027 Business Wire Mon, December 28, 2026 at 3:50 AM PST 1 min read GCO +1.13% NASHVILLE, Tenn., December 28, 2026--(BUSINESS WIRE)--Genesco Inc. (NYSE: GCO) today announced that its management team will present at the 2027 ICR Conference on Monday, January 11, 2027. A webcast of the presentation is scheduled to begin at 10:30 a.m. (Eastern time) and may be accessed through Genesco's investor relations page at www.genesco.com. About Genesco Inc. Genesco Inc. (NYSE: GCO) is a Footwear First company with distinctively positioned retail and lifestyle brands and proven omnichannel capabilities offering customers the footwear they desire in engaging shopping environments, including more than 1,180 retail stores and branded e-commerce websites. Its Journeys, schuh and Little Burgundy brands serve teens, kids and young adults with on-trend fashion footwear that inspires youth culture in the U.S., Canada and the U.K. Johnston & Murphy serves successful, affluent men and women with premium footwear, apparel and accessories in the U.S. and Canada, and Genesco Brands Group sells branded lifestyle footwear to leading retailers under licensed brands including Wrangler and Dockers. Founded in 1924, Genesco is based in Nashville, Tennessee. For more information on Genesco and its operating divisions, please visit www.genesco.com. View source version on businesswire.com: https://www.businesswire.com/news/home/20261227820200/en/ Contacts Genesco Media Contact Claire S. McCall, Director, Corporate Relations (615) 308-2483 / cmccall@genesco.com Genesco Financial Contacts Jonathan M. Collins, Senior Vice President, Finance, Chief Financial Officer (615) 367-7465 / jcollins1@genesco.com Darryl R. MacQuarrie, Senior Director, FP&A & Investor Relations (615) 308-5629 / dmacquarrie@genesco.com Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.078574726752815,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "CAL",
+      0.63,
+      0.0141
+     ],
+     [
+      "WSM",
+      0.52,
+      -0.01434
+     ],
+     [
+      "SHOE",
+      0.51,
+      0.0082
+     ],
+     [
+      "SHOO",
+      0.47,
+      -0.00199
+     ],
+     [
+      "UAA",
+      0.46,
+      -0.00117
+     ]
+    ]
+   }
+  },
+  {
+   "t": "IVR",
+   "company": "Invesco Mortgage Capital Inc.",
+   "move": -0.0506644264804168,
+   "z": -3.018151154076346,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.35663069756087196,
+   "parts": {
+    "surprise": 0.111,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.691,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.597
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "12 stocks moved closely with it over the year",
+    "chance of a sale of new shares 5.7% against 0.9% usually"
+   ],
+   "attention": 0.08722397887609563,
+   "bars": 20,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-17",
+     "kind": "summary",
+     "text": "...e things, and one statement in the midday note was wrong\" \u2014 members PSEC, PNNT, OXSQ, FSK, OCSL, TSLX, OBDC, ARCC, GBDC, CSWC, BXSL, MAIN, AGNC, NLY, RITM, MFA, ARR, CIM, ORC, DX, IVR, STWD, CLDT, RLJ, INN, PEB, DRH, XHR, APLE, PK, BHF, EGHT. **Correction stated:** FS KKR went ex-dividend Wed Dec 16 (~4.3%); ARMOUR ex-dividend Tue (~2.1%). Tests: Treasury curve two-year 4.72 \u2192 4.67 \u2192 4.71 (fell Tuesday), 10-year 4.86 \u2192 4.84 \u2192 4.90, 30-y..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -3.018151154076346,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "ORC",
+      0.74,
+      -0.02442
+     ],
+     [
+      "DX",
+      0.73,
+      -0.01524
+     ],
+     [
+      "NLY",
+      0.68,
+      -0.01071
+     ],
+     [
+      "ARR",
+      0.68,
+      -0.01474
+     ],
+     [
+      "AGNC",
+      0.67,
+      -0.01638
+     ]
+    ]
+   }
+  },
+  {
+   "t": "BALY",
+   "company": "Bally's Corp",
+   "move": 0.16450646745629904,
+   "z": 3.4564592015905222,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.35158426842968327,
+   "parts": {
+    "surprise": 0.206,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.0,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 1.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 16.8% against 0.4% usually"
+   ],
+   "attention": 0.08363195669204072,
+   "bars": 18,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 3.4564592015905222,
+    "how": "a stone: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "ABR",
+      0.3,
+      -0.07422
+     ]
+    ]
+   }
+  },
+  {
+   "t": "SNAP",
+   "company": "Snap Inc",
+   "move": -0.05982905982905973,
+   "z": -1.5701676749330602,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.35039019610693395,
+   "parts": {
+    "surprise": 0.052,
+    "unexplained": 0.883,
+    "news": 0.3,
+    "reach": 0.296,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.862
+   },
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "chance of a restructuring or a write-off 4.4% against 0.3% usually"
+   ],
+   "attention": 0.08280389500775542,
+   "bars": 20,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/snap-near-term-technical-setup-133308369.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T13:33:08Z",
+     "key": [
+      "Finance readers: 55% off for New Years, plus an extra 15% at checkout.",
+      "Subscribe today! \u00bb The stock closed at $5.85 on Dec 24 at 12:59 PM EST, up 0.52%.",
+      "It traded at $5.73 in pre-market on Dec 28 at 7:56 AM EST, down 2.05%.",
+      "Snap Inc (SNAP) breaking above the $5.89 resistance would expose $5.97, then $6.04.",
+      "Finance readers get an extra 15% off on top of the 55% off New Years price.",
+      "Snap Inc (SNAP) breaking below the $5.74 support would weaken the bullish setup."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets close in 3h 23m US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets close in 3h 23m S&P 500 7,404.16 -26.77 -0.36% Dow 30 50,495.56 -43.59 -0.09% Nasdaq 25,006.35 -180.80 -0.72% Russell 2000 2,693.57 -7.83 -0.29% 10-Yr Bond 5.04 +0.01 +0.16% VIX 15.92 +1.10 +7.42% Bitcoin USD 48,559.55 -1,579.06 -3.15% Gold 3,604.00 -42.70 -1.17% Crude Oil 79.59 -1.34 -1.66% US Private Equity 10,728.40 +20.50 +0.19% ADVERTISEMENT SNAP near-term technical setup: cautiously bullish Investing.com Mon, December 28, 2026 at 5:33 AM PST 2 min read SNAP +0.52% A Tight Bullish Setup Investing.com -- Snap Inc (SNAP) has a constructive near-term bias, but momentum is crowded. Our AI stock portfolio is beating the S&P 500 by 118%. Discover the stocks we're buying and the opportunities we're watching next. Exclusive for Yahoo! Finance readers: 55% off for New Years, plus an extra 15% at checkout. Subscribe today! \u00bb The stock closed at $5.85 on Dec 24 at 12:59 PM EST, up 0.52%. It traded at $5.73 in pre-market on Dec 28 at 7:56 AM EST, down 2.05%. That pullback places it near the first daily support zone. Bulls Need Follow-Through The daily technical gauge is Strong Buy. Price remains above the daily 5-, 20-, 50-, 100-, and 200-day moving averages. Daily RSI: 59.3, bullish but not stretched. Daily MACD histogram: +0.066, showing positive momentum. Hourly ADX: 31.3, indicating a meaningful short-term trend. Weekly RSI: 54.5, leaving room for continuation. A move above $5.89 would clear the first daily resistance. Snap Inc (SNAP) breaking above the $5.89 resistance would expose $5.97, then $6.04. The Overbought Catch The setup is not risk-free. Daily Stochastic RSI is 92.9, while Williams %R is -19.1. Both signal short-term overbought conditions \u2014 why it matters: upside may need consolidation before another push. Stop chasing stocks after they've already rallied. Find your next investment opportunity with AI stock picks, earnings insights, and market-moving news. Yahoo! Finance readers get an extra 15% off on top of the 55% off New Years price. Join today! \u00bb The pre-market price is also below the hourly pivot at $5.85, weakening the immediate tape. A break below $5.74 would shift focus toward $5.67. Snap Inc (SNAP) breaking below the $5.74 support would weaken the bullish setup. Near-Term Verdict Bias: cautiously bullish above $5.74. The evidence favors a retest of $5.89\u2013$5.97, provided buyers reclaim the hourly pivot quickly. Bull case: reclaim $5.85, then break $5.89. Bear case: remain below $5.85 and lose $5.74. Key tension: daily trend strength versus overbought short-term momentum. This article was generated with the support of AI and reviewed by an editor. For more information see our T&C. Original Article SNAP near-term technical setup: cautiously bullish SEALSQ stock falls on $150M capital allocation plan for 2027 Cadeler stock rises after winning \u20ac200-300M wind foundation deal Terms and Privacy Policy Your Privacy Choices CA Privacy Notice More Info Recommended Stories Edit your Dock Hang tight, restoring your last session ADVERTISEMENT More News Terms and Privacy Policy Your Privacy Choices CA Privacy Notice Ad Terms Feedback More Info"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": -1.5701676749330602,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "PINS",
+      0.48,
+      -0.01917
+     ],
+     [
+      "RDDT",
+      0.47,
+      -0.03271
+     ],
+     [
+      "YELP",
+      0.37,
+      -0.01371
+     ],
+     [
+      "COUR",
+      0.37,
+      -0.02206
+     ],
+     [
+      "BILL",
+      0.36,
+      0.00049
+     ]
+    ]
+   }
+  },
+  {
+   "t": "UUUU",
+   "company": "ENERGY FUELS INC",
+   "move": 0.06665,
+   "z": 1.7163986508964693,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.32746659555671837,
+   "parts": {
+    "surprise": 0.572,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.844,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ],
+   "attention": 0.06840494359901124,
+   "bars": 21,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.7163986508964693,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "UEC",
+      0.77,
+      -0.00674
+     ],
+     [
+      "MP",
+      0.69,
+      0.02887
+     ],
+     [
+      "OKLO",
+      0.66,
+      -0.03716
+     ],
+     [
+      "LTBR",
+      0.66,
+      0.03492
+     ],
+     [
+      "URG",
+      0.64,
+      -0.0505
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "NLST",
+   "score": 0.2831044904881262,
+   "attention": 0.04726456630184115,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of a sale of new shares 7.1% against 0.9% usually"
+   ]
+  },
+  {
+   "t": "LRCX",
+   "score": 0.26250271801737285,
+   "attention": 0.039808459927498804,
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ]
+  },
+  {
+   "t": "MP",
+   "score": 0.2609756559374111,
+   "attention": 0.03930508631844216,
+   "reasons": [
+    "21 stocks moved closely with it over the year",
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ]
+  },
+  {
+   "t": "AMAT",
+   "score": 0.24697105679071854,
+   "attention": 0.03497553931590463,
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ]
+  },
+  {
+   "t": "WRBY",
+   "score": 0.23557205244120066,
+   "attention": 0.031806072718982045,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "CCL",
+   "score": 0.2351833356899085,
+   "attention": 0.031703209800686555,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'Havana strike: cruise lines fall more than airlines'"
+   ]
+  },
+  {
+   "t": "CMTV",
+   "score": 0.22556044951333426,
+   "attention": 0.029260170222572983,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "EVI",
+   "score": 0.22033048431904367,
+   "attention": 0.02801231317821484,
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ]
+  },
+  {
+   "t": "RCL",
+   "score": 0.207603524150877,
+   "attention": 0.025193503621214183,
+   "reasons": [
+    "in the last note's theme 'Havana strike: cruise lines fall more than airlines'"
+   ]
+  },
+  {
+   "t": "DELL",
+   "score": 0.2056579914096949,
+   "attention": 0.024788340354741367,
+   "reasons": [
+    "in the last note's theme \"OpenAI's shortfall again: its suppliers fall most among the big AI names\""
+   ]
+  },
+  {
+   "t": "KKR",
+   "score": 0.1971403747494766,
+   "attention": 0.023089852996352755,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "XRX",
+   "score": 0.18606903756481666,
+   "attention": 0.021054874764735793,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "chance of late or unreliable accounts 1.7% against 0.4% usually",
+    "chance of a restructuring or a write-off 1.3% against 0.3% usually",
+    "cash covers about 1.4 quarters of losses",
+    "but only 2 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CRWV",
+   "score": 0.17651378372612433,
+   "attention": 0.01944334784137914,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"OpenAI's shortfall again: its suppliers fall most among the big AI names\""
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.17204556896586642,
+   "attention": 0.018732685302982378,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "ORCL",
+   "score": 0.1716898508945183,
+   "attention": 0.018677237903034025,
+   "reasons": [
+    "in the last note's theme \"OpenAI's shortfall again: its suppliers fall most among the big AI names\""
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.11575150903373431,
+   "attention": 0.011718311562818292,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.1069719998034216,
+   "attention": 0.010891581291617443,
+   "reasons": [
+    "in the last note's theme \"The market is trading China's answer more than the chip law\""
+   ]
+  }
+ ]
+}
