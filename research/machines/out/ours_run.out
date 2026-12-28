@@ -1,0 +1,9 @@
+128 stocks of the scan, 250 sessions each (the close of 2026-12-24).
+CPU   : the 128x128 table in 0.4 ms (4,096,000 multiplications).
+WAVE  : one pass of light scored A against all 128 stocks at once, off the CPU's answer by 1.2e-14
+        (256 channels of hardware; the twin took 770 ms here, the real thing would be one pass).
+        The whole table needs 128 such passes, one per stock, on 256 channels.
+QUANTUM: found the most-linked of 8,192 pairs in all 20 tries, a mean 97 looks against the CPU's 8,192 (13 units hold the 8,192).
+         The pair it found: AEE and AEP, moving together 0.83.
+         (13 units on the simulator: 26 gates, 0.00 s, unit 0 reads 1 with chance 0.500.)
+         But putting those 8,192 measured numbers INTO the machine takes 8,192 steps of its own: the saving is in the looking, not in the loading.

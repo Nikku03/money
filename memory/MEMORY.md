@@ -670,6 +670,29 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   needs its place in the engine and a declared forward test first. A fresh machine needs nothing installed
   (numpy and pandas only; `git fetch origin claude/upbeat-johnson-ucoh17` first).
 
+## The three machines: CPU, wave computer, quantum machine (2026-12-28, at the person's request; `docs/MACHINES.md`, `research/machines/`)
+
+Asked for: "get wave computer and quantum computer model and how it is using all 3 ... to handle our requirements and
+things we are doing here." Both models were copied from the machine branch `claude/upbeat-johnson-ucoh17` at commit
+`b90cf81` into `research/machines/`, byte for byte (checked by sha256; that branch is still never merged - its memory
+bank differs). `scipy` and `torch` were installed on this container to run them.
+
+- The wave computer (`wave_run.py`, experiment 52, 7 of 7 HOLD): light in channels; one pass multiplies a vector by a
+  matrix. Its own limits: the twin is 47,444 times slower than plain multiplication, and k tangled units need 2^k
+  channels (100 units about 2,486 Earths of hardware).
+- The quantum machine (`two_lib.py`, experiment 49): 25 gates, five ways to answer, each with how far it may be off.
+  Its own note: "It saves memory, not steps."
+- The chain (experiment 56, 6 of 6 HOLD): CPU prepares and rounds, wave scores every position at once, quantum searches
+  the 2,628 turns. Right answer (0.000 A against the plain scan), 132 looks against 2,628 - and 91 times more
+  elementary steps than the CPU's own scan.
+- Our own job, run here (`research/machines/ours_run.py`, `out/ours_run.out`): who moved with whom, 128 scan stocks at
+  the close of 2026-12-24. The wave pass matched the CPU to 1.2e-14; the quantum search found the most-linked of 8,192
+  pairs (AEE and AEP, 0.83) in a mean 97 looks in 20 of 20 tries. But loading those 8,192 measured numbers costs 8,192
+  steps: the saving is in the looking, never in the loading, and our work is almost all loading.
+- How to say it: the chain works and gives the right answer; it is a simulation on an ordinary processor; it is not a
+  speed-up and not an edge. The standing line holds: a quantum computer speeds a search, it does not add information.
+  Our bottleneck is not searching - it is that most of what we test has no edge in it.
+
 ## The whole market as one state (2026-12-23; `docs/WHOLEMARKET.md`, `research/wholemarket/`)
 
 - Asked: use the quantum simulator to cover the whole market at once, and backtest it with mirkovicdev/HFTENGINE.

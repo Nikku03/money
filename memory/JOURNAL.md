@@ -1254,3 +1254,14 @@ calls).
   only the latest thousand filings, so about 24,700 older reports at 1,262 companies were never on them, the big banks' most of all.
 - Lesson: "every release on our list is loaded" is not "every release is loaded". Check the list itself against something independent
   (here, the filing dates in the accounts).
+
+## 2026-12-28 (evening, the three machines)
+
+- "go to this session(Quantum neural network exploration) and get wave computer and quantum computer model and how it is
+  using all 3": read that session and its branch at `b90cf81`, copied the wave computer and the quantum machine into
+  `research/machines/` (byte for byte), installed `scipy` and `torch`, and ran both here. Then ran one of OUR jobs on all
+  three (`research/machines/ours_run.py`): the partner table of 128 scan stocks. Wave pass off the CPU by 1.2e-14;
+  quantum search found the most-linked of 8,192 pairs in a mean 97 looks, 20 of 20. Written up in `docs/MACHINES.md`.
+- The honest line, from their own readings and ours: the chain works, each junction costs what the next machine saves,
+  and loading measured numbers is where our work actually lives. No edge, no speed-up, nothing declared.
+
