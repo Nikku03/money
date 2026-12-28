@@ -1,0 +1,31 @@
+Experiment 57: the smallest living cell, JCVI-syn3A, as a balance sheet. Mode: practice.
+
+C1. The parts list.
+  the genome file: 543,379 letters, 496 gene entries; the laboratory table: {'CDS': 452, 'manip': 3, 'ncRNA': 2, 'pseudo': 3, 'rRNA': 6, 'tRNA': 29, 'tmRNA': 1, 'misc_binding': 2}
+  so 493 genes: 452 for proteins, 38 for RNA (29 transfer, 6 ribosomal, 3 other), 3 broken; plus 3 put in for handling the genome in yeast
+  the network (iMB155_2022.xml): 340 reactions, 308 substances, 155 genes; 125 reactions have no gene
+
+C2. Growth of the balanced cell.
+  fastest balanced growth 0.68342 per hour: one doubling in 1.014 hours (61 minutes), worked out in 8 ms
+  the paper's model: 2.02 hours. Measured in the laboratory: about 105 minutes, so this network is 42% faster than the living cell
+
+C3-C5. One gene out at a time.
+  122 of 155 deletions are lethal: 0 leave no growth, 112 leave no balanced state, 10 close a reaction the model says must run (0394, 0789, 0790, 0791, 0792, 0793, 0794, 0795, 0796, 0799); 0.8 s
+  deletions that change the doubling time without killing: 0165 1.02 h, 0166 1.02 h, 0167 1.02 h, 0168 1.02 h, 0169 1.02 h, 0227 1.60 h, 0228 1.60 h, 0229 1.60 h, 0230 1.60 h
+
+C6. Two genes out at a time, among those dispensable one by one.
+  33 genes, 528 pairs tried in 3.7 s; lethal together: [('0114', '0697'), ('0876', '0878')]
+
+C7. Does each enzyme have the capacity for what the balance asks of it?
+  capacities for 103 reactions; 84 carry flux in the thriftiest balanced state; 20 are asked for more than their capacity
+  the tightest (capacity as a share of what is asked): ADK1 0.002, ASPTRS 0.022, THRTRS 0.033, ACPS 0.034, GUAPRT 0.037, SERTRS 0.040
+
+C8. Room to spare: how much of an enzyme can be blocked before growth is touched.
+  55 reactions of needed genes carry a flux the cell cannot do without and have the capacity for it
+  share that keep full growth with half the enzyme blocked: 91%; with nine tenths blocked: 80%; with 99% blocked: 45%; the middle one tolerates 98%
+  least room (a blocker bites soonest): TYRTRS 5%, PGM 23%, PHETRS 25%, NCTPPRT 46%, FTHFCL 49%, ENO 52%, ASNTRS 65%, ATPase 69%
+  most room: BPNT 100.00%, PYK7 100.00%, TKT1 100.00%, TKT2 100.00%, RPE 100.00%
+
+C9. Time: the whole of it took 5.8 s on this machine (0.8 s single deletions, 3.7 s pairs, 1.1 s capacities).
+
+Practice pass on the 2022 variant of the network: no verdicts.
