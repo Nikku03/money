@@ -1245,3 +1245,12 @@ calls).
 - "load the four free sets after the releases": customers, prospectuses, insider trades and FDA dates are queued behind the releases, which
   are still loading (all 2024-on are in; about 63,000 older ones were left at 02:39Z). The insider loader was tried on a scratch bank
   first: two quarters, 6,899 trades of 253 companies, and 51 recent forms, none failed.
+
+- By 11:10Z everything was in: releases, then prospectuses, insider trades, FDA dates and customers (counts in MEMORY.md). The two-hour
+  limit stopped the queue five times; each time nothing was torn and it went on from where it stopped. The SEC's search page refused one
+  FDA request (HTTP 403) and answered the same request later.
+- Comparing with the sizes before the reset, not only checking that the loaders ended, showed what was still short: 456 report days of
+  about 30 companies that are gone (their old prices are no longer served), and an older gap nobody had measured: the filing lists hold
+  only the latest thousand filings, so about 24,700 older reports at 1,262 companies were never on them, the big banks' most of all.
+- Lesson: "every release on our list is loaded" is not "every release is loaded". Check the list itself against something independent
+  (here, the filing dates in the accounts).

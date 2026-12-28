@@ -1597,19 +1597,23 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
 - **Chip bill S. 6088, the latest (Sun 2026-12-27, 22:25Z; replaces "he will sign"):** the President posted that he will not sign it and
   will let it move forward; no veto; AP: law on Jan 1 without his signature (case c9f34862, press only; look for the President's own
   statement, then the public law number). China had promised countermeasures. Read it first at Monday's check before the open.
-- **What the bank holds, counted 2026-12-27:** prices for all of 150 sampled stocks (to Dec 24), filing lists for 2,512 of 2,537
-  companies, accounts for 9 (192 of all 2,537) and earnings releases for 2 of the 150 (first written as 0 accounts: the count had looked
-  under the wrong name). The company accounts and releases lost on Dec 11 were missing until the rebuild that began that night;
-  rebuilding is free (SEC) and takes hours. News comes from the weekday checks (three a day) and from asking; no weekend check.
-- **The rebuild (asked for 2026-12-27, "Rebuild company data"):** accounts loaded that night for 2,536 of 2,537 companies (missing: FOTB).
-  How: `sec.facts_for(T)` for each ticker; the 34 that had left the SEC's ticker list or changed company number (WBD, KVUE, ROKU, AES, SYY
-  under 96021 ...) by number, found by name in the SEC's `frames` data. Releases: `releases.collect` newest first (2024 on, then 2010 on),
-  about 102,000 at the SEC's speed limit, about 10 hours; it resumes (`brain releases --broad`, `--band small`, `--band micro`, then the
-  us_watch tickers do the same). Then `promises build` and `expect build`. Full means about 19,547 promises of 1,016 companies and 107,583
-  episodes, the sizes before the reset.
-- **The four free sets (the person, 2026-12-28: "load the four free sets after the releases"):** (1) customers named in annual reports:
-  `customers read` (the latest 10-K of each company in the four universes, 2,535 found), then `--broad --all-years` (about 12,000 reports, two hours), a `build` for each;
-  (2) prospectuses: `mosaic read` (13,254 waiting); (3) insider trades: `brain insiders`' quarterly files 2010q4-2026q3 for all four
-  universes, then the Form 4s filed since Oct 1 (about 22,000); (4) FDA dates: `fdadates read --from 2011`, `build` (about 4,460
-  documents; the library should reach about 1,045 events). A queue runs the releases, then these, and resumes when the two-hour limit
-  stops it. Counted before the start, not yet loaded: check the counts before saying any of it is in.
+- News comes from the weekday checks (three a day) and from asking; no check runs at weekends.
+- **The rebuild and the four free sets are DONE (2026-12-28; asked for as "Rebuild company data" and "load the four free sets after the
+  releases").** Counted in the bank for the 2,537 companies of the four universes:
+  - accounts 2,536 (missing: FOTB); earnings releases 104,720 of 2,508 companies (TSSI's 2013 release is gone from the SEC's site);
+  - promises 19,836 of 1,017 companies (19,547 of 1,016 before the reset); report-day episodes 107,127 (107,583 before);
+  - prospectuses 13,458 of 1,673 companies (one not read); insider trades 1,055,180 of 2,517 companies, 2010q4 to now;
+  - FDA dates 1,049 decisions of 354 companies (1,045 of 350 before);
+  - customers: 13,969 annual reports of 2,535 companies (12,175 of them of the 741 research companies, every year since 2010); 210 name a
+    known customer in the latest report (63 of the 741; 62 before); 2,558 dated links to listed customers.
+  - `python -m brain check` after it all: 0 errors, 33 warnings (all old prices of companies that stopped trading).
+  - How: 34 companies that left the SEC's ticker list are read by company number; everything resumes; the SEC's speed limit sets the pace.
+- **Gap 1, prices of companies that are gone (found 2026-12-28):** 36 companies have releases older than their stored prices; about 30 were
+  bought or delisted (ROKU, KVUE, WBD, AES, TECH ...) and Yahoo stopped serving their history, so the reset lost it. The free DoltHub closes
+  (`var/free/prices.npz`) reach back to the first release for 28 of the 36 (1,187 of 1,466 releases). They are raw closes from another
+  source: they need split adjusting and a check against Yahoo before use. Not done; proposed.
+- **Gap 2, filing lists cut short (there before the reset too):** the bank keeps the latest page of each company's SEC filing list (about
+  1,000 filings). At 1,262 companies about 24,700 quarterly and annual reports since 2011 were filed before the list starts (JPM from Dec
+  2025, META from July 2024, MSFT from Oct 2020), so about as many earnings releases were never listed or read. An estimate from the
+  accounts' filing dates, not a count of releases. Way in: `customers.older_reports` does it for annual reports; the same for 8-Ks with
+  item 2.02, never `sec.filings_for(all_pages=True)` over a universe. Every finished test ran without them. Not done; proposed.
