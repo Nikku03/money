@@ -1239,3 +1239,9 @@ calls).
 - The look itself found news minutes old: the President said on Sunday Dec 27 that he will NOT sign the chip bill after all, and will not
   veto it; AP says it becomes law on Jan 1 without him (case c9f34862, press only; the White House pages listed nothing at 22:25Z).
 - Lesson: this turned over a point the last note rested on, on a Sunday, when no check runs. A gap in the news is widest at weekends.
+
+## 2026-12-28 (night)
+
+- "load the four free sets after the releases": customers, prospectuses, insider trades and FDA dates are queued behind the releases, which
+  are still loading (all 2024-on are in; about 63,000 older ones were left at 02:39Z). The insider loader was tried on a scratch bank
+  first: two quarters, 6,899 trades of 253 companies, and 51 recent forms, none failed.

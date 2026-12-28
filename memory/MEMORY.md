@@ -1607,3 +1607,9 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   about 102,000 at the SEC's speed limit, about 10 hours; it resumes (`brain releases --broad`, `--band small`, `--band micro`, then the
   us_watch tickers do the same). Then `promises build` and `expect build`. Full means about 19,547 promises of 1,016 companies and 107,583
   episodes, the sizes before the reset.
+- **The four free sets (the person, 2026-12-28: "load the four free sets after the releases"):** (1) customers named in annual reports:
+  `customers read` (the latest 10-K of each company in the four universes, 2,535 found), then `--broad --all-years` (about 12,000 reports, two hours), a `build` for each;
+  (2) prospectuses: `mosaic read` (13,254 waiting); (3) insider trades: `brain insiders`' quarterly files 2010q4-2026q3 for all four
+  universes, then the Form 4s filed since Oct 1 (about 22,000); (4) FDA dates: `fdadates read --from 2011`, `build` (about 4,460
+  documents; the library should reach about 1,045 events). A queue runs the releases, then these, and resumes when the two-hour limit
+  stops it. Counted before the start, not yet loaded: check the counts before saying any of it is in.
