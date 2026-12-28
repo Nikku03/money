@@ -1,0 +1,309 @@
+{
+ "asof": "2026-12-24",
+ "at": "2026-12-28T13:32:06Z",
+ "calls": [],
+ "case_sha": "294a530ab6ad611e",
+ "check": "2026-12-28T1332Z",
+ "claims_noted": 4,
+ "evidence": {
+  "d:10-year yield": {
+   "text": "10-year yield +0.00 pt since the close (its usual day: 0.05 pt)"
+  },
+  "d:bitcoin": {
+   "text": "bitcoin -1.4% since the close (its usual day: 3.0%)"
+  },
+  "d:oil": {
+   "text": "oil +0.2% since the close (its usual day: 3.7%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -1.0%, Russell 2000 (IWM) -0.5%, S&P 500 futures -0.6%, VIX +15.4% (before the open)"
+  },
+  "p:CCL~RCL": {
+   "text": "CCL and RCL: market-adjusted daily returns correlated 0.76 over the last 250 sessions; RCL -4.3% since the close"
+  },
+  "p:CCL~UAL": {
+   "text": "CCL and UAL: market-adjusted daily returns correlated 0.62 over the last 250 sessions; UAL -2.2% since the close"
+  },
+  "s6": {
+   "text": "2026-12-28T10:26Z finance.yahoo.com: Airline, cruise stocks fall premarket after U.S. attacks Cuba -- Investing.com -- U.S. airline and cruise stocks fell in premarket trading on Monday after President Donald Trump said the U.S. military had launched a strike against Cuba.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airline-cruise-stocks-fall-premarket-102613668.html?.tsrc=rss"
+  },
+  "x:CCL": {
+   "text": "CCL: the market carried -1.2% (beta 1.93); 10-year yield carried -0.0% (-18.47% per point, t -5.8); its industry (Water transportation (broad), 8 stocks) moved -0.4%; left over after the market and its drivers -2.9%"
+  },
+  "x:RCL": {
+   "text": "RCL: the market carried -0.9% (beta 1.56); 10-year yield carried -0.0% (-16.23% per point, t -4.9); its industry (Water transportation (broad), 8 stocks) moved -0.4%; left over after the market and its drivers -3.4%"
+  }
+ },
+ "note": {
+  "backdrop": "Three pieces of weekend news meet at the open. The President said on Sunday he will not sign the chip bill but will let it become law (reported); US jets struck a naval shipyard in Havana overnight (reported); and a second newspaper said OpenAI's sales are short of its own target (reported). The S&P 500 is -0.6%, the Nasdaq 100 -1.0% and the VIX +15.4%, from a low level: about 17 against about 15 on Thursday. Oil is +0.2% and the 10-year yield has not moved, so this is a fall in technology and travel stocks, not a scare about oil or rates.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:10-year yield",
+   "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-28T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-28",
+    "quote": "Otherwise China will respond with resolute countermeasures",
+    "says": "China's foreign ministry on December 28: halt the chip bill, or China will respond with resolute countermeasures. No measure is named.",
+    "tier": "reported",
+    "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261228_12087572.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T08:42:54Z",
+    "quote": "I will allow this misguided Legislation to move forward, but will not sign it",
+    "says": "The President will not sign the chip bill and will let it become law.",
+    "tier": "reported",
+    "url": "https://krdo.com/politics/cnn-us-politics/2026/12/28/trump-says-he-wont-sign-chip-export-bill-but-will-allow-it-to-take-effect/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T12:01:07Z",
+    "quote": "Rare-earth mining stocks advanced",
+    "says": "Stock futures fell on the chip bill and the strike on Cuba; rare-earth miners rose after the President's announcement.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T07:32:38Z",
+    "quote": "Cuba made no immediate move to retaliate",
+    "says": "US airstrikes hit a Cuban naval shipyard; Cuba made no immediate move to retaliate.",
+    "tier": "reported",
+    "url": "https://www.clickondetroit.com/news/world/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T10:26:13Z",
+    "quote": "U.S. airline and cruise stocks fell in premarket trading on Monday",
+    "says": "US airline and cruise stocks fell before the open after the strike on Cuba.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/airline-cruise-stocks-fall-premarket-102613668.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-01-27",
+    "quote": "Percentage of Passenger Capacity by Itinerary",
+    "says": "Carnival: the Caribbean is 35% of its passenger capacity planned for 2026.",
+    "ticker": "CCL",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T09:18:34Z",
+    "quote": "It does not close Cuban airspace, and foreign airlines are not covered by it.",
+    "says": "The aviation regulator barred US airlines from Cuba's flight region until 2 p.m. New York time on December 28.",
+    "tier": "reported",
+    "url": "https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T09:04:57Z",
+    "quote": "The Financial Times reported that the AI lab\u2019s fourth-quarter results fell short of internal targets",
+    "says": "A second newspaper reported that OpenAI's fourth quarter is short of its own targets; its suppliers' stocks fell.",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-04T12:14:40Z",
+    "quote": "OpenAI is falling behind internal revenue targets it set for the fourth quarter",
+    "says": "Another newspaper reported the same shortfall on December 4.",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openais-stalled-revenue-sparks-ai-121440748.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T00:32:11Z",
+    "quote": "it has completed two investigations into trade barriers imposed by the United States, but it withheld the findings",
+    "says": "China finished two trade-barrier investigations into the US on December 27 and is holding back the findings.",
+    "tier": "reported",
+    "url": "https://thebayareabrief.com/articles/china-commerce-ministry-completes-us-trade-barrier-investigations-withholds-findings-dec-27-2026"
+   },
+   {
+    "direction": "none",
+    "quote": "access includes access through a network connection, such as through the internet or a cloud computing service",
+    "says": "The chip bill counts use of an advanced chip over a network or a cloud service as access to it.",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T12:08:00Z",
+    "quote": "into the right to receive $11.00 in cash per Common Unit",
+    "says": "XPLR filed its merger agreement with Ares: $11.00 a unit in cash.",
+    "ticker": "XIFR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T11:17:44Z",
+    "quote": "Viatris announced the approval on December 22, ahead of the US regulator",
+    "says": "The FDA approved Viatris's pain drug Kladglo; the company announced it on December 22, before the December 27 date.",
+    "ticker": "VTRS",
+    "tier": "reported",
+    "url": "https://www.thepharmaletter.com/pharma-news/viatris-secures-fda-approval-for-non-opioid-pain-drug-kladglo"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-25T17:11:08Z",
+    "quote": "a deposit processing bug that was exploited to take a small amount of our corporate cash",
+    "says": "Coinbase said a deposit bug was used to take a small amount of corporate cash; outside trackers put it at about 80 million dollars.",
+    "ticker": "COIN",
+    "tier": "reported",
+    "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "It may look for a better offer for 45 days. Leaving for one found in that time costs 30 million dollars, 58 million after it; Ares owes 100 million if it fails to close. The deal must close by June 23, 2027, or 4.5 months later if approvals are slow. The unit has not moved, which fits a price already agreed.",
+    "cause": "XPLR filed its merger agreement with Ares this morning: $11.00 a unit in cash.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_8k.htm"
+    ],
+    "kind": "verified",
+    "t": "XIFR"
+   },
+   {
+    "beneath": "Coinbase is -3.2%, much like Robinhood (-2.8%) and Circle (-3.4%) while bitcoin falls. My inference: the market is charging it for bitcoin, not for the theft. No filing on it yet.",
+    "cause": "Coinbase said a deposit bug was used on Christmas Day to take a small amount of its own cash; customers' money was not touched. Outside trackers say about 80 million dollars.",
+    "evidence": [
+     "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/",
+     "d:bitcoin"
+    ],
+    "kind": "reported",
+    "t": "COIN"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "I took out what each stock usually does when the Nasdaq 100 moves this much. Almost nothing is left for the chip side: Nvidia -0.6%, Lam -0.4%, Applied -0.2%. The miners keep +6.6% (MP) to +12.0% (USA Rare Earth), about two of their usual days. The law was known since the votes of December 20 and 21; what is not known is China's reply. China has kept two tools at hand: its pause on wider rare-earth rules ends on January 10, and on Sunday it finished two trade investigations into the US and is holding back the findings (reported).",
+    "cause": "The bill becomes law on January 1 without a signature (reported). China's foreign ministry repeated today, in its own transcript, that it will respond with resolute countermeasures; it named none.",
+    "evidence": [
+     "k",
+     "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261228_12087572.htm",
+     "https://krdo.com/politics/cnn-us-politics/2026/12/28/trump-says-he-wont-sign-chip-export-bill-but-will-allow-it-to-take-effect/",
+     "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+     "https://thebayareabrief.com/articles/china-commerce-ministry-completes-us-trade-barrier-investigations-withholds-findings-dec-27-2026"
+    ],
+    "kind": "inferred",
+    "mechanism": "Rare-earth miners outside China gain if China cuts its exports: MP +5.6%, Energy Fuels +8.0%, USA Rare Earth +10.2%. Chip and machine makers fall: Nvidia -1.9%, Lam -2.3%, Applied -1.9% (all by 13:38Z).",
+    "members": [
+     "MP",
+     "USAR",
+     "UUUU",
+     "NVDA",
+     "LRCX",
+     "AMAT"
+    ],
+    "name": "The market is trading China's answer more than the chip law",
+    "watch": "Confirms: China names a rare-earth step before January 10. Kills: China extends its pause, or answers only with words, and the miners give the rise back."
+   },
+   {
+    "beneath": "The Caribbean is 35% of Carnival's planned capacity for 2026 (its annual report). My inference: the market expects a scare, not a closed sea. The ban on US airlines in Cuba's airspace runs only to 2 p.m. New York time today (reported), and oil is +0.2%. After the market's part, the cruise lines' falls are a little over one usual day.",
+    "cause": "US jets struck a naval shipyard in the port of Havana overnight; Cuba had not retaliated by 7:54 a.m. New York time (AP). I found no statement yet on the pages of the White House, the Defense Department or Southern Command that I can read.",
+    "evidence": [
+     "s6",
+     "p:CCL~RCL",
+     "x:RCL",
+     "x:CCL",
+     "https://www.clickondetroit.com/news/world/2026/12/28/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+     "https://finance.yahoo.com/markets/stocks/articles/airline-cruise-stocks-fall-premarket-102613668.html",
+     "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
+     "https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/"
+    ],
+    "kind": "reported",
+    "mechanism": "Cruise ships sail around Cuba and airlines fly over it. Royal Caribbean -4.3% and Carnival -4.1% are outside their 2-in-3 ranges; Norwegian -3.7%, United -2.2%, Delta -1.9%.",
+    "members": [
+     "RCL",
+     "CCL"
+    ],
+    "name": "Havana strike: cruise lines fall more than airlines",
+    "read_through": [
+     {
+      "evidence": [
+       "p:CCL~UAL"
+      ],
+      "t": "UAL",
+      "why": "moved with both cruise lines for a year, and US airlines are barred from Cuba's airspace today; untested"
+     }
+    ],
+    "watch": "Confirms: Cuba answers, or the airspace ban is extended past 2 p.m. Kills: the ban lapses and no second strike comes; then the falls should fade."
+   },
+   {
+    "beneath": "These stocks always swing hard. After the market's part, Oracle keeps -1.7% and CoreWeave -2.2%, about half a usual day each. The same shortfall was reported on December 4, so part of it was known. My inference: this is a small extra push, not a new shock. The chip law may weigh on rented computing too: it counts use of a chip through the cloud as access to it.",
+    "cause": "A second newspaper reported over the weekend, from unnamed people, that OpenAI's fourth quarter is short of its own targets. OpenAI has published nothing I found. (I am made by Anthropic, OpenAI's rival.)",
+    "evidence": [
+     "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
+     "https://finance.yahoo.com/technology/ai/articles/openais-stalled-revenue-sparks-ai-121440748.html",
+     "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+     "k"
+    ],
+    "kind": "reported",
+    "mechanism": "Oracle, CoreWeave and Nebius sell computing to OpenAI. By 13:38Z: Oracle -2.9%, CoreWeave -4.1%, Nebius -3.9%, Dell -3.5%.",
+    "members": [
+     "ORCL",
+     "CRWV",
+     "DELL"
+    ],
+    "name": "OpenAI's shortfall again: its suppliers fall most among the big AI names",
+    "watch": "Confirms: a supplier or a lender cuts its plans. Kills: the suppliers recover with the Nasdaq today."
+   }
+  ],
+  "threads": [
+   "China's answer: a named rare-earth step, or its pause extended past January 10; and the findings of its two trade investigations.",
+   "Cuba: any retaliation; whether the ban on US airlines in its airspace ends at 2 p.m. New York time; a US statement on a page that can be read.",
+   "The SEC reopened at 6 a.m. By 13:38Z none of Thursday's movers had filed: Rapid7, Arbor, Icahn Enterprises, IREN, Cogent, Tapestry, CrossAmerica, TOP Financial. Look again at midday and after the close.",
+   "KKR's -5.4% from Thursday was a stray price: it trades at -0.3% this morning.",
+   "Closed, and a miss of mine: Viatris's pain drug was approved on December 22, before its December 27 date (reported). My last note still listed it as open.",
+   "Cogent's FDA date is Wednesday, December 30; no decision found."
+  ],
+  "unexplained": [
+   {
+    "t": "MATW",
+    "tried": "Matthews -10.1%: still one trade from Thursday after the close; not one trade this morning, no filing by 13:38Z and no story. Likely a stray price."
+   },
+   {
+    "t": "NOV",
+    "tried": "NOV -5.3%: three minutes with trades all morning; Halliburton, SLB and Baker Hughes are up. No filing, no story. Likely a stray price."
+   },
+   {
+    "t": "ONC",
+    "tried": "BeOne -3.7%: three minutes with trades, from +1.0% to -3.7% in ten minutes. Zai Lab, another drug maker tied to China, is -3.8% on more trades, so some of it may be real. No filing, no story."
+   },
+   {
+    "t": "BF-B",
+    "tried": "Brown-Forman -3.9%: five minutes with trades, from +0.5% to -3.9%. No filing, no story."
+   },
+   {
+    "t": "EXEL",
+    "tried": "Exelixis +3.8%: two minutes with trades at 4 a.m. New York time. No filing, no story."
+   },
+   {
+    "t": "VRSN",
+    "tried": "VeriSign +3.6%: five minutes with trades, one of them at +12.7%. No filing, no story. Likely stray prices."
+   },
+   {
+    "t": "MNR",
+    "tried": "Mach Natural Resources +6.4%: three trades from Thursday after the close, none this morning. No filing by 13:38Z, no story."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-28T13:43:42Z",
+ "sourced": {
+  "COIN": "press only",
+  "Havana strike: cruise lines fall more than airlines": "the company's own filing or release",
+  "OpenAI's shortfall again: its suppliers fall most among the big AI names": "an independent record",
+  "The market is trading China's answer more than the chip law": "an independent record",
+  "XIFR": "the company's own filing or release"
+ }
+}

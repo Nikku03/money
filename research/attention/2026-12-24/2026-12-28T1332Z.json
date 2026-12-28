@@ -1,0 +1,654 @@
+{
+ "check": "2026-12-28T1332Z",
+ "asof": "2026-12-24",
+ "built_at": "2026-12-28T13:37:30Z",
+ "sec": {
+  "at": "2026-12-28T13:32Z",
+  "closed": [
+   {
+    "date": "2026-12-24",
+    "url": "https://www.sec.gov/submit-filings/edgar-news-announcements/edgar-will-be-closed-dec-24-2026-dec-25-2026",
+    "why": "SEC notice"
+   },
+   {
+    "date": "2026-12-25",
+    "why": "Christmas Day"
+   }
+  ],
+  "notices_read": true,
+  "possible": true,
+  "reopens": "2026-12-28",
+  "unread": []
+ },
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 21,
+ "focus": [
+  {
+   "t": "CCL",
+   "company": "Carnival Corp Ltd.",
+   "move": -0.041297935103244865,
+   "z": -1.208988172143023,
+   "wave": -0.27308979630470276,
+   "mover": true,
+   "score": 0.29242325425240734,
+   "parts": {
+    "surprise": 0.065,
+    "unexplained": 0.708,
+    "news": 0.3,
+    "reach": 0.897,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own",
+    "4 stories name it",
+    "27 stocks moved closely with it over the year"
+   ],
+   "attention": 0.11025677840042294,
+   "bars": 15,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://www.fool.com/investing/2026/12/28/is-carnival-stock-a-buy-before-2027/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T10:47:01Z",
+     "key": [
+      "Carnival generated record revenue of $27.7 billion in 2026.",
+      "Management expects nearly 10% adjusted earnings growth in 2027. 10 stocks we like better than Carnival Corp. \u203a Carnival (CCL +0.36%) wrapped up fiscal 2026 with record revenue of $27.7 billion, up 4.1% from the previous year, and net income of approximately $3 billion, up 7.7%.",
+      "Management now expects adjusted earnings per share (EPS) to rise from $2.28 in 2026 to about $2.50 in 2027, representing nearly 10% growth.",
+      "The company reduced its debt by $3.6 billion in 2026, bringing its total debt down to $23 billion, compared to a peak of $35.1 billion in 2023.",
+      "CCL - Carnival Corp. $30.51+$0.11 (+0.36%) NYSE \u00b7 As of 1:00 PM ET 12/24/26 Premium Feature Moneyball Superscore71/100 Key data points Market capMarket cap calculated using publicly traded shares outstanding only.",
+      "Implied market cap may vary.$40.73B Day's range$30.43 - $30.81 52wk range$21.45 - $34.03 Volume331.8K Avg volume20.3M Gross margin28.04% Dividend yield1.97% Carnival stock is reasonably priced Based on its Dec. 24 closing price of $30.51 and management's 2027 adjusted EPS guidance of $2.50, Carnival is trading at just 12.2 times projected earnings."
+     ],
+     "text": "AccessibilityHelp \u25b2 S&P 500 +---%|\u25b2 Stock Advisor +---%Join The Motley Fool Search for a company Top 10 Stocks to Buy Now \u203a Top 10 Stocks to Buy Now \u203a AccessibilityHelp S&P 500 7,430.93 +0.7% +52.49 DJI 50,539.15 +0.9% +432.69 NASDAQ 25,187.15 +0.6% +158.19 Bitcoin $48,510.00 -2.6% -$1,288.45 ANT $157.05 +2.7% +$4.14 SPCX $155.15 +0.2% +$0.24 AAPL $345.67 +0.9% +$3.24 AMZN $274.21 +0.4% +$0.97 GOOG $289.20 +1.3% +$3.70 META $736.89 +0.9% +$6.67 MSFT $466.63 +1.4% +$6.42 NVDA $141.83 +0.7% +$1.02 TSLA $393.52 -0.1% -$0.50 Free ArticleExplore Premium Services Is Carnival Stock a Buy Before 2027? Strong bookings could fuel another record year. By Jeff Siegel \u2013 Dec 28, 2026 at 5:47AM EST Key Points Cruise bookings remain strong despite economic uncertainty. Carnival generated record revenue of $27.7 billion in 2026. Management expects nearly 10% adjusted earnings growth in 2027. 10 stocks we like better than Carnival Corp. \u203a Carnival (CCL +0.36%) wrapped up fiscal 2026 with record revenue of $27.7 billion, up 4.1% from the previous year, and net income of approximately $3 billion, up 7.7%. The cruise operator also announced a 33% increase in its quarterly dividend, bringing it to $0.20 per share. But perhaps the most encouraging news for Carnival is how much business the company has already secured for 2027. Image source: Carnival. Cruise demand remains strong heading into 2027 Nearly two-thirds of Carnival's 2027 cruise inventory is already booked at historically high prices on a constant-currency basis. That's not trivial, particularly given inflationary concerns that continue to pressure consumer behavior. Bookings for 2028 are also at record levels, while customer deposits reached a fourth-quarter record of $7.7 billion. Management now expects adjusted earnings per share (EPS) to rise from $2.28 in 2026 to about $2.50 in 2027, representing nearly 10% growth. Carnival also continues to clean up its balance sheet, which took a nasty hit during the pandemic. The company reduced its debt by $3.6 billion in 2026, bringing its total debt down to $23 billion, compared to a peak of $35.1 billion in 2023. Meanwhile, Carnival returned $2.2 billion to shareholders in 2026 through dividends and share repurchases. CCL - Carnival Corp. $30.51+$0.11 (+0.36%) NYSE \u00b7 As of 1:00 PM ET 12/24/26 Premium Feature Moneyball Superscore71/100 Key data points Market capMarket cap calculated using publicly traded shares outstanding only. Does not include unlisted, private, or dual-class non-traded shares. Implied market cap may vary.$40.73B Day's range$30.43 - $30.81 52wk range$21.45 - $34.03 Volume331.8K Avg volume20.3M Gross margin28.04% Dividend yield1.97% Carnival stock is reasonably priced Based on its Dec. 24 closing price of $30.51 and management's 2027 adjusted EPS guidance of $2.50, Carnival is trading at just 12.2 times projected earnings. Its new annualized dividend of $0.80 per share also translates to a yield of approximately 2.6%. Of course, Carnival still carries a significant amount of debt, and higher fuel prices could put additional pressure on profit margins. A recession could also weaken demand for cruise vacations. That said, given its strong bookings, improving profitability, healthier balance sheet, and fairly modest valuation, I wouldn't have a problem buying Carnival stock before 2027. I'd just hold it for at least three to five years, given the cyclical nature of the cruise business. Where to invest $1,000 right now When our analyst team has a stock tip, it can pay to listen. After all, Stock Advisor's total average return is 806%* \u2014 a market-crushing outperformance compared to 205% for the S&P 500. They just revealed what they believe are the 10 best stocks for investors to buy right now, available when you join Stock Advisor. See the stocks \u203a *Stock Advisor returns as of December 28, 2026. Read Next Dec 25, 2026 \u2022By Neil Patel If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today Dec 23, 202"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/fslr-clf-agx-ccl-sphr-stocks-among-goldman-sachs-top-picks-for-2027/cNdM9yvRa9c?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T05:32:05Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.42% SPY0.58% QQQ0.86% Trending SMCI5.78% USAR9.27% NCLH3.79% CRSP1.14% SPY0.58% DIS0.30% ALM4.49% ZIM0.09% QQQ0.86% KOLD8.36% HomeNewsMarketsEquityFSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs\u2019 Top Picks For 2027 Advertisement|Remove ads.",
+      "FSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs\u2019 Top Picks For 2027 Goldman\u2019s Lizzie Dove picked Carnival as a top pick in 2027 and raised the price target on CCL stock to $40 per share from $35.",
+      "The firm also raised the price target on SPHR stock to $160 per share from $150 and said the stock remains compelling.",
+      "As 2026 draws to a close, Goldman Sachs (GS) has its 2027 picks ready, with First Solar Inc. (FSLR), Cleveland-Cliffs Inc. (CLF), Argan, Inc. (AGX), Carnival Corp. (CCL) and Sphere Entertainment Co. (SPHR) making the top cuts.",
+      "The investment bank has a \u2018Buy\u2019 rating on all five stocks and expects significant upside going into next year.",
+      "Carnival Named Top Pick For 2027 Goldman\u2019s Lizzie Dove highlighted CCL stock\u2019s performance in the latest quarter, noting that the company \u201cticked every box this quarter,\u201d with fourth-quarter r"
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.42% SPY0.58% QQQ0.86% Trending SMCI5.78% USAR9.27% NCLH3.79% CRSP1.14% SPY0.58% DIS0.30% ALM4.49% ZIM0.09% QQQ0.86% KOLD8.36% HomeNewsMarketsEquityFSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs\u2019 Top Picks For 2027 Advertisement|Remove ads. FSLR, CLF, AGX, CCL, SPHR Stocks Among Goldman Sachs\u2019 Top Picks For 2027 Goldman\u2019s Lizzie Dove picked Carnival as a top pick in 2027 and raised the price target on CCL stock to $40 per share from $35. In this photo illustration, a Goldman Sachs Group logo is shown. (Photo Illustration by Igor Golovniov/SOPA Images/LightRocket via Getty Images) Aashika Suresh\u00b7Stocktwits Published Dec 28, 2026 | 12:32 AM EST Share \u00b7 Add us on The firm also named First Solar, Cleveland-Cliffs, Argan, and Sphere Entertainment as bullish picks for 2027. Goldman says AGX stock is undervalued, with analyst Neil Mehta noting the company offers a unique way for investors to gain exposure to the expansion of the U.S. power grid. The firm also raised the price target on SPHR stock to $160 per share from $150 and said the stock remains compelling. Advertisement|Remove ads. As 2026 draws to a close, Goldman Sachs (GS) has its 2027 picks ready, with First Solar Inc. (FSLR), Cleveland-Cliffs Inc. (CLF), Argan, Inc. (AGX), Carnival Corp. (CCL) and Sphere Entertainment Co. (SPHR) making the top cuts. The investment bank has a \u2018Buy\u2019 rating on all five stocks and expects significant upside going into next year. Read Next Weight-Loss Wars Heat Up Ahead Of 2027 \u2014 NVO, LLY, GPCR, ABBV And AMGN Lead Biotech\u2019s Year-End Watchlist Deepti Sri First Solar To Benefit From Policy Tailwinds Advertisement|Remove ads. According to a report from CNBC, Goldman sees \u201ca more constructive policy backdrop following the 2026 midterms,\u201d for FSLR stock, with reduced downside risks and potential incremental upside from permitting reform and potential tax credit reforms. \u201cAttractive valuation and long-term earnings visibility supported by domestic manufacturing, favorable pricing, and potential policy upside, with near-term catalysts on realized prices post Section 232 impact,\u201d the firm reportedly said. FSLR stock is down more than 42% year-to-date. Advertisement|Remove ads. Cleveland-Cliffs Trading At Discounted Valuations Goldman Sachs highlighted that CLF stock is trading at an \u201cincreasingly\u201d discounted valuation range with a pricing rollover despite improving earnings and free cash flow. The company is trading at a forward price-to-earnings ratio of 5.7x, according to Koyfin data. The analyst sees attractive risk/reward across U.S. steel equities, particularly flat-rolled producers, and upgraded the stock to \u2018Buy\u2019 on improving pricing realization, contract resets and accelerating deleveraging. Advertisement|Remove ads. CLF stock is up nearly 3% so far this year. Goldman Notes Argan Is Undervalued Goldman says the industrial engineering company is undervalued, with analyst Neil Mehta saying it offers a unique way for investors to gain exposure to the expansion of the U.S. power grid. Mehta reportedly highlighted that AGX stock is also a data center beneficiary and that concerns about a construction slowdown are overdone. Advertisement|Remove ads. \u201cWhile we are mindful of market cautiousness around broader data center and power projects, the company noted robust demand amid customers for large gas power projects, and multiple service agreements, which historically translate into contracts over time,\u201d he noted. \u201cWe continue to highlight AGX as key player in the combined cycle gas power build out, supported by strong company level execution and an attractive competitive position as one of the few EPC contractors serving the market,\u201d the firm said. AGX shares have gained nearly 22% year-to-date. Advertisement|Remove ads. Carnival Named Top Pick For 2027 Goldman\u2019s Lizzie Dove highlighted CCL stock\u2019s performance in the latest quarter, noting that the company \u201cticked every box this quarter,\u201d with fourth-quarter r"
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "- t2 (verified) Households: DRI +6.0% (outside its range), CCL +6.5, RCL +5.9, NCLH +7.0; NKE \u22126.6% (hiring-freeze headline, paywalled); JACK +15.4% a round trip (+0.8% on the week; inferred rebound). Members DRI BLMN TXRH CAKE EAT DIN BJRI JACK CCL RCL NCLH NKE. Watch: confirm = restaurants and cruise lines keep most..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...restaurants +4%, Carnival +6.8% and the cruise lines on record bookings, on the morning consumer sentiment reached a ten-month high\". Members: DRI BLMN TXRH CAKE EAT DIN BJRI JACK CCL RCL NCLH NKE. Watch: \"Confirm: Darden ends the day outside its 9-in-10 range and the restaurants keep most of the gain on Monday; the cruise lines hold through the close ... Kill: the restaurants give most of it back by Monday ...; analysts cut Carnival's ..."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "- t2 (verified) Reports before the open: Darden +6.4%, Nike \u22123.2%, Accenture +2.0%, BlackBerry \u22125.0% (headline). Members: DRI BLMN NKE ACN BB CCL. Read-through TXRH. Watch: \"Confirm (the outlook decides): Darden holds most of its rise through the session and Carnival's session follows its outlook rather than its quarter. Kill: Darden gives the rise back once the call is read ... For Nike: whether th..."
+    }
+   ],
+   "pond": {
+    "wave": -0.27308979630470276,
+    "own": -1.208988172143023,
+    "how": "with the water",
+    "from": [
+     [
+      "MATW",
+      -0.16
+     ],
+     [
+      "MNR",
+      -0.11
+     ]
+    ],
+    "reaches": [
+     [
+      "NCLH",
+      0.78,
+      -0.03686
+     ],
+     [
+      "RCL",
+      0.76,
+      -0.0434
+     ],
+     [
+      "UAL",
+      0.62,
+      -0.02246
+     ],
+     [
+      "DAL",
+      0.61,
+      -0.01947
+     ],
+     [
+      "LUV",
+      0.61,
+      -0.00802
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RCL",
+   "company": "ROYAL CARIBBEAN CRUISES LTD",
+   "move": -0.04340098860263064,
+   "z": -1.3091920003180262,
+   "wave": -0.22302311658859253,
+   "mover": true,
+   "score": 0.2827966532383958,
+   "parts": {
+    "surprise": 0.083,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.62,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ],
+   "attention": 0.101757274885214,
+   "bars": 12,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://247wallst.com/investing/2026/12/25/billionaire-daniel-sundheim-bought-4-million-shares-of-a-cruise-company-that-already-sold-68-of-its-2027-capacity/?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-25T20:22:45Z",
+     "key": [
+      "Q3 earnings missed as low river levels cut about $100 million of revenue, and analysts keep trimming 2027 EPS estimates despite $4 billion in cash.",
+      "The SEC filing valued the stake at $314,588,946[2], or 0.99% of a $31,819,682,979 reported portfolio, and D1 held no Viking shares at June 30.",
+      "Advance bookings for 2027 rose 17%[3] to $5,829M, while operating capacity grew 15%.",
+      "Ocean is 77%[4] sold for 2027 at average rates of $873, up from $785 at the same point a year earlier.",
+      "Near-Term Earnings Pressure Meets a Stronger Balance Sheet Q3 revenue rose 9.2%[3] to $2.184B, missing the $2.206B consensus, and adjusted EPS of $1.11 missed the $1.27 estimate.",
+      "Historically low European river levels cut revenue and Adjusted Gross Margin by about $100M[3] each and pulled occupancy to 91.3% from 96.0%."
+     ],
+     "text": "Skip to content Authoritative Financial News \u00b7 Since 2006 AI Investor Podcast Menu \u25cf Markets open At close S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% S&P 5007,398.10\u22120.45% Dow Jones50,353.60\u22120.28% Nasdaq 10027,784.90\u22120.72% Russell 20002,690.72\u22120.36% Investing Billionaire Daniel Sundheim Bought 4 Million Shares of a Cruise Company That Already Sold 68% of Its 2027 Capacity By David Beren Published December 25, 2026, 3:22pm ET \u00b7 3 min read \ud835\udd4f f Quick Read Daniel Sundheim's D1 Capital opened a $315 million Viking stake in Q3, betting on a cruise line already 68% sold for 2027. Viking's adults-only, culture-focused model sets it apart from family-oriented rivals Carnival and Royal Caribbean, which rely on casinos and onboard entertainment. Q3 earnings missed as low river levels cut about $100 million of revenue, and analysts keep trimming 2027 EPS estimates despite $4 billion in cash. Just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Viking Holdings didn't make the cut. See the names that beat VIK. The report is free. See if any of your stocks made the cut. In Google Search Add us as a preferred source \u00a9 Courtesy of Viking Cruises Billionaire Daniel Sundheim\u2019s D1 Capital Partners opened a new position of 4,016,200[1] shares in Viking Holdings (NYSE:VIK | VIK Price Prediction) in the third quarter, according to its 13F for the quarter ended Sept. 30. The SEC filing valued the stake at $314,588,946[2], or 0.99% of a $31,819,682,979 reported portfolio, and D1 held no Viking shares at June 30. Viking Global Investors also disclosed a new Viking position in a 13F filed the same day. What D1\u2019s Filing Shows and What It Leaves Out Viking was one of four new positions D1 reported for the quarter, and at under 1% of the portfolio, it ranks as a starter-sized holding. A 13F is a quarter-end snapshot of long U.S.-listed positions. The filing includes no trade dates or reasons, and it says nothing about what D1 owns today. Booking Visibility Drives the Viking Thesis Viking said in its Q3 2026 results that as of Nov. 8, 2026, it had sold 68% of its 2027 capacity passenger cruise days across core products. Advance bookings for 2027 rose 17%[3] to $5,829M, while operating capacity grew 15%. Ocean is 77%[4] sold for 2027 at average rates of $873, up from $785 at the same point a year earlier. Chief financial officer Linh Banh said, \u201cAs of early November, for the Core Products for the 2027 season, we as a whole are already 68% sold, and that is on top of 15% capacity growth.\u201d[4] Viking\u2019s model targets affluent, curious travelers. Its ships allow no children under 18 and no casinos, and itineraries center on history, culture, and cuisine. Carnival (NYSE:CCL), Royal Caribbean (NYSE:RCL) and Norwegian Cruise Line (NYSE:NCLH) serve broader audiences, including families, with casinos and onboard entertainment as part of the product. Royal Caribbean names Viking among its principal cruise competitors. Near-Term Earnings Pressure Meets a Stronger Balance Sheet Q3 revenue rose 9.2%[3] to $2.184B, missing the $2.206B consensus, and adjusted EPS of $1.11 missed the $1.27 estimate. Historically low European river levels cut revenue and Adjusted Gross Margin by about $100M[3] each and pulled occupancy to 91.3% from 96.0%. Analysts responded by lowering the average 2027 EPS estimate to $4.0754 from $4.4190 90 days ago, with 17 downward revisions in 30 days. Viking ended Q3 with $4.05B[3] in cash, against total debt of $6.1 billion reported in Q2. FY2025 "
+    }
+   ],
+   "memory": [
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "- t2 (verified) Households: DRI +6.0% (outside its range), CCL +6.5, RCL +5.9, NCLH +7.0; NKE \u22126.6% (hiring-freeze headline, paywalled); JACK +15.4% a round trip (+0.8% on the week; inferred rebound). Members DRI BLMN TXRH CAKE EAT DIN BJRI JACK CCL RCL NCLH NKE. Watch: confirm = restaurants and cruise lines keep most of the ga..."
+    },
+    {
+     "at": "2026-12-19",
+     "kind": "summary",
+     "text": "...aurants +4%, Carnival +6.8% and the cruise lines on record bookings, on the morning consumer sentiment reached a ten-month high\". Members: DRI BLMN TXRH CAKE EAT DIN BJRI JACK CCL RCL NCLH NKE. Watch: \"Confirm: Darden ends the day outside its 9-in-10 range and the restaurants keep most of the gain on Monday; the cruise lines hold through the close ... Kill: the restaurants give most of it back by Monday ...; analysts cut Carnival's 2027..."
+    }
+   ],
+   "pond": {
+    "wave": -0.22302311658859253,
+    "own": -1.3091920003180262,
+    "how": "with the water",
+    "from": [
+     [
+      "MATW",
+      -0.12
+     ],
+     [
+      "MNR",
+      -0.1
+     ]
+    ],
+    "reaches": [
+     [
+      "CCL",
+      0.76,
+      -0.0413
+     ],
+     [
+      "NCLH",
+      0.71,
+      -0.03686
+     ],
+     [
+      "UAL",
+      0.53,
+      -0.02246
+     ],
+     [
+      "LUV",
+      0.52,
+      -0.00802
+     ],
+     [
+      "DAL",
+      0.5,
+      -0.01947
+     ]
+    ]
+   }
+  },
+  {
+   "t": "VRSN",
+   "company": "VERISIGN INC/CA",
+   "move": 0.036042892719030384,
+   "z": 2.0287605747472064,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.2633519396512736,
+   "parts": {
+    "surprise": 0.08,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.433,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ],
+   "attention": 0.08653518026475984,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 2.0287605747472064,
+    "how": "more than its wave: its own news",
+    "from": [],
+    "reaches": [
+     [
+      "GDDY",
+      0.46,
+      -0.0
+     ],
+     [
+      "ADP",
+      0.46,
+      0.00819
+     ],
+     [
+      "PAYX",
+      0.46,
+      0.0
+     ],
+     [
+      "PCTY",
+      0.45,
+      -0.0
+     ],
+     [
+      "APPF",
+      0.45,
+      0.00188
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LRCX",
+   "company": "LAM RESEARCH CORP",
+   "move": -0.02798,
+   "z": -0.26142079217705483,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.2217850660147546,
+   "parts": {
+    "surprise": 0.087,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "141 stocks moved closely with it over the year",
+    "in the last note's theme 'The President can soften the chip half of the bill, hardly the machine half'"
+   ],
+   "attention": 0.061200810070692724,
+   "bars": 11,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "...es`, `moonshots score`; explorer refresh; Drive full set (user was told it would be updated tonight); memory save + commit; note Dec 15's and Dec 22's scans were never recorded. - LRCX size call judged at Thursday Dec 24's close (1 p.m. NY)...."
+    },
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...b510` KBH up by 2026-12-23 at 53% (start 38.70; paper trade 10 shares bought before Dec 22 close, sold at Dec 23 close \u2014 needs `predict close` after Wednesday's close); `1a0a8fa4` LRCX move \u22654% by 2026-12-24 at 48% (start 178.68). Record before these: \"Calls 27: 24 judged, 3 open, 0 withdrawn. Judged: 13 right of 24 (54%); stated chance on average 47%. Brier 0.243 ... Paper trades closed 5: 3 won; cost 2490.00, P&L +200.00 (+8%). Fewer ..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.26142079217705483,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.88,
+      -0.02364
+     ],
+     [
+      "KLAC",
+      0.83,
+      -0.02469
+     ],
+     [
+      "MKSI",
+      0.79,
+      -0.03039
+     ],
+     [
+      "ONTO",
+      0.78,
+      -0.03371
+     ],
+     [
+      "FORM",
+      0.75,
+      -0.03433
+     ]
+    ]
+   }
+  },
+  {
+   "t": "RPD",
+   "company": "Rapid7, Inc.",
+   "move": -0.01615,
+   "z": -0.2096009346965242,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.21746674455804368,
+   "parts": {
+    "surprise": 0.07,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "51 stocks moved closely with it over the year",
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ],
+   "attention": 0.059037593191854414,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-27",
+     "kind": "summary",
+     "text": "...s and fixes: - **My mistake, corrected with the user:** EDGAR was closed Dec 24 and 25 (SEC notice of Dec 15), so \"no filing\" in three notes about Thursday's movers meant nothing (RPD, ABR, IEP, IREN, CCOI, TPR, CAPL, TOP and the five stray prices). Lesson in JOURNAL...."
+    },
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "... \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.2096009346965242,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "TENB",
+      0.68,
+      -0.01519
+     ],
+     [
+      "QLYS",
+      0.64,
+      -0.05325
+     ],
+     [
+      "AVPT",
+      0.63,
+      0.0
+     ],
+     [
+      "OKTA",
+      0.62,
+      -0.00638
+     ],
+     [
+      "SAIL",
+      0.59,
+      -0.00964
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": -0.02364,
+   "z": -0.1912420869831585,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.21593684058192988,
+   "parts": {
+    "surprise": 0.064,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "120 stocks moved closely with it over the year",
+    "in the last note's theme 'The President can soften the chip half of the bill, hardly the machine half'"
+   ],
+   "attention": 0.05828968884194642,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": -0.1912420869831585,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      -0.02798
+     ],
+     [
+      "KLAC",
+      0.84,
+      -0.02469
+     ],
+     [
+      "ONTO",
+      0.79,
+      -0.03371
+     ],
+     [
+      "MKSI",
+      0.78,
+      -0.03039
+     ],
+     [
+      "UCTT",
+      0.72,
+      0.01944
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "IREN",
+   "score": 0.21417462702478623,
+   "attention": 0.05743995268229935,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "KKR",
+   "score": 0.20897326846895375,
+   "attention": 0.0550034244670547,
+   "reasons": [
+    "26 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "MATW",
+   "score": 0.18705550255852063,
+   "attention": 0.045821224329167486,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "NOV",
+   "score": 0.17896835648391873,
+   "attention": 0.04283495663844847,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "41 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "IEP",
+   "score": 0.15757124769288441,
+   "attention": 0.035839307760344066,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "ABR",
+   "score": 0.15167050894903988,
+   "attention": 0.034119615391592174,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "MNR",
+   "score": 0.15023748949665203,
+   "attention": 0.033714587984173996,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "but only 0 trades at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "BF-B",
+   "score": 0.14736833474347502,
+   "attention": 0.0329180453609486,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "17 stocks moved closely with it over the year",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "TPR",
+   "score": 0.1335523597416966,
+   "attention": 0.029338125259998255,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.13081633712447926,
+   "attention": 0.028676778539220522,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "EXEL",
+   "score": 0.12626927663911755,
+   "attention": 0.027610482860994948,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "NVDA",
+   "score": 0.11725003233230427,
+   "attention": 0.025611338028925665,
+   "reasons": [
+    "in the last note's theme 'The President can soften the chip half of the bill, hardly the machine half'"
+   ]
+  },
+  {
+   "t": "CCOI",
+   "score": 0.11662113277836214,
+   "attention": 0.025477464480719088,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  },
+  {
+   "t": "ONC",
+   "score": 0.11559786038907112,
+   "attention": 0.025261134925556834,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "CAPL",
+   "score": 0.10567461036410236,
+   "attention": 0.023256235635665555,
+   "reasons": [
+    "in the last note's theme \"Correction: the SEC was shut on Thursday, so 'no filing' meant nothing\""
+   ]
+  }
+ ]
+}
