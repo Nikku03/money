@@ -1,0 +1,104 @@
+Experiment 58: the smallest living cell, JCVI-syn3A, moving in time. Mode: run.
+
+L1. The parts, as our reader assembled them from the authors' files.
+  chemistry: 175 reactions; with the loading of transfer RNAs 288 substances followed
+  genes: 455 for proteins, 29 for transfer RNAs, 2 ribosomal operons; the chromosome as 225 + 268 stretches, 543,054 letters
+  cells lived: 28 (12 untreated), each for 120 minutes of its life, seeds from 58001
+  L1: HOLD. 175 reactions (the authors' count: 175), 455 protein genes (their genome file: 455).
+
+L2. The first two minutes against the authors' own saved run (their example notebook), all untreated cells.
+             theirs   ours, middle cell           ours, range
+  PGI         0.808               0.793         0.723 to 0.830   mM a second
+  PFK         0.853               0.782         0.690 to 0.845   mM a second
+  FBA         0.709               0.753         0.594 to 0.765   mM a second
+  TPI         0.705               0.752         0.575 to 0.765   mM a second
+  GAPD        1.409               1.493         0.957 to 1.528   mM a second
+  ATP at 1 and 2 minutes: theirs 3.30 and 3.20 mM; ours 3.32 and 3.67. Free DnaA at 2 minutes: theirs 107 of 148; ours 105 to 132 (middle 124)
+  L2: HOLD. the five sugar-burning speeds are within 8% of theirs at the worst (mark: 15%). ATP at 2 minutes is 15% from theirs (not a mark; see Known before the run).
+
+L3. Cells that stay alive. In the paper 33 of 207 cells (16%) ran out of the sugar-burning intermediate PEP, which stops sugar uptake for good;
+    its figures are for the 174 healthy ones. A cell counts as dead here when its sugar burning has stopped at a minute mark.
+                                                    seed   died  copy starts  copy done  2nd round  volume x2  surface x2  DNA end  proteins  messages
+  untreated                                        58001      -          7.1       69.1       72.1       60.6        94.0     3.20      2.55       508
+  untreated                                        58002      -         13.8       80.0       82.8       68.0        99.5     2.46      2.46       349
+  untreated                                        58003      -          7.9       56.7       63.1       59.6        99.6     3.44      2.29       197
+  untreated                                        58004      -          3.5       63.4       66.7       60.5        94.2     3.04      2.62       444
+  untreated                                        58005      -         21.3       66.5       91.9       68.2       103.0     3.08      2.38       254
+  untreated                                        58006      -          5.9       70.4       72.1       61.1        92.8     3.05      2.52       439
+  untreated                                        58007      -         16.4       68.5          -       66.8       101.2     2.00      2.19       200
+  untreated                                        58008      -          4.8       68.9       94.4       61.6        98.1     2.93      2.42       412
+  untreated                                        58009      -          7.9       60.7       94.7       62.6        93.4     2.87      2.35       286
+  untreated                                        58010      -          6.2       74.2       76.1       64.2        95.5     2.95      2.54       400
+  untreated                                        58011      -          5.0       71.3       74.6       68.9       100.4     3.14      2.34       490
+  untreated                                        58012   72.0          6.4          -          -       63.4           -     1.97      1.78         2
+  thymidylate kinase blocked 50%                   58101      -         21.6       67.9       68.5       63.6        95.0     3.31      2.44       375
+  thymidylate kinase blocked 50%                   58102      -          2.6       67.4       70.4       58.2        90.2     3.38      2.53       279
+  thymidylate kinase blocked 50%                   58103      -          6.1       66.6       67.9       60.0        95.4     3.33      2.53       502
+  thymidylate kinase blocked 50%                   58104      -         20.0       63.4       65.1       68.8        97.3     3.53      2.55       353
+  thymidylate kinase blocked 90%                   58201  101.0          9.6       95.0       96.5       65.9        99.1     2.02      2.03        22
+  thymidylate kinase blocked 90%                   58202      -          4.3      117.0          -       67.0       101.5     2.00      2.20       297
+  thymidylate kinase blocked 90%                   58203      -          4.1       98.3      100.4       66.8        99.7     2.18      2.33       329
+  thymidylate kinase blocked 90%                   58204      -         15.3       97.4      101.1       67.9       100.1     2.30      2.26       328
+  thymidylate kinase blocked 99%                   58301      -          2.3          -          -       70.7       110.0     1.21      1.93       178
+  thymidylate kinase blocked 99%                   58302      -          2.5          -          -       69.0       110.0     1.22      1.89       155
+  thymidylate kinase blocked 99%                   58303      -          6.2          -          -       74.7       116.6     1.18      1.91       168
+  thymidylate kinase blocked 99%                   58304      -          4.9          -          -       72.7       113.9     1.21      1.91       179
+  deoxyribose-phosphate aldolase blocked 99%       58401      -          8.0       62.3       83.0       65.0        99.8     3.27      2.39       445
+  deoxyribose-phosphate aldolase blocked 99%       58402      -         23.0       74.7       88.0       65.5        99.5     3.05      2.45       446
+  deoxyribose-phosphate aldolase blocked 99%       58403      -          4.7       68.3       73.2       62.6        93.3     3.39      2.52       438
+  deoxyribose-phosphate aldolase blocked 99%       58404      -         12.1       66.0       99.6       65.7       101.7     2.59      2.24       284
+  untreated cells alive at 120 minutes: 11 of 12; they died at minute 72.0
+  L3: HOLD. 11 of 12 untreated cells stay alive (mark: two thirds; the paper 84%). The readings below are for these, as the paper's are.
+
+L4. Growth. The paper's cells: volume doubles at 56 to 72 minutes (mean 64), surface at 88 to 112 (mean 97).
+  ours: volume doubles at 59.6 to 68.9 (middle 62.6) minutes, surface at 92.8 to 103.0 (middle 98.1)
+  L4: HOLD. the middle cell doubles its volume at minute 62.6 and its surface at 98.1 (marks: 56 to 72, 88 to 112); 11 of 11 cells are inside the paper's range for volume and 11 of 11 for surface (mark: half for each).
+
+L5. Copying the DNA. The paper's cells: copying starts at 3 to 36 minutes (mean 10), is done at 56 to 90 (mean about 70);
+    141 of 174 start a second round at 58 to 110 minutes (mean 82); DNA at the end 2.8 chromosomes' worth on average, 3.8 at most.
+  ours: copying starts at 3.5 to 21.3 (middle 7.1) minutes, is done at 56.7 to 80.0 (middle 68.9) (0 cells not done by 120 minutes)
+  a second round starts in 10 of 11 cells, at 63.1 to 94.7 (middle 75.4) minutes; DNA at the end 2.00 to 3.44 (middle 3.04) chromosomes' worth, mean 2.92
+  L5: HOLD. the middle cell starts copying at minute 7.1 and is done at 68.9 (marks: 3 to 36, 56 to 90); 11 of 11 cells start inside the paper's range and 11 of 11 finish inside it (mark: half for each).
+
+L6. Proteins. The paper: about 77,000 at the start; at 105 minutes 350 of 452 proteins (77%) stand at 1.75 to 2.25 times their start.
+  ours: all proteins together at 105 minutes are 2.06 to 2.31 (middle 2.19) times the start
+  proteins inside 1.75 to 2.25 times: 54% when each protein is averaged over the cells (247 of 455); in single cells 27 to 31 (middle 30)%
+  the averaged proteins run from 1.19 to 140.25 times their start, the middle one 2.06
+  messages (RNA copies of genes) in a cell: 122 to 158 (middle 146) after a minute, 197 to 508 (middle 400) at the end (the paper: 150 on average at the start)
+  L6: HOLD. all proteins together are 2.19 times the start in the middle cell (mark: 1.75 to 2.25). The share of single proteins inside the band is 54% (the paper: 77% over 174 cells; not a mark, see Known before the run).
+
+L7. The energy books, a second, over minutes 2 to 10 (middle cell). The paper's figures in brackets.
+  glucose taken up: 16,351 molecules (15,000)
+  ATP made: 37,108, of it 37,108 by the two sugar-burning steps (about 35,000 at first; 45,000 at most)
+  ATP spent inside the chemistry: 32,604; the largest single user is the step PFK with 49% (75%); the ATP synthase running backwards 10% (about 10%)
+  pumping things in: 5,941 ATP (about 5,000); loading transfer RNAs: 3,127 ATP (about 2,500)
+  reading genes and clearing messages: 1,421 ATP; making proteins: 6,051 GTP for 3,016 amino acids joined
+  L7: HOLD. glucose 109% of the paper's figure (mark: 80 to 120), pumping 119% (60 to 140), loading 125% (60 to 160), PFK the largest user with 49% (mark: 40 or more; the paper 75).
+
+L8. The pools over the two hours (mM; middle cell at each time). The paper: ATP and GTP keep rising; UTP and CTP stay roughly level;
+    phosphate and pyrophosphate swing the most; the DNA letter dATP runs low and slows the copying.
+    minute      ATP      GTP      UTP      CTP     dATP     dTTP       Pi      PPi  loaded tRNA   unpaid
+         1     3.33     1.80     3.77     0.98     0.34     0.40     6.60     0.50          96%        0
+        10     5.34     3.28     1.12     2.11     0.79     1.08     1.17     0.06          97%        0
+        30     8.55     4.72     0.77     2.95     0.13     1.23     2.18     0.20          97%        0
+        60    12.79     6.96     1.25     5.92     0.19     1.08    13.63     1.89          97%        0
+        90    15.14    10.55     0.51     7.06     3.62     5.78    14.08     2.23          97%        0
+       120    18.73     9.81     0.85     8.24     1.45     6.75     4.81     0.37          98%        0
+  the highest ATP at the end among the cells: 46 mM; pyrophosphate at the end: 0 to 100 (middle 0) mM
+  L8: HOLD. ATP and GTP are higher at the end than at minute 10 in 11 of 11 cells (mark: all); dATP is under 0.01 mM at a ten-minute mark in 6 of 11 (mark: half). UTP's highest reading after minute 10 is 48 times its lowest in the middle cell (the paper calls it roughly level; not a mark, see Known before the run).
+
+L9. A drug test in the computer: block one enzyme and let the cell live. Thymidylate kinase (gene 0045) is the one gate to the DNA letter T;
+    the laboratory finds the gene essential. Deoxyribose-phosphate aldolase (gene 0732) the laboratory finds dispensable. Cells alive at the end only.
+                                                   alive  DNA copied              done (min)  DNA at end  surface x2 (min)  proteins at end
+  untreated                                     11 of 12    11 of 11    57 to 80 (middle 69)        3.04              98.1             2.42
+  thymidylate kinase blocked 50%                  4 of 4      4 of 4    63 to 68 (middle 67)        3.35              95.2             2.53
+  thymidylate kinase blocked 90%                  3 of 4      3 of 3   97 to 117 (middle 98)        2.18             100.1             2.26
+  thymidylate kinase blocked 99%                  4 of 4      0 of 4                   never        1.21             112.0             1.91
+  deoxyribose-phosphate aldolase blocked 99%      4 of 4      4 of 4    62 to 75 (middle 67)        3.16              99.7             2.42
+  L9: HOLD. with thymidylate kinase 99% blocked 4 of 4 living cells never finish copying their DNA and none gets past 1.22 chromosomes' worth (marks: all; under 1.5); with it half blocked 4 of 4, and with the aldolase 99% blocked 4 of 4, finish within 10 minutes of the untreated cells' range (mark: all but one at most).
+
+L10. Time. One cell's two hours took 243 to 323 (middle 274) seconds of one core here (26 times faster than the cell lives); 156,772 gene and DNA events in the middle living cell;
+    all 28 cells, four at a time: 32.4 minutes. The paper: roughly 4 hours a cell for its own program.
+  L10: HOLD. 274 s a cell (mark: under 900).
+
+Summary: 10 of 10 readings hold: L1 HOLD, L2 HOLD, L3 HOLD, L4 HOLD, L5 HOLD, L6 HOLD, L7 HOLD, L8 HOLD, L9 HOLD, L10 HOLD. The authors' published model on our own simulator: a reproduction with stated differences, not a discovery. Everything is a simulation.

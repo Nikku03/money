@@ -1148,3 +1148,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   wrongly called needed, 18 missed), its one lethal pair, its capacity counts; all in 5 seconds.
 - Next: the same cell moving in time (the authors' model with rates), as experiment 58.
 - Memory notes: "Experiment 57" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 the smallest living cell moving in time (quantum machine thread, experiment 58)
+
+- The second level of "try it on syn3a cell first see if we can simulate that": the published whole-cell
+  model with rates (Thornburg and others, Cell 2022; paper text through PubMed Central, files from Zenodo)
+  re-written as our own simulator. The authors' programs were read as text and never run.
+- `research/quantum/cell_parts.py` (reads the parts), `cell_life.py` (lives one cell second by second),
+  `cell_time_run.py` (ten readings, declared a9cbd0f after two practice passes). Practice found and mended
+  four slips and showed the first drug target could not work in this model (a way round it in the
+  published rate laws); the target was moved before any run.
+- Run once, 28 cells, 10 of 10: growth, DNA copying, protein doubling and the energy books inside the
+  paper's ranges; 11 of 12 untreated cells alive; thymidylate kinase 99% blocked stops the DNA copying in
+  4 of 4 (90% delays it half an hour, 50% does nothing), a dispensable enzyme 99% blocked changes
+  nothing; 274 seconds a cell. Not matched: UTP is not level, some pools climb to levels no cell holds,
+  PFK's share of ATP, ATP at two minutes, the share of single proteins that doubled.
+- Memory notes: "Experiment 58" under the quantum machine. No Drive upload, as before.

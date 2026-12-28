@@ -2480,6 +2480,75 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     laboratory's gene-by-gene test 88% of the time, never wrongly calling a gene needed. It is the
     published model run on our own solver, at the level of a balance sheet. The next level is the same
     cell moving in time.
+- Experiment 58, the smallest living cell moving in time (2026-12-28; `research/quantum/cell_parts.py`,
+  `cell_life.py`, `cell_time_run.py`, declared in a9cbd0f, output `out/cell_time_run.out`, practice
+  `out/cell_time_practice.out`). The second level of "try it on syn3a cell first see if we can simulate
+  that." The cell's makers and colleagues published a whole-cell model with rates (Thornburg and others,
+  Cell 185:345, 2022, doi 10.1016/j.cell.2021.12.025, read through PubMed Central PMC9985924; files at
+  Zenodo 10.5281/zenodo.5780120): every gene read into messages and proteins by chance events, the DNA
+  copied gene by gene, 175 chemical reactions as rate equations, the membrane growing, exchanged once a
+  second. Their program needs their own simulator and, by the paper, roughly four hours for one cell. Ours
+  is a re-write as one small simulator: their tables read as data, the numbers that exist only inside
+  their Python programs read out of the program text with Python's `ast` (never run, never imported), the
+  rules written again by us. 28 cells lived 120 minutes each (12 untreated, 16 with one enzyme blocked),
+  seeds from 58001. Run once: **10 of 10 readings hold**, 32 minutes for all, 274 seconds a cell on one
+  core (26 times faster than the cell lives).
+  - The parts: 175 reactions (the authors' count), 455 protein genes, 29 transfer RNA genes, 2 ribosomal
+    operons; 288 substances followed.
+  - The first two minutes against the one run the authors saved: the five sugar-burning speeds 0.793,
+    0.782, 0.753, 0.752, 1.493 mM a second against their 0.808, 0.853, 0.709, 0.705, 1.409 (the worst 8%
+    off). ATP 3.32 mM at one minute (theirs 3.30) and 3.67 at two (theirs 3.20: 15% high, not mended).
+  - Staying alive: 11 of 12 untreated cells still burn sugar at 120 minutes; one ran out of the
+    intermediate the sugar uptake needs and stopped at minute 72 (the paper: 16% of its cells).
+  - Growth: volume doubled at 60 to 69 minutes (middle 62.6; the paper 56 to 72), surface at 93 to 103
+    (middle 98.1; the paper 88 to 112); 11 of 11 inside both ranges.
+  - DNA: copying started at 3.5 to 21 minutes (middle 7.1; the paper 3 to 36, mean 10) and one full copy
+    was done at 57 to 80 (middle 68.9; the paper 56 to 90, mean about 70); a second round started in 10 of
+    11 cells at 63 to 95 minutes (the paper: 141 of 174 at 58 to 110); DNA at the end 2.92 chromosomes'
+    worth on average (the paper 2.8).
+  - Proteins: all together 2.06 to 2.31 times the start at 105 minutes (middle 2.19). Single proteins
+    inside 1.75 to 2.25 times: 54% when averaged over the 11 cells, 27% to 31% in one cell; the paper has
+    77% over 174 cells (a protein with ten copies is made from one or two messages in a life, so the share
+    rests on how many cells are averaged; not shown to be the whole reason).
+  - Energy, a second, minutes 2 to 10: glucose 16,351 molecules (the paper 15,000); ATP made 37,108
+    (about 35,000); pumping 5,941 ATP (about 5,000); loading transfer RNAs 3,127 ATP (about 2,500); the
+    ATP synthase backwards 10% (about 10%); 3,016 amino acids joined for 6,051 GTP. PFK is the largest
+    user with 49%; the paper says 75%.
+  - Pools: ATP 5.3 mM at minute 10 and 18.7 at 120 in the middle cell, GTP 3.3 and 9.8, rising in 11 of 11
+    as the paper says; the DNA letter dATP under 0.01 mM at a ten-minute mark in 6 of 11.
+  - The drug test (a blocked enzyme stands in for a drug). Thymidylate kinase, the one gate to the DNA
+    letter T, gene 0045, essential in the laboratory: blocked by half, all 4 cells copied their DNA on
+    time (63 to 68 minutes); by 90%, the 3 living cells finished at 97 to 117 minutes, about half an hour
+    late (one died at minute 101); by 99%, 0 of 4 finished: DNA stood at 1.18 to 1.22 chromosomes' worth
+    while the cell went on growing (surface doubled at 110 to 117 minutes, proteins 1.9 times). The
+    control, deoxyribose-phosphate aldolase 99% blocked (gene 0732, dispensable in the laboratory): 4 of 4
+    copied on time (62 to 75 minutes).
+  - Not matched, and said in the file before the run: UTP is not level (its highest reading after minute
+    10 is 48 times its lowest in the middle cell; the paper calls UTP and CTP roughly level); ATP ended as
+    high as 46 mM in one cell and pyrophosphate at up to 100 mM, which no living cell holds (the paper
+    says its own high phosphate and pyrophosphate may be wrong for this cell); PFK's share; ATP at two
+    minutes; the single-protein share.
+  - Found in practice and mended before the readings were fixed: amino acids were first taken from the
+    loaded transfer RNAs once a second, which capped protein making; a line that clipped amounts inside
+    the solver made it crawl; speeds were read at the wrong moment of the second; glucose was printed in
+    the wrong unit. The first drug target, thymidine kinase (gene 0140, essential in the laboratory), did
+    not stop the copying when 99% blocked: in the published rate laws a nucleotidase written as a
+    reversible step runs backwards when phosphate is high and makes the same product. That is a property
+    of the model, not of a cell (a full deletion was not tried); the test was moved one step on before
+    any run.
+  - Limits: the authors' model with their numbers, re-written; a reproduction with stated differences
+    (transfer RNA loading as rate equations, amounts not rounded, our solver), not a finding. Only the
+    paper's text and one saved two-minute example could be compared, not its figures or full runs. The
+    paper's four hours and our 274 seconds are different programs, one part simplified here: not a like
+    for like race. The cell has no shape and does not divide; nothing regulates genes; the ribosome count
+    does not grow. A blocked enzyme is not a drug: nothing about a molecule reaching or binding it. The
+    marks for the middle cell were set after two practice passes of 10 cells. Everything is a simulation.
+  - How to say it: yes, the smallest cell can be simulated here moving in time: a two-hour life in under
+    five minutes on one core, growing, copying its DNA and doubling its proteins on the published model's
+    schedule; blocking the right enzyme stops the DNA copying, more of it the later, and blocking a
+    dispensable one changes nothing. It is the published model on our own simulator, and where the model
+    is unrealistic (pools that climb too high, a way round an enzyme the laboratory finds essential) ours
+    is too.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
