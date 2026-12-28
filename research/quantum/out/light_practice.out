@@ -1,0 +1,39 @@
+Experiment 54: reading handwritten digits with light. Mode: practice; seed 900.
+
+L1. The data and the device.
+  the four files match their checksums: 60,000 training and 10,000 test digits of 28 x 28; each digit 0-9 appears 5,421 to 6,742 times in training
+  the device: 5 plates of 100 x 100 neurons (50,000 in all; the printed one 200,000), each 0.5333 wavelengths, plates 20 wavelengths apart; a picture pixel is 3 x 3 points; a detector 64 points
+  a smooth beam after one gap: energy off by 0.0e+00; its width went from 4.243 to 4.259 wavelengths, the textbook says 4.259
+  L1: HOLD. data as recorded; energy 0.0e+00; beam width within 0.00% of the textbook.
+
+L2. Learning: 10,000 digits, 3 rounds.
+    round 1: loss 1.002; 20 s
+    round 2: loss 0.661; 19 s
+    round 3: loss 0.582; 19 s
+  trained in 1.0 minutes. Digits it learned from: 92.04% named right. the 5,000 training digits kept aside (practice): 92.98% named right (4,649 of 5,000)
+  the paper's own figure, full size, in its computer: 91.75% of the 10,000 test digits
+  L2: HOLD. 92.98% against the mark of 91.75%.
+
+L3. Where the light goes.
+  of the light that leaves the last plate's opening, 22.7% lands on the right detector and 49.2% on the ten detectors together (the paper: 38 to 53% on the right one)
+  L3: HOLD. 22.7% on the right detector against the mark of 10%.
+
+L4. Imperfect hardware (agreement = of the digits the perfect design names right, the share still named right).
+  printed wrongly by 0.2 radian                 :  92.82% named right; agreement  99.40%; light on the right detector  18.1%
+  printed wrongly by 0.5 radian                 :  90.36% named right; agreement  96.36%; light on the right detector   6.0%
+  printed wrongly by 1.0 radian                 :  13.90% named right; agreement  14.26%; light on the right detector   0.8%
+  plates out of line by up to 1 neuron          :   9.16% named right; agreement   8.95%; light on the right detector   0.8%
+  plates out of line by up to 3 neurons         :  10.60% named right; agreement  10.37%; light on the right detector   0.8%
+  absorption that grows with thickness          :  93.10% named right; agreement  99.51%; light on the right detector  16.5%
+  as printed: 0.2 radian, 1 neuron, absorption  :   6.32% named right; agreement   5.98%; light on the right detector   0.7%
+  the paper's printed plates agreed with its computer on 88% of 50 printed digits
+  L4: FAIL. as printed: agreement 5.98% against the mark of 88%; at 1.0 radian 13.90% named right (mark: under 50%).
+
+L5. Ordinary learners on the same digits.
+  a straight line: 92.26% (8 s to train); an ordinary small network: 94.48% (2 s to train); the stack of plates: 92.98% (59 s to train)
+  L5: HOLD. the ordinary network 94.48%, the plates 92.98%, the straight line 92.26%.
+
+What it costs (reported, not a reading).
+  the twin reads a digit in 0.9 thousandths of a second on this computer; in a printed copy the light would cross the 90 mm of plates in 0.30 billionths of a second, with no power but the lamp
+
+Summary: 4 of 5 readings hold: L1 HOLD, L2 HOLD, L3 HOLD, L4 FAIL, L5 HOLD. 114 s. A simulation: nothing was printed and nothing ran on light.

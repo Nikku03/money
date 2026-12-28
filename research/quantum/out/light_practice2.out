@@ -1,0 +1,53 @@
+Experiment 54: reading handwritten digits with light. Mode: practice; seed 900.
+
+L1. The data and the device.
+  the four files match their checksums: 60,000 training and 10,000 test digits of 28 x 28; each digit 0-9 appears 5,421 to 6,742 times in training
+  the device: 5 plates of 100 x 100 neurons (50,000 in all; the printed one 200,000), each 0.5333 wavelengths, plates 20 wavelengths apart; a picture pixel is 3 x 3 points; a detector 64 points
+  a smooth beam after one gap: energy off by 0.0e+00; its width went from 4.243 to 4.259 wavelengths, the textbook says 4.259
+  L1: HOLD. data as recorded; energy 0.0e+00; beam width within 0.00% of the textbook.
+
+L2. Learning, the plain design: 10,000 digits, 3 rounds.
+    round 1: loss 1.407; 19 s
+    round 2: loss 0.672; 19 s
+    round 3: loss 0.542; 19 s
+  trained in 1.0 minutes. Digits it learned from: 92.20% named right. the 5,000 training digits kept aside (practice): 93.14% named right (4,657 of 5,000)
+  the paper's own figure, full size, in its computer: 91.75% of the 10,000 test digits
+  L2: HOLD. 93.14% against the mark of 91.75%.
+
+L3. Where the light goes.
+  of the light that leaves the last plate's opening, 26.5% lands on the right detector and 56.2% on the ten detectors together (the paper: 38 to 53% on the right one)
+  L3: HOLD. 26.5% on the right detector against the mark of 15%.
+
+L4. The plain design on imperfect hardware (4 draws a case; agreement = of the digits the perfect design names right, the share still named right).
+  printed wrongly by 0.2 radian                 :  92.99% named right (worst draw  92.84%); agreement  99.52%; light on the right detector  22.5%
+  printed wrongly by 0.5 radian                 :  92.26% named right (worst draw  91.54%); agreement  98.20%; light on the right detector   9.7%
+  printed wrongly by 1.0 radian                 :  39.44% named right (worst draw  33.78%); agreement  41.13%; light on the right detector   1.1%
+  out of line by up to 1 neuron                 :  55.93% named right (worst draw  46.00%); agreement  59.08%; light on the right detector   3.3%
+  out of line by up to 3 neurons                :  33.17% named right (worst draw  27.78%); agreement  34.78%; light on the right detector   1.5%
+  absorption                                    :  93.36% named right (worst draw  93.36%); agreement  99.44%; light on the right detector  23.3%
+  as printed (0.2 radian, 1 neuron, absorption) :  54.39% named right (worst draw  43.34%); agreement  57.42%; light on the right detector   2.6%
+  L4: HOLD. printing errors of 0.5 radian cost 0.88 points (mark: under 3.0); absorption -0.22 (under 2.0); one neuron out of line 37.21 (mark: 10.0 or more).
+
+L5. The sturdy design: the same plates trained while shaken by up to 1 neuron; 10,000 digits, 3 rounds.
+    round 1: loss 1.823; 22 s
+    round 2: loss 1.236; 21 s
+    round 3: loss 1.136; 22 s
+  trained in 1.1 minutes. the 5,000 training digits kept aside (practice), plates in place: 87.30% named right; light on the right detector 14.9%
+  printed wrongly by 0.2 radian                 :  87.14% named right (worst draw  86.82%); agreement  98.98%; light on the right detector  13.6%
+  printed wrongly by 0.5 radian                 :  85.82% named right (worst draw  84.58%); agreement  96.42%; light on the right detector   8.0%
+  printed wrongly by 1.0 radian                 :  52.66% named right (worst draw  46.22%); agreement  57.19%; light on the right detector   1.2%
+  out of line by up to 1 neuron                 :  82.93% named right (worst draw  80.04%); agreement  92.59%; light on the right detector  10.5%
+  out of line by up to 3 neurons                :  55.66% named right (worst draw  50.72%); agreement  60.66%; light on the right detector   3.9%
+  absorption                                    :  86.96% named right (worst draw  86.96%); agreement  97.98%; light on the right detector  13.7%
+  as printed (0.2 radian, 1 neuron, absorption) :  83.12% named right (worst draw  82.12%); agreement  92.67%; light on the right detector   8.7%
+  as printed, the plain design names 54.39% right and the sturdy one 83.12%; the paper's printed plates agreed with its computer on 88% of 50 printed digits
+  L5: HOLD. one neuron out of line costs the sturdy design 4.37 points (mark: under 5.0); as printed its agreement is 92.67% (mark: 88%); in place it names 87.30% against the plain design's 93.14% (mark: lower).
+
+L6. Ordinary learners on the same digits.
+  a straight line: 92.26% (7 s to train); an ordinary small network: 94.48% (1 s to train); the plain plates: 93.14% (59 s to train); the sturdy plates: 87.30%
+  L6: HOLD. the ordinary network 94.48%, the plain plates 93.14%, the straight line 92.26%.
+
+What it costs (reported, not a reading).
+  the twin reads a digit in 1.2 thousandths of a second on this computer; in a printed copy the light would cross the 90 mm of plates in 0.30 billionths of a second, with no power but the lamp
+
+Summary: 6 of 6 readings hold: L1 HOLD, L2 HOLD, L3 HOLD, L4 HOLD, L5 HOLD, L6 HOLD. 455 s. A simulation: nothing was printed and nothing ran on light.
