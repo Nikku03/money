@@ -1,0 +1,58 @@
+Experiment 52: a virtual wave computer. Mode: practice; seed 900.
+
+V1. The waves.
+  (a) energy after a lossless mesh: off by 1.1e-15
+  (b) two slits 30 wavelengths apart, a screen 15,000 away: bright lines at -989.0, -495.0, +0.0, +495.0, +989.0; apart 494.0, 495.0, 495.0, 494.0; the textbook says 500.0; light near the ends of the ring 2.1e-07
+  (c) sent back: off by 5.0e-16
+  V1: FAIL. energy 1.1e-15; line spacing within 1.20% of the textbook; return 5.0e-16.
+
+V2. Any matrix in one pass.
+  8 channels: 28 programmable couplers; worst entry off by 6.6e-16
+  16 channels: 120 programmable couplers; worst entry off by 9.6e-16
+  32 channels: 496 programmable couplers; worst entry off by 1.4e-15
+  64 channels: 2,016 programmable couplers; worst entry off by 1.7e-15
+  any matrix, 16 channels (mesh, 16 attenuators, mesh: 240 couplers): off by 1.9e-15
+  any matrix, 32 channels (mesh, 32 attenuators, mesh: 992 couplers): off by 2.6e-15
+  V2: HOLD. lossless matrices within 1.7e-15, any matrix within 2.6e-15.
+
+V3. A loop that solves equations (16 unknowns).
+  difficulty    10: settled after 255 round trips (bound 284); off the ordinary solution by 1.3e-12; the loop's device as a mesh agrees with its matrix within 1.0e-14 (100 trips)
+  difficulty   100: settled after 2,509 round trips (bound 2,978); off the ordinary solution by 1.1e-11; the loop's device as a mesh agrees with its matrix within 3.6e-14 (100 trips)
+  difficulty 1,000: settled after 22,997 round trips (bound 29,919); off the ordinary solution by 1.0e-10; the loop's device as a mesh agrees with its matrix within 3.3e-15 (100 trips)
+  V3: HOLD. round trips 255, 2,509, 22,997.
+
+V4. A stack of patterned layers that learns to read digits.
+  the stack with 0 masks (0 phases): seen digits 10.5%, unseen 11.6%; share of the light that lands on the detectors 19.3%; 0 s
+  the stack with 1 masks (1,024 phases): seen digits 82.6%, unseen 77.6%; share of the light that lands on the detectors 2.0%; 17 s
+  the stack with 3 masks (3,072 phases): seen digits 98.8%, unseen 94.7%; share of the light that lands on the detectors 0.8%; 22 s
+    masks made wrongly by 0.2, 0.5, 1.0 radians: unseen 96.0%, 76.2%, 14.4%
+    the picture moved sideways by 0.5, 1, 2 wavelengths: unseen 95.6%, 93.3%, 83.8%
+  a straight line: unseen 95.8%; an ordinary small network: unseen 96.9%
+  V4: HOLD. 3 masks 94.7%, no mask 11.6%, 1 mask 77.6%; the straight line 95.8%, the ordinary network 96.9%.
+
+V5. Quantum routines on waves.
+  search among     1,024 channels: 25 passes; light on the marked channel 99.95%; 0.0 s
+  search among    32,768 channels: 142 passes; light on the marked channel 100.00%; 0.1 s
+  search among 1,048,576 channels: 804 passes; light on the marked channel 100.00%; 37.8 s
+  the thread's circuit, 10 units, 4 layers, on 1,024 channels: largest gap from the machine's list 0.0e+00
+  V5: HOLD. the marked channel took the light at all three sizes; the circuit matches.
+
+V6. What the twin costs.
+     65,536 channels:     4.1 ms a layer (62 billionths of a second a channel); energy 1.000000000
+    262,144 channels:    16.8 ms a layer (64 billionths of a second a channel); energy 1.000000000
+  1,048,576 channels:    62.9 ms a layer (60 billionths of a second a channel); energy 1.000000000
+  4,194,304 channels:   318.6 ms a layer (76 billionths of a second a channel); energy 1.000000000
+  multiplying by a 64 x 64 matrix: the twin 55.9 ms, plain multiplication 1.10 millionths of a second: the twin is 50,689 times slower
+  V6: HOLD. time a channel within 1.3 times from 65,536 to 4,194,304 channels; the twin 50,689 times slower than plain multiplication.
+  channels a wave computer needs to hold k tangled units, the twin's time for one layer, and the size at one channel a square micrometre:
+     10 units: 1.02e+03 channels; 7.8e-05 s; 1e-09 square metres
+     20 units: 1.05e+06 channels; 0.08 s; 1e-06 square metres
+     30 units: 1.07e+09 channels; 82 s; 0.0011 square metres
+     50 units: 1.13e+15 channels; 2.7 years; 1.1e+03 square metres
+    100 units: 1.27e+30 channels; 3.1e+15 years; 1.3e+18 square metres (2,486 times the Earth's surface)
+
+V7. Imperfect parts.
+  couplers off by 0.02 radians: likeness to the design at 8, 16, 32, 64 channels: 0.9949, 0.9885, 0.9748, 0.9518
+  V7: HOLD. 0.9949, 0.9885, 0.9748, 0.9518.
+
+Summary: 6 of 7 readings hold: V1 FAIL, V2 HOLD, V3 HOLD, V4 HOLD, V5 HOLD, V6 HOLD, V7 HOLD. 89 s. A simulation: nothing was built and nothing ran on light.
