@@ -1,0 +1,34 @@
+Experiment 56: the CPU, the wave computer and the quantum machine on one job. Mode: practice; seed 900.
+
+The job: docking, as in experiment 55. 2,628 turns, about a million shifts a turn.
+
+T1. Each part on its own.
+  the wave computer: one pass scores 1,061,208 shifts; against 200 of them worked out cell by cell, the worst is off by 3.6e-16 of the largest
+  the quantum machine: 10 units (1,024 rows) and 8 helpers, 25 rounds, 35,370 gates, 36 s;
+    the marked row holds 99.95% of the chance (a blind pick gives 0.10%), the next best 0.00%; the helpers are back at 0 for 100.0% of it
+  the CPU: it must look at all 2,628 turns, one at a time, and holds every number exactly
+  T1: HOLD. the wave pass is off by 3.6e-16 (mark: under 1e-12); the marked row holds 99.95% (mark: 99%); helpers clean 100.0%.
+
+T2/T3/T4. The chain, end to end.
+  1TGS trypsinogen with a pancreatic inhibitor: box 96; the wave computer scored every turn in 1.9 min (2,628 passes)
+    the quantum machine picked the same turn as the CPU in 20 of 20 tries, using a mean of 148 looks against the CPU's 2,628; 0.1 s for all 20
+    after rounding: the plain scan's pose is 21.44 A from the crystal one, the chain's 21.44 A; the two are 0.000 A apart
+  T2: HOLD. the chain and the plain scan land on the same pose, 0.000 A apart at worst (mark: 0.01 A).
+  T3: HOLD. the true best turn found in 20 of 20 at worst (mark: 18), using a mean of 148 looks at worst (mark: 250), against 2,628.
+  the chain spent 2,628 wave passes, the plain scan 2,628: the same, because the oracle can only mark a turn whose score is already known
+  written as gates at 12 units, one Grover round is about 1,786 gates, and the machine would also have to be told all 2,628 scores, one by one
+  wall-clock: the chain 1.9 min, the plain scan 1.9 min
+  T4: HOLD. wave passes 2,628 against 2,628 (mark: no fewer); wall-clock 1.88 min against 1.88 (mark: longer).
+
+T5. A search the quantum machine can do by itself, with no data to load.
+  the rule 'the row's number is 682' needs no data: both reflections are the machine's own gates
+  25 looks against 512 for an average scan of 1,024 rows: 20 times fewer, with 99.95% of the chance on the marked row
+  T5: HOLD. 20 times fewer looks (mark: 10) and 99.95% on the marked row (mark: 99%).
+
+T6. The same search of 4,096 things, each machine's bill.
+  the CPU            : 4,096 looks, 4,096 numbers held
+  the wave computer  : 50 passes, but 4,096 channels of hardware; 99.99% of the light on the marked channel (6 ms)
+  the quantum machine: about 50 looks on 12 units; its hardware grows as the logarithm, the wave computer's as the number itself
+  T6: HOLD. the wave search puts 99.99% of the light on the marked channel in 50 passes (marks: 99%, 60); the quantum machine about 50 looks on 12 units.
+
+Summary: 6 of 6 readings hold: T1 HOLD, T2 HOLD, T3 HOLD, T4 HOLD, T5 HOLD, T6 HOLD. 2.5 minutes. A simulation: nothing ran on light and nothing ran on a real quantum computer.
