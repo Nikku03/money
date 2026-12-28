@@ -1,0 +1,76 @@
+Experiment 58: the smallest living cell, JCVI-syn3A, moving in time. Mode: practice.
+
+L1. The parts, as our reader assembled them from the authors' files.
+  chemistry: 175 reactions; with the loading of transfer RNAs 288 substances followed
+  genes: 455 for proteins, 29 for transfer RNAs, 2 ribosomal operons; the chromosome as 225 + 268 stretches, 543,054 letters
+  cells lived: 10 (4 untreated), each for 120 minutes of its life, seeds from 900001
+
+L2. The first two minutes against the authors' own saved run (their example notebook), all untreated cells.
+             theirs   ours, middle cell           ours, range
+  PGI         0.808               0.765         0.749 to 0.807   mM a second
+  PFK         0.853               0.753         0.711 to 0.790   mM a second
+  FBA         0.709               0.707         0.669 to 0.762   mM a second
+  TPI         0.705               0.692         0.660 to 0.761   mM a second
+  GAPD        1.409               1.265         1.241 to 1.523   mM a second
+  ATP at 1 and 2 minutes: theirs 3.30 and 3.20 mM; ours 3.33 and 3.79. Free DnaA at 2 minutes: theirs 107 of 148; ours 101 to 133 (middle 124)
+
+L3. Cells that stay alive. In the paper 33 of 207 cells (16%) ran out of the sugar-burning intermediate PEP, which stops sugar uptake for good;
+    its figures are for the 174 healthy ones. A cell counts as dead here when its sugar burning has stopped at a minute mark.
+                                                    seed   died  copy starts  copy done  2nd round  volume x2  surface x2  DNA end  proteins  messages
+  untreated                                       900001      -          5.9       57.5       65.3       72.7       105.5     3.32      2.41       475
+  untreated                                       900002      -          2.0       77.5      103.1       63.1        92.1     2.63      2.46       328
+  untreated                                       900003   70.0          9.2       66.1          -       66.5           -     2.00      1.77         1
+  untreated                                       900004      -          4.7       66.9       71.0       68.7       101.3     3.05      2.58       504
+  thymidylate kinase blocked 50%                  900101      -         10.2       71.1       74.5       64.3       104.0     2.84      2.46       406
+  thymidylate kinase blocked 90%                  900201      -         19.5       83.2       87.3       69.5       103.2     2.37      2.34       358
+  thymidylate kinase blocked 99%                  900301      -          7.5          -          -       69.2       110.2     1.20      1.92       175
+  thymidylate kinase blocked 99%                  900302      -         32.3          -          -       70.6       113.7     1.16      1.90       164
+  deoxyribose-phosphate aldolase blocked 99%      900401   63.0          6.5          -          -       62.6           -     1.97      1.69         0
+  deoxyribose-phosphate aldolase blocked 99%      900402      -         13.7       75.2       96.5       64.5        95.0     2.99      2.47       384
+  untreated cells alive at 120 minutes: 3 of 4; they died at minute 70.0
+
+L4. Growth. The paper's cells: volume doubles at 56 to 72 minutes (mean 64), surface at 88 to 112 (mean 97).
+  ours: volume doubles at 63.1 to 72.7 (middle 68.7) minutes, surface at 92.1 to 105.5 (middle 101.3)
+
+L5. Copying the DNA. The paper's cells: copying starts at 3 to 36 minutes (mean 10), is done at 56 to 90 (mean about 70);
+    141 of 174 start a second round at 58 to 110 minutes (mean 82); DNA at the end 2.8 chromosomes' worth on average, 3.8 at most.
+  ours: copying starts at 2.0 to 5.9 (middle 4.7) minutes, is done at 57.5 to 77.5 (middle 66.9) (0 cells not done by 120 minutes)
+  a second round starts in 3 of 3 cells, at 65.3 to 103.1 (middle 71.0) minutes; DNA at the end 2.63 to 3.32 (middle 3.05) chromosomes' worth, mean 3.00
+
+L6. Proteins. The paper: about 77,000 at the start; at 105 minutes 350 of 452 proteins (77%) stand at 1.75 to 2.25 times their start.
+  ours: all proteins together at 105 minutes are 2.07 to 2.27 (middle 2.22) times the start
+  proteins inside 1.75 to 2.25 times: 37% when each protein is averaged over the cells (170 of 455); in single cells 28 to 30 (middle 30)%
+  the averaged proteins run from 1.00 to 153.03 times their start, the middle one 2.07
+  messages (RNA copies of genes) in a cell: 118 to 158 (middle 136) after a minute, 328 to 504 (middle 475) at the end (the paper: 150 on average at the start)
+
+L7. The energy books, a second, over minutes 2 to 10 (middle cell). The paper's figures in brackets.
+  glucose taken up: 16,875 molecules (15,000)
+  ATP made: 37,708, of it 37,708 by the two sugar-burning steps (about 35,000 at first; 45,000 at most)
+  ATP spent inside the chemistry: 33,004; the largest single user is the step PFK with 49% (75%); the ATP synthase running backwards 10% (about 10%)
+  pumping things in: 5,832 ATP (about 5,000); loading transfer RNAs: 3,145 ATP (about 2,500)
+  reading genes and clearing messages: 1,348 ATP; making proteins: 6,100 GTP for 3,040 amino acids joined
+
+L8. The pools over the two hours (mM; middle cell at each time). The paper: ATP and GTP keep rising; UTP and CTP stay roughly level;
+    phosphate and pyrophosphate swing the most; the DNA letter dATP runs low and slows the copying.
+    minute      ATP      GTP      UTP      CTP     dATP     dTTP       Pi      PPi  loaded tRNA   unpaid
+         1     3.30     1.89     3.65     1.09     0.34     0.40     3.47     0.34          95%        0
+        10     5.57     3.69     1.24     2.61     0.96     1.13     0.61     0.00          99%        0
+        30     8.28     4.28     0.19     2.28     0.38     0.00     1.26     0.05          98%     1771
+        60    14.31     7.01     3.06     3.83     0.00     1.74    13.87     3.38          97%      453
+        90    25.21    14.55     3.31     7.89     2.71     6.57    20.06     5.14          96%       79
+       120    33.75    18.67     7.90     9.55     0.13    11.59    58.34    58.64          97%        0
+  the highest ATP at the end among the cells: 56 mM; pyrophosphate at the end: 0 to 128 (middle 59) mM
+
+L9. A drug test in the computer: block one enzyme and let the cell live. Thymidylate kinase (gene 0045) is the one gate to the DNA letter T;
+    the laboratory finds the gene essential. Deoxyribose-phosphate aldolase (gene 0732) the laboratory finds dispensable. Cells alive at the end only.
+                                                   alive  DNA copied              done (min)  DNA at end  surface x2 (min)  proteins at end
+  untreated                                       3 of 4      3 of 3    57 to 77 (middle 67)        3.05             101.3             2.46
+  thymidylate kinase blocked 50%                  1 of 1      1 of 1    71 to 71 (middle 71)        2.84             104.0             2.46
+  thymidylate kinase blocked 90%                  1 of 1      1 of 1    83 to 83 (middle 83)        2.37             103.2             2.34
+  thymidylate kinase blocked 99%                  2 of 2      0 of 2                   never        1.18             111.9             1.91
+  deoxyribose-phosphate aldolase blocked 99%      1 of 2      1 of 1    75 to 75 (middle 75)        2.99              95.0             2.47
+
+L10. Time. One cell's two hours took 214 to 305 (middle 273) seconds of one core here (26 times faster than the cell lives); 160,541 gene and DNA events in the middle living cell;
+    all 10 cells, four at a time: 14.1 minutes. The paper: roughly 4 hours a cell for its own program.
+
+Practice pass: no verdicts.
