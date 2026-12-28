@@ -1104,3 +1104,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   on the right detector; a neuron out of line 40.64%; sturdy 88.54% in place and 82.72% as printed; a
   straight line 92.49%, an ordinary small network 97.15%.
 - Memory notes: "Experiment 54" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 docking proteins with the wave computer (quantum machine thread, experiment 55)
+
+- The person: "Expand it more and try protein binding". Before it, "In simple" on experiment 54.
+- `research/quantum/bind_run.py` (declared 1ea6055): the classic Fourier-correlation docking of
+  Katchalski-Katzir and others (1992) in the wave computer's terms, on ten enzyme-inhibitor complexes from
+  the public RCSB site (files kept in the scratchpad, checksums in the file), four of them also unbound.
+  Two practice passes on two complexes outside the run are kept as they ran.
+- Practice found three things before the declaration: a lens built from the wave model's own propagation
+  does not Fourier-transform at these apertures; the first turn set never reached the crystal turn; and a
+  blind search can break under hardware that a single correlation shrugs off.
+- Run once, 9 of 10: the crystal position wins out of a million shifts for all ten and 1,123 times faster
+  than one at a time; blind, a hit in the top hundred for 7 of 10 and first for 5 of 10; unbound 0 of 4;
+  the filter needs 12 bits and the lens half the frequencies. E10 FAILED: on 2PTC poor hardware gave the
+  same answer as good hardware, where in practice on 1TGS it had not.
+- Memory notes: "Experiment 55" under the quantum machine. No Drive upload, as before.

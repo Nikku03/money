@@ -2350,6 +2350,49 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     An ordinary small network reads the same digits better (97%) and is trained in seconds; what light
     would add is speed and no power, and that needs a printed device, which was not made. Nothing was
     printed and nothing ran on light; nothing here is new to science.
+- Experiment 55, docking proteins with the wave computer (2026-12-28; `research/quantum/bind_run.py`,
+  declared in 1ea6055, output `out/bind_run.out`, practice `out/bind_practice.out` and
+  `out/bind_practice2.out`). The person: "Expand it more and try protein binding". The problem is which way
+  two proteins lock together, and it is the wave computer's natural job: the standard method
+  (Katchalski-Katzir, Shariv, Eisenstein, Friesem, Aflalo and Vakser, PNAS 89, 2195 (1992)) scores every
+  relative position at once with a Fourier correlation, a lens does a Fourier transform in one pass of
+  light, and their paper says plainly it could be done optically. Ten enzyme-inhibitor complexes from the
+  public RCSB site, each poured into 1.2 A cells (the big one a skin worth +1 and a core worth -15, the
+  small one 1 where its atoms sit), 2,628 turns every 20 degrees, the ligand handed over turned at random,
+  a hundred places kept 5 A apart, the ten best rounded with 26 small turns. A hit is within 5 A of the
+  crystal pose. Run once (56 minutes): **9 of 10 readings hold.**
+  - The machinery works: given the crystal turn, one correlation picks the crystal position out of 0.6 to
+    1.7 million shifts for all ten complexes, and it is **1,123 times faster** than scoring those shifts one
+    at a time (60 thousandths of a second against 1.1 minutes). A whole complex is 3.3 billion placements.
+  - Blind, on the bound structures: a hit among the hundred best for **7 of 10**, among the ten best for 5
+    of 10, and ranked **first after rounding for 5 of 10** (2PTC 2.09 A, 1PPE 2.25, 1CGI 0.45, 2SNI 1.95,
+    1UDI 1.08). Missed outright: 1CHO, 1ACB, 1AVX; 2SIC came 20th and 1BRS 19th of the hundred.
+  - On the honest test, each side taken from its own separate structure: **0 of 4**, against 4 of 4 for the
+    same four as bound structures. A protein changes shape a little when it binds, and shape alone cannot
+    bridge that.
+  - What a built correlator would need: its filter must hold about 12 bits (at 8 bits the crystal position
+    is lost for 9 of 10; at 12 and 16 it is kept for 10 of 10; the classic phase-only filter loses all 10,
+    because this score counts overlap, which is amplitude). Its lens must be wide: cut to half the grid's
+    frequencies all ten still win, cut to a quarter all ten are lost.
+  - E10 FAILED, and informatively. Practice on 1TGS showed a whole blind search breaking under a 12-bit
+    filter with 1% detector noise (29.60 A against 1.32 A with no limits) while both passed a single
+    correlation, so the run declared that the same would happen on 2PTC. It did not: 2PTC gave 2.09 A under
+    good hardware, poor hardware and no limits alike. How good the hardware must be depends on how clear
+    the winner is: where the right answer wins outright, crude hardware suffices; where it sits eighth
+    among near-equal answers, the largest of a million detector-noise draws is enough to reorder them.
+  - Limits: shape only, no electric charge, no water, no flexibility; the skin and core were tuned on two
+    practice complexes (1TGS, 1CSE) that are not in the run; 20-degree turns, so even a perfect search is
+    0.6 to 2.9 A out before rounding; ten complexes of one easy family; the correlator's limits are
+    modelled, not measured on a bench; the first attempt to build the lens from the wave model's own
+    propagation did not reproduce a Fourier transform at these apertures (the small-angle approximation
+    behind "a lens Fourier-transforms" breaks when an N-point grid maps onto an N-point grid), so the
+    textbook far-field relation is used; nothing ran on light.
+  - How to say it: a lens scores every way two proteins can sit against each other at once, and that part
+    is real and about a thousand times faster than doing it one at a time. The hard part is not the speed:
+    with the shapes taken from the answer (both sides cut out of the solved complex) this finds the right
+    fit about half the time, and with the shapes as they are actually measured apart, never. What docking
+    needs is better scoring (charge, water, give in the structures), which is arithmetic a lens does not
+    do. Never present this as a docking method or as a wave computer doing biology.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
