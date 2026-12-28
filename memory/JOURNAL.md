@@ -1133,3 +1133,18 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   (nothing to load) the machine wins 20 to 1 on its own gates; for a search of 4,096, light needs 4,096
   channels where the quantum machine needs 12 units.
 - Memory notes: "Experiment 56" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-28 the smallest living cell as a balance sheet (quantum machine thread, experiment 57)
+
+- The person: "i don't expect at atom level, only specific places need atom level resolution, for most of
+  the part, we work at pharma level." Answered: that is how the field does it, and the limit for a human
+  cell is missing measurements, not computing. Then: "try it on syn3a cell first see if we can simulate
+  that."
+- Downloaded as data (scratchpad, not git): the genome from NCBI, the eLife 2019 supplementary files, and
+  the authors' Zenodo archive of the later model with rates (read as text, never run).
+- `research/quantum/cell_run.py` (declared d78d5e3): flux balance analysis on our own solver. Run once, 9 of
+  9: the paper's doubling time to the last digit (2.0244 hours; the living cell about 105 minutes), its
+  verdict for 155 of 155 gene deletions, its table against the laboratory exactly (88% right, no gene
+  wrongly called needed, 18 missed), its one lethal pair, its capacity counts; all in 5 seconds.
+- Next: the same cell moving in time (the authors' model with rates), as experiment 58.
+- Memory notes: "Experiment 57" under the quantum machine. No Drive upload, as before.

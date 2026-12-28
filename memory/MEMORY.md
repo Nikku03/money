@@ -2437,6 +2437,49 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     quantum machine pays only when it can work out what it is looking for by itself; the moment it has to
     be told measured numbers, the telling costs more than the looking saves. Never present this as a
     quantum speed-up for docking.
+- Experiment 57, the smallest living cell as a balance sheet (2026-12-28; `research/quantum/cell_run.py`,
+  declared in d78d5e3, output `out/cell_run.out`, practice `out/cell_practice.out`). The person, told that a
+  whole human cell is out of reach but the simplest bacterium has been done: "try it on syn3a cell first see
+  if we can simulate that." JCVI-syn3A is the laboratory-built bacterium with the smallest genome of any
+  cell that grows by itself. Its published parts list was downloaded as data (outside git, scratchpad
+  `syn3a_data/` and `syn3a_zenodo/`): the genome (NCBI CP016816.2), the metabolic network, the laboratory
+  table of which genes the cell cannot lose and the enzyme capacities (Breuer and others, eLife 2019,
+  supplementary files 3, 7 and 9), and the authors' whole archive of their later model with rates (Zenodo
+  10.5281/zenodo.5780120, 203 MB: 300 KB of rate constants and their program, read as text, never run).
+  This first level is flux balance analysis on our own solver (scipy): what the cell must do to keep every
+  substance made as fast as it is used, growing as fast as its food allows. Run once: **9 of 9 readings
+  hold**, in 5.0 seconds.
+  - The parts list is the published one: 493 genes (452 for proteins, 38 for RNA, 3 broken) on 543,379
+    letters; 338 reactions, 304 substances, 155 genes.
+  - Growth: one doubling in 2.0244 hours, the paper's figure to the last digit. The living cell takes
+    about 105 minutes, so the model is 16% slow.
+  - One gene out at a time, all 155: the paper's own verdict for 155 of 155 (123 lethal). Against the
+    laboratory, on the 153 that can be scored: needed in both 101; model says needed, the cell lives but
+    grows badly 22; model says dispensable but the laboratory says essential 4, grows badly 14; dispensable
+    in both 12; **never** needed in the model and dispensable in the laboratory. Right for 135 of 153
+    (88%) when "grows badly" counts as needed, 83% when it does not: the paper's Table 4 exactly.
+  - Two genes at a time among the 32 dispensable ones (496 pairs): one lethal pair, the two amino acid
+    permeases 0876 and 0878, as the paper reports.
+  - Capacity (copies of an enzyme times how fast one copy works): 103 reactions have one, 84 carry flux,
+    19 are asked for more than their capacity (the paper: 105, 86, 19).
+  - Room to spare, which is what a drug must overcome: of 54 reactions of needed genes that the cell
+    cannot do without and that have the capacity, 94% keep full growth with half the enzyme blocked, 78%
+    with nine tenths blocked, 46% with 99% blocked; the middle one tolerates 98%. Least room:
+    phosphoglycerate mutase 25%, the methionine-tRNA enzyme 48%, FTHFCL 49%, the tyrosine-tRNA enzyme 50%,
+    enolase 53%. This is the model's output and is not tested against anything.
+  - Corrections to the file's own wording: its "known before the run" says 114 deletions were lethal "by
+    growth alone" in the probe; the run shows what they were: 113 leave no balanced state at all and 10
+    close a reaction the model says must run (the eight parts of the proton pump, the protein-turnover
+    gene and 0799). The verdicts do not change.
+  - Limits: a reproduction of the authors' model, not a finding; C2 to C5 had been seen in a probe before
+    the declaration (said in the file), C6 to C9 had not; a balance sheet has no time, amounts or doses,
+    and cannot tell a sick cell from a healthy one, which is where all 18 of its misses are; the 155 genes
+    are a third of the genome; growth rests on measured food uptake and an energy cost the authors fitted;
+    capacities use turnover numbers from other organisms.
+  - How to say it: yes, the simplest cell's chemistry can be simulated here, in seconds, and it matches the
+    laboratory's gene-by-gene test 88% of the time, never wrongly calling a gene needed. It is the
+    published model run on our own solver, at the level of a balance sheet. The next level is the same
+    cell moving in time.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

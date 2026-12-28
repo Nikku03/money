@@ -1,0 +1,46 @@
+Experiment 57: the smallest living cell, JCVI-syn3A, as a balance sheet. Mode: run.
+
+C1. The parts list.
+  the genome file: 543,379 letters, 496 gene entries; the laboratory table: {'CDS': 452, 'manip': 3, 'ncRNA': 2, 'pseudo': 3, 'rRNA': 6, 'tRNA': 29, 'tmRNA': 1, 'misc_binding': 2}
+  so 493 genes: 452 for proteins, 38 for RNA (29 transfer, 6 ribosomal, 3 other), 3 broken; plus 3 put in for handling the genome in yeast
+  the network (iMB155_elife.xml): 338 reactions, 304 substances, 155 genes; 124 reactions have no gene
+  C1: HOLD. 493 genes (452 + 38 + 3), 543,379 letters; 338 reactions, 304 substances, 155 genes (published: 493; 452, 38, 3; 543,379; 338, 304, 155).
+
+C2. Growth of the balanced cell.
+  fastest balanced growth 0.34239 per hour: one doubling in 2.024 hours (121 minutes), worked out in 7 ms
+  the paper's model: 2.02 hours. Measured in the laboratory: about 105 minutes, so this network is 16% slower than the living cell
+  C2: HOLD. 2.0244 hours against the paper's 2.02 (mark: within 1%).
+
+C3-C5. One gene out at a time.
+  123 of 155 deletions are lethal: 0 leave no growth, 113 leave no balanced state, 10 close a reaction the model says must run (0394, 0789, 0790, 0791, 0792, 0793, 0794, 0795, 0796, 0799); 0.6 s
+  deletions that change the doubling time without killing: 0886 2.03 h, 0747 2.04 h, 0227 3.22 h, 0228 3.22 h, 0229 3.22 h, 0230 3.22 h
+  C3: HOLD. the same verdict as the paper's own for 155 of 155 genes (mark: 153).
+  against the laboratory, 153 genes (two the paper sets aside because their reactions cannot run in the model):
+                                   model: needed  model: dispensable
+    lab: essential                           101                   4
+    lab: lives, grows badly                   22                  14
+    lab: dispensable                           0                  12
+    right for 135 of 153 (88%) when 'grows badly' counts as needed; 83% when it counts as dispensable
+  C4: HOLD. right for 88.2% (mark: 85%); genes called needed that the laboratory found dispensable: 0 (mark: 0).
+  C5: HOLD. 18 genes the model calls dispensable are needed in the laboratory (4 essential, 14 grow badly) (mark: at least 15).
+
+C6. Two genes out at a time, among those dispensable one by one.
+  32 genes, 496 pairs tried in 3.2 s; lethal together: [('0876', '0878')]
+  C6: HOLD. 1 lethal pair(s): [('0876', '0878')] (the paper: only 0876 with 0878).
+
+C7. Does each enzyme have the capacity for what the balance asks of it?
+  capacities for 103 reactions; 84 carry flux in the thriftiest balanced state; 19 are asked for more than their capacity
+  the tightest (capacity as a share of what is asked): ADK1 0.003, ASPTRS 0.043, FBA 0.054, THRTRS 0.064, ACPS 0.068, GUAPRT 0.074
+  C7: HOLD. 103 with a capacity, 84 carrying flux, 19 over capacity (the paper: 105, 86, 19; marks: within 3, 6, 5).
+
+C8. Room to spare: how much of an enzyme can be blocked before growth is touched.
+  54 reactions of needed genes carry a flux the cell cannot do without and have the capacity for it
+  share that keep full growth with half the enzyme blocked: 94%; with nine tenths blocked: 78%; with 99% blocked: 46%; the middle one tolerates 98%
+  least room (a blocker bites soonest): PGM 25%, METTRS 48%, FTHFCL 49%, TYRTRS 50%, ENO 53%, PHETRS 61%, ATPase 69%, NCTPPRT 73%
+  most room: NNATr 99.98%, GLYK 99.99%, PYK8 100.00%, BPNT 100.00%, PYK7 100.00%
+  C8: HOLD. 94% keep full growth at half blocked (mark: more than 50%), 78% at nine tenths blocked (mark: 25%).
+
+C9. Time: the whole of it took 5.0 s on this machine (0.6 s single deletions, 3.2 s pairs, 1.0 s capacities).
+  C9: HOLD. 5.0 s (mark: under 120).
+
+Summary: 9 of 9 readings hold: C1 HOLD, C2 HOLD, C3 HOLD, C4 HOLD, C5 HOLD, C6 HOLD, C7 HOLD, C8 HOLD, C9 HOLD. The authors' published model on our own solver: a reproduction, not a discovery. Nothing here moves in time.
