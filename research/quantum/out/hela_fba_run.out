@@ -1,0 +1,86 @@
+Experiment 61: a human cancer cell (HeLa) as a balance sheet (seed 61)
+
+H1 The model works
+   Recon3D (BiGG Models): 10600 reactions, 5835 substances, 2247 genes; sha256 aba925f17547a42f
+   the defined medium: 48 substances may be taken up (0 names not in the model); every by-product may leave
+   ways in or out of the model shut except the medium: 1758 of 1806 boundary reactions
+   the cell grows at 5.9150 (its own units) on this medium
+   without oxygen it grows at 0.0000; of the 9 amino acids a human cannot make, it cannot do without 9
+   the HeLa column of the expression table, as a fingerprint: GAPDH 1185.0, ACTB 2413.0, HBB 0.0, ALB 0.1, MYOD1 0.0
+   -> H1 the model and the data are what they should be: it grows, needs air and all 9 essential amino acids, and the column looks like HeLa: HOLDS
+
+The cells' own answer: CRISPR screens of HeLa (BioGRID ORCS 1.1.17)
+   screen 17    Hart 2015, Toronto knockout library  17609 genes,  1693 called needed for growth
+   screen 1787  Bortolomeazzi 2021, library A        17492 genes,  2024 called needed for growth
+   screen 1788  Bortolomeazzi 2021, library B        17492 genes,  2414 called needed for growth
+   of the model's 2247 genes, 2063 were tested in all three screens; 185 are needed for growth in at least two (9.0% of them)
+
+H2 The ceiling: how well the real screens agree with each other (on those 2063 genes)
+   screen 17    against screen 1787 : of 169 called needed by the first, 95 are also called by the second (56%, 5.6 times the 10.0% base rate)
+   screen 17    against screen 1788 : of 169 called needed by the first, 103 are also called by the second (61%, 4.7 times the 12.8% base rate)
+   screen 1787  against screen 1788 : of 206 called needed by the first, 177 are also called by the second (86%, 6.7 times the 12.8% base rate)
+   so a perfect model could reach about 6.7 times the base rate here, not more
+   -> H2 the truth is not a clean yardstick: the real screens agree with each other under 20 times the base rate: HOLDS
+
+Deleting genes one at a time (2063 genes, all that are covered)
+      gene 400 of 2063, 170 s
+      gene 800 of 2063, 340 s
+      gene 1200 of 2063, 523 s
+      gene 1600 of 2063, 695 s
+      gene 2000 of 2063, 878 s
+   the plain human model: 906 s (0.44 s a gene)
+   switching off the 527 model genes with no reading at all in HeLa shuts 889 reactions; the cell then grows at 3.2317
+      gene 400 of 2063, 139 s
+      gene 800 of 2063, 273 s
+      gene 1200 of 2063, 410 s
+      gene 1600 of 2063, 542 s
+      gene 2000 of 2063, 677 s
+   the HeLa-tailored model: 698 s
+
+H3 The model ranks the genes by how much growth it loses without them. How many of the top ones do the cells need?
+   the plain model: top 25  12 of 25 (48%, 5.4 times)   top 50  24 of 50 (48%, 5.4 times)   top 100 31 of 100 (31%, 3.5 times)   top 200 36 of 200 (18%, 2.0 times)
+   the HeLa  model: top 25  15 of 25 (60%, 6.7 times)   top 50  19 of 50 (38%, 4.2 times)   top 100 29 of 100 (29%, 3.2 times)   top 200 37 of 200 (18%, 2.1 times)
+   but the model has any opinion at all about only 74 of 2063 genes (plain) and 62 (HeLa-tailored): deleting any other changes nothing at all,
+   so below that depth the ranking is a tie and the list is no better than chance.
+   calling a gene needed outright (growth falls below a tenth): the plain model names 14; 6 of them the cells need (43%)
+   calling a gene needed outright (growth falls below a tenth): the HeLa  model names 27; 15 of them the cells need (56%)
+   -> H3 the top of the plain model's list is enriched: at top 25, at least 3 times the base rate: HOLDS
+
+H4 Is that chance (the cells' answers shuffled 500 times, the same list lengths)
+   top 25 : really 12; shuffled the middle is 2.0 and the best of 500 is 8; share of shuffles that do as well 0.000
+   top 100: really 31; shuffled the middle is 9.0 and the best of 500 is 17; share of shuffles that do as well 0.000
+   -> H4 not chance: at top 25 fewer than 5% of shuffles do as well: HOLDS
+
+H5 Against rules that use no chemistry
+   busiest in the cell (most reactions):  top 25   0 (0%, 0.0 times)   top 50   0 (0%, 0.0 times)   top 100  1 (1%, 0.1 times)   top 200  5 (2%, 0.3 times)
+   most read in HeLa (highest reading):   top 25   5 (20%, 2.2 times)   top 50  17 (34%, 3.8 times)   top 100 35 (35%, 3.9 times)   top 200 60 (30%, 3.3 times)
+   -> H5 the chemistry earns its place: at top 25 the plain model beats both simple rules: HOLDS
+
+H6 Does tailoring to HeLa help
+   at top 100: plain 3.5 times the base rate, HeLa-tailored 3.2 times
+   -> H6 tailoring to HeLa does not do worse: at top 100, within a tenth of the plain model or better: HOLDS
+
+H7 Where it is wrong
+   of the top 25, the cells do not back 13 (52%)
+   genes the cells need that the model has no opinion about at all: 156 of 185 (84%)
+   a few it calls needed and the cells do not: SPTLC1, DHFR, KDSR, GPD1, LCAT, LIPA, SPTLC3, SPTLC2, SUCLG1, UQCR11, UQCRB, UQCRH
+   a few the cells need and it misses: NAMPT, CDIPT, ATP5H, PMVK, B3GNT2, MGEA5, AHCYL1, NUDT5, B4GALT7, PTPMT1, SLC25A26, TBCB
+   of those 13, a fourth HeLa screen kept out of the truth set calls 0 needed
+   the 14 the plain model names outright: SPTLC1, DHFR, DHODH, KDSR, GPD1, LCAT, LIPA, CRLS1, SPTLC3, TYMS, UMPS, CAD, PGS1, SPTLC2
+   -> H7 reported: HOLDS
+
+H8 Beside the minimal cell (experiment 57)
+   agreement gene by gene: 91%. Saying "no gene is needed" would score 91%, so agreement says nothing here.
+   the minimal cell had 91 of its 452 genes needed (20%); HeLa has 9% of these metabolic genes needed, so the two numbers are not comparable.
+   -> H8 reported: HOLDS
+
+Marks: 8 of 8 hold
+   yes   H1 the model and the data are what they should be: it grows, needs air and all 9 essential amino acids, and the column looks like HeLa
+   yes   H2 the truth is not a clean yardstick: the real screens agree with each other under 20 times the base rate
+   yes   H3 the top of the plain model's list is enriched: at top 25, at least 3 times the base rate
+   yes   H4 not chance: at top 25 fewer than 5% of shuffles do as well
+   yes   H5 the chemistry earns its place: at top 25 the plain model beats both simple rules
+   yes   H6 tailoring to HeLa does not do worse: at top 100, within a tenth of the plain model or better
+   yes   H7 reported
+   yes   H8 reported
+time in all 1609 s

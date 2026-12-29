@@ -2659,6 +2659,47 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   this is finding blobs, not recognising ribosomes, and that the scientists' list and ours agree only in
   part. Never say it found the ribosomes "as the scientists did", never give a count of ribosomes as
   ours, and never say it ran on light or that the wave computer made it fast.
+- Experiment 61, a human cancer cell (HeLa) as a balance sheet (2026-12-29; `research/quantum/hela_fba.py`,
+  `hela_fba_run.py`, declared in ef5c59f, output `out/hela_fba_run.out`, practice `out/hela_fba_practice.out`).
+  The person: "ok, try on HeLa cell line", after the layered plan for simulating a cell. Only the first layer is
+  possible for a human cell: the balance sheet, the question experiment 57 asked of the minimal cell. There is no
+  published whole-cell model of any human cell, so the layers above (time, three dimensions) were not attempted.
+  All data public, none in git: the chemistry is Recon3D (BiGG Models; 10,600 reactions, 5,835 substances, 2,247
+  genes); the food is a defined cell-culture medium written as 48 substances; what HeLa switches on is the HeLa
+  column of Expression Atlas E-MTAB-2770; the truth is three genome-wide CRISPR growth screens of HeLa in BioGRID
+  ORCS 1.1.17 (screens 17, 1787, 1788; a gene is needed when two of the three say so), with a fourth (1749) held
+  out. Method: flux balance analysis, one gene deleted at a time, genes RANKED by how much growth is lost.
+  Run once, 8 of 8 marks:
+  - The model behaves: it grows only with oxygen and cannot do without any of the 9 amino acids a human cannot
+    make; the expression column reads like HeLa.
+  - The ceiling first: the three real screens agree with each other only 56%, 61% and 86% (4.7 to 6.7 times the
+    9% base rate). No model can beat that here.
+  - At the top of its list the model is at that ceiling: of its top 25 genes by growth lost, 12 are genes HeLa
+    needs (48%, 5.4 times the base rate); top 50 24 (48%, 5.4 times); top 100 31 (3.5 times). Shuffling the
+    cells' answers 500 times never came close (best of 500 at top 25 was 8 against 12).
+  - The 14 it names outright: SPTLC1, DHFR, DHODH, KDSR, GPD1, LCAT, LIPA, CRLS1, SPTLC3, TYMS, UMPS, CAD, PGS1,
+    SPTLC2; 6 of the 14 are backed by the cells. DHFR, TYMS, UMPS, CAD and DHODH are the targets of methotrexate,
+    fluorouracil and the like, which is the chemistry working, not a find.
+  - The big failure: the model has an opinion about only 74 of 2,063 genes. Deleting any of the other 1,989
+    changes nothing at all, and 156 of the 185 genes HeLa needs (84%) are among them.
+  - Ranking genes by how much HeLa reads them, with no chemistry at all, held 5 of its top 25 (2.2 times) but
+    beat the model from top 100 down (3.9 against 3.5 times). Ranking by how many reactions a gene serves was
+    useless (0 of 25).
+  - Tailoring to HeLa (switching off the 527 genes with no reading at all) was a wash: 6.7 times at top 25,
+    3.2 at top 100. Any stricter cut kills the model outright; real methods add a gap-filling step, not built.
+  - Agreement gene by gene is 91%, and saying "no gene is needed" also scores 91%: do not quote accuracy here.
+  Limits: a balance sheet has no time, place, amounts or regulation; Recon3D is generic human metabolism, not a
+  HeLa model (HeLa's extra chromosomes and copy-number changes are absent); metabolism is 2,247 of HeLa's roughly
+  20,000 genes; CRISPR screens are noisy and disagree; the expression file was downloaded in pieces and 4,750 of
+  62,864 lines were repeats, dropped keeping the first of each gene; the wave computer and quantum machine were
+  not used at all (a balance sheet is a linear program, a third of a second a solve); flux balance analysis and
+  single-gene deletion are textbook. HeLa cells come from a tumour taken from Henrietta Lacks in 1951 without her
+  knowledge or consent; everything used is public, aggregate and about the cell line's chemistry.
+  How to say it: yes, a human cancer cell can be done at the balance-sheet level, and the top of its list is as
+  good as two real CRISPR screens are with each other. But it has nothing to say about 96% of the genes, and it
+  misses 84% of the ones HeLa really needs, so it is a shortlist of suspects and not a map of what the cell
+  needs. Never quote the 91% agreement (saying "nothing is needed" scores the same), never present the drug
+  targets in its list as a discovery, and never say the wave or quantum machine helped: they were not used.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

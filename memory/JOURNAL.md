@@ -1204,3 +1204,18 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Afterwards, not declared: a map for each layer (262 against 254) and a sideways scale for each layer do
   not mend the middle layers; 58 of their 503 land outside our ellipse, 39 in the middle layers.
 - Memory notes: "Experiment 60" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-29 HeLa as a balance sheet (quantum machine thread, experiment 61)
+
+- The person: "ok, try on HeLa cell line". New files `research/quantum/hela_fba.py` and `hela_fba_run.py`
+  (readings H1 to H8, declared ef5c59f after two practice passes). Public data pulled to the scratchpad:
+  Recon3D from BiGG Models, the HeLa column of Expression Atlas E-MTAB-2770, and the BioGRID ORCS 1.1.17 human
+  CRISPR screens (725 MB), none of it in git. DepMap was not used: it is behind a bot check.
+- Run once (27 minutes, 2,063 genes twice over): 8 of 8 marks. Top 25 by growth lost held 12 genes HeLa needs
+  (48%, 5.4 times the base rate), which is where two real HeLa screens sit with each other (4.7 to 6.7 times).
+  But the model has an opinion about only 74 of 2,063 genes and misses 84% of the needed ones. A pure
+  expression ranking beat it from top 100 down. Tailoring to HeLa was a wash.
+- The trap caught in practice: Recon3D ships with all 1,560 exchanges and 140 sinks open, so the cell grew at
+  368 and nothing was ever essential. Shutting all 1,806 boundary reactions and opening only the 48-substance
+  medium gave a model that needs oxygen and all 9 essential amino acids.
+- Memory notes: "Experiment 61" under the quantum machine. No Drive upload, as before.
