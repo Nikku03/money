@@ -1,0 +1,155 @@
+{
+ "asof": "2026-12-28",
+ "at": "2026-12-29T13:32:33Z",
+ "calls": [
+  "ca66147f"
+ ],
+ "case_sha": "937ad442a2ea8364",
+ "check": "2026-12-29T1332Z",
+ "claims_noted": 1,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin -1.6% since the close (its usual day: 3.0%)"
+  },
+  "h:UNFI": {
+   "text": "UNFI against the market, last sessions: 12-21 +1.4%, 12-22 -2.3%, 12-23 +0.1%, 12-24 -0.9%, 12-28 -0.7%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) -0.2%, Russell 2000 (IWM) -0.1%, S&P 500 futures -0.1%, VIX +2.7% (before the open)"
+  },
+  "m:ACM": {
+   "text": "ACM (AECOM; Services-Engineering Services) +8.8% since the close (overnight), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:AVAH": {
+   "text": "AVAH (Aveanna Healthcare Holdings, Inc.; Services-Home Health Care Services) +6.6% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:EBF": {
+   "text": "EBF (ENNIS, INC.; Manifold Business Forms) -4.5% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:MRSH": {
+   "text": "MRSH (MARSH & MCLENNAN COMPANIES, INC.; Insurance Agents, Brokers & Service) +4.8% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:UNFI": {
+   "text": "UNFI (UNITED NATURAL FOODS INC; Wholesale-Groceries, General Line) -15.0% since the close (before the open), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "p:AVAH~PNTG": {
+   "text": "AVAH and PNTG: market-adjusted daily returns correlated 0.48 over the last 250 sessions; PNTG +3.5% since the close"
+  },
+  "s2": {
+   "text": "2026-12-28T23:50Z finance.yahoo.com: /C O R R E C T I O N - S&P Dow Jones Indices/ -- S&P Dow Jones Indices will make the following changes to the S&P 500, S&P MidCap 400, S&P SmallCap 600:",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss"
+  },
+  "s3": {
+   "text": "2026-12-28T23:34Z stocktwits.com: Why Is IONQ Stock Up After Hours? -- IONQ is scheduled to join the S&P MidCap 400 before the market opens on January 4, 2027.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/why-is-ionq-stock-up-after-hours/cNduRHERaa1?.tsrc=rss"
+  },
+  "x:UNFI": {
+   "text": "UNFI: the market carried -0.0% (beta 0.37); its industry (Wholesale, nondurable goods (broad), 19 stocks) moved +0.0%; left over after the market and its drivers -15.0%"
+  }
+ },
+ "note": {
+  "backdrop": "Nothing is moving before the open: SPY -0.0%, QQQ -0.2%, IWM -0.1%, futures -0.1%, with the VIX up 2.7% and bitcoin -1.6%. Oil, gold, the dollar and the 10-year are all flat. Seven stocks sit outside their 2-in-3 range and two outside their 9-in-10, and on inspection nearly all of that is quote noise rather than trading. The morning's real news is not in the prices: a US export rule published on December 22, and found only now, names the Megaspeed network.",
+  "backdrop_evidence": [
+   "k",
+   "d:bitcoin"
+  ],
+  "by": "agent",
+  "calls": [
+   {
+    "by": "2026-12-29",
+    "call": "down",
+    "from": "What the check flags this morning is quote noise, not trading",
+    "prob": 0.1,
+    "thesis": "The -15.0% is ten identical prints at 46.12 with no variation, no filing and no story, while its five partners and its whole industry are flat. The scan's own baseline is a size, not a direction: its 9-in-10 range over five sessions is -7% to +7%, so a 5% fall in a single session is already unlikely; I put it at 10% because I think the quote, not the stock, moved. If it opens near 46 I was wrong.",
+    "threshold": 5.0,
+    "ticker": "UNFI"
+   }
+  ],
+  "check": "2026-12-29T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-22T00:00Z",
+    "quote": "involved in the diversion to unauthorized end users of",
+    "says": "The Bureau of Industry and Security added 47 entities to the Entity List effective 2026-12-18, across China, Singapore, Malaysia, Indonesia, the UAE and seven other places, and modified three existing entries; among the additions are Pt Megaspeed International Indonesia, Aolani Cloud Sdn Bhd, ZData Computility and Aolani Cloud Pte Ltd, for diverting advanced semiconductors and servers and for evasive behaviour during end-use checks.",
+    "ticker": "NVDA",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm"
+   }
+  ],
+  "singles": [],
+  "themes": [
+   {
+    "beneath": "United Natural Foods shows ten prints, every one of them at exactly 46.12 (-15.0%), from 04:04 to 07:37 with no variation; Marsh & McLennan, a $100 bn broker, shows a single print at exactly 225.00 (+4.8%) against Monday's 214.29; Ennis shows two prints at one price; AECOM (+8.8%) and Harrow (+6.3%) are last night's single prints with no trade since. Against that, Aveanna shows 17 prints walking from 13.04 to 14.06, which is what a real pre-market move looks like. A check I ran and then rejected: the pre-market minute bars carry zero volume for every one of these, Aveanna included, so volume is a property of this feed and not a test of whether a print is real; the test is whether the price varies.",
+    "cause": "Each of these stocks shows one pre-market price, or the same price repeated, with no variation, no filing since the close and nothing in its feed. Read minute by minute, they are quotes that have not moved rather than stocks that have.",
+    "evidence": [
+     "m:UNFI",
+     "m:MRSH",
+     "m:EBF",
+     "m:ACM",
+     "h:UNFI",
+     "x:UNFI"
+    ],
+    "kind": "inferred",
+    "mechanism": "The watch reads the latest trade against Monday's close. A single stale or erroneous quote in a thin pre-market book is read as a move of the whole stock, so one bad print becomes a flag.",
+    "members": [
+     "UNFI",
+     "MRSH",
+     "EBF",
+     "ACM"
+    ],
+    "name": "What the check flags this morning is quote noise, not trading",
+    "read_through": [],
+    "watch": "The open at 9:30 New York time settles it: if United Natural Foods trades near Monday's 54.25 and Marsh near 214, these were quotes. If UNFI really opens near 46, I was wrong and there is news I could not find."
+   },
+   {
+    "beneath": "It was +5.9% after Monday's close on a real evening path and is +6.6% now, on 17 pre-market prints from 13.04 to 14.06 against Monday's 13.04 close. Its partners moved with it only mildly (Pennant +3.5%, Healthcare Services +2.5%), which is what you would expect if the cause is index demand and not the home-health trade.",
+    "cause": "S&P Dow Jones Indices puts Aveanna Healthcare into the S&P SmallCap 600 before the open on Tuesday, January 5, replacing Centerspace.",
+    "evidence": [
+     "m:AVAH",
+     "s2",
+     "s3",
+     "p:AVAH~PNTG"
+    ],
+    "kind": "reported",
+    "mechanism": "Index funds that track the SmallCap 600 must hold it from that date, so they buy ahead of it; nothing about the business has changed.",
+    "members": [
+     "AVAH",
+     "PNTG"
+    ],
+    "name": "Aveanna's index change, second check running",
+    "read_through": [],
+    "watch": "Whether the gain holds into the close and through January 5. An index add is a known, well-arbitraged event: do not read it as a view on the company."
+   }
+  ],
+  "threads": [
+   "NEW and on record (case bbe258a1): the Bureau of Industry and Security added 47 entities to the Entity List effective December 18, published December 22, and the additions include Pt Megaspeed International Indonesia, Aolani Cloud Sdn Bhd, ZData Computility and Aolani Cloud Pte Ltd, for 'the diversion to unauthorized end users of advanced semiconductors and servers' and for evasive behaviour during end-use checks. This is the same Megaspeed network Singapore charged last week over 576 servers with Nvidia chips. Whom it reaches among listed companies is UNTESTED: the obvious guesses are the chip makers and the companies that sell or host compute, but no test in this repo supports a read-through.",
+   "The Pentagon's CXMT notice is still not readable: document 2026-26493 returns 404 at the Federal Register's own interface and today's public-inspection list was empty when read at 13:20Z. Look again at the midday check.",
+   "China has still named no step. A search this morning found nothing newer than its December 22 promise to 'resolutely take countermeasures'. Its pause ends January 10.",
+   "Cuba: I found no record that the airspace ban lifted at 9 a.m. Tuesday. The FAA's own Cuba notice is an old 2013 routing rule, revalidated in 2025, about Cuban-registered aircraft, and says nothing of this. Still no US statement on a page that can be read.",
+   "Coinbase has filed nothing with the SEC on the roughly $86 million taken from its own assets (checked again this morning), and none of Thursday's movers (Rapid7, Arbor, Icahn Enterprises, IREN, Cogent, Tapestry, CrossAmerica, TOP Financial) has filed either.",
+   "The quote-noise problem is now four checks old and worth engine code, not a note: the watch should mark a flag whose price never varies, and should not count it among the stocks outside their ranges.",
+   "Cogent's FDA decision date is tomorrow, December 30; ImmunityBio's is January 6. U1a is a group's record, not a call on either.",
+   "The federalregister.gov text endpoint redirects automated readers to a block page; the same documents read cleanly at govinfo.gov, which is where to go for Federal Register text from now on."
+  ],
+  "unexplained": [
+   {
+    "t": "UNFI",
+    "tried": "Outside its 9-in-10 range on the morning's reading, -15.0%. No filing since the close, nothing in its feed (its only story names another company), no report due that the episode library knows of, and the ten prints are identical. I read it as a bad quote, not a move, and have recorded a call on that."
+   },
+   {
+    "t": "HROW",
+    "tried": "+6.3% on one print at 19:04 last night with no trade since; no filing, nothing in its feed."
+   },
+   {
+    "t": "DNLI",
+    "tried": "+6.0% on one print at 07:00 that had already faded to +1.0% by 08:02; no filing, nothing in its feed."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-29T13:38:28Z",
+ "sourced": {
+  "Aveanna's index change, second check running": "press only",
+  "What the check flags this morning is quote noise, not trading": "no source: the reasoner's own"
+ }
+}
