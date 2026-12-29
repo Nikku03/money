@@ -1,0 +1,101 @@
+Experiment 60 (practice): finding ribosomes in the frozen picture with the virtual wave computer (seed 900)
+
+R1 The pieces
+   the three public files match their checksums: True
+   the model: 145329 atoms of the ribosome structure 5MDZ, blurred to 40 A on 17.06 A voxels; 100.0% of its mass is inside the ball of 3112 voxels
+   a copy written into the picture at (45, 80, 80), searched at its own turn: best score 1.0000 at (45, 80, 80)
+   one pass against the same score worked out one position at a time, five positions: largest difference 2.0e-08
+   -> R1 the pieces are what they should be: HOLDS
+
+R2 The small cell (EMD-23661): a field of 125 x 480 x 450 = 27.0 million channels
+   turns every 45 degrees: 208 passes, 36 s (0.175 s a pass)
+   scores of the finds ranked 1, 100, 250, 547, 1000, 2000: 0.538, 0.457, 0.421, 0.391, 0.352, 0.297
+   the ellipse of the best 250 finds: centre (195, 199) in the box, half-widths 196 and 205 voxels; it covers 67% of the searched area
+   of the finds ranked 251 to 750: 85% inside it (of 751 to 1250: 76%; of 1251 to 2000: 56%)
+   -> R2 the next 500 finds are inside the cell: at least 80% in an ellipse that covers under 70% of the searched area: HOLDS
+
+R3 Counts against the scientists' own (turns every 45 degrees in both cells)
+   the large cell (EMD-23660): a field of 36.0 million channels, 208 passes, 56 s
+   the score that leaves 547 finds in the small cell (their count there): 0.3907
+   the large cell at the same score: 712 finds; their count 849 (ours is 84% of theirs)
+   the large cell: of its finds ranked 251 to 750, 88% inside the ellipse of its best 250 (which covers 71% of the searched area)
+   -> R3 the count carries from one cell to the other: within a fifth of their 849: HOLDS
+
+R4 Copies planted at known places in real ice (beside the large cell), each at a random turn of its own; turns every 45 degrees
+   how strong the real ones are: the best 250 finds of the small cell read 257 in the middle (10th to 90th percentile 226 to 293), in grey steps
+   the ice before planting: best score 0.554, 100th 0.351, 200th 0.329 (the ice has dark specks of its own)
+   100 copies at 100% of the real strength: among the best 100 finds  75, among the best 200  98;  a plain ball (1 pass):  86 and  99
+   100 copies at  50% of the real strength: among the best 100 finds  31, among the best 200  52;  a plain ball (1 pass):  34 and  50
+   100 copies at  25% of the real strength: among the best 100 finds   5, among the best 200  11;  a plain ball (1 pass):   9 and  16
+   the mirror image of the ribosome on the copies at 50%: 30 and 52
+   -> R4 at the real ones' strength the planted copies are found: at least 85 of 100 among the best 200: HOLDS
+   -> R6 on planted copies a plain ball does as well: at no strength does the ribosome model find 6 or more copies beyond the ball (best 200): HOLDS
+
+R5 Copies planted inside the small cell, among the real ones (100 copies, at the real strength, 14 voxels or more from the best 1,000 finds)
+   planted 100; among the best 647 finds: 84; among the best 1,000: 94;  a plain ball (1 pass): 84 and 91
+   -> R5 in the crowd they are still found: at least 60 of 100 among the best 647: HOLDS
+
+R7 How many turns (the small cell; a find is shared when the other list has one within 5 voxels)
+   the ribosome model, turns every 90 degrees (24 passes):        shares 370 of the best 500 (74%); its 500th score 0.356
+   one turn only (1 pass):                                        shares 283 of the best 500 (57%); its 500th score 0.296
+   a plain ball of 7 voxels (1 pass):                             shares 328 of the best 500 (66%); its 500th score 0.280
+   the mirror image of the ribosome, turns every 45 degrees:      shares 405 of the best 500 (81%); its 500th score 0.388
+   -> R7 the list does not hang on fine turns: turns every 90 degrees share at least 75% of the best 500: DOES NOT HOLD
+
+R8 What a built correlator would add (the ice with copies at the real strength; turns every 90 degrees, 24 passes; found among the best 200)
+   no limits: 93 of 100
+   detector noise of 1% of each pass's largest value: 93
+   detector noise of 5% of each pass's largest value: 95
+   detector noise of 20% of each pass's largest value: 2
+   the mask held to 8 bits (strength and phase each): 95
+   the mask held to 6 bits (strength and phase each): 96
+   the mask held to 4 bits (strength and phase each): 95
+   the mask held to 2 bits (strength and phase each): 86
+   a phase-only mask: 19
+   the picture itself is 8 bits a voxel as deposited (values -128 to 127)
+   -> R8 an 8-bit mask is enough here: within 5 of the count with no limits: HOLDS
+
+R9 Speed
+   one position at a time (the ball's 3112 voxels multiplied and summed): 44.1 millionths of a second each, times 13670272 positions = 603 s a turn; one pass: 0.175 s; 3438 times faster
+   by count: 42.5 billion multiplications a turn one at a time; at a billion a second that is 43 s, 243 times a pass
+   the whole search of the small cell: 208 turns x 13670272 positions = 2.8 billion placements scored in 36 s
+   (the lens here is an ordinary Fourier transform on the processor: the virtual machine adds no speed of its own)
+   -> R9 every position at once is worth it: a pass is at least 100 times faster than one position at a time: HOLDS
+
+R10 Against the scientists' own 503 positions for the small cell (their list is the cell's cloud made into a ball by a linear map they did not publish, rounded to 8 nm boxes)
+   the line-up tried where the answer is known (a pretend list, 60% of it our own finds): 300 of 503 pair up within 7 voxels; a decoy cloud: 75
+   the same with 40% of it our own finds: 65; a decoy cloud: 73
+   -> R10a the line-up works where the answer is known: at 60% overlap at least twice the decoy's pairs: HOLDS
+   their 503 against our best 550 finds (turns every 45 degrees) in the small cell: 171 pair up; two decoy clouds put through the same steps: 79 and 75
+   the same against the large cell (which their list is not from): 67; two decoy clouds: 61 and 61  (the line-ups took 741 s beside the searches)
+   -> R10b their list fits the small cell's picture and not the large cell's: at least 1.5 times the larger decoy there, under 1.5 times here: HOLDS
+   the map found: one of their 8 nm boxes is 9.83, 7.65 and 1.51 voxels along the cell's three axes (the cell was flattened 6.5 times); the thin axis is the picture's depth (1.00)
+   held out: the map fitted again on 251 of their points pairs 81 of them, and 87 of the other 252
+   -> R10c the map is not fitted to its own pairs: the held-out half pairs at least 0.8 times as often as the fitted half: HOLDS
+   how many of their 503 have one of our finds within 7 voxels (12 nm), with the same map for every list; blind = their points moved 25 voxels sideways, mean of four ways:
+   the ribosome model, turns every 45 degrees (208 passes):       best 550: 171 (blind  43)   best 1,000: 248 (blind  77)   best 2,000: 314
+   the ribosome model, turns every 90 degrees (24 passes):        best 550: 169 (blind  43)   best 1,000: 258 (blind  75)   best 2,000: 317
+   one turn only (1 pass):                                        best 550: 173 (blind  40)   best 1,000: 242 (blind  69)   best 2,000: 303
+   a plain ball of 7 voxels (1 pass):                             best 550: 160 (blind  44)   best 1,000: 232 (blind  75)   best 2,000: 297
+   the mirror image of the ribosome, turns every 45 degrees:      best 550: 177 (blind  42)   best 1,000: 260 (blind  76)   best 2,000: 326
+   -> R10d their ribosomes are in our list far more than blind: among our best 1,000 at least 2.5 times the blind count: HOLDS
+   -> R10e the ribosome model is closer to their list than a plain ball is: at least 25 more of their 503 among the best 1,000: DOES NOT HOLD
+   pairs with our best 1,000: offsets 2.7, 2.8 and 2.1 voxels (root mean square) along x, y and depth; rounding to their boxes alone gives 2.8 and 2.2 sideways
+   by depth in the ice (their ball's third axis, six layers from one face to the other): share of their points paired with our best 1,000: 68% of 31, 64% of 99, 33% of 122, 32% of 113, 58% of 92, 76% of 46
+
+Marks: 12 of 14 hold
+   yes   R1 the pieces are what they should be
+   yes   R2 the next 500 finds are inside the cell: at least 80% in an ellipse that covers under 70% of the searched area
+   yes   R3 the count carries from one cell to the other: within a fifth of their 849
+   yes   R4 at the real ones' strength the planted copies are found: at least 85 of 100 among the best 200
+   yes   R6 on planted copies a plain ball does as well: at no strength does the ribosome model find 6 or more copies beyond the ball (best 200)
+   yes   R5 in the crowd they are still found: at least 60 of 100 among the best 647
+   NO    R7 the list does not hang on fine turns: turns every 90 degrees share at least 75% of the best 500
+   yes   R8 an 8-bit mask is enough here: within 5 of the count with no limits
+   yes   R9 every position at once is worth it: a pass is at least 100 times faster than one position at a time
+   yes   R10a the line-up works where the answer is known: at 60% overlap at least twice the decoy's pairs
+   yes   R10b their list fits the small cell's picture and not the large cell's: at least 1.5 times the larger decoy there, under 1.5 times here
+   yes   R10c the map is not fitted to its own pairs: the held-out half pairs at least 0.8 times as often as the fitted half
+   yes   R10d their ribosomes are in our list far more than blind: among our best 1,000 at least 2.5 times the blind count
+   NO    R10e the ribosome model is closer to their list than a plain ball is: at least 25 more of their 503 among the best 1,000
+passes on the small cell's field: 444; time in all 837 s
