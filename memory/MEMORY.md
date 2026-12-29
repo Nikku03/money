@@ -2606,6 +2606,59 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     four 3D averages; messages die about a quarter too fast, probably for want of polysomes. Never say
     the 3D cell was simulated faster than the scientists' GPU as a like-for-like race, and never that the
     wave or quantum machine sped it up.
+- Experiment 60, the wave computer finds ribosomes in the frozen picture of the smallest living cell
+  (2026-12-29; `research/quantum/ribo_find.py`, `ribo_find_run.py`, declared in e74ede6, output
+  `out/ribo_find_run.out`, practice `out/ribo_find_practice.out`). The person: "try the wave computer on
+  finding ribosomes in the frozen picture" (the one untested job in the plan for the cell). Real data: the
+  two public cryo-electron tomograms of JCVI-syn3A (Electron Microscopy Data Bank EMD-23661, the small
+  cell, and EMD-23660, the large cell; Gilbert and others, Frontiers in Molecular Biosciences 2021;
+  960 x 928 voxels of 17.06 A, 91 and 111 deep, 8 bits) and the ribosome structure the scientists used as
+  their model (Protein Data Bank 5MDZ), all downloaded to the scratchpad, not in git. The method is
+  template matching: a pass of the wave computer (lens, mask, lens) scores the model at every position at
+  once; one pass for each way of turning the model (2,628 turns at 20 degrees); two more passes give the
+  picture's own mean and spread so a score is a correlation; the finds are the best positions 19 nm apart.
+  The truth, three kinds: the scientists' own 503 positions for the small cell (the list that went into
+  the whole-cell model of experiments 58 and 59; it is the cell's cloud made into a ball by a linear map
+  they did not publish and rounded to 8 nm boxes, so a line-up finds the map, with decoy clouds, a held-out
+  half and sideways moves as guards), their counts (547 and 849), and copies planted at known places.
+  Run once, 12 of 14 marks:
+  - It works: the finds sit on the dark blobs in the cell. Of the scientists' 503 ribosomes, 174 (35%) are
+    among our best 550 finds and 261 (52%) among our best 1,000, within 12 nm; a blind list pairs 48 and 78.
+    Their list fits the small cell's picture (165 pairs against 83 and 86 for decoys) and not the large
+    cell's (65 against 61 and 68); held out, 81 of 252 against 84 of 251 fitted. Near the two faces of the
+    ice about four fifths of theirs are paired, in the middle layers a third; why is not known.
+  - Counts: at the score that leaves their 547 in the small cell the large cell has 730 against their 849.
+  - Planted copies at the real ones' strength: 97 of 100 found in ice, 91 of 100 inside the crowded cell;
+    at half strength 49, at a quarter 9.
+  - The ribosome's SHAPE adds almost nothing at this picture quality: a plain ball in ONE pass finds as
+    many planted copies (98, 55, 8) and pairs 233 of the scientists' 503 where the model with 2,628 turns
+    pairs 261; the ribosome's mirror image pairs 255; one turn 239. It is spotting dark blobs of the right
+    size. (The mark "ball and model within 25" failed by 3: fine turns add 28 of 503.)
+  - The other failed mark: 76% of the finds ranked 251 to 750 are inside the ellipse of the best 250 (bar
+    80%; the ellipse covers 57% of the searched area).
+  - A built correlator: a mask of 8, 6, 4 or even 2 bits loses at most 4 of 99; a phase-only mask finds 20;
+    detector noise of 5% is harmless, 20% loses everything. The picture itself is 8 bits.
+  - Speed: a pass is 1,436 times faster than one position at a time as measured (141 times by count of
+    multiplications); 35.9 billion placements in 794 s. The virtual machine adds no speed of its own.
+  Measured afterwards, not declared (scratch, on the 30-degree list): the weak middle is not the map's
+  doing as far as could be checked: a separate map for each layer pairs 262 against 254 with the one map,
+  and drawing a layer in or out sideways does not help; 58 of their 503 land outside the ellipse of our
+  best finds, 39 of them in the two middle layers. So in the middle of the ice the two lists really
+  differ, or their map bends there in a way not found.
+  Limits: nothing ran on light; a built correlator works on flat pictures and a block of 27 million voxels
+  would have to be tiled, untested; each turn needs a mask made by a computer; the scientists' list is
+  itself a template match with a high cut (their second way found 718), rounded to boxes, one cell; a
+  pair is "within 12 nm", not "the same ribosome"; planted copies have the model's own shape (the easy
+  case); the practice pass had already used their whole list, so the run was not blind to it (new in the
+  run: finer turns, fresh copies, fresh decoys). Slips and wrong first guesses are in the runner's
+  docstring (the cell's outline from roughness failed; three line-ups failed before one locked, and for a
+  while the list was taken as not matchable).
+  How to say it: the wave computer's sliding step finds ribosome-sized blobs in the real frozen picture,
+  and about half of the scientists' own ribosomes are among its best 1,000 finds, about three times
+  what a blind list pairs. Say with it that a plain ball does nearly as well, so
+  this is finding blobs, not recognising ribosomes, and that the scientists' list and ours agree only in
+  part. Never say it found the ribosomes "as the scientists did", never give a count of ribosomes as
+  ours, and never say it ran on light or that the wave computer made it fast.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

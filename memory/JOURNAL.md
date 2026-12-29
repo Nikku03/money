@@ -1183,3 +1183,24 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   half-life came out 1.48 minutes against the paper's 1.97 (expected from practice; no polysomes here).
   The wave computer and the quantum machine took 14% of the time and added no speed.
 - Memory notes: "Experiment 59" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-29 the wave computer finds ribosomes in the frozen picture (quantum machine thread, experiment 60)
+
+- The person: "try the wave computer on finding ribosomes in the frozen picture". Real pictures this time:
+  the two public tomograms of the minimal cell (EMD-23661 and EMD-23660) and the ribosome structure 5MDZ,
+  downloaded to the scratchpad. New files `research/quantum/ribo_find.py` (the wave passes, the peaks,
+  planting, the line-up) and `ribo_find_run.py` (readings R1 to R10, declared e74ede6 after two practice
+  passes). The scientists' 503 positions (the whole-cell model's file) are in a ball, not in the picture:
+  a line-up had to find the map; three versions failed before one locked (165 pairs against 83 and 86 for
+  decoys; the large cell 65 against 61 and 68).
+- Run once (47 minutes): 12 of 14 marks. 174 of their 503 among our best 550 finds and 261 among our best
+  1,000 (blind 48 and 78); planted copies 97 of 100 in ice and 91 of 100 in the cell at the real strength;
+  the large cell's count 730 against their 849. A plain ball in one pass does nearly as well as the
+  ribosome model with 2,628 turns (233 against 261 of their 503; 98 against 97 planted): it finds blobs of
+  the right size, it does not recognise ribosomes. Agreement with their list is four fifths near the faces
+  of the ice and a third in the middle, cause unknown. A 2-bit mask is enough; a phase-only mask is not.
+- Failed marks: the next 500 finds inside the best 250's ellipse 76% (bar 80%); ball and model "within 25"
+  (28 apart).
+- Afterwards, not declared: a map for each layer (262 against 254) and a sideways scale for each layer do
+  not mend the middle layers; 58 of their 503 land outside our ellipse, 39 in the middle layers.
+- Memory notes: "Experiment 60" under the quantum machine. No Drive upload, as before.
