@@ -774,7 +774,37 @@ bank differs). `scipy` and `torch` were installed on this container to run them.
   estimates, loaded but unused: a longer test of our promise habit against analysts (2017-2026 instead of 19 lines).
 - The earnings radar now says M1's "dear" and "cheap" failed. V1 and O1 on the other branch ask the same question forward.
 
-## The market thread (last desk note: `research/desk/2026-12-24/2026-12-26T0345Z.json`, Friday night, US markets closed)
+## The market thread (last desk note: `research/desk/2026-12-28/2026-12-29T0420Z.json`, Monday after the close)
+
+- **Mon 2026-12-28, after the close (scan recorded, 2,447 stocks; note 2026-12-29T0420Z).** The day: S&P 500 -0.16%, Dow -0.11%,
+  Nasdaq Composite -0.38%; by our funds SPY -0.22%, QQQ -0.32%, IWM -0.32%, chips (SMH) +0.72%; gold -1.06% to $3,607.90, the 10-year
+  5.04%, VIX +4.1%, energy the best sector and utilities the worst. One stock closed outside its 9-in-10 range (XRX) and 8 outside
+  2-in-3. CAUTION LEARNED: Yahoo's quote field `chartPreviousClose` pointed at Dec 23, not Dec 24, so the first index table of the
+  night was wrong; always compute the day from the daily bars.
+  - **Theme 1, rare earths run on an American step, not a Chinese one (reported).** The President said Sunday he would let S. 6088 take
+    effect unsigned; Reuters reported last week that Beijing is weighing a rare-earth export ban. The small names ran (TMC +18.4%,
+    UAMY +13.9%, USAR +13.1%, UUUU +5.8%) while MP, the largest US producer, rose 1.3%: third note in a row with that shape. China has
+    still named NOTHING (a web search found nothing dated Dec 28).
+  - **Theme 2, chip-machine makers rise a third session (inferred).** LRCX +3.8%, AMAT +2.2%, KLAC +2.3%, INTC +2.4% against NVDA +0.0%
+    and MU -1.8%.
+  - **Theme 3, crypto-linked stocks fell while bitcoin bounced (reported).** COIN -3.6%, MSTR -3.5%, HOOD -3.7%, DJT -9.2%, with the coin
+    below $50,000 in the session and +1.8% by the close. NEW: a Christmas-Day deposit flaw let attackers take about $86m of COINBASE'S OWN
+    assets (WSJ, relayed; customer balances untouched; more than its ~$62m third-quarter operating income). Case 8517f01b, press only;
+    Coinbase has filed nothing with the SEC and its blog's newest security post is Nov 4.
+  - **XRX +35.1% to $1.77, sixth session of a squeeze**, no filing, nothing in the feed; 58.45m shares short as of Nov 30 = 48.17% of the
+    float (reported). THE ONE CALL of the note: XRX falls 5%+ by 2027-01-05, chance 60% (the scan's own band is -15.2%..+17.0%, middle
+    near zero). Counter-fact checked: cheap and beaten-down stocks as a GROUP fell (under $2: median -1.59%, 31% rose), so this was not
+    a junk rally.
+  - **AVAH +5.9% after the close** is the one real after-hours move: S&P Dow Jones puts it in the SmallCap 600 before the open Jan 5,
+    replacing Centerspace. ACM +8.8%, AB -4.3%, HROW +6.3% were SINGLE PRINTS (one minute each, nothing after).
+  - Unexplained on the day: BALY +13.6% (casinos flat, no filing, no story), MBI, LEE, FLWS, DBI, DDD, BFLY -11.8%, ABR -7.2%.
+  - COVERAGE GAP found: the wrap's two biggest movers, New Fortress Energy +26.7% and GoPro +25.9%, are NOT IN THE BANK at all (they
+    have fallen out of the SEC top 3,000 and are not newer listings).
+  - Lead added to case c9f34862: govinfo's status file for S. 6088 shows it presented to the President 2026-12-21, House 331-0, Senate by
+    unanimous consent, no signature, veto or public law number; the engine's reader refuses XML, congress.gov still 403.
+  - Scores quoted: scan 28 judged (2-in-3 65.1%, 9-in-10 89.7%); desk 7 judged, 5 right, Brier 0.209; S1 calls 23 judged, 2 right of 23,
+    Brier 0.096; moonshots 3 readings (top 5% held 18 of 33 jumps, mean -1.92% a reading); ripple 818 stocks; expect and FDA records both
+    say nothing yet.
 
 - Fri 2026-12-25, evening (US CLOSED; no scan recorded, as on Thanksgiving; watch 03:45Z against Thursday's ranges, same five stray
   prices, bitcoin +0.5%). CORRECTION: the SEC's EDGAR was CLOSED Dec 24 and 25 (its notice of Dec 15; Dec 24 counts as a federal

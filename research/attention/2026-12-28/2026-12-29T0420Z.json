@@ -1,0 +1,573 @@
+{
+ "check": "2026-12-29T0420Z",
+ "asof": "2026-12-28",
+ "built_at": "2026-12-29T04:33:56Z",
+ "sec": {
+  "at": "2026-12-29T04:20Z",
+  "closed": [],
+  "notices_read": true,
+  "possible": true,
+  "reopens": null,
+  "unread": []
+ },
+ "weights": {
+  "surprise": 0.25,
+  "unexplained": 0.2,
+  "news": 0.15,
+  "reach": 0.1,
+  "against": 0.1,
+  "memory": 0.1,
+  "fragile": 0.1
+ },
+ "temp": 0.12,
+ "candidates": 18,
+ "focus": [
+  {
+   "t": "AVAH",
+   "company": "Aveanna Healthcare Holdings, Inc.",
+   "move": 0.059142857142857164,
+   "z": 1.900690620928463,
+   "wave": 0.0,
+   "mover": true,
+   "score": 0.26402957365892443,
+   "parts": {
+    "surprise": 0.181,
+    "unexplained": 1.0,
+    "news": 0.0,
+    "reach": 0.187,
+    "against": 0.0,
+    "memory": 0.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "most of the move is its own, with no news found"
+   ],
+   "attention": 0.10976356966679154,
+   "bars": 9,
+   "filings": [],
+   "pages": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T22:54:00Z",
+     "key": [
+      "S&P 500 constituent Flex Ltd (NASD: FLEX) is spinning off Axiom Solutions International in a transaction expected to be completed January 4.",
+      "Corebridge Financial Inc. (NYSE: CRBG) is acquiring Equitable Holdings in a deal expected to be completed soon pending final conditions.",
+      "Post merger the combined company will be named Equitable Financial Inc. (NYSE: EQF).",
+      "Aveanna Healthcare Holdings Inc. (NASD: AVAH) will replace Centerspace (NYSE: CSR) in the S&P SmallCap 600 effective prior to the opening of trading on Tuesday, January 5.",
+      "S&P MidCap 400 constituent Independence Realty Trust Inc (NYSE: IRT) is acquiring Centerspace in a deal expected to be completed soon, pending final closing conditions."
+     ],
+     "text": "Oops, something went wrong Skip to navigation Skip to main content Skip to right column Sign in U.S. markets closed US Markets Europe Markets Asia Markets Cryptocurrencies Rates Commodities Currencies U.S. markets closed S&P Futures 7,479.25 -1.00 -0.01% Dow Futures 50,809.00 -31.00 -0.06% Nasdaq Futures 28,202.25 +17.50 +0.06% Russell 2000 Futures 2,708.80 -3.20 -0.12% 10-Yr Bond 5.04 +0.01 +0.16% VIX 15.43 +0.61 +4.12% Bitcoin USD 49,161.63 +865.44 +1.79% Gold 3,624.70 +21.60 +0.60% Crude Oil 80.93 +1.04 +1.30% US Private Equity 10,717.57 -10.78 -0.10% ADVERTISEMENT This is a paid press release. Contact the press release distributor directly with any inquiries. Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600 PR Newswire Mon, December 28, 2026 at 2:54 PM PST 3 min read ^SP400 -0.00% ^SP600 -0.13% ^GSPC -0.16% APTV +0.72% IONQ +0.90% NEW YORK, Dec. 28, 2026 /PRNewswire/ -- S&P Dow Jones Indices will make the following changes to the S&P 500, S&P MidCap 400, S&P SmallCap 600: Axiom Solutions International Inc. (NASD: AXM) will be added to the S&P 500 effective prior to the opening of trading on Monday, January 4, 2027 replacing Aptiv plc (NYSE: APTV). Effective prior to the opening of trading on Tuesday, January 5, Aptiv will replace World Acceptance Corp. (NASD: WRLD) in the S&P SmallCap 600. S&P 500 constituent Flex Ltd (NASD: FLEX) is spinning off Axiom Solutions International in a transaction expected to be completed January 4. Axiom Solutions International will have a Global Industry Classification Standard (GICS) change to Industrials effective on January 5. World Acceptance is no longer representative of the small-cap market space. IonQ Inc. (NYSE: IONQ) will replace Equitable Holdings Inc. (NYSE: EQH) in the S&P MidCap 400 effective prior to the opening of trading on Monday, January 4. Corebridge Financial Inc. (NYSE: CRBG) is acquiring Equitable Holdings in a deal expected to be completed soon pending final conditions. Post merger the combined company will be named Equitable Financial Inc. (NYSE: EQF). Aveanna Healthcare Holdings Inc. (NASD: AVAH) will replace Centerspace (NYSE: CSR) in the S&P SmallCap 600 effective prior to the opening of trading on Tuesday, January 5. S&P MidCap 400 constituent Independence Realty Trust Inc (NYSE: IRT) is acquiring Centerspace in a deal expected to be completed soon, pending final closing conditions. Following is a summary of the changes that will take place prior to the open of trading on the effective date: Effective Date Index Name Action Company Name Ticker GICS Sector January 4, 2027 S&P 500 Addition Axiom Solutions Int'l AXM Industrials January 4, 2027 S&P MidCap 400 Addition IonQ IONQ Information Technology January 4, 2027 S&P MidCap 400 Deletion Equitable Holdings EQH Financials January 5, 2027 S&P 500 Deletion Aptiv APTV Consumer Discretionary January 5, 2027 S&P SmallCap 600 Addition Aptiv APTV Consumer Discretionary January 5, 2027 S&P SmallCap 600 Deletion World Acceptance WRLD Financials January 5, 2027 S&P SmallCap 600 Addition Aveanna Healthcare Holdings AVAH Health Care January 5, 2027 S&P SmallCap 600 Deletion Centerspace CSR Real Estate ABOUT S&P DOW JONES INDICES S&P Dow Jones Indices is the largest global resource for essential index-based concepts, data and research, and home to iconic financial market indicators, such as the S&P 500\u00ae and the Dow Jones Industrial Average\u00ae. More assets are invested in products based on our indices than products based on indices from any other provider in the world. Since Charles Dow invented the first index in 1884, S&P DJI has been innovating and developing indices across the spectrum of asset classes helping to define the way investors measure and trade the markets. S&P Dow Jones Indices is a division of S&P Global (NYSE: SPGI), which provides essential intelligence for individuals, companies, and governments to make decisions with confidence. For more information, visit www.spglobal.com/s"
+    },
+    {
+     "url": "https://stocktwits.com/news-articles/markets/equity/why-is-ionq-stock-up-after-hours/cNduRHERaa1?.tsrc=rss",
+     "title": null,
+     "published": "2026-12-28T23:34:58Z",
+     "key": [
+      "AI Agent Trending News Earnings DIA0.13% SPY0.21% QQQ0.24% Trending TRUMP5.17% TSM0.37% INTC2.26% UBER1.35% CAG1.63% ANET0.00% KWEB1.82% V0.07% SMH0.89% NVDL2.14% HomeNewsMarketsEquityWhy Is IONQ Stock Up After Hours?",
+      "Aveanna Healthcare Holdings will replace Centerspace in the S&P SmallCap 600.",
+      "The stock climbed roughly 3% following the regular session close, reversing some of the regular session losses as traders reacted to the index news.",
+      "Aveanna Healthcare Holdings (AVAH) will replace Centerspace (CSR) in the S&P SmallCap 600 effective January 5.",
+      "FLEX stock edged up 1% after hours, while APTV traded flat and WRLD dropped 1.2%.",
+      "AVAH stock, meanwhile, jumped 6.2%."
+     ],
+     "text": "AI Agent Trending News Earnings DIA0.13% SPY0.21% QQQ0.24% Trending TRUMP5.17% TSM0.37% INTC2.26% UBER1.35% CAG1.63% ANET0.00% KWEB1.82% V0.07% SMH0.89% NVDL2.14% HomeNewsMarketsEquityWhy Is IONQ Stock Up After Hours? Advertisement|Remove ads. Why Is IONQ Stock Up After Hours? IONQ is scheduled to join the S&P MidCap 400 before the market opens on January 4, 2027. In this photo illustration, the IonQ logo is seen displayed on a smartphone screen. (Photo Illustration by Thomas Fuller/SOPA Images/LightRocket via Getty Images) Anan Ashraf\u00b7Stocktwits Published Dec 28, 2026 | 6:34 PM EST Share \u00b7 Add us on S&P Dow Jones Indices said that manufacturing company Flex\u2019s spin-off, Axiom Solutions International, will join the S&P 500. Aveanna Healthcare Holdings will replace Centerspace in the S&P SmallCap 600. Aptiv will move to the S&P SmallCap 600. Advertisement|Remove ads. Shares of IonQ (IONQ) advanced in after-hours trading on Monday after S&P Dow Jones Indices announced the quantum computing company will join the S&P MidCap 400. The stock climbed roughly 3% following the regular session close, reversing some of the regular session losses as traders reacted to the index news. Read Next AMC CEO Adam Aron Calls 2026 A \u2018Glorious Year\u2019 After Theatre Chain Sets Christmas Box Office Record Shivani Kumaresan Why Does Index Inclusion Matter To IONQ? Joining a major S&P index is generally viewed as positive for a stock. Passive funds and ETFs that track the benchmark must purchase shares to match the new composition, creating mechanical buying demand that can lift prices in the days surrounding the effective date. Advertisement|Remove ads. IONQ\u2019s addition is scheduled to take effect before the market opens on January 4, 2027. Quantum computing firm IonQ will enter the Information Technology sector, replacing Equitable Holdings (EQH). Equitable is exiting because Corebridge Financial (CRBG) is completing its acquisition of the insurer, with the combined company expected to operate as Equitable Financial. Flex Spinoff Axiom Solutions To Join S&P 500 Separately, S&P said that manufacturing company Flex\u2019s (FLEX) spin-off, Axiom Solutions International (AXMVV), will join the S&P 500 on January 4, replacing Aptiv (APTV). Aptiv will move to the S&P SmallCap 600 the following day, replacing World Acceptance (WRLD), which no longer fits the small-cap profile. Aveanna Healthcare Holdings (AVAH) will replace Centerspace (CSR) in the S&P SmallCap 600 effective January 5. Centerspace is being acquired by Independence Realty Trust (IRT). Advertisement|Remove ads. After-hours reaction was mixed. FLEX stock edged up 1% after hours, while APTV traded flat and WRLD dropped 1.2%. AVAH stock, meanwhile, jumped 6.2%. How Did IONQ Retail Traders React? On Stocktwits, retail sentiment around IONQ stock stayed within the 'bearish' territory over the past 24 hours, while message volume stayed at 'low' levels. A Stocktwits user voiced optimism following the index addition, opining that things \u201cshould get interesting\u201d for the stock. Advertisement|Remove ads. IONQ stock has dropped 34% year-to-date. Read More: Lululemon Faces \u2018Terrible Holiday\u2019 As Privately Held Alo Opens Nearby Stores, Says Analyst Advertisement|Remove ads. For updates and corrections, email newsroom[at]stocktwits[dot]com. Comments Share your thoughts... Comments posted here will also appear on symbol pages. All Newsletters Subscribe to The Daily Rip Get the daily email that keeps you tuned in and makes markets fun again. Read about our editorial guidelines and ethics policy TrendingEquitiesUS Latest News AMC CEO Adam Aron Calls 2026 A \u2018Glorious Year\u2019 After Theatre Chain Sets Christmas Box Office Record Shivani Kumaresan\u00b710m ago TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders Yuvraj Malik\u00b737m ago Fundstrat\u2019s Mark Newton Predicts S&P 500 Will Hit 8,787 In 2027, Says Market Is Setting Up For A \u2018Good\u2019 January Aashika Suresh\u00b740m ago CRWV, NBIS, IREN In Spotlight"
+    }
+   ],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 1.900690620928463,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "PNTG",
+      0.48,
+      0.03508
+     ],
+     [
+      "CON",
+      0.41,
+      0.0
+     ],
+     [
+      "ENSG",
+      0.36,
+      -0.0
+     ],
+     [
+      "THC",
+      0.36,
+      -0.0
+     ],
+     [
+      "ATRC",
+      0.36,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "AMAT",
+   "company": "APPLIED MATERIALS INC /DE",
+   "move": 0.00332,
+   "z": 0.13973436038594936,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.21164453003216246,
+   "parts": {
+    "surprise": 0.047,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "121 stocks moved closely with it over the year",
+    "in the last note's theme 'Chip-machine makers rise against a falling market'"
+   ],
+   "attention": 0.07093660959981941,
+   "bars": 3,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-08-12",
+     "kind": "me",
+     "text": "...a the SEC submissions API \u2014 which returns the company's *current* tickers. The \"death list\" was headed by: ``` APD Air Products BMY Bristol Myers CAT Caterpillar AIG American Intl AMAT Applied Materials ``` All alive. Their Form 25s delisted **bonds and preferred shares**, not the company. I'd have been charging the strategy for Caterpillar dying. ## What the filings actually say A Form 25 contains two fields that settle it \u2014 what was r..."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.13973436038594936,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "LRCX",
+      0.88,
+      0.00053
+     ],
+     [
+      "KLAC",
+      0.85,
+      0.0
+     ],
+     [
+      "ONTO",
+      0.79,
+      0.00429
+     ],
+     [
+      "MKSI",
+      0.78,
+      0.00079
+     ],
+     [
+      "UCTT",
+      0.72,
+      -0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "LRCX",
+   "company": "LAM RESEARCH CORP",
+   "move": 0.00053,
+   "z": 0.054905408981099885,
+   "wave": -0.0060736690647900105,
+   "mover": false,
+   "score": 0.204575450748425,
+   "parts": {
+    "surprise": 0.018,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "136 stocks moved closely with it over the year",
+    "in the last note's theme 'Chip-machine makers rise against a falling market'"
+   ],
+   "attention": 0.06687850811729264,
+   "bars": 4,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-24",
+     "kind": "summary",
+     "text": "...es`, `moonshots score`; explorer refresh; Drive full set (user was told it would be updated tonight); memory save + commit; note Dec 15's and Dec 22's scans were never recorded. - LRCX size call judged at Thursday Dec 24's close (1 p.m. NY)...."
+    },
+    {
+     "at": "2026-12-23",
+     "kind": "summary",
+     "text": "...b510` KBH up by 2026-12-23 at 53% (start 38.70; paper trade 10 shares bought before Dec 22 close, sold at Dec 23 close \u2014 needs `predict close` after Wednesday's close); `1a0a8fa4` LRCX move \u22654% by 2026-12-24 at 48% (start 178.68). Record before these: \"Calls 27: 24 judged, 3 open, 0 withdrawn. Judged: 13 right of 24 (54%); stated chance on average 47%. Brier 0.243 ... Paper trades closed 5: 3 won; cost 2490.00, P&L +200.00 (+8%). Fewer ..."
+    }
+   ],
+   "pond": {
+    "wave": -0.0060736690647900105,
+    "own": 0.054905408981099885,
+    "how": "with the water",
+    "from": [
+     [
+      "ACM",
+      -0.11
+     ],
+     [
+      "AB",
+      0.11
+     ]
+    ],
+    "reaches": [
+     [
+      "AMAT",
+      0.88,
+      0.00332
+     ],
+     [
+      "KLAC",
+      0.83,
+      0.0
+     ],
+     [
+      "MKSI",
+      0.79,
+      0.00079
+     ],
+     [
+      "ONTO",
+      0.78,
+      0.00429
+     ],
+     [
+      "TER",
+      0.75,
+      -0.00048
+     ]
+    ]
+   }
+  },
+  {
+   "t": "KLAC",
+   "company": "KLA CORP",
+   "move": 0.0,
+   "z": 0.035715016492673904,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20297625137438952,
+   "parts": {
+    "surprise": 0.012,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "95 stocks moved closely with it over the year",
+    "in the last note's theme 'Chip-machine makers rise against a falling market'"
+   ],
+   "attention": 0.06599315339583488,
+   "bars": null,
+   "filings": [],
+   "pages": [],
+   "memory": [
+    {
+     "at": "2026-12-21",
+     "kind": "summary",
+     "text": "- **Attention (top six):** VKTX \u221217.0% (own move \u22123.9 usual days, no news); SANA +12.4% (against its wave; 8-K 8.01 at 13:00Z); LRCX \u22121.5% and AMAT \u22121.0% (chip equipment, with KLAC \u22121.0%, TER \u22120.6%); ADAM; OSPN +2.7% (security: OKTA +3.0%, S +2.1%). Next: KLAC, ACEL, MARA, COCO, BRX, SCSC, AMD, TER, DFH, MRVL, RPD, INTC...."
+    },
+    {
+     "at": "2026-12-18",
+     "kind": "summary",
+     "text": "...record report was sold after hours and took the chip stocks down 1% to 4%\". Members: NVDA AMD MU AVGO INTC JBL FLEX SANM TTMI CLS FN CIEN WDC STX SMCI ORCL UCTT AEHR TER LRCX AMAT KLAC AAPL COHR MRVL ASYS NXPI MPWR NTAP AXTI MSFT GOOGL AMZN. Read-through (untested): LRCX (Micron's spending is orders for chip-machinery makers, yet they fell), WDC. Watch: \"Confirm (good news is no longer enough): Micron ends Friday below Wednesday's close..."
+    },
+    {
+     "at": "2026-12-22",
+     "kind": "summary",
+     "text": "1. *Chips and China, day two (reported)*: selling spread from machinery makers (LRCX -7.4%, KLAC -6.8%, AMAT -6.5%; about -10% from Friday's close: KLA 0.962\u00d70.932=0.897, Applied 0.968\u00d70.935=0.905, Lam 0.969\u00d70.926=0.897) to chip makers (NVDA -5.7%, AMD -5.9%, MU -5.8%, MRVL -7.0%, ALAB -7.9%, AVGO -4.2%, INTC -4.2%) and everyday-chip makers (NXPI -4...."
+    }
+   ],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.035715016492673904,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "AMAT",
+      0.85,
+      0.00332
+     ],
+     [
+      "LRCX",
+      0.83,
+      0.00053
+     ],
+     [
+      "ONTO",
+      0.78,
+      0.00429
+     ],
+     [
+      "ENTG",
+      0.74,
+      0.0
+     ],
+     [
+      "MKSI",
+      0.74,
+      0.00079
+     ]
+    ]
+   }
+  },
+  {
+   "t": "NOV",
+   "company": "NOV Inc.",
+   "move": 0.0,
+   "z": 0.012852176759465173,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.20107101472995545,
+   "parts": {
+    "surprise": 0.004,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 1.0,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "41 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ],
+   "attention": 0.064953655817863,
+   "bars": null,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.012852176759465173,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "HAL",
+      0.74,
+      0.0
+     ],
+     [
+      "SLB",
+      0.73,
+      -0.0
+     ],
+     [
+      "BKR",
+      0.67,
+      0.0
+     ],
+     [
+      "HP",
+      0.65,
+      -0.0
+     ],
+     [
+      "FTI",
+      0.65,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "t": "UUUU",
+   "company": "ENERGY FUELS INC",
+   "move": 0.007,
+   "z": 0.1811738316039072,
+   "wave": 0.0,
+   "mover": false,
+   "score": 0.19953119394900487,
+   "parts": {
+    "surprise": 0.06,
+    "unexplained": 0.0,
+    "news": 0.0,
+    "reach": 0.844,
+    "against": 0.0,
+    "memory": 1.0,
+    "fragile": 0.0
+   },
+   "reasons": [
+    "22 stocks moved closely with it over the year",
+    "in the last note's theme 'Rare earths: the smallest names run on, the big producer does not'"
+   ],
+   "attention": 0.06412550561797055,
+   "bars": 5,
+   "filings": [],
+   "pages": [],
+   "memory": [],
+   "pond": {
+    "wave": 0.0,
+    "own": 0.1811738316039072,
+    "how": "with the water",
+    "from": [],
+    "reaches": [
+     [
+      "UEC",
+      0.77,
+      0.00503
+     ],
+     [
+      "MP",
+      0.7,
+      0.0038
+     ],
+     [
+      "LTBR",
+      0.66,
+      -0.00473
+     ],
+     [
+      "OKLO",
+      0.66,
+      -0.00098
+     ],
+     [
+      "LAC",
+      0.64,
+      -0.00826
+     ]
+    ]
+   }
+  }
+ ],
+ "rest": [
+  {
+   "t": "MP",
+   "score": 0.19188109117737004,
+   "attention": 0.06016503273097608,
+   "reasons": [
+    "20 stocks moved closely with it over the year",
+    "in the last note's theme 'Rare earths: the smallest names run on, the big producer does not'"
+   ]
+  },
+  {
+   "t": "CCL",
+   "score": 0.1912360440679442,
+   "attention": 0.059842489734811904,
+   "reasons": [
+    "27 stocks moved closely with it over the year",
+    "in the last note's theme 'Cuba got worse, the falls got smaller'"
+   ]
+  },
+  {
+   "t": "USAR",
+   "score": 0.1893221394860515,
+   "attention": 0.058895620584112525,
+   "reasons": [
+    "12 stocks moved closely with it over the year",
+    "in the last note's theme 'Rare earths: the smallest names run on, the big producer does not'"
+   ]
+  },
+  {
+   "t": "CRWV",
+   "score": 0.1762323049376654,
+   "attention": 0.05280916630534581,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's theme \"OpenAI's suppliers: this morning's shared fall has split\""
+   ]
+  },
+  {
+   "t": "ACM",
+   "score": 0.17609695662235428,
+   "attention": 0.0527496362862525,
+   "reasons": [
+    "outside its 9-in-10 range",
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "IREN",
+   "score": 0.17538291514022428,
+   "attention": 0.05243668970914366,
+   "reasons": [
+    "13 stocks moved closely with it over the year",
+    "in the last note's open questions"
+   ]
+  },
+  {
+   "t": "RCL",
+   "score": 0.16805702917609242,
+   "attention": 0.04933123655353479,
+   "reasons": [
+    "in the last note's theme 'Cuba got worse, the falls got smaller'"
+   ]
+  },
+  {
+   "t": "DELL",
+   "score": 0.1494805816302003,
+   "attention": 0.04225631256015364,
+   "reasons": [
+    "in the last note's theme \"OpenAI's suppliers: this morning's shared fall has split\""
+   ]
+  },
+  {
+   "t": "AB",
+   "score": 0.13441333134801373,
+   "attention": 0.03727017218187381,
+   "reasons": [
+    "most of the move is its own",
+    "1 story names it",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "ORCL",
+   "score": 0.12120898270449569,
+   "attention": 0.03338668255713988,
+   "reasons": [
+    "in the last note's theme \"OpenAI's suppliers: this morning's shared fall has split\""
+   ]
+  },
+  {
+   "t": "HROW",
+   "score": 0.10881863391045947,
+   "attention": 0.030111410551815376,
+   "reasons": [
+    "most of the move is its own, with no news found",
+    "but only 1 trade at the new price since the close: likely a stray print"
+   ]
+  },
+  {
+   "t": "TOP",
+   "score": 0.10049919581269615,
+   "attention": 0.028094548029267922,
+   "reasons": [
+    "in the last note's open questions"
+   ]
+  }
+ ]
+}

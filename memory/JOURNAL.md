@@ -1265,3 +1265,11 @@ calls).
 - The honest line, from their own readings and ours: the chain works, each junction costs what the next machine saves,
   and loading measured numbers is where our work actually lives. No edge, no speed-up, nothing declared.
 
+## 2026-12-29 (after Monday's close)
+
+- Full check: scan refreshed and recorded (2,447 stocks), watch recorded, desk note with 3 themes, 2 singles, 11 unexplained and ONE call
+  (XRX down 5%+ by Jan 5, 60%), attention, ripple record, FDA calendar, moonshots and scan scores, explorer updated (seq 86).
+- Two honest catches of the night: Yahoo's `chartPreviousClose` pointed at Dec 23, so my first index table was wrong (fixed from the daily
+  bars); and my hunch that the day was a junk rally was WRONG - cheap, beaten-down stocks as a group fell, the big winners were their own.
+- New case 8517f01b (Coinbase's $86m), new lead on c9f34862 (the bill's own status file).
+

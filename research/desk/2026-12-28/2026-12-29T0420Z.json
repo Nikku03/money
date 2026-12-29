@@ -1,0 +1,264 @@
+{
+ "asof": "2026-12-28",
+ "at": "2026-12-29T04:20:11Z",
+ "calls": [
+  "dac67b25"
+ ],
+ "case_sha": "68647087c2e10cb3",
+ "check": "2026-12-29T0420Z",
+ "claims_noted": 6,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin -0.1% since the close (its usual day: 3.0%)"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) +0.0%, Russell 2000 (IWM) -0.0%, S&P 500 futures -0.2%, VIX +0.0% (after the close)"
+  },
+  "m:AVAH": {
+   "text": "AVAH (Aveanna Healthcare Holdings, Inc.; Services-Home Health Care Services) +5.9% since the close (after the close), outside its 2-in-3 range (-4%..+5%)"
+  }
+ },
+ "note": {
+  "backdrop": "A flat-to-lower session with one story under it. The S&P 500 fell 0.16%, the Dow 0.11% and the Nasdaq Composite 0.38%; by the funds the bank prices, SPY -0.22%, QQQ -0.32%, IWM -0.32%, while chips (SMH) rose 0.72%. Gold fell 1.06% to $3,607.90 and the 10-year yield rose to 5.04%; energy was the best sector and utilities the worst (reported). The cause the wrap gives is two-sided: tension in the Caribbean and the new AI chip export curbs. After the close almost nothing moved: SPY -0.0%, futures -0.2%, and 4 of 2,447 stocks are outside their 2-in-3 range, three of them on a single print.",
+  "backdrop_evidence": [
+   "k"
+  ],
+  "by": "agent",
+  "calls": [
+   {
+    "by": "2027-01-05",
+    "call": "down",
+    "from": "XRX",
+    "prob": 0.6,
+    "thesis": "A six-session squeeze with no filing, no guidance and 48% of the float short as of November 30 has no earnings behind it; the stock is up about 155% against the market in a month and the counter-fact of the day is that cheap and beaten-down stocks as a group fell (under $2: median -1.59%, 31% rose). The scan's own baseline says only size: its 2-in-3 range is -15.2% to +17.0% over five sessions with the middle near zero, so a 5% fall is about even money by the scan alone; I put it at 60%.",
+    "threshold": 5.0,
+    "ticker": "XRX"
+   }
+  ],
+  "check": "2026-12-29T0420Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-28T21:56Z",
+    "quote": "geopolitical uncertainty in the Caribbean and fresh AI trade curbs weighed on growth stocks",
+    "says": "Dec 28 market wrap: the Nasdaq Composite -0.38%, the S&P 500 -0.16%, the Dow -0.11%, gold -1.06% to $3,607.90, the 10-year yield 5.04%, energy the best sector and utilities the worst.",
+    "tier": "reported",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T17:08Z",
+    "quote": "let a new law limiting AI chip sales to China take effect without his signature",
+    "says": "Rare-earth stocks rose because the President said on Sunday he would let the AI chip-sales law take effect unsigned, and because Reuters reported last week that Beijing is weighing a rare-earth export ban.",
+    "ticker": "USAR",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T14:13Z",
+    "says": "The same move named as a reaction to the chip bill becoming law without a signature; it puts MP Materials +4% and USA Rare Earth +8% during the session.",
+    "ticker": "UAMY",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-23T18:32Z",
+    "quote": "equal to 48.17% of the float",
+    "says": "Xerox's run has no company news behind it; 58.45 million shares were sold short as of November 30, 48.17% of the float.",
+    "ticker": "XRX",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/23/xerox-stock-is-up-127-in-4-days-as-ai-hackers-make-paper-cool-again/"
+   },
+   {
+    "direction": "down",
+    "published": "2026-12-29T00:24Z",
+    "quote": "drain roughly $86 million in company assets without touching client balances",
+    "says": "A Christmas-Day deposit-processing flaw let attackers take about $86 million of Coinbase's own assets; customer holdings were not touched, and the sum is above the roughly $62 million of operating income the exchange reported for the third quarter of 2026.",
+    "ticker": "COIN",
+    "tier": "reported",
+    "url": "https://stocktwits.com/news-articles/markets/equity/holiday-glitch-reportedly-cost-coinbase-nearly-86-m-in-corporate-funds/cNdwBD4Raak"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T22:54Z",
+    "quote": "will replace Centerspace",
+    "says": "S&P Dow Jones Indices: Aveanna Healthcare replaces Centerspace in the S&P SmallCap 600 before the open on Tuesday, January 5.",
+    "ticker": "AVAH",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T21:00Z",
+    "quote": "Bitcoin Slides Below $50K",
+    "says": "Strategy fell about 4% as bitcoin slid below $50,000; it bought no bitcoin for a week and spent $242.6 million on a buyback of its STRC shares.",
+    "ticker": "MSTR",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "This is the sixth session of the run and the stock is up about 155% against the market in a month from $0.55 on December 16. Nothing in the accounts changed: revenue $1.87 bn in the third quarter, down 4.7%, with a $1 bn loss on a goodwill write-off (reported). A short base that large can move a $1 stock a long way without a buyer who wants it.",
+    "cause": "Xerox rose 35.1% to $1.77 with no filing and nothing in its feed but a most-active list. The reported cause of the run is a squeeze: 58.45 million shares were sold short as of November 30, 48.17% of the float, against a story that AI-driven cyberattacks will revive demand for paper records.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/23/xerox-stock-is-up-127-in-4-days-as-ai-hackers-make-paper-cool-again/"
+    ],
+    "kind": "reported",
+    "t": "XRX"
+   },
+   {
+    "beneath": "This is the one after-hours move today that is not a single print: it traded through the evening between +5.9% and +7.4%. An index change forces buying by the funds that track it; it says nothing about the business.",
+    "cause": "Aveanna Healthcare rose 5.9% after the close because S&P Dow Jones Indices will put it into the S&P SmallCap 600 before the open on Tuesday, January 5, replacing Centerspace.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html?.tsrc=rss",
+     "m:AVAH"
+    ],
+    "kind": "reported",
+    "t": "AVAH"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The split is the point: the small names ran (TMC +18.4%, UAMY +13.9%, USAR +13.1%, UUUU +5.8%) while MP Materials, the largest US producer, rose 1.3% and the market fell 0.2%. That is the third note in a row with the same shape. What has changed is only the odds of a Chinese answer, not any company's sales; the bill's own record (govinfo's status file for S. 6088) shows it presented to the President on 2026-12-21 with no signature, veto or public law number, so January 1 is still the date.",
+    "cause": "The President said on Sunday he would let the chip export law (S. 6088) take effect without signing it, and Reuters reported last week that Beijing is weighing a rare-earth export ban in answer. No new Chinese step was named today.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
+     "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/"
+    ],
+    "kind": "reported",
+    "mechanism": "These are the listed non-Chinese sources of the same materials, so anything that threatens Chinese supply raises what their future output is worth. None of them earns anything more today.",
+    "members": [
+     "TMC",
+     "UAMY",
+     "USAR",
+     "UUUU"
+    ],
+    "name": "Rare earths run on an American step, not a Chinese one",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+      ],
+      "t": "MP",
+      "why": "the largest US producer of the same materials; it rose 1.3% while the small names rose 6-18%, so whatever is being priced is not current output"
+     },
+     {
+      "evidence": [
+       "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+      ],
+      "t": "UEC",
+      "why": "moved with UUUU over the year (0.77 in the case file's partner table) and shares the critical-minerals story; it rose 0.5% after the close"
+     }
+    ],
+    "watch": "China naming an actual export step before its pause ends on January 10, or the law taking effect on January 1 with no Chinese answer at all. The second would leave these moves resting on nothing but a week-old Reuters report."
+   },
+   {
+    "beneath": "Lam +3.8%, Applied +2.2%, KLA +2.3% and Intel +2.4% against Nvidia +0.0% and Micron -1.8%, with chips as a group (SMH) +0.7% on a day the S&P 500 fell 0.2%. The same split stood in the notes of December 22 and December 28 midday, so it is now three sessions old.",
+    "cause": "No new event. The law limits sales of AI chips to China; the machine makers' China business runs under the older controls, so the same headline that hits the chip designers leaves the tool makers alone. This is my reading, not a source's.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+    ],
+    "kind": "inferred",
+    "mechanism": "The same news, read twice: a limit on what chips may be sold to China reaches the designers' revenue directly, and the tool makers only through China's answer, which has not come.",
+    "members": [
+     "LRCX",
+     "AMAT",
+     "KLAC"
+    ],
+    "name": "Chip-machine makers rise a third session while Nvidia and memory do not",
+    "read_through": [],
+    "watch": "Whether the split survives the law taking effect on January 1. A Chinese step aimed at equipment or at rare earths used in it would break it at once; so would Nvidia's own guidance."
+   },
+   {
+    "beneath": "Coinbase -3.6%, Strategy -3.5%, Robinhood -3.7% and Trump Media -9.2%, against the bitcoin fund IBIT -2.1% across the holiday gap and the coin up 1.8% by the close. The $86 million is larger than the roughly $62 million of operating income Coinbase reported for the third quarter (reported), so this is a real quarter's worth, not a rounding item. Trump Media's fall is the biggest and has no event of its own.",
+    "cause": "Two company events and one price. Coinbase said a Christmas-Day deposit-processing flaw let attackers take about $86 million of its own assets, with customer holdings untouched. Strategy bought no bitcoin for a week and spent $242.6 million buying back its STRC shares. Bitcoin slid below $50,000 and then closed the session up about 1.8%.",
+    "evidence": [
+     "https://stocktwits.com/news-articles/markets/equity/holiday-glitch-reportedly-cost-coinbase-nearly-86-m-in-corporate-funds/cNdwBD4Raak",
+     "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin",
+     "d:bitcoin"
+    ],
+    "kind": "reported",
+    "mechanism": "Each of these stocks is held as a way to own bitcoin without owning it. When the coin rises and the shares fall, what is being repriced is the wrapper, not the coin: a loss at the exchange, a treasury that has stopped buying.",
+    "members": [
+     "COIN",
+     "MSTR",
+     "HOOD",
+     "DJT"
+    ],
+    "name": "Crypto-linked stocks fell while bitcoin itself bounced",
+    "read_through": [],
+    "watch": "Whether Coinbase files an 8-K on the loss (it has filed nothing since the theft came out), and whether Trump Media keeps falling on days the coin rises."
+   }
+  ],
+  "threads": [
+   "China has still named no export step. A web search found nothing dated December 28; today's move rests on a Reuters report from last week and on the American law. Its pause ends January 10, and its two trade investigations are open.",
+   "S. 6088: govinfo's status file shows it presented to the President on 2026-12-21, passed 331-0 in the House and by unanimous consent in the Senate, with no signature, veto or public law number. congress.gov still refuses to be read (403), so the public law number after January 1 is the next record to find (case c9f34862).",
+   "The Pentagon's notice removing CXMT from the 1260H list is to be published on Tuesday, December 29: read its own words.",
+   "Cuba: the wrap names Caribbean tension as one of the day's two causes. Check whether the airspace ban lifted at 9 a.m. New York time on Tuesday, and look again for a US statement on a page that can be read.",
+   "Coinbase has still filed nothing with the SEC on the $86 million loss, five days after it happened. An 8-K or a line in the next quarterly report is the record to watch.",
+   "A coverage gap: the two biggest movers in today's market wrap, New Fortress Energy +26.7% and GoPro +25.9%, are not in the bank at all. Our universes are the SEC's top 3,000 by size plus newer listings, so a stock that falls out of them disappears from every card.",
+   "United States Antimony rose 13.9% on a day its only story said lower antimony prices and delayed deliveries weighed on it. Either the story is stale or the move is about the China thread, not the company.",
+   "Three of the four after-hours movers were single prints (ACM, AB, HROW). The watch still reads them as moves; a stray-print filter remains proposed and unbuilt.",
+   "Cogent's FDA decision date is Wednesday, December 30, and ImmunityBio's is January 6. U1a is a group's record, not a call on either.",
+   "Still open from Thursday: Rapid7, Icahn Enterprises, IREN, Cogent, Tapestry, CrossAmerica and TOP Financial have filed nothing."
+  ],
+  "unexplained": [
+   {
+    "t": "ACM",
+    "tried": "The only stock outside its 9-in-10 range on this check, +8.8%. Its minute trades show one print at 17:47 New York time and nothing after it, with the 15:59 and 16:00 prints flat; no filing since the close and nothing in its feed. A stray print, not a move."
+   },
+   {
+    "t": "AB",
+    "tried": "-4.3% on one print at 16:35 and nothing after; the only story in its feed is a generic 'looks cheap' piece. Its industry, Investment Advice, did not move."
+   },
+   {
+    "t": "HROW",
+    "tried": "+6.3% on one print at 19:04 and nothing after; no filing, nothing in its feed."
+   },
+   {
+    "t": "BALY",
+    "tried": "+13.6% on the session with no filing since December 22, nothing in its feed, and the other casinos flat (Caesars +0.4%, MGM +0.2%, Penn +1.7%). A web search for a December 28 story found none. No cause found."
+   },
+   {
+    "t": "MBI",
+    "tried": "+9.3% with no filing and an empty feed."
+   },
+   {
+    "t": "LEE",
+    "tried": "+10.1%. Its only recent filing is an 8-K of December 22 on an agreement, plus two Form 3s tonight; nothing in the feed for the day itself."
+   },
+   {
+    "t": "FLWS",
+    "tried": "+9.4% with no filing and an empty feed."
+   },
+   {
+    "t": "DBI",
+    "tried": "+8.7% with six Form 4s filed tonight (insider forms, after the move) and nothing else."
+   },
+   {
+    "t": "DDD",
+    "tried": "+7.4% with no filing and an empty feed."
+   },
+   {
+    "t": "BFLY",
+    "tried": "-11.8%, the largest fall of the day, with no filing since a Form 144 of December 22 and nothing in the feed beyond a piece written after the close."
+   },
+   {
+    "t": "ABR",
+    "tried": "-7.2% with no filing at all; it was already on the last note's list of Thursday movers that had filed nothing."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-29T04:42:30Z",
+ "sourced": {
+  "AVAH": "press only",
+  "Chip-machine makers rise a third session while Nvidia and memory do not": "press only",
+  "Crypto-linked stocks fell while bitcoin itself bounced": "press only",
+  "Rare earths run on an American step, not a Chinese one": "press only",
+  "XRX": "press only"
+ }
+}
