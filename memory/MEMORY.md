@@ -2549,6 +2549,63 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
     dispensable one changes nothing. It is the published model on our own simulator, and where the model
     is unrealistic (pools that climb too high, a way round an enzyme the laboratory finds essential) ours
     is too.
+- Experiment 59, the smallest living cell in three dimensions, ten minutes on the three machines
+  (2026-12-29; `research/quantum/cell_space.py`, `cell_space_run.py`, declared in a4adb30, output
+  `out/cell_space_run.out`, practice `out/cell_space_practice.out`). The person: "ok, run the 3d part same
+  using 3 things we have and run it for 10 minutes and see where we get to. like runtime should be 10
+  minutes". The cell's makers also published a 3D model (the same paper, Thornburg and others, Cell 2022;
+  folder RDME_gCME_ODE of the Zenodo archive): the cell on a grid of 64 x 64 x 64 boxes of 8 nm, 503
+  ribosomes where a tomogram found them, the chromosome as a string of beads, every molecule hopping every
+  30 millionths of a second; by the paper 8 hours on a Tesla V100 graphics card for the first 20 minutes
+  of cell life, which is as far as the published 3D model goes (no DNA copying, fixed shape). Ours is a
+  re-write on top of experiment 58's stirred cell (their geometry files read as data, their 3D programs
+  read as text and never run), simplified: above all no polysomes. Four arrangements, 600 seconds of
+  computing each on one core, side by side: ALL-HOP (every molecule hops, the authors' way, ordinary
+  computer alone); FINE (ordinary computer alone, the 68,000 proteins not followed, polymerases and
+  messages at the authors' step); TRIO a and b (ordinary computer hops polymerases and messages at four
+  times the step and runs chance events and chemistry; the virtual wave computer carries the proteins as
+  one field and gives each new membrane protein's cloud; the quantum machine repeats 14 of the wave
+  computer's passes on 18 units). Seeds 59001 and 59002.
+  - Where each got to in 600 seconds (S1): ALL-HOP 14.1 seconds of cell life; FINE 12 minutes 57 seconds;
+    TRIO 38 minutes 45 seconds and 37 minutes 24 seconds (TRIO a passed the paper's 20 minutes after 297
+    seconds of computing). By the paper's figure the authors' program on their V100 does 25 cell-seconds
+    in 600 seconds; that comparison is loose, since ours is a far lighter program.
+  - Marks, 8 of 9. HOLD: the wave computer's field against 68,000 literally hopped proteins, the share in
+    the shell at six times in the first tenth of a second, largest difference 0.0035 (bar 0.006); a new
+    membrane protein's cloud against 20,000 hopped walkers, the share caught by a SecY in 50 ms, 0.007
+    and 0.004 high (bar 0.015); the quantum machine's passes equal the wave computer's to 7e-15; the
+    longer step does not change the bindings (FINE against TRIO a: 0.031, 0.011, 0.030; bars 0.05, 0.10,
+    0.10); against the paper's 3D averages over its 20 minutes: polymerases at work 64.6 (paper 63),
+    ribosomes at work 177.9 (paper 220; inside the bar of a fifth by 2), proteins from one message 4.15
+    (paper about 4); every cell alive. DOES NOT HOLD: a message's half-life, 1.48 minutes against the
+    paper's 1.97 (bar 1.58 to 2.36), as practice had shown; the likely reason is ours (no polysomes, so a
+    message is free more of its life), and how the paper averaged its half-lives is not known to us.
+  - Reported: where things are matters little in this cell (bindings were 98% of what stirring would give
+    for a message on a ribosome, 92 to 94% on a degradosome, 99 to 100% for a polymerase on a gene). The
+    wave computer's once-a-second pass returned an even field every time: a protein crosses this cell in
+    about a hundredth of a second, so the 68,000 proteins need no following, which is the whole shortcut.
+    TRIO's time: wave computer 59 s, quantum machine 16 s (1.15 s a pass, 222 times the wave computer's);
+    without them the ordinary computer alone would have had 14% more time. Past minute 20 (outside the
+    published model): ATP climbing to 9 to 10 mM by minute 38.
+  - Practice (seeds 900001, 900002; a full 600 seconds) gave the same 8 of 9; the bars were not moved.
+    Slips mended before the readings were fixed: cells fighting over threads; rounding dust below zero in
+    a cloud stopped the first full practice pass. Wrong first guesses: ALL-HOP expected at a few seconds
+    (15), TRIO at about 20 minutes (twice that), the once-a-second wave pass expected to show something.
+  - Limits: the authors' model re-written and simplified, nothing new to science; one cell an arrangement
+    (two for TRIO); ALL-HOP overlaps the others for 14 seconds, so "the shortcut agrees with hopping
+    everything" rests on the three checks above, not on whole lives side by side; only the paper's text
+    compared; the shortcut is right for this model, where a protein's place matters only for meeting
+    SecY, and would not be for one with crowding or enzymes that must meet. The wave computer and the
+    quantum machine are programs on the same processor and were the slower way here; nothing ran on light
+    or on a real quantum computer. Past minute 20 the rules run on without DNA copying: not a cell.
+  - How to say it: in ten minutes the three machines together lived the 3D cell to minute 38 of its
+    105-minute life, passing the 20 minutes the scientists published in 5 minutes; hopping every molecule
+    the scientists' way got 14 seconds. The gain is a shortcut on the ordinary computer (do not follow
+    molecules whose place changes nothing), which the wave computer checked and the quantum machine
+    re-checked at a cost of 14% of the time; they did not make it faster. It matched three of the paper's
+    four 3D averages; messages die about a quarter too fast, probably for want of polysomes. Never say
+    the 3D cell was simulated faster than the scientists' GPU as a like-for-like race, and never that the
+    wave or quantum machine sped it up.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

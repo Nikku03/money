@@ -1164,3 +1164,22 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   nothing; 274 seconds a cell. Not matched: UTP is not level, some pools climb to levels no cell holds,
   PFK's share of ATP, ATP at two minutes, the share of single proteins that doubled.
 - Memory notes: "Experiment 58" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-29 the smallest living cell in three dimensions, ten minutes on the three machines (quantum machine thread, experiment 59)
+
+- The person: "ok, run the 3d part same using 3 things we have and run it for 10 minutes and see where we
+  get to. like runtime should be 10 minutes" (after asking how long the 3D and 4D versions would take on
+  an A100, which was answered with rough estimates only).
+- `research/quantum/cell_space.py` (the authors' 3D model of JCVI-syn3A written again on top of
+  `cell_life.py`: their grid, ribosome places, chromosome path and binding rules; no polysomes) and
+  `cell_space_run.py` (readings S1 to S10, declared a4adb30 after a full-length practice pass). The
+  authors' 3D programs were read as text and never run; two more data files (the second chromosome
+  arrangement) were unpacked from the Zenodo archive.
+- Run once, four arrangements, 600 seconds of computing each: every molecule hopping 14.1 seconds of cell
+  life; the ordinary computer with proteins not followed 12 minutes 57 seconds; the three machines 38
+  minutes 45 and 37 minutes 24 seconds (past the paper's 20 minutes after 297 seconds). 8 of 9 marks: the
+  wave computer's fields agree with literal hopping, the quantum machine's passes equal the wave
+  computer's, the longer step changes nothing, three of the paper's four 3D averages matched; a message's
+  half-life came out 1.48 minutes against the paper's 1.97 (expected from practice; no polysomes here).
+  The wave computer and the quantum machine took 14% of the time and added no speed.
+- Memory notes: "Experiment 59" under the quantum machine. No Drive upload, as before.
