@@ -1,0 +1,263 @@
+{
+ "asof": "2026-12-28",
+ "at": "2026-12-29T17:35:09Z",
+ "calls": [],
+ "case_sha": "47ddb7b39167b50c",
+ "check": "2026-12-29T1735Z",
+ "claims_noted": 3,
+ "evidence": {
+  "f:CASS:1": {
+   "text": "CASS 8-K 8.01 at 2026-12-28T21:21Z: 0000708781FALSE00007087812026-12-212026-12-21 -- Item 8.01. Other Events. On December 21, 2026, Cass Information Systems, Inc. (the \u201cCompany\u201d) identified a cybersecurity incident involving unauthorized access to a Company software platform used by customers of the Company\u2019s TouchPoint church management software division. The affected platform operates separately from the Company\u2019s corporate systems and the banking systems of the Company\u2019s wholly owned subsidia",
+   "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/cass-20261221.htm"
+  },
+  "f:CCOI:1": {
+   "text": "CCOI 8-K 5.02 at 2026-12-28T21:33Z: SECURITIES AND EXCHANGE COMMISSION -- Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. Resignation of Eve Howard and Deneen Howell as Directors On December 23, 2026, Eve Howard and Deneen Howell resigned, effective December 23, 2026, as members of the Board of Directors (the \u201cBoard\u201d) of Cogent Communications Holdings, Inc. (the \u201cCompany\u201d). Ms. Howard\u2019s a",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926141021/tm2632785d1_8k.htm"
+  },
+  "f:CCOI:2": {
+   "text": "CCOI 8-K 8.01 at 2026-12-28T21:35Z: SECURITIES AND EXCHANGE COMMISSION -- Item 8.01. Other Events. Cogent Communications Holdings, Inc. (the \u201cCompany\u201d) anticipates holding its 2027 Annual Meeting of Stockholders (the \u201c2027 Annual Meeting\u201d) on June 24, 2027. Because the date of the 2027 Annual Meeting will change by more than 30 calendar days from the anniversary of the date of the Company\u2019s 2026 Annual Meeting of Stockholders, the deadline for any stockholder proposals pursuant to Rule 14a-8 und",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926141023/tm2632785d2_8k.htm"
+  },
+  "f:PSEC:1": {
+   "text": "PSEC share-sale filing (424B2) at 2026-12-28T21:03Z: 0001287032false424B2iso4217:USD00012870322026-12-282026-12-280001287032psec:ProspectCapitalInterNotesDue2029Member2026-12-282026-12-28 -- 0001287032false424B2iso4217:USD00012870322026-12-282026-12-280001287032psec:ProspectCapitalInterNotesDue2029Member2026-12-282026-12-28 Prospect Capital Corporation Prospect Capital InterNotes\u00ae 8.000% Notes due 2029 (the \"Notes\") Filed under Rule 424(b)(2), Registration Statement No. 333-293349 Pricing Supple",
+   "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000375/psec-20261228.htm"
+  },
+  "f:PSEC:2": {
+   "text": "PSEC share-sale filing (424B2) at 2026-12-28T21:03Z: The information in this preliminary pricing supplement is not complete and may be changed. This preliminary pricing supplement and the accompanying prospectus are not offers to sell these securities and are not soliciting an offer to buy these securities in any jurisdiction where the offer or sale i -- The information in this preliminary pricing supplement is not complete and may be changed. This preliminary pricing supplement and the accompan",
+   "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000376/a20261228-pps1718.htm"
+  },
+  "f:STUB:1": {
+   "text": "STUB 8-K 5.02 at 2026-12-28T21:22Z: false000133763400013376342026-12-182026-12-18 -- Item 5.02 - Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 18, 2026, the Board of Directors (the \u201cBoard\u201d) of StubHub Holdings, Inc. (the \u201cCompany\u201d) resolved that Nayaab Islam will no longer serve as President of the Company, effective December 30, 2026 (the \u201cEffective Date\u201d). He will continue to serve ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026081290/stub-20261218.htm"
+  },
+  "h:CCOI": {
+   "text": "CCOI against the market, last sessions: 12-21 -3.6%, 12-22 +2.8%, 12-23 -6.0%, 12-24 +4.4%, 12-28 -0.0%"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.4%, Nasdaq 100 (QQQ) -0.4%, Russell 2000 (IWM) -0.2%, S&P 500 futures -0.4%, VIX +1.5% (in session)"
+  },
+  "m:ABUS": {
+   "text": "ABUS (Arbutus Biopharma Corp; Pharmaceutical Preparations) -24.5% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:CASS": {
+   "text": "CASS (CASS INFORMATION SYSTEMS INC; Services-Business Services, NEC) -6.7% since the close (in session), OUTSIDE its 9-in-10 range (-3%..+3%)"
+  },
+  "m:CCOI": {
+   "text": "CCOI (COGENT COMMUNICATIONS HOLDINGS, INC.; Communications Services, NEC) -32.1% since the close (in session), OUTSIDE its 9-in-10 range (-11%..+14%)"
+  },
+  "m:PSEC": {
+   "text": "PSEC (name unknown; industry unknown) -6.0% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:STUB": {
+   "text": "STUB (StubHub Holdings, Inc.; Services-Miscellaneous Amusement & Recreation) -8.8% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "n:ABUS": {
+   "text": "ABUS accounts: market value $768.6 m; cash and equivalents $264.2 m (2026-09-30; investments not counted); long-term debt $0 (2026-09-30); revenue $181.5 m over the four quarters to 2026-09-30; net income $219.9 m over the four quarters to 2026-09-30"
+  },
+  "n:CASS": {
+   "text": "CASS accounts: market value $619.3 m; revenue $201.6 m over the four quarters to 2026-09-30; net income $38.2 m over the four quarters to 2026-09-30"
+  },
+  "n:CCOI": {
+   "text": "CCOI accounts: market value $200.6 m; cash and equivalents $166.9 m (2026-09-30; investments not counted); net income $-33.5 m over the four quarters to 2026-09-30; that cash alone covers about 20.0 quarters of such losses"
+  },
+  "n:PSEC": {
+   "text": "PSEC accounts: market value $660.8 m; cash and equivalents $38.0 m (2026-09-30; investments not counted); long-term debt $1.5 bn (2026-09-30); net income $54.1 m over the four quarters to 2026-09-30"
+  },
+  "n:STUB": {
+   "text": "STUB accounts: market value $1.8 bn; cash and equivalents $1.2 bn (2026-09-30; investments not counted); long-term debt $1.3 bn (2026-09-30); revenue $2.0 bn over the four quarters to 2026-09-30; net income $-439.1 m over the four quarters to 2026-09-30; that cash alone covers about 10.6 quarters of such losses"
+  },
+  "s1": {
+   "text": "2026-12-29T16:54Z www.tikr.com: Moderna Soars 7% as Appeals Court Spares It $1.3 Billion COVID Vaccine Patent Payment -- Key TakeawaysModerna shares rose 7% after a federal appeals court ruled it doesn\u2019t owe Arbutus and Genevant an extra $1. 3 billion over COVID vaccines sold to the US government.",
+   "url": "https://www.tikr.com/blog/moderna-soars-7-as-appeals-court-spares-it-1-3-billion-covid-vaccine-patent-payment?ref=yahoofinance&tlnk=yf-261229-3q4vx72h&.tsrc=rss"
+  },
+  "x:ABUS": {
+   "text": "ABUS: the market carried -0.3% (beta 0.80); its industry (Pharmaceutical Preparations, 146 stocks) moved -0.3%; left over after the market and its drivers -24.3%"
+  }
+ },
+ "note": {
+  "backdrop": "A quiet tape with loud single names. SPY -0.4%, QQQ -0.4%, IWM -0.2%, the VIX +1.5%, oil -0.8%, gold -0.9%, bitcoin -1.6%, the dollar +0.3% and the 10-year up 0.02 of a point. Three stocks are already outside their 9-in-10 five-session range and eight outside their 2-in-3, and today, unlike this morning, they are real: six of the eight have their own news. Every flag the pre-open check raised was a stale quote and all of it has gone: United Natural Foods, which showed -15.0% on ten identical prints, trades +0.5%, Marsh +0.1%, Ennis +0.1%, AECOM +0.2%, Harrow -0.8%. The call I recorded against my own engine's biggest flag is working.",
+  "backdrop_evidence": [
+   "k"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-29T1735Z",
+  "read": [
+   {
+    "direction": "down",
+    "published": "2026-12-29T16:54Z",
+    "quote": "a law shielding government contractors protects it from patent claims over the COVID vaccine it sold the US government",
+    "says": "A federal appeals court held that the law shielding US government contractors protects Moderna from the Arbutus and Genevant patent claims over the COVID vaccine it sold the US government, sparing it an extra $1.3 billion under the settlement; Moderna had already paid the two $950 million in July, the disputed sum covered roughly 500 million doses the government bought, and Genevant's case against Pfizer and BioNTech over the same patents is still going. Genevant is a joint venture of Arbutus and Roivant.",
+    "ticker": "ABUS",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/moderna-soars-7-as-appeals-court-spares-it-1-3-billion-covid-vaccine-patent-payment"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T16:43Z",
+    "quote": "Critical Metals doesn't currently mine any metals",
+    "says": "Critical Metals, a rare-earth developer outside our universe, rose 20.4% to $4.23 on 61.1 million shares against a 10.9 million average, on the same China-response trade; the page states it mines nothing today, has no revenue, and that analysts see no revenue before 2029 at the earliest, and that China produces 91% of global refined rare-earth metals.",
+    "ticker": "USAR",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/29/why-critical-metals-stock-popped-on-tuesday/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T13:47Z",
+    "quote": "on track for their largest year ever in $ terms",
+    "says": "SemiAnalysis said on December 22 that China's imports of wafer fab equipment are on track for their largest year ever in dollar terms, which borrows from 2027; ASML expects about 20% of this year's sales from China and its 2027 estimates still call for growth, and the same record buying is in Lam Research's and KLA's numbers. What to watch: ASML's 2027 outlook in late January and the fabs and tools Washington names in the 90 days after the law takes effect.",
+    "ticker": "LRCX",
+    "tier": "reported",
+    "url": "https://www.tikr.com/blog/asml-stock-china-record-chip-tool-imports-2027"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Cogent Communications -32.1%, outside a 9-in-10 range that already allowed -21.6% to +22.1%. Two 8-Ks filed last night say it plainly: two directors resigned on December 23, and on December 28 the board appointed two 'Independent Financing Directors' to a newly formed three-person Finance Committee 'to oversee, evaluate and recommend to the Board the approval or rejection of certain potential financial transactions', and the company 'engaged Evercore Group L.L.C., along with Latham & Watkins LLP, to assist the Company in reviewing and evaluating potential financial transactions'. One of the two is described in the filing as having worked 'primarily with companies and constituencies undergoing substantial transformation or financial turnaround'. That set - independent directors whose only job is to pass on financing transactions, a restructuring banker and a restructuring law firm - is how a liability-management or debt restructuring begins; that reading is my inference, the filing itself claims nothing of the kind. The second 8-K pushes the 2027 annual meeting to June 24, more than 30 days later than usual, and sets January 11 as the deadline for shareholder proposals. The company's whole market value is $200.6 million against $166.9 million of cash and a four-quarter loss of $33.5 million, and its beta is 2.42. My own failure to report: this was on EDGAR at 21:33Z last night, before the after-close check, and I told you Cogent had filed nothing, because the filing query I ran cut off at the December 29 date and threw away Monday evening - the hour when 8-Ks actually land.",
+    "cause": "See beneath.",
+    "evidence": [
+     "m:CCOI",
+     "f:CCOI:1",
+     "f:CCOI:2",
+     "n:CCOI",
+     "h:CCOI"
+    ],
+    "kind": "verified",
+    "t": "CCOI"
+   },
+   {
+    "beneath": "Cass Information Systems -6.7%, outside a 9-in-10 range of -5.4% to +5.1%, on an 8-K filed last night about a break-in at its systems. In the company's own words an unauthorized party 'accessed and obtained certain data, including information of some congregants and donors of the Company's church customers, and initiated a limited number of unauthorized payment transactions, the aggregate amount of which was not material', all identified transactions have been voided, banking regulators have been notified, and the company has determined the incident 'has not had, and is not reasonably likely to have, a material impact'. So the company says not material and the stock has fallen more than its 9-in-10 range for five sessions: for a company that exists to process other people's payments, the damage at issue is trust, which no filing can measure. I record no call on it, because the tests that would license one - news drift, E1 and E2 - FAILED.",
+    "cause": "See beneath.",
+    "evidence": [
+     "m:CASS",
+     "f:CASS:1",
+     "n:CASS"
+    ],
+    "kind": "verified",
+    "t": "CASS"
+   },
+   {
+    "beneath": "StubHub -8.8%, on an 8-K filed last night: on December 18 the board resolved that its President will no longer serve as President from December 30, staying as Chief Product Officer and ceasing to be an executive officer. A demotion disclosed between Christmas and New Year, two sessions before it takes effect, in a company with $1.2 billion of cash and $1.3 billion of long-term debt.",
+    "cause": "See beneath.",
+    "evidence": [
+     "m:STUB",
+     "f:STUB:1",
+     "n:STUB"
+    ],
+    "kind": "verified",
+    "t": "STUB"
+   },
+   {
+    "beneath": "Prospect Capital -6.0% with two share-sale filings (424B2) timed at 21:03Z last night. A lender selling paper into the market is the plainest reason a lender's price falls; its own accounts show $1.5 billion of long-term debt against $38.0 million of cash.",
+    "cause": "See beneath.",
+    "evidence": [
+     "m:PSEC",
+     "f:PSEC:1",
+     "f:PSEC:2",
+     "n:PSEC"
+    ],
+    "kind": "verified",
+    "t": "PSEC"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Arbutus is -19.9% as I write (-24.5% at the reading), Moderna +7.15%, Roivant -2.42% as the other owner of the Genevant joint venture, while Pfizer -0.28% and BioNTech +0.36% have barely moved: the market is pricing the shield as narrow. The proportion cuts the other way from the headline. Arbutus's whole market value is $768.6 million and the money the ruling takes away is $1.3 billion, about 1.7 times the company. A fall of a fifth therefore says the market had only ever priced a fraction of this appeal as winnable - my inference from the two numbers, not something the page says. What Arbutus keeps is the $950 million already paid in July: it holds $264.2 million of cash, no long-term debt, and its four-quarter net income of $219.9 million is mostly that settlement, so this is a loss of future money, not of money in hand. Arbutus, Moderna and Roivant have each filed nothing with the SEC as of this check.",
+    "cause": "A federal appeals court held that the law shielding US government contractors protects Moderna from the Arbutus and Genevant patent claims over the COVID vaccine it sold the US government, which removes an extra $1.3 billion Arbutus and Genevant stood to receive.",
+    "evidence": [
+     "m:ABUS",
+     "x:ABUS",
+     "n:ABUS",
+     "s1"
+    ],
+    "kind": "reported",
+    "mechanism": "The money was Arbutus's and Genevant's to collect, so what Moderna keeps they lose. The shield turns on who bought the doses, not on whether the patents are valid, so it reaches the government-purchase part of the claim and not the commercial doses still being litigated against Pfizer and BioNTech.",
+    "members": [
+     "ABUS",
+     "MRNA",
+     "ROIV"
+    ],
+    "name": "One court ruling, four companies, opposite directions",
+    "read_through": [
+     {
+      "evidence": [
+       "s1"
+      ],
+      "t": "PFE",
+      "why": "The same patents are still in suit against Pfizer and BioNTech over commercial doses, so a shield that turns on government purchase may or may not reach them. Untested, and the market is not paying it: Pfizer -0.28%."
+     }
+    ],
+    "watch": "An 8-K or release from Arbutus putting a number on it, and anything that says whether the same shield argument reaches the Pfizer and BioNTech cases. If those two start to move on this, my reading of the shield as narrow is wrong. Standing: press only (case 1cbeaa31); the Federal Circuit's own opinions page could not be read (its robots.txt would not load over TLS, and I did not go around it)."
+   },
+   {
+    "beneath": "The basket split today, which is the news. Up: Critical Metals +20.4% (not in our universe), USA Rare Earth +6.3%, NioCorp +3.0% (not in our universe), MP Materials +2.7%, US Antimony +1.4%. Down: Energy Fuels -5.6%, TMC -2.7%, Perpetua -2.5%, Idaho Strategic -0.5%. Yesterday the whole basket rose together; today the money left the producers and the diversified miners and went into the furthest-out name, whose own coverage says it mines nothing, has no revenue and is not expected to have any before 2029, and which traded 61.1 million shares against a 10.9 million average at $4.23 against a 52-week range of $2.04 to $21.86. That split is the opposite of quality, and it is my inference, not a source's. China still produces 91% of refined rare-earth metals, which is why the story has force whatever the stocks do.",
+    "cause": "Nothing new from China: the same anticipation of a Chinese answer to the Export Controls Modernization Act, which the President let become law without signing, is still the only cause on offer, and a fifth session of it.",
+    "evidence": [
+     "k",
+     "https://www.fool.com/investing/2026/12/29/why-critical-metals-stock-popped-on-tuesday/"
+    ],
+    "kind": "reported",
+    "mechanism": "With no Chinese step to price, the trade prices the story, and a story reaches furthest in the companies with the least to check it against: no revenue, no production, so nothing contradicts the hope.",
+    "members": [
+     "USAR",
+     "MP",
+     "UUUU",
+     "TMC"
+    ],
+    "name": "The rare-earth bid moved out to the companies that mine nothing",
+    "read_through": [],
+    "watch": "China's pause ends January 10 and it has named nothing in five sessions. If it names a step, the producers should move more than the developers; if the deadline passes quietly, the names with nothing to sell should give back most. I have no tested edge on either, so neither is recorded as a call."
+   },
+   {
+    "beneath": "Lam Research -2.2%, Applied Materials -1.8%, KLA -1.4%, Micron -3.4%, Nvidia -1.2%, with the chip fund SMH -1.4% against SPY -0.4%. Set against the quarter, from our own adjusted closes to Monday: Applied Materials -40.5%, Lam Research -43.3%, Nvidia -37.8%, Micron -29.9%, KLA -27.2%, SPY -2.8%. That is my arithmetic from the bank, and it corrects my own note of last night: I made a theme of these three sessions of gains, and three sessions up is a bounce inside a 40% collapse, not a turn. Micron's own quarter was reported on December 17 and is not today's news; today is commentary.",
+    "cause": "SemiAnalysis's reading that China's wafer-fab-equipment imports are on track for their largest year ever in dollar terms, which borrows demand from 2027, together with a report that NAND prices could fall 8% next quarter.",
+    "evidence": [
+     "k",
+     "https://www.tikr.com/blog/asml-stock-china-record-chip-tool-imports-2027"
+    ],
+    "kind": "reported",
+    "mechanism": "Chinese fabs bought tools ahead of the cut-off, so the 2026 record is itself the 2027 hole: the same law that makes rare earths scarce makes tool orders early. ASML expects about 20% of this year's sales from China and Lam Research's and KLA's tools go into the same fabs.",
+    "members": [
+     "LRCX",
+     "AMAT",
+     "KLAC",
+     "MU",
+     "NVDA"
+    ],
+    "name": "Chip tools give back, and the quarter dwarfs the bounce",
+    "read_through": [],
+    "watch": "ASML's 2027 outlook in late January, and the fabs and tools Washington names in the 90 days after the law takes effect, which is the first hard date this story has."
+   }
+  ],
+  "threads": [
+   "Resolved today: the pre-open call. United Natural Foods trades +0.5%, not -15.0%, so the ten identical prints at 46.12 were a stale quote, as recorded at 10% this morning. Marsh, Ennis, AECOM and Harrow are all within half a percent of Monday's close too. The engine should mark a flag whose price never varies and leave it out of the count; this is the fifth check in a row where I have had to do that by hand.",
+   "Xerox is -10.8% at $1.58, with a story that calls it a pullback after a 140% monthly jump 'tied to offline archiving trade'. The open call (down 5%+ by January 5, chance 60%) stands and is working, but it is one call and says nothing yet about the record.",
+   "Cogent is the lesson of the day about our own process: filings land between 21:00 and 22:00Z and a 'since' date of the next morning throws them away. From now on the after-close and pre-open filing checks must run from the session's own date.",
+   "Critical Metals (+20.4%) and NioCorp are not in our universe, like New Fortress Energy and GoPro on Monday. That is four 20%-sized movers in two sessions that the scan cannot see because they are not in it. Worth deciding whether the newer-listing universe should be rebuilt.",
+   "The press calls the new law's package the 'MATCH Act'. The enrolled text of S. 6088 carries one short title, 'Export Controls Modernization Act of 2026', and a search of it for 'MATCH Act' found nothing, so either the name belongs to another bill or the press is using shorthand. Do not repeat the name until it is checked.",
+   "The Pentagon's CXMT notice is still not published: a Federal Register search for 1260H from December 28 returns nothing, and document 2026-26493 still 404s. Seven hours after the pre-open check, still nothing.",
+   "New on record from this morning (case bbe258a1): 47 entities added to the Entity List effective December 18, the Megaspeed and Aolani Cloud names among them, for diverting advanced semiconductors and servers. No listed company moved on it today.",
+   "Still nothing from Coinbase on the roughly $86 million, and nothing from Moderna, Roivant or Arbutus on the ruling."
+  ],
+  "unexplained": [
+   {
+    "t": "WRLD",
+    "tried": "World Acceptance -7.5%, outside its 2-in-3 range, with no filing since the close and nothing in its feed; its eight-stock industry moved -0.8%, so it is not the group. Its two stories in the case file are the S&P index reshuffle, which does not name it."
+   },
+   {
+    "t": "CNMD",
+    "tried": "CONMED -4.0% on no filing; the only story in its feed is a ratings note, which is not a cause. Its industry moved -0.4%."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-29T17:42:34Z",
+ "sourced": {
+  "CASS": "the company's own filing or release",
+  "CCOI": "the company's own filing or release",
+  "Chip tools give back, and the quarter dwarfs the bounce": "press only",
+  "One court ruling, four companies, opposite directions": "press only",
+  "PSEC": "the company's own filing or release",
+  "STUB": "the company's own filing or release",
+  "The rare-earth bid moved out to the companies that mine nothing": "press only"
+ }
+}
