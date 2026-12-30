@@ -1,0 +1,164 @@
+{
+ "asof": "2026-12-29",
+ "at": "2026-12-30T13:32:19Z",
+ "calls": [],
+ "case_sha": "c3d2c197996c43fb",
+ "check": "2026-12-30T1332Z",
+ "claims_noted": 3,
+ "evidence": {
+  "d:oil": {
+   "text": "oil -2.6% since the close (its usual day: 3.7%)"
+  },
+  "f:AVXL:1": {
+   "text": "AVXL results report (8-K 2.02) at 2026-12-29T21:01Z: Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update -- EXHIBIT 99.1 Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update Company to host conference call and webcast today at 4:30 p.m. ET NEW YORK, December 29, 2026 \u2013 Anavex Life Sciences Corp. (Nasdaq: AVXL) (\u201cAnavex\u201d or the \u201cCompany\u201d), a clinical-stage biopharmaceutical co",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.1%, Nasdaq 100 (QQQ) +0.5%, Russell 2000 (IWM) +0.2%, S&P 500 futures +0.2%, VIX -0.2% (before the open)"
+  },
+  "m:AVXL": {
+   "text": "AVXL (ANAVEX LIFE SCIENCES CORP.; Biological Products, (No Diagnostic Substances)) -15.3% since the close (before the open), outside its 2-in-3 range (-12%..+16%)"
+  },
+  "m:BBDC": {
+   "text": "BBDC (name unknown; industry unknown) -2.8% since the close (before the open), outside its 2-in-3 range (-2%..+2%)"
+  },
+  "m:KRC": {
+   "text": "KRC (KILROY REALTY CORP; Real Estate Investment Trusts) +7.1% since the close (before the open), OUTSIDE its 9-in-10 range (-3%..+4%)"
+  },
+  "m:QUIK": {
+   "text": "QUIK (QUICKLOGIC Corp; Semiconductors & Related Devices) -13.3% since the close (before the open), outside its 2-in-3 range (-9%..+11%)"
+  },
+  "m:TNET": {
+   "text": "TNET (TRINET GROUP, INC.; Services-Business Services, NEC) -5.6% since the close (overnight), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:ZBIO": {
+   "text": "ZBIO (Zenas BioPharma, Inc.; Pharmaceutical Preparations) -9.8% since the close (overnight), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "s1": {
+   "text": "2026-12-29T23:20Z finance.yahoo.com: Anavex (AVXL) Q4 2026 Call: $108.6M Cash Through FY2028 -- AI-generated: Anavex Life Sciences Corp (AVXL) ended fiscal 2026 with $108.6 million in cash, funding operations through fiscal 2028 while seeking a partner for late-stage Alzheimer's trials.",
+   "url": "https://finance.yahoo.com/healthcare/articles/anavex-avxl-q4-2026-call-232012238.html?.tsrc=rss"
+  },
+  "s2": {
+   "text": "2026-12-29T23:12Z www.marketbeat.com: Anavex Life Sciences Q4 Earnings Call Highlights -- Anavex Life Sciences (NASDAQ:AVXL) is prioritizing foundational research and regulatory discussions for its experimental Alzheimer\u2019s disease treatment, while pausing trial startup activities in two other programs because of questions about pediatric dosing. President and CEO Dr. Terrie Kellmeyer to",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-anavex-life-sciences-q4-earnings-call-highlights-2026-12-29/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "Quiet before the open on the last full session of the year but one: SPY +0.1%, QQQ +0.5%, IWM +0.2%, futures +0.2% and the VIX -0.2%, with oil -2.6% its second fall in a row, gold -0.9% and bitcoin +1.1%. One stock shows as outside its 9-in-10 range and six outside their 2-in-3, and on inspection all but one are frozen quotes rather than trading. The substance this morning is not in the tape: it is in a release that explains yesterday's biggest unexplained riser.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-30T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-30T12:21Z",
+    "quote": "Clearing Price of $570.00 per $1,000 principal amount of Notes tendered",
+    "says": "Icahn Enterprises announced the early tender results of its cash tender offer: a clearing price of $570.00 per $1,000 principal amount, for $260,049,000 of its 4.375% notes due 2029, 9.750% notes due 2029, 10.000% secured notes due 2029 and 9.000% notes due 2030, under an Offer to Purchase dated December 15 capped so total consideration does not exceed $300,000,000; the early tender deadline was 5 p.m. New York time on December 29 and early settlement is expected on January 4, 2027.",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-l-p-announces-122100913.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-15T22:24Z",
+    "quote": "completed its previously announced acquisition",
+    "says": "Icahn Enterprises' 8-K of December 15: CVR Energy, a majority-owned consolidated subsidiary, completed its acquisition of the St. Paul Park refinery, the Mandan refinery, 17% of Minnesota Pipe Line Company and 17% of MPL Investments with related marketing and logistics assets from Marathon Petroleum, funded with a $1.25 billion offering of 9.250% senior secured notes due 2032, a $1.0 billion senior secured term loan, about $550 million of asset-based revolver borrowings, a $500 million public offering of 10,515,248 shares and an $800 million private placement with Trafigura US Holdings. The same filing records the resignation of the manager of the funds' Mesa Portfolio and restates the company's chairmanship succession expectation.",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T00:00Z",
+    "quote": "utilizing approximately $149 million in cash",
+    "says": "Whirlpool's 8-K of December 17: it repurchased about $258 million principal amount of senior unsecured notes in the fourth quarter using about $149 million of cash, for an expected pre-tax gain on extinguishment of about $110 million, partly offset by year-end mark-to-market adjustments on certain equity investments.",
+    "ticker": "WHR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/d198236d8k.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The one real mover this morning: 28 minutes traded between -18.6% and -13.5%. The coverage of its call puts cash at $108.6 million through fiscal 2028, which is the number a company with no product revenue is judged on. Its own 2-in-3 five-session range is -12.2% to +15.7%, so even a 15% fall is inside what the engine already allows for it - the size is not the surprise, the direction of the reaction to a result that was on the calendar is.",
+    "cause": "Anavex Life Sciences -15.3% before the open, deeper than the -13.0% after the close, on the fiscal fourth-quarter and full-year results filed at 21:01Z on December 29.",
+    "evidence": [
+     "m:AVXL",
+     "f:AVXL:1",
+     "s1",
+     "s2"
+    ],
+    "kind": "verified",
+    "t": "AVXL"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Within one fortnight the two paid almost the same price for their own paper - 57 cents at Icahn Enterprises, about 58 cents at Whirlpool (149 divided by 258, my arithmetic) - and their equities went opposite ways: Icahn Enterprises +10.81% on December 29, Whirlpool -9.46% on the same session. My inference: the act reads as deleveraging where the market believes the cash is spare and as distress where it doubts it. The Icahn group's position is the sharper fact and it is not a simple buyback: the same December 15 filing shows its majority-owned CVR Energy completing the purchase of the St. Paul Park and Mandan refineries and two 17% pipeline stakes from Marathon Petroleum, funded with $1.25 billion of 9.250% secured notes, a $1.0 billion term loan, about $550 million of revolver borrowings, a $500 million share offering and an $800 million private placement - roughly $4.1 billion of new money, much of it secured, raised at the subsidiary while the parent retires unsecured notes at 57 cents. That is liability management across a structure, not a tidy-up. This also answers last night's open question: the engine's own Form 4 reader finds no open-market purchase or sale in Icahn Enterprises' recent Form 4s, so the 13D/A filed at 21:00 on December 29 is not an insider buying units, and its text is still unread because the SEC refused those document paths to both our readers.",
+    "cause": "Icahn Enterprises' tender offer cleared at $570.00 per $1,000 of principal for $260,049,000 of four series of its senior notes, with the early tender deadline at 5 p.m. New York time on December 29 - the session the units rose 10.81% - and settlement due January 4. Whirlpool disclosed on December 17 that it had bought about $258 million principal of its senior unsecured notes for about $149 million of cash.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-l-p-announces-122100913.html?.tsrc=rss",
+     "https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_8k.htm",
+     "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/d198236d8k.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "A company buying its own unsecured paper below par retires more debt than it spends cash and books the difference as a gain. The price it pays is also the market's price for its own credit, so the same act carries two readings at once: deleveraging, and a market that doubts the debt will be paid in full.",
+    "members": [
+     "IEP",
+     "WHR"
+    ],
+    "name": "Two leveraged companies bought their own bonds at 57 and 58 cents in the same fortnight",
+    "read_through": [
+     {
+      "evidence": [
+       "https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_8k.htm"
+      ],
+      "t": "MPC",
+      "why": "Marathon Petroleum is the seller of the two refineries and the pipeline stakes, so its footprint shrinks as CVR's grows. Untested, and nothing in the prices today pays it."
+     }
+    ],
+    "watch": "The January 4 settlement, and the final tender results once the offer closes: how much of the $300 million cap was used says how much of this debt the holders were willing to sell at 57 cents. If the 13D/A becomes readable, read it first."
+   },
+   {
+    "beneath": "Kilroy Realty, the one stock shown outside its 9-in-10 range, has five prints and every one of them is exactly +7.1%, from 06:44 to 07:09. QuickLogic's -13.3% is two prints at one price at 04:01. Barings BDC's -2.8% is two prints at one price. TriNet and Zenas BioPharma have no minute data at all today, so their -5.6% and -9.8% are last night's after-hours prints carried forward, which is why they are unchanged to the decimal from the check twelve hours ago. Against that, Anavex traded 28 separate minutes between -18.6% and -13.5%: that is what a real pre-market move looks like, and it has a filed cause. So the honest count this morning is one stock genuinely outside its range, not six.",
+    "cause": "Each of these shows one pre-market price, or the same price repeated with no variation, and no filing or story since the close. Read minute by minute they are quotes that have not moved rather than stocks that have.",
+    "evidence": [
+     "m:KRC",
+     "m:QUIK",
+     "m:BBDC",
+     "m:TNET",
+     "m:ZBIO"
+    ],
+    "kind": "inferred",
+    "mechanism": "The check reads each stock's latest trade against the last close. In a thin pre-market book a stale or erroneous quote is read as a move of the whole stock, so one bad print becomes a flag and is counted among the stocks outside their ranges.",
+    "members": [
+     "KRC",
+     "QUIK",
+     "BBDC",
+     "TNET"
+    ],
+    "name": "Every flag this morning but one is a frozen quote, the sixth check running",
+    "read_through": [],
+    "watch": "The open settles each of them. The engine should mark a flag whose price never varies and leave it out of the count; that is code, which a check does not change, so it stays a recommendation six checks old."
+   }
+  ],
+  "threads": [
+   "The Bally's call recorded last night (moves 12%+ either way by January 6, chance 60%) rests on tomorrow, December 31: the date the company itself says it is probable to fail its minimum liquidity covenant, and the date its $500 million second-lien commitment terminates if unfunded. As of this check Bally's has still filed nothing in December and has nothing in its feed. A lead is logged on the case.",
+   "US Antimony furnished a year-end letter to shareholders under Item 7.01 at 12:36Z, summarising 2026 and its 2027 outlook; the substance is in an exhibit our reader could not reach, and the stock is +0.7%. No transaction is announced in the filing itself, so the rare-earth basket has no new fact this morning either - still nothing named by China, eleven days before its pause ends.",
+   "Cogent Biosciences' FDA decision date is today. The engine's own record is a group's, not a call: across such dates stocks fell more than usual on average (2024-2026 mean -2.88%, median -0.42%, 45% rose), but U3a found that lean only in the thinly traded names, and Cogent Biosciences trades $71.2 million a day, which the calendar classes as deep. Its usual two-session move is 5.4%.",
+   "The Fed's minutes come out this afternoon, after this check and before the next.",
+   "Still unread: the Icahn Enterprises 13D/A of December 29 (the SEC refuses those document paths to our readers; its index page reads, the document does not).",
+   "Still nothing from Coinbase on the roughly $86 million, ten sessions on."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-30T13:40:10Z",
+ "sourced": {
+  "AVXL": "the company's own filing or release",
+  "Every flag this morning but one is a frozen quote, the sixth check running": "no source: the reasoner's own",
+  "Two leveraged companies bought their own bonds at 57 and 58 cents in the same fortnight": "the company's own filing or release"
+ }
+}
