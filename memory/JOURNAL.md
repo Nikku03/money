@@ -1235,3 +1235,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - What it is not: a test of the model against cells (it is the authors' model, carried faithfully), or a whole
   cell (it stops at Bid; one pathway). The wave computer and the quantum machine were not used.
 - Memory notes: "Experiment 62" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-30 the film continued until the cell dies (quantum machine thread, experiment 63)
+
+- The person: "ok, continue the film until the cell actually dies, and how about new discoveries". New files
+  `research/quantum/cell_death.py` (the join, committed 0ad2808 before the joined model was first run) and
+  `cell_death_run.py` (readings F1 to F11, declared 25596ae after two practice passes, both kept). The second
+  model is Albeck and others 2008 (BioModels BIOMD0000000220), pulled to the scratchpad, not in git.
+- Run once (16 minutes; 1,600 cells filmed to the end, 12 molecule by molecule): 12 of 15 marks. The film:
+  mitochondria open at 64 min, half the PARP cut at 91.5 min (by share); 37.5 and 64 min by count. The middle
+  cell dies inside the measured 40 to 120 minutes.
+- Failed: the switch time (34 to 37 min against the measured 19 to 27); 84% of cells inside the window (bar
+  90%); the declared join opens the mitochondria with 51% and 34% of the Bid cut against a measured tenth
+  (by count 9% and 5%; that test was found after the first joined run and is not blind).
+- Discoveries: none. A lead (the second model's count of Bid may be ten times too low) and three predictions
+  (XIAP sets the time with extra receptor; the share of Bid cut at the opening; a one-minute pulse is enough).
+- Memory notes: "Experiment 63" under the quantum machine. No Drive upload, as before.

@@ -1,0 +1,127 @@
+Experiment 63: the film continued until the cell dies (seed 63)
+
+F1 The second model is read right
+   the four files match their checksums: True
+   Albeck2008_extrinsic_apoptosis: 58 substances, 42 steps, 71 constants, 6 rules
+   who changes in which step, against the curators' exported equations: 119 entries theirs, 119 ours, 0 differ
+   its 42 steps laid out as 70 one-way steps against the rate laws as written, 100 random states: largest difference 2.1e-15
+   -> F1 the second model is read right: checksums, 58 substances and 42 steps, no entry differs from the curators' export, laid-out form equal to 1 part in a million: HOLDS
+
+F2 The second model alone, against its curators' picture (their run of it; read off by eye)
+   half the PARP cut at (seconds)                             ours 13125     their picture: about 13000   (1.0% apart)
+   free caspase-3 at its most (share of all caspase-3)        ours 0.212     their picture: about 0.21   (1.0% apart)
+   with 12 times the Bcl-2, PARP cut by 29,000 s              ours 0.049     their picture: about 0.05   (2.5% apart)
+   the same with XIAP at 0.13 times, PARP cut by 29,000 s     ours 0.320     their picture: about 0.32   (0.1% apart)
+   -> F2 the second model alone is the published one: all four within 5% of the curators' picture: HOLDS
+
+F3 The join (fixed in cell_death.py, commit 0ad2808, before the joined model was first run)
+   from the second model, left out by the rule on names: 15 substances (L R flip pC8 C8 BAR Bid L_R R_hash flip_R_hash R_hash_pC8 C6_pC8 BAR_C8 C8_pC3 C8_Bid) and 12 of 42 steps
+   joined: 60 substances, 70 one-way steps (19 of the first model, 51 of the second); the only shared substance is cut Bid
+   exchange rate: by share 1 unit = 169.5 molecules (the declared one); by count 1 unit = 1935 molecules; the two papers' counts of Bid differ 11.4 times
+   what the join leaves out, measured inside the second model alone (its direct cutting of caspase-3 by caspase-8, its loop back to caspase-8):
+      as published: PARP half cut at 218.8 min, 22.7 min after the mitochondria open, switch time 30.2 min
+      with both out: PARP half cut at 228.0 min, 27.1 min after the mitochondria open, switch time 35.3 min
+   the standard stiff solver against our own small-step stepper (110,000 steps of 0.06 s): PARP half cut at 91.462 and 91.462 min (0.6 s and 5 s of computing)
+   -> F3 the join is as fixed (15 substances and 12 steps left out, 60 substances), what it leaves out moves the second model's own time of death by under 10%, and the two solvers agree to 0.05 min: HOLDS
+
+F4 The film to the end: HeLa with extra receptor, 500 ng/ml, the declared join (by share)
+     15.7 min  half the adaptor (FADD) has joined a switched-on receptor
+     46.2 min  the first marker protein half cut
+     52.1 min  a tenth of the Bax has moved to the mitochondria
+     60.1 min  the first 1% of the cytochrome c is out
+     63.7 min  half the Bid cut
+     64.4 min  THE MITOCHONDRIA OPEN: half the cytochrome c is out
+     65.9 min  nine tenths of the cytochrome c is out
+     76.9 min  a tenth of the PARP cut
+     91.5 min  THE DEMOLITION: half the PARP cut (taken as the moment of death)
+    111.9 min  free caspase-3 at its most
+    113.0 min  nine tenths of the PARP cut
+   the mitochondria empty in 5.8 min (from 1% to 90% of the cytochrome c out); 51% of the Bid is cut at that moment
+   by count instead: the mitochondria open at 37.5 min and half the PARP is cut at 64.1 min
+   -> F4 the path runs in the order practice showed, and the mitochondria empty within 10 minutes: HOLDS
+
+F5 Every dose: when the mitochondria open / when half the PARP is cut / the switch time (reciprocal of the steepest PARP cutting), minutes
+   HeLa with extra receptor  by share  50: 110/137/34.7  100: 90/117/34.5  250: 72/99/34.4  500: 64/91/34.3  1000: 60/87/34.5  2500: 57/84/34.5  5000: 56/83/34.4  10000: 59/86/34.5
+   HeLa with extra receptor  by count  50: 66/93/34.3  100: 54/80/34.2  250: 43/69/34.1  500: 37/64/34.3  1000: 34/61/34.1  2500: 32/59/34.2  5000: 32/58/34.0  10000: 33/60/34.3
+   ordinary HeLa             by share  50: 310/336/35.6  100: 242/269/35.3  250: 186/213/34.9  500: 164/192/34.9  1000: 162/189/34.9  2500: 198/226/35.2  5000: 278/305/35.3  10000: 443/468/36.8
+   ordinary HeLa             by count  50: 182/209/34.9  100: 144/171/34.7  250: 112/139/34.6  500: 100/127/34.5  1000: 98/125/34.6  2500: 119/146/34.4  5000: 164/192/34.7  10000: 253/280/35.2
+   by share, both kinds of cell, all doses: the delay runs from 83 to 468 min (5.6 times); the switch time from 34.3 to 36.8 min
+   measured in HeLa (the second paper, another death signal): mean switch times of 19 to 27 min whatever the dose, delays of 1 to 15 hours
+   -> F5a the snap survives the join: every dose in both kinds of cell ends in demolition, the switch time stays within 10% of its middle value while the delay ranges more than threefold: HOLDS
+   -> F5b the switch time is in the measured 19 to 27 minutes: DOES NOT HOLD
+   12 times the Bcl-2 (known to protect these cells), by share: demolition never reached within a day; PARP cut after a day 30.5%; half the cytochrome c never out
+   12 times the Bcl-2 (known to protect these cells), by count: demolition never reached within a day; PARP cut after a day 32.8%; half the cytochrome c never out
+   -> F5c the film keeps the known protection: with 12 times the Bcl-2 the cell does not reach demolition (half the PARP cut) within a day: HOLDS
+
+F6 Against cells, never seen by either model's second half or by the join: measured times of death (the first paper: more than 100 cells a dose;
+   extra receptor between 40 and 120 min, ordinary HeLa between 1 hour and more than 12 hours). 400 cells of each kind, every starting amount drawn with a 25% spread, 500 ng/ml.
+   HeLa with extra receptor  by share  the middle cell dies at 95 min; one in twenty before 74, one in twenty after 159; inside 40 to 120 min: 84%; after 1 hour: 100%; after 12 hours or not at all: 3% (10 never reach half within a day)
+   HeLa with extra receptor  by count  the middle cell dies at 66 min; one in twenty before 53, one in twenty after 133; inside 40 to 120 min: 92%; after 1 hour: 73%; after 12 hours or not at all: 3% (9 never reach half within a day)
+   ordinary HeLa             by share  the middle cell dies at 207 min; one in twenty before 150, one in twenty after 312; inside 40 to 120 min: 0%; after 1 hour: 100%; after 12 hours or not at all: 4% (12 never reach half within two days)
+   ordinary HeLa             by count  the middle cell dies at 137 min; one in twenty before 104, one in twenty after 228; inside 40 to 120 min: 27%; after 1 hour: 100%; after 12 hours or not at all: 4% (12 never reach half within two days)
+   -> F6a the middle cell with extra receptor dies inside the measured 40 to 120 minutes: HOLDS
+   -> F6b at least 90% of the cells with extra receptor die inside the measured 40 to 120 minutes: DOES NOT HOLD
+   -> F6c ordinary HeLa: at least 95% of cells die later than 1 hour, and the middle cell within 12 hours: HOLDS
+
+F7 Against cells, a second measurement, found after the first joined run (so not blind): in HeLa given another death signal the mitochondria open
+   when about 10% of a probe carrying Bid's cut site is cut, whatever the dose (Hellwig and others 2008). The film: the share of Bid cut at that moment.
+   HeLa with extra receptor  by share  at 500 ng/ml 51%; over all doses 42% to 53%
+   HeLa with extra receptor  by count  at 500 ng/ml 9%; over all doses 6% to 10%
+   ordinary HeLa             by share  at 500 ng/ml 34%; over all doses 16% to 34%
+   ordinary HeLa             by count  at 500 ng/ml 5%; over all doses 2% to 5%
+   the second model alone, as published: 28%
+   -> F7 the declared join opens the mitochondria at 5% to 20% of the Bid cut (the measured tenth, a factor of two either way), in both kinds of cell at 500 ng/ml: DOES NOT HOLD
+
+F8 Molecule by molecule through the point of no return (HeLa with extra receptor, 500 ng/ml; one reaction event at a time)
+   by share (169 molecules a unit): 8 cells, 19 million events and 176 s a cell
+      the mitochondria open at 64.91, 63.44, 64.47, 64.22, 64.17, 64.81, 64.58, 64.41 min (smooth 64.38); half the PARP gone at 91.97, 90.96, 91.33, 91.22, 91.86, 91.00, 91.68, 91.12 min (smooth 91.46)
+      time of death: mean 91.39 min, 0.08% from the smooth run; spread between identical cells 0.43% (24 seconds)
+   by count (1935 molecules a unit): 4 cells, 25 million events and 244 s a cell
+      the mitochondria open at 37.37, 37.41, 37.43, 37.39 min (smooth 37.46); half the PARP gone at 64.02, 63.20, 64.40, 63.98 min (smooth 64.09)
+      time of death: mean 63.90 min, 0.29% from the smooth run; spread between identical cells 0.79% (30 seconds)
+   -> F8 chance among molecules does not move the moment of death: the mean within 1% of the smooth run and identical cells within 1% of each other: HOLDS
+
+F9 What a cell's time of death goes with (rank agreement between a starting amount and the time, across the cells of F6; the five strongest)
+   HeLa with extra receptor  by share  XIAP +0.49, FADD -0.37, Bcl2c +0.30, Bid -0.29, Smacm -0.29
+   HeLa with extra receptor  by count  XIAP +0.57, Smacm -0.36, FADD -0.31, pC9 -0.28, pC3 -0.27
+   ordinary HeLa             by share  CD95 -0.56, XIAP +0.31, FADD -0.24, Bcl2c +0.22, Bid -0.17
+   ordinary HeLa             by count  CD95 -0.54, XIAP +0.38, FADD -0.22, Bcl2c +0.18, pC3 -0.17
+   ordinary HeLa, by share: the receptor (CD95) is number 1 of 18 and the adaptor (FADD) number 3
+   -> F9 in ordinary HeLa the strongest is the receptor (the first paper: time to death "strongly depended on" the upstream amounts, the receptors among them): HOLDS
+   (for the cells with extra receptor the first paper found the time of death insensitive to the receptor end; what the film puts first there is a prediction, below)
+
+F10 What the joined film says that neither paper says: predictions, not findings. None has been tested here, and whether a laboratory has already tested them was not searched.
+   P1 in cells with extra receptor, XIAP (the brake on the demolition enzymes) tells when a cell will die at least as well as anything at the receptor end:
+      by share  XIAP +0.49; the strongest of the receptor end (FADD) -0.37; the three strongest of all: XIAP +0.49, FADD -0.37, Bcl2c +0.30
+      by count  XIAP +0.57; the strongest of the receptor end (FADD) -0.31; the three strongest of all: XIAP +0.57, Smacm -0.36, FADD -0.31
+      A test: tag XIAP, film single cells, and set each cell's amount against its time of death.
+   P2 the two ways of joining differ most in how much Bid is cut when the mitochondria open (extra receptor, 500 ng/ml): 51% by share, 9% by count.
+      A test: a blot of Bid in cells fixed at the moment their mitochondria open. It would say which paper's count of Bid the mitochondria answer to.
+   P3 a short pulse is enough (extra receptor; the signal washed away after so many minutes; when half the PARP is cut, within two days):
+      by share  1 min: 346 min   2 min: 222 min   5 min: 140 min   10 min: 109 min   20 min: 95 min
+      by count  1 min: 155 min   2 min: 111 min   5 min: 80 min   10 min: 69 min   20 min: 64 min
+      A test: add the ligand, wash it off or block it after a set time, and film.
+   -> F10 reported: HOLDS
+
+F11 What it costs
+   the whole film of one cell, signal to demolition: 0.6 s the smooth way; molecule by molecule 19 million events and 176 s a cell.
+   60 substances and 70 steps, two laboratories' work joined at one substance. The ordinary computer did all of it.
+   -> F11 reported: HOLDS
+
+Marks: 12 of 15 hold
+   yes   F1 the second model is read right: checksums, 58 substances and 42 steps, no entry differs from the curators' export, laid-out form equal to 1 part in a million
+   yes   F2 the second model alone is the published one: all four within 5% of the curators' picture
+   yes   F3 the join is as fixed (15 substances and 12 steps left out, 60 substances), what it leaves out moves the second model's own time of death by under 10%, and the two solvers agree to 0.05 min
+   yes   F4 the path runs in the order practice showed, and the mitochondria empty within 10 minutes
+   yes   F5a the snap survives the join: every dose in both kinds of cell ends in demolition, the switch time stays within 10% of its middle value while the delay ranges more than threefold
+   NO    F5b the switch time is in the measured 19 to 27 minutes
+   yes   F5c the film keeps the known protection: with 12 times the Bcl-2 the cell does not reach demolition (half the PARP cut) within a day
+   yes   F6a the middle cell with extra receptor dies inside the measured 40 to 120 minutes
+   NO    F6b at least 90% of the cells with extra receptor die inside the measured 40 to 120 minutes
+   yes   F6c ordinary HeLa: at least 95% of cells die later than 1 hour, and the middle cell within 12 hours
+   NO    F7 the declared join opens the mitochondria at 5% to 20% of the Bid cut (the measured tenth, a factor of two either way), in both kinds of cell at 500 ng/ml
+   yes   F8 chance among molecules does not move the moment of death: the mean within 1% of the smooth run and identical cells within 1% of each other
+   yes   F9 in ordinary HeLa the strongest is the receptor (the first paper: time to death "strongly depended on" the upstream amounts, the receptors among them)
+   yes   F10 reported
+   yes   F11 reported
+time in all 959 s

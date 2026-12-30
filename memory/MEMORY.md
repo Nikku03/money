@@ -2759,6 +2759,70 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   of pathways only. Never present the path, the dose curve or the wash-out as a discovery or as checked against
   cells, never say the model shows a cell dying (it stops at Bid), and never say the wave or quantum machine
   helped: they were not used.
+- Experiment 63, the film continued until the cell dies (2026-12-30; `research/quantum/cell_death.py`,
+  `cell_death_run.py`; the join committed in 0ad2808 before its first run, readings declared in 25596ae; output
+  `out/cell_death_run.out`, practice `out/cell_death_practice1.out` and `out/cell_death_practice.out`). The
+  person: "ok, continue the film until the cell actually dies, and how about new discoveries". No one published
+  model runs from this signal to the end in HeLa, so two were joined: experiment 62's receptor end (Kallenberger
+  2014) and the mitochondria and after from Albeck and others, PLoS Biology 2008 (doi
+  10.1371/journal.pbio.0060299; BioModels BIOMD0000000220; fitted to HeLa given another death signal, TRAIL):
+  cut Bid wakes Bax, Bax opens pores in the mitochondria unless Bcl-2 holds it, cytochrome c and Smac pour out,
+  caspase-3 is set free unless XIAP holds it, and caspase-3 cuts PARP and the rest of the cell. THE JOIN IS OURS:
+  one shared substance (cut Bid); the second model's own receptor end left out by a rule on names (15 substances,
+  12 of 42 steps, among them its direct cutting of caspase-3 by caspase-8); 60 substances and 70 one-way steps.
+  The two papers disagree 11-fold on how much Bid a HeLa cell holds, so the exchange rate is a choice: BY SHARE
+  (declared: the same share of the cell's Bid cut in both) and BY COUNT beside it (the first paper's molecule
+  count). "Dies" is half the PARP cut. Run once, seed 63, 12 of 15 marks, 959 s:
+  - Our reading of the second model is right (no entry differs from the curators' export; four values within
+    2.5% of their picture), and what the join leaves out costs that model 4% on its own time of death.
+  - The film (extra receptor, 500 ng/ml, by share): adaptor half joined 15.7 min; first marker half cut 46.2; a
+    tenth of the Bax on the mitochondria 52.1; half the Bid cut 63.7; THE MITOCHONDRIA OPEN (half the cytochrome
+    c out) 64.4, emptying in 5.8 min; a tenth of the PARP cut 76.9; DEMOLITION (half the PARP cut) 91.5; nine
+    tenths 113.0. By count: 37.5 and 64.1 min.
+  - The snap survives: over 8 doses and both kinds of cell the delay runs 83 to 468 min while the switch time
+    stays 34.3 to 36.8 min. But FAILED against cells: the measured switch times are 19 to 27 min (the second
+    model alone gives 30.2).
+  - With 12 times the Bcl-2 there is no demolition within a day, but a leak: 30.5% of the PARP cut by then.
+  - Against measured times of death (the first paper: 40 to 120 min with extra receptor, 1 hour to more than 12
+    in ordinary HeLa; used to fit neither model as used here), 400 cells a kind with a 25% spread in every
+    starting amount: the middle cell with extra receptor dies at 95 min (HOLDS), but only 84% die inside the
+    window (bar 90%: FAILED; one in twenty after 159 min, 10 of 400 never within a day). Ordinary HeLa: the
+    middle cell at 207 min, all later than an hour (HOLDS). By count: 66 min and 92% inside; ordinary 137 min.
+  - Against a second measurement, found after the first joined run and so not blind (Hellwig and others, J Biol
+    Chem 2008, doi 10.1074/jbc.M802889200: in HeLa given TRAIL the mitochondria open when 10% of a probe
+    carrying Bid's cut site is cut): the declared join opens them with 51% of the Bid cut (extra receptor) and
+    34% (ordinary): FAILED. By count 9% and 5%. The second model alone, as published, 28%.
+  - Molecule by molecule through the point of no return (19 to 25 million events a cell): the time of death
+    within 0.1% of the smooth run in the mean, identical cells 0.43% apart (24 seconds); by count 0.79%.
+  - What a cell's time of death goes with: in ordinary HeLa the receptor (-0.56), as the first paper found; with
+    extra receptor XIAP (+0.49 by share, +0.57 by count), ahead of anything at the receptor end (-0.37, -0.31).
+  - Predictions (what the joined model says; nothing tests them here, and the literature was not searched for
+    whether a laboratory already has): P1 with extra receptor, XIAP tells a cell's time of death at least as
+    well as anything at the receptor end; P2 the share of Bid cut when the mitochondria open is 51% by share and
+    9% by count, so one blot would say which count the mitochondria answer to; P3 a one-minute pulse of signal
+    still ends in demolition (at 346 min by share, 155 by count).
+  Discoveries: none. The nearest thing is a lead about the two models, not about cells: joined by the first
+  paper's count of molecules the film fits both measurements better (92% in the window, 9% and 5% for the
+  measured tenth) than joined by share, which says the second model's assumed 40,000 Bid a cell may be about
+  ten times too low. It was seen after the declared choice had failed, on one rough comparison (a probe is not
+  Bid; another signal; cycloheximide), and is not a finding.
+  Limits: the join is ours and unpublished; the two halves were fitted to different signals, the second with
+  cycloheximide; no step of the second half answers back to the first; "dies" is PARP cutting, while the
+  measured times are of blebbing, and the physical falling apart is in nobody's model; the 25% spread drawn
+  independently is ours, and the slow tail comes from XIAP outnumbering Smac, which the second model starts
+  exactly equal; P3 rests on platforms that outlast the ligand and on a model with no protein turnover; the
+  first paper's supplement was not read (the archive's service answered with an error). The wave computer and
+  the quantum machine were not used; nothing here is new to science. Slips mended and bars restated after the
+  first practice pass are listed in the runner (60 substances counted as 61; the switch-time bar; the Bcl-2
+  bar; the adaptor's place).
+  How to say it: the film now runs from the signal to the cell's demolition, about an hour and a half, by
+  joining two published models at one protein, and its middle cell dies inside the window the scientists
+  measured. It also failed three checks: the final snap is slower than in real cells, too many cells die late,
+  and the way of joining that was declared opens the mitochondria far too late in terms of cut Bid. No
+  discovery was made; a discovery needs a laboratory. What there is: a lead that one model's protein count is
+  about ten times off, and three predictions a laboratory could test. Never say "discovered", never present
+  by count as the declared join or its 92% as a pass, never present P1 to P3 as findings, and never say the
+  wave or quantum machine helped: they were not used.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;
