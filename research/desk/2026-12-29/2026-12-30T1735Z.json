@@ -1,0 +1,217 @@
+{
+ "asof": "2026-12-29",
+ "at": "2026-12-30T17:35:19Z",
+ "calls": [],
+ "case_sha": "88b3709f58d9acc4",
+ "check": "2026-12-30T1735Z",
+ "claims_noted": 4,
+ "evidence": {
+  "f:AVXL:1": {
+   "text": "AVXL results report (8-K 2.02) at 2026-12-29T21:01Z: Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update -- EXHIBIT 99.1 Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update Company to host conference call and webcast today at 4:30 p.m. ET NEW YORK, December 29, 2026 \u2013 Anavex Life Sciences Corp. (Nasdaq: AVXL) (\u201cAnavex\u201d or the \u201cCompany\u201d), a clinical-stage biopharmaceutical co",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.6%, Nasdaq 100 (QQQ) -0.5%, Russell 2000 (IWM) -1.5%, VIX +4.8% (in session)"
+  },
+  "m:AVPT": {
+   "text": "AVPT (AvePoint, Inc.; Services-Prepackaged Software) +13.1% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:AVXL": {
+   "text": "AVXL (ANAVEX LIFE SCIENCES CORP.; Biological Products, (No Diagnostic Substances)) -23.6% since the close (in session), OUTSIDE its 9-in-10 range (-12%..+16%)"
+  },
+  "m:BB": {
+   "text": "BB (BLACKBERRY Ltd; Services-Prepackaged Software) +11.9% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:CVLT": {
+   "text": "CVLT (COMMVAULT SYSTEMS INC; Services-Prepackaged Software) +6.2% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:DT": {
+   "text": "DT (Dynatrace, Inc.; Services-Prepackaged Software) +5.3% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:NET": {
+   "text": "NET (Cloudflare, Inc.; Services-Prepackaged Software) +6.9% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:NTNX": {
+   "text": "NTNX (Nutanix, Inc.; Services-Prepackaged Software) +4.4% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:OKTA": {
+   "text": "OKTA (Okta, Inc.; Services-Prepackaged Software) +8.4% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:OSPN": {
+   "text": "OSPN (OneSpan Inc.; Services-Computer Integrated Systems Design) +9.8% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+5%)"
+  },
+  "m:RBRK": {
+   "text": "RBRK (Rubrik, Inc.; Services-Prepackaged Software) +11.4% since the close (in session), outside its 2-in-3 range (-6%..+7%)"
+  },
+  "m:S": {
+   "text": "S (SentinelOne, Inc.; Services-Prepackaged Software) +12.2% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:SAIL": {
+   "text": "SAIL (SailPoint, Inc.; Services-Prepackaged Software) +8.1% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:SITC": {
+   "text": "SITC (SITE Centers Corp.; Real Estate Investment Trusts) -46.2% since the close (in session), OUTSIDE its 9-in-10 range (-5%..+6%)"
+  },
+  "m:ZS": {
+   "text": "ZS (Zscaler, Inc.; Services-Computer Programming Services) +5.7% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  }
+ },
+ "note": {
+  "backdrop": "A down session that is sorted by size, not by sector. SPY -0.6%, QQQ -0.5%, IWM -1.5% and the VIX +4.8%, and read across size the fall is almost perfectly monotonic: S&P 500 -0.66%, the same 500 equally weighted -0.69%, MidCap 400 -0.95%, SmallCap 600 -1.39%, Russell 2000 -1.52%, micro caps -1.83%, with small growth -1.50% and small value -1.57% - no style tilt at all, just size. The session's event is this afternoon: the minutes of the December meeting at 2 p.m. New York time, from a committee that raised rates by a quarter point to 4-4.25% on December 9 by a 12-0 vote. 6 stocks are already outside their 9-in-10 range and 42 outside their 2-in-3, and the largest number on the list is not a move at all.",
+  "backdrop_evidence": [
+   "k",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-30T1735Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-09T19:00Z",
+    "quote": "raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+    "says": "The FOMC's December 9 statement: the Committee decided to raise the target range for the federal funds rate by a quarter point to 4 to 4-1/4 percent, approved by a 12-0 vote.",
+    "ticker": "SPY",
+    "tier": "reported",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T11:45Z",
+    "quote": "involving an employee credential",
+    "says": "A hacker exploited a vulnerability involving an employee credential to enter a cloud testing environment and copy code from the Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and 25, which Alphabet disclosed on Tuesday December 29; the FBI is investigating; Google has not said whether the model weights were also taken, which a researcher quoted in the piece calls a different level of concern; and two days before the disclosure a French AI company said a security incident had affected its own testing environments.",
+    "ticker": "GOOGL",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T13:30Z",
+    "quote": "The PDUFA target action date is now March 30, 2027",
+    "says": "Cogent Biosciences' 8-K of December 30: on December 29 the FDA informed it that the December 30, 2026 target action date for bezuclastinib in non-advanced systemic mastocytosis has been extended by three months, to March 30, 2027, to allow a REMS programme to be established.",
+    "ticker": "COGT",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-23T17:00Z",
+    "quote": "Common Shares, Par Value $0.10 Per Share",
+    "says": "SITE Centers filed a Form 25 on November 23, 2026 to strike its Common Shares, par value $0.10 per share, from listing and registration on the New York Stock Exchange.",
+    "ticker": "SITC",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/894315/000119312526471555/d335233d25.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The one stock flagged before the open that was really trading, and the only name common to the pre-open and midday lists. Its 2-in-3 range over five sessions is -12.2% to +15.7% and its 9-in-10 is -21.5% to +28.3%, so a fall of this size in one session is beyond even the wide band the engine allows a company with no product revenue. The results were on the calendar; the reaction was not, and nothing in the engine forecasts a direction.",
+    "cause": "Anavex Life Sciences -19.4% as I write, -23.6% when the check read it, outside its 9-in-10 range on last night's fiscal fourth-quarter results.",
+    "evidence": [
+     "m:AVXL",
+     "f:AVXL:1"
+    ],
+    "kind": "verified",
+    "t": "AVXL"
+   },
+   {
+    "beneath": "The evidence is in the price file itself. Every adjusted close up to and including December 29 is exactly half the quoted close - 0.7785 against 0.3892, 0.77 against 0.385, 0.80 against 0.40 - while today's adjusted close equals its quoted close of 0.43. A factor of two applied to all history before today and not to today is the signature of an ex-distribution of about half the share price, which for a company winding up and leaving the exchange is a liquidating distribution. Our bank stored the unadjusted close of 0.80, so the check sets 0.43 against it and reads a crash. Tonight's scan re-reads every price and will clear it. The lesson is the one the scan's own notes give about broken histories, in a new form: it is not only chances that a corporate action distorts, it is the move since the close.",
+    "cause": "SITE Centers is shown -46.2%, the largest number on the check, and it is not a fall: the stock went ex a distribution worth about half its price today, in a company that filed a Form 25 on November 23 to strike its common shares from listing on the New York Stock Exchange.",
+    "evidence": [
+     "m:SITC",
+     "https://www.sec.gov/Archives/edgar/data/894315/000119312526471555/d335233d25.htm"
+    ],
+    "kind": "verified",
+    "t": "SITC"
+   },
+   {
+    "beneath": "A delay for a risk-management programme is not a rejection - the agency is still working toward an approval - and it is not nothing either, because three months of cash and three months of a competitor's head start are real. What it says about our own machinery is sharper: the calendar's purpose is to know when a decision lands, and in the first decision it flagged for a live session the decision was postponed the evening before, in an 8-K that the engine can read. The group record we hold for decision dates (a mean -2.88% on 2024-2026, median -0.42%, 45% rose, and the lean only in thinly traded names) describes sessions where a decision came; it cannot speak to this one.",
+    "cause": "Cogent Biosciences -4.3%: the FDA decision our own calendar had for today did not happen. The agency told the company on December 29 that the date is extended by three months, to March 30, 2027, to allow a REMS programme to be established.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm"
+    ],
+    "kind": "verified",
+    "t": "COGT"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The vector named in the disclosure is a credential, and the names that moved most are the ones sold against exactly that: AvePoint +13.7%, BlackBerry +12.2%, SentinelOne +11.9%, Rubrik +11.2%, OneSpan +9.3%, Okta +7.8%, SailPoint +8.4%, Fastly +7.2%, Cloudflare +6.5%, Commvault +5.9%, Zscaler +5.5%, CrowdStrike +5.4%, Palo Alto +4.4%, Fortinet +4.3% - against a market down 0.6% and the party itself, Alphabet, down only 1.2%, with Microsoft +0.2%. So this is not the victim being sold; it is the remedy being bought. The piece also records that two days before the disclosure a French AI company said a security incident had affected its own testing environments: two labs' environments inside one week is a pattern, where one would be an incident, and a pattern is what re-rates a sector. My inference, and the caution with it: a whole complex moving 4-14% in a session on an event at a company none of them supplies is a re-rating of the spending outlook, not revenue - not one of these companies has said it won any work from this - and such a move often gives part of itself back. My own check, not the press's: Alphabet has filed no 8-K at all today, only two Form 4s, so there is no Item 1.05 disclosure of a material cybersecurity incident on the record; everything above comes through the press, which is how case 4314b67d is graded, with a lead logged for the primary source.",
+    "cause": "Alphabet disclosed on Tuesday that a hacker used a vulnerability involving an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models on December 24 and 25; the FBI is investigating, and whether the model weights went too is unanswered.",
+    "evidence": [
+     "m:S",
+     "m:BB",
+     "m:RBRK",
+     "m:CVLT",
+     "m:NET",
+     "m:AVPT",
+     "m:OSPN",
+     "m:OKTA",
+     "m:SAIL",
+     "m:ZS",
+     "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "If the place attacked is an AI lab's own testing environment and the way in is a staff credential, then every company running AI workloads has the same exposure, and the budget that answers it is identity, data protection and endpoint security. The market buys the vendors of the remedy on the day the risk is named.",
+    "members": [
+     "S",
+     "BB",
+     "RBRK",
+     "CVLT",
+     "NET",
+     "AVPT",
+     "OSPN",
+     "OKTA",
+     "SAIL",
+     "ZS"
+    ],
+    "name": "A stolen-code disclosure at one AI lab re-rated the whole security complex",
+    "read_through": [
+     {
+      "evidence": [
+       "m:DT",
+       "m:NTNX"
+      ],
+      "t": "DT",
+      "why": "Dynatrace +4.5% and Nutanix +4.3% are infrastructure and observability rather than security, and they moved with the complex: the budget read spills past the security vendors themselves. Untested: whether a breach at one company moves its sector's spending has not been measured here."
+     }
+    ],
+    "watch": "Whether Google says anything about the weights, whether an 8-K follows, and whether this holds into the close. A re-rating on no revenue news is the kind that fades; if it holds through a second session it is a budget view rather than a reflex."
+   },
+   {
+    "beneath": "Kilroy Realty was shown +7.1% from five prints all at exactly that number; it is now -2.3%. QuickLogic -13.3% is now -4.1%, Barings BDC -2.8% is -1.2%, TriNet -5.6% is -0.6%, Zenas BioPharma -9.8% is -5.4%. The sixth, Anavex, was the one I called real this morning because it had traded 28 separate minutes across a range; it is now -23.6%, outside its 9-in-10 range. Six readings, six right, which is the first time this reading has been written down before the open and then checked. The test that works is not volume, which reads zero for genuine movers too, but whether the price varies between prints. Worth saying plainly: all five have dropped off the case file at midday, because once they traded they stopped being movers at all. The list of stocks outside their ranges before the open and the list after it share only Anavex.",
+    "cause": "Each of the five stocks flagged before the open had one pre-market print, or the same price repeated, and no filing. Once they traded, they went to ordinary numbers.",
+    "evidence": [
+     "m:AVXL"
+    ],
+    "kind": "inferred",
+    "mechanism": "The check reads the latest trade against the last close, so a stale or single print in a thin pre-market book is read as a move of the whole stock.",
+    "members": [
+     "KRC",
+     "QUIK",
+     "BBDC",
+     "TNET",
+     "ZBIO"
+    ],
+    "name": "This morning's flags were quote noise, and the open said so within the hour",
+    "read_through": [],
+    "watch": "The engine still counts these in the stocks outside their ranges. Marking a flag whose price never varies is code, which a check does not change."
+   }
+  ],
+  "threads": [
+   "Bally's is -6.5% on the day before the date it told the market it is probably going to miss its minimum liquidity covenant, with nothing filed all December. The open call recorded last night (a move of 12% or more either way by January 6, chance 60%, against a 2-in-3 range of -12% to +14%) rests on what tomorrow brings; today's fall is consistent with holders pricing a missed covenant and equally with a thin stock drifting on no news. It is not in the case file's movers, so there is nothing new to read.",
+   "What the backdrop's size gradient means is my inference and not reported anywhere: a committee that has just raised rates, with core inflation at 3.4% in November and the market pricing better than an 80% chance of another rise in January, bears hardest on the companies that borrow at floating rates and refinance soonest, which is the small end. A sample test of the other explanation, year-end selling of the year's losers, found the worst fifth of 2026 down a median 1.66% today against 1.09% for the middle fifth and 1.24% for the best - a difference too small and too confounded with size to call, since the losers are mostly small companies anyway. So: the gradient is clear, the cause is a reading, and the minutes this afternoon will test it.",
+   "Still unread: the Icahn Enterprises 13D/A of December 29 (the SEC refuses those document paths to our readers).",
+   "Still nothing from Coinbase on the roughly $86 million, ten sessions on."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-30T17:46:43Z",
+ "sourced": {
+  "A stolen-code disclosure at one AI lab re-rated the whole security complex": "press only",
+  "AVXL": "the company's own filing or release",
+  "COGT": "the company's own filing or release",
+  "SITC": "the company's own filing or release",
+  "This morning's flags were quote noise, and the open said so within the hour": "no source: the reasoner's own"
+ }
+}
