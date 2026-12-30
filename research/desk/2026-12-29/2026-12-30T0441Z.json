@@ -1,0 +1,283 @@
+{
+ "asof": "2026-12-29",
+ "at": "2026-12-30T04:41:45Z",
+ "calls": [
+  "bf9a0525"
+ ],
+ "case_sha": "f166ce827f913086",
+ "check": "2026-12-30T0441Z",
+ "claims_noted": 9,
+ "evidence": {
+  "d:bitcoin": {
+   "text": "bitcoin -2.1% since the close (its usual day: 3.0%)"
+  },
+  "d:oil": {
+   "text": "oil -2.4% since the close (its usual day: 3.7%)"
+  },
+  "f:AVXL:1": {
+   "text": "AVXL results report (8-K 2.02) at 2026-12-29T21:01Z: Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update -- EXHIBIT 99.1 Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update Company to host conference call and webcast today at 4:30 p.m. ET NEW YORK, December 29, 2026 \u2013 Anavex Life Sciences Corp. (Nasdaq: AVXL) (\u201cAnavex\u201d or the \u201cCompany\u201d), a clinical-stage biopharmaceutical co",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm"
+  },
+  "k": {
+   "text": "Market: S&P 500 (SPY) +0.0%, Nasdaq 100 (QQQ) +0.1%, Russell 2000 (IWM) +0.0%, S&P 500 futures -0.3%, VIX +0.0% (after the close)"
+  },
+  "m:AVXL": {
+   "text": "AVXL (ANAVEX LIFE SCIENCES CORP.; Biological Products, (No Diagnostic Substances)) -13.0% since the close (after the close), outside its 2-in-3 range (-12%..+16%)"
+  },
+  "s1": {
+   "text": "2026-12-29T23:20Z finance.yahoo.com: Anavex (AVXL) Q4 2026 Call: $108.6M Cash Through FY2028 -- AI-generated: Anavex Life Sciences Corp (AVXL) ended fiscal 2026 with $108.6 million in cash, funding operations through fiscal 2028 while seeking a partner for late-stage Alzheimer's trials.",
+   "url": "https://finance.yahoo.com/healthcare/articles/anavex-avxl-q4-2026-call-232012238.html?.tsrc=rss"
+  }
+ },
+ "note": {
+  "backdrop": "A flat index over a violent day underneath. The S&P 500 closed -0.34% at 7,393.40, the Dow -0.05%, the Nasdaq Composite -0.61%, the Russell 2000 -0.22%, with the VIX at 15.55. Energy was the best sector (XLE +1.30%) and chips the worst (SMH -1.74%); gold -1.45% and the bitcoin fund -1.49%. Under that calm, one company fell 30%, one 18%, one 14% and three about 9%, and the causes were a court, a filing, an index committee and the Pentagon - not the market. After the close the tape is quiet (SPY +0.0%, futures -0.3%) with oil -2.4% and bitcoin -2.1%, and three stocks outside their 2-in-3 range, one of them on a results report.",
+  "backdrop_evidence": [
+   "k",
+   "d:oil",
+   "d:bitcoin"
+  ],
+  "by": "agent",
+  "calls": [
+   {
+    "by": "2027-01-06",
+    "call": "move",
+    "from": "BALY",
+    "prob": 0.6,
+    "thesis": "A size, not a direction. The scan's baseline for Bally's is a 2-in-3 five-session range of -10.7% to +11.9% and a 9-in-10 of -19.9% to +20.4%, which implies about a one-in-three chance of a 12% move either way. I put it at 60% because the range does not know what the filings say: a minimum liquidity covenant the company itself calls probable to fail on December 31, and a $500 million second-lien commitment that terminates if it is not funded by that same date - a binary event inside the window, in a stock where about $700,000 of trading moved the price 9.7%. Which way it resolves I do not claim.",
+    "threshold": 12.0,
+    "ticker": "BALY"
+   }
+  ],
+  "check": "2026-12-30T0441Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-29T21:16Z",
+    "quote": "The Federal Circuit reversed the District Court",
+    "says": "Arbutus's own 8-K: the Federal Circuit reversed the District Court and held that Section 1498 applies to Arbutus' and Genevant's direct and indirect infringement claims against Moderna relating to doses sold to the U.S. government under a specific contract, the C-100 contract.",
+    "ticker": "ABUS",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/f8k_122926.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T21:15Z",
+    "quote": "could shift liability for Moderna's infringement to the U.S. Government",
+    "says": "Arbutus and Genevant's own release: they are disappointed, will pursue options including en banc and Supreme Court review, and say the ruling 'could shift liability for Moderna's infringement to the U.S. Government', which they will pursue in their U.S. Court of Federal Claims case filed in March 2026; Moderna's $950 million paid earlier this year was for doses sold outside the contract this decision covers.",
+    "ticker": "ABUS",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/healthcare/articles/arbutus-biopharma-genevant-sciences-federal-211500080.html"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T21:02Z",
+    "quote": "replacing World Acceptance",
+    "says": "S&P Dow Jones said on December 28 that Aptiv leaves the S&P 500 for Axiom Solutions, the Flex spin-off, which joins before the open on January 4, and that Aptiv moves to the S&P SmallCap 600 before the open on January 5, replacing World Acceptance. The page also claims index-fund selling now moves deleted stocks far less than it used to.",
+    "ticker": "WRLD",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/29/aptiv-is-out-of-the-sp-500-and-its-going-strait-to-the-small-cap-index/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T00:00Z",
+    "quote": "ChangXin Memory Technologies, Inc. (CXMT)",
+    "says": "The Deputy Secretary of Defense delisted ChangXin Memory Technologies (CXMT) from the Section 1260H list of Chinese military companies, without prejudice to relisting, in compliance with the August 18, 2026 D.C. Circuit decision in Hesai Technology v. Department of Defense. Published in the Federal Register on December 29, 2026.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/html/2026-26493.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-29T23:05Z",
+    "quote": "China's CXMT is coming off a Pentagon list",
+    "says": "Micron fell for a seventh straight session; the research firm TrendForce said in a release that morning it expects DRAM prices to rise 3% to 8% next quarter against the 10% to 15% it had projected for this quarter, and the page also names CXMT coming off a Pentagon list as something that could help a fast-growing rival win American buyers.",
+    "ticker": "MU",
+    "tier": "reported",
+    "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-28T21:33Z",
+    "quote": "engaged Evercore Group L.L.C., along with Latham & Watkins LLP",
+    "says": "Cogent's 8-K: two directors resigned December 23; on December 28 the board appointed two Independent Financing Directors to a newly formed three-person Finance Committee to pass on potential financial transactions, and the company engaged Evercore and Latham & Watkins to review and evaluate potential financial transactions.",
+    "ticker": "CCOI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926141021/tm2632785d1_8k.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-16T00:00Z",
+    "quote": "will not satisfy the minimum liquidity covenant",
+    "says": "Bally's own quarterly report: the conditions and events raise substantial doubt about its ability to continue as a going concern, management's plans do not alleviate that doubt, and absent a further waiver or amendment management believes it is probable the company will not satisfy the minimum liquidity covenant on December 31, 2026.",
+    "ticker": "BALY",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000108/baly-20260930.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-11-23T00:00Z",
+    "quote": "will terminate if the Second Lien Term Loans are not funded on or before December 31, 2026",
+    "says": "Bally's 8-K on the commitment letter for up to $500.0 million of new second-lien term loans: the commitments terminate if the loans are not funded on or before December 31, 2026, a date automatically extended to February 15, 2027 in certain circumstances, with no assurance they will be funded at all.",
+    "ticker": "BALY",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000115/baly-20261117.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-17T00:00Z",
+    "quote": "utilizing approximately $149 million in cash",
+    "says": "Whirlpool's 8-K of December 17: it repurchased about $258 million principal amount of senior unsecured notes in the fourth quarter using about $149 million of cash, expecting a pre-tax gain on extinguishment of about $110 million, partly offset by mark-to-market adjustments on certain equity investments at year-end.",
+    "ticker": "WHR",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/d198236d8k.htm"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The market read the filing the way I did at midday, and the close confirms the size: -30.38% is outside even the 9-in-10 five-session range the old scan allowed (-21.6% to +22.1%), and tonight's rebuilt scan now gives it a 22.9% chance of a 20%+ day, the second highest of 2,448 stocks. Its market value is $200.6 million against $166.9 million of cash and a four-quarter loss of $33.5 million. What makes this a restructuring set-up rather than ordinary refinancing is my inference, not the filing's claim; the filing's own words are the engagement and the committee.",
+    "cause": "Cogent Communications -30.38%, after the 8-K filed on Monday night naming two Independent Financing Directors, a new Finance Committee to pass on 'potential financial transactions', and Evercore and Latham & Watkins engaged to evaluate them.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1158324/000110465926141021/tm2632785d1_8k.htm"
+    ],
+    "kind": "reported",
+    "t": "CCOI"
+   },
+   {
+    "beneath": "Its own quarterly report says the conditions 'raise substantial doubt about the Company's ability to continue as a going concern', that management's plans do not alleviate that doubt, and that absent a further waiver it is probable the company 'will not satisfy the minimum liquidity covenant' on December 31, 2026. Its November 23 8-K says the commitments for up to $500.0 million of second-lien term loans 'will terminate if the Second Lien Term Loans are not funded on or before December 31, 2026', extendable to February 15, 2027 in certain circumstances, with no assurance of funding at all. So a binary, dated event falls two sessions after this move, and I found no page that connects the rise to it. The stock is also nearly untraded: about 83,500 shares changed hands on Tuesday, below its own average, so roughly $700,000 of stock produced a 9.7% move in a company whose controlling holder owns about three quarters of it. Cases ba678c83 (first-hand) and the price work are mine; the no-cause finding is a negative result, not a claim that nothing happened.",
+    "cause": "No cause found for the move itself: Bally's +9.70% after +13.59% on Monday, with no SEC filing in all of December, nothing in its feed, and the other casinos flat on both days (MGM -0.72%, Caesars +0.17%, Penn +0.34%, DraftKings -0.17% on Tuesday). What is on record is the calendar it is sitting on.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000108/baly-20260930.htm",
+     "https://www.sec.gov/Archives/edgar/data/1747079/000174707926000115/baly-20261117.htm"
+    ],
+    "kind": "reported",
+    "t": "BALY"
+   },
+   {
+    "beneath": "The housing print that morning was in line (Case-Shiller 20-city +2.4% against +2.4% expected) and the home-exposed names barely moved: Mohawk -0.39%, Stanley Black & Decker -0.91%, La-Z-Boy -1.34%, Home Depot -0.36%, D.R. Horton -0.56%. Whirlpool moved alone, on 0.92 times its average volume, opening below Monday's close, closing near the low, and giving back almost exactly Monday's +6.90% bounce. The one piece of company news in the window is its own December 17 filing: it bought about $258 million principal of its senior unsecured notes for about $149 million of cash - roughly 58 cents on the dollar - for a pre-tax gain of about $110 million. The company frames that as opportunistic deleveraging; the price it paid is also the market's price for its debt. A day's reversal in a stock down about 72% this year is what the prices say; I have no cause for it.",
+    "cause": "No cause found. Whirlpool -9.46% to $20.47 with no filing that day, no company release since November, no analyst action I could date to the day, no credit action in December, and an index move that already happened: S&P took it from the MidCap 400 to the SmallCap 600 before the open on December 21.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/d198236d8k.htm"
+    ],
+    "kind": "reported",
+    "t": "WHR"
+   },
+   {
+    "beneath": "The only one of tonight's three after-hours movers with a filed cause, and it was on the calendar: the results came out as expected, the reaction did not. Its coverage puts cash at $108.6 million through fiscal 2028. It is also one of the scan's widest-range stocks, with a 2-in-3 range of -12.2% to +15.7% for five sessions, so a 13% after-hours move is inside what the engine already allows for it.",
+    "cause": "Anavex Life Sciences -13.0% after the close on its fiscal fourth-quarter and full-year results, filed at 21:01Z.",
+    "evidence": [
+     "m:AVXL",
+     "f:AVXL:1",
+     "s1"
+    ],
+    "kind": "verified",
+    "t": "AVXL"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "Arbutus and Genevant's own release says the ruling 'could shift liability for Moderna's infringement to the U.S. Government - as the U.S. Government advocated for', that they will pursue it in their Court of Federal Claims case already filed in March 2026, and that they may seek en banc and Supreme Court review. The shield is contract-specific, which is the hinge: Moderna's $950 million paid earlier this year was for doses sold outside this contract, and Pfizer (-0.28%) and BioNTech (+0.36%) barely moved because their doses were commercial. Closes: Arbutus -18.18%, Moderna +6.89%, Roivant -2.69%. Proportion, my own arithmetic: the disputed $1.3 billion is about 1.7 times Arbutus's whole market value of $768.6 million, so a fall of a fifth prices a worse forum and a long delay, not a total loss - consistent with a claim that moved rather than died.",
+    "cause": "The Federal Circuit held that Section 1498 - the law that routes patent claims over things the government buys to the government itself - applies to Arbutus's and Genevant's claims against Moderna for doses sold under one named contract, the C-100 contract.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/f8k_122926.htm",
+     "https://finance.yahoo.com/healthcare/articles/arbutus-biopharma-genevant-sciences-federal-211500080.html"
+    ],
+    "kind": "reported",
+    "mechanism": "Section 1498 does not say the patents are invalid or that nothing is owed. It says the remedy lies against the United States in the Court of Federal Claims instead of against the contractor. So the money does not vanish; the payer changes, the forum changes, and with them the speed and the certainty.",
+    "members": [
+     "ABUS",
+     "MRNA",
+     "ROIV"
+    ],
+    "name": "The court did not cancel Arbutus's claim, it changed who owes it",
+    "read_through": [
+     {
+      "evidence": [
+       "https://finance.yahoo.com/healthcare/articles/arbutus-biopharma-genevant-sciences-federal-211500080.html"
+      ],
+      "t": "PFE",
+      "why": "The same patents are still in suit against Pfizer and BioNTech, but over commercial doses, which no government contract shields. Untested, and the market did not pay it today."
+     }
+    ],
+    "watch": "Whether Arbutus files for en banc review, and anything that puts a number on the Court of Federal Claims case. If Pfizer or BioNTech start moving on Section 1498 arguments, my reading of the shield as contract-specific is wrong."
+   },
+   {
+    "beneath": "The deletions fell and the additions rose, but nothing like evenly: World Acceptance -9.26% on the day and -11.18% over two sessions, Centerspace -1.61%, against Aveanna +1.58% and IonQ +8.39%; Aptiv itself, dropping two tiers at once, moved -0.93%. Two things follow. First, the page's claim that forced selling now moves deleted stocks far less than it used to sits badly with the biggest deletion falling 9.3% in a session. Second, this answers my own watch item from this morning: Aveanna was +6.6% before the open and closed +1.58%, so the index-add premium was mostly gone by the close - the buying is anticipated, the selling apparently less so. Both readings are my inference from the prices.",
+    "cause": "S&P Dow Jones Indices said on December 28 that Aptiv leaves the S&P 500 for Axiom Solutions, the Flex spin-off, and moves down to the SmallCap 600 before the open on January 5, replacing World Acceptance; Aveanna had already been named to replace Centerspace in the same index on the same date, and IonQ joins the MidCap 400 on January 4.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/29/aptiv-is-out-of-the-sp-500-and-its-going-strait-to-the-small-cap-index/"
+    ],
+    "kind": "reported",
+    "mechanism": "Funds that track an index must hold what is in it. A deletion forces selling regardless of the business, an addition forces buying, and the pressure falls hardest where the free float is smallest relative to the index money.",
+    "members": [
+     "WRLD",
+     "AVAH",
+     "CSR",
+     "APTV"
+    ],
+    "name": "An index committee, not a business, moved four small names",
+    "read_through": [],
+    "watch": "January 5, when the changes take effect: whether World Acceptance keeps falling into it or has already paid, and whether Aveanna gives the rest back."
+   },
+   {
+    "beneath": "Micron closed -4.54% in its seventh straight down session, while the NAND-weighted names fell far less: SanDisk -1.35% and Western Digital -2.12%. That split is the evidence that this was not just a memory-price story - CXMT competes in DRAM, which is Micron's business, and not in NAND. That inference is mine; the delisting itself is on record from the Federal Register, and the press named it hours after our own reading found it. Against the quarter, from our adjusted closes: Micron -29.9% since September 30 even after a year in which the shortage made its record profits. The delisting also says something about the chip-control story that the law does not: Washington is still bound by its own courts, so a listing can be taken off by litigation rather than negotiation.",
+    "cause": "The Federal Register published the Pentagon's notice on December 29: the Deputy Secretary of Defense delisted ChangXin Memory Technologies, China's main DRAM maker, from the Section 1260H list of Chinese military companies - not as a policy choice but 'in compliance with' the D.C. Circuit's August 18, 2026 decision in Hesai Technology v. Department of Defense, and without prejudice to relisting. On the same morning the research firm TrendForce cut its DRAM price forecast for next quarter to a 3% to 8% rise from the 10% to 15% it had projected for this quarter.",
+    "evidence": [
+     "https://www.govinfo.gov/content/pkg/FR-2026-12-29/html/2026-26493.htm",
+     "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
+    ],
+    "kind": "reported",
+    "mechanism": "Being on the 1260H list is a reputational and contracting brand; coming off it makes a Chinese DRAM maker easier for American buyers to deal with, which is competition for the one American DRAM maker. The price forecast works on the same margin from the other side: the shortage that made the profits is expected to ease.",
+    "members": [
+     "MU",
+     "SNDK",
+     "WDC"
+    ],
+    "name": "Washington let China's memory champion off its list, and memory paid",
+    "read_through": [],
+    "watch": "Whether the Pentagon relists CXMT on other grounds, which the notice reserves; and the 90-day naming of fabs and tools under the new export law, which could put it back in scope by another route."
+   }
+  ],
+  "threads": [
+   "Both open calls are now right or working. United Natural Foods closed -0.37%, not -15%, so this morning's call (down 5%+ today, chance 10%) is right and the ten identical prints were a stale quote. Xerox closed -13.56%, so the call of Monday night (down 5%+ by January 5, chance 60%) is already satisfied with five sessions to spare; it is one call and the record still says nothing.",
+   "The delisting of CXMT was found here from the Federal Register before any headline we hold named it, and the press named the same mechanism hours later. That is the first time this week our reading led the coverage rather than followed it.",
+   "Cogent Communications (CCOI) and Cogent Biosciences (COGT) are two different companies and COGT has an FDA decision date tomorrow, December 30. Do not let the names collide in a reply.",
+   "Micron's quarter was reported on December 17 and is not in this week's news; its seven-session slide is the price forecast and the delisting, not the report.",
+   "Still unread: the Icahn Enterprises 13D/A and Form 4 filed at 02:00Z tonight (the SEC refused those document paths to our reader).",
+   "Still nothing from Coinbase on the roughly $86 million, nine sessions after the loss.",
+   "Tomorrow: the Fed's minutes, Cogent Biosciences' FDA date, and the last session before Bally's December 31 covenant date and the chip law taking effect on January 1.",
+   "Four 20%-sized movers in three sessions are outside our universe (Critical Metals, NioCorp, New Fortress Energy, GoPro). Tonight's rebuilt scan covers 2,448 of 2,539 symbols read and still holds none of them."
+  ],
+  "unexplained": [
+   {
+    "t": "TNET",
+    "tried": "TriNet -5.6% after the close with no filing and nothing in its feed; its 45-stock industry is flat. Thin after-hours trading is the likeliest explanation and I cannot show it."
+   },
+   {
+    "t": "ZBIO",
+    "tried": "Zenas BioPharma -9.8% after the close with no filing and nothing in its feed; its 146-stock industry is flat."
+   },
+   {
+    "t": "IEP",
+    "tried": "Icahn Enterprises +10.81% on the day with nothing filed during it. A Schedule 13D/A and a Form 4 were filed at 02:00Z tonight, after the move, and the SEC refused our reader on both documents' paths, so I could not read what they say. That is the first thing to read at the next check."
+   },
+   {
+    "t": "TE",
+    "tried": "T1 Energy +10.75% with no filing and nothing in its feed."
+   },
+   {
+    "t": "KRSA",
+    "tried": "Kyverna Therapeutics -10.20% with no filing and nothing in its feed."
+   }
+  ]
+ },
+ "recorded_at": "2026-12-30T04:49:24Z",
+ "sourced": {
+  "AVXL": "the company's own filing or release",
+  "An index committee, not a business, moved four small names": "press only",
+  "BALY": "the company's own filing or release",
+  "CCOI": "the company's own filing or release",
+  "The court did not cancel Arbutus's claim, it changed who owes it": "the company's own filing or release",
+  "WHR": "the company's own filing or release",
+  "Washington let China's memory champion off its list, and memory paid": "an independent record"
+ }
+}
