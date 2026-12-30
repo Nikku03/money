@@ -2700,6 +2700,65 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   misses 84% of the ones HeLa really needs, so it is a shortlist of suspects and not a map of what the cell
   needs. Never quote the 91% agreement (saying "nothing is needed" scores the same), never present the drug
   targets in its list as a discovery, and never say the wave or quantum machine helped: they were not used.
+- Experiment 62, one HeLa cell dying, step by step (2026-12-30; `research/quantum/cell_steps.py`,
+  `cell_steps_run.py`, declared in 8994049, output `out/cell_steps_run.out`, practice
+  `out/cell_steps_practice.out`). The person, after the balance sheet: "ok, so we are going from problem or
+  initial event to final state, but we need to do it step by step, like nature does, like a cell does." A
+  balance sheet has no time; this follows the way from the first event. The system: a death signal (the ligand
+  CD95L, 500 ng/ml) reaches a HeLa cell; receptors switch on, the adaptor FADD joins them into platforms,
+  caspase-8 lands there and is cut twice (to p43, which stays on the platform, then to p18, which floats free
+  and soon dies), and the caspase cuts Bid, whose cut form carries the message to the mitochondria. The model is
+  the authors' own: Kallenberger and others, Science Signaling 2014 (doi 10.1126/scisignal.2004738), fitted to
+  films of single cells; 18 substances, 19 steps, 15 rate constants; public and curated at BioModels
+  (BIOMD0000000525 for HeLa made to carry extra receptor, 526 for ordinary HeLa). Our own reader, our own
+  stepper, and Gillespie's method for molecule by molecule; the curators' exported equations read as text as a
+  second transcription; nobody's program run; the files stay outside git. Run once, 11 of 11 marks, 455 s:
+  - Read right and run right: no entry of "who changes in which step" differs from the curators' export (47
+    entries); 60 minutes after the signal our four values are within 0.4% of the curators' picture (3974.7 for
+    about 3980, 174.4 for about 175, 46.8 for about 47, 8.43 for about 8.4); our stepper is within 4 parts in
+    100 million of a unit of a standard solver.
+  - The path, in order: the adaptor half joined at 15.7 min; uncut caspase-8 on the platforms at its most at
+    28.6; first marker protein half cut at 46.2; half the Bid cut at 63.7; second marker at 91.6; p43 at its
+    most at 104.4; p18 at 107.1. p43 did 85% of the Bid cutting (the paper says "most").
+  - Molecule by molecule at a real cell's size (1,935 molecules a unit, from the paper's 3 x 10^5 caspase-8
+    molecules; about 13 million molecules in the pathway): 13.6 million reaction events a cell, 135 s a cell.
+    The mean of 8 cells was within 0.4% of the smooth run at 60 minutes; they cut half their Bid at 63.51 to
+    63.86 min for the smooth run's 63.73.
+  - Chance alone is tiny: the moment varied by 6.6% at 1 molecule a unit, 2.1% at 10, 0.65% at 100 (the
+    square-root law: power -0.51) and 0.18% at real size, about 7 seconds on 64 minutes.
+  - What cells start with is what makes them differ: six starting amounts each drawn with a 25% spread gave a
+    16% spread in the moment with extra receptor (a tenth of cells before 53 min, a tenth after 79) and 26% for
+    ordinary HeLa (144 and 274 min around 192): 87 times chance alone, and ordinary HeLa more varied, as the
+    paper found.
+  - Dose: ordinary HeLa took 418, 307, 222, 192, 188, 241, 365 and 665 min from 50 ng/ml to 10 micrograms/ml:
+    quickest at 1,000 and slower above, the paper's "inverse bell". With extra receptor 119 down to 55 and 57.
+  - The signal washed away: after 1 minute half the Bid is still cut, 20 hours on; after 10 minutes at 94 min;
+    after 40, on time. A model's answer; nothing here to check it against.
+  - Cost: half a second for a cell's ten hours the smooth way. The ordinary computer did all of it.
+  Limits: it is the authors' model carried faithfully by our code. The first three marks test our code; the
+  path, the dose curve and "ordinary HeLa varies more" are things the model was built and fitted to show, so
+  they test that nothing was lost in carrying it, not that the model is right about cells; the chance and
+  starting-amount readings are facts about the model at a cell's size, not measurements of cells. It stops at
+  Bid: the mitochondria, the later caspases and death itself are not in it, and "half the Bid cut" is our
+  yardstick (the paper draws a level of cut Bid for each cell). The 25% spread is ours; the paper's measured
+  spreads are in its supplement, not read. The cell's size rests on one figure; chance is on the 19 steps only
+  (the receptor's switching-on is a formula); molecules have no place. 19 steps and 15 constants exist because
+  one laboratory filmed single cells for this one pathway; nothing like it exists for a whole human cell, and
+  experiment 61's 10,600 reactions have no rate constants at all. The wave computer and the quantum machine
+  were not used. Kinetic models, Runge-Kutta and Gillespie's method are textbook. HeLa cells come from a tumour
+  taken from Henrietta Lacks in 1951 without her knowledge or consent; everything used is public and about the
+  cell line's chemistry.
+  A first guess practice showed wrong: that chance among molecules is why like cells die at different times.
+  Slips mended in practice: minutes were first taken for seconds; half-moments first read off readings 50
+  minutes apart; "every rate law is one product" was wrong for six of the 19.
+  How to say it: yes, a human cell can be followed step by step, like a film and not a balance sheet, wherever
+  somebody has measured the steps. Here that is one pathway of 19 steps, and our run of it matches the
+  scientists' own curves to within half a percent, in half a second. Run molecule by molecule it gives the same
+  answer, and chance moves the moment by seconds while what a cell starts with moves it by tens of minutes. What
+  stands between this and a whole cell is not computing: it is that the rates have been measured for a handful
+  of pathways only. Never present the path, the dose curve or the wash-out as a discovery or as checked against
+  cells, never say the model shows a cell dying (it stops at Bid), and never say the wave or quantum machine
+  helped: they were not used.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

@@ -1219,3 +1219,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
   368 and nothing was ever essential. Shutting all 1,806 boundary reactions and opening only the 48-substance
   medium gave a model that needs oxygen and all 9 essential amino acids.
 - Memory notes: "Experiment 61" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-30 one HeLa cell dying, step by step (quantum machine thread, experiment 62)
+
+- The person: "ok, so we are going from problem or initial event to final state, but we need to do it step by
+  step, like nature does, like a cell does." New files `research/quantum/cell_steps.py` and `cell_steps_run.py`
+  (readings T1 to T10, declared 8994049 after one practice pass). The model is published and curated: a death
+  signal in HeLa, 19 steps (Kallenberger and others 2014; BioModels BIOMD0000000525 and 526), pulled to the
+  scratchpad, not in git. Read by our own reader; the curators' exported equations read as text to check it.
+- Run once (455 s): 11 of 11 marks. Our run is within 0.4% of the curators' picture at 60 minutes. The path:
+  adaptor half joined at 15.7 min, first marker half cut at 46.2, half the Bid cut at 63.7, p43 at its most at
+  104.4. Molecule by molecule at a real cell's size (13.6 million events, 135 s a cell) gives the smooth answer;
+  chance moves the moment by about 7 seconds, differing starting amounts by 16% (26% in ordinary HeLa). Ordinary
+  HeLa is quickest at a middle dose, the paper's inverse bell.
+- What it is not: a test of the model against cells (it is the authors' model, carried faithfully), or a whole
+  cell (it stops at Bid; one pathway). The wave computer and the quantum machine were not used.
+- Memory notes: "Experiment 62" under the quantum machine. No Drive upload, as before.
