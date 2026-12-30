@@ -1,0 +1,90 @@
+Experiment 62 (practice): one HeLa cell dying, step by step (seed 900)
+
+T1 The model is read right
+   the three files match their checksums: True
+   Kallenberger2014 - CD95L induced apoptosis initiated by caspase-8, CD95 HeLa cells (cis/trans-cis/trans variant)
+   18 substances, 19 steps, 15 constants, 1 rule; no step changes CD95 and CD95L
+   who changes in which step, against the curators' own exported equations: 47 entries theirs, 47 ours, 0 differ
+   the 19 steps laid out as 25 plain products against the rate laws as written, 200 random states: largest difference 4.3e-16
+   -> T1 the model is read right: checksums, 18 substances and 19 steps, no entry differs from the curators' export, fast form equal to 1 part in a million: HOLDS
+
+T2 Against the curators' picture (their run of the same model, checked with the authors), 60 minutes after the signal
+   PrER_mGFP      ours  3974.69   read off their picture: about 3980   (0.1% apart)
+   PrNES_mCherry  ours   174.35   read off their picture: about 175   (0.4% apart)
+   p43            ours    46.82   read off their picture: about 47   (0.4% apart)
+   p18            ours     8.43   read off their picture: about 8.4   (0.4% apart)
+   -> T2 the smooth run is the published one: all four within 3% of the picture at 60 minutes: HOLDS
+
+T3 Our own stepper against a standard solver (600 minutes, 12000 steps of 3 seconds)
+   largest difference in any substance at any time: 3.9e-08 of the model's units (the largest amount is 5178); ours took 0.43 s
+   -> T3 our stepper is right: within a thousandth of a unit of the standard solver: HOLDS
+
+T4 The path, in order (what a balance sheet has no notion of)
+     15.7 min  half the adaptor (FADD) has joined a switched-on receptor
+     28.6 min  uncut caspase-8 on the platforms at its most (24 units)
+     46.2 min  the first marker protein half cut
+     63.7 min  half the Bid cut (the message that goes on to the mitochondria)
+     91.6 min  the second marker protein half cut
+    104.4 min  the half-cut caspase p43, the main cutter, at its most (57 units)
+    107.1 min  the free caspase p18 at its most (9.2 units)
+   at 600 min: Bid left 0.02 of 236; p43 left 3.6; caspase-8 never used 0.0 of 155
+   who cut the Bid: p43 (held on the platform) 85%, p18 (free) 15%. The paper: p43 "is responsible for most of the caspase-8 activity".
+   a free p18 lasts 10.7 minutes (half-life, from the model's constant); the paper's best fits say about 7
+   -> T4 the path is in the order practice showed, and p43 does more than half of the Bid cutting: HOLDS
+
+T5 Molecule by molecule: one reaction event at a time, drawn at random (a real cell: 1935 molecules a unit, from the paper's 3 x 10^5 caspase-8 molecules)
+   1 molecule a unit            100 cells,       7036 events a cell,    0.0 s a cell: half the Bid cut at 62.86 min in the middle, spread (sd / mean) 7.203%
+   10 molecules a unit           60 cells,      70378 events a cell,    0.4 s a cell: half the Bid cut at 63.64 min in the middle, spread (sd / mean) 1.907%
+   100 molecules a unit          12 cells,     703918 events a cell,    4.7 s a cell: half the Bid cut at 63.73 min in the middle, spread (sd / mean) 0.711%
+   a real cell (1935 a unit)      4 cells,   13627311 events a cell,   99.7 s a cell: half the Bid cut at 63.78 min in the middle, spread (sd / mean) 0.142%
+   the real-size cells at 60 min, their mean against the smooth run: PrER_mGFP 0.12% apart, PrNES_mCherry 0.34% apart, p43 0.02% apart, p18 0.32% apart
+   smooth says half the Bid is cut at 63.73 min; the real-size cells: 63.80, 63.67, 63.89, 63.77
+   -> T5 molecule by molecule gives the smooth answer in a cell this size: the mean within 1% at 60 minutes: HOLDS
+
+T6 How much does chance alone make identical cells differ
+   spread of the half-Bid moment: 7.2% at 1 molecule a unit, 1.91% at 10, 0.711% at 100: it falls as size to the power -0.50 (the square-root law says -0.50)
+   so a real cell should show 0.162%; the 4 real-size cells show 0.142% (5 seconds on a moment of about 64 minutes)
+   -> T6 chance alone is small here: under 1% in a real-size cell, and the spread follows the square-root law (power between -0.6 and -0.4): HOLDS
+
+T7 Cells that start with different amounts (each of CD95, FADD, p55free, Bid, PrNES_mCherry, PrER_mGFP drawn with a 25% spread around the model's middle values; 100 cells; smooth; a day)
+   HeLa with extra receptor  (receptor 116 units): the middle cell cuts half its Bid at 64 min; across cells the middle is 64 min, a tenth before 52 and a tenth after 77; spread 14%; never within a day: 0
+   ordinary HeLa             (receptor  12 units): the middle cell cuts half its Bid at 192 min; across cells the middle is 197 min, a tenth before 136 and a tenth after 265; spread 25%; never within a day: 0
+   against chance alone (0.142%): differing amounts make 100 times the spread
+   -> T7a what makes cells differ is what they start with, not chance: at least 10 times the chance-only spread: HOLDS
+   -> T7b as the paper found, ordinary HeLa cells differ more from one another than the cells with extra receptor: HOLDS
+
+T8 More or less of the signal (the paper's range of doses; the moment half the Bid is cut; smooth; a day)
+   HeLa with extra receptor: 50 ng/ml 119 min   100 ng/ml 94 min   250 ng/ml 73 min   500 ng/ml 64 min   1000 ng/ml 58 min   2500 ng/ml 55 min   5000 ng/ml 55 min   10000 ng/ml 57 min
+   ordinary HeLa:            50 ng/ml 418 min   100 ng/ml 307 min   250 ng/ml 222 min   500 ng/ml 192 min   1000 ng/ml 188 min   2500 ng/ml 241 min   5000 ng/ml 365 min   10000 ng/ml 665 min
+   ordinary HeLa is quickest at 1000 ng/ml and slower again above it (the paper measured this "inverse bell")
+   a tenth of the usual dose (50 for 500 ng/ml) takes 1.9 times as long with extra receptor
+   -> T8 the dose curve has the published shape: ordinary HeLa is quickest at a middle dose, not the highest: HOLDS
+
+T9 The signal washed away part-way (a question only a step-by-step model can be asked; nothing here to check it against)
+   washed away after    1 min: half the Bid is still cut, at 1223 min
+   washed away after    2 min: half the Bid is still cut, at 383 min
+   washed away after    5 min: half the Bid is still cut, at 151 min
+   washed away after   10 min: half the Bid is still cut, at 94 min
+   washed away after   20 min: half the Bid is still cut, at 71 min
+   washed away after   40 min: half the Bid is still cut, at 64 min
+   -> T9 reported: HOLDS
+
+T10 What it costs
+   smooth: 0.43 s for one cell's 10 hours. Molecule by molecule at real size: 14 million events, 100 s a cell (7.3 millionths of a second an event)
+   this is 19 steps among 18 substances, about 13 million molecules. A whole HeLa cell has billions of protein molecules and tens of thousands of kinds of step,
+   and these 15 rate constants exist because one laboratory watched single cells die for this one pathway. The ordinary computer did all of it.
+   -> T10 reported: HOLDS
+
+Marks: 11 of 11 hold
+   yes   T1 the model is read right: checksums, 18 substances and 19 steps, no entry differs from the curators' export, fast form equal to 1 part in a million
+   yes   T2 the smooth run is the published one: all four within 3% of the picture at 60 minutes
+   yes   T3 our stepper is right: within a thousandth of a unit of the standard solver
+   yes   T4 the path is in the order practice showed, and p43 does more than half of the Bid cutting
+   yes   T5 molecule by molecule gives the smooth answer in a cell this size: the mean within 1% at 60 minutes
+   yes   T6 chance alone is small here: under 1% in a real-size cell, and the spread follows the square-root law (power between -0.6 and -0.4)
+   yes   T7a what makes cells differ is what they start with, not chance: at least 10 times the chance-only spread
+   yes   T7b as the paper found, ordinary HeLa cells differ more from one another than the cells with extra receptor
+   yes   T8 the dose curve has the published shape: ordinary HeLa is quickest at a middle dose, not the highest
+   yes   T9 reported
+   yes   T10 reported
+time in all 138 s
