@@ -1,0 +1,236 @@
+{
+ "asof": "2026-12-30",
+ "at": "2026-12-31T17:35:37Z",
+ "calls": [],
+ "case_sha": "f8a2f78c6cf862d3",
+ "check": "2026-12-31T1735Z",
+ "claims_noted": 1,
+ "evidence": {
+  "k": {
+   "text": "Market: S&P 500 (SPY) -1.2%, Nasdaq 100 (QQQ) -1.6%, Russell 2000 (IWM) -1.4%, VIX +10.5% (in session)"
+  },
+  "m:BCSF": {
+   "text": "BCSF (name unknown; industry unknown) -4.2% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:BLMN": {
+   "text": "BLMN (Bloomin' Brands, Inc.; Retail-Eating  Places) -5.6% since the close (in session), outside its 2-in-3 range (-5%..+5%)"
+  },
+  "m:BXSL": {
+   "text": "BXSL (name unknown; industry unknown) -4.8% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:CCL": {
+   "text": "CCL (Carnival Corp Ltd.; Water Transportation) -5.0% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:CGBD": {
+   "text": "CGBD (name unknown; industry unknown) -3.5% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:EAT": {
+   "text": "EAT (BRINKER INTERNATIONAL, INC; Retail-Eating  Places) -5.0% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:ESQ": {
+   "text": "ESQ (Esquire Financial Holdings, Inc.; Commercial Banks, NEC) -4.2% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:EVCM": {
+   "text": "EVCM (EverCommerce Inc.; Services-Prepackaged Software) -13.2% since the close (in session), outside its 2-in-3 range (-8%..+9%)"
+  },
+  "m:FBK": {
+   "text": "FBK (FB Financial Corp; State Commercial Banks) -4.3% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:FNRN": {
+   "text": "FNRN (FIRST NORTHERN COMMUNITY BANCORP; Savings Institution, Federally Chartered) -5.1% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:GSBD": {
+   "text": "GSBD (name unknown; industry unknown) -4.9% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:HQI": {
+   "text": "HQI (HireQuest, Inc.; Services-Help Supply Services) -6.2% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:HWBK": {
+   "text": "HWBK (HAWTHORN BANCSHARES, INC.; National Commercial Banks) -5.4% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:IE": {
+   "text": "IE (Ivanhoe Electric Inc.; Metal Mining) +19.5% since the close (in session), outside its 2-in-3 range (-9%..+12%)"
+  },
+  "m:IIPR": {
+   "text": "IIPR (INNOVATIVE INDUSTRIAL PROPERTIES INC; Real Estate) -7.3% since the close (in session), OUTSIDE its 9-in-10 range (-4%..+4%)"
+  },
+  "m:JBLU": {
+   "text": "JBLU (JETBLUE AIRWAYS CORP; Air Transportation, Scheduled) -10.4% since the close (in session), outside its 2-in-3 range (-8%..+10%)"
+  },
+  "m:MFA": {
+   "text": "MFA (MFA FINANCIAL, INC.; Real Estate Investment Trusts) -6.6% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:MPT": {
+   "text": "MPT (MEDICAL PROPERTIES TRUST INC; Real Estate Investment Trusts) -8.6% since the close (in session), outside its 2-in-3 range (-7%..+9%)"
+  },
+  "m:MSDL": {
+   "text": "MSDL (name unknown; industry unknown) -4.5% since the close (in session), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:NCLH": {
+   "text": "NCLH (Norwegian Cruise Line Holdings Ltd.; Water Transportation) -6.0% since the close (in session), outside its 2-in-3 range (-5%..+6%)"
+  },
+  "m:NLY": {
+   "text": "NLY (ANNALY CAPITAL MANAGEMENT INC; Real Estate Investment Trusts) -4.1% since the close (in session), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:QNBC": {
+   "text": "QNBC (QNB CORP.; State Commercial Banks) -6.0% since the close (in session), outside its 2-in-3 range (-4%..+4%)"
+  },
+  "m:RJET": {
+   "text": "RJET (REPUBLIC AIRWAYS HOLDINGS INC.; Air Transportation, Scheduled) -5.3% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:SCCO": {
+   "text": "SCCO (SOUTHERN COPPER CORP/; Metal Mining) +5.6% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:UAL": {
+   "text": "UAL (United Airlines Holdings, Inc.; Air Transportation, Scheduled) -5.0% since the close (in session), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:ULCC": {
+   "text": "ULCC (Frontier Group Holdings, Inc.; Air Transportation, Scheduled) -10.3% since the close (in session), outside its 2-in-3 range (-9%..+11%)"
+  }
+ },
+ "note": {
+  "backdrop": "The copper tariff signed on Wednesday night stopped being a copper story and became a rate story. Copper is +10.7%, oil +6.3%, and the whole Treasury curve has moved up on the day: the 5-year from 4.87% to 5.01%, the 10-year from 5.06% to 5.18%, the 30-year from 5.47% to 5.56% - the front end most, which is where a tightening expectation lives. Equities are down with it: SPY -1.2%, QQQ -1.6%, IWM -1.4%, the VIX +10.5%. Of 2447 stocks, 55 are outside their 2-in-3 range, which is 2.2% in one session against about 32% over a full five, and the list is not a random 55: it is lenders, landlords, banks and things that burn fuel on one side, and copper on the other.",
+  "backdrop_evidence": [
+   "k",
+   "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-31T1735Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-31T12:37Z",
+    "quote": "a 15% tariff on imported refined copper and copper alloys starting at 12:01 a.m. ET on Friday, January 1, 2027",
+    "says": "A national-security proclamation signed on the night of December 30 puts a 15% tariff on imported refined copper and copper alloys from 12:01 a.m. ET on January 1, 2027, rising to 30% in 2028; the rates had been recommended in a July 2025 order that left refined copper out and deferred the decision. Because the tariff is paid on metal entering the United States it raises the value of metal already there: Comex ran from a $5.48 settlement to an overnight high of $6.4965 a pound while London three-month rose 8.05%, leaving US copper roughly 7% above London against a gap of under $100 a tonne before.",
+    "ticker": "SCCO",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Its own 2-in-3 range is -8% to +9%, so this is beyond what the engine allows it even over five sessions, and the software industry around it is only -1.7%. The engine's chain line offers the rate leg - a +0.13 point move in the 10-year is worth about -0.6% to tech at the recorded same-month rate - which is a twentieth of what happened here, and that link's next-month test is also a FAIL. So the move is not explained: a thin last session of the year in a stock down 52% over five years is the shape of a tax-loss sale, which is a guess and not a finding.",
+    "cause": "EverCommerce -13.2%, the largest single fall among the movers, with nothing filed since the close and only a piece about its five-year slump in the feed.",
+    "evidence": [
+     "m:EVCM"
+    ],
+    "kind": "inferred",
+    "t": "EVCM"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "This morning two names were trading on it and I said so; by midday the whole complex is, and the figures are bigger: Ivanhoe Electric +19.0%, Freeport +13.0%, Hudbay +12.9%, the copper miners' fund +7.8%, Ero Copper +6.0%, Southern Copper +5.7%, Teck +4.7%. The split I noted this morning held all the way: the developer with no copper to sell is up 19% and the producers that actually ship metal are up 5-6%, which says the market is pricing a permanent change in where it is worth owning an orebody rather than this year's cash. Set against that, the two conditional parts of the proclamation have not changed: rates can be paused for countries reaching a trade agreement by January 2028, and Commerce has not named the derivative products it means to add. One correction to this morning's reading: Freeport showed as flat before the open and I treated that cautiously because there were no pre-market trades, which was right - it was yesterday's close, and the stock is up 13% now.",
+    "cause": "The proclamation signed on Wednesday night puts 15% on imported refined copper from midnight tonight, and the metal inside the United States repriced to carry it: Comex to an overnight high of $6.4965 a pound from a $5.48 settlement, against London three-month up 8.05%.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss",
+     "m:IE",
+     "m:SCCO"
+    ],
+    "kind": "reported",
+    "mechanism": "A tariff paid at the border raises the price of the metal already inside the border, so a US producer or a US-warehoused tonne gains and every US buyer of copper pays. Nothing about world demand has changed; the price of being on one side of a customs line has.",
+    "members": [
+     "IE",
+     "SCCO"
+    ],
+    "name": "Copper's tariff is being paid by the people who buy copper, and the market has started pricing that",
+    "read_through": [
+     {
+      "evidence": [
+       "m:HQI"
+      ],
+      "t": "HQI",
+      "why": "A tariff on an industrial input is a cost to everyone downstream, and the losers are not yet legible in the tape - no wire-maker or equipment builder is in this check. The read-through to US copper consumers stays untested."
+     }
+    ],
+    "watch": "Whether the Comex-London gap survives the tariff actually being in force from midnight, and whether the proclamation reaches the public record so the case can move off press-only."
+   },
+   {
+    "beneath": "Count the list rather than the story. Of the 55 stocks outside their 2-in-3 ranges, five are business development companies - Blackstone Secured Lending -4.8%, Goldman Sachs BDC -4.9%, Morgan Stanley Direct Lending -4.5%, Bain Capital Specialty Finance, Carlyle Secured Lending - five are banks or thrifts - Hawthorn -5.4%, QNB -6.0%, FNRN -5.1%, FB Financial, Esquire - and five own property: MFA -6.6%, Annaly -4.6%, Innovative Industrial Properties -7.3% and outside its 9-in-10, FRP Holdings -6.0%, Medical Properties Trust. Not one of them has filed anything since the close. What makes this worth recording rather than asserting is that our own chain engine printed the opposite sign on the bank leg: it says a +0.13 point move in the 10-year is worth about +0.6% to banks at the recorded same-month rate, and the banks in this list fell about 5%. The link's own next-month test is a FAIL, and today its same-month sign is wrong too, which is the honest state of that piece of machinery. My inference is the rate chain above; the alternative is that the last session of the tax year is when income portfolios are rearranged, and nothing in today's tape separates the two. January will.",
+    "cause": "The curve moved up 9 to 14 basis points on the day, most at the five-year, and the stocks whose value is a leveraged claim on an income stream fell three to seven times their usual daily move.",
+    "evidence": [
+     "m:BXSL",
+     "m:GSBD",
+     "m:MSDL",
+     "m:BCSF",
+     "m:CGBD",
+     "m:MFA",
+     "m:NLY",
+     "m:IIPR",
+     "m:MPT",
+     "m:HWBK",
+     "m:QNBC",
+     "m:FNRN",
+     "m:FBK",
+     "m:ESQ"
+    ],
+    "kind": "inferred",
+    "mechanism": "A business development company or a mortgage REIT is a spread: borrowed money lent on. When the market reprices how long rates stay high, both the discount rate on that spread and the risk to the borrowers at the other end of it move at once.",
+    "members": [
+     "BXSL",
+     "GSBD",
+     "MSDL",
+     "BCSF",
+     "CGBD",
+     "MFA",
+     "NLY",
+     "IIPR",
+     "MPT",
+     "HWBK",
+     "QNBC",
+     "FNRN",
+     "FBK",
+     "ESQ"
+    ],
+    "name": "Everything that lends money or owns buildings was marked down together",
+    "read_through": [],
+    "watch": "The first sessions of January. If this was the tax year closing, it stops on Monday; if it was the curve, the next move in the five-year brings it back."
+   },
+   {
+    "beneath": "Four airlines are in the movers - JetBlue, United, Republic Airways and Frontier - with two cruise lines, Carnival and Norwegian, and two restaurant groups, Bloomin' Brands and Brinker. That is a complete cost-shock basket and it is the clearest read-through of the day, but it is a read-through: a whole industry moving together is exactly the case the engine warns is likely to have ranges that are too narrow until the next scan, so their flags are partly an artefact of a range fitted to a quieter industry. The fuel chain is reported here only as the market's reasoning, not as a tested link. The oil price itself is my own reading of the front-month contract at midday, +6.3%, not a figure from the check: the engine's driver line today printed the 10-year, the dollar and bitcoin, and no oil or copper, so both of the day's moving commodities are missing from the check that is meant to name the causes.",
+    "cause": "Oil is +6.3% on the same night, and the check reports scheduled air transportation moving together: ten stocks, a median -5.2%.",
+    "evidence": [
+     "m:JBLU",
+     "m:UAL",
+     "m:RJET",
+     "m:ULCC",
+     "m:CCL",
+     "m:NCLH",
+     "m:BLMN",
+     "m:EAT"
+    ],
+    "kind": "inferred",
+    "mechanism": "Fuel is the one cost an airline cannot hedge away entirely and cannot pass on inside a quarter, so a 6% move in crude lands directly on the next quarter's margin. Cruise lines and casual restaurants sit on the same consumer-cost line.",
+    "members": [
+     "JBLU",
+     "UAL",
+     "RJET",
+     "ULCC",
+     "CCL",
+     "NCLH",
+     "BLMN",
+     "EAT"
+    ],
+    "name": "Oil up six per cent took the fuel burners down with it",
+    "read_through": [],
+    "watch": "Whether oil holds its gain into January. If crude gives it back, the basket does too, and nothing is left to explain."
+   }
+  ],
+  "threads": [
+   "Bally's has still filed nothing, now past midday on the date itself, with the stock -1.9%. The open call stands as recorded: a move of 12% or more either way by January 6, chance 60%. Nothing in today's tape resolves it, and the four business days an 8-K allows run into next week.",
+   "Fermi is -8.1% in a second session of falls, now that the market has the loan amendment filed after yesterday's close: the mandatory prepayment date pushed to January 31, 2027 and $14,192,657.91 paid to release a lien. Two sessions, about -23% together.",
+   "Yesterday's security re-rating is unwinding at the small end that held it: Okta -3.4%, AvePoint -2.0%, SentinelOne -1.7%, BlackBerry -1.3%, Rubrik -0.1%. A re-rating on no revenue news gave back a third of itself at the liquid end within hours and is now giving back the rest; that was the test I set and it has answered.",
+   "A method note worth keeping, because it cuts against what I wrote this morning. The prints test - does the price vary between trades - correctly caught LCNB's +5.8% from a single print (it is -0.6% now) and EOG's +4.5% from two prints at one price (it is flat). But MFA, which I called frozen on four prints at one price, is the deepest faller in the whole check at -6.6%. A repeated identical price can mean a stale quote and it can equally mean the market agrees on the level. The test tells you a quote is stale; it does not tell you a move is real.",
+   "Tomorrow the market is closed. The next check reads two calendar days as one gap, and the five-session ranges in the scan now reach into 2027."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-31T17:42:18Z",
+ "sourced": {
+  "Copper's tariff is being paid by the people who buy copper, and the market has started pricing that": "press only",
+  "EVCM": "no source: the reasoner's own",
+  "Everything that lends money or owns buildings was marked down together": "no source: the reasoner's own",
+  "Oil up six per cent took the fuel burners down with it": "no source: the reasoner's own"
+ }
+}
