@@ -1,0 +1,63 @@
+Experiment 64: where the scissors cut, from the genes and the shapes alone (PRACTICE, seed 900)
+C1 The answer sheet and the shapes
+   the answer sheet (MEROPS, table of substrate cleavages): sha256 a42b67a58666b5a6
+   proteins on the sheet                         498
+   sites on the sheet                            868
+   sites whose letters are not in the shape      29
+   proteins with no site left                    8
+   proteins with no shape in the archive         13
+   proteins kept                                 477
+   sites kept                                    808
+   practice proteins (one in four by the rule on the name): 124;  the run's proteins: 353
+   aspartates a protein: the middle protein has 28 (from 2 to 178); sites the laboratory found a protein: 1.69 on average; so a blind pick is right about once in 25
+   practice: the learned table is made on one half of the practice proteins and used on the other half
+   -> C1 every kept site is an aspartate of the shape with the sheet's letters around it, and at least 300 proteins are kept in all: HOLDS
+C2 The declared score, BOTH (floppy and exposed; nothing from the laboratory but "after an aspartate"), on 124 proteins
+   FLEX          first pick right  17 of 124 (13.7%; blind  6.9%)   in the first three  42 (33.9%; blind 19.6%)   in the first five  58 (46.8%; blind 30.7%)   standing 0.650 (83 proteins above the middle, 38 below)   bench tests 1255 (blind 1796)
+   OPEN          first pick right  14 of 124 (11.3%; blind  7.0%)   in the first three  40 (32.3%; blind 19.6%)   in the first five  66 (53.2%; blind 30.6%)   standing 0.634 (84 proteins above the middle, 39 below)   bench tests 1288 (blind 1796)
+   BOTH          first pick right  16 of 124 (12.9%; blind  7.0%)   in the first three  49 (39.5%; blind 19.6%)   in the first five  62 (50.0%; blind 30.6%)   standing 0.649 (85 proteins above the middle, 38 below)   bench tests 1233 (blind 1796)
+   of 10000 blind orderings, the share with as many first picks right: 0.0106; with as many in the first three: 0.0000; sign test on the standing: p 1.4e-05
+   -> C2a the first pick is the laboratory's site at least 2.0 times as often as a blind pick: DOES NOT HOLD
+   -> C2b the laboratory's site is in the first three at least 1.5 times as often as blind: HOLDS
+   -> C2c the laboratory's sites stand at 0.60 or higher among the protein's other aspartates (0.5 is the middle): HOLDS
+C3 With what the laboratory learned about the scissors' taste
+   MOTIF         first pick right  50 of 124 (40.3%; blind  7.0%)   in the first three  82 (66.1%; blind 19.6%)   in the first five  93 (75.0%; blind 30.6%)   standing 0.795 (108 proteins above the middle, 14 below)   bench tests 668 (blind 1796)
+   LEARNED       first pick right  54 of 124 (43.5%; blind  7.0%)   in the first three  89 (71.8%; blind 19.6%)   in the first five 102 (82.3%; blind 30.7%)   standing 0.862 (119 proteins above the middle, 5 below)   bench tests 423 (blind 1796)
+   MOTIF+BOTH    first pick right  44 of 124 (35.5%; blind  6.9%)   in the first three  75 (60.5%; blind 19.6%)   in the first five  91 (73.4%; blind 30.6%)   standing 0.789 (106 proteins above the middle, 17 below)   bench tests 745 (blind 1796)
+   LEARNED+BOTH  first pick right  50 of 124 (40.3%; blind  6.9%)   in the first three  80 (64.5%; blind 19.6%)   in the first five  91 (73.4%; blind 30.6%)   standing 0.814 (110 proteins above the middle, 11 below)   bench tests 616 (blind 1796)
+   the shape added to the learned taste: the laboratory's site moved up in 32 proteins and down in 49 (sign test p 0.98)
+   the shape added to the textbook rule: up in 33, down in 54 (p 0.99)
+   the learned taste alone against the shape alone: better in 89 proteins, worse in 17 (p 3e-13)
+   -> C3a the taste tells more than the shape: LEARNED has more first picks right than BOTH: HOLDS
+   -> C3b the shape adds to the taste: with it the site moves up in more proteins than down (p under 0.01) and first picks rise: DOES NOT HOLD
+C4 The bench work it would save: testing a protein's aspartates one by one in the machine's order until a true site is met
+   BOTH           1233 tests for 124 proteins (9.9 a protein); in blind order 1796 (14.5 a protein): 31% saved
+   MOTIF+BOTH      745 tests for 124 proteins (6.0 a protein); in blind order 1796 (14.5 a protein): 59% saved
+   LEARNED+BOTH    616 tests for 124 proteins (5.0 a protein); in blind order 1796 (14.5 a protein): 66% saved
+   the best of the seven by first picks: LEARNED, right in 54 of 124 (44%), so wrong in 56%
+C5 By the scissors and by where the answer came from (each site's standing among its protein's other aspartates)
+   caspase-3    110 sites   BOTH 0.659   MOTIF 0.814   LEARNED+BOTH 0.830
+   caspase-7     74 sites   BOTH 0.573   MOTIF 0.760   LEARNED+BOTH 0.756
+   caspase-6     41 sites   BOTH 0.655   MOTIF 0.788   LEARNED+BOTH 0.752
+   caspase-8     18 sites   BOTH 0.786   MOTIF 0.898   LEARNED+BOTH 0.918
+   caspase-9      5 sites   BOTH 0.703   MOTIF 0.892   LEARNED+BOTH 0.804
+   a screen of many proteins at once   115 sites   BOTH 0.557   MOTIF 0.758   LEARNED+BOTH 0.717
+   a study of one protein               94 sites   BOTH 0.700   MOTIF 0.813   LEARNED+BOTH 0.858
+   -> C5 the known difference in taste shows: the textbook rule (caspase-3's) places caspase-3's sites higher than caspase-6's: HOLDS
+C6 The wave computer's part: the count of neighbours by one correlation (the shape in 2 A cells against a ball), beside the direct count
+   124 proteins (0 too spread out for the grid): the two counts agree in rank 0.930 on average (lowest 0.710); the laboratory's site keeps its place under BOTH in 68 of 124
+   time: the correlation 4.2 s over 111.9 million cells; the direct count 3.70 s. For this job the lens is not needed.
+   -> C6 the correlation gives the direct count (rank agreement 0.95 or more on average): DOES NOT HOLD
+C7 The films' own cuts (shown whatever the protein's set; BOTH and MOTIF+BOTH use nothing from the sheet)
+   P55957  D60   Bid, cut by caspase-8 (the first film's last step)   place among  14 aspartates: FLEX 4,  OPEN 1,  BOTH 3,  MOTIF+BOTH 2   (in the run)
+   P42574  D175  caspase-3 itself, cut to wake it                     place among  20 aspartates: FLEX 5,  OPEN 4,  BOTH 4,  MOTIF+BOTH 1   (in the run)
+   P09874  D214  PARP, cut by caspase-3 (the second film's "death")   place among  62 aspartates: FLEX 3,  OPEN 3,  BOTH 3,  MOTIF+BOTH 1   (in the run)
+   Q14790  D374  caspase-8 itself, first cut                          place among  34 aspartates: FLEX 2,  OPEN 3,  BOTH 3,  MOTIF+BOTH 1   (in the run)
+   Q14790  D384  caspase-8 itself, second cut                         place among  34 aspartates: FLEX 1,  OPEN 4,  BOTH 2,  MOTIF+BOTH 4   (in the run)
+   Q14790  D216  caspase-8 itself, the cut that frees it              place among  34 aspartates: FLEX 3,  OPEN 5,  BOTH 5,  MOTIF+BOTH 2   (in the run)
+   P55211  D315  caspase-9 itself                                     place among  27 aspartates: FLEX 6,  OPEN 22,  BOTH 11,  MOTIF+BOTH 3   (a practice protein)
+   P55211  D330  caspase-9, cut by caspase-3                          place among  27 aspartates: FLEX 4,  OPEN 1,  BOTH 2,  MOTIF+BOTH 1   (a practice protein)
+   P98170  D242  XIAP, the brake, cut by caspases                     place among  26 aspartates: FLEX 3,  OPEN 4,  BOTH 3,  MOTIF+BOTH 1   (in the run)
+C8 The cost
+   scoring 124 proteins took 3.8 s on one core; the whole pass 10 s. The answer sheet took laboratories about twenty-five years.
+Marks: 5 of 8 hold
