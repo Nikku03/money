@@ -1,0 +1,155 @@
+{
+ "asof": "2026-12-30",
+ "at": "2026-12-31T04:30:58Z",
+ "calls": [],
+ "case_sha": "55e6d403b21bd112",
+ "check": "2026-12-31T0430Z",
+ "claims_noted": 5,
+ "evidence": {
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.0%, Nasdaq 100 (QQQ) -0.0%, Russell 2000 (IWM) -0.0%, VIX +0.0% (after the close)"
+  }
+ },
+ "note": {
+  "backdrop": "The second-to-last session of the year sorted itself by size and stayed sorted: S&P 500 -0.90%, MidCap 400 -1.02%, Russell 2000 -1.55%, micro caps -1.86%, with the VIX +8.17%. The minutes of the December meeting at 2 p.m. New York did not help - the market was -0.64% when I read it at midday and -0.90% at the close, with the VIX going from +4.95% to +8.17% across the same hours. After the close the tape is dead: of 2447 stocks, none is outside its 9-in-10 range and two are outside their 2-in-3, both on single thin prints. Bitcoin is +6.4% since the close, against +1.2% during the session.",
+  "backdrop_evidence": [
+   "k",
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-31T0430Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-30T19:00Z",
+    "quote": "further hikes during the first and second quarters of 2027",
+    "says": "The minutes of the December 8-9 FOMC meeting: market expectations suggested a 25 basis point increase at that meeting and further hikes during the first and second quarters of 2027; equity prices had declined on shifting views about the pace of AI infrastructure investment and a reassessment of downside risks to technology firms' earnings growth; the labour market was close to maximum employment and many participants judged it may have firmed modestly; most participants assessed that high energy prices continued to contribute to inflation while noting fuel and commodity prices had dropped since October; and lower oil prices had played a key role in sharp declines in short-horizon inflation compensation, which with inflation expectations appeared well anchored.",
+    "ticker": "SPY",
+    "tier": "reported",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T13:46Z",
+    "quote": "may terminate if the parties do not agree to additional terms related to the Sublease by March 31, 2027",
+    "says": "Fermi's 8-K filed before the open on December 30: on December 29 its wholly owned Fermi SPE and The Texas Tech University System entered an Amended and Restated Ground Lease for the Project Matador campus, which eliminates the requirement that Fermi SPE obtain a notice to proceed on or before December 31, 2026 and the landlord's related right to terminate, and conditions the notice to proceed on delivery of an executed sublease; Fermi SPE has signed a sublease with a qualified datacenter subtenant which the subtenant may terminate if additional terms are not agreed by March 31, 2027, after which the university system may terminate the ground lease, and on termination the company may be required to repay uncredited amounts under its previously announced prepayment agreement.",
+    "ticker": "FRMI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T21:01Z",
+    "quote": "from December 31, 2026 to January 31, 2027",
+    "says": "Fermi's 8-K filed after the close on December 30: on December 23 its indirect wholly owned Fermi High Voltage Warehouse entered a Second Omnibus Amendment with Keystone National Group as agent and Keystone Private Income Fund as lender, extending the mandatory prepayment date relating to the Approved Customer Agreement from December 31, 2026 to January 31, 2027 and releasing the agent's lien on certain collateral in consideration for a payment of $14,192,657.91, applied to scheduled principal in inverse order of maturity without prepayment premium.",
+    "ticker": "FRMI",
+    "tier": "reported",
+    "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea0316902-8k_fermi.htm"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T11:45Z",
+    "quote": "involving an employee credential",
+    "says": "A hacker used a vulnerability involving an employee credential to enter a cloud testing environment and copy code from two Gemini 4 models on December 24 and 25, disclosed by Alphabet on December 29, with the FBI investigating and the question of the model weights unanswered.",
+    "ticker": "GOOGL",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-30T12:21Z",
+    "says": "Icahn Enterprises' early tender results: a clearing price of $570.00 per $1,000 principal for $260,049,000 of notes tendered, under an offer capped so total consideration does not exceed $300,000,000, with early settlement expected January 4, 2027. (The release's page now answers HTTP 410 and cannot be re-read; it was read and quoted on the morning of December 30, and the case opened on it stands as press only.)",
+    "ticker": "IEP",
+    "tier": "reported",
+    "url": "https://www.globenewswire.com/news-release/2026/12/30/3220253/0/en/Icahn-Enterprises-L-P-Announces-Early-Tender-Results-and-Clearing-Price-of-570-00-per-1-000-principal-amount-of-Notes-tendered-in-its-Previously-Announced-Cash-Tender-Offer.html"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "Before the open the company filed the amended ground lease for its Project Matador campus, signed on December 29, which eliminates the requirement to obtain a notice to proceed from the Texas Tech University System by December 31 and the landlord's related termination right. But it does not end the condition, it re-houses it: the notice to proceed now depends on delivering an executed sublease; the signed subtenant may terminate if the parties do not agree additional terms by March 31, 2027; if the subtenant terminates, the university system may terminate the ground lease; the company holds only limited termination rights; and on termination it may have to repay uncredited amounts under its prepayment agreement. So a cliff on December 31 became a cliff on March 31 with a cash consequence attached, and the market read the amendment before the open and sold it 16% - which is a judgment on the terms, not ignorance of them. Then at 21:01Z, after the close, came the second one: on December 23 a subsidiary amended its master loan to push the mandatory prepayment date tied to the Approved Customer Agreement from December 31, 2026 to January 31, 2027, and paid $14,192,657.91 to have the agent's lien released on certain collateral. Two December 31 dates, both tied to landing a datacenter customer, both pushed in the same week, one by a month and one into a conditional March, and $14.2 million paid along the way. The December 31 entry in our own calendar is therefore settled and should be replaced by January 31 and March 31. Nothing here is a forecast: the five-session range the scan gives this stock is -15.8% to +21.3%, so even today's fall sits inside it, and the loan amendment is the kind of fact that is new to the market tomorrow.",
+    "cause": "Fermi -16.35% on the session, and the reason is not that its December 31 deadline was removed: it was moved twice, in two different contracts, and the second move was only disclosed after the close.",
+    "evidence": [
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm",
+     "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea0316902-8k_fermi.htm"
+    ],
+    "kind": "verified",
+    "t": "FRMI"
+   },
+   {
+    "beneath": "The arithmetic in the release says more than the move does. At $570.00 per $1,000, the $260,049,000 of principal tendered by the early deadline cost about $148.2 million, against a cap of $300,000,000 on total consideration - so less than half the money on offer was taken up by holders willing to sell at 57 cents. My inference: that is the opposite of a distressed holder base, and a round trip of this shape is a market that bid the units into a deadline and sold the result. Set beside Whirlpool, which paid about $149 million for $258 million of its own notes in the same fortnight, the two companies spent almost the same cash for almost the same principal at almost the same price - and one equity rose 10.8% then fell 9.9%, while the other simply fell. The 13D/A of December 29 is still unread: the SEC refuses those document paths to both our readers.",
+    "cause": "Icahn Enterprises -9.95%, giving back essentially all of Tuesday's +10.81% on the day its tender's clearing price was announced.",
+    "evidence": [
+     "https://www.globenewswire.com/news-release/2026/12/30/3220253/0/en/Icahn-Enterprises-L-P-Announces-Early-Tender-Results-and-Clearing-Price-of-570-00-per-1-000-principal-amount-of-Notes-tendered-in-its-Previously-Announced-Cash-Tender-Offer.html"
+    ],
+    "kind": "reported",
+    "t": "IEP"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The test I set at midday was whether it holds into the close, and the answer divides exactly on size. The liquid names gave back a third to a half of their gains between my midday reading and the close: SentinelOne +11.9% to +7.74%, SailPoint +8.4% to +4.46%, Okta +7.8% to +4.76%, Zscaler +5.5% to +3.64%, CrowdStrike +5.4% to +3.41%, Palo Alto +4.4% to +3.00%, Cloudflare +6.5% to +4.90%. The small ones kept almost everything: AvePoint +13.7% to +13.49%, BlackBerry +12.2% to +11.66%, Rubrik +11.2% to +10.17%, OneSpan +9.3% to +7.36%, Commvault +5.9% to +5.28%. Alphabet closed -1.23%, almost exactly where it was at midday. My inference, and the alternative I cannot rule out: the fade at the liquid end looks like a reflex being sold into by people who can sell, and the small end holding looks like conviction - but thin books with few sellers produce the same picture, and on a session when every small stock in the market held up worse than every large one, the direction of that size effect runs the other way, which makes the small security names' holding more striking and no better evidenced. One check worth recording: Alphabet filed no 8-K at all on Wednesday, at 18:05Z or after the close - only two Form 4s - so the largest disclosed theft of AI technology so far has produced no Item 1.05 material-cybersecurity-incident filing, and every word we have on it comes through the press.",
+    "cause": "Yesterday's disclosure that a hacker used an employee credential to copy code from two Gemini 4 models out of a cloud testing environment, with the FBI investigating, re-rated every vendor of identity, data protection and endpoint security on Wednesday.",
+    "evidence": [
+     "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "A breach at an AI lab is read as a budget event for everyone running AI workloads, so the vendors of the remedy are bought on the day the risk is named. Liquid names can be sold into the same afternoon; small ones cannot, because there is nobody to sell to.",
+    "members": [
+     "S",
+     "BB",
+     "RBRK",
+     "AVPT",
+     "OSPN",
+     "OKTA",
+     "SAIL",
+     "ZS",
+     "CRWD",
+     "PANW",
+     "NET",
+     "CVLT",
+     "FTNT"
+    ],
+    "name": "The security re-rating held, and split by size on its way to the close",
+    "read_through": [],
+    "watch": "Thursday is the last session of the year and a thin one. If the small names hold a second full session while the liquid ones keep fading, the split is about who can sell rather than what anyone believes. An 8-K, or Google saying anything about the model weights, would change the facts underneath it."
+   },
+   {
+    "beneath": "This is the same thing our own bank measured from its own prices over the quarter just ending: Lam Research -43.3%, Applied Materials -40.5%, Nvidia -37.8%, Micron -29.9%, KLA -27.2%, against the S&P 500 -2.8%. The minutes describe the intermeeting period to December 9 and our figures are the quarter, so they are not the same window and I am not claiming the Fed moved these stocks. What the overlap says is that the de-rating is now cited in the same paragraph as financial conditions, and the minutes also list the possibility that lower AI-related investment spending would ease demand pressure as one of the things pulling inflation compensation down. Read with the rest of the minutes - a labour market that many participants judged may have firmed modestly, close to maximum employment, core inflation at 3.4% in November, and hikes expected into the middle of 2027 - the session's shape makes sense: a market sorted by size, because the small end is where floating-rate debt and near refinancing live. That last step is my inference. The straight alternative, year-end selling of the year's losers, I sampled at midday and it was too small and too confounded with size to call.",
+    "cause": "The December minutes record that equity prices declined on shifting views about the pace of AI infrastructure investment and an ongoing reassessment of downside risks to technology firms' earnings growth, and that market expectations included further hikes in the first and second quarters of 2027.",
+    "evidence": [
+     "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    ],
+    "kind": "reported",
+    "mechanism": "When a central bank writes a sector's de-rating into its account of financial conditions, that sector's capital spending has become a macro input: it is no longer only an argument about chip orders, it is part of how the committee reads demand and inflation.",
+    "members": [
+     "LRCX",
+     "AMAT",
+     "NVDA",
+     "MU",
+     "KLAC"
+    ],
+    "name": "The Fed's own minutes name the quarter our bank measured",
+    "read_through": [],
+    "watch": "Whether the size gradient repeats on Thursday and into the first sessions of January, when the tax-year explanation expires and the rate explanation does not."
+   }
+  ],
+  "threads": [
+   "SITE Centers closed +8.75%, which settles yesterday's largest number: the -46.2% the midday check showed was the ex-distribution, not a fall. The rebuilt scan proves it from the other side - re-read on adjusted prices, the stock has dropped out of the scan altogether, so the engine's reading of a liquidating distribution as a crash lasted exactly one check. The general form is worth keeping: an unadjusted close in our bank against an adjusted price in the feed shows up as a move of precisely the distribution's size, and the next full scan clears it.",
+   "Anavex closed -20.33% and now tops the scan's widest ranges at 57 cents a share: a 2-in-3 range of -17.1% to +23.4%, a 9-in-10 of -29.5% to +43.1% and a 24.9% chance of a 20%+ session. That is the ranges widening to fit what the stock has just done, which is how they work and also why they say nothing about direction.",
+   "Bally's closed -8.84% with nothing filed all December, on the eve of the date it told the market it is probably going to miss its minimum liquidity covenant and the date its $500 million second-lien commitment terminates if unfunded. The open call (a move of 12% or more either way by January 6, chance 60%) is now most of the way there on size alone: the stock has moved -8.84% from the close the call was written against, and the 2-in-3 range it was set against was -12% to +14%.",
+   "The top of tonight's list is penny stocks, and the quoted chances should be read with that in front of them: EyePoint at 21 cents carries a 42.4% chance of a 20%+ session, where a single cent is 4.8% of the price; Anavex is 57 cents, Xerox $1.37, Fermi $1.74, Trump Media $1.62, Cogent Communications $2.83. The ranges are arithmetically right and nearly useless as trading information at those prices.",
+   "Xerox closed -10.46%, giving back a tenth after a month in which it rose 87% against the market. The call recorded on it has already been judged.",
+   "Fermi's dates now to carry forward: January 31, 2027 (the loan's mandatory prepayment date tied to the Approved Customer Agreement) and March 31, 2027 (the subtenant's deadline to agree additional terms). December 31 is settled.",
+   "Still nothing from Coinbase on the roughly $86 million, ten sessions on."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-31T04:38:51Z",
+ "sourced": {
+  "FRMI": "the company's own filing or release",
+  "IEP": "the company's own filing or release",
+  "The Fed's own minutes name the quarter our bank measured": "an independent record",
+  "The security re-rating held, and split by size on its way to the close": "press only"
+ }
+}
