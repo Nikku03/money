@@ -1,0 +1,131 @@
+{
+ "asof": "2026-12-30",
+ "at": "2026-12-31T13:32:11Z",
+ "calls": [],
+ "case_sha": "7ecaa4450f5f9971",
+ "check": "2026-12-31T1332Z",
+ "claims_noted": 1,
+ "evidence": {
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.4%, Nasdaq 100 (QQQ) -0.7%, Russell 2000 (IWM) -0.5%, VIX +7.1% (before the open)"
+  },
+  "m:BXSL": {
+   "text": "BXSL (name unknown; industry unknown) -3.4% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:EOG": {
+   "text": "EOG (EOG RESOURCES INC; Crude Petroleum & Natural Gas) +4.5% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:FCPT": {
+   "text": "FCPT (Four Corners Property Trust, Inc.; Real Estate Investment Trusts) -5.8% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:GSBD": {
+   "text": "GSBD (name unknown; industry unknown) -4.8% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:IE": {
+   "text": "IE (Ivanhoe Electric Inc.; Metal Mining) +15.7% since the close (before the open), outside its 2-in-3 range (-9%..+12%)"
+  },
+  "m:KBDC": {
+   "text": "KBDC (name unknown; industry unknown) -2.9% since the close (before the open), outside its 2-in-3 range (-3%..+3%)"
+  },
+  "m:LCNB": {
+   "text": "LCNB (LCNB CORP; National Commercial Banks) +5.8% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:MFA": {
+   "text": "MFA (MFA FINANCIAL, INC.; Real Estate Investment Trusts) -4.4% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  },
+  "m:NLY": {
+   "text": "NLY (ANNALY CAPITAL MANAGEMENT INC; Real Estate Investment Trusts) -4.4% since the close (before the open), outside its 2-in-3 range (-3%..+4%)"
+  },
+  "m:SCCO": {
+   "text": "SCCO (SOUTHERN COPPER CORP/; Metal Mining) +4.9% since the close (before the open), outside its 2-in-3 range (-4%..+5%)"
+  }
+ },
+ "note": {
+  "backdrop": "The last session of the year opens soft - SPY -0.4%, QQQ -0.7%, IWM -0.5%, the VIX +7.1% - but the session's event is in a market the check's own driver line does not print. Copper is +8.1% as I read it, at $5.93 a pound, after an overnight spike of nearly 19%; oil is +5.7% at $80.71, undoing two days of falls; silver +4.0%; gold +0.9%; the 10-year yield sits at 5.06%. A proclamation signed last night put a tariff on imported refined copper. Of 2447 stocks none is outside its 9-in-10 range and twelve are outside their 2-in-3, and those twelve divide neatly into two baskets: the people who hold metal, and the people who lend money.",
+  "backdrop_evidence": [
+   "k",
+   "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2026-12-31T1332Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-31T12:37Z",
+    "quote": "a 15% tariff on imported refined copper and copper alloys starting at 12:01 a.m. ET on Friday, January 1, 2027",
+    "says": "A national-security proclamation signed on the night of Wednesday December 30 puts a 15% tariff on imported refined copper and copper alloys starting at 12:01 a.m. ET on Friday January 1, 2027, rising to 30% on January 1, 2028. Comex copper went from a prior settlement of about $5.48 a pound to an overnight high of $6.4965 and was quoted near $6.29 at 1:10 a.m. ET. The rates were already public: the July 30, 2025 copper order said Commerce recommended 15% in 2027 and 30% in 2028 but left refined copper out and deferred the decision, and Comex copper fell 22% on the day refined metal was spared. The new tariff stacks on other duties and names no exempt country; semi-finished copper has carried its own tariff since August 2025; rates can be paused or changed for countries reaching a trade agreement by January 1, 2028, and Commerce plans to propose more copper derivative products, which are not named. Because the tariff applies to metal entering the United States it raises the value of copper already there: London three-month copper rose a smaller 8.05% to $12,972 a tonne, leaving US copper roughly $900, or roughly 7%, above London, against a gap of under $100 before the news.",
+    "ticker": "SCCO",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+   }
+  ],
+  "singles": [],
+  "themes": [
+   {
+    "beneath": "The size of the dislocation is the point, and it is an arbitrage gap rather than a demand story: Comex ran to $6.4965 a pound overnight from a $5.48 settlement, London three-month rose a smaller 8.05%, and US copper ended roughly 7% above London against a gap of under $100 a tonne before the news. By the time I read it the Comex gain had halved, to +8.1% at $5.93. Two names in this check are genuinely trading on it - Ivanhoe Electric +15.3% across 109 separate minutes with a range of +8.7% to +18.6%, and Southern Copper +6.7% across 59 minutes - and the interesting part is which moved more. Ivanhoe Electric is a developer: it has no copper to sell this year, so its 15% is a mark-up of a future American copper asset, while Southern Copper, which actually ships metal, got 6.7%. My inference: paying the one with nothing to sell more than the one with something to sell is what a market does when it reads a policy change as permanent rather than as this year's windfall - and the conditional parts of the proclamation argue the other way, since the rates can be paused for countries that reach a trade agreement by January 2028 and Commerce has yet to name the derivative products it plans to add. The engine's own driver line prints oil, the 10-year, the dollar, gold and bitcoin, and no copper, which is why the largest overnight move in the session's causes does not appear in the check at all.",
+    "cause": "A national-security proclamation signed on the night of December 30 puts a 15% tariff on imported refined copper and copper alloys from 12:01 a.m. ET tomorrow, rising to 30% in 2028. The rates had been public since a July 2025 order that recommended exactly these numbers and then left refined copper out; what changed is the signature.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss",
+     "m:IE",
+     "m:SCCO"
+    ],
+    "kind": "reported",
+    "mechanism": "A tariff is paid on metal crossing into the country, so it raises the price of metal already inside it. Comex contracts deliver from US warehouses and London's do not, which is why the two prices come apart rather than move together.",
+    "members": [
+     "IE",
+     "SCCO"
+    ],
+    "name": "A copper tariff signed overnight repriced the metal inside the United States, not the metal",
+    "read_through": [
+     {
+      "evidence": [
+       "m:EOG"
+      ],
+      "t": "EOG",
+      "why": "Oil is +5.7% on the same night and the check flags EOG +4.5%, but its figure is two prints at one price, so the energy leg of this morning is quote noise until the open says otherwise. A tariff that lands on a metal everything electrical is built from is also a cost to everyone who buys copper, and none of those companies is in this check: the read-through to US copper consumers is untested and not visible in the tape yet."
+     }
+    ],
+    "watch": "Whether the Comex-London gap holds once the tariff is actually in force tomorrow, whether the proclamation reaches the public record (govinfo had nothing for December 29 onward at 13:58Z, so the case stands as press only with a lead logged), and which derivative products Commerce names."
+   },
+   {
+    "beneath": "The prints test separates the real from the imaginary inside one basket, which is the useful part. Annaly is -4.4% across 65 traded minutes in a tight band of -4.5% to -3.9%; Goldman Sachs BDC -4.8% across 9 minutes between -4.8% and -3.4%; Blackstone Secured Lending -3.4% across 9 minutes; Kayne Anderson BDC -2.9% on two prints that at least differ. Against them, MFA's -4.4% is four prints at one price, Four Corners' -5.8% is six prints at one price, LCNB's +5.8% is a single print and EOG's +4.5% is two at one price - all frozen. So the selling of leveraged income is real at the core of the basket and imaginary at its edges, and the honest count of this morning is about six real flags, not twelve. That the cause is rates is my inference: nothing has been filed by any of them, and the alternative, a year-end reshuffle of income positions on the last session of the tax year, would look exactly the same.",
+    "cause": "Six of the twelve flags this morning are business development companies and mortgage REITs, all lower, on a morning when yields sit at 5.06% and yesterday's minutes pointed to further rate rises into the middle of 2027.",
+    "evidence": [
+     "m:NLY",
+     "m:GSBD",
+     "m:BXSL",
+     "m:KBDC",
+     "m:MFA",
+     "m:FCPT",
+     "m:LCNB"
+    ],
+    "kind": "inferred",
+    "mechanism": "These are leveraged claims on an income stream: their assets are floating-rate loans and mortgage paper, their liabilities reprice, and the rate used to discount what is left rises with the curve. A tariff that raises the price of an industrial input is, in that frame, one more reason to expect the curve to stay where it is.",
+    "members": [
+     "NLY",
+     "GSBD",
+     "BXSL",
+     "KBDC",
+     "MFA",
+     "FCPT"
+    ],
+    "name": "The income complex is being marked down, with frozen quotes mixed into the same list",
+    "read_through": [],
+    "watch": "The open, and then the first sessions of January: if this is the tax year ending, it stops tomorrow; if it is the curve, it does not."
+   }
+  ],
+  "threads": [
+   "Bally's has filed nothing, on the morning of the date itself: the date the company told the market it is probable to fail its minimum liquidity covenant, and the date its $500 million second-lien commitment terminates if the loans are not funded. That is 31 days of December without a filing. Silence this morning is not resolution - a covenant tested today and a commitment that lapses today can both be settled today and disclosed in January, within the four business days an 8-K allows. The open call stands as recorded: a move of 12% or more either way by January 6, chance 60%, against a 2-in-3 range of -12% to +14%; the stock has already moved -8.84% from the close it was written against.",
+   "Fermi's second filing of yesterday - the loan amendment pushing the mandatory prepayment date to January 31, 2027 and the $14,192,657.91 paid to release a lien - came at 21:01Z, after the close, so this morning is the first session in which the market can trade it. The stock fell 16.35% yesterday on the ground lease amendment alone.",
+   "Tomorrow the market is closed and the SEC does not file. The next check's five-session ranges reach across the year end, and 'no filing since the close' will cover two calendar days.",
+   "Still nothing from Coinbase on the roughly $86 million, and the Icahn Enterprises 13D/A of December 29 is still unread: the SEC refuses those document paths to both our readers."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2026-12-31T13:40:11Z",
+ "sourced": {
+  "A copper tariff signed overnight repriced the metal inside the United States, not the metal": "press only",
+  "The income complex is being marked down, with frozen quotes mixed into the same list": "no source: the reasoner's own"
+ }
+}
