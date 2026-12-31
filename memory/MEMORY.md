@@ -2823,6 +2823,59 @@ The person, 2026-11-27: "i want it to be ahead of everyone and not just ahead, b
   about ten times off, and three predictions a laboratory could test. Never say "discovered", never present
   by count as the declared join or its 92% as a pass, never present P1 to P3 as findings, and never say the
   wave or quantum machine helped: they were not used.
+- Experiment 64, can the machine find what the laboratory found: where the scissors cut (2026-12-31;
+  `research/quantum/cut_sites.py` with the scores, committed eb68f81 before any protein was scored;
+  `cut_sites_run.py`, readings declared in ec7fab2; output `out/cut_sites_run.out`, practice
+  `out/cut_sites_practice1.out` and `out/cut_sites_practice.out`). The person: "now try giving it the inital
+  position and genome data, and 3d protein structures or non protein structures, lets see if this loop can find
+  the info researchers used lab to do". The films run on bench facts of three kinds: who binds whom (tried in
+  experiment 55: no), where an enzyme cuts, and how fast and how much (not readable from a sequence or a shape
+  here at all). This is a blind test of the second. The death pathway's scissors, the caspases, cut a protein
+  after one aspartate out of the dozens it has. The machine gets each protein's sequence and its predicted 3D
+  shape (AlphaFold Protein Structure Database, version 6; 485 shapes pulled to the scratchpad), ranks every
+  aspartate, and is marked against the MEROPS database's table of substrate cleavages (human caspases on human
+  proteins, marked physiological: 498 proteins, 868 sites; 477 proteins and 808 sites kept). The middle protein
+  has 28 aspartates and a blind pick is right about once in 25. One protein in four (by a rule on its name) was
+  practice; run once on the other 353, seed 64, 18 seconds, 7 of 12 marks:
+  - From the shape alone (floppy and exposed, nothing from the bench but "after an aspartate"): the first pick
+    was the laboratory's site in 39 of 353 proteins (11.0%; blind 7.2%; the bar was twice blind: FAILED), in the
+    first three in 113 (32.0%; blind 20.1%: HOLDS), standing 0.622 where 0.5 is the middle (HOLDS).
+  - A check that passed: the shape tells something only where the protein kept its shape. Sites found on folded
+    proteins stand at 0.706 (first pick right 13.2% against 7.0% blind, just under the bar of twice: FAILED;
+    first three 39.7% against 19.4%); sites found only in the one large screen that unfolds proteins in a gel
+    before cutting them (Vidmar and others, EMBO J 2017, doi 10.15252/embj.201796750) stand at 0.513, which is
+    chance. That split was made after the first practice pass.
+  - With the scissors' taste, which is the bench's knowledge: the textbook rule from test tubes, first pick
+    right 37.4%; a letter table learned from the practice quarter of the answer sheet, 43.6% (first three
+    69.4%, first five 81.0%); on folded proteins 52.5%, 76.5% and 87.7%.
+  - The shape added nothing to the taste: mixed in equal parts it made it worse (the site moved down in 156
+    proteins, up in 95), and with fitted weights it was level (up 95, down 85, p 0.25; 44.5% against 43.6%).
+    Both readings FAILED; the first guess was that it would help.
+  - Bench work: trying a protein's aspartates in the machine's order until a true site is met would take 30%
+    fewer tests than blind with the shape alone and 74% fewer with the learned taste (3.6 a protein against
+    14.0). The best score's first pick is still wrong for 56% of proteins.
+  - The films' own cuts, by the shape alone: Bid's (after residue 60) third of 14, PARP's (214) third of 62,
+    caspase-3's (175) fourth of 20, XIAP's (242) third of 26; with the textbook rule first, first, first and
+    second. Six of these places were seen in the first practice pass by a slip, and the sites are textbook.
+  - The wave computer's correlation, as a check, gives a rougher count on 2 A cells (rank agreement 0.937, bar
+    0.95: FAILED) that changes nothing (standing 0.625 against 0.622), and is slower than counting directly
+    (10.8 s against 0.4 s): not needed for this job.
+  Limits: the answer sheet is incomplete, so a wrong pick may be a site nobody has looked for; every protein
+  here is already known to be cut (whether a protein is cut at all was not asked); "after an aspartate", the
+  taste and AlphaFold's shapes all come from the bench in the end, and the machine did not work out the
+  scissors' taste from the scissors' own shape (the energy arithmetic that failed in experiment 55; and the
+  answer is known to whoever writes the test); low confidence in a predicted shape stands in for floppiness;
+  alpha-carbons only, each protein alone; 13 proteins too long for one model left out; one kind of fact, and
+  no rate, amount or order of events. That caspase sites favour exposed loops is known (Mahrus and others, Cell
+  2008, doi 10.1016/j.cell.2008.08.012; Timmer and others 2009, doi 10.1038/nsmb.1668) and published
+  predictors exist: nothing here is new to science. The quantum machine has no part.
+  How to say it: asked to find where the cell's scissors cut, from the gene and the shape alone the machine
+  does a little better than guessing (its first pick is right 11% of the time against 7% blind; the answer is
+  in its first three a third of the time against a fifth). Told the scissors' taste, which the laboratory
+  found, it puts the true site first for about half the proteins and in its first five for four in five. So
+  it narrows where the bench should look, by about three quarters; it does not replace the bench, and it says
+  nothing about how fast or how much. Never say the machine found what the laboratory found, never give the
+  44% or 54% without saying the taste came from the laboratory, and never present the shape alone as enough.
 - The network as a trader (2026-12-14): see "The fifth run" under the $100 challenge. $425.25 from $500 in
   November; no better than a straight line or boosted trees.
 - The network with wider information and its patterns (2026-12-14): see "The sixth run" there. $444.53 from $500;

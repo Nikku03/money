@@ -1251,3 +1251,19 @@ FAIL); "the market runs on chains of cause and effect, news and catalysts": the 
 - Discoveries: none. A lead (the second model's count of Bid may be ten times too low) and three predictions
   (XIAP sets the time with extra receptor; the share of Bid cut at the opening; a one-minute pulse is enough).
 - Memory notes: "Experiment 63" under the quantum machine. No Drive upload, as before.
+
+## 2026-12-31 where the scissors cut, from the genes and the shapes (quantum machine thread, experiment 64)
+
+- The person: "now try giving it the inital position and genome data, and 3d protein structures or non protein
+  structures, lets see if this loop can find the info researchers used lab to do". A blind test on one kind of
+  bench fact with a public answer sheet: which aspartate of a protein the caspases cut after. New files
+  `research/quantum/cut_sites.py` (scores, committed eb68f81 before any scoring) and `cut_sites_run.py`
+  (declared ec7fab2 after two practice passes, both kept). The MEROPS table and 485 AlphaFold shapes are in the
+  scratchpad, not in git.
+- Run once on 353 held-back proteins (18 seconds): 7 of 12 marks. Shape alone: first pick right 11.0% (blind
+  7.2%), first three 32.0% (blind 20.1%). With the taste learned from a quarter of the answers: 43.6%, 69.4%,
+  first five 81.0%. The shape added nothing to the taste. Where the laboratory unfolded the protein first, the
+  shape scored at chance (0.513), as it should.
+- Failed: twice blind for the shape's first pick (overall and on folded proteins), the shape adding to the
+  taste (equal parts and fitted), and the lens's count agreeing 0.95 with the direct one (0.937).
+- Memory notes: "Experiment 64" under the quantum machine. No Drive upload, as before.
