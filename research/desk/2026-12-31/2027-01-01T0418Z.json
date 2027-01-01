@@ -1,0 +1,142 @@
+{
+ "asof": "2026-12-31",
+ "at": "2027-01-01T04:18:32Z",
+ "calls": [],
+ "case_sha": "48ca454d276ccdae",
+ "check": "2027-01-01T0418Z",
+ "claims_noted": 2,
+ "evidence": {
+  "k": {
+   "text": "Market: S&P 500 (SPY) -0.1%, Nasdaq 100 (QQQ) -0.1%, Russell 2000 (IWM) -0.2%, VIX +0.0% (after the close)"
+  },
+  "m:CPF": {
+   "text": "CPF (CENTRAL PACIFIC FINANCIAL CORP; State Commercial Banks) -5.9% since the close (after the close), OUTSIDE its 9-in-10 range (-3%..+3%)"
+  },
+  "m:KRO": {
+   "text": "KRO (KRONOS WORLDWIDE INC; Industrial Inorganic Chemicals) -4.3% since the close (after the close), outside its 2-in-3 range (-4%..+5%)"
+  }
+ },
+ "note": {
+  "backdrop": "The year closed down across the board and, for the first time this week, evenly: SPY -0.85%, QQQ -1.06%, MidCap 400 -0.81%, Russell 2000 -0.96%, micro caps -1.00%, the VIX +5.17%. The size gradient that sorted Monday through Wednesday flattened. Two separate shocks landed on the same night and I treated them as one at midday, which was wrong: the copper tariff is one, and oil's surge is the other, and the second has nothing to do with the first. After the close almost nothing trades - five stocks outside their 2-in-3 ranges, one outside its 9-in-10, all of them single thin prints on a holiday eve with no news behind any of them.",
+  "backdrop_evidence": [
+   "k",
+   "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss",
+   "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss"
+  ],
+  "by": "agent",
+  "calls": [],
+  "check": "2027-01-01T0418Z",
+  "read": [
+   {
+    "direction": "none",
+    "published": "2026-12-31T12:37Z",
+    "quote": "a 15% tariff on imported refined copper and copper alloys starting at 12:01 a.m. ET on Friday, January 1, 2027",
+    "says": "A national-security proclamation signed on the night of December 30 puts a 15% tariff on imported refined copper and copper alloys from 12:01 a.m. ET on January 1, 2027, rising to 30% in 2028, after a July 2025 order had recommended those rates and left refined copper out. Comex ran from a $5.48 settlement to an overnight high of $6.4965 a pound while London three-month rose 8.05%, leaving US copper roughly 7% above London against a gap of under $100 a tonne before.",
+    "ticker": "SCCO",
+    "tier": "reported",
+    "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+   },
+   {
+    "direction": "none",
+    "published": "2026-12-31T19:26Z",
+    "quote": "U.S. crude futures climbed above $81 a barrel and Brent, the global benchmark, topped $89",
+    "says": "US crude futures climbed above $81 a barrel and Brent topped $89 after the Wall Street Journal and the New York Times reported that the President was weighing fresh strikes on Iran, with the Saudi-led coalition also saying it had destroyed a ballistic missile aimed at a commercial tower in Riyadh; both benchmarks were on track for their biggest annual gains since 2021. Frontier Group fell 11.6% and JetBlue 11.2% by 1:35 p.m. ET, nearly ten times the 1.2% drop in the S&P 500 fund, with United -4.7%, American -4.2%, Southwest -4.0%, Delta -3.8%, Norwegian -6%, Carnival -5% and Royal Caribbean -4%. The piece sets out the mechanism: airlines can raise fares on the seats they have left to sell, which does little to cover the extra cost of flying passengers who bought months ago, and notes JetBlue collected an average fare of $245.11 in the third quarter.",
+    "ticker": "JBLU",
+    "tier": "reported",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss"
+   }
+  ],
+  "singles": [
+   {
+    "beneath": "The whole of the -5.9% is after-hours. The stock printed at about 30.19 repeatedly from 16:25 to 17:05 - five prints, every one at the same level, about 5.6% below its own close - on the evening of New Year's Eve, and the engine reads the latest of them against Wednesday's close. All five stocks flagged in this check are of that shape and none has news. Whether a repeated identical print is a stale quote or a level the market agrees on is exactly what this week taught me not to assume: MFA's four identical prints on Thursday morning were called stale here and turned out to be the deepest real faller of the day. The difference this time is that nothing at all trades on a holiday eve, and the next session is Monday January 4, so three days pass before anything settles it.",
+    "cause": "Central Pacific Financial shows -5.9% and outside its 9-in-10 range, with nothing filed and nothing in its feed, while its own industry of 123 state commercial banks is flat. The session itself was nothing: it closed at 32.00 against 32.08, a fall of 0.25%.",
+    "evidence": [
+     "m:CPF"
+    ],
+    "kind": "inferred",
+    "t": "CPF"
+   }
+  ],
+  "themes": [
+   {
+    "beneath": "The move did not fade: Ivanhoe Electric closed +16.67%, Hudbay +13.05%, Freeport +12.53%, the miners' fund +7.29%, Ero +4.99%, Southern Copper +4.53%, Teck +4.35%. The split I flagged before the open held through two full sessions - the developer with no copper to sell took 16.7% while the producers that ship metal took 4.5% to 5%, and only Hudbay and Freeport, which mine in North America, are up with the developer. My inference: the market is paying for American ore in the ground rather than for this year's tonnes, which is a judgment that the tariff outlasts the administration that signed it, and the proclamation's own conditions argue against that - rates can be paused for countries that reach a trade agreement by January 2028, and Commerce has yet to name the derivative products it means to add. Measured in its own terms, Ivanhoe Electric's session was 1.52 times its whole five-session 2-in-3 range, which is a large but not unprecedented move for it.",
+    "cause": "The proclamation signed on Wednesday night puts 15% on imported refined copper from 12:01 a.m. ET on January 1, which is tonight, and the metal inside the United States has repriced to carry it.",
+    "evidence": [
+     "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "A tariff paid at the border raises the price of metal already inside it, which is why Comex and London came apart rather than moving together, and why owning an American orebody is worth more this morning than it was on Wednesday.",
+    "members": [
+     "IE",
+     "SCCO"
+    ],
+    "name": "The copper tariff held all the way to the close, and takes effect tonight",
+    "read_through": [
+     {
+      "evidence": [
+       "m:KRO"
+      ],
+      "t": "KRO",
+      "why": "The buyers of copper are still not visible in the tape - no wire-maker, equipment builder or homebuilder is in this check, and the one chemicals name flagged after the close is a thin print. Untested."
+     }
+    ],
+    "watch": "The first session of the year, when the tariff is actually in force: whether the Comex premium over London holds once importers face it rather than anticipate it."
+   },
+   {
+    "beneath": "This is the correction to my own midday note, where I put oil's 6% inside the tariff story: it has a separate cause that happened to arrive the same night, and that matters because the two pull differently. A tariff on copper raises one input price and is permanent until changed; a war premium raises energy and can vanish in a session. I cannot now apportion today's 9 to 14 basis point rise across the curve between them. The damage is not evenly spread, and the ordering says why: measured against each stock's own five-session 2-in-3 range, JetBlue's -13.13% is 1.58 of a whole week and Frontier's -10.29% is 1.09, while United's -4.21% is 0.98 and Norwegian's -5.06% is 0.96 - so the low-cost carriers took a week and a half of movement in a day while the network carrier took a normal week. The reported mechanism supports it: fares can be raised only on the seats left to sell, which does nothing for passengers who bought months ago. My inference is that the thinner the margin, the larger the share of it a fuel move takes - and I could not check that here, because our bank holds no accounts for any of these companies.",
+    "cause": "US crude went above $81 and Brent above $89 after the Wall Street Journal and the New York Times reported that the President was weighing fresh strikes on Iran, with a ballistic missile aimed at Riyadh destroyed the same day.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss"
+    ],
+    "kind": "reported",
+    "mechanism": "A war premium is added to the price of oil before any barrel is lost, and it lands immediately on the companies whose largest variable cost is fuel and whose revenue for the next quarter was sold months ago.",
+    "members": [
+     "JBLU",
+     "ULCC",
+     "UAL",
+     "CCL",
+     "NCLH"
+    ],
+    "name": "Oil's surge was its own shock, and the fuel burners paid for it",
+    "read_through": [],
+    "watch": "Whether the premium survives the weekend. If crude gives it back, this basket does too and there is nothing left to explain; if strikes happen, the fare mechanism above says the next quarter's margin, not this one's, is where it shows."
+   },
+   {
+    "beneath": "Measured in each stock's own range rather than in percent, the property end took the worst of it: Innovative Industrial Properties -7.43%, which is 1.92 times its whole five-session 2-in-3 range, Medical Properties Trust -9.36% at 1.20, MFA -6.88% at 1.57, against Blackstone Secured Lending -3.78%, Annaly -3.77%, Goldman Sachs BDC -3.70% and Morgan Stanley Direct Lending -3.05%. Nothing was filed by any of them on the day. Two readings remain open and today cannot separate them: the rate chain above, or the last session of the tax year being when income portfolios are rearranged. January settles it, because one of them expires tonight.",
+    "cause": "The curve rose 9 to 14 basis points on the day, most at the five-year, and the leveraged claims on an income stream fell one to two whole weeks' worth of their own movement.",
+    "evidence": [
+     "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss"
+    ],
+    "kind": "inferred",
+    "mechanism": "These are spreads: borrowed money lent on, or rent capitalised. A repricing of how long rates stay high moves the discount rate and the risk at the borrower's end at the same time.",
+    "members": [
+     "IIPR",
+     "MPT",
+     "MFA",
+     "NLY",
+     "BXSL",
+     "GSBD",
+     "MSDL"
+    ],
+    "name": "Everything that lends money or owns buildings ended the year marked down",
+    "read_through": [],
+    "watch": "The first sessions of January, and the next move in the five-year yield."
+   }
+  ],
+  "threads": [
+   "Bally's passed its date with no filing at all: the day it told the market it is probable to fail its minimum liquidity covenant and the day its $500 million second-lien commitment terminates if the loans are not funded, and the stock closed +1.51%. That is all of December without a filing. An 8-K is due within four business days of a triggering event, so if the covenant failed the record should appear by about January 7; if the loans were funded, there is a material agreement to report on the same clock. The open call stands as recorded: a move of 12% or more either way by January 6, chance 60%, against a 2-in-3 range of -12% to +14%.",
+   "Two moves nothing explains, and they are the day's largest measured against the stocks themselves: EverCommerce -14.56%, which is 1.86 times its whole five-session range, and Innovative Industrial Properties -7.43% at 1.92. Neither filed anything; the only items in their feeds are a piece about a five-year slump and a note that one of them dipped more than the market. A thin last session of the tax year in stocks that have fallen for years is the shape of tax-loss selling, which is a guess, not a finding.",
+   "The reframing worth carrying into January: measured against its own five-session range, Xerox's -12.41% is 0.89 of a normal week and Fermi's -8.33% is 0.48 - both large in percent and unremarkable for those two stocks - while Innovative Industrial Properties' -7.43% is nearly two weeks. The headline percentage and the engine's ranges rank the day differently, and the ranges are the tested part.",
+   "Fermi fell -16.35% then -8.33%, about -23% across the two sessions since its ground lease was amended and its loan deadline moved. Its dates are now January 31 and March 31.",
+   "Tomorrow is a holiday: the market is closed and the SEC does not file. The next check reads three calendar days as one gap, and the scan's five-session ranges now run entirely in 2027."
+  ],
+  "unexplained": []
+ },
+ "recorded_at": "2027-01-01T04:27:41Z",
+ "sourced": {
+  "CPF": "no source: the reasoner's own",
+  "Everything that lends money or owns buildings ended the year marked down": "press only",
+  "Oil's surge was its own shock, and the fuel burners paid for it": "press only",
+  "The copper tariff held all the way to the close, and takes effect tonight": "press only"
+ }
+}
