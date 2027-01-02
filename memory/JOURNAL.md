@@ -1284,3 +1284,12 @@ calls).
   s. 8.25(3) requires saying what one holds. Dilutracker, a one-person seller of share-sale data read from SEC filings, showed $1,092 a
   month from 9 subscriptions on 2027-01-02 (trustmrr.com, verified through Stripe).
 - Not done: `memory save` and the Drive upload. This session's home holds no talk, so a new set would be thinner than the current one.
+
+## 2027-01-02 (later: the other options)
+
+- The person turned down the first option and asked to look at the others. The options are in chat, not here (public repository).
+- Facts worth keeping: the promise record was run live on four software companies (BOX, OKTA, PATH, RBRK): each kept all of its last
+  8 quarterly promises, so "kept or broken" separates nobody there; only the size of the beat does (+0.7% to +8.7%). In December 2026
+  the SEC received 191 share-sale prospectuses (forms 424B4 and 424B5) from 149 companies, 40 of them filed under drug, biotech or
+  research codes. Ten of those 40 were checked against the filing: the net amount and the stated use of the money were right in all ten.
+- Nothing was built, sent or declared. `memory save` and the Drive upload were again not done (this home holds no talk).
