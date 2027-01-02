@@ -1273,3 +1273,14 @@ calls).
   bars); and my hunch that the day was a junk rally was WRONG - cheap, beaten-down stocks as a group fell, the big winners were their own.
 - New case 8517f01b (Coinbase's $86m), new lead on c9f34862 (the bill's own status file).
 
+
+## 2027-01-02 (all sessions reviewed for a possible business)
+
+- Asked: "analyse all our sessions, and see what we can use today to turn into a business". Read the final state of all 25 other
+  sessions, every repository's branches, the saved pages, and the transcripts that mattered. The ranking was given in chat and is not
+  written here, because this repository is public.
+- Facts worth keeping: the Company Brain's 50,000-document result is not wired into its API or screen (only evaluation scripts import
+  `cie.factbank`), and no connector works. NI 31-103 s. 8.25(2) exempts advice that is not tailored from adviser registration in Canada;
+  s. 8.25(3) requires saying what one holds. Dilutracker, a one-person seller of share-sale data read from SEC filings, showed $1,092 a
+  month from 9 subscriptions on 2027-01-02 (trustmrr.com, verified through Stripe).
+- Not done: `memory save` and the Drive upload. This session's home holds no talk, so a new set would be thinner than the current one.
