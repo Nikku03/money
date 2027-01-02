@@ -1,0 +1,84 @@
+Experiment 59: the smallest cell in three dimensions, 600 seconds of computing for each arrangement (the run)
+seeds 59001, 59002; four arrangements side by side, one core each; the whole thing took 600.1 s
+
+The cell on the grid: 77,653 boxes a protein or a message may be in (12,108 of them the shell under the membrane), 74,172 for a polymerase;
+503 ribosomes, 120 degradosomes, 66 SecY, 187 polymerases, 147 messages at the start (148 in cell b), 68,087 proteins that drift (those in the membrane are not counted).
+
+S1  Where each arrangement got to in 600 seconds of computing
+             what hops                       hopping   set-up s  cell time reached   s a cell-sec  x cell life
+    ALL-HOP  every molecule, every 30 us      68,334        0.5       0 min 16.6 s          36.17        0.028
+    FINE     polymerases, messages: 30 us        136        0.5      20 min 24.7 s           0.49        2.041
+    TRIO a   polymerases, messages: 120 us       144       11.2      55 min 19.0 s           0.18        5.531
+    TRIO b   polymerases, messages: 120 us       123       11.4      54 min 24.8 s           0.18        5.441
+    the authors' own program on their graphics card (a Tesla V100; the paper: 8 hours for 20 minutes of cell life): 25.0 cell-seconds in 600 s
+    TRIO a passed the paper's 20 minutes of cell life after 220 s of computing
+
+S2  The wave computer against literal hopping: the proteins' share in the shell as they spread (they start with a fifth there)
+      after ms         hopped     wave field   difference      (the hopped share's sampling error: 0.0014)
+          0.03         0.1969         0.1961      -0.0008
+          1.02         0.1731         0.1747      +0.0015
+          3.00         0.1624         0.1651      +0.0026
+         10.02         0.1547         0.1582      +0.0035
+         30.00         0.1551         0.1560      +0.0009
+        100.02         0.1580         0.1559      -0.0020
+    largest difference 0.0035; bar: under 0.006 at all six times: HOLDS
+    a new membrane protein's cloud: the share caught by a SecY within 50 ms, from 20 ribosomes, read off the wave computer's cloud and counted on 20,000 hopped walkers
+    TRIO a   cloud 0.1256, hopped 0.1185 (sampling error 0.0023), difference +0.0071
+    TRIO b   cloud 0.1240, hopped 0.1196 (sampling error 0.0023), difference +0.0044
+    bar: both within 0.015: HOLDS
+    wave passes in all (cell a): 15,848, of them 544 in the loops that shape the wall plates for 12 pass lengths; 85.4 s
+    after every second's pass the protein field was even to 0.0e+00 (a) and 0.0e+00 (b): a second is long enough to spread a protein everywhere
+
+S3  The quantum machine repeats some of the wave computer's passes with its own gates (18 units, a list of 262,144 numbers)
+    passes repeated: 18 (a), 17 (b); gates a pass: 1512; largest difference from the wave computer's answer, relative: 6.8e-15; bar: under 1e-9: HOLDS
+    seconds a pass: quantum machine 1.14, wave computer 0.0054 (212 times as long)
+
+S4  Does the four-times-longer step change the cell? FINE against TRIO, over the 1224 cell-seconds FINE finished
+    bindings that happened, as a share of what an evenly stirred cell would expect
+                message on ribosome message on degradosome     polymerase on gene
+    FINE               1.005 (8422)           0.951 (2004)           1.015 (2399)
+    TRIO a             0.981 (8151)           0.924 (1932)           0.989 (2339)
+    TRIO b             0.984 (8311)           0.940 (1987)           1.002 (2385)
+    FINE against TRIO a (the same starting cell): differences 0.024, 0.027, 0.026; bars: 0.05, 0.10, 0.10: HOLDS
+    means from second 120 to 1224:  messages  ribosomes  polymerases
+    FINE                            215.3      189.2         67.0
+    TRIO a                          209.9      185.2         66.5
+    TRIO b                          208.1      183.2         66.5
+
+S5  Does it matter where things are? TRIO, the paper's span (the first 20 minutes, or as far as reached): bindings as a share of the stirred expectation
+    TRIO a   to second 1200: ribosome 0.982 (7981), degradosome 0.924 (1889), gene 0.986 (2288)
+    TRIO b   to second 1200: ribosome 0.985 (8168), degradosome 0.940 (1951), gene 0.996 (2328)
+
+S6  Against the paper's 3D averages, over the paper's span (the first 20 minutes of cell life); bars: within a fifth of the paper's figure
+                                               TRIO a     TRIO b       mean      paper              bar
+    polymerases reading a gene, of 187          64.88      64.37      64.63      63.00   50.40 to 75.60  HOLDS
+    ribosomes making a protein, of 503         178.05     177.68     177.87     220.00  176.00 to 264.00 HOLDS
+    a message's half-life, minutes               1.50       1.45       1.48       1.97    1.58 to 2.36   DOES NOT HOLD
+    proteins made from one message               4.17       4.14       4.15       4.00    3.20 to 4.80   HOLDS
+    TRIO a   in those 20 minutes: 1953 messages made, 1866 taken apart, 7776 proteins made, 876 put into the membrane; 234 messages at the end; ATP 4.91 mM
+    TRIO b   in those 20 minutes: 2002 messages made, 1928 taken apart, 7977 proteins made, 873 put into the membrane; 222 messages at the end; ATP 4.74 mM
+
+S7  TRIO's computing time by machine
+    TRIO a   ordinary computer 494.0 s (hopping, chance events, chemistry, set-up); wave computer 85.4 s (15,848 passes); quantum machine 20.6 s (18 passes)
+             without the other two, the ordinary computer alone would have had 21% more time for the cell
+    TRIO b   ordinary computer 491.7 s (hopping, chance events, chemistry, set-up); wave computer 89.0 s (16,441 passes); quantum machine 19.4 s (17 passes)
+             without the other two, the ordinary computer alone would have had 22% more time for the cell
+
+S8  The cells stay alive (sugar is burnt at more than 0.05 mM a second at every minute mark), for the cells that passed two minutes
+    FINE     sugar burning 0.585 to 0.799 mM/s; ATP 2.42 to 5.30 mM (at the minute marks)
+    TRIO a   sugar burning 0.443 to 0.768 mM/s; ATP 2.29 to 15.85 mM (at the minute marks)
+    TRIO b   sugar burning 0.467 to 0.715 mM/s; ATP 2.49 to 12.85 mM (at the minute marks)
+    HOLDS
+
+S9  The start, where all three overlap: after ALL-HOP's last full second (second 16), from the same starting cell
+               messages  ribosomes  polymerases   proteins   bindings
+    ALL-HOP         132        112           34         88        288
+    FINE            144        120           34         89        303
+    TRIO a          127        110           39         80        292
+    a new membrane protein's wait for a SecY, mean seconds (count): ALL-HOP 0.242 (7); FINE 0.396 (911); TRIO a 0.410 (2398); TRIO b 0.409 (2530)
+
+S10 Beyond the paper's span (reported only: the published 3D model has no DNA copying and a fixed shape, and its authors stopped at 20 minutes)
+    TRIO a   at 55 min 19.0 s: 222 messages, 193 ribosomes at work, 61 polymerases at work, ATP 15.63 mM; since minute 20: 3550 messages made, 14273 proteins
+    TRIO b   at 54 min 24.0 s: 231 messages, 204 ribosomes at work, 80 polymerases at work, ATP 12.78 mM; since minute 20: 3553 messages made, 14338 proteins
+
+Marks: 8 of 9 hold (S2a yes, S2b yes, S3 yes, S4 yes, S6 rnap yes, S6 ribo yes, S6 half no, S6 reads yes, S8 yes)

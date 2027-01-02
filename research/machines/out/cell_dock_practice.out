@@ -1,0 +1,51 @@
+The cell again on the three machines, and the latest push on its contacts (machines run 2, practice)
+basis sto-3g, the machine's ladder (64, 128, 256), 4 sweeps at each; 1 complexes, 2 classes (1 from the machine) x 2 distances, one trio
+
+TM1 The pieces
+    1PPE trypsin with a squash inhibitor              receptor  1629 atoms, ligand  222;  332 pairs within 4.5 A, closest 2.69 A
+    1 files checked, 0 wrong; fewest contacts 332 (bar: 100): HOLDS
+
+TM2 The quantum machine's energy of one contact, against chemistry on the same problem (kcal/mol)
+    polar-polar  2.8 A  machine     +0.057   exact       +0.047   difference   +0.010   (24 qubits, 96,126 numbers, 188 s)
+    polar-polar  5.0 A  machine     -0.471   exact       -0.472   difference   +0.001   (24 qubits, 82,552 numbers, 96 s)
+    acid-base    2.8 A  chemistry -112.953 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock  -113.474   (1 s)
+    acid-base    5.0 A  chemistry  -57.256 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock   -57.885   (1 s)
+    largest difference from the exact answer 0.010 (bar 0.2) over 2 entries; from CCSD(T) none (bar 1.5) over 0 entries: HOLDS
+
+TM3 Is the table chemistry? (every class at every distance, as the scoring will use it)
+                      2.8 A       5.0 A
+    polar-polar       0.057      -0.471   the machine
+    acid-base      -112.953     -57.256   chemistry (past the wall)
+    acid-base the most attractive at every distance: yes; every class moves towards zero at every step: no: DOES NOT HOLD
+
+TM4 Three together, against the sum of the three pairs (polar-polar-polar at 3.2 A, everything in the trio's own basis)
+    the machine  whole     -2.203   three pairs     -2.700   three-body   +0.496  (18.4% of the pairs; 1725 s for its seven pieces)
+    chemistry    whole     -2.513   three pairs     -2.712   three-body   +0.199  (7.3% of the pairs; 2 s for its seven pieces)
+    bars: chemistry's three-body at least 0.1 kcal/mol and at most a fifth of the pairs, the machine within 1.5 of it (0.297 apart): HOLDS
+
+TM5 The wave computer's poses (experiment 55's code and seeds: the ligand handed over turned at random,
+    2,628 turns, a hundred places kept 5 A apart, the ten best rounded), then scored by the machine's table
+    1PPE trypsin with a squash inhibitor          box  88, 100 places kept; hit by shape at rank 1    by the machine's energy at rank 10  
+          the energy's own first place is  39.34 A from the crystal pose, its energy       -453.4 kcal/mol; a pose has 4 contacts in the table and 21 outside it; search 1.0 min, scoring 0.00 s a pose
+    a hit among the hundred for 1 of 1 (bar: 1): HOLDS
+
+TM6 Energy against shape
+    the energy ranked the first hit as well as or better than shape for 0 of 1 (bar: 1): DOES NOT HOLD
+    of the 0 complexes where shape does not put a hit first, the energy does for 0 (bar: 1): DOES NOT HOLD
+
+TM7 What it cost (reported)
+    the machine: 2 entries, 285 s in all, 142 s an entry, at most 96,126 numbers kept, 42 qubits at the widest
+    the wave computer: one blind search 1.0 min (2,628 passes, about a million shifts a pass)
+    the ordinary computer: 0.00 s to find one pose's contacts, 100 poses a complex
+
+TM8 The join: the cell's own run, and what this layer adds to it (reported)
+    (no cell dump given: run cell_space_run.py with CELL_DUMP set, and see out/cell_space_run.out)
+    The cell's four contacts - a message on a ribosome, a message on a degradosome, a polymerase on a gene, a new
+    membrane protein on a SecY - are measured on-rates in the authors' model, set by how fast the two molecules
+    find each other, not by how tightly they hold once met. The wave computer answers the first question (where a
+    molecule is, checked against literal hopping in the cell's own S2) and the quantum machine answers the second
+    (how strongly the chemistry holds, checked against exact chemistry in TM2). Nothing in the cell's numbers
+    changes: an on-rate has no interface energy in it.
+
+Marks: 4 of 7 hold (TM1 yes, TM2 yes, TM3 no, TM4 yes, TM5 yes, TM6a no, TM6b no)
+time in all 2074 s
