@@ -1273,3 +1273,26 @@ calls).
   bars); and my hunch that the day was a junk rally was WRONG - cheap, beaten-down stocks as a group fell, the big winners were their own.
 - New case 8517f01b (Coinbase's $86m), new lead on c9f34862 (the bill's own status file).
 
+
+## 2027-01-02 (the cell on three machines, and the latest push)
+
+- "look at the cell part with 3 components working (cpu, wave and quantum computer (virtual)) and latest push and run it on the
+  cell like it was intended to." Read the machine branch's head: the cell part is its experiment 59 (the smallest living cell in
+  three dimensions on CPU + wave computer + quantum machine) and the latest push is `dock_energy.py`, experiment 65's library -
+  the wave computer finds the docking poses, the quantum machine works out the energy - pushed there on Dec 31 and never run.
+- Copied both (byte for byte, `c3972c5`), installed pyscf, fetched the authors' cell archive from Zenodo (429 three times; a slow
+  retry loop got it) and six structure files from RCSB, and ran the cell unchanged: 8 of 9 marks, the same 8 as there, 55 minutes
+  of cell life in 600 seconds of computing.
+- Then declared TM1-TM8 for the new half, ran a practice pass first, fixed two readings because of it, committed the declaration,
+  and ran once (about 6,700 s): 6 of 7 marks hold.
+- What the run says, in plain words: the quantum machine's energies are right where chemistry can check them, up to about 32
+  qubits, and it has a wall at the salt bridge (22% off, where CCSD(T) needs a second). And energy of this kind does NOT fix
+  docking: ranking poses by it was worse than ranking them by shape for 5 of 6 complexes, because a gas-phase table has no water
+  in it and charges nothing for burying a charge. It rescued exactly the one complex whose interface really is a salt-bridge
+  network (barnase with barstar, 19th by shape, 1st by energy).
+- The join to the cell: its four contacts are measured on-rates - how fast two molecules meet, not how tightly they hold - so the
+  energy layer changes none of the cell's numbers. The chain works, each junction is checkable, and it is still no edge.
+- Two honest notes: TM3's first form failed in practice (in a minimal basis the water dimer is repulsive at 2.8 A) and was
+  narrowed to the charged pair BEFORE the run; and the printing of TM8 crashed on a null in my own glue, so that block and the
+  marks were printed again by the same code after a one-line fix, which the output file states.
+- Lesson: practice is what keeps a declared reading honest. Both bars that moved, moved before the run and for a measured reason.

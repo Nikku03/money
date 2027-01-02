@@ -693,6 +693,43 @@ bank differs). `scipy` and `torch` were installed on this container to run them.
   speed-up and not an edge. The standing line holds: a quantum computer speeds a search, it does not add information.
   Our bottleneck is not searching - it is that most of what we test has no edge in it.
 
+### The cell on all three, and the latest push, run here (2027-01-02, at the person's request)
+
+Asked: "look at the cell part with 3 components working (cpu, wave and quantum computer (virtual)) and latest push and
+run it on the cell like it was intended to." Eight more files were copied from that branch at its head `c3972c5` (byte
+for byte): the cell on three machines (`cell_space_run.py`, `cell_space.py`, `cell_life.py`, `cell_parts.py` = their
+experiment 59) and the latest push `dock_energy.py` (their experiment 65's library: "the wave computer gives the poses,
+the quantum machine gives the energy"; declared nowhere there and never run there) with `mol_lib.py`, `ground_lib.py`
+and `bind_run.py`. `pyscf` installed here. Data not in git: the authors' archive (Zenodo 10.5281/zenodo.5780120, 203 MB,
+in `var/cell/`; Zenodo answered 429 several times - retry slowly) and six structure files from RCSB (`var/pdb/`).
+
+- THE CELL, run unchanged from the authors' own starting positions, genome and 3D structures
+  (`out/cell_space_run.out`): **8 of 9 marks hold, the same 8 as on the machine branch**, with the same numbers where
+  the physics is shared (wave field against hopping 0.0035; capture cloud 0.0071/0.0044; the quantum machine's 18
+  passes 6.8e-15 from the wave computer's answers; the paper's averages met for polymerases 64.6, ribosomes 177.9 and
+  proteins a message 4.15; the message half-life 1.48 against 1.97 is the one that fails, no polysomes). This container
+  is faster: TRIO reached 55 minutes of cell life in 600 s (38 there), FINE 20 minutes, ALL-HOP 17 seconds, the authors'
+  V100 25 cell-seconds. Of TRIO's 600 s the wave computer took 85 (15,848 passes) and the quantum machine 21 (18
+  passes): without them the processor would have had 21% more time for the cell.
+- THE LATEST PUSH, declared here first (`cell_dock_run.py`, readings TM1-TM8, practice in `out/cell_dock_practice.out`,
+  declared in ff76d1d) and run once (`out/cell_dock_run.out`, 9cf31d9, about 6,700 s): **6 of 7 marks hold**.
+  TM2 holds with a wall: two waters (24 qubits) 0.002-0.010 kcal/mol from the exact answer, oily-polar (28) 0.28 from
+  CCSD(T), oily-oily (32) 1.13, and the salt bridge (42) 22% off at the largest tables it could finish in ten minutes,
+  so the seven charged classes came from CCSD(T) at a second each. TM4 holds: the three-body term for three waters is
+  real and small (chemistry +0.199 on pairs of -2.712; the machine +0.496, and 1,620 s against 1 s).
+- **The answer to experiment 55's open question is no**: energy of this kind is not the missing part of docking. The
+  wave computer kept a hit among its hundred places for 6 of 6 complexes (TM5), but ranking them by the table's energy
+  beat shape overlap for only 1 of 6 (TM6a fails: 1PPE 1st to 79th, 1UDI 1st to 78th, 2SNI 3rd to 35th). A table of
+  gas-phase contacts has no water and no price for burying a charge, so its favourite pose is a buried salt bridge tens
+  of angstroms away. It rescued one case (TM6b): barnase with barstar, 19th by shape, 1st by energy at 2.87 A - the one
+  interface of the six that really is a salt-bridge network. Filling the table out (TM6c) helps but does not turn it
+  round.
+- THE JOIN: in 3,319 cell-seconds TRIO a had 2,398 membrane proteins caught by a SecY, 22,242 messages taken up by
+  ribosomes, 5,439 by degradosomes, 6,273 genes read. All four are measured on-rates - how fast two molecules meet, not
+  how tightly they hold - so the energy layer changes nothing in the cell's numbers.
+- Honest note: the printing of TM8 died the first time on a null in my glue (the dump keeps `wave` null for the
+  arrangements that use neither machine); nothing measured changed, and the output file says so.
+
 ## The whole market as one state (2026-12-23; `docs/WHOLEMARKET.md`, `research/wholemarket/`)
 
 - Asked: use the quantum simulator to cover the whole market at once, and backtest it with mirkovicdev/HFTENGINE.
