@@ -1,0 +1,133 @@
+The cell again on the three machines, and the latest push on its contacts (machines run 2, the run)
+basis sto-3g, the machine's ladder (64, 128, 256), 4 sweeps at each; 6 complexes, 10 classes (3 from the machine) x 5 distances, one trio
+
+TM1 The pieces
+    2PTC trypsin with its inhibitor                   receptor  1629 atoms, ligand  454;  292 pairs within 4.5 A, closest 2.68 A
+    1PPE trypsin with a squash inhibitor              receptor  1629 atoms, ligand  222;  332 pairs within 4.5 A, closest 2.69 A
+    2SNI subtilisin novo with inhibitor 2             receptor  1938 atoms, ligand  513;  310 pairs within 4.5 A, closest 2.67 A
+    2SIC subtilisin with a streptomyces inhibitor     receptor  1938 atoms, ligand  764;  336 pairs within 4.5 A, closest 2.56 A
+    1BRS barnase with barstar                         receptor   864 atoms, ligand  693;  328 pairs within 4.5 A, closest 2.50 A
+    1UDI uracil-DNA glycosylase with its inhibitor    receptor  1818 atoms, ligand  654;  224 pairs within 4.5 A, closest 2.71 A
+    6 files checked, 0 wrong; fewest contacts 224 (bar: 100): HOLDS
+
+TM2 The quantum machine's energy of one contact, against chemistry on the same problem (kcal/mol)
+    polar-polar  2.8 A  machine     +0.057   exact       +0.047   difference   +0.010   (24 qubits, 96,126 numbers, 193 s)
+    polar-polar  3.2 A  machine     -1.581   exact       -1.583   difference   +0.002   (24 qubits, 81,618 numbers, 159 s)
+    polar-polar  3.6 A  machine     -1.363   exact       -1.364   difference   +0.002   (24 qubits, 81,681 numbers, 132 s)
+    polar-polar  4.2 A  machine     -0.847   exact       -0.848   difference   +0.001   (24 qubits, 81,163 numbers, 109 s)
+    polar-polar  5.0 A  machine     -0.471   exact       -0.472   difference   +0.001   (24 qubits, 82,552 numbers, 91 s)
+    oily-polar   2.8 A  machine     +8.590   ccsd_t      +8.359   difference   +0.230   (28 qubits, 137,515 numbers, 333 s)
+    oily-polar   3.2 A  machine     +1.580   ccsd_t      +1.360   difference   +0.220   (28 qubits, 132,784 numbers, 299 s)
+    oily-polar   3.6 A  machine     +0.255   ccsd_t      -0.029   difference   +0.284   (28 qubits, 127,805 numbers, 258 s)
+    oily-polar   4.2 A  machine     +0.086   ccsd_t      -0.152   difference   +0.238   (28 qubits, 122,078 numbers, 240 s)
+    oily-polar   5.0 A  machine     +0.156   ccsd_t      -0.065   difference   +0.222   (28 qubits, 122,637 numbers, 195 s)
+    oily-oily    2.8 A  machine   +136.898   ccsd_t    +135.770   difference   +1.128   (32 qubits, 199,446 numbers, 503 s)
+    oily-oily    3.2 A  machine    +32.665   ccsd_t     +31.666   difference   +0.999   (32 qubits, 204,854 numbers, 507 s)
+    oily-oily    3.6 A  machine     +8.854   ccsd_t      +7.988   difference   +0.866   (32 qubits, 206,585 numbers, 497 s)
+    oily-oily    4.2 A  machine     +1.668   ccsd_t      +0.872   difference   +0.795   (32 qubits, 204,641 numbers, 477 s)
+    oily-oily    5.0 A  machine     +0.759   ccsd_t      +0.009   difference   +0.750   (32 qubits, 207,607 numbers, 434 s)
+    acid-base    2.8 A  chemistry -112.953 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock  -113.474   (1 s)
+    acid-base    3.2 A  chemistry  -92.484 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock   -93.314   (1 s)
+    acid-base    3.6 A  chemistry  -79.431 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock   -80.448   (1 s)
+    acid-base    4.2 A  chemistry  -67.506 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock   -68.390   (1 s)
+    acid-base    5.0 A  chemistry  -57.256 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock   -57.885   (1 s)
+    acid-acid    2.8 A  chemistry  +73.910 (ccsd_t; 52 qubits, past the machine's wall)   Hartree-Fock   +76.396   (6 s)
+    acid-acid    3.2 A  chemistry  +67.097 (ccsd_t; 52 qubits, past the machine's wall)   Hartree-Fock   +69.085   (6 s)
+    acid-acid    3.6 A  chemistry  +61.714 (ccsd_t; 52 qubits, past the machine's wall)   Hartree-Fock   +63.337   (6 s)
+    acid-acid    4.2 A  chemistry  +55.174 (ccsd_t; 52 qubits, past the machine's wall)   Hartree-Fock   +56.414   (6 s)
+    acid-acid    5.0 A  chemistry  +48.416 (ccsd_t; 52 qubits, past the machine's wall)   Hartree-Fock   +49.326   (6 s)
+    acid-oily    2.8 A  chemistry   +3.842 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock    +3.179   (1 s)
+    acid-oily    3.2 A  chemistry   -0.636 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock    -0.763   (1 s)
+    acid-oily    3.6 A  chemistry   -1.082 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock    -1.132   (1 s)
+    acid-oily    4.2 A  chemistry   -0.670 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock    -0.708   (1 s)
+    acid-oily    5.0 A  chemistry   -0.322 (ccsd_t; 42 qubits, past the machine's wall)   Hartree-Fock    -0.345   (1 s)
+    acid-polar   2.8 A  chemistry   +8.800 (ccsd_t; 38 qubits, past the machine's wall)   Hartree-Fock    +9.818   (1 s)
+    acid-polar   3.2 A  chemistry   +6.823 (ccsd_t; 38 qubits, past the machine's wall)   Hartree-Fock    +7.584   (1 s)
+    acid-polar   3.6 A  chemistry   +5.583 (ccsd_t; 38 qubits, past the machine's wall)   Hartree-Fock    +6.174   (1 s)
+    acid-polar   4.2 A  chemistry   +4.291 (ccsd_t; 38 qubits, past the machine's wall)   Hartree-Fock    +4.719   (1 s)
+    acid-polar   5.0 A  chemistry   +3.172 (ccsd_t; 38 qubits, past the machine's wall)   Hartree-Fock    +3.470   (1 s)
+    base-base    2.8 A  chemistry +192.677 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock  +194.381   (1 s)
+    base-base    3.2 A  chemistry +120.901 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock  +121.803   (1 s)
+    base-base    3.6 A  chemistry  +97.403 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock   +97.977   (0 s)
+    base-base    4.2 A  chemistry  +80.603 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock   +80.866   (0 s)
+    base-base    5.0 A  chemistry  +67.069 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock   +67.164   (0 s)
+    base-oily    2.8 A  chemistry  +84.993 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock   +86.006   (0 s)
+    base-oily    3.2 A  chemistry  +13.629 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock   +14.145   (1 s)
+    base-oily    3.6 A  chemistry   +1.430 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock    +1.763   (0 s)
+    base-oily    4.2 A  chemistry   -0.409 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock    -0.265   (0 s)
+    base-oily    5.0 A  chemistry   -0.175 (ccsd_t; 32 qubits, past the machine's wall)   Hartree-Fock    -0.139   (1 s)
+    base-polar   2.8 A  chemistry  -21.023 (ccsd_t; 28 qubits, past the machine's wall)   Hartree-Fock   -21.682   (1 s)
+    base-polar   3.2 A  chemistry  -13.932 (ccsd_t; 28 qubits, past the machine's wall)   Hartree-Fock   -14.540   (0 s)
+    base-polar   3.6 A  chemistry   -9.766 (ccsd_t; 28 qubits, past the machine's wall)   Hartree-Fock   -10.324   (1 s)
+    base-polar   4.2 A  chemistry   -6.635 (ccsd_t; 28 qubits, past the machine's wall)   Hartree-Fock    -7.069   (0 s)
+    base-polar   5.0 A  chemistry   -4.540 (ccsd_t; 28 qubits, past the machine's wall)   Hartree-Fock    -4.845   (0 s)
+    largest difference from the exact answer 0.010 (bar 0.2) over 5 entries; from CCSD(T) 1.128 (bar 1.5) over 10 entries: HOLDS
+
+TM3 Is the table chemistry? (every class at every distance, as the scoring will use it)
+                      2.8 A       3.2 A       3.6 A       4.2 A       5.0 A
+    polar-polar       0.057      -1.581      -1.363      -0.847      -0.471   the machine
+    oily-polar        8.590       1.580       0.255       0.086       0.156   the machine
+    oily-oily       136.898      32.665       8.854       1.668       0.759   the machine
+    acid-base      -112.953     -92.484     -79.431     -67.506     -57.256   chemistry (past the wall)
+    acid-acid        73.910      67.097      61.714      55.174      48.416   chemistry (past the wall)
+    acid-oily         3.842      -0.636      -1.082      -0.670      -0.322   chemistry (past the wall)
+    acid-polar        8.800       6.823       5.583       4.291       3.172   chemistry (past the wall)
+    base-base       192.677     120.901      97.403      80.603      67.069   chemistry (past the wall)
+    base-oily        84.993      13.629       1.430      -0.409      -0.175   chemistry (past the wall)
+    base-polar      -21.023     -13.932      -9.766      -6.635      -4.540   chemistry (past the wall)
+    acid-base the most attractive at every distance: yes; its attraction weakens at every step: yes: HOLDS
+    reported: the neutral classes in this basis - polar-polar +0.057 at 2.8 A to -0.471 at 5.0 A; oily-polar +8.590 at 2.8 A to +0.156 at 5.0 A; oily-oily +136.898 at 2.8 A to +0.759 at 5.0 A
+
+TM4 Three together, against the sum of the three pairs (polar-polar-polar at 3.2 A, everything in the trio's own basis)
+    the machine  whole     -2.203   three pairs     -2.700   three-body   +0.496  (18.4% of the pairs; 1620 s for its seven pieces)
+    chemistry    whole     -2.513   three pairs     -2.712   three-body   +0.199  (7.3% of the pairs; 1 s for its seven pieces)
+    bars: chemistry's three-body at least 0.1 kcal/mol and at most a fifth of the pairs, the machine within 1.5 of it (0.297 apart): HOLDS
+
+TM5 The wave computer's poses (experiment 55's code and seeds: the ligand handed over turned at random,
+    2,628 turns, a hundred places kept 5 A apart, the ten best rounded), then scored by the machine's table
+    2PTC trypsin with its inhibitor               box 112, 100 places kept; hit by shape at rank 1    by the four-class energy at rank 7    by the full table at rank 2   
+          the four-class energy's own first place is  44.97 A from the crystal pose at     -360.6 kcal/mol; the full table's is  44.97 A at     -270.2; a pose has 31 contacts, 15 of them in the four classes; search 2.1 min, scoring 0.00 s a pose
+    1PPE trypsin with a squash inhibitor          box  88, 100 places kept; hit by shape at rank 1    by the four-class energy at rank 79   by the full table at rank 43  
+          the four-class energy's own first place is  39.34 A from the crystal pose at     -431.2 kcal/mol; the full table's is  17.31 A at     -228.8; a pose has 25 contacts, 12 of them in the four classes; search 0.9 min, scoring 0.00 s a pose
+    2SNI subtilisin novo with inhibitor 2         box  94, 100 places kept; hit by shape at rank 3    by the four-class energy at rank 35   by the full table at rank 15  
+          the four-class energy's own first place is  47.57 A from the crystal pose at     -329.1 kcal/mol; the full table's is  54.69 A at     -201.8; a pose has 30 contacts, 16 of them in the four classes; search 2.4 min, scoring 0.00 s a pose
+    2SIC subtilisin with a streptomyces inhibitor box 110, 100 places kept; hit by shape at rank 20   by the four-class energy at rank 66   by the full table at rank 53  
+          the four-class energy's own first place is  59.50 A from the crystal pose at     -314.5 kcal/mol; the full table's is  24.43 A at     -282.0; a pose has 34 contacts, 21 of them in the four classes; search 2.4 min, scoring 0.01 s a pose
+    1BRS barnase with barstar                     box  90, 100 places kept; hit by shape at rank 19   by the four-class energy at rank 1    by the full table at rank 1   
+          the four-class energy's own first place is   2.87 A from the crystal pose at     -634.8 kcal/mol; the full table's is   2.87 A at     -620.9; a pose has 26 contacts, 11 of them in the four classes; search 1.2 min, scoring 0.00 s a pose
+    1UDI uracil-DNA glycosylase with its inhibitor box 108, 100 places kept; hit by shape at rank 1    by the four-class energy at rank 78   by the full table at rank 45  
+          the four-class energy's own first place is  48.82 A from the crystal pose at     -664.5 kcal/mol; the full table's is  59.86 A at     -455.8; a pose has 30 contacts, 13 of them in the four classes; search 2.1 min, scoring 0.00 s a pose
+    a hit among the hundred for 6 of 6 (bar: 5): HOLDS
+
+TM6 Energy against shape
+    the four-class energy ranked the first hit as well as or better than shape for 1 of 6 (bar: 4): DOES NOT HOLD
+    of the 3 complexes where shape does not put a hit first, that energy does for 1 (bar: 1): HOLDS
+    TM6c reported, with every class pair in the table (nothing of a pose left out): as well as or better than shape for 1 of 6; first where shape was not for 1 of 3
+
+TM7 What it cost (reported)
+    the machine: 15 entries, 4426 s in all, 295 s an entry, at most 207,607 numbers kept, 32 qubits at the widest
+    its wall: the entries it was not given are acid-base, acid-acid, acid-oily, acid-polar, base-base, base-oily, base-polar (28 qubits and up); in practice it was 22% off CCSD(T) on the salt bridge at the largest tables it could finish in ten minutes, so chemistry stands in for those rows
+    the trio of three waters: 1620 s for the machine's seven pieces, 1 s for CCSD(T)'s
+    the wave computer: one blind search 1.8 min (2,628 passes, about a million shifts a pass)
+    the ordinary computer: 0.00 s to find one pose's contacts, 100 poses a complex
+
+(The printing of TM8 died the first time on a missing value in my own glue - the cell's dump keeps
+`wave` and `q` as null for the two arrangements that use neither machine. Nothing measured changed:
+TM1 to TM7 above are this run's own, and the block below and the marks are the same code after the
+one-line fix, on the same dump. The fix is in join_report() in cell_dock_run.py.)
+TM8 The join: the cell's own run, and what this layer adds to it (reported)
+    ALL-HOP  cell time   16.6 s; 0 wave passes (0 s), 0 quantum passes (0 s); new membrane proteins caught by a SecY 7; messages taken up by ribosomes 200, by degradosomes 39; polymerases that read a gene 49
+    FINE     cell time 1224.7 s; 0 wave passes (0 s), 0 quantum passes (0 s); new membrane proteins caught by a SecY 911; messages taken up by ribosomes 8422, by degradosomes 2004; polymerases that read a gene 2399
+    TRIO a   cell time 3319.0 s; 15,848 wave passes (85 s), 18 quantum passes (21 s); new membrane proteins caught by a SecY 2398; messages taken up by ribosomes 22242, by degradosomes 5439; polymerases that read a gene 6273
+    TRIO b   cell time 3264.8 s; 16,441 wave passes (89 s), 17 quantum passes (19 s); new membrane proteins caught by a SecY 2530; messages taken up by ribosomes 22519, by degradosomes 5488; polymerases that read a gene 6300
+    The cell's four contacts - a message on a ribosome, a message on a degradosome, a polymerase on a gene, a new
+    membrane protein on a SecY - are measured on-rates in the authors' model, set by how fast the two molecules
+    find each other, not by how tightly they hold once met. The wave computer answers the first question (where a
+    molecule is, checked against literal hopping in the cell's own S2) and the quantum machine answers the second
+    (how strongly the chemistry holds, checked against exact chemistry in TM2). Nothing in the cell's numbers
+    changes: an on-rate has no interface energy in it.
+
+Marks: 6 of 7 hold (TM1 yes, TM2 yes, TM3 yes, TM4 yes, TM5 yes, TM6a no, TM6b yes)
+time in all: the program's own timer was not printed (the crash above came first); by the container's clock
+the run began 02:14 and ended 04:06 UTC, about 6,700 s, of which the machine's 15 table entries took 4,426 s,
+its trio 1,620 s and the wave computer's six searches 654 s.

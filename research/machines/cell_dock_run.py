@@ -181,6 +181,33 @@ def ranks(scored, key='energy'):
     return first(by_shape), first(by_energy), by_energy[0]
 
 
+def join_report(say):
+    """TM8: what the three machines did inside the cell's own run, and what this layer adds to it. The cell
+    dump keeps `wave` and `q` as null for the arrangements that use neither machine, which is why each is
+    read with a default here (the first printing of this block died on that, and nothing measured changed)."""
+    say('\nTM8 The join: the cell\'s own run, and what this layer adds to it (reported)')
+    dump = os.environ.get('CELL_DUMP')
+    if dump and os.path.exists(dump):
+        res = json.load(open(dump)); COLS = None
+        try:
+            import cell_space as cs; COLS = cs.COLS
+        except Exception: pass
+        for o in res:
+            w = o.get('wave') or [0, 0, 0.0, 0]; q = o.get('q') or [0, 0.0, 0]
+            last = o['rows'][-1] if o.get('rows') else None
+            g = (lambda nm: float(last[COLS.index(nm)]) if (last is not None and COLS and nm in COLS) else float('nan'))
+            say('    %-8s cell time %6.1f s; %s wave passes (%.0f s), %d quantum passes (%.0f s); new membrane proteins caught by a SecY %d; messages taken up by ribosomes %d, by degradosomes %d; polymerases that read a gene %d'
+                % (o['label'], o['t'] + o.get('partial', 0), '{:,}'.format(w[0]), w[2], q[0], q[1], len(o.get('capt', [])), g('rib'), g('degb'), g('gene')))
+    else:
+        say('    (no cell dump given: run cell_space_run.py with CELL_DUMP set, and see out/cell_space_run.out)')
+    say('    The cell\'s four contacts - a message on a ribosome, a message on a degradosome, a polymerase on a gene, a new')
+    say('    membrane protein on a SecY - are measured on-rates in the authors\' model, set by how fast the two molecules')
+    say('    find each other, not by how tightly they hold once met. The wave computer answers the first question (where a')
+    say('    molecule is, checked against literal hopping in the cell\'s own S2) and the quantum machine answers the second')
+    say('    (how strongly the chemistry holds, checked against exact chemistry in TM2). Nothing in the cell\'s numbers')
+    say('    changes: an on-rate has no interface energy in it.')
+
+
 def main():
     PDB = sys.argv[1].rstrip('/') + '/'; MODE = sys.argv[2] if len(sys.argv) > 2 else 'run'; RUN = MODE == 'run'
     T0 = time.time(); HOLD = {}
@@ -289,27 +316,7 @@ def main():
     say('    the ordinary computer: %.2f s to find one pose\'s contacts, %d poses a complex' % (float(np.mean(per_pose)), int(np.mean([l['kept'] for l in lines]))))
 
     # ---------------- TM8 the join ----------------
-    say('\nTM8 The join: the cell\'s own run, and what this layer adds to it (reported)')
-    dump = os.environ.get('CELL_DUMP')
-    if dump and os.path.exists(dump):
-        res = json.load(open(dump)); COLS = None
-        try:
-            import cell_space as cs; COLS = cs.COLS
-        except Exception: pass
-        for o in res:
-            w, q = o.get('wave', [0, 0, 0.0, 0]), o.get('q', [0, 0.0, 0])
-            last = o['rows'][-1] if o.get('rows') else None
-            g = (lambda nm: float(last[COLS.index(nm)]) if (last and COLS and nm in COLS) else float('nan'))
-            say('    %-8s cell time %6.1f s; %s wave passes (%.0f s), %d quantum passes (%.0f s); captures by a SecY %d; messages on ribosomes %d, on degradosomes %d; polymerases on genes %d'
-                % (o['label'], o['t'] + o.get('partial', 0), '{:,}'.format(w[0]), w[2], q[0], q[1], len(o.get('capt', [])), g('rib'), g('degb'), g('gene')))
-    else:
-        say('    (no cell dump given: run cell_space_run.py with CELL_DUMP set, and see out/cell_space_run.out)')
-    say('    The cell\'s four contacts - a message on a ribosome, a message on a degradosome, a polymerase on a gene, a new')
-    say('    membrane protein on a SecY - are measured on-rates in the authors\' model, set by how fast the two molecules')
-    say('    find each other, not by how tightly they hold once met. The wave computer answers the first question (where a')
-    say('    molecule is, checked against literal hopping in the cell\'s own S2) and the quantum machine answers the second')
-    say('    (how strongly the chemistry holds, checked against exact chemistry in TM2). Nothing in the cell\'s numbers')
-    say('    changes: an on-rate has no interface energy in it.')
+    join_report(say)
 
     say('\nMarks: %d of %d hold (%s)' % (sum(HOLD.values()), len(HOLD), ', '.join('%s %s' % (k, 'yes' if v else 'no') for k, v in HOLD.items())))
     say('time in all %.0f s' % (time.time() - T0))

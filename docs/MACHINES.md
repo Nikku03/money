@@ -72,6 +72,86 @@ Both machines get our answer exactly right, which is the point of the check and 
   costs 8,192 steps of its own. **The saving is in the looking, never in the loading** - and our work is almost
   all loading: measured prices, filings, releases.
 
+## The cell on all three, run here (2027-01-02)
+
+Asked for on 2027-01-02: "look at the cell part with 3 components working (cpu, wave and quantum computer
+(virtual)) and latest push and run it on the cell like it was intended to."
+
+The cell part is the machine branch's experiment 59: the smallest living cell, *JCVI-syn3A*, in three
+dimensions - the published whole-cell model of Thornburg and others (Cell 185:345, 2022) written again in
+their own code, on the authors' grid of 8 nm boxes, with the authors' own starting positions, genome and
+three-dimensional structures (Zenodo, doi 10.5281/zenodo.5780120; 203 MB, not in git). Four arrangements get
+600 seconds of computing each, one core each:
+
+    ALL-HOP  the ordinary computer alone, the authors' way: every molecule hops every 30 millionths of a second.
+    FINE     the ordinary computer alone, with the proteins not followed.
+    TRIO a/b all three: the processor hops the slow molecules, throws the chance events and runs the chemistry;
+             the wave computer carries the 68,000 proteins as one field and gives each new membrane protein its
+             spreading cloud; the quantum machine repeats some of those passes with its own gates on 18 units.
+
+`cell_space_run.py` was copied byte for byte from that branch at `c3972c5` and run here unchanged
+(`research/machines/out/cell_space_run.out`). **8 of its 9 marks hold, the same 8 as on the machine branch,
+and the same numbers where the physics is shared**: the wave computer's field against literal hopping, largest
+difference 0.0035 (bar 0.006); its capture cloud 0.0071 and 0.0044 from the hopped count (bar 0.015); the
+quantum machine's 18 passes reproducing the wave computer's answers to 6.8e-15 (bar 1e-9); the four-times
+longer step leaving the cell's bindings alone; the paper's own averages met for polymerases (64.6 of 187 against
+63), ribosomes (177.9 of 503 against 220) and proteins from a message (4.15 against about 4), and missed for a
+message's half-life (1.48 minutes against 1.97, the one mark that fails, because our cell has no polysomes).
+
+What differs here is only speed, and it says what the machines cost. This container is faster than the machine
+branch's: TRIO reached **55 minutes of cell life** in its 600 seconds (38 there), against 20 minutes for FINE
+and 17 seconds for ALL-HOP, and 25 cell-seconds for the authors' own program on a Tesla V100. Of TRIO's 600
+seconds the wave computer took 85 (15,848 passes) and the quantum machine 21 (18 passes): **without the other
+two the processor would have had 21% more time for the cell**. One quantum pass took 1.14 seconds against the
+wave computer's 0.0054 - 212 times as long for the same answer.
+
+## The latest push, run on the contacts (2027-01-02, `research/machines/cell_dock_run.py`)
+
+The newest commit on the machine branch (`c3972c5`, 2026-12-31) is `dock_energy.py`, pushed as a library and
+never run there. Its own words: "THE WAVE COMPUTER gives the poses ... THE QUANTUM MACHINE gives the energy",
+each contact worked out from the molecules' own integrals with counterpoise, and a three-body term for an
+interface that is more than its contacts. It was run here, on six of experiment 55's ten bound complexes with
+that experiment's own code and seeds, with the readings TM1-TM8 fixed in the run file's header before the run
+(a practice pass first: `out/cell_dock_practice.out`). **6 of 7 marks hold**
+(`out/cell_dock_run.out`; about 6,700 seconds, 4,426 of them the machine's).
+
+What the quantum machine can do here, and where it stops:
+
+| the contact | qubits | the machine | chemistry on the same problem | apart | seconds |
+|---|---|---|---|---|---|
+| polar-polar (two waters), 3.2 A | 24 | -1.581 | -1.583 (exact, same valence space) | 0.002 | 159 |
+| oily-polar, 3.6 A | 28 | +0.255 | -0.029 (CCSD(T)) | 0.284 | 258 |
+| oily-oily, 2.8 A | 32 | +136.898 | +135.770 (CCSD(T)) | 1.128 | 503 |
+| acid-base (a salt bridge), 2.8 A | 42 | -88.5 at the largest tables it could finish | -112.953 (CCSD(T)) | 24.5 (22%) | 550, then stopped |
+
+So TM2 holds (0.010 kcal/mol from the exact answer over five entries, 1.128 from CCSD(T) over ten), and the
+machine has a **wall a little above 32 qubits**: an interaction energy is the difference of three large
+numbers, each carrying the machine's own error, and the error grows with the size of the pair. The seven
+classes past the wall - every pair with a charge in it - were taken from CCSD(T), which needed a second each.
+TM4 holds as well: for three waters the three-body term is real but small (chemistry +0.199 on pairs of
+-2.712, 7.3%; the machine +0.496, 0.297 from it) - and the machine needed 1,620 seconds against CCSD(T)'s 1.
+
+And the answer to the question experiment 55 left open ("the missing part is not speed but SCORING"): **energy
+of this kind is not the missing part.** TM5 holds - the wave computer kept a hit among its hundred places for
+6 of 6 complexes, 2,628 turns and about a million shifts a pass, 1.8 minutes a search. But ranking those
+hundred places by the table's energy was worse than ranking them by shape overlap for 5 of the 6 (TM6a fails,
+1 of 6 against a bar of 4): 1PPE's hit fell from 1st to 79th, 1UDI's from 1st to 78th, 2SNI's from 3rd to
+35th. The energy's own favourite pose is usually a buried salt bridge tens of angstroms away (-360 kcal/mol at
+45 A for 2PTC), because a table of gas-phase contacts has no water in it and charges no price for burying a
+charge. TM6b holds on one case only: barnase with barstar, where shape put the hit 19th and the energy put it
+1st at 2.87 A - the one complex of the six whose real interface is a salt-bridge network. Filling the table
+out so that no contact of a pose is left out (TM6c, every class pair) helps the ranking but does not turn it
+round: 2PTC 7th to 2nd, 1PPE 79th to 43rd, still 1 of 6 as good as shape.
+
+The join back to the cell: in its 600 seconds TRIO a lived 3,319 cell-seconds, in which **2,398 new membrane
+proteins were caught by a SecY, 22,242 messages were taken up by ribosomes, 5,439 by degradosomes and 6,273
+polymerases read a gene**. Every one of those four contacts is a measured on-rate in the authors' model - how
+fast two molecules find each other, not how tightly they hold once met. The wave computer answers the first
+question (where a molecule is: checked against literal hopping inside the cell's own run) and the quantum
+machine the second (how strongly the chemistry holds: checked against exact chemistry). **Nothing in the
+cell's numbers changes, because an on-rate has no interface energy in it.** The chain works, each junction is
+checkable, and it is still neither a speed-up nor an edge.
+
 ## What this repo already recorded about asking machines like these
 
 - The whole market as one 12-qubit state (`research/wholemarket/`, item 26): the simulator agrees with plain
